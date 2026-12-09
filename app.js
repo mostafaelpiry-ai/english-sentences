@@ -20,6 +20,23 @@ const state = {
 };
 
 const $ = (s, r = document) => r.querySelector(s);
+
+/* ---------- install (PWA) ---------- */
+let installPrompt = null;      // the deferred beforeinstallprompt event
+const inAppBrowser = /FBAN|FBAV|FB_IAB|Instagram|Line\/|WhatsApp|Twitter/i.test(navigator.userAgent);
+function isStandalone() {
+  if (new URLSearchParams(location.search).get('installed') === '1') return true; // بريفيو للاختبار بس
+  return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+}
+window.addEventListener('beforeinstallprompt', (e) => {
+  e.preventDefault();
+  installPrompt = e;
+  if (location.hash.startsWith('#/install')) renderInstall();
+});
+window.addEventListener('appinstalled', () => {
+  installPrompt = null;
+  if (location.hash.startsWith('#/install')) renderInstall();
+});
 const main = $('#main');
 
 /* ---------- storage ---------- */
@@ -196,6 +213,7 @@ function render() {
   if (view === 'search') return renderSearch();
   if (view === 'fav') return renderFav();
   if (view === 'review') return renderReview();
+  if (view === 'install') return renderInstall();
   return renderHome();
 }
 
@@ -419,6 +437,68 @@ function shuffle(a) {
   const arr = a.slice();
   for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; }
   return arr;
+}
+
+/* ---------- install tab ---------- */
+function installSteps() {
+  return `
+    <div class="inst-card">
+      <h3><span class="num">1</span> على أندرويد (كروم)</h3>
+      <div class="inst-row">
+        <div class="phone-mock" aria-hidden="true">
+          <div class="pm-bar"><i></i><i></i><i></i></div>
+          <div class="pm-body"><span></span><span></span><span class="short"></span></div>
+          <div class="pm-arrow">↙</div>
+        </div>
+        <ol class="steps">
+          <li>افتح التطبيق في <b>كروم</b> نفسه (مش من جوه واتساب).</li>
+          <li>دوس على النقط التلاتة <b>⋮</b> اللي فوق على اليمين.</li>
+          <li>اختار <b>«تثبيت التطبيق»</b> أو <b>«إضافة للشاشة الرئيسية»</b>.</li>
+          <li>دوس <b>«تثبيت»</b> وخلاص.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="inst-card">
+      <h3><span class="num">2</span> على الآيفون (سفاري)</h3>
+      <ol class="steps">
+        <li>افتح التطبيق في <b>سفاري</b>.</li>
+        <li>دوس على زرار المشاركة <b>⬆️</b> اللي تحت في النص.</li>
+        <li>انزل واختار <b>«إضافة إلى الشاشة الرئيسية»</b>.</li>
+        <li>دوس <b>«إضافة»</b> وخلاص.</li>
+      </ol>
+    </div>`;
+}
+
+function renderInstall() {
+  setHeader('تثبيت التطبيق', 'خليه على شاشتك زي أي أبليكشن', false);
+  setTab('install');
+  const standalone = isStandalone();
+  const canPrompt = !!installPrompt && !standalone;
+  main.innerHTML = `
+    <div class="inst-hero">
+      <div class="inst-icon">A</div>
+      <div>
+        <h2>جمل إنجليزي</h2>
+        <p>يفتح من الشاشة الرئيسية زي أي أبليكشن، ويشتغل من غير نت، وتقدّمك محفوظ.</p>
+      </div>
+    </div>
+    ${inAppBrowser && !standalone ? `<div class="inst-warn">انت فاتح التطبيق من جوه تطبيق تاني (واتساب أو فيسبوك). لازم تفتحه في <b>كروم</b> أو <b>سفاري</b> عشان تقدر تثبته.</div>` : ''}
+    ${standalone
+      ? `<div class="inst-state ok"><span class="tick">✓</span><div><b>التطبيق متثبت خلاص</b><p>انت فاتحه من الشاشة الرئيسية دلوقتي. مفيش حاجة تتعمل هنا.</p></div></div>`
+      : canPrompt
+        ? `<button class="btn inst-btn" id="installBtn">ثبّت التطبيق على الشاشة الرئيسية</button>
+           <p class="hint" style="text-align:center">هتفتح نافذة كروم، دوس <b>Install</b> وجاهز.</p>`
+        : `<div class="inst-state"><span class="bolt">⚡</span><div><b>التثبيت المباشر مش متاح دلوقتي</b><p>اتبع الخطوات اللي تحت، وخلّي بالك إن المتصفح لازم يكون كروم أو سفاري.</p></div></div>`}
+    ${standalone ? '' : installSteps()}
+    <p class="inst-foot">التثبيت مش بياخد مكان على الجهاز تقريباً، ومش بيمسح تقدّمك ولا المفضلة.</p>`;
+  if (canPrompt) {
+    $('#installBtn').onclick = async () => {
+      const ev = installPrompt;
+      installPrompt = null;
+      try { ev.prompt(); await ev.userChoice; } catch (e) { /* المستخدم قفل النافذة */ }
+      renderInstall();
+    };
+  }
 }
 
 /* ---------- settings ---------- */
