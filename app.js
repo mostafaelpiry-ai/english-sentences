@@ -59,6 +59,14 @@ function saveSettings() { localStorage.setItem(LS.settings, JSON.stringify(state
 function esc(s) {
   return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
+/* تطبيع النص العربي للبحث: نشيل التشكيل والتطويل ونوحّد الحروف المتشابهة */
+const AR_MAP = { 'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ٱ': 'ا', 'ة': 'ه', 'ى': 'ي', 'ؤ': 'و', 'ئ': 'ي' };
+function normAr(s) {
+  return String(s)
+    .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+    .replace(/[أإآٱةىؤئ]/g, c => AR_MAP[c]);
+}
+
 function topicTitle(id) {
   const m = state.index.find(t => t.id === id);
   return m ? m.title : '';
@@ -185,7 +193,10 @@ async function loadTopic(id) {
   try {
     const res = await fetch(meta.file, { cache: 'no-cache' });
     const data = await res.json();
-    state.topics[id] = { meta, sentences: data.sentences || [] };
+    state.topics[id] = {
+      meta,
+      sentences: (data.sentences || []).map(s => ({ ...s, _arN: normAr(s.ar), _enN: String(s.en).toLowerCase() })),
+    };
     return state.topics[id];
   } catch (e) {
     state.topics[id] = { meta, sentences: [], failed: true };
@@ -360,16 +371,24 @@ function renderSearch() {
     <div id="qres"></div>`;
   const input = $('#q');
   const run = () => { state.searchQuery = input.value; runSearch(); };
-  input.addEventListener('input', run);
+  let searchTimer = null;
+  input.addEventListener('input', () => {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(run, 150);
+  });
   input.focus();
   if (pendingSearch) { input.value = pendingSearch; state.searchQuery = pendingSearch; pendingSearch = ''; }
   runSearch();
 }
 function runSearch() {
-  const q = state.searchQuery.trim().toLowerCase();
+  const raw = state.searchQuery.trim();
   const res = $('#qres'), info = $('#qinfo');
-  if (!q) { res.innerHTML = ''; info.textContent = 'اكتب كلمة إنجليزي أو عربي وهتلاقي كل الجمل اللي فيها.'; return; }
-  const hits = allSentences().filter(s => s.en.toLowerCase().includes(q) || s.ar.includes(state.searchQuery.trim()));
+  if (!raw) { res.innerHTML = ''; info.textContent = 'اكتب كلمة إنجليزي أو عربي وهتلاقي كل الجمل اللي فيها.'; return; }
+  const qEn = raw.toLowerCase();
+  const qAr = normAr(raw);
+  const hits = allSentences().filter(s =>
+    (s._enN || String(s.en).toLowerCase()).includes(qEn) ||
+    (s._arN || normAr(s.ar)).includes(qAr));
   info.textContent = `${hits.length} نتيجة${loadedCount() < totalCount() ? ' (لسه بحمّل باقي المواضيع…)' : ''}`;
   res.innerHTML = hits.slice(0, 200).map(s => sentenceCard(s, s.topic)).join('') ||
     '<div class="empty"><span class="big">🤷</span>مفيش جملة فيها الكلمة دي. جرّب كلمة تانية.</div>';
