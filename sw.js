@@ -1,5 +1,5 @@
-const CACHE = 'eng6k-v6';
-const SHELL = ['./', './index.html', './styles.css?v=20261210d', './app.js?v=20261210d', './manifest.webmanifest', './data/index.json',
+const CACHE = 'eng6k-v7';
+const SHELL = ['./', './index.html', './styles.css?v=20261210e', './app.js?v=20261210e', './manifest.webmanifest', './data/index.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
