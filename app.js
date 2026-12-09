@@ -241,7 +241,7 @@ function renderHome() {
     <div class="progress-card">
       <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
       <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
-      <p class="batch-note">الدفعة الأولى: ${state.index.length} موضوع و${total} جملة، والباقي بيتضاف على دفعات لحد 6000.</p>
+      <p class="batch-note">الدفعة الأولى: ${state.index.length} موضوع و${total} جملة، والباقي بيتضاف على دفعات.</p>
     </div>
     <div class="searchbox">
       <input id="homeSearch" type="search" inputmode="search" placeholder="دوّر بجملة إنجليزي أو عربي…" aria-label="بحث">
