@@ -12,7 +12,7 @@ const state = {
   order: [],         // topic ids in display order
   fav: new Set(),
   learned: new Set(),
-  settings: { voiceURI: '', rate: 1, newPerDay: 10 },
+  settings: { voiceURI: '', rate: 1, newPerDay: 10, reverse: false },
   srs: {},           // sentenceId -> {box, due, seen, lapses}
   streak: {},        // {current, best, lastDay, todayCount, goal}
   voices: [],
@@ -54,6 +54,7 @@ function loadStorage() {
       if (typeof s.voiceURI === 'string') state.settings.voiceURI = s.voiceURI;
       if (typeof s.rate === 'number') state.settings.rate = Math.min(1.3, Math.max(0.5, s.rate));
       if (typeof s.newPerDay === 'number') state.settings.newPerDay = Math.min(50, Math.max(1, Math.round(s.newPerDay)));
+      if (typeof s.reverse === 'boolean') state.settings.reverse = s.reverse;
     }
   } catch (e) { /* ignore corrupt storage */ }
 }
@@ -489,31 +490,38 @@ function renderReview() {
   const s = findSentence(id);
   if (!s) { state.review.queue.shift(); return renderReview(); }
   const box = state.srs[id] ? state.srs[id].box : 0;
+  const revealed = !!state.review.revealed;
+  const reverse = !!state.settings.reverse;
   main.innerHTML = `
     <p class="sticky-note">${state.review.queue.length} جملة في الطابور · ${dueToday()} مستحقة النهارده · صندوق ${box}</p>
-    <article class="sent" data-id="${esc(s.id)}">
+    <article class="sent review-card" data-id="${esc(s.id)}">
       <div class="sent-head">
         <div class="sent-txt">
-          <div class="en" dir="ltr" style="font-size:20px">${esc(s.en)}</div>
-          <div class="ar" style="font-size:15px;margin-top:6px">${esc(s.ar)}</div>
+          <div class="review-prompt ${reverse ? 'ar-prompt' : ''}" dir="${reverse ? 'rtl' : 'ltr'}">${esc(reverse ? s.ar : s.en)}</div>
+          <p class="hint" style="margin:6px 0 0">${reverse ? 'قولها بالإنجليزي في دماغك، وبعدين اظهر الإجابة.' : 'افتكر معناها، وبعدين اظهر الإجابة.'}</p>
         </div>
         <div class="sent-actions">
           <button class="mini play" data-act="play" aria-label="اسمع" ${state.englishVoice ? '' : 'disabled'}>🔊</button>
         </div>
       </div>
-      <div class="detail">
+      <div class="detail" ${revealed ? '' : 'hidden'}>
+        <div class="note"><h4>${reverse ? 'بالإنجليزي' : 'المعنى'}</h4>
+          <p class="${reverse ? 'en-answer' : ''}" dir="${reverse ? 'ltr' : 'rtl'}">${esc(reverse ? s.en : s.ar)}</p></div>
         <div class="note"><h4>النطق</h4><p class="ipa" dir="ltr">${esc(s.ipa)}</p></div>
         <div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>
         <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p></div>
         <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
       </div>
     </article>
-    <div class="sheet-actions rate-row">
+    ${revealed ? '' : '<button class="btn inst-btn" id="revealBtn">اظهر المعنى</button>'}
+    <div class="sheet-actions rate-row" ${revealed ? '' : 'hidden'}>
       <button class="btn ghost" id="forgotBtn">نسيتها</button>
       <button class="btn ghost" id="hardBtn">صعبة</button>
       <button class="btn" id="knowBtn">عارفها ✓</button>
     </div>`;
   wireSentenceCards(main);
+  const revealBtn = $('#revealBtn');
+  if (revealBtn) revealBtn.onclick = () => { state.review.revealed = true; renderReview(); };
   const rate = (kind) => {
     rateSentence(id, kind);
     state.review.queue.shift();
@@ -707,6 +715,7 @@ function wireSettings() {
     renderVoiceSelect();
     $('#rateRange').value = state.settings.rate;
     $('#newPerDay').value = state.settings.newPerDay;
+    $('#reverseMode').checked = !!state.settings.reverse;
     $('#rateVal').textContent = state.settings.rate.toFixed(1) + '×';
     $('#voiceHint').textContent = state.englishVoice
       ? 'النطق بيجي من صوت الجهاز نفسه، مفيش ملفات صوت. لو الصوت مش عاجبك جرّب صوت تاني.'
@@ -715,6 +724,11 @@ function wireSettings() {
   $('#closeSettings').onclick = () => { $('#settingsSheet').hidden = true; };
   $('#settingsSheet').addEventListener('click', (e) => { if (e.target.id === 'settingsSheet') $('#settingsSheet').hidden = true; });
   $('#voiceSelect').onchange = (e) => { state.settings.voiceURI = e.target.value; saveSettings(); };
+  $('#reverseMode').onchange = (e) => {
+    state.settings.reverse = e.target.checked;
+    saveSettings();
+    state.review.revealed = false;
+  };
   $('#newPerDay').onchange = (e) => {
     const n = parseInt(e.target.value, 10);
     state.settings.newPerDay = Number.isFinite(n) ? Math.min(50, Math.max(1, n)) : 10;
