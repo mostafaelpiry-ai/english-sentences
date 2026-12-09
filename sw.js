@@ -3,7 +3,18 @@ const SHELL = ['./', './index.html', './styles.css?v=20261210c', './app.js?v=202
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    await cache.addAll(SHELL);
+    // كل ملفات المواضيع تتخزن من أول تشغيل، ولو ملف فشل التثبيت بيكمّل عادي
+    try {
+      const res = await fetch('./data/index.json', { cache: 'no-cache' });
+      const idx = await res.json();
+      const files = (idx.topics || []).map(t => './' + t.file);
+      await Promise.all(files.map(f => cache.add(f).catch(() => {})));
+    } catch (err) { /* مفيش نت أو الملف مش موجود — التطبيق هيشتغل باللي اتخزن */ }
+    await self.skipWaiting();
+  })());
 });
 
 self.addEventListener('activate', (e) => {
