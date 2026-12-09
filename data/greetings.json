@@ -8,7 +8,7 @@
       "en": "Hi, how are you?",
       "ar": "أهلاً، إزيك؟",
       "ipa": "/haɪ haʊ ɑːr juː/",
-      "pron": "are بتتقال /ɑːr/ واضحة في السؤال، والضغط بيقع على how وyou.",
+      "pron": "are بتتقال /ɑːr/ واضحة في السؤال، والضغط بيقع على how و you.",
       "grammar": "سؤال بـ How + فعل to be: الفعل بيتقدّم على الفاعل، فبتقول are you مش you are.",
       "usage": "لصاحبك أو زميل قريب. مع حد رسمي جداً: How are you today?"
     },
@@ -35,7 +35,7 @@
       "en": "Nice to meet you.",
       "ar": "تشرّفنا.",
       "ipa": "/naɪs tuː miːt juː/",
-      "pron": "meet /miːt/ بـ /iː/ طويلة، وyou بتتقال /jə/ خفيفة في الكلام السريع.",
+      "pron": "meet /miːt/ بـ /iː/ طويلة، و you بتتقال /jə/ خفيفة في الكلام السريع.",
       "grammar": "Nice + to + مصدر: تعبير ثابت للتعريف أول مرة.",
       "usage": "أول مرة تقابل حد، في الشغل أو أي مكان رسمي."
     },
@@ -44,7 +44,7 @@
       "en": "Nice to meet you too.",
       "ar": "الشرف ليّا.",
       "ipa": "/naɪs tuː miːt juː tuː/",
-      "pron": "too /tuː/ طويلة، والجملة بتتقال بضغط على nice وtoo.",
+      "pron": "too /tuː/ طويلة، والجملة بتتقال بضغط على nice و too.",
       "grammar": "too في آخر الجملة معناها «أنا كمان».",
       "usage": "رد لازم على Nice to meet you. لو سبتها من غير رد بتبان جاف."
     },
@@ -98,7 +98,7 @@
       "en": "Long time no see.",
       "ar": "بقالنا كتير ما شفناش.",
       "ipa": "/lɒŋ taɪm nəʊ siː/",
-      "pron": "long الـ ng /ŋ/ من غير g، وno /nəʊ/ مش /nuː/.",
+      "pron": "long الـ ng /ŋ/ من غير g، و no /nəʊ/ مش /nuː/.",
       "grammar": "تعبير ثابت من غير قاعدة؛ معناه الحرفي «وقت طويل بدون رؤية».",
       "usage": "لحد بقالك فترة مش شايفه، صاحب قديم أو زميل سابق."
     },
@@ -134,7 +134,7 @@
       "en": "Have a nice day.",
       "ar": "يوم سعيد.",
       "ipa": "/hæv ə naɪs deɪ/",
-      "pron": "have a بتتوصل /ˈhævə/، وday /deɪ/.",
+      "pron": "have a بتتوصل /ˈhævə/، و day /deɪ/.",
       "grammar": "Have + a + اسم: صيغة تمنّي من غير فاعل ظاهر.",
       "usage": "وانت ماشي من مكان، لكاشير أو زميل بعيد. مش للأصحاب القريبين."
     },
@@ -170,7 +170,7 @@
       "en": "Bye for now.",
       "ar": "سلام مؤقت.",
       "ipa": "/baɪ fər naʊ/",
-      "pron": "for بتتقال /fər/ خفيفة، وnow /naʊ/.",
+      "pron": "for بتتقال /fər/ خفيفة، و now /naʊ/.",
       "grammar": "for now = دلوقتي، بيفتح الباب إنكم هتتكلموا تاني.",
       "usage": "قفل مكالمة أو شات وانت هترجع تكمل بعدين."
     },
@@ -269,7 +269,7 @@
       "en": "How do you know each other?",
       "ar": "انتو تعرفوا بعض منين؟",
       "ipa": "/haʊ duː juː nəʊ iːtʃ ˈʌðər/",
-      "pron": "know الـ k ساكتة، وeach other بتتوصل في الكلام.",
+      "pron": "know الـ k ساكتة، و each other بتتوصل في الكلام.",
       "grammar": "each other = بعض، ضمير متبادل مش بياخد s.",
       "usage": "سؤال عادي في تجمع، مش شخصي أوي."
     },
@@ -278,7 +278,7 @@
       "en": "We work together.",
       "ar": "إحنا زمايل شغل.",
       "ipa": "/wiː wɜːk təˈɡeðər/",
-      "pron": "work الـ or /ɜː/، وtogether الضغط على ge والـ th /ð/.",
+      "pron": "work الـ or /ɜː/، و together الضغط على ge والـ th /ð/.",
       "grammar": "Present simple للتعبير عن حالة مستمرة، مش فعل بيحصل دلوقتي.",
       "usage": "رد على سؤال العلاقة بينك وبين حد."
     },
@@ -341,7 +341,7 @@
       "en": "Could you repeat that, please?",
       "ar": "ممكن تعيد، لو سمحت؟",
       "ipa": "/kʊd juː rɪˈpiːt ðæt pliːz/",
-      "pron": "could الـ l ساكتة، وrepeat الضغط على peat.",
+      "pron": "could الـ l ساكتة، و repeat الضغط على peat.",
       "grammar": "Could you + مصدر: طلب مؤدب أكتر من Can you.",
       "usage": "في مكالمة أو مكان فيه دوشة. please بتفرق كتير."
     },
@@ -359,7 +359,7 @@
       "en": "Make yourself at home.",
       "ar": "اعتبر نفسك في بيتك.",
       "ipa": "/meɪk jɔːˈself ət həʊm/",
-      "pron": "yourself الضغط على self، وat home بتتوصل /əˈtəʊm/.",
+      "pron": "yourself الضغط على self، و at home بتتوصل /əˈtəʊm/.",
       "grammar": "فعل أمر + ضمير انعكاسي yourself؛ تعبير ثابت للضيافة.",
       "usage": "لضيف في بيتك. مش في مكتب عمل."
     },
@@ -368,7 +368,7 @@
       "en": "Thanks for coming.",
       "ar": "شكراً إنك جيت.",
       "ipa": "/θæŋks fər ˈkʌmɪŋ/",
-      "pron": "thanks /θ/ بين الأسنان، وcoming الضغط على cum.",
+      "pron": "thanks /θ/ بين الأسنان، و coming الضغط على cum.",
       "grammar": "Thanks for + اسم أو فعل بـ ing.",
       "usage": "آخر تجمع أو مناسبة، للمضيف أو للضيوف."
     },

@@ -17,7 +17,7 @@
       "en": "Can I ask you something?",
       "ar": "ممكن أسألك حاجة؟",
       "ipa": "/kæn aɪ ɑːsk juː ˈsʌmθɪŋ/",
-      "pron": "ask الـ a /ɑː/ في الأمريكي، وsomething الـ th /θ/.",
+      "pron": "ask الـ a /ɑː/ في الأمريكي، و something الـ th /θ/.",
       "grammar": "Can I + مصدر: طلب إذن.",
       "usage": "قبل سؤال شخصي أو طلب، بيهيّئ الطرف التاني."
     },
@@ -26,7 +26,7 @@
       "en": "Would you mind opening the window?",
       "ar": "تمانع تفتح الشباك؟",
       "ipa": "/wʊd juː maɪnd ˈəʊpənɪŋ ðə ˈwɪndəʊ/",
-      "pron": "would الـ l ساكتة، وwindow الضغط على win.",
+      "pron": "would الـ l ساكتة، و window الضغط على win.",
       "grammar": "Would you mind + فعل بـ ing، والرد بـ Not at all أو Of course not.",
       "usage": "طلب مؤدب جداً، في مكان فيه ناس تانية."
     },
@@ -35,7 +35,7 @@
       "en": "Do you mind if I sit here?",
       "ar": "تمانع لو أقعد هنا؟",
       "ipa": "/duː juː maɪnd ɪf aɪ sɪt hɪər/",
-      "pron": "sit /sɪt/ قصيرة، وhere /hɪər/.",
+      "pron": "sit /sɪt/ قصيرة، و here /hɪər/.",
       "grammar": "Do you mind if + جملة كاملة؛ الرد المنفي معناه «اتفضل».",
       "usage": "في قطر أو كافيه فيه مكان فاضي جنب حد."
     },
@@ -44,7 +44,7 @@
       "en": "May I come in?",
       "ar": "ممكن أدخل؟",
       "ipa": "/meɪ aɪ kʌm ɪn/",
-      "pron": "may /meɪ/، وcome in بتتوصل /ˈkʌmɪn/.",
+      "pron": "may /meɪ/، و come in بتتوصل /ˈkʌmɪn/.",
       "grammar": "May I + مصدر: إذن رسمي، أعلى من Can I.",
       "usage": "قبل ما تدخل مكتب أو أوضة اجتماع رسمية."
     },
@@ -80,7 +80,7 @@
       "en": "Thank you so much.",
       "ar": "شكراً جزيلاً.",
       "ipa": "/θæŋk juː səʊ mʌtʃ/",
-      "pron": "thank /θ/ بين الأسنان، وmuch /mʌtʃ/.",
+      "pron": "thank /θ/ بين الأسنان، و much /mʌtʃ/.",
       "grammar": "so much بتقوّي الشكر، ومكانها آخر الجملة.",
       "usage": "لما حد عمل لك حاجة كبيرة أو ساعدك فعلاً."
     },
@@ -89,7 +89,7 @@
       "en": "Thanks a lot.",
       "ar": "شكراً كتير.",
       "ipa": "/θæŋks ə lɒt/",
-      "pron": "thanks الـ ks /ks/، وlot /lɒt/ قصيرة.",
+      "pron": "thanks الـ ks /ks/، و lot /lɒt/ قصيرة.",
       "grammar": "a lot كمحدد للكمية، من غير of.",
       "usage": "ودّي وسريع، مع الأصحاب والزمايل."
     },
@@ -125,7 +125,7 @@
       "en": "It is the least I could do.",
       "ar": "ده أقل حاجة أقدر أعملها.",
       "ipa": "/ɪts ðə liːst aɪ kʊd duː/",
-      "pron": "least /liːst/ فيها /st/ في الآخر، وcould الـ l ساكتة.",
+      "pron": "least /liːst/ فيها /st/ في الآخر، و could الـ l ساكتة.",
       "grammar": "the least + جملة موصولة محذوفة، صيغة تفضيل.",
       "usage": "لما حد بيشكرك على مساعدة، تواضع في الشغل."
     },
@@ -143,7 +143,7 @@
       "en": "I am afraid I cannot.",
       "ar": "للأسف مش هقدر.",
       "ipa": "/aɪm əˈfreɪd aɪ ˈkænɒt/",
-      "pron": "afraid الضغط على fraid، وcannot الضغط على can.",
+      "pron": "afraid الضغط على fraid، و cannot الضغط على can.",
       "grammar": "I am afraid هنا معناها «للأسف»، مش خوف حقيقي.",
       "usage": "رفض مؤدب لطلب أو دعوة."
     },
@@ -161,7 +161,7 @@
       "en": "Maybe another time.",
       "ar": "مرة تانية إن شاء الله.",
       "ipa": "/ˈmeɪbi əˈnʌðər taɪm/",
-      "pron": "maybe الضغط على may، وanother الضغط على nʌ.",
+      "pron": "maybe الضغط على may، و another الضغط على nʌ.",
       "grammar": "اسم مركب كظرف زمن، من غير حرف جر.",
       "usage": "رفض دعوة مع سيب الباب مفتوح."
     },
@@ -179,7 +179,7 @@
       "en": "Yes, please.",
       "ar": "أيوه، لو سمحت.",
       "ipa": "/jes pliːz/",
-      "pron": "yes /jes/، وplease /pliːz/ بـ /z/ في الآخر.",
+      "pron": "yes /jes/، و please /pliːz/ بـ /z/ في الآخر.",
       "grammar": "الرد المهذب على العرض، please أساسية هنا.",
       "usage": "لما تقبل عرض أكل أو مساعدة."
     },
@@ -260,7 +260,7 @@
       "en": "No worries at all.",
       "ar": "ولا يهمك خالص.",
       "ipa": "/nəʊ ˈwʌriz ət ɔːl/",
-      "pron": "worries الـ o /ʌ/ والـ ie /i/، وall /ɔːl/.",
+      "pron": "worries الـ o /ʌ/ والـ ie /i/، و all /ɔːl/.",
       "grammar": "No + اسم جمع: نفي قوي، تعبير عامي للطمأنة.",
       "usage": "رد على اعتذار، ودّي جداً."
     },
@@ -287,7 +287,7 @@
       "en": "Please take your time.",
       "ar": "خد وقتك.",
       "ipa": "/pliːz teɪk jɔːr taɪm/",
-      "pron": "take /teɪk/ وtime /taɪm/، الاتنين فيهم /eɪ/ و/aɪ/.",
+      "pron": "take /teɪk/ و time /taɪm/، الاتنين فيهم /eɪ/ و/aɪ/.",
       "grammar": "take your time تعبير ثابت، مش فعل بمعنى «خد ساعة».",
       "usage": "لما حد بيستعجل في حاجة، بترخّي عليه."
     },
@@ -296,7 +296,7 @@
       "en": "Could you say that again more slowly?",
       "ar": "ممكن تقولها تاني أبطأ؟",
       "ipa": "/kʊd juː seɪ ðæt əˈɡen mɔːr ˈsləʊli/",
-      "pron": "again /əˈɡen/، وslowly الضغط على slow.",
+      "pron": "again /əˈɡen/، و slowly الضغط على slow.",
       "grammar": "فعل + مفعول + ظرف مقارنة more slowly.",
       "usage": "لما حد بيتكلم بسرعة أو بصوت واطي."
     },
@@ -332,7 +332,7 @@
       "en": "Of course, no problem.",
       "ar": "طبعاً، مفيش مشكلة.",
       "ipa": "/əv kɔːs nəʊ ˈprɒbləm/",
-      "pron": "of /əv/، وcourse الـ our /ɔː/ والـ s /s/.",
+      "pron": "of /əv/، و course الـ our /ɔː/ والـ s /s/.",
       "grammar": "Of course = بالتأكيد، رد إيجابي قوي.",
       "usage": "رد على طلب بسيط من صاحب أو زميل."
     },
@@ -350,7 +350,7 @@
       "en": "Please let me know.",
       "ar": "قولي، لو سمحت.",
       "ipa": "/pliːz let miː nəʊ/",
-      "pron": "know الـ k ساكتة، وlet me بتتوصل /ˈlemi/.",
+      "pron": "know الـ k ساكتة، و let me بتتوصل /ˈlemi/.",
       "grammar": "let me know = بلّغني، فعل + مفعول + مصدر من غير to.",
       "usage": "في إيميل أو رسالة شغل، طلب متابعة."
     },
@@ -359,7 +359,7 @@
       "en": "Thank you for your time.",
       "ar": "شكراً على وقتك.",
       "ipa": "/θæŋk juː fər jɔːr taɪm/",
-      "pron": "thank /θ/، وtime /taɪm/ بـ /aɪ/.",
+      "pron": "thank /θ/، و time /taɪm/ بـ /aɪ/.",
       "grammar": "Thank you for + اسم: شكر على حاجة محددة.",
       "usage": "آخر مقابلة أو مكالمة رسمية."
     }

@@ -3,40 +3,320 @@
   "title": "مشاعر ورأي",
   "titleEn": "Feelings and opinions",
   "sentences": [
-    {"id":"feelings-001","en":"I am happy today.","ar":"أنا مبسوط النهاردة.","ipa":"/aɪ æm ˈhæpi təˈdeɪ/","pron":"happy الـ pp /p/ واحدة، والضغط على ha.","grammar":"be + صفة: وصف الحالة.","usage":"مع أي حد، وأول جملة في كلام ودّي."},
-    {"id":"feelings-002","en":"I feel tired.","ar":"حاسس بتعب.","ipa":"/aɪ fiːl ˈtaɪəd/","pron":"tired بتتقال /ˈtaɪəd/ مقطعين، والـ r ساكتة في البريطاني.","grammar":"feel + صفة: فعل إحساس، مش بياخد to be.","usage":"مع صاحب أو زميل، وبتفتح باب السؤال."},
-    {"id":"feelings-003","en":"I am worried about it.","ar":"قلقان منه.","ipa":"/aɪ æm ˈwʌrid əˈbaʊt ɪt/","pron":"worried الـ o /ʌ/ والـ rr /r/ واحدة، فبتتقال /ˈwʌrid/.","grammar":"worried about: حرف الجر about ثابت مع worried.","usage":"في كلام جدي مع حد قريب، مش مع زميل بعيد."},
-    {"id":"feelings-004","en":"That makes me sad.","ar":"ده بيحزّنني.","ipa":"/ðæt meɪks miː sæd/","pron":"sad /sæd/ بـ /æ/، والـ makes الـ s /s/.","grammar":"make + شخص + صفة: الفعل بياخد مفعولين.","usage":"مع حد قريب، بتعبّر عن أثر كلامه عليك."},
-    {"id":"feelings-005","en":"I am really excited.","ar":"أنا متحمس جداً.","ipa":"/aɪ æm ˈrɪəli ɪkˈsaɪtɪd/","pron":"excited الـ x /ks/ والـ ed /ɪd/، والضغط على ci.","grammar":"really ظرف بيقوّي الصفة.","usage":"قبل حدث مهم، مع الأصحاب أو الزمايل."},
-    {"id":"feelings-006","en":"I am angry about what happened.","ar":"أنا متضايق من اللي حصل.","ipa":"/aɪ æm ˈæŋɡri əˈbaʊt wɒt ˈhæpənd/","pron":"angry الـ ng /ŋ/ بعدها /g/، والـ a /æ/.","grammar":"angry about + اسم/جملة: حرف الجر about.","usage":"في الشغل، أوضح من I am angry لوحدها."},
-    {"id":"feelings-007","en":"I am proud of you.","ar":"أنا فخور بيك.","ipa":"/aɪ æm praʊd əv juː/","pron":"proud /praʊd/ فيها /aʊ/، والـ of /əv/ مش /ɒf/.","grammar":"proud of + شخص: حرف الجر of.","usage":"لابنك أو صاحبك، جملة دعم قوية."},
-    {"id":"feelings-008","en":"I miss you.","ar":"وحشتني.","ipa":"/aɪ mɪs juː/","pron":"miss الـ ss /s/، والضمير you خفيف /jə/ في الكلام السريع.","grammar":"miss + مفعول مباشر، مفيش for.","usage":"لحد بتحبه بعد فترة غياب، ودّي جداً."},
-    {"id":"feelings-009","en":"I am grateful for your help.","ar":"أنا ممتن لمساعدتك.","ipa":"/aɪ æm ˈɡreɪtfl fər jɔːr help/","pron":"grateful بتتقال مقطعين /ˈɡreɪtfl/، والـ e في النص ساكتة.","grammar":"grateful for + اسم: حرف الجر for.","usage":"شكر رسمي في الشغل أو بعد مساعدة كبيرة."},
-    {"id":"feelings-010","en":"I am not in the mood.","ar":"مش في المزاج.","ipa":"/aɪ æm nɒt ɪn ðə muːd/","pron":"mood /muːd/ بـ /uː/ طويلة، ومفيش /ʊ/.","grammar":"in the mood تعبير ثابت معناه «لائق نفسياً».","usage":"مع الأصحاب، بترفض دعوة من غير تفصيل."},
-    {"id":"feelings-011","en":"It does not matter.","ar":"مش مهم.","ipa":"/ɪt ˈdʌznt ˈmætər/","pron":"does not بتتقال /ˈdʌznt/ كلمة واحدة، ومفيش /z/ واضحة.","grammar":"does not + مصدر: نفي الحاضر.","usage":"لما حد يعتذر على حاجة بسيطة."},
-    {"id":"feelings-012","en":"I do not care.","ar":"مش فارقة معايا.","ipa":"/aɪ duː nɒt keər/","pron":"care فيها /eər/، ومفيش /kɑːr/.","grammar":"do not + مصدر: نفي الحاضر.","usage":"خد بالك: بتبان باردة. مع الغريب أحسن I do not mind."},
-    {"id":"feelings-013","en":"I love it.","ar":"أنا حبيته.","ipa":"/aɪ lʌv ɪt/","pron":"love الـ o /ʌ/ مش /ɒ/، والـ v صوت مجهور.","grammar":"love + مفعول: فعل مباشر.","usage":"عن حاجة أو فكرة، حماس حقيقي مش مجاملة."},
-    {"id":"feelings-014","en":"I hate waiting.","ar":"بكره الاستنى.","ipa":"/aɪ heɪt ˈweɪtɪŋ/","pron":"hate /eɪ/، وwaiting الـ ai /eɪ/ كمان، فالجملة فيها /eɪ/ مرتين.","grammar":"hate + فعل بـ ing: الفعل بعد hate بياخد ing.","usage":"مع الأصحاب، تعبير صريح عن الطبع."},
-    {"id":"feelings-015","en":"I am disappointed.","ar":"أنا محبط.","ipa":"/aɪ æm ˌdɪsəˈpɔɪntɪd/","pron":"disappointed الضغط على poin، والـ ed /ɪd/ لأن الفعل بينتهي بـ /t/.","grammar":"be + صفة: وصف شعور.","usage":"في الشغل أو مع حد قريب، وبعدها السبب."},
-    {"id":"feelings-016","en":"I am nervous.","ar":"أنا متوتر.","ipa":"/aɪ æm ˈnɜːvəs/","pron":"nervous الضغط على ner، والـ ous /əs/ خفيفة.","grammar":"be + صفة: حالة نفسية.","usage":"قبل مقابلة أو امتحان، مع حد قريب."},
-    {"id":"feelings-017","en":"I am relieved.","ar":"ارتحت.","ipa":"/aɪ æm rɪˈliːvd/","pron":"relieved الضغط على lieved، والـ ed /d/ بعد /v/.","grammar":"be + صفة: وصف شعور بعد زوال قلق.","usage":"بعد ما مشكلة تتحل، مع أي حد."},
-    {"id":"feelings-018","en":"I am confused.","ar":"أنا متلخبط.","ipa":"/aɪ æm kənˈfjuːzd/","pron":"confused الضغط على fused، والـ s /z/ مش /s/.","grammar":"be + صفة: وصف حالة ذهنية.","usage":"لما الكلام مش واضح، وبتطلب توضيح."},
-    {"id":"feelings-019","en":"I feel lonely sometimes.","ar":"بحس بالوحدة أحياناً.","ipa":"/aɪ fiːl ˈləʊnli ˈsʌmtaɪmz/","pron":"lonely الضغط على lone، وsometimes الضغط على some.","grammar":"ظرف التكرار في آخر الجملة.","usage":"كلام شخصي، مع صاحب قريب بس."},
-    {"id":"feelings-020","en":"That is not fair.","ar":"ده مش عدل.","ipa":"/ðæt ɪz nɒt feər/","pron":"fair /feər/ زي fare، ومفيش /fɑːr/.","grammar":"be + not + صفة: حكم على الموقف.","usage":"مع الأصحاب أو في نقاش، بحذر في الشغل."},
-    {"id":"feelings-021","en":"I agree with you.","ar":"متفق معاك.","ipa":"/aɪ əˈɡriː wɪð juː/","pron":"agree الضغط على gree، والـ with /wɪð/ مجهورة.","grammar":"agree with + شخص: حرف الجر with.","usage":"في نقاش شغل أو رأي، محايد ومهذب."},
-    {"id":"feelings-022","en":"I totally disagree.","ar":"مش متفق خالص.","ipa":"/aɪ ˈtəʊtəli ˌdɪsəˈɡriː/","pron":"totally الضغط على to، وdisagree الضغط على gree.","grammar":"disagree فعل واحد منفي في المعنى، مفيش not.","usage":"في نقاش جدي، وبعدها لازم سبب."},
-    {"id":"feelings-023","en":"In my opinion, it is a bad idea.","ar":"في رأيي دي فكرة وحشة.","ipa":"/ɪn maɪ əˈpɪnjən ɪt ɪz ə bæd aɪˈdɪə/","pron":"opinion الضغط على pin، والـ ion /jən/.","grammar":"In my opinion جملة تمهيدية بفاصلة بعدها.","usage":"في اجتماع، ألطف من It is a bad idea لوحدها."},
-    {"id":"feelings-024","en":"I am not sure I understand.","ar":"مش متأكد إني فاهم.","ipa":"/aɪ æm nɒt ʃɔːr aɪ ˌʌndəˈstænd/","pron":"understand الضغط على stand، والـ s في النص /z/.","grammar":"جملتين من غير that: I am not sure + I understand.","usage":"في مكالمة أو اجتماع، بأدب ومش بمواجهة."},
-    {"id":"feelings-025","en":"It depends.","ar":"بيختلف على حسب.","ipa":"/ɪt dɪˈpendz/","pron":"depends الضغط على pends، والـ s /z/ في الآخر.","grammar":"فعل لازم في الحاضر، والـ s للفاعل it.","usage":"رد ذكي لما السؤال فيه احتمالات."},
-    {"id":"feelings-026","en":"I think it is worth it.","ar":"أظن ده يستاهل.","ipa":"/aɪ θɪŋk ɪt ɪz wɜːθ ɪt/","pron":"worth فيها /θ/ بين الأسنان، ومفيش /r/ واضحة قبل الـ th.","grammar":"worth + ضمير: تعبير ثابت معناه «يستاهل».","usage":"قبل قرار شراء أو مجهود، في الشغل أو البيت."},
-    {"id":"feelings-027","en":"I would rather stay home.","ar":"أفضّل أقعد في البيت.","ipa":"/aɪ wʊd ˈrɑːðər steɪ həʊm/","pron":"rather فيها /ð/ مجهورة، والـ t في النص ساكتة غالباً.","grammar":"would rather + مصدر: تفضيل، من غير to.","usage":"مع الأصحاب، رفض لطيف لخطة."},
-    {"id":"feelings-028","en":"That is exactly how I feel.","ar":"ده بالظبط اللي حاسس بيه.","ipa":"/ðæt ɪz ɪɡˈzæktli haʊ aɪ fiːl/","pron":"exactly الضغط على zact، والـ t في الآخر خفيفة.","grammar":"how I feel جملة اسمية بعد how، من غير do.","usage":"لما حد يعبّر عن إحساسك، بتبني تواصل قوي."},
-    {"id":"feelings-029","en":"I am over it now.","ar":"عدّت خلاص.","ipa":"/aɪ æm ˈəʊvər ɪt naʊ/","pron":"over الـ o /əʊ/، والـ r في الآخر خفيفة.","grammar":"be over + شيء: تعبير معناه «خلصت منه نفسياً».","usage":"لما حد يسأل عن مشكلة قديمة."},
-    {"id":"feelings-030","en":"Do not worry about it.","ar":"متقلقش منه.","ipa":"/duː nɒt ˈwʌri əˈbaʊt ɪt/","pron":"worry الـ o /ʌ/ والـ rr /r/ واحدة.","grammar":"فعل أمر منفي: طلب طمأنة.","usage":"مع حد قلقان، أو رد على اعتذار."},
-    {"id":"feelings-031","en":"I am glad to hear that.","ar":"مبسوط أسمع ده.","ipa":"/aɪ æm ɡlæd tuː hɪər ðæt/","pron":"glad /ɡlæd/ بـ /æ/، وhear /hɪər/.","grammar":"glad + to + مصدر: رد على خبر.","usage":"لما حد يقول خبر حلو، رسمي أو ودّي."},
-    {"id":"feelings-032","en":"I am sorry to hear that.","ar":"آسف أسمع ده.","ipa":"/aɪ æm ˈsɒri tuː hɪər ðæt/","pron":"sorry الـ o /ɒ/، والضغط على sor.","grammar":"sorry + to + مصدر: تعاطف مع خبر.","usage":"لما حد يقول خبر وحش، بأدب من غير تفاصيل."},
-    {"id":"feelings-033","en":"I hope everything goes well.","ar":"أتمنى كل حاجة تمشي كويس.","ipa":"/aɪ həʊp ˈevriθɪŋ ɡəʊz wel/","pron":"everything الضغط على ev، والـ th /θ/؛ goes /z/.","grammar":"hope + جملة كاملة في الحاضر.","usage":"قبل مقابلة أو سفر، تمني ودّي."},
-    {"id":"feelings-034","en":"I cannot wait.","ar":"مش قادر أستنى.","ipa":"/aɪ ˈkænɒt weɪt/","pron":"cannot بتتقال كلمة واحدة بالضغط على can، وwait /weɪt/.","grammar":"cannot + مصدر: نفي القدرة، هنا بمعنى الحماس.","usage":"قبل حدث منتظره، مع الأصحاب."},
-    {"id":"feelings-035","en":"It means a lot to me.","ar":"ده يعنيلي كتير.","ipa":"/ɪt miːnz ə lɒt tuː miː/","pron":"means الـ s /z/، وlot /lɒt/ قصيرة.","grammar":"mean + مفعول: فعل مباشر.","usage":"لما حد يعمل لك حاجة أو يقول كلمة مؤثرة."}
+    {
+      "id": "feelings-001",
+      "en": "I am happy today.",
+      "ar": "أنا مبسوط النهاردة.",
+      "ipa": "/aɪ æm ˈhæpi təˈdeɪ/",
+      "pron": "happy الـ pp /p/ واحدة، والضغط على ha.",
+      "grammar": "be + صفة: وصف الحالة.",
+      "usage": "مع أي حد، وأول جملة في كلام ودّي."
+    },
+    {
+      "id": "feelings-002",
+      "en": "I feel tired.",
+      "ar": "حاسس بتعب.",
+      "ipa": "/aɪ fiːl ˈtaɪəd/",
+      "pron": "tired بتتقال /ˈtaɪəd/ مقطعين، والـ r ساكتة في البريطاني.",
+      "grammar": "feel + صفة: فعل إحساس، مش بياخد to be.",
+      "usage": "مع صاحب أو زميل، وبتفتح باب السؤال."
+    },
+    {
+      "id": "feelings-003",
+      "en": "I am worried about it.",
+      "ar": "قلقان منه.",
+      "ipa": "/aɪ æm ˈwʌrid əˈbaʊt ɪt/",
+      "pron": "worried الـ o /ʌ/ والـ rr /r/ واحدة، فبتتقال /ˈwʌrid/.",
+      "grammar": "worried about: حرف الجر about ثابت مع worried.",
+      "usage": "في كلام جدي مع حد قريب، مش مع زميل بعيد."
+    },
+    {
+      "id": "feelings-004",
+      "en": "That makes me sad.",
+      "ar": "ده بيحزّنني.",
+      "ipa": "/ðæt meɪks miː sæd/",
+      "pron": "sad /sæd/ بـ /æ/، والـ makes الـ s /s/.",
+      "grammar": "make + شخص + صفة: الفعل بياخد مفعولين.",
+      "usage": "مع حد قريب، بتعبّر عن أثر كلامه عليك."
+    },
+    {
+      "id": "feelings-005",
+      "en": "I am really excited.",
+      "ar": "أنا متحمس جداً.",
+      "ipa": "/aɪ æm ˈrɪəli ɪkˈsaɪtɪd/",
+      "pron": "excited الـ x /ks/ والـ ed /ɪd/، والضغط على ci.",
+      "grammar": "really ظرف بيقوّي الصفة.",
+      "usage": "قبل حدث مهم، مع الأصحاب أو الزمايل."
+    },
+    {
+      "id": "feelings-006",
+      "en": "I am angry about what happened.",
+      "ar": "أنا متضايق من اللي حصل.",
+      "ipa": "/aɪ æm ˈæŋɡri əˈbaʊt wɒt ˈhæpənd/",
+      "pron": "angry الـ ng /ŋ/ بعدها /g/، والـ a /æ/.",
+      "grammar": "angry about + اسم/جملة: حرف الجر about.",
+      "usage": "في الشغل، أوضح من I am angry لوحدها."
+    },
+    {
+      "id": "feelings-007",
+      "en": "I am proud of you.",
+      "ar": "أنا فخور بيك.",
+      "ipa": "/aɪ æm praʊd əv juː/",
+      "pron": "proud /praʊd/ فيها /aʊ/، والـ of /əv/ مش /ɒf/.",
+      "grammar": "proud of + شخص: حرف الجر of.",
+      "usage": "لابنك أو صاحبك، جملة دعم قوية."
+    },
+    {
+      "id": "feelings-008",
+      "en": "I miss you.",
+      "ar": "وحشتني.",
+      "ipa": "/aɪ mɪs juː/",
+      "pron": "miss الـ ss /s/، والضمير you خفيف /jə/ في الكلام السريع.",
+      "grammar": "miss + مفعول مباشر، مفيش for.",
+      "usage": "لحد بتحبه بعد فترة غياب، ودّي جداً."
+    },
+    {
+      "id": "feelings-009",
+      "en": "I am grateful for your help.",
+      "ar": "أنا ممتن لمساعدتك.",
+      "ipa": "/aɪ æm ˈɡreɪtfl fər jɔːr help/",
+      "pron": "grateful بتتقال مقطعين /ˈɡreɪtfl/، والـ e في النص ساكتة.",
+      "grammar": "grateful for + اسم: حرف الجر for.",
+      "usage": "شكر رسمي في الشغل أو بعد مساعدة كبيرة."
+    },
+    {
+      "id": "feelings-010",
+      "en": "I am not in the mood.",
+      "ar": "مش في المزاج.",
+      "ipa": "/aɪ æm nɒt ɪn ðə muːd/",
+      "pron": "mood /muːd/ بـ /uː/ طويلة، ومفيش /ʊ/.",
+      "grammar": "in the mood تعبير ثابت معناه «لائق نفسياً».",
+      "usage": "مع الأصحاب، بترفض دعوة من غير تفصيل."
+    },
+    {
+      "id": "feelings-011",
+      "en": "It does not matter.",
+      "ar": "مش مهم.",
+      "ipa": "/ɪt ˈdʌznt ˈmætər/",
+      "pron": "does not بتتقال /ˈdʌznt/ كلمة واحدة، ومفيش /z/ واضحة.",
+      "grammar": "does not + مصدر: نفي الحاضر.",
+      "usage": "لما حد يعتذر على حاجة بسيطة."
+    },
+    {
+      "id": "feelings-012",
+      "en": "I do not care.",
+      "ar": "مش فارقة معايا.",
+      "ipa": "/aɪ duː nɒt keər/",
+      "pron": "care فيها /eər/، ومفيش /kɑːr/.",
+      "grammar": "do not + مصدر: نفي الحاضر.",
+      "usage": "خد بالك: بتبان باردة. مع الغريب أحسن I do not mind."
+    },
+    {
+      "id": "feelings-013",
+      "en": "I love it.",
+      "ar": "أنا حبيته.",
+      "ipa": "/aɪ lʌv ɪt/",
+      "pron": "love الـ o /ʌ/ مش /ɒ/، والـ v صوت مجهور.",
+      "grammar": "love + مفعول: فعل مباشر.",
+      "usage": "عن حاجة أو فكرة، حماس حقيقي مش مجاملة."
+    },
+    {
+      "id": "feelings-014",
+      "en": "I hate waiting.",
+      "ar": "بكره الاستنى.",
+      "ipa": "/aɪ heɪt ˈweɪtɪŋ/",
+      "pron": "hate /eɪ/، و waiting الـ ai /eɪ/ كمان، فالجملة فيها /eɪ/ مرتين.",
+      "grammar": "hate + فعل بـ ing: الفعل بعد hate بياخد ing.",
+      "usage": "مع الأصحاب، تعبير صريح عن الطبع."
+    },
+    {
+      "id": "feelings-015",
+      "en": "I am disappointed.",
+      "ar": "أنا محبط.",
+      "ipa": "/aɪ æm ˌdɪsəˈpɔɪntɪd/",
+      "pron": "disappointed الضغط على poin، والـ ed /ɪd/ لأن الفعل بينتهي بـ /t/.",
+      "grammar": "be + صفة: وصف شعور.",
+      "usage": "في الشغل أو مع حد قريب، وبعدها السبب."
+    },
+    {
+      "id": "feelings-016",
+      "en": "I am nervous.",
+      "ar": "أنا متوتر.",
+      "ipa": "/aɪ æm ˈnɜːvəs/",
+      "pron": "nervous الضغط على ner، والـ ous /əs/ خفيفة.",
+      "grammar": "be + صفة: حالة نفسية.",
+      "usage": "قبل مقابلة أو امتحان، مع حد قريب."
+    },
+    {
+      "id": "feelings-017",
+      "en": "I am relieved.",
+      "ar": "ارتحت.",
+      "ipa": "/aɪ æm rɪˈliːvd/",
+      "pron": "relieved الضغط على lieved، والـ ed /d/ بعد /v/.",
+      "grammar": "be + صفة: وصف شعور بعد زوال قلق.",
+      "usage": "بعد ما مشكلة تتحل، مع أي حد."
+    },
+    {
+      "id": "feelings-018",
+      "en": "I am confused.",
+      "ar": "أنا متلخبط.",
+      "ipa": "/aɪ æm kənˈfjuːzd/",
+      "pron": "confused الضغط على fused، والـ s /z/ مش /s/.",
+      "grammar": "be + صفة: وصف حالة ذهنية.",
+      "usage": "لما الكلام مش واضح، وبتطلب توضيح."
+    },
+    {
+      "id": "feelings-019",
+      "en": "I feel lonely sometimes.",
+      "ar": "بحس بالوحدة أحياناً.",
+      "ipa": "/aɪ fiːl ˈləʊnli ˈsʌmtaɪmz/",
+      "pron": "lonely الضغط على lone، و sometimes الضغط على some.",
+      "grammar": "ظرف التكرار في آخر الجملة.",
+      "usage": "كلام شخصي، مع صاحب قريب بس."
+    },
+    {
+      "id": "feelings-020",
+      "en": "That is not fair.",
+      "ar": "ده مش عدل.",
+      "ipa": "/ðæt ɪz nɒt feər/",
+      "pron": "fair /feər/ زي fare، ومفيش /fɑːr/.",
+      "grammar": "be + not + صفة: حكم على الموقف.",
+      "usage": "مع الأصحاب أو في نقاش، بحذر في الشغل."
+    },
+    {
+      "id": "feelings-021",
+      "en": "I agree with you.",
+      "ar": "متفق معاك.",
+      "ipa": "/aɪ əˈɡriː wɪð juː/",
+      "pron": "agree الضغط على gree، والـ with /wɪð/ مجهورة.",
+      "grammar": "agree with + شخص: حرف الجر with.",
+      "usage": "في نقاش شغل أو رأي، محايد ومهذب."
+    },
+    {
+      "id": "feelings-022",
+      "en": "I totally disagree.",
+      "ar": "مش متفق خالص.",
+      "ipa": "/aɪ ˈtəʊtəli ˌdɪsəˈɡriː/",
+      "pron": "totally الضغط على to، و disagree الضغط على gree.",
+      "grammar": "disagree فعل واحد منفي في المعنى، مفيش not.",
+      "usage": "في نقاش جدي، وبعدها لازم سبب."
+    },
+    {
+      "id": "feelings-023",
+      "en": "In my opinion, it is a bad idea.",
+      "ar": "في رأيي دي فكرة وحشة.",
+      "ipa": "/ɪn maɪ əˈpɪnjən ɪt ɪz ə bæd aɪˈdɪə/",
+      "pron": "opinion الضغط على pin، والـ ion /jən/.",
+      "grammar": "In my opinion جملة تمهيدية بفاصلة بعدها.",
+      "usage": "في اجتماع، ألطف من It is a bad idea لوحدها."
+    },
+    {
+      "id": "feelings-024",
+      "en": "I am not sure I understand.",
+      "ar": "مش متأكد إني فاهم.",
+      "ipa": "/aɪ æm nɒt ʃɔːr aɪ ˌʌndəˈstænd/",
+      "pron": "understand الضغط على stand، والـ s في النص /z/.",
+      "grammar": "جملتين من غير that: I am not sure + I understand.",
+      "usage": "في مكالمة أو اجتماع، بأدب ومش بمواجهة."
+    },
+    {
+      "id": "feelings-025",
+      "en": "It depends.",
+      "ar": "بيختلف على حسب.",
+      "ipa": "/ɪt dɪˈpendz/",
+      "pron": "depends الضغط على pends، والـ s /z/ في الآخر.",
+      "grammar": "فعل لازم في الحاضر، والـ s للفاعل it.",
+      "usage": "رد ذكي لما السؤال فيه احتمالات."
+    },
+    {
+      "id": "feelings-026",
+      "en": "I think it is worth it.",
+      "ar": "أظن ده يستاهل.",
+      "ipa": "/aɪ θɪŋk ɪt ɪz wɜːθ ɪt/",
+      "pron": "worth فيها /θ/ بين الأسنان، ومفيش /r/ واضحة قبل الـ th.",
+      "grammar": "worth + ضمير: تعبير ثابت معناه «يستاهل».",
+      "usage": "قبل قرار شراء أو مجهود، في الشغل أو البيت."
+    },
+    {
+      "id": "feelings-027",
+      "en": "I would rather stay home.",
+      "ar": "أفضّل أقعد في البيت.",
+      "ipa": "/aɪ wʊd ˈrɑːðər steɪ həʊm/",
+      "pron": "rather فيها /ð/ مجهورة، والـ t في النص ساكتة غالباً.",
+      "grammar": "would rather + مصدر: تفضيل، من غير to.",
+      "usage": "مع الأصحاب، رفض لطيف لخطة."
+    },
+    {
+      "id": "feelings-028",
+      "en": "That is exactly how I feel.",
+      "ar": "ده بالظبط اللي حاسس بيه.",
+      "ipa": "/ðæt ɪz ɪɡˈzæktli haʊ aɪ fiːl/",
+      "pron": "exactly الضغط على zact، والـ t في الآخر خفيفة.",
+      "grammar": "how I feel جملة اسمية بعد how، من غير do.",
+      "usage": "لما حد يعبّر عن إحساسك، بتبني تواصل قوي."
+    },
+    {
+      "id": "feelings-029",
+      "en": "I am over it now.",
+      "ar": "عدّت خلاص.",
+      "ipa": "/aɪ æm ˈəʊvər ɪt naʊ/",
+      "pron": "over الـ o /əʊ/، والـ r في الآخر خفيفة.",
+      "grammar": "be over + شيء: تعبير معناه «خلصت منه نفسياً».",
+      "usage": "لما حد يسأل عن مشكلة قديمة."
+    },
+    {
+      "id": "feelings-030",
+      "en": "Do not worry about it.",
+      "ar": "متقلقش منه.",
+      "ipa": "/duː nɒt ˈwʌri əˈbaʊt ɪt/",
+      "pron": "worry الـ o /ʌ/ والـ rr /r/ واحدة.",
+      "grammar": "فعل أمر منفي: طلب طمأنة.",
+      "usage": "مع حد قلقان، أو رد على اعتذار."
+    },
+    {
+      "id": "feelings-031",
+      "en": "I am glad to hear that.",
+      "ar": "مبسوط أسمع ده.",
+      "ipa": "/aɪ æm ɡlæd tuː hɪər ðæt/",
+      "pron": "glad /ɡlæd/ بـ /æ/، و hear /hɪər/.",
+      "grammar": "glad + to + مصدر: رد على خبر.",
+      "usage": "لما حد يقول خبر حلو، رسمي أو ودّي."
+    },
+    {
+      "id": "feelings-032",
+      "en": "I am sorry to hear that.",
+      "ar": "آسف أسمع ده.",
+      "ipa": "/aɪ æm ˈsɒri tuː hɪər ðæt/",
+      "pron": "sorry الـ o /ɒ/، والضغط على sor.",
+      "grammar": "sorry + to + مصدر: تعاطف مع خبر.",
+      "usage": "لما حد يقول خبر وحش، بأدب من غير تفاصيل."
+    },
+    {
+      "id": "feelings-033",
+      "en": "I hope everything goes well.",
+      "ar": "أتمنى كل حاجة تمشي كويس.",
+      "ipa": "/aɪ həʊp ˈevriθɪŋ ɡəʊz wel/",
+      "pron": "everything الضغط على ev، والـ th /θ/؛ goes /z/.",
+      "grammar": "hope + جملة كاملة في الحاضر.",
+      "usage": "قبل مقابلة أو سفر، تمني ودّي."
+    },
+    {
+      "id": "feelings-034",
+      "en": "I cannot wait.",
+      "ar": "مش قادر أستنى.",
+      "ipa": "/aɪ ˈkænɒt weɪt/",
+      "pron": "cannot بتتقال كلمة واحدة بالضغط على can، و wait /weɪt/.",
+      "grammar": "cannot + مصدر: نفي القدرة، هنا بمعنى الحماس.",
+      "usage": "قبل حدث منتظره، مع الأصحاب."
+    },
+    {
+      "id": "feelings-035",
+      "en": "It means a lot to me.",
+      "ar": "ده يعنيلي كتير.",
+      "ipa": "/ɪt miːnz ə lɒt tuː miː/",
+      "pron": "means الـ s /z/، و lot /lɒt/ قصيرة.",
+      "grammar": "mean + مفعول: فعل مباشر.",
+      "usage": "لما حد يعمل لك حاجة أو يقول كلمة مؤثرة."
+    }
   ]
 }

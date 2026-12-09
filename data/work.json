@@ -3,50 +3,410 @@
   "title": "شغل ومقابلات",
   "titleEn": "Work and interviews",
   "sentences": [
-    {"id":"work-001","en":"I have an interview tomorrow.","ar":"عندي مقابلة بكرة.","ipa":"/aɪ hæv ən ˈɪntəvjuː təˈmɒrəʊ/","pron":"interview الضغط على in، والـ view /vjuː/؛ an قبل interview لأن الكلمة بتبدأ بحرف متحرك.","grammar":"have + a/an + اسم: ملكية أو ارتباط بحدث.","usage":"كلام عادي مع صاحب، أو لتأكيد ميعاد."},
-    {"id":"work-002","en":"I am here for the interview at ten.","ar":"أنا هنا للمقابلة الساعة عشرة.","ipa":"/aɪ æm hɪər fər ði ˈɪntəvjuː ət ten/","pron":"the قبل interview بتتقال /ði/ مش /ðə/ لأن الكلمة بتبدأ بحرف متحرك.","grammar":"here for + اسم: تحديد سبب الحضور.","usage":"أول جملة للاستقبال في الشركة."},
-    {"id":"work-003","en":"Tell me about yourself.","ar":"احكيلي عن نفسك.","ipa":"/tel miː əˈbaʊt jɔːˈself/","pron":"yourself الضغط على self، والـ your /jɔːr/.","grammar":"فعل أمر + about + ضمير انعكاسي.","usage":"أشهر سؤال في المقابلات، جاوب في دقيقة ونص."},
-    {"id":"work-004","en":"I have five years of experience in sales.","ar":"عندي خمس سنين خبرة في المبيعات.","ipa":"/aɪ hæv faɪv jɪərz əv ɪkˈspɪəriəns ɪn seɪlz/","pron":"experience الضغط على spe، والـ ex /ɪk/؛ years الـ s /z/.","grammar":"experience غير معدودة، من غير an، وبعدها in + مجال.","usage":"في المقابلة، رقم واضح أحسن من كلام عام."},
-    {"id":"work-005","en":"I worked as an accountant for three years.","ar":"اشتغلت محاسب تلات سنين.","ipa":"/aɪ wɜːkt əz ən əˈkaʊntənt fər θriː jɪərz/","pron":"worked الـ ed /t/ لأن work بينتهي بصوت مهموس؛ as /əz/ خفيفة.","grammar":"work as + وظيفة: حرف الجر as للمهنة.","usage":"في المقابلة أو في السيرة الذاتية."},
-    {"id":"work-006","en":"My strengths are patience and organisation.","ar":"نقاط قوتي الصبر والتنظيم.","ipa":"/maɪ streŋθs ɑːr ˈpeɪʃns ənd ˌɔːɡənaɪˈzeɪʃən/","pron":"strengths فيها /ŋθs/ ورا بعض، أصعب صوت في الجملة؛ organisation الضغط على sa.","grammar":"are مع الفاعل الجمع strengths.","usage":"رد على سؤال نقاط القوة، وضيف مثال بعدها."},
-    {"id":"work-007","en":"I am good at working under pressure.","ar":"بشتغل كويس تحت ضغط.","ipa":"/aɪ æm ɡʊd ət ˈwɜːkɪŋ ˈʌndər ˈpreʃər/","pron":"good at بتتوصل /ˈɡʊdət/ في الكلام السريع، والـ pressure /ʃ/.","grammar":"good at + فعل بـ ing: حرف الجر at مع المهارة.","usage":"في المقابلة، بيسيب انطباع قوي."},
-    {"id":"work-008","en":"I am a fast learner.","ar":"بتعلم بسرعة.","ipa":"/aɪ æm ə fɑːst ˈlɜːnər/","pron":"learner الضغط على lear، والـ r في الآخر خفيفة.","grammar":"a + صفة + اسم: وصف شخص بجملة قصيرة.","usage":"في المقابلة، أحسن لو ضفت مثال عملي."},
-    {"id":"work-009","en":"Why do you want to work here?","ar":"ليه عايز تشتغل هنا؟","ipa":"/waɪ duː juː wɒnt tuː wɜːk hɪər/","pron":"why الـ w بتتقال /w/، والـ h في here مسموعة.","grammar":"Why + do + فاعل + مصدر: سؤال عن السبب.","usage":"سؤال مقابلة، لازم تربطه بالشركة نفسها مش بالفلوس."},
-    {"id":"work-010","en":"I am looking for a new challenge.","ar":"بدوّر على تحدٍ جديد.","ipa":"/aɪ æm ˈlʊkɪŋ fər ə njuː ˈtʃælɪndʒ/","pron":"challenge الضغط على cha، والـ llenge /lɪndʒ/ سريعة.","grammar":"look for = يبحث عن، فعل مركب.","usage":"رد على سؤال ليه بتسيب شغلك، خليها إيجابية."},
-    {"id":"work-011","en":"What are your salary expectations?","ar":"توقعاتك للراتب إيه؟","ipa":"/wɒt ɑːr jɔːr ˈsæləri ˌekspekˈteɪʃənz/","pron":"salary الضغط على sa، وexpectations الضغط على ta.","grammar":"What are + اسم جمع: سؤال عن توقعات.","usage":"سؤال مقابلة، جاوب برقم مدى مش رقم واحد."},
-    {"id":"work-012","en":"I would like to know the working hours.","ar":"عايز أعرف مواعيد الشغل.","ipa":"/aɪ wʊd laɪk tuː nəʊ ðə ˈwɜːkɪŋ aʊərz/","pron":"hours الـ our /aʊər/، والـ h ساكتة خالص.","grammar":"would like to know + اسم: طلب معلومات بأدب.","usage":"في المقابلة أو أول يوم شغل."},
-    {"id":"work-013","en":"When can you start?","ar":"تقدر تبدأ إمتى؟","ipa":"/wen kæn juː stɑːt/","pron":"start فيها /ɑːr/ مش /æ/، والـ t في الآخر بتتقال.","grammar":"When + can + فاعل + مصدر: سؤال عن المستقبل.","usage":"آخر أسئلة المقابلة عادة."},
-    {"id":"work-014","en":"I can start immediately.","ar":"أقدر أبدأ فوراً.","ipa":"/aɪ kæn stɑːt ɪˈmiːdiətli/","pron":"immediately الضغط على me، وأربع مقاطع بتتقال بسرعة.","grammar":"can + مصدر، والظرف في الآخر.","usage":"رد قوي في المقابلة لو فعلاً متاح."},
-    {"id":"work-015","en":"Thank you for the opportunity.","ar":"شكراً على الفرصة.","ipa":"/θæŋk juː fər ði ˌɒpəˈtjuːnəti/","pron":"opportunity الضغط على tu، والـ th في thank /θ/.","grammar":"Thank you for + اسم: شكر على شيء محدد.","usage":"آخر جملة في المقابلة، مهمة جداً."},
-    {"id":"work-016","en":"I will send you my CV today.","ar":"هبعتلك السيرة الذاتية النهاردة.","ipa":"/aɪl send juː maɪ ˌsiː ˈviː təˈdeɪ/","pron":"CV بتتقال حرفين /ˌsiː ˈviː/ في الإنجليزي، مش كلمة.","grammar":"will + مصدر: وعد أو نية.","usage":"في المقابلة أو في إيميل التقديم."},
-    {"id":"work-017","en":"Could you tell me more about the role?","ar":"ممكن تحكيلي أكتر عن الوظيفة؟","ipa":"/kʊd juː tel miː mɔːr əˈbaʊt ðə rəʊl/","pron":"role الـ o /əʊ/ والـ e ساكتة، فبتتقال /rəʊl/ زي roll.","grammar":"tell + شخص + more about: طلب تفاصيل.","usage":"في المقابلة، بيسيب انطباع إنك مهتم."},
-    {"id":"work-018","en":"What does the job involve?","ar":"الوظيفة بتشمل إيه؟","ipa":"/wɒt dʌz ðə dʒɒb ɪnˈvɒlv/","pron":"involve الضغط على volve، والـ o التانية /ɒ/.","grammar":"What does + فاعل + مصدر: سؤال عن المحتوى.","usage":"في المقابلة، سؤال محترم ومفيد."},
-    {"id":"work-019","en":"Is there a training period?","ar":"فيه فترة تدريب؟","ipa":"/ɪz ðeər ə ˈtreɪnɪŋ ˈpɪəriəd/","pron":"training الضغط على trai، وperiod تلات مقاطع /ˈpɪəriəd/.","grammar":"Is there + اسم: سؤال وجود.","usage":"قبل ما تقبل الوظيفة."},
-    {"id":"work-020","en":"Is the position full-time or part-time?","ar":"الوظيفة دوام كامل ولا جزئي؟","ipa":"/ɪz ðə pəˈzɪʃən fʊl taɪm ɔːr pɑːt taɪm/","pron":"position الـ sion /ʃən/، والـ full /fʊl/ قصيرة.","grammar":"اسم مركب بشرطة، والاختيار بـ or.","usage":"في المقابلة أو في إعلان الوظيفة."},
-    {"id":"work-021","en":"I am available for an interview any day this week.","ar":"متاح للمقابلة أي يوم الأسبوع ده.","ipa":"/aɪ æm əˈveɪləbl fər ən ˈɪntəvjuː ˈeni deɪ ðɪs wiːk/","pron":"available الضغط على vail، وany /ˈeni/ مش /ˈæni/.","grammar":"available for + اسم: صفة + حرف جر ثابت.","usage":"في إيميل أو مكالمة، بيسهّل تحديد الميعاد."},
-    {"id":"work-022","en":"I am afraid I cannot attend the interview.","ar":"للأسف مش هقدر أحضر المقابلة.","ipa":"/aɪ æm əˈfreɪd aɪ ˈkænɒt əˈtend ði ˈɪntəvjuː/","pron":"afraid الضغط على fraid، وattend الضغط على tend.","grammar":"I am afraid + جملة: تلطيف الرفض.","usage":"لما تعتذر عن مقابلة، واعتذر بلطف ووضح السبب."},
-    {"id":"work-023","en":"Could we reschedule the meeting?","ar":"ممكن نأجل الاجتماع؟","ipa":"/kʊd wiː ˌriːˈʃedjuːl ðə ˈmiːtɪŋ/","pron":"reschedule الضغط على sche، والـ re في الأول خفيفة.","grammar":"re- بادئة معناها «إعادة»، والكلمة فعل واحد.","usage":"في الشغل، قبل الميعاد لو أمكن."},
-    {"id":"work-024","en":"Let us set up a meeting.","ar":"خلينا نحدد اجتماع.","ipa":"/lets set ʌp ə ˈmiːtɪŋ/","pron":"set up فعل مركب، والضمير في النص لو في مفعول.","grammar":"set up = يرتب أو ينظّم، فعل مركب.","usage":"في إيميل أو مكالمة شغل."},
-    {"id":"work-025","en":"I will get back to you by email.","ar":"هرد عليك بالإيميل.","ipa":"/aɪl ɡet bæk tuː juː baɪ ˈiːmeɪl/","pron":"get back to فعل مركب بثلاث كلمات، وemail الضغط على e.","grammar":"get back to + شخص: تعبير ثابت معناه «يرد».","usage":"في الشغل، وعد مهني محترم."},
-    {"id":"work-026","en":"Could you confirm by email?","ar":"ممكن تأكد بالإيميل؟","ipa":"/kʊd juː kənˈfɜːm baɪ ˈiːmeɪl/","pron":"confirm الضغط على firm، والـ by /baɪ/.","grammar":"confirm + مفعول، وby + الوسيلة.","usage":"عشان يكون فيه أثر مكتوب."},
-    {"id":"work-027","en":"I am working on it now.","ar":"بشتغل عليه دلوقتي.","ipa":"/aɪ æm ˈwɜːkɪŋ ɒn ɪt naʊ/","pron":"working on it بتتوصل في الكلام السريع /ˈwɜːkɪŋɒnɪt/.","grammar":"work on + شيء: حرف الجر on للمشروع.","usage":"رد على متابعة من مديرك."},
-    {"id":"work-028","en":"The report will be ready by Thursday.","ar":"التقرير هيكون جاهز يوم الخميس.","ipa":"/ðə rɪˈpɔːt wɪl biː ˈredi baɪ ˈθɜːzdeɪ/","pron":"Thursday الـ th /θ/ والـ s ساكتة في النص: /ˈθɜːzdeɪ/.","grammar":"by + يوم: يعني قبل أو في اليوم ده، مش بعده.","usage":"في الشغل، وعد بميعاد محدد."},
-    {"id":"work-029","en":"Could you send me the file?","ar":"ممكن تبعتلي الملف؟","ipa":"/kʊd juː send miː ðə faɪl/","pron":"file /aɪ/، والـ e في الآخر ساكتة.","grammar":"send + شخص + شيء: الفعل بياخد مفعولين.","usage":"في إيميل أو شات شغل."},
-    {"id":"work-030","en":"I have attached the document.","ar":"أرفقت المستند.","ipa":"/aɪ hæv əˈtætʃt ðə ˈdɒkjumənt/","pron":"attached الـ ed /t/ بعد /tʃ/ بتتقال مقطع زيادة /ɪd/ في الواقع: /əˈtætʃt/ سريعة.","grammar":"Present perfect: have + التصريف التالت، الحدث لسه قريب.","usage":"في إيميل، وأول سطر فيه."},
-    {"id":"work-031","en":"Please find the report attached.","ar":"التقرير مرفق مع الرسالة.","ipa":"/pliːz faɪnd ðə rɪˈpɔːt əˈtætʃt/","pron":"attached في الآخر /tʃt/، صعبة شوية، خد وقتك فيها.","grammar":"صيغة إيميل رسمية، الفعل في الأول من غير فاعل.","usage":"إيميل شغل رسمي، مش في الواتساب."},
-    {"id":"work-032","en":"I am afraid I disagree.","ar":"للأسف مش متفق.","ipa":"/aɪ æm əˈfreɪd aɪ ˌdɪsəˈɡriː/","pron":"disagree الضغط على gree، والـ dis خفيفة.","grammar":"disagree فعل واحد، مفيش not معاه.","usage":"في اجتماع، بأدب وبعدها سبب واضح."},
-    {"id":"work-033","en":"Let me explain my point.","ar":"خليني أوضح وجهة نظري.","ipa":"/let miː ɪkˈspleɪn maɪ pɔɪnt/","pron":"explain الضغط على plain، وpoint /ɔɪnt/.","grammar":"Let me + مصدر: طلب مساحة للكلام.","usage":"في نقاش شغل، بتهدي النبرة."},
-    {"id":"work-034","en":"I think we should focus on the main issue.","ar":"أظن لازم نركز على المشكلة الأساسية.","ipa":"/aɪ θɪŋk wiː ʃʊd ˈfəʊkəs ɒn ðə meɪn ˈɪʃuː/","pron":"focus الضغط على fo، وissue /ˈɪʃuː/ مش /ˈɪsjuː/ في الأمريكي.","grammar":"should + مصدر: اقتراح، أخف من must.","usage":"في اجتماع لما الكلام يتشعب."},
-    {"id":"work-035","en":"Could you clarify that, please?","ar":"ممكن توضح، لو سمحت؟","ipa":"/kʊd juː ˈklærɪfaɪ ðæt pliːz/","pron":"clarify الضغط على cla، والـ fy /faɪ/ في الآخر.","grammar":"clarify + مفعول: فعل مباشر.","usage":"في اجتماع أو مكالمة، سؤال محترم."},
-    {"id":"work-036","en":"That is a good idea, but we need more time.","ar":"دي فكرة حلوة بس محتاجين وقت أكتر.","ipa":"/ðæt ɪz ə ɡʊd aɪˈdɪə bʌt wiː niːd mɔːr taɪm/","pron":"idea الضغط على de، والـ but /bʌt/ قصيرة.","grammar":"but بيربط جملتين متعارضتين.","usage":"رفض فكرة بلطف في الشغل."},
-    {"id":"work-037","en":"I will handle it.","ar":"هتولّى الموضوع.","ipa":"/aɪl ˈhændl ɪt/","pron":"handle الـ a /æ/ والـ dle /dl/، فبتتقال /ˈhændl/.","grammar":"will + مصدر: تعهد بالتنفيذ.","usage":"رد على مدير أو زميل، بيثير الثقة."},
-    {"id":"work-038","en":"I need more information before I decide.","ar":"محتاج معلومات أكتر قبل ما أقرر.","ipa":"/aɪ niːd mɔːr ˌɪnfəˈmeɪʃən bɪˈfɔːr aɪ dɪˈsaɪd/","pron":"information غير معدودة، من غير s، والضغط على ma.","grammar":"before + جملة كاملة: ترتيب زمني.","usage":"في الشغل، بيمنع قرار متسرع."},
-    {"id":"work-039","en":"Let us go over the numbers again.","ar":"خلينا نراجع الأرقام تاني.","ipa":"/lets ɡəʊ ˈəʊvər ðə ˈnʌmbərz əˈɡen/","pron":"go over فعل مركب معناه «يراجع»، وnumbers الـ b ساكتة.","grammar":"go over = يراجع، فعل مركب.","usage":"في اجتماع ميزانية أو تقرير."},
-    {"id":"work-040","en":"The deadline is next Monday.","ar":"آخر ميعاد الاثنين الجاي.","ipa":"/ðə ˈdedlaɪn ɪz nekst ˈmʌndeɪ/","pron":"deadline اسم مركب الضغط على dead، والـ Monday /ˈmʌndeɪ/ مش /ˈmɒndeɪ/.","grammar":"Present simple لميعاد محدد في المستقبل.","usage":"في الشغل، بيحدد المسؤولية."},
-    {"id":"work-041","en":"I am on annual leave next week.","ar":"أنا في أجازة الأسبوع الجاي.","ipa":"/aɪ æm ɒn ˈænjuəl liːv nekst wiːk/","pron":"annual الضغط على an، والـ u /ju/، وleave /iːv/.","grammar":"on leave تعبير ثابت، بحرف الجر on.","usage":"في الشغل، بلّغ مديرك قبلها بوقت."},
-    {"id":"work-042","en":"Could you cover for me tomorrow?","ar":"ممكن تغطّيني بكرة؟","ipa":"/kʊd juː ˈkʌvər fər miː təˈmɒrəʊ/","pron":"cover for فعل + حرف جر، معناه «ينوب عن».","grammar":"cover for + شخص: فعل مركب.","usage":"مع زميل قريب، مش مع مدير."},
-    {"id":"work-043","en":"I would like to request a day off.","ar":"عايز أطلب يوم أجازة.","ipa":"/aɪ wʊd laɪk tuː rɪˈkwest ə deɪ ɒf/","pron":"request الضغط على quest، والـ day off بيتوصلوا.","grammar":"request + مفعول مباشر، مفيش for.","usage":"إيميل رسمي لمديرك."},
-    {"id":"work-044","en":"I have finished the task.","ar":"خلّصت المهمة.","ipa":"/aɪ hæv ˈfɪnɪʃt ðə tɑːsk/","pron":"finished الـ ed /t/ بعد /ʃ/، وtask /ɑː/ في الأمريكي.","grammar":"Present perfect: النتيجة مهمة دلوقتي.","usage":"في الشغل، بلاغ مختصر وواضح."},
-    {"id":"work-045","en":"Thank you for your feedback.","ar":"شكراً على ملاحظاتك.","ipa":"/θæŋk juː fər jɔːr ˈfiːdbæk/","pron":"feedback اسم مركب الضغط على feed، والـ back /bæk/.","grammar":"Thank you for + اسم: شكر محدد.","usage":"بعد تقييم أو مراجعة شغل، حتى لو نقد."}
+    {
+      "id": "work-001",
+      "en": "I have an interview tomorrow.",
+      "ar": "عندي مقابلة بكرة.",
+      "ipa": "/aɪ hæv ən ˈɪntəvjuː təˈmɒrəʊ/",
+      "pron": "interview الضغط على in، والـ view /vjuː/؛ an قبل interview لأن الكلمة بتبدأ بحرف متحرك.",
+      "grammar": "have + a/an + اسم: ملكية أو ارتباط بحدث.",
+      "usage": "كلام عادي مع صاحب، أو لتأكيد ميعاد."
+    },
+    {
+      "id": "work-002",
+      "en": "I am here for the interview at ten.",
+      "ar": "أنا هنا للمقابلة الساعة عشرة.",
+      "ipa": "/aɪ æm hɪər fər ði ˈɪntəvjuː ət ten/",
+      "pron": "the قبل interview بتتقال /ði/ مش /ðə/ لأن الكلمة بتبدأ بحرف متحرك.",
+      "grammar": "here for + اسم: تحديد سبب الحضور.",
+      "usage": "أول جملة للاستقبال في الشركة."
+    },
+    {
+      "id": "work-003",
+      "en": "Tell me about yourself.",
+      "ar": "احكيلي عن نفسك.",
+      "ipa": "/tel miː əˈbaʊt jɔːˈself/",
+      "pron": "yourself الضغط على self، والـ your /jɔːr/.",
+      "grammar": "فعل أمر + about + ضمير انعكاسي.",
+      "usage": "أشهر سؤال في المقابلات، جاوب في دقيقة ونص."
+    },
+    {
+      "id": "work-004",
+      "en": "I have five years of experience in sales.",
+      "ar": "عندي خمس سنين خبرة في المبيعات.",
+      "ipa": "/aɪ hæv faɪv jɪərz əv ɪkˈspɪəriəns ɪn seɪlz/",
+      "pron": "experience الضغط على spe، والـ ex /ɪk/؛ years الـ s /z/.",
+      "grammar": "experience غير معدودة، من غير an، وبعدها in + مجال.",
+      "usage": "في المقابلة، رقم واضح أحسن من كلام عام."
+    },
+    {
+      "id": "work-005",
+      "en": "I worked as an accountant for three years.",
+      "ar": "اشتغلت محاسب تلات سنين.",
+      "ipa": "/aɪ wɜːkt əz ən əˈkaʊntənt fər θriː jɪərz/",
+      "pron": "worked الـ ed /t/ لأن work بينتهي بصوت مهموس؛ as /əz/ خفيفة.",
+      "grammar": "work as + وظيفة: حرف الجر as للمهنة.",
+      "usage": "في المقابلة أو في السيرة الذاتية."
+    },
+    {
+      "id": "work-006",
+      "en": "My strengths are patience and organisation.",
+      "ar": "نقاط قوتي الصبر والتنظيم.",
+      "ipa": "/maɪ streŋθs ɑːr ˈpeɪʃns ənd ˌɔːɡənaɪˈzeɪʃən/",
+      "pron": "strengths فيها /ŋθs/ ورا بعض، أصعب صوت في الجملة؛ organisation الضغط على sa.",
+      "grammar": "are مع الفاعل الجمع strengths.",
+      "usage": "رد على سؤال نقاط القوة، وضيف مثال بعدها."
+    },
+    {
+      "id": "work-007",
+      "en": "I am good at working under pressure.",
+      "ar": "بشتغل كويس تحت ضغط.",
+      "ipa": "/aɪ æm ɡʊd ət ˈwɜːkɪŋ ˈʌndər ˈpreʃər/",
+      "pron": "good at بتتوصل /ˈɡʊdət/ في الكلام السريع، والـ pressure /ʃ/.",
+      "grammar": "good at + فعل بـ ing: حرف الجر at مع المهارة.",
+      "usage": "في المقابلة، بيسيب انطباع قوي."
+    },
+    {
+      "id": "work-008",
+      "en": "I am a fast learner.",
+      "ar": "بتعلم بسرعة.",
+      "ipa": "/aɪ æm ə fɑːst ˈlɜːnər/",
+      "pron": "learner الضغط على lear، والـ r في الآخر خفيفة.",
+      "grammar": "a + صفة + اسم: وصف شخص بجملة قصيرة.",
+      "usage": "في المقابلة، أحسن لو ضفت مثال عملي."
+    },
+    {
+      "id": "work-009",
+      "en": "Why do you want to work here?",
+      "ar": "ليه عايز تشتغل هنا؟",
+      "ipa": "/waɪ duː juː wɒnt tuː wɜːk hɪər/",
+      "pron": "why الـ w بتتقال /w/، والـ h في here مسموعة.",
+      "grammar": "Why + do + فاعل + مصدر: سؤال عن السبب.",
+      "usage": "سؤال مقابلة، لازم تربطه بالشركة نفسها مش بالفلوس."
+    },
+    {
+      "id": "work-010",
+      "en": "I am looking for a new challenge.",
+      "ar": "بدوّر على تحدٍ جديد.",
+      "ipa": "/aɪ æm ˈlʊkɪŋ fər ə njuː ˈtʃælɪndʒ/",
+      "pron": "challenge الضغط على cha، والـ llenge /lɪndʒ/ سريعة.",
+      "grammar": "look for = يبحث عن، فعل مركب.",
+      "usage": "رد على سؤال ليه بتسيب شغلك، خليها إيجابية."
+    },
+    {
+      "id": "work-011",
+      "en": "What are your salary expectations?",
+      "ar": "توقعاتك للراتب إيه؟",
+      "ipa": "/wɒt ɑːr jɔːr ˈsæləri ˌekspekˈteɪʃənz/",
+      "pron": "salary الضغط على sa، و expectations الضغط على ta.",
+      "grammar": "What are + اسم جمع: سؤال عن توقعات.",
+      "usage": "سؤال مقابلة، جاوب برقم مدى مش رقم واحد."
+    },
+    {
+      "id": "work-012",
+      "en": "I would like to know the working hours.",
+      "ar": "عايز أعرف مواعيد الشغل.",
+      "ipa": "/aɪ wʊd laɪk tuː nəʊ ðə ˈwɜːkɪŋ aʊərz/",
+      "pron": "hours الـ our /aʊər/، والـ h ساكتة خالص.",
+      "grammar": "would like to know + اسم: طلب معلومات بأدب.",
+      "usage": "في المقابلة أو أول يوم شغل."
+    },
+    {
+      "id": "work-013",
+      "en": "When can you start?",
+      "ar": "تقدر تبدأ إمتى؟",
+      "ipa": "/wen kæn juː stɑːt/",
+      "pron": "start فيها /ɑːr/ مش /æ/، والـ t في الآخر بتتقال.",
+      "grammar": "When + can + فاعل + مصدر: سؤال عن المستقبل.",
+      "usage": "آخر أسئلة المقابلة عادة."
+    },
+    {
+      "id": "work-014",
+      "en": "I can start immediately.",
+      "ar": "أقدر أبدأ فوراً.",
+      "ipa": "/aɪ kæn stɑːt ɪˈmiːdiətli/",
+      "pron": "immediately الضغط على me، وأربع مقاطع بتتقال بسرعة.",
+      "grammar": "can + مصدر، والظرف في الآخر.",
+      "usage": "رد قوي في المقابلة لو فعلاً متاح."
+    },
+    {
+      "id": "work-015",
+      "en": "Thank you for the opportunity.",
+      "ar": "شكراً على الفرصة.",
+      "ipa": "/θæŋk juː fər ði ˌɒpəˈtjuːnəti/",
+      "pron": "opportunity الضغط على tu، والـ th في thank /θ/.",
+      "grammar": "Thank you for + اسم: شكر على شيء محدد.",
+      "usage": "آخر جملة في المقابلة، مهمة جداً."
+    },
+    {
+      "id": "work-016",
+      "en": "I will send you my CV today.",
+      "ar": "هبعتلك السيرة الذاتية النهاردة.",
+      "ipa": "/aɪl send juː maɪ ˌsiː ˈviː təˈdeɪ/",
+      "pron": "CV بتتقال حرفين /ˌsiː ˈviː/ في الإنجليزي، مش كلمة.",
+      "grammar": "will + مصدر: وعد أو نية.",
+      "usage": "في المقابلة أو في إيميل التقديم."
+    },
+    {
+      "id": "work-017",
+      "en": "Could you tell me more about the role?",
+      "ar": "ممكن تحكيلي أكتر عن الوظيفة؟",
+      "ipa": "/kʊd juː tel miː mɔːr əˈbaʊt ðə rəʊl/",
+      "pron": "role الـ o /əʊ/ والـ e ساكتة، فبتتقال /rəʊl/ زي roll.",
+      "grammar": "tell + شخص + more about: طلب تفاصيل.",
+      "usage": "في المقابلة، بيسيب انطباع إنك مهتم."
+    },
+    {
+      "id": "work-018",
+      "en": "What does the job involve?",
+      "ar": "الوظيفة بتشمل إيه؟",
+      "ipa": "/wɒt dʌz ðə dʒɒb ɪnˈvɒlv/",
+      "pron": "involve الضغط على volve، والـ o التانية /ɒ/.",
+      "grammar": "What does + فاعل + مصدر: سؤال عن المحتوى.",
+      "usage": "في المقابلة، سؤال محترم ومفيد."
+    },
+    {
+      "id": "work-019",
+      "en": "Is there a training period?",
+      "ar": "فيه فترة تدريب؟",
+      "ipa": "/ɪz ðeər ə ˈtreɪnɪŋ ˈpɪəriəd/",
+      "pron": "training الضغط على trai، و period تلات مقاطع /ˈpɪəriəd/.",
+      "grammar": "Is there + اسم: سؤال وجود.",
+      "usage": "قبل ما تقبل الوظيفة."
+    },
+    {
+      "id": "work-020",
+      "en": "Is the position full-time or part-time?",
+      "ar": "الوظيفة دوام كامل ولا جزئي؟",
+      "ipa": "/ɪz ðə pəˈzɪʃən fʊl taɪm ɔːr pɑːt taɪm/",
+      "pron": "position الـ sion /ʃən/، والـ full /fʊl/ قصيرة.",
+      "grammar": "اسم مركب بشرطة، والاختيار بـ or.",
+      "usage": "في المقابلة أو في إعلان الوظيفة."
+    },
+    {
+      "id": "work-021",
+      "en": "I am available for an interview any day this week.",
+      "ar": "متاح للمقابلة أي يوم الأسبوع ده.",
+      "ipa": "/aɪ æm əˈveɪləbl fər ən ˈɪntəvjuː ˈeni deɪ ðɪs wiːk/",
+      "pron": "available الضغط على vail، و any /ˈeni/ مش /ˈæni/.",
+      "grammar": "available for + اسم: صفة + حرف جر ثابت.",
+      "usage": "في إيميل أو مكالمة، بيسهّل تحديد الميعاد."
+    },
+    {
+      "id": "work-022",
+      "en": "I am afraid I cannot attend the interview.",
+      "ar": "للأسف مش هقدر أحضر المقابلة.",
+      "ipa": "/aɪ æm əˈfreɪd aɪ ˈkænɒt əˈtend ði ˈɪntəvjuː/",
+      "pron": "afraid الضغط على fraid، و attend الضغط على tend.",
+      "grammar": "I am afraid + جملة: تلطيف الرفض.",
+      "usage": "لما تعتذر عن مقابلة، واعتذر بلطف ووضح السبب."
+    },
+    {
+      "id": "work-023",
+      "en": "Could we reschedule the meeting?",
+      "ar": "ممكن نأجل الاجتماع؟",
+      "ipa": "/kʊd wiː ˌriːˈʃedjuːl ðə ˈmiːtɪŋ/",
+      "pron": "reschedule الضغط على sche، والـ re في الأول خفيفة.",
+      "grammar": "re- بادئة معناها «إعادة»، والكلمة فعل واحد.",
+      "usage": "في الشغل، قبل الميعاد لو أمكن."
+    },
+    {
+      "id": "work-024",
+      "en": "Let us set up a meeting.",
+      "ar": "خلينا نحدد اجتماع.",
+      "ipa": "/lets set ʌp ə ˈmiːtɪŋ/",
+      "pron": "set up فعل مركب، والضمير في النص لو في مفعول.",
+      "grammar": "set up = يرتب أو ينظّم، فعل مركب.",
+      "usage": "في إيميل أو مكالمة شغل."
+    },
+    {
+      "id": "work-025",
+      "en": "I will get back to you by email.",
+      "ar": "هرد عليك بالإيميل.",
+      "ipa": "/aɪl ɡet bæk tuː juː baɪ ˈiːmeɪl/",
+      "pron": "get back to فعل مركب بثلاث كلمات، و email الضغط على e.",
+      "grammar": "get back to + شخص: تعبير ثابت معناه «يرد».",
+      "usage": "في الشغل، وعد مهني محترم."
+    },
+    {
+      "id": "work-026",
+      "en": "Could you confirm by email?",
+      "ar": "ممكن تأكد بالإيميل؟",
+      "ipa": "/kʊd juː kənˈfɜːm baɪ ˈiːmeɪl/",
+      "pron": "confirm الضغط على firm، والـ by /baɪ/.",
+      "grammar": "confirm + مفعول، و by + الوسيلة.",
+      "usage": "عشان يكون فيه أثر مكتوب."
+    },
+    {
+      "id": "work-027",
+      "en": "I am working on it now.",
+      "ar": "بشتغل عليه دلوقتي.",
+      "ipa": "/aɪ æm ˈwɜːkɪŋ ɒn ɪt naʊ/",
+      "pron": "working on it بتتوصل في الكلام السريع /ˈwɜːkɪŋɒnɪt/.",
+      "grammar": "work on + شيء: حرف الجر on للمشروع.",
+      "usage": "رد على متابعة من مديرك."
+    },
+    {
+      "id": "work-028",
+      "en": "The report will be ready by Thursday.",
+      "ar": "التقرير هيكون جاهز يوم الخميس.",
+      "ipa": "/ðə rɪˈpɔːt wɪl biː ˈredi baɪ ˈθɜːzdeɪ/",
+      "pron": "Thursday الـ th /θ/ والـ s ساكتة في النص: /ˈθɜːzdeɪ/.",
+      "grammar": "by + يوم: يعني قبل أو في اليوم ده، مش بعده.",
+      "usage": "في الشغل، وعد بميعاد محدد."
+    },
+    {
+      "id": "work-029",
+      "en": "Could you send me the file?",
+      "ar": "ممكن تبعتلي الملف؟",
+      "ipa": "/kʊd juː send miː ðə faɪl/",
+      "pron": "file /aɪ/، والـ e في الآخر ساكتة.",
+      "grammar": "send + شخص + شيء: الفعل بياخد مفعولين.",
+      "usage": "في إيميل أو شات شغل."
+    },
+    {
+      "id": "work-030",
+      "en": "I have attached the document.",
+      "ar": "أرفقت المستند.",
+      "ipa": "/aɪ hæv əˈtætʃt ðə ˈdɒkjumənt/",
+      "pron": "attached الـ ed /t/ بعد /tʃ/ بتتقال مقطع زيادة /ɪd/ في الواقع: /əˈtætʃt/ سريعة.",
+      "grammar": "Present perfect: have + التصريف التالت، الحدث لسه قريب.",
+      "usage": "في إيميل، وأول سطر فيه."
+    },
+    {
+      "id": "work-031",
+      "en": "Please find the report attached.",
+      "ar": "التقرير مرفق مع الرسالة.",
+      "ipa": "/pliːz faɪnd ðə rɪˈpɔːt əˈtætʃt/",
+      "pron": "attached في الآخر /tʃt/، صعبة شوية، خد وقتك فيها.",
+      "grammar": "صيغة إيميل رسمية، الفعل في الأول من غير فاعل.",
+      "usage": "إيميل شغل رسمي، مش في الواتساب."
+    },
+    {
+      "id": "work-032",
+      "en": "I am afraid I disagree.",
+      "ar": "للأسف مش متفق.",
+      "ipa": "/aɪ æm əˈfreɪd aɪ ˌdɪsəˈɡriː/",
+      "pron": "disagree الضغط على gree، والـ dis خفيفة.",
+      "grammar": "disagree فعل واحد، مفيش not معاه.",
+      "usage": "في اجتماع، بأدب وبعدها سبب واضح."
+    },
+    {
+      "id": "work-033",
+      "en": "Let me explain my point.",
+      "ar": "خليني أوضح وجهة نظري.",
+      "ipa": "/let miː ɪkˈspleɪn maɪ pɔɪnt/",
+      "pron": "explain الضغط على plain، و point /ɔɪnt/.",
+      "grammar": "Let me + مصدر: طلب مساحة للكلام.",
+      "usage": "في نقاش شغل، بتهدي النبرة."
+    },
+    {
+      "id": "work-034",
+      "en": "I think we should focus on the main issue.",
+      "ar": "أظن لازم نركز على المشكلة الأساسية.",
+      "ipa": "/aɪ θɪŋk wiː ʃʊd ˈfəʊkəs ɒn ðə meɪn ˈɪʃuː/",
+      "pron": "focus الضغط على fo، و issue /ˈɪʃuː/ مش /ˈɪsjuː/ في الأمريكي.",
+      "grammar": "should + مصدر: اقتراح، أخف من must.",
+      "usage": "في اجتماع لما الكلام يتشعب."
+    },
+    {
+      "id": "work-035",
+      "en": "Could you clarify that, please?",
+      "ar": "ممكن توضح، لو سمحت؟",
+      "ipa": "/kʊd juː ˈklærɪfaɪ ðæt pliːz/",
+      "pron": "clarify الضغط على cla، والـ fy /faɪ/ في الآخر.",
+      "grammar": "clarify + مفعول: فعل مباشر.",
+      "usage": "في اجتماع أو مكالمة، سؤال محترم."
+    },
+    {
+      "id": "work-036",
+      "en": "That is a good idea, but we need more time.",
+      "ar": "دي فكرة حلوة بس محتاجين وقت أكتر.",
+      "ipa": "/ðæt ɪz ə ɡʊd aɪˈdɪə bʌt wiː niːd mɔːr taɪm/",
+      "pron": "idea الضغط على de، والـ but /bʌt/ قصيرة.",
+      "grammar": "but بيربط جملتين متعارضتين.",
+      "usage": "رفض فكرة بلطف في الشغل."
+    },
+    {
+      "id": "work-037",
+      "en": "I will handle it.",
+      "ar": "هتولّى الموضوع.",
+      "ipa": "/aɪl ˈhændl ɪt/",
+      "pron": "handle الـ a /æ/ والـ dle /dl/، فبتتقال /ˈhændl/.",
+      "grammar": "will + مصدر: تعهد بالتنفيذ.",
+      "usage": "رد على مدير أو زميل، بيثير الثقة."
+    },
+    {
+      "id": "work-038",
+      "en": "I need more information before I decide.",
+      "ar": "محتاج معلومات أكتر قبل ما أقرر.",
+      "ipa": "/aɪ niːd mɔːr ˌɪnfəˈmeɪʃən bɪˈfɔːr aɪ dɪˈsaɪd/",
+      "pron": "information غير معدودة، من غير s، والضغط على ma.",
+      "grammar": "before + جملة كاملة: ترتيب زمني.",
+      "usage": "في الشغل، بيمنع قرار متسرع."
+    },
+    {
+      "id": "work-039",
+      "en": "Let us go over the numbers again.",
+      "ar": "خلينا نراجع الأرقام تاني.",
+      "ipa": "/lets ɡəʊ ˈəʊvər ðə ˈnʌmbərz əˈɡen/",
+      "pron": "go over فعل مركب معناه «يراجع»، و numbers الـ b ساكتة.",
+      "grammar": "go over = يراجع، فعل مركب.",
+      "usage": "في اجتماع ميزانية أو تقرير."
+    },
+    {
+      "id": "work-040",
+      "en": "The deadline is next Monday.",
+      "ar": "آخر ميعاد الاثنين الجاي.",
+      "ipa": "/ðə ˈdedlaɪn ɪz nekst ˈmʌndeɪ/",
+      "pron": "deadline اسم مركب الضغط على dead، والـ Monday /ˈmʌndeɪ/ مش /ˈmɒndeɪ/.",
+      "grammar": "Present simple لميعاد محدد في المستقبل.",
+      "usage": "في الشغل، بيحدد المسؤولية."
+    },
+    {
+      "id": "work-041",
+      "en": "I am on annual leave next week.",
+      "ar": "أنا في أجازة الأسبوع الجاي.",
+      "ipa": "/aɪ æm ɒn ˈænjuəl liːv nekst wiːk/",
+      "pron": "annual الضغط على an، والـ u /ju/، و leave /iːv/.",
+      "grammar": "on leave تعبير ثابت، بحرف الجر on.",
+      "usage": "في الشغل، بلّغ مديرك قبلها بوقت."
+    },
+    {
+      "id": "work-042",
+      "en": "Could you cover for me tomorrow?",
+      "ar": "ممكن تغطّيني بكرة؟",
+      "ipa": "/kʊd juː ˈkʌvər fər miː təˈmɒrəʊ/",
+      "pron": "cover for فعل + حرف جر، معناه «ينوب عن».",
+      "grammar": "cover for + شخص: فعل مركب.",
+      "usage": "مع زميل قريب، مش مع مدير."
+    },
+    {
+      "id": "work-043",
+      "en": "I would like to request a day off.",
+      "ar": "عايز أطلب يوم أجازة.",
+      "ipa": "/aɪ wʊd laɪk tuː rɪˈkwest ə deɪ ɒf/",
+      "pron": "request الضغط على quest، والـ day off بيتوصلوا.",
+      "grammar": "request + مفعول مباشر، مفيش for.",
+      "usage": "إيميل رسمي لمديرك."
+    },
+    {
+      "id": "work-044",
+      "en": "I have finished the task.",
+      "ar": "خلّصت المهمة.",
+      "ipa": "/aɪ hæv ˈfɪnɪʃt ðə tɑːsk/",
+      "pron": "finished الـ ed /t/ بعد /ʃ/، و task /ɑː/ في الأمريكي.",
+      "grammar": "Present perfect: النتيجة مهمة دلوقتي.",
+      "usage": "في الشغل، بلاغ مختصر وواضح."
+    },
+    {
+      "id": "work-045",
+      "en": "Thank you for your feedback.",
+      "ar": "شكراً على ملاحظاتك.",
+      "ipa": "/θæŋk juː fər jɔːr ˈfiːdbæk/",
+      "pron": "feedback اسم مركب الضغط على feed، والـ back /bæk/.",
+      "grammar": "Thank you for + اسم: شكر محدد.",
+      "usage": "بعد تقييم أو مراجعة شغل، حتى لو نقد."
+    }
   ]
 }
