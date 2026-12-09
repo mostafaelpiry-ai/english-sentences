@@ -244,3 +244,7 @@ input[type=range]{accent-color:var(--accent)}
 .mic-hint{font-size:12px;color:var(--muted)}
 .mic-result{margin-top:8px}
 .mic-result:empty{display:none}
+
+/* ---------- السلسلة ---------- */
+.streak-row{margin-top:12px}
+.goal-bar{height:6px;margin-top:6px}

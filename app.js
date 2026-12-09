@@ -184,6 +184,7 @@ function renderVoiceSelect() {
 async function boot() {
   loadStorage();
   loadSrs();
+  loadStreak();
   initSpeech();
   try {
     const res = await fetch('data/index.json', { cache: 'no-cache' });
@@ -251,6 +252,10 @@ function render() {
   return renderHome();
 }
 
+function goalPct() {
+  const g = state.streak.goal || 10;
+  return Math.min(100, Math.round(((state.streak.todayCount || 0) / g) * 100));
+}
 function renderHome() {
   setHeader('جمل إنجليزي', 'جمل من الحياة الحقيقية بالعربي', false);
   setTab('home');
@@ -262,6 +267,8 @@ function renderHome() {
       <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
       <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
       <p class="today-line">النهارده: <b id="dueN">${dueToday()}</b> مراجعة · <b id="newN">${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة</p>
+      <div class="row streak-row"><span>🔥 <b id="streakN">${state.streak.current || 0}</b> يوم ورا بعض</span><span id="goalTxt">${state.streak.todayCount || 0}/${state.streak.goal || 10} النهارده</span></div>
+      <div class="bar goal-bar"><i id="goalFill" style="width:${goalPct()}%"></i></div>
       <p class="batch-note">الدفعة الأولى: ${state.index.length} موضوع و${total} جملة، والباقي بيتضاف على دفعات.</p>
     </div>
     <div class="searchbox">
@@ -302,6 +309,10 @@ function renderHomeCounts() {
   const dn = $('#dueN'), nn = $('#newN');
   if (dn) dn.textContent = dueToday();
   if (nn) nn.textContent = Math.min(newLeft(), state.settings.newPerDay || 10);
+  const sn = $('#streakN'), gt = $('#goalTxt'), gf = $('#goalFill');
+  if (sn) sn.textContent = state.streak.current || 0;
+  if (gt) gt.textContent = `${state.streak.todayCount || 0}/${state.streak.goal || 10} النهارده`;
+  if (gf) gf.style.width = goalPct() + '%';
 }
 
 async function renderTopic(id) {
@@ -507,6 +518,40 @@ function rateSentence(id, kind) {
   if (e.box >= 5) { state.learned.add(id); saveLearned(); }
   if (typeof bumpStreak === 'function') bumpStreak();
   return e;
+}
+/* ---------- السلسلة والهدف اليومي ---------- */
+function saveStreak() { localStorage.setItem(LS.streak, JSON.stringify(state.streak)); }
+function loadStreak() {
+  let s = {};
+  try { s = JSON.parse(localStorage.getItem(LS.streak) || '{}') || {}; } catch (e) { s = {}; }
+  const t = todayKey();
+  s.current = s.current || 0;
+  s.best = s.best || 0;
+  s.goal = s.goal || 10;
+  s.todayCount = s.todayCount || 0;
+  s.lastDay = s.lastDay || t;
+  if (s.lastDay !== t) {
+    const y = addDays(t, -1);
+    const finishedYesterday = s.lastDay === y && s.todayCount >= s.goal;
+    if (!finishedYesterday) s.current = 0;
+    s.todayCount = 0;
+  }
+  state.streak = s;
+  saveStreak();
+}
+function bumpStreak() {
+  if (!state.streak || typeof state.streak !== 'object') {
+    state.streak = { current: 0, best: 0, goal: 10, todayCount: 0, lastDay: '' };
+  }
+  const s = state.streak;
+  const t = todayKey();
+  if (s.lastDay !== t) { s.lastDay = t; s.todayCount = 0; }
+  s.todayCount++;
+  if (s.todayCount === s.goal) {
+    s.current = (s.current || 0) + 1;
+    s.best = Math.max(s.best || 0, s.current);
+  }
+  saveStreak();
 }
 function dueToday() {
   const t = todayKey();
@@ -919,6 +964,7 @@ function wireSettings() {
     $('#rateRange').value = state.settings.rate;
     $('#newPerDay').value = state.settings.newPerDay;
     $('#reverseMode').checked = !!state.settings.reverse;
+    $('#goalInput').value = state.streak.goal || 10;
     $('#rateVal').textContent = state.settings.rate.toFixed(1) + '×';
     $('#voiceHint').textContent = state.englishVoice
       ? 'النطق بيجي من صوت الجهاز نفسه، مفيش ملفات صوت. لو الصوت مش عاجبك جرّب صوت تاني.'
@@ -927,6 +973,13 @@ function wireSettings() {
   $('#closeSettings').onclick = () => { $('#settingsSheet').hidden = true; };
   $('#settingsSheet').addEventListener('click', (e) => { if (e.target.id === 'settingsSheet') $('#settingsSheet').hidden = true; });
   $('#voiceSelect').onchange = (e) => { state.settings.voiceURI = e.target.value; saveSettings(); };
+  $('#goalInput').onchange = (e) => {
+    const n = parseInt(e.target.value, 10);
+    state.streak.goal = Number.isFinite(n) ? Math.min(100, Math.max(1, n)) : 10;
+    e.target.value = state.streak.goal;
+    saveStreak();
+    if (location.hash === '' || location.hash === '#/') renderHomeCounts();
+  };
   $('#reverseMode').onchange = (e) => {
     state.settings.reverse = e.target.checked;
     saveSettings();
