@@ -95,6 +95,18 @@ function learnedIn(topicId) {
 }
 
 /* ---------- speech ---------- */
+const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+  (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+const isAndroid = /Android/i.test(navigator.userAgent);
+function voiceInstallSteps() {
+  if (isIOS) {
+    return 'ثبّت صوت إنجليزي من: الإعدادات ← إمكانية الوصول ← المحتوى المنطوق ← الأصوات ← English، وبعدين افتح التطبيق تاني.';
+  }
+  if (isAndroid) {
+    return 'ثبّت صوت إنجليزي من: الإعدادات ← النظام ← اللغات ← تحويل النص إلى كلام ← ثبّت English، وبعدين افتح التطبيق تاني.';
+  }
+  return 'مفيش صوت إنجليزي على الجهاز ده. ثبّت صوت إنجليزي من إعدادات النظام (الأصوات أو تحويل النص إلى كلام)، وبعدين افتح التطبيق تاني.';
+}
 function initSpeech() {
   if (!('speechSynthesis' in window)) { state.speechOK = false; updateVoiceWarn(); return; }
   state.speechOK = true;
@@ -140,7 +152,7 @@ function updateVoiceWarn(flash) {
   }
   if (!state.englishVoice) {
     el.hidden = false;
-    el.textContent = 'مفيش صوت إنجليزي متثبّت على الجهاز ده، فمش هنطق الجمل. ثبّت صوت إنجليزي: iPhone ← الإعدادات ← إمكانية الوصول ← المحتوى المنطوق ← الأصوات ← English، وبعدين افتح التطبيق تاني.';
+    el.textContent = 'مفيش صوت إنجليزي متثبّت على الجهاز ده، فمش هنطق الجمل. ' + voiceInstallSteps();
     return;
   }
   el.hidden = true;
@@ -639,7 +651,7 @@ function wireSettings() {
     $('#rateVal').textContent = state.settings.rate.toFixed(1) + '×';
     $('#voiceHint').textContent = state.englishVoice
       ? 'النطق بيجي من صوت الجهاز نفسه، مفيش ملفات صوت. لو الصوت مش عاجبك جرّب صوت تاني.'
-      : 'مفيش صوت إنجليزي متثبّت على الجهاز، فزرار الصوت مقفول.';
+      : 'مفيش صوت إنجليزي متثبّت على الجهاز، فزرار الصوت مقفول. ' + voiceInstallSteps();
   };
   $('#closeSettings').onclick = () => { $('#settingsSheet').hidden = true; };
   $('#settingsSheet').addEventListener('click', (e) => { if (e.target.id === 'settingsSheet') $('#settingsSheet').hidden = true; });
