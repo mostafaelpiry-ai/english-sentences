@@ -875,13 +875,13 @@ function renderPractice() {
       <div class="word-bank" id="wordBank">
         ${item.words.map((w, i) => `<button class="word${(item.chosen || []).includes(w + '§' + i) ? ' used' : ''}" data-word="${i}">${esc(w)}</button>`).join('')}
       </div>
-      <button class="btn" id="checkOrder">تحقق</button>`;
+      <button class="btn full" id="checkOrder">تحقق</button>`;
   } else {
     body = `
       <p class="sticky-note">اكتب الجملة بالإنجليزي.</p>
       <div class="write-prompt">${esc(s.ar)}</div>
       <input class="write-input" id="writeInput" dir="ltr" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type the English sentence" value="${esc(item.typed)}">
-      <button class="btn" id="checkWrite">تحقق</button>`;
+      <button class="btn full" id="checkWrite">تحقق</button>`;
   }
   const feedback = item.answered
     ? `<div class="feedback ${item.correct ? 'ok' : 'bad'}">${item.correct ? 'صح ✓' : 'غلط ✗'} <span dir="ltr">${esc(s.en)}</span></div>
