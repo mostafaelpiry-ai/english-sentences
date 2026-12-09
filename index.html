@@ -54,8 +54,28 @@
     </label>
     <p class="hint" id="voiceHint"></p>
     <div class="sheet-actions">
+      <button class="btn ghost" id="exportBtn">تصدير التقدّم</button>
+      <button class="btn ghost" id="importBtn">استيراد التقدّم</button>
+    </div>
+    <input type="file" id="importFile" accept="application/json,.json" hidden>
+    <div class="sheet-actions" style="margin-top:8px">
       <button class="btn ghost" id="resetProgress">تصفير التقدّم</button>
       <button class="btn" id="closeSettings">تمام</button>
+    </div>
+  </div>
+</div>
+
+<div id="importSheet" class="sheet" hidden>
+  <div class="sheet-card">
+    <h2>عندك ملف تقدّم</h2>
+    <p class="hint" id="importInfo"></p>
+    <p class="hint">تحب ندمج الملف مع اللي عندك، ولا نستبدل كل حاجة باللي في الملف؟</p>
+    <div class="sheet-actions">
+      <button class="btn ghost" id="importMerge">دمج</button>
+      <button class="btn" id="importReplace">استبدال</button>
+    </div>
+    <div class="sheet-actions" style="margin-top:8px">
+      <button class="btn ghost" id="importCancel">إلغاء</button>
     </div>
   </div>
 </div>

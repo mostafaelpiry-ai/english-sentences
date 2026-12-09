@@ -1,7 +1,10 @@
 /* جمل إنجليزي — تطبيق تعلّم جمل إنجليزي بالعربي */
 'use strict';
 
-const LS = { fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings' };
+const LS = {
+  fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
+  srs: 'eng6k.srs', streak: 'eng6k.streak',
+};
 
 const state = {
   index: [],
@@ -520,6 +523,113 @@ function renderInstall() {
   }
 }
 
+/* ---------- تصدير واستيراد التقدّم ---------- */
+let importData = null;
+
+function exportProgress() {
+  return {
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    fav: [...state.fav],
+    learned: [...state.learned],
+    srs: state.srs || {},
+    settings: state.settings,
+    streak: state.streak || {},
+  };
+}
+function downloadProgress() {
+  const data = exportProgress();
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'english-sentences-progress.json';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000);
+}
+function checkImportShape(d) {
+  if (!d || typeof d !== 'object' || Array.isArray(d)) return 'الملف مش ملف تقدّم للتطبيق ده.';
+  if (!Array.isArray(d.fav) || !Array.isArray(d.learned)) return 'الملف ناقص: مفيش فيه المفضلة أو الجمل المتعلمة.';
+  if (!d.fav.every(x => typeof x === 'string') || !d.learned.every(x => typeof x === 'string')) return 'الملف فيه بيانات مش سليمة.';
+  if (d.srs !== undefined && (typeof d.srs !== 'object' || d.srs === null || Array.isArray(d.srs))) return 'الملف فيه جزء المراجعة بشكل غلط.';
+  if (d.settings !== undefined && (typeof d.settings !== 'object' || d.settings === null)) return 'الملف فيه جزء الإعدادات بشكل غلط.';
+  if (d.streak !== undefined && (typeof d.streak !== 'object' || d.streak === null)) return 'الملف فيه جزء السلسلة بشكل غلط.';
+  return '';
+}
+function applyImport(d, mode) {
+  const incomingSrs = d.srs || {};
+  if (mode === 'replace') {
+    state.fav = new Set(d.fav);
+    state.learned = new Set(d.learned);
+    state.srs = { ...incomingSrs };
+    if (d.streak) state.streak = { ...state.streak, ...d.streak };
+    if (d.settings) {
+      if (typeof d.settings.voiceURI === 'string') state.settings.voiceURI = d.settings.voiceURI;
+      if (typeof d.settings.rate === 'number') state.settings.rate = Math.min(1.3, Math.max(0.5, d.settings.rate));
+      if (typeof d.settings.newPerDay === 'number') state.settings.newPerDay = d.settings.newPerDay;
+      if (typeof d.settings.reverse === 'boolean') state.settings.reverse = d.settings.reverse;
+      if (typeof d.settings.goal === 'number') state.settings.goal = d.settings.goal;
+    }
+  } else {
+    d.fav.forEach(id => state.fav.add(id));
+    d.learned.forEach(id => state.learned.add(id));
+    state.srs = state.srs || {};
+    for (const [id, e] of Object.entries(incomingSrs)) {
+      const cur = state.srs[id];
+      if (!e || typeof e !== 'object') continue;
+      if (!cur || (e.box || 0) > (cur.box || 0)) state.srs[id] = { ...e };
+    }
+    if (d.streak) {
+      const s = d.streak;
+      state.streak.best = Math.max(state.streak.best || 0, s.best || 0);
+      if ((s.current || 0) > (state.streak.current || 0) && (s.lastDay || '') >= (state.streak.lastDay || '')) {
+        state.streak.current = s.current;
+        state.streak.lastDay = s.lastDay;
+      }
+    }
+  }
+  saveFav(); saveLearned();
+  if (typeof saveSrs === 'function') saveSrs();
+  if (typeof saveStreak === 'function') saveStreak();
+  saveSettings();
+  return `${state.fav.size} مفضلة و${state.learned.size} جملة متعلمة`;
+}
+
+function wireImport() {
+  $('#exportBtn').onclick = () => { downloadProgress(); };
+  $('#importBtn').onclick = () => { $('#importFile').click(); };
+  $('#importFile').onchange = async (e) => {
+    const file = e.target.files && e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    let parsed = null;
+    try { parsed = JSON.parse(await file.text()); } catch (err) { parsed = null; }
+    const problem = parsed ? checkImportShape(parsed) : 'مش قادر أقرا الملف. اتأكد إنه ملف JSON صادر من التطبيق.';
+    if (problem) { alert(problem); return; }
+    importData = parsed;
+    $('#importInfo').textContent =
+      `الملف فيه ${parsed.fav.length} مفضلة و${parsed.learned.length} جملة متعلمة` +
+      (parsed.exportedAt ? ` · اتصدّر في ${new Date(parsed.exportedAt).toLocaleDateString('ar-EG')}` : '');
+    $('#importSheet').hidden = false;
+  };
+  const finish = (mode) => {
+    if (!importData) return;
+    const summary = applyImport(importData, mode);
+    importData = null;
+    $('#importSheet').hidden = true;
+    $('#settingsSheet').hidden = true;
+    state.review.queue = [];
+    render();
+    alert(`تم الاستيراد (${mode === 'replace' ? 'استبدال' : 'دمج'}): ${summary}`);
+  };
+  $('#importMerge').onclick = () => finish('merge');
+  $('#importReplace').onclick = () => finish('replace');
+  $('#importCancel').onclick = () => { importData = null; $('#importSheet').hidden = true; };
+  $('#importSheet').addEventListener('click', (e) => { if (e.target.id === 'importSheet') { importData = null; $('#importSheet').hidden = true; } });
+}
+
 /* ---------- settings ---------- */
 function wireSettings() {
   $('#settingsBtn').onclick = () => {
@@ -550,6 +660,7 @@ function wireSettings() {
 
 /* ---------- start ---------- */
 wireSettings();
+wireImport();
 window.addEventListener('hashchange', render);
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
