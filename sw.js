@@ -1,4 +1,4 @@
-const CACHE = 'eng6k-v1';
+const CACHE = 'eng6k-v2';
 const SHELL = ['./', './index.html', './styles.css', './app.js', './manifest.webmanifest', './data/index.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 

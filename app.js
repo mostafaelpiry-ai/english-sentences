@@ -42,6 +42,19 @@ function saveSettings() { localStorage.setItem(LS.settings, JSON.stringify(state
 function esc(s) {
   return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
+// keeps English and IPA runs in reading order inside Arabic sentences
+function fmt(text) {
+  const parts = esc(text).split(/([\u0600-\u06FF][\u0600-\u06FF\s،؛؟ـ«»]*)/);
+  return parts.map(p => {
+    if (!p) return '';
+    if (/[\u0600-\u06FF]/.test(p)) return p;
+    return p.trim() ? `<bdi dir="ltr">${p}</bdi>` : p;
+  }).join('');
+}
+function topicTitle(id) {
+  const m = state.index.find(t => t.id === id);
+  return m ? m.title : '';
+}
 function allSentences() {
   const out = [];
   for (const id of state.order) {
@@ -177,6 +190,8 @@ function setHeader(title, sub, showBack) {
   $('#screenTitle').textContent = title;
   $('#screenSub').textContent = sub;
   $('#backBtn').hidden = !showBack;
+  const logo = document.querySelector('.logo');
+  if (logo) logo.style.display = showBack ? 'none' : 'grid';
 }
 function setTab(tab) {
   document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === tab));
@@ -203,6 +218,7 @@ function renderHome() {
     <div class="progress-card">
       <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
       <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
+      <p class="batch-note">الدفعة الأولى: ${state.index.length} موضوع و${total} جملة، والباقي بيتضاف على دفعات لحد 6000.</p>
     </div>
     <div class="searchbox">
       <input id="homeSearch" type="search" inputmode="search" placeholder="دوّر بجملة إنجليزي أو عربي…" aria-label="بحث">
@@ -269,10 +285,10 @@ function sentenceCard(s, topicId) {
     </div>
     <div class="detail" ${open ? '' : 'hidden'}>
       <div class="note"><h4>النطق</h4><p class="ipa" dir="ltr">${esc(s.ipa)}</p></div>
-      <div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>
-      <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p></div>
-      <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
-      <span class="tag">${esc(topicId || '')}</span>
+      <div class="note"><h4>كلمات صعبة</h4><p>${fmt(s.pron)}</p></div>
+      <div class="note"><h4>القاعدة</h4><p>${fmt(s.grammar)}</p></div>
+      <div class="note"><h4>امتى تقولها</h4><p>${fmt(s.usage)}</p></div>
+      <span class="tag">${esc(topicTitle(topicId) || '')}</span>
     </div>
   </article>`;
 }
@@ -394,9 +410,9 @@ function renderReview() {
       </div>
       <div class="detail">
         <div class="note"><h4>النطق</h4><p class="ipa" dir="ltr">${esc(s.ipa)}</p></div>
-        <div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>
-        <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p></div>
-        <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
+        <div class="note"><h4>كلمات صعبة</h4><p>${fmt(s.pron)}</p></div>
+        <div class="note"><h4>القاعدة</h4><p>${fmt(s.grammar)}</p></div>
+        <div class="note"><h4>امتى تقولها</h4><p>${fmt(s.usage)}</p></div>
       </div>
     </article>
     <div class="sheet-actions" style="margin-top:14px">
