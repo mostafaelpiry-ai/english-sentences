@@ -21,6 +21,7 @@ const state = {
   loadingTopics: 0,
   searchQuery: '',
   review: { queue: [], i: 0, revealed: false },
+  practice: { mode: 'listen', source: 'review', item: null },
   expanded: new Set(),
 };
 
@@ -244,6 +245,7 @@ function render() {
   if (view === 'search') return renderSearch();
   if (view === 'fav') return renderFav();
   if (view === 'review') return renderReview();
+  if (view === 'practice') return renderPractice();
   if (view === 'install') return renderInstall();
   return renderHome();
 }
@@ -533,6 +535,23 @@ function renderReview() {
   $('#knowBtn').onclick = () => rate('know');
 }
 function nextReview() { state.review.queue.shift(); state.review.revealed = false; renderReview(); }
+function lcsMatched(a, b) {
+  const m = a.length, n = b.length;
+  const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = m - 1; i >= 0; i--) {
+    for (let j = n - 1; j >= 0; j--) {
+      dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+    }
+  }
+  const ok = new Array(m).fill(false);
+  let i = 0, j = 0;
+  while (i < m && j < n) {
+    if (a[i] === b[j]) { ok[i] = true; i++; j++; }
+    else if (dp[i + 1][j] >= dp[i][j + 1]) i++;
+    else j++;
+  }
+  return ok;
+}
 function shuffle(a) {
   const arr = a.slice();
   for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; }
@@ -706,6 +725,146 @@ function wireImport() {
   $('#importReplace').onclick = () => finish('replace');
   $('#importCancel').onclick = () => { importData = null; $('#importSheet').hidden = true; };
   $('#importSheet').addEventListener('click', (e) => { if (e.target.id === 'importSheet') { importData = null; $('#importSheet').hidden = true; } });
+}
+
+/* ---------- تاب التمرين ---------- */
+function wordsOf(str) {
+  return String(str).trim().split(/\s+/).filter(Boolean);
+}
+function normWord(w) { return String(w).toLowerCase().replace(/[^a-z0-9']/g, ''); }
+function normSentence(str) { return wordsOf(str).map(normWord).filter(Boolean).join(' '); }
+
+function practicePool() {
+  const all = allSentences();
+  if (state.practice.source === 'fav') return all.filter(s => state.fav.has(s.id));
+  const ids = buildReviewQueue();
+  const pool = ids.map(id => findSentence(id)).filter(Boolean);
+  return pool.length ? pool : all.filter(s => !state.learned.has(s.id));
+}
+function pickPracticeItem() {
+  const pool = practicePool();
+  if (!pool.length) { state.practice.item = null; return null; }
+  const s = pool[Math.floor(Math.random() * pool.length)];
+  const item = { id: s.id, mode: state.practice.mode, answered: false, correct: null, chosen: null, typed: '', result: null };
+  if (item.mode === 'listen') {
+    const sameTopic = allSentences().filter(x => x.topic === s.topic && x.id !== s.id);
+    const pool2 = sameTopic.length >= 3 ? sameTopic : allSentences().filter(x => x.id !== s.id);
+    const others = shuffle(pool2).slice(0, 3);
+    item.choices = shuffle([{ id: s.id, ar: s.ar }, ...others.map(o => ({ id: o.id, ar: o.ar }))]);
+  }
+  if (item.mode === 'order') item.words = shuffle(wordsOf(s.en));
+  state.practice.item = item;
+  return item;
+}
+
+function renderPractice() {
+  setHeader('تمرين', 'اختبر نفسك بطرق مختلفة', false);
+  setTab('practice');
+  const p = state.practice;
+  const pool = practicePool();
+  if (!pool.length) {
+    main.innerHTML = `<div class="empty"><span class="big">🎯</span>مفيش جمل جاهزة للتمرين${p.source === 'fav' ? ' في المفضلة. علّم نجمة على أي جملة تحبها.' : '.'}</div>`;
+    return;
+  }
+  if (!p.item || !findSentence(p.item.id) || p.item.mode !== p.mode) pickPracticeItem();
+  const item = p.item;
+  const s = findSentence(item.id);
+  const modeChip = (m, label) => `<button class="chip${p.mode === m ? ' on' : ''}" data-mode="${m}">${label}</button>`;
+  const srcChip = (v, label) => `<button class="chip${p.source === v ? ' on' : ''}" data-source="${v}">${label}</button>`;
+  let body = '';
+  if (item.mode === 'listen') {
+    body = `
+      <p class="sticky-note">اسمع الجملة واختار المعنى الصح.</p>
+      <button class="btn inst-btn" id="playPractice" ${state.englishVoice ? '' : 'disabled'}>🔊 اسمع الجملة</button>
+      <div class="options">
+        ${item.choices.map(c => `<button class="option${item.answered && c.id === item.id ? ' correct' : ''}${item.answered && item.chosen === c.id && c.id !== item.id ? ' wrong' : ''}" data-choice="${esc(c.id)}">${esc(c.ar)}</button>`).join('')}
+      </div>`;
+  } else if (item.mode === 'order') {
+    body = `
+      <p class="sticky-note">رتّب الكلمات وجمّع الجملة الصح.</p>
+      <div class="answer-zone" id="answerZone">${item.chosen ? item.chosen.map((w, i) => `<button class="word" data-remove="${i}">${esc(w)}</button>`).join('') : '<span class="ph">اضغط على الكلمات تحت…</span>'}</div>
+      <div class="word-bank" id="wordBank">
+        ${item.words.map((w, i) => `<button class="word${(item.chosen || []).includes(w + '§' + i) ? ' used' : ''}" data-word="${i}">${esc(w)}</button>`).join('')}
+      </div>
+      <button class="btn" id="checkOrder">تحقق</button>`;
+  } else {
+    body = `
+      <p class="sticky-note">اكتب الجملة بالإنجليزي.</p>
+      <div class="write-prompt">${esc(s.ar)}</div>
+      <input class="write-input" id="writeInput" dir="ltr" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type the English sentence" value="${esc(item.typed)}">
+      <button class="btn" id="checkWrite">تحقق</button>`;
+  }
+  const feedback = item.answered
+    ? `<div class="feedback ${item.correct ? 'ok' : 'bad'}">${item.correct ? 'صح ✓' : 'غلط ✗'} <span dir="ltr">${esc(s.en)}</span></div>
+       <div class="sheet-actions"><button class="btn" id="nextPractice">اللي بعدها ›</button></div>`
+    : '';
+  main.innerHTML = `
+    <div class="chips">${modeChip('listen', 'اسمع واختار')}${modeChip('order', 'رتّب الكلمات')}${modeChip('write', 'اكتبها')}</div>
+    <div class="chips">${srcChip('review', 'من المراجعة')}${srcChip('fav', 'من المفضلة')}</div>
+    ${body}
+    <div id="practiceResult">${item.result || ''}</div>
+    ${feedback}`;
+
+  document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => {
+    state.practice.mode = b.dataset.mode; state.practice.item = null; renderPractice();
+  });
+  document.querySelectorAll('[data-source]').forEach(b => b.onclick = () => {
+    state.practice.source = b.dataset.source; state.practice.item = null; renderPractice();
+  });
+
+  if (item.mode === 'listen') {
+    const play = $('#playPractice');
+    if (play) play.onclick = () => speak(s.en, play);
+    document.querySelectorAll('[data-choice]').forEach(btn => btn.onclick = () => {
+      if (item.answered) return;
+      const picked = btn.dataset.choice;
+      item.answered = true; item.chosen = picked; item.correct = picked === item.id;
+      rateSentence(item.id, item.correct ? 'know' : 'forgot');
+      renderPractice();
+    });
+  } else if (item.mode === 'order') {
+    item.chosen = item.chosen || [];
+    document.querySelectorAll('[data-word]').forEach(btn => btn.onclick = () => {
+      if (item.answered) return;
+      const i = Number(btn.dataset.word);
+      item.chosen.push(item.words[i] + '§' + i);
+      renderPractice();
+    });
+    document.querySelectorAll('[data-remove]').forEach(btn => btn.onclick = () => {
+      if (item.answered) return;
+      item.chosen.splice(Number(btn.dataset.remove), 1);
+      renderPractice();
+    });
+    const check = $('#checkOrder');
+    if (check) check.onclick = () => {
+      const attempt = item.chosen.map(w => w.split('§')[0]).join(' ');
+      item.answered = true;
+      item.correct = normSentence(attempt) === normSentence(s.en);
+      rateSentence(item.id, item.correct ? 'know' : 'forgot');
+      renderPractice();
+    };
+  } else {
+    const input = $('#writeInput');
+    if (input) {
+      input.oninput = (e) => { item.typed = e.target.value; };
+      input.onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); $('#checkWrite').click(); } };
+    }
+    const check = $('#checkWrite');
+    if (check) check.onclick = () => {
+      const target = wordsOf(s.en), typed = wordsOf(item.typed);
+      const ok = lcsMatched(target.map(normWord), typed.map(normWord));
+      const right = ok.filter(Boolean).length;
+      const pct = target.length ? Math.round((right / target.length) * 100) : 0;
+      item.answered = true;
+      item.correct = pct >= 80;
+      item.result = `<div class="words-check" dir="ltr">${target.map((w, i) => `<span class="${ok[i] ? 'w-ok' : 'w-bad'}">${esc(w)}</span>`).join(' ')}</div>
+        <p class="hint">${pct}% من الكلمات صح.</p>`;
+      rateSentence(item.id, item.correct ? 'know' : 'forgot');
+      renderPractice();
+    };
+  }
+  const next = $('#nextPractice');
+  if (next) next.onclick = () => { state.practice.item = null; renderPractice(); };
 }
 
 /* ---------- settings ---------- */
