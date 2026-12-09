@@ -100,6 +100,7 @@ function learnedIn(topicId) {
 }
 
 /* ---------- speech ---------- */
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
 const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
   (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const isAndroid = /Android/i.test(navigator.userAgent);
@@ -334,6 +335,11 @@ function sentenceCard(s, topicId) {
       <div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>
       <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p></div>
       <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
+      ${SR ? `<div class="mic-row">
+        <button class="mini mic" data-act="mic" aria-label="جرّب نطقك">🎤</button>
+        <span class="mic-hint">جرّب تنطقها</span>
+      </div>
+      <div class="mic-result"></div>` : ''}
       <span class="tag">${esc(topicTitle(topicId) || '')}</span>
     </div>
   </article>`;
@@ -351,6 +357,7 @@ function wireSentenceCards(root = document) {
       const sent = findSentence(id);
       if (!sent) return;
       if (act === 'play') { speak(sent.en, btn); return; }
+      if (act === 'mic') { startListen(card, sent, btn); return; }
       if (act === 'fav') {
         if (state.fav.has(id)) state.fav.delete(id); else state.fav.add(id);
         saveFav();
@@ -376,6 +383,43 @@ function wireSentenceCards(root = document) {
       }
     });
   });
+}
+
+/* ---------- تمرين النطق ---------- */
+function startListen(card, s, btn) {
+  if (!SR) return;
+  const box = card.querySelector('.mic-result');
+  if (!box) return;
+  box.innerHTML = '<p class="hint">بسمعك… اتكلم دلوقتي.</p>';
+  let rec;
+  try {
+    rec = new SR();
+    rec.lang = 'en-US';
+    rec.interimResults = false;
+    rec.maxAlternatives = 1;
+  } catch (e) { box.innerHTML = '<p class="hint">المتصفح مش قادر يفتح الميكروفون.</p>'; return; }
+  btn.classList.add('on');
+  rec.onresult = (ev) => {
+    const heard = (ev.results && ev.results[0] && ev.results[0][0] && ev.results[0][0].transcript) || '';
+    showSpeechScore(box, s.en, heard);
+  };
+  rec.onerror = (ev) => {
+    box.innerHTML = `<p class="hint">${ev && ev.error === 'not-allowed'
+      ? 'التطبيق محتاج إذن الميكروفون. اسمح له من إعدادات المتصفح.'
+      : 'مش سمعتك كويس. جرّب تاني في مكان هادي.'}</p>`;
+  };
+  rec.onend = () => { btn.classList.remove('on'); };
+  try { rec.start(); } catch (e) { btn.classList.remove('on'); box.innerHTML = '<p class="hint">جرّب تاني بعد لحظة.</p>'; }
+}
+function showSpeechScore(box, target, heard) {
+  const tw = wordsOf(target).map(normWord);
+  const hw = wordsOf(heard).map(normWord);
+  const ok = lcsMatched(tw, hw);
+  const right = ok.filter(Boolean).length;
+  const pct = tw.length ? Math.round((right / tw.length) * 100) : 0;
+  box.innerHTML = `
+    <div class="words-check" dir="ltr">${wordsOf(target).map((w, i) => `<span class="${ok[i] ? 'w-ok' : 'w-bad'}">${esc(w)}</span>`).join(' ')}</div>
+    <p class="hint">سمعتك: <b dir="ltr">${esc(heard || '—')}</b> · ${pct}%</p>`;
 }
 
 function findSentence(id) {
