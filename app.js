@@ -12,7 +12,9 @@ const state = {
   order: [],         // topic ids in display order
   fav: new Set(),
   learned: new Set(),
-  settings: { voiceURI: '', rate: 1 },
+  settings: { voiceURI: '', rate: 1, newPerDay: 10 },
+  srs: {},           // sentenceId -> {box, due, seen, lapses}
+  streak: {},        // {current, best, lastDay, todayCount, goal}
   voices: [],
   speechOK: false,
   englishVoice: false,
@@ -51,6 +53,7 @@ function loadStorage() {
     if (s && typeof s === 'object') {
       if (typeof s.voiceURI === 'string') state.settings.voiceURI = s.voiceURI;
       if (typeof s.rate === 'number') state.settings.rate = Math.min(1.3, Math.max(0.5, s.rate));
+      if (typeof s.newPerDay === 'number') state.settings.newPerDay = Math.min(50, Math.max(1, Math.round(s.newPerDay)));
     }
   } catch (e) { /* ignore corrupt storage */ }
 }
@@ -177,6 +180,7 @@ function renderVoiceSelect() {
 /* ---------- data loading ---------- */
 async function boot() {
   loadStorage();
+  loadSrs();
   initSpeech();
   try {
     const res = await fetch('data/index.json', { cache: 'no-cache' });
@@ -253,6 +257,7 @@ function renderHome() {
     <div class="progress-card">
       <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
       <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
+      <p class="today-line">النهارده: <b id="dueN">${dueToday()}</b> مراجعة · <b id="newN">${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة</p>
       <p class="batch-note">الدفعة الأولى: ${state.index.length} موضوع و${total} جملة، والباقي بيتضاف على دفعات.</p>
     </div>
     <div class="searchbox">
@@ -290,6 +295,9 @@ function renderHomeCounts() {
     const pct = total ? Math.round((learned / total) * 100) : 0;
     p.textContent = pct + '%'; b.style.width = pct + '%';
   }
+  const dn = $('#dueN'), nn = $('#newN');
+  if (dn) dn.textContent = dueToday();
+  if (nn) nn.textContent = Math.min(newLeft(), state.settings.newPerDay || 10);
 }
 
 async function renderTopic(id) {
@@ -420,27 +428,69 @@ function renderFav() {
   wireSentenceCards();
 }
 
+/* ---------- التكرار المتباعد (لايتنر) ---------- */
+const SRS_INTERVALS = [0, 1, 3, 7, 14, 30];
+function todayKey(d = new Date()) {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+function addDays(key, n) {
+  const [y, m, d] = key.split('-').map(Number);
+  return todayKey(new Date(y, m - 1, d + n));
+}
+function saveSrs() { localStorage.setItem(LS.srs, JSON.stringify(state.srs)); }
+function loadSrs() {
+  try { state.srs = JSON.parse(localStorage.getItem(LS.srs) || '{}') || {}; } catch (e) { state.srs = {}; }
+  // ترحيل: كل جملة كانت متعلمة في النظام القديم تبقى صندوق 5 (مش بنمسح حاجة)
+  const t = todayKey();
+  let changed = false;
+  for (const id of state.learned) {
+    if (!state.srs[id]) { state.srs[id] = { box: 5, due: t, seen: 1, lapses: 0 }; changed = true; }
+  }
+  if (changed) saveSrs();
+}
+function rateSentence(id, kind) {
+  const t = todayKey();
+  const e = state.srs[id] ? { ...state.srs[id] } : { box: 0, due: t, seen: 0, lapses: 0 };
+  e.seen = (e.seen || 0) + 1;
+  if (kind === 'forgot') { e.box = 1; e.lapses = (e.lapses || 0) + 1; }
+  else if (kind === 'know') { e.box = Math.min(5, (e.box || 0) + 1); }
+  e.due = addDays(t, SRS_INTERVALS[e.box] || 0);
+  state.srs[id] = e;
+  saveSrs();
+  if (e.box >= 5) { state.learned.add(id); saveLearned(); }
+  if (typeof bumpStreak === 'function') bumpStreak();
+  return e;
+}
+function dueToday() {
+  const t = todayKey();
+  return Object.keys(state.srs).filter(id => (state.srs[id].due || t) <= t).length;
+}
+function newLeft() { return Math.max(0, totalCount() - Object.keys(state.srs).length); }
+function buildReviewQueue() {
+  const t = todayKey();
+  const all = allSentences();
+  const due = all.filter(s => state.srs[s.id] && (state.srs[s.id].due || t) <= t).map(s => s.id);
+  const fresh = all.filter(s => !state.srs[s.id]).map(s => s.id);
+  const cap = Math.max(1, state.settings.newPerDay || 10);
+  return [...shuffle(due), ...shuffle(fresh).slice(0, cap)];
+}
+
 function renderReview() {
-  setHeader('مراجعة', 'الجمل اللي لسه ما اتعلمتهاش', false);
+  setHeader('مراجعة', 'اللي مستحق النهارده', false);
   setTab('review');
-  const unlearned = allSentences().filter(s => !state.learned.has(s.id));
-  if (!unlearned.length) {
-    main.innerHTML = `<div class="empty"><span class="big">🎉</span>${loadedCount() < totalCount() ? 'بحمّل باقي المواضيع…' : 'خلصت كل الجمل! كل جملة اتعلمتها.'}</div>`;
+  if (!state.review.queue.length) state.review.queue = buildReviewQueue();
+  const id = state.review.queue[0];
+  if (!id) {
+    main.innerHTML = `<div class="empty"><span class="big">🎉</span>${loadedCount() < totalCount()
+      ? 'بحمّل باقي المواضيع…'
+      : 'مفيش حاجة مستحقة النهارده. ارجع بكرة، أو جرّب تاب «تمرين».'}</div>`;
     return;
   }
-  if (!state.review.queue.length || state.review.done) {
-    state.review.queue = shuffle(unlearned.map(s => s.id));
-    state.review.i = 0;
-    state.review.done = false;
-  }
-  const queue = state.review.queue.filter(id => !state.learned.has(id));
-  state.review.queue = queue;
-  if (!queue.length) { state.review.done = true; return renderReview(); }
-  const id = queue[0];
   const s = findSentence(id);
   if (!s) { state.review.queue.shift(); return renderReview(); }
+  const box = state.srs[id] ? state.srs[id].box : 0;
   main.innerHTML = `
-    <p class="sticky-note">${queue.length} جملة لسه. اسمعها، شوف القاعدة، وبعدين قرر.</p>
+    <p class="sticky-note">${state.review.queue.length} جملة في الطابور · ${dueToday()} مستحقة النهارده · صندوق ${box}</p>
     <article class="sent" data-id="${esc(s.id)}">
       <div class="sent-head">
         <div class="sent-txt">
@@ -458,15 +508,23 @@ function renderReview() {
         <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
       </div>
     </article>
-    <div class="sheet-actions" style="margin-top:14px">
-      <button class="btn ghost" id="nextBtn">لسه · اللي بعدها</button>
-      <button class="btn" id="knowBtn">اتعلمتها ✓</button>
+    <div class="sheet-actions rate-row">
+      <button class="btn ghost" id="forgotBtn">نسيتها</button>
+      <button class="btn ghost" id="hardBtn">صعبة</button>
+      <button class="btn" id="knowBtn">عارفها ✓</button>
     </div>`;
   wireSentenceCards(main);
-  $('#knowBtn').onclick = () => { state.learned.add(id); saveLearned(); state.review.queue.shift(); renderReview(); };
-  $('#nextBtn').onclick = () => { state.review.queue.shift(); renderReview(); };
+  const rate = (kind) => {
+    rateSentence(id, kind);
+    state.review.queue.shift();
+    state.review.revealed = false;
+    renderReview();
+  };
+  $('#forgotBtn').onclick = () => rate('forgot');
+  $('#hardBtn').onclick = () => rate('hard');
+  $('#knowBtn').onclick = () => rate('know');
 }
-function nextReview() { state.review.queue.shift(); renderReview(); }
+function nextReview() { state.review.queue.shift(); state.review.revealed = false; renderReview(); }
 function shuffle(a) {
   const arr = a.slice();
   for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; }
@@ -648,6 +706,7 @@ function wireSettings() {
     $('#settingsSheet').hidden = false;
     renderVoiceSelect();
     $('#rateRange').value = state.settings.rate;
+    $('#newPerDay').value = state.settings.newPerDay;
     $('#rateVal').textContent = state.settings.rate.toFixed(1) + '×';
     $('#voiceHint').textContent = state.englishVoice
       ? 'النطق بيجي من صوت الجهاز نفسه، مفيش ملفات صوت. لو الصوت مش عاجبك جرّب صوت تاني.'
@@ -656,6 +715,13 @@ function wireSettings() {
   $('#closeSettings').onclick = () => { $('#settingsSheet').hidden = true; };
   $('#settingsSheet').addEventListener('click', (e) => { if (e.target.id === 'settingsSheet') $('#settingsSheet').hidden = true; });
   $('#voiceSelect').onchange = (e) => { state.settings.voiceURI = e.target.value; saveSettings(); };
+  $('#newPerDay').onchange = (e) => {
+    const n = parseInt(e.target.value, 10);
+    state.settings.newPerDay = Number.isFinite(n) ? Math.min(50, Math.max(1, n)) : 10;
+    e.target.value = state.settings.newPerDay;
+    saveSettings();
+    state.review.queue = [];
+  };
   $('#rateRange').oninput = (e) => {
     state.settings.rate = parseFloat(e.target.value);
     $('#rateVal').textContent = state.settings.rate.toFixed(1) + '×';
