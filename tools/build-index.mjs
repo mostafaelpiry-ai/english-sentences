@@ -1,0 +1,33 @@
+// Builds data/index.json from the topic files. Run after adding or growing a topic file.
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const dataDir = join(root, 'data');
+const ICONS = {
+  greetings: '👋', smalltalk: '☕', polite: '🙏', travel: '✈️', hotel: '🏨',
+  restaurant: '🍽️', shopping: '🛍️', money: '🏦', doctor: '🩺', phone: '📞',
+  work: '💼', directions: '🧭', emergency: '🚨', feelings: '💬', complaints: '😤',
+  time: '🕒', family: '👨‍👩‍👧', numbers: '🔢', weather: '🌤️', study: '📚',
+};
+
+const files = readdirSync(dataDir).filter(f => f.endsWith('.json') && f !== 'index.json').sort();
+const topics = [];
+for (const file of files) {
+  const t = JSON.parse(readFileSync(join(dataDir, file), 'utf8'));
+  topics.push({
+    id: t.id,
+    title: t.title,
+    titleEn: t.titleEn || '',
+    icon: ICONS[t.id] || '💬',
+    file: `data/${file}`,
+    count: (t.sentences || []).length,
+  });
+}
+const ORDER = ['greetings','smalltalk','polite','travel','hotel','restaurant','shopping','money','doctor','phone','work','directions','emergency','feelings','complaints','time','family','numbers','weather','study'];
+const rank = id => { const i = ORDER.indexOf(id); return i === -1 ? 999 : i; };
+topics.sort((a, b) => rank(a.id) - rank(b.id) || a.id.localeCompare(b.id));
+const total = topics.reduce((n, t) => n + t.count, 0);
+writeFileSync(join(dataDir, 'index.json'), JSON.stringify({ version: 1, total, topics }, null, 2) + '\n');
+console.log(`index.json: ${topics.length} topics, ${total} sentences`);

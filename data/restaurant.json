@@ -1,0 +1,412 @@
+{
+  "id": "restaurant",
+  "title": "مطعم وكافيه",
+  "titleEn": "Restaurant and cafe",
+  "sentences": [
+    {
+      "id": "restaurant-001",
+      "en": "A table for two, please.",
+      "ar": "طربيزة لاتنين، لو سمحت.",
+      "ipa": "/ə ˈteɪbl fər tuː pliːz/",
+      "pron": "table الضغط على ta، والـ ble /bl/ في الآخر.",
+      "grammar": "اسم + for + عدد: طلب مختصر، الفعل محذوف.",
+      "usage": "أول حاجة تقولها للمضيف في المطعم."
+    },
+    {
+      "id": "restaurant-002",
+      "en": "Do you have a table by the window?",
+      "ar": "عندكم طربيزة جنب الشباك؟",
+      "ipa": "/duː juː hæv ə ˈteɪbl baɪ ðə ˈwɪndəʊ/",
+      "pron": "window الضغط على win، والـ ow /əʊ/.",
+      "grammar": "by + اسم = جنب، حرف جر للمكان.",
+      "usage": "لو بتحب المكان الهادي، اسأل قبل ما تقعد."
+    },
+    {
+      "id": "restaurant-003",
+      "en": "Could I see the menu, please?",
+      "ar": "ممكن أشوف المنيو، لو سمحت؟",
+      "ipa": "/kʊd aɪ siː ðə ˈmenjuː pliːz/",
+      "pron": "menu الضغط على men، والـ u /juː/.",
+      "grammar": "Could I + مصدر: طلب مؤدب.",
+      "usage": "للويتر بعد ما تقعد."
+    },
+    {
+      "id": "restaurant-004",
+      "en": "What do you recommend?",
+      "ar": "ترشّح إيه؟",
+      "ipa": "/wɒt duː juː ˌrekəˈmend/",
+      "pron": "recommend الضغط على mend، والـ cc /k/ واحدة.",
+      "grammar": "What + do + فاعل + فعل: سؤال مفتوح عن الرأي.",
+      "usage": "للويتر، خصوصاً في مطعم جديد عليك."
+    },
+    {
+      "id": "restaurant-005",
+      "en": "What is the dish of the day?",
+      "ar": "طبق اليوم إيه؟",
+      "ipa": "/wɒt ɪz ðə dɪʃ əv ðə deɪ/",
+      "pron": "dish /dɪʃ/ قصيرة، ومفيش /diːʃ/.",
+      "grammar": "of the day صفة مركبة بتيجي بعد الاسم.",
+      "usage": "في مطاعم بتقدم طبق يومي بسعر أقل."
+    },
+    {
+      "id": "restaurant-006",
+      "en": "Is this dish spicy?",
+      "ar": "الطبق ده حار؟",
+      "ipa": "/ɪz ðɪs dɪʃ ˈspaɪsi/",
+      "pron": "spicy الضغط على spi، والـ c /s/.",
+      "grammar": "Is + اسم + صفة: سؤال عن صفة حاجة.",
+      "usage": "قبل الطلب، مهم لو مش متعوّد على الحار."
+    },
+    {
+      "id": "restaurant-007",
+      "en": "I am allergic to nuts.",
+      "ar": "عندي حساسية من المكسرات.",
+      "ipa": "/aɪm əˈlɜːdʒɪk tuː nʌts/",
+      "pron": "allergic الـ g /dʒ/ والضغط على ler، والـ ts في nuts بتتقال.",
+      "grammar": "allergic to: حرف الجر to ثابت مع allergic.",
+      "usage": "قولها بوضوح قبل الطلب، دي مسألة صحة."
+    },
+    {
+      "id": "restaurant-008",
+      "en": "I do not eat meat.",
+      "ar": "مش باكل لحمة.",
+      "ipa": "/aɪ duː nɒt iːt miːt/",
+      "pron": "meat /miːt/ زي meet، ومفيش /met/.",
+      "grammar": "Present simple منفي: do not + مصدر.",
+      "usage": "للويتر، بسيطة ومفهومة أكتر من I am vegetarian."
+    },
+    {
+      "id": "restaurant-009",
+      "en": "Does this contain pork?",
+      "ar": "ده فيه لحم خنزير؟",
+      "ipa": "/dʌz ðɪs kənˈteɪn pɔːk/",
+      "pron": "contain الضغط على tain، وpork /pɔːk/.",
+      "grammar": "Does + فاعل + مصدر: سؤال Present simple.",
+      "usage": "سؤال مهم جداً في بلاد أجنبية."
+    },
+    {
+      "id": "restaurant-010",
+      "en": "Could I have the chicken, please?",
+      "ar": "ممكن الفراخ، لو سمحت؟",
+      "ipa": "/kʊd aɪ hæv ðə ˈtʃɪkɪn pliːz/",
+      "pron": "chicken الـ ch /tʃ/ والـ ck /k/، فالكلمة فيها صوتين مختلفين.",
+      "grammar": "Could I have + اسم: الطلب المؤدب في المطعم.",
+      "usage": "أسهل صيغة طلب، بتشتغل في أي مطعم."
+    },
+    {
+      "id": "restaurant-011",
+      "en": "I will have the same.",
+      "ar": "هطلب نفس الحاجة.",
+      "ipa": "/aɪl hæv ðə seɪm/",
+      "pron": "same /seɪm/، ومفيش /sæm/.",
+      "grammar": "will + مصدر: قرار في لحظة الكلام.",
+      "usage": "لما حد معاك طلب حاجة وعاجبتك."
+    },
+    {
+      "id": "restaurant-012",
+      "en": "Could I have some water, please?",
+      "ar": "ممكن مياه، لو سمحت؟",
+      "ipa": "/kʊd aɪ hæv sʌm ˈwɔːtər pliːz/",
+      "pron": "water الـ a /ɔː/، والـ t خفيفة شبه d في الأمريكي.",
+      "grammar": "some مع الأسماء غير المعدودة زي water.",
+      "usage": "للويتر في أي وقت."
+    },
+    {
+      "id": "restaurant-013",
+      "en": "One coffee and one tea, please.",
+      "ar": "قهوة واحدة وشاي واحد، لو سمحت.",
+      "ipa": "/wʌn ˈkɒfi ənd wʌn tiː pliːz/",
+      "pron": "coffee الضغط على co، والـ ff /f/ واحدة.",
+      "grammar": "العدد قبل الاسم، والاسم مفرد في الطلب المختصر.",
+      "usage": "في الكافيه، أسرع من جملة كاملة."
+    },
+    {
+      "id": "restaurant-014",
+      "en": "Could I get this without onions?",
+      "ar": "ممكن من غير بصل؟",
+      "ipa": "/kʊd aɪ ɡet ðɪs wɪˈðaʊt ˈʌnjənz/",
+      "pron": "onions الضغط على on، والـ ion /jən/.",
+      "grammar": "without + اسم: نفي وجود حاجة.",
+      "usage": "قبل الطلب، بعض المطاعم بتوافق."
+    },
+    {
+      "id": "restaurant-015",
+      "en": "Could you make it less spicy?",
+      "ar": "ممكن تخليها أقل حرارة؟",
+      "ipa": "/kʊd juː meɪk ɪt les ˈspaɪsi/",
+      "pron": "less /les/ قصيرة، ومفيش /liːs/.",
+      "grammar": "make + مفعول + صفة: الفعل make مع وصف النتيجة.",
+      "usage": "للمطبخ عن طريق الويتر، قبل التحضير."
+    },
+    {
+      "id": "restaurant-016",
+      "en": "How long will the food take?",
+      "ar": "الأكل هياخد قد إيه؟",
+      "ipa": "/haʊ lɒŋ wɪl ðə fuːd teɪk/",
+      "pron": "food /fuːd/ طويلة، ومفيش /fʊd/.",
+      "grammar": "How long + will + فاعل + take: سؤال عن المدة.",
+      "usage": "لو مستعجل، أو المطعم زحمة."
+    },
+    {
+      "id": "restaurant-017",
+      "en": "Excuse me, I think this is not what I ordered.",
+      "ar": "عن إذنك، أظن ده مش اللي طلبته.",
+      "ipa": "/ɪkˈskjuːz miː aɪ θɪŋk ðɪs ɪz nɒt wɒt aɪ ˈɔːdəd/",
+      "pron": "ordered الضغط على or، والـ ed /d/ بعد /r/.",
+      "grammar": "I think + جملة: بتلطّف الاعتراض.",
+      "usage": "لما الطلب ييجي غلط، بأدب مش بزعيق."
+    },
+    {
+      "id": "restaurant-018",
+      "en": "My order has not arrived yet.",
+      "ar": "طلبي ما وصلش لسه.",
+      "ipa": "/maɪ ˈɔːdər hæz nɒt əˈraɪvd jet/",
+      "pron": "yet /jet/ في الآخر، وarrived الـ ed /d/.",
+      "grammar": "Present perfect منفي + yet: حاجة مستنية لسه.",
+      "usage": "بعد انتظار طويل، للويتر."
+    },
+    {
+      "id": "restaurant-019",
+      "en": "This is cold.",
+      "ar": "ده بارد.",
+      "ipa": "/ðɪs ɪz kəʊld/",
+      "pron": "cold /kəʊld/ فيها /l/ قبل /d/، مش /kɔːd/.",
+      "grammar": "This is + صفة: جملة وصف قصيرة.",
+      "usage": "للويتر، وبتفتح باب طلب التسخين أو التغيير."
+    },
+    {
+      "id": "restaurant-020",
+      "en": "Could you warm it up?",
+      "ar": "ممكن تسخّنه؟",
+      "ipa": "/kʊd juː wɔːm ɪt ʌp/",
+      "pron": "warm /wɔːm/، وup /ʌp/ في الآخر.",
+      "grammar": "warm up فعل مركب، الضمير في النص.",
+      "usage": "لما الأكل ييجي بارد."
+    },
+    {
+      "id": "restaurant-021",
+      "en": "Everything was delicious.",
+      "ar": "كل حاجة كانت لذيذة.",
+      "ipa": "/ˈevriθɪŋ wɒz dɪˈlɪʃəs/",
+      "pron": "delicious الضغط على li، والـ cious /ʃəs/.",
+      "grammar": "was ماضي لأن الأكل خلص، والصفة بعد الفعل.",
+      "usage": "للمضيف أو الشيف، بتفرحهم بجد."
+    },
+    {
+      "id": "restaurant-022",
+      "en": "Could we have the bill, please?",
+      "ar": "ممكن الحساب، لو سمحت؟",
+      "ipa": "/kʊd wiː hæv ðə bɪl pliːz/",
+      "pron": "bill /bɪl/ قصيرة، ومفيش /biːl/.",
+      "grammar": "Could we have + اسم: طلب جماعي مؤدب.",
+      "usage": "في مصر: الحساب. في أمريكا: the check."
+    },
+    {
+      "id": "restaurant-023",
+      "en": "Can we pay separately?",
+      "ar": "ممكن ندفع كل واحد لوحده؟",
+      "ipa": "/kæn wiː peɪ ˈseprətli/",
+      "pron": "separately الضغط على se، والـ a في النص ساكتة تقريباً.",
+      "grammar": "separately ظرف، مكانه آخر الجملة.",
+      "usage": "مع أصحاب، بيوفّر إحراج تقسيم الحساب."
+    },
+    {
+      "id": "restaurant-024",
+      "en": "Is service included?",
+      "ar": "الخدمة شاملة؟",
+      "ipa": "/ɪz ˈsɜːvɪs ɪnˈkluːdɪd/",
+      "pron": "service الضغط على ser، والـ ed في included /ɪd/.",
+      "grammar": "مبني للمجهول: is + التصريف التالت.",
+      "usage": "قبل ما تضيف بخشيش، خصوصاً في أوروبا."
+    },
+    {
+      "id": "restaurant-025",
+      "en": "Keep the change.",
+      "ar": "خلي الباقي.",
+      "ipa": "/kiːp ðə tʃeɪndʒ/",
+      "pron": "change الـ ch /tʃ/ والـ a /eɪ/، ومفيش /g/ في الآخر.",
+      "grammar": "فعل أمر + مفعول: تعبير ثابت للبخشيش.",
+      "usage": "وانت بتدفع كاش للويتر أو السواق."
+    },
+    {
+      "id": "restaurant-026",
+      "en": "Do you take cards?",
+      "ar": "بتقبلوا كروت؟",
+      "ipa": "/duː juː teɪk kɑːdz/",
+      "pron": "cards الـ ds /dz/، ومفيش /ts/.",
+      "grammar": "take cards تعبير ثابت، من غير the.",
+      "usage": "قبل الطلب، لو مش معاك كاش."
+    },
+    {
+      "id": "restaurant-027",
+      "en": "Could I get a takeaway box?",
+      "ar": "ممكن علبة تيك أواي؟",
+      "ipa": "/kʊd aɪ ɡet ə ˈteɪkəweɪ bɒks/",
+      "pron": "takeaway الضغط على take، والمقطع التاني /əweɪ/.",
+      "grammar": "takeaway صفة قبل الاسم، بتوصف الأكل للخارج.",
+      "usage": "لما الأكل يفضل، اطلبها من غير حرج."
+    },
+    {
+      "id": "restaurant-028",
+      "en": "I would like to order for delivery.",
+      "ar": "عايز أطلب دليفري.",
+      "ipa": "/aɪ wʊd laɪk tuː ˈɔːdər fər dɪˈlɪvəri/",
+      "pron": "delivery الضغط على liv، والـ e في الأول /ɪ/.",
+      "grammar": "order for + نوع الخدمة: حرف الجر for.",
+      "usage": "على التليفون أو في المطعم."
+    },
+    {
+      "id": "restaurant-029",
+      "en": "What is your phone number for delivery?",
+      "ar": "رقمكم للتوصيل إيه؟",
+      "ipa": "/wɒt ɪz jɔːr fəʊn ˈnʌmbər fər dɪˈlɪvəri/",
+      "pron": "number الـ b ساكتة خالص، فبتتقال /ˈnʌmər/.",
+      "grammar": "What is + اسم: سؤال عن معلومة.",
+      "usage": "لو بتطلب من مطعم مش مسجل عندك."
+    },
+    {
+      "id": "restaurant-030",
+      "en": "Do you deliver to this area?",
+      "ar": "بتوصلوا للمنطقة دي؟",
+      "ipa": "/duː juː dɪˈlɪvər tuː ðɪs ˈeəriə/",
+      "pron": "area الضغط على ea، وفيه /ɪə/ في الآخر.",
+      "grammar": "deliver to + مكان: حرف الجر to مع الفعل.",
+      "usage": "قبل ما تعمل أوردر، بتوفّر وقت."
+    },
+    {
+      "id": "restaurant-031",
+      "en": "How much is the delivery fee?",
+      "ar": "رسوم التوصيل بكام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ðə dɪˈlɪvəri fiː/",
+      "pron": "fee /fiː/ طويلة، ومفيش /feɪ/.",
+      "grammar": "How much is + اسم: سؤال عن السعر.",
+      "usage": "قبل تأكيد الطلب، عشان تعرف التكلفة الكاملة."
+    },
+    {
+      "id": "restaurant-032",
+      "en": "Could we sit outside?",
+      "ar": "ممكن نقعد بره؟",
+      "ipa": "/kʊd wiː sɪt aʊtˈsaɪd/",
+      "pron": "outside الضغط على side، والـ ou /aʊ/.",
+      "grammar": "sit + ظرف مكان، من غير حرف جر.",
+      "usage": "في كافيه أو مطعم فيه جلسة خارجية."
+    },
+    {
+      "id": "restaurant-033",
+      "en": "Is this seat free?",
+      "ar": "الكرسي ده فاضي؟",
+      "ipa": "/ɪz ðɪs siːt friː/",
+      "pron": "free /friː/ فيها /fr/ ورا بعض.",
+      "grammar": "Is + اسم + صفة: سؤال عن حالة.",
+      "usage": "قبل ما تقعد جنب حد في كافيه زحمة."
+    },
+    {
+      "id": "restaurant-034",
+      "en": "We are ready to order.",
+      "ar": "إحنا جاهزين نطلب.",
+      "ipa": "/wɪər ˈredi tuː ˈɔːdər/",
+      "pron": "we are بتتوصل /wɪər/، وready الضغط على re.",
+      "grammar": "be ready + to + مصدر: الاستعداد لفعل.",
+      "usage": "لما الويتر يعدّي عليكم."
+    },
+    {
+      "id": "restaurant-035",
+      "en": "I am still deciding.",
+      "ar": "لسه بختار.",
+      "ipa": "/aɪm stɪl dɪˈsaɪdɪŋ/",
+      "pron": "deciding الضغط على ci، والـ ng /ŋ/ من غير g.",
+      "grammar": "Present continuous لحاجة بتحصل دلوقتي.",
+      "usage": "لما الويتر يستعجلك، بأدب."
+    },
+    {
+      "id": "restaurant-036",
+      "en": "Could I have some more bread?",
+      "ar": "ممكن عيش زيادة؟",
+      "ipa": "/kʊd aɪ hæv sʌm mɔːr bred/",
+      "pron": "bread الـ ea /e/ قصيرة، ومفيش /briːd/.",
+      "grammar": "more + اسم غير معدود: طلب كمية إضافية.",
+      "usage": "في مطعم بيقدم عيش مجاني."
+    },
+    {
+      "id": "restaurant-037",
+      "en": "No ice, please.",
+      "ar": "من غير تلج، لو سمحت.",
+      "ipa": "/nəʊ aɪs pliːz/",
+      "pron": "ice /aɪs/ فيها /aɪ/ و/s/، ومفيش /iːs/.",
+      "grammar": "No + اسم: نفي مختصر في الطلبات.",
+      "usage": "في مصر الناس بتحب من غير تلج، بره العكس."
+    },
+    {
+      "id": "restaurant-038",
+      "en": "Could I have the dessert menu?",
+      "ar": "ممكن منيو الحلويات؟",
+      "ipa": "/kʊd aɪ hæv ðə dɪˈzɜːt ˈmenjuː/",
+      "pron": "dessert الـ ss /z/ والضغط على sert، عكس desert.",
+      "grammar": "اسم + اسم: الأول بيوصف التاني.",
+      "usage": "بعد الأكل الرئيسي."
+    },
+    {
+      "id": "restaurant-039",
+      "en": "What flavours do you have?",
+      "ar": "عندكم إيه نكهات؟",
+      "ipa": "/wɒt ˈfleɪvərz duː juː hæv/",
+      "pron": "flavours الضغط على fla، والـ s /z/.",
+      "grammar": "What + اسم جمع + do you have: سؤال عن الاختيارات.",
+      "usage": "في محل آيس كريم أو عصير."
+    },
+    {
+      "id": "restaurant-040",
+      "en": "Could you bring me a fork?",
+      "ar": "ممكن تجيبلي شوكة؟",
+      "ipa": "/kʊd juː brɪŋ miː ə fɔːk/",
+      "pron": "bring الـ ng /ŋ/، وfork الـ or /ɔː/.",
+      "grammar": "bring + شخص + شيء: الفعل بياخد مفعولين.",
+      "usage": "لما الأدوات ناقصة على الطربيزة."
+    },
+    {
+      "id": "restaurant-041",
+      "en": "This is too salty.",
+      "ar": "ده مالح أوي.",
+      "ipa": "/ðɪs ɪz tuː ˈsɔːlti/",
+      "pron": "salty الـ al /ɔːl/، والـ l بتتقال.",
+      "grammar": "too + صفة: أكتر من المقبول، مختلفة عن very.",
+      "usage": "شكوى هادية، ممكن تطلب بديل."
+    },
+    {
+      "id": "restaurant-042",
+      "en": "It is on me.",
+      "ar": "الحساب عليّا.",
+      "ipa": "/ɪts ɒn miː/",
+      "pron": "on me بتتوصل /ɒnmi/ في الكلام السريع.",
+      "grammar": "on + ضمير: تعبير ثابت معناه «أنا هادفع».",
+      "usage": "مع أصحاب، بتبان كريمة ومحترمة."
+    },
+    {
+      "id": "restaurant-043",
+      "en": "Let us split the bill.",
+      "ar": "خلينا نقسم الحساب.",
+      "ipa": "/lets splɪt ðə bɪl/",
+      "pron": "split فيها /spl/ تلات أصوات ورا بعض، خد وقتك.",
+      "grammar": "Let us + مصدر: اقتراح جماعي.",
+      "usage": "بين الأصحاب، أوضح من محاولة دفع كل واحد."
+    },
+    {
+      "id": "restaurant-044",
+      "en": "Thank you, it was a lovely meal.",
+      "ar": "شكراً، الأكل كان حلو.",
+      "ipa": "/θæŋk juː ɪt wɒz ə ˈlʌvli miːl/",
+      "pron": "meal /miːl/ طويلة، وlovely الضغط على love.",
+      "grammar": "was + صفة + اسم: تقييم تجربة كاملة.",
+      "usage": "وانت ماشي، للمضيف أو الويتر."
+    },
+    {
+      "id": "restaurant-045",
+      "en": "Could you call us a taxi, please?",
+      "ar": "ممكن تناديلنا تاكسي، لو سمحت؟",
+      "ipa": "/kʊd juː kɔːl ʌs ə ˈtæksi pliːz/",
+      "pron": "call us بتتوصل /ˈkɔːləs/، وtaxi الضغط على tax.",
+      "grammar": "call + شخص + شيء: الفعل بياخد مفعولين.",
+      "usage": "بعد الأكل، من المطعم أو الكافيه."
+    }
+  ]
+}

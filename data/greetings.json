@@ -1,0 +1,412 @@
+{
+  "id": "greetings",
+  "title": "تحيات وتعريف",
+  "titleEn": "Greetings and introductions",
+  "sentences": [
+    {
+      "id": "greetings-001",
+      "en": "Hi, how are you?",
+      "ar": "أهلاً، إزيك؟",
+      "ipa": "/haɪ haʊ ɑːr juː/",
+      "pron": "are بتتقال /ɑːr/ واضحة في السؤال، والضغط بيقع على how وyou.",
+      "grammar": "سؤال بـ How + فعل to be: الفعل بيتقدّم على الفاعل، فبتقول are you مش you are.",
+      "usage": "لصاحبك أو زميل قريب. مع حد رسمي جداً: How are you today?"
+    },
+    {
+      "id": "greetings-002",
+      "en": "Good morning.",
+      "ar": "صباح الخير.",
+      "ipa": "/ɡʊd ˈmɔːnɪŋ/",
+      "pron": "morning الـ ng /ŋ/ من غير g خالص، والـ oo في good /ʊ/ قصيرة.",
+      "grammar": "تحية ثابتة من غير فعل؛ بتتقال لوحدها كجملة كاملة.",
+      "usage": "من الصبح لحد الضهر، رسمي أو ودّي."
+    },
+    {
+      "id": "greetings-003",
+      "en": "Good evening.",
+      "ar": "مساء الخير.",
+      "ipa": "/ɡʊd ˈiːvnɪŋ/",
+      "pron": "evening الضغط على eve، والـ ng /ŋ/ من غير g.",
+      "grammar": "Good + اسم الفترة (morning/afternoon/evening) من غير حرف جر.",
+      "usage": "بعد المغرب. مع الأصحاب ممكن تقول Hi عادي."
+    },
+    {
+      "id": "greetings-004",
+      "en": "Nice to meet you.",
+      "ar": "تشرّفنا.",
+      "ipa": "/naɪs tuː miːt juː/",
+      "pron": "meet /miːt/ بـ /iː/ طويلة، وyou بتتقال /jə/ خفيفة في الكلام السريع.",
+      "grammar": "Nice + to + مصدر: تعبير ثابت للتعريف أول مرة.",
+      "usage": "أول مرة تقابل حد، في الشغل أو أي مكان رسمي."
+    },
+    {
+      "id": "greetings-005",
+      "en": "Nice to meet you too.",
+      "ar": "الشرف ليّا.",
+      "ipa": "/naɪs tuː miːt juː tuː/",
+      "pron": "too /tuː/ طويلة، والجملة بتتقال بضغط على nice وtoo.",
+      "grammar": "too في آخر الجملة معناها «أنا كمان».",
+      "usage": "رد لازم على Nice to meet you. لو سبتها من غير رد بتبان جاف."
+    },
+    {
+      "id": "greetings-006",
+      "en": "What is your name?",
+      "ar": "اسمك إيه؟",
+      "ipa": "/wɒt ɪz jɔːr neɪm/",
+      "pron": "name /neɪm/ بـ /eɪ/، ومفيش /næm/.",
+      "grammar": "سؤال بـ What + is، والفاعل بيجي بعد الفعل.",
+      "usage": "عادي مع أي حد في سنك. مع حد أكبر: May I ask your name?"
+    },
+    {
+      "id": "greetings-007",
+      "en": "My name is Ahmed.",
+      "ar": "اسمي أحمد.",
+      "ipa": "/maɪ neɪm ɪz ˈɑːhmed/",
+      "pron": "Ahmed /ˈɑːhmed/ بـ /h/ مسموعة، ومفيش /æ/.",
+      "grammar": "My + اسم + is: ملكية بسيطة من غير فعل مساعد.",
+      "usage": "رسمي شوية. في الكلام العادي الناس بتقول I am Ahmed."
+    },
+    {
+      "id": "greetings-008",
+      "en": "I am Ahmed.",
+      "ar": "أنا أحمد.",
+      "ipa": "/aɪ æm ˈɑːhmed/",
+      "pron": "I am بتتوصل /aɪm/ في الكلام الطبيعي.",
+      "grammar": "اختصار I am لـ I'm؛ الضمير والفعل بيتجمعوا في كلمة واحدة.",
+      "usage": "الطبيعي في الكلام اليومي، أخف من My name is."
+    },
+    {
+      "id": "greetings-009",
+      "en": "This is my friend, Sara.",
+      "ar": "دي صاحبتي سارة.",
+      "ipa": "/ðɪs ɪz maɪ frend ˈsɑːrə/",
+      "pron": "friend الـ ie /e/ قصيرة، ومفيش /friːnd/؛ this الـ th /ð/.",
+      "grammar": "This is + شخص: طريقة التعريف بحد واقف معاك.",
+      "usage": "لما بتعرّف حد بحد تاني وانتم واقفين مع بعض."
+    },
+    {
+      "id": "greetings-010",
+      "en": "How is it going?",
+      "ar": "الدنيا ماشية إزاي؟",
+      "ipa": "/haʊ ɪz ɪt ˈɡəʊɪŋ/",
+      "pron": "going الـ ng /ŋ/، والجملة كلها بتتقال /haʊzɪt ˈɡəʊɪŋ/ سريعة.",
+      "grammar": "it هنا فاعل وهمي، مش بيشاور على حاجة معينة.",
+      "usage": "ودّي جداً، للأصحاب والزمايل القريبين. مش لمدير أول مرة."
+    },
+    {
+      "id": "greetings-011",
+      "en": "Long time no see.",
+      "ar": "بقالنا كتير ما شفناش.",
+      "ipa": "/lɒŋ taɪm nəʊ siː/",
+      "pron": "long الـ ng /ŋ/ من غير g، وno /nəʊ/ مش /nuː/.",
+      "grammar": "تعبير ثابت من غير قاعدة؛ معناه الحرفي «وقت طويل بدون رؤية».",
+      "usage": "لحد بقالك فترة مش شايفه، صاحب قديم أو زميل سابق."
+    },
+    {
+      "id": "greetings-012",
+      "en": "What is up?",
+      "ar": "في إيه؟ أخبارك؟",
+      "ipa": "/wɒt ɪz ʌp/",
+      "pron": "في الكلام السريع بتبقى /wɒts ʌp/، والـ up /ʌp/ قصيرة.",
+      "grammar": "سؤال قصير جداً؛ الرد عليه مش لازم تفاصيل.",
+      "usage": "بين الأصحاب بس. في الشغل بيبان قليل الأدب."
+    },
+    {
+      "id": "greetings-013",
+      "en": "Not much, you?",
+      "ar": "مفيش جديد، وانت؟",
+      "ipa": "/nɒt mʌtʃ juː/",
+      "pron": "much /mʌtʃ/ بـ /tʃ/، ومفيش /k/.",
+      "grammar": "you? اختصار لـ What about you? في الكلام السريع.",
+      "usage": "رد على What is up. قول جملة قصيرة واسأل عنه."
+    },
+    {
+      "id": "greetings-014",
+      "en": "Good to see you again.",
+      "ar": "نوّرت تاني.",
+      "ipa": "/ɡʊd tuː siː juː əˈɡen/",
+      "pron": "again الضغط على gen، والـ ai /e/ مش /eɪ/.",
+      "grammar": "Good + to + مصدر: تعبير عن الشعور وقت اللقاء.",
+      "usage": "لما تقابل حد شفته قبل كده، رسمي أو ودّي."
+    },
+    {
+      "id": "greetings-015",
+      "en": "Have a nice day.",
+      "ar": "يوم سعيد.",
+      "ipa": "/hæv ə naɪs deɪ/",
+      "pron": "have a بتتوصل /ˈhævə/، وday /deɪ/.",
+      "grammar": "Have + a + اسم: صيغة تمنّي من غير فاعل ظاهر.",
+      "usage": "وانت ماشي من مكان، لكاشير أو زميل بعيد. مش للأصحاب القريبين."
+    },
+    {
+      "id": "greetings-016",
+      "en": "See you later.",
+      "ar": "أشوفك بعدين.",
+      "ipa": "/ˈsiː juː ˈleɪtər/",
+      "pron": "later الـ t خفيفة شبه d في الأمريكي، والـ er /ər/.",
+      "grammar": "See you + وقت: حذف I will عادي جداً في الكلام.",
+      "usage": "وداع بين زمايل أو أصحاب هيتقابلوا تاني قريب."
+    },
+    {
+      "id": "greetings-017",
+      "en": "See you tomorrow.",
+      "ar": "أشوفك بكرة.",
+      "ipa": "/ˈsiː juː təˈmɒrəʊ/",
+      "pron": "tomorrow الضغط على mor، والمقطع التاني /rəʊ/ خفيف.",
+      "grammar": "نفس صيغة See you + ظرف الزمن.",
+      "usage": "لو متأكد إنكم هتتقابلوا بكرة. لو مش متأكد قول See you soon."
+    },
+    {
+      "id": "greetings-018",
+      "en": "Goodbye.",
+      "ar": "سلام.",
+      "ipa": "/ˌɡʊdˈbaɪ/",
+      "pron": "الضغط على bye، والـ d في النص بتتقال خفيفة.",
+      "grammar": "كلمة وداع رسمية، مفيش فعل فيها.",
+      "usage": "رسمي أو محايد. مع الأصحاب: Bye أو See you."
+    },
+    {
+      "id": "greetings-019",
+      "en": "Bye for now.",
+      "ar": "سلام مؤقت.",
+      "ipa": "/baɪ fər naʊ/",
+      "pron": "for بتتقال /fər/ خفيفة، وnow /naʊ/.",
+      "grammar": "for now = دلوقتي، بيفتح الباب إنكم هتتكلموا تاني.",
+      "usage": "قفل مكالمة أو شات وانت هترجع تكمل بعدين."
+    },
+    {
+      "id": "greetings-020",
+      "en": "Take care.",
+      "ar": "خلي بالك من نفسك.",
+      "ipa": "/teɪk keər/",
+      "pron": "care فيها /eər/، ومفيش /kɑːr/.",
+      "grammar": "فعل أمر Take + مفعول؛ تعبير وداع دافئ.",
+      "usage": "وداع ودّي مع حد بتحبه أو حد مسافر."
+    },
+    {
+      "id": "greetings-021",
+      "en": "Say hello to your family.",
+      "ar": "سلّم على أهلك.",
+      "ipa": "/seɪ həˈləʊ tuː jɔːr ˈfæməli/",
+      "pron": "family بتتقال تلات مقاطع /ˈfæməli/، والـ i في النص ساكتة.",
+      "grammar": "Say + hello + to + شخص: فعل أمر مع حرف الجر to.",
+      "usage": "ودّي، لحد عارف أهله. مش لزميل شغل بعيد."
+    },
+    {
+      "id": "greetings-022",
+      "en": "Please say hi to Mona for me.",
+      "ar": "سلّملي على منى.",
+      "ipa": "/pliːz seɪ haɪ tuː ˈməʊnə fər miː/",
+      "pron": "Mona الضغط على Mo، والـ o /əʊ/.",
+      "grammar": "for me هنا معناها «نيابة عني».",
+      "usage": "لما تعرف إنه هيتقابل مع حد انت تعرفه."
+    },
+    {
+      "id": "greetings-023",
+      "en": "I am sorry I am late.",
+      "ar": "آسف إني اتأخرت.",
+      "ipa": "/aɪm ˈsɒri aɪm leɪt/",
+      "pron": "I am بتتقال /aɪm/ مرتين، والـ sorry /ˈsɒri/ بـ /ɒ/.",
+      "grammar": "I am sorry + جملة كاملة، من غير that.",
+      "usage": "في الشغل أو ميعاد. لو التأخير كبير ضيف السبب."
+    },
+    {
+      "id": "greetings-024",
+      "en": "No problem.",
+      "ar": "مفيش مشكلة.",
+      "ipa": "/nəʊ ˈprɒbləm/",
+      "pron": "problem الضغط على prob، والـ ble /bləm/.",
+      "grammar": "تعبير اسمي منفي؛ رد قصير على اعتذار.",
+      "usage": "رد عادي ومريح. في موقف رسمي جداً: That is quite all right."
+    },
+    {
+      "id": "greetings-025",
+      "en": "Excuse me.",
+      "ar": "لو سمحت / عن إذنك.",
+      "ipa": "/ɪkˈskjuːz miː/",
+      "pron": "excuse الـ x /ks/ والـ s /z/، والضغط على scuse.",
+      "grammar": "فعل أمر؛ بيستخدم للفت الانتباه مش للاعتذار الحقيقي.",
+      "usage": "قبل ما تسأل حد غريب أو تعدّي في زحمة."
+    },
+    {
+      "id": "greetings-026",
+      "en": "Pardon?",
+      "ar": "نعم؟ مش سامعك.",
+      "ipa": "/ˈpɑːdn/",
+      "pron": "pardon الـ t في النص ساكتة في النطق، فبتتقال /ˈpɑːdn/.",
+      "grammar": "كلمة واحدة بديلة لـ What did you say? بشكل مؤدب.",
+      "usage": "لما متسمعش حد. مع الأصحاب: Sorry? أو What?"
+    },
+    {
+      "id": "greetings-027",
+      "en": "How do you do?",
+      "ar": "تشرّفنا (رسمي جداً).",
+      "ipa": "/haʊ duː juː duː/",
+      "pron": "do you بتتوصل /dʒə/ في الكلام السريع، فبتبقى /haʊ dʒə duː/.",
+      "grammar": "سؤال شكلي؛ الرد عليه بنفس الجملة، مش بيسأل عن الحال فعلاً.",
+      "usage": "مقابلات رسمية قديمة الطراز. مش مستخدمة كتير في الكلام اليومي."
+    },
+    {
+      "id": "greetings-028",
+      "en": "It is nice to finally meet you.",
+      "ar": "أخيراً اتشرفنا بيك.",
+      "ipa": "/ɪts naɪs tuː ˈfaɪnəli miːt juː/",
+      "pron": "finally الضغط على fi، والمقطع التاني /əli/ سريع.",
+      "grammar": "finally ظرف، مكانه قبل الفعل أو في آخر الجملة.",
+      "usage": "لما تكونوا اتكلمتوا أونلاين كتير وأول مرة تتقابلوا."
+    },
+    {
+      "id": "greetings-029",
+      "en": "I have heard a lot about you.",
+      "ar": "سمعت عنك كتير.",
+      "ipa": "/aɪ həv hɜːd ə lɒt əˈbaʊt juː/",
+      "pron": "heard فيها /ɜː/، ومفيش /hɪəd/.",
+      "grammar": "Present perfect: have + heard، خبرة من الماضي ليها أثر دلوقتي.",
+      "usage": "مجاملة في الشغل أو العيلة. لازم تكون صادق شوية."
+    },
+    {
+      "id": "greetings-030",
+      "en": "How do you know each other?",
+      "ar": "انتو تعرفوا بعض منين؟",
+      "ipa": "/haʊ duː juː nəʊ iːtʃ ˈʌðər/",
+      "pron": "know الـ k ساكتة، وeach other بتتوصل في الكلام.",
+      "grammar": "each other = بعض، ضمير متبادل مش بياخد s.",
+      "usage": "سؤال عادي في تجمع، مش شخصي أوي."
+    },
+    {
+      "id": "greetings-031",
+      "en": "We work together.",
+      "ar": "إحنا زمايل شغل.",
+      "ipa": "/wiː wɜːk təˈɡeðər/",
+      "pron": "work الـ or /ɜː/، وtogether الضغط على ge والـ th /ð/.",
+      "grammar": "Present simple للتعبير عن حالة مستمرة، مش فعل بيحصل دلوقتي.",
+      "usage": "رد على سؤال العلاقة بينك وبين حد."
+    },
+    {
+      "id": "greetings-032",
+      "en": "We went to school together.",
+      "ar": "كنا في نفس المدرسة.",
+      "ipa": "/wiː went tuː skuːl təˈɡeðər/",
+      "pron": "school الـ ch /k/ والـ oo /uː/.",
+      "grammar": "Past simple: went، ماضي مخلص ملهوش علاقة بالحاضر.",
+      "usage": "رد على نفس السؤال، بيوضح علاقة قديمة."
+    },
+    {
+      "id": "greetings-033",
+      "en": "Have we met before?",
+      "ar": "اتقابلنا قبل كده؟",
+      "ipa": "/hæv wiː met bɪˈfɔːr/",
+      "pron": "before الضغط على fore، والـ o /ɔː/.",
+      "grammar": "Present perfect في سؤال؛ before بتيجي في آخر الجملة.",
+      "usage": "لما تحس إنك شفت حد ومش متأكد. بأدب مش بمواجهة."
+    },
+    {
+      "id": "greetings-034",
+      "en": "You look familiar.",
+      "ar": "شكلك مألوف.",
+      "ipa": "/juː lʊk fəˈmɪliər/",
+      "pron": "familiar الضغط على mil، والـ a في النص /ɪ/.",
+      "grammar": "look + صفة: فعل إحساس، مش بياخد to be.",
+      "usage": "نفس الموقف. خليها خفيفة ومتبانش تعرّف."
+    },
+    {
+      "id": "greetings-035",
+      "en": "I did not catch your name.",
+      "ar": "مسمعتش اسمك.",
+      "ipa": "/aɪ dɪd nɒt kætʃ jɔːr neɪm/",
+      "pron": "catch الـ tch /tʃ/، ومفيش /k/ في الآخر.",
+      "grammar": "did not + مصدر: النفي في الماضي بيرجّع الفعل لأصله.",
+      "usage": "بأدب لما تنسى الاسم أو مسمعتوش كويس."
+    },
+    {
+      "id": "greetings-036",
+      "en": "It is Ahmed, right?",
+      "ar": "أحمد، صح؟",
+      "ipa": "/ɪts ˈɑːhmed raɪt/",
+      "pron": "right الـ gh ساكتة، فبتتقال /raɪt/ زي write.",
+      "grammar": "tag question قصير في الآخر للتأكيد، مش سؤال حقيقي.",
+      "usage": "لما تتأكد من اسم حد قبل ما تستخدمه."
+    },
+    {
+      "id": "greetings-037",
+      "en": "How do you spell that?",
+      "ar": "بتتهجى إزاي؟",
+      "ipa": "/haʊ duː juː spel ðæt/",
+      "pron": "spell فيها /sp/ في الأول، والـ ll /l/ واحدة.",
+      "grammar": "How + do + فاعل + فعل: سؤال عن الطريقة.",
+      "usage": "لما حد يقول اسم أو عنوان غريب محتاج تكتبه."
+    },
+    {
+      "id": "greetings-038",
+      "en": "Could you repeat that, please?",
+      "ar": "ممكن تعيد، لو سمحت؟",
+      "ipa": "/kʊd juː rɪˈpiːt ðæt pliːz/",
+      "pron": "could الـ l ساكتة، وrepeat الضغط على peat.",
+      "grammar": "Could you + مصدر: طلب مؤدب أكتر من Can you.",
+      "usage": "في مكالمة أو مكان فيه دوشة. please بتفرق كتير."
+    },
+    {
+      "id": "greetings-039",
+      "en": "Welcome!",
+      "ar": "أهلاً بيك!",
+      "ipa": "/ˈwelkəm/",
+      "pron": "welcome الضغط على wel، والـ o في الآخر /ə/ خفيفة.",
+      "grammar": "كلمة ترحيب بتتقال لوحدها، مفيش فعل.",
+      "usage": "لما حد يدخل بيتك أو مكتبك أو مكانك."
+    },
+    {
+      "id": "greetings-040",
+      "en": "Make yourself at home.",
+      "ar": "اعتبر نفسك في بيتك.",
+      "ipa": "/meɪk jɔːˈself ət həʊm/",
+      "pron": "yourself الضغط على self، وat home بتتوصل /əˈtəʊm/.",
+      "grammar": "فعل أمر + ضمير انعكاسي yourself؛ تعبير ثابت للضيافة.",
+      "usage": "لضيف في بيتك. مش في مكتب عمل."
+    },
+    {
+      "id": "greetings-041",
+      "en": "Thanks for coming.",
+      "ar": "شكراً إنك جيت.",
+      "ipa": "/θæŋks fər ˈkʌmɪŋ/",
+      "pron": "thanks /θ/ بين الأسنان، وcoming الضغط على cum.",
+      "grammar": "Thanks for + اسم أو فعل بـ ing.",
+      "usage": "آخر تجمع أو مناسبة، للمضيف أو للضيوف."
+    },
+    {
+      "id": "greetings-042",
+      "en": "Let us keep in touch.",
+      "ar": "خلينا نفضل على تواصل.",
+      "ipa": "/lets kiːp ɪn tʌtʃ/",
+      "pron": "touch فيها /ʌ/ و/tʃ/، ومفيش /tuːtʃ/.",
+      "grammar": "Let us + مصدر: اقتراح جماعي.",
+      "usage": "آخر مقابلة عمل أو بعد تعارف وانت عايز تفضل متواصل."
+    },
+    {
+      "id": "greetings-043",
+      "en": "Give me a call sometime.",
+      "ar": "كلمني في وقت ما.",
+      "ipa": "/ɡɪv miː ə kɔːl ˈsʌmtaɪm/",
+      "pron": "sometime الضغط على some، والـ time /taɪm/.",
+      "grammar": "sometime = في وقت غير محدد، مش some time بمعنى «شوية وقت».",
+      "usage": "ودّي ومفتوح. لو عايز جدية قول Call me next week."
+    },
+    {
+      "id": "greetings-044",
+      "en": "It was nice talking to you.",
+      "ar": "كان كلام حلو معاك.",
+      "ipa": "/ɪt wɒz naɪs ˈtɔːkɪŋ tuː juː/",
+      "pron": "talking الـ al /ɔː/ والـ l ساكتة.",
+      "grammar": "It was + صفة + فعل بـ ing: تقييم لقاء خلص.",
+      "usage": "قفل محادثة في تجمع أو مكالمة عمل."
+    },
+    {
+      "id": "greetings-045",
+      "en": "Have a safe trip.",
+      "ar": "رحلة سعيدة، ربنا يوصّلك بالسلامة.",
+      "ipa": "/hæv ə seɪf trɪp/",
+      "pron": "safe /seɪf/ بـ /f/ في الآخر، ومفيش /s/.",
+      "grammar": "Have + صفة + اسم: صيغة تمنّي.",
+      "usage": "لمسافر، في المطار أو قبل ما يمشي."
+    }
+  ]
+}

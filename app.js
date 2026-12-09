@@ -1,0 +1,451 @@
+/* جمل إنجليزي — تطبيق تعلّم جمل إنجليزي بالعربي */
+'use strict';
+
+const LS = { fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings' };
+
+const state = {
+  index: [],
+  topics: {},        // topicId -> {meta, sentences}
+  order: [],         // topic ids in display order
+  fav: new Set(),
+  learned: new Set(),
+  settings: { voiceURI: '', rate: 1 },
+  voices: [],
+  speechOK: false,
+  englishVoice: false,
+  loadingTopics: 0,
+  searchQuery: '',
+  review: { queue: [], i: 0, revealed: false },
+  expanded: new Set(),
+};
+
+const $ = (s, r = document) => r.querySelector(s);
+const main = $('#main');
+
+/* ---------- storage ---------- */
+function loadStorage() {
+  try {
+    state.fav = new Set(JSON.parse(localStorage.getItem(LS.fav) || '[]'));
+    state.learned = new Set(JSON.parse(localStorage.getItem(LS.learned) || '[]'));
+    const s = JSON.parse(localStorage.getItem(LS.settings) || '{}');
+    if (s && typeof s === 'object') {
+      if (typeof s.voiceURI === 'string') state.settings.voiceURI = s.voiceURI;
+      if (typeof s.rate === 'number') state.settings.rate = Math.min(1.3, Math.max(0.5, s.rate));
+    }
+  } catch (e) { /* ignore corrupt storage */ }
+}
+function saveFav() { localStorage.setItem(LS.fav, JSON.stringify([...state.fav])); }
+function saveLearned() { localStorage.setItem(LS.learned, JSON.stringify([...state.learned])); }
+function saveSettings() { localStorage.setItem(LS.settings, JSON.stringify(state.settings)); }
+
+/* ---------- helpers ---------- */
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function allSentences() {
+  const out = [];
+  for (const id of state.order) {
+    const t = state.topics[id];
+    if (t) for (const s of t.sentences) out.push({ ...s, topic: id });
+  }
+  return out;
+}
+function totalCount() {
+  return state.index.reduce((n, t) => n + (state.topics[t.id] ? state.topics[t.id].sentences.length : t.count || 0), 0);
+}
+function loadedCount() {
+  return state.order.reduce((n, id) => n + (state.topics[id] ? state.topics[id].sentences.length : 0), 0);
+}
+function learnedIn(topicId) {
+  const t = state.topics[topicId];
+  if (!t) return 0;
+  return t.sentences.filter(s => state.learned.has(s.id)).length;
+}
+
+/* ---------- speech ---------- */
+function initSpeech() {
+  if (!('speechSynthesis' in window)) { state.speechOK = false; updateVoiceWarn(); return; }
+  state.speechOK = true;
+  const pick = () => {
+    const all = window.speechSynthesis.getVoices() || [];
+    state.voices = all.filter(v => /^en([-_]|$)/i.test(v.lang || ''));
+    state.englishVoice = state.voices.length > 0;
+    renderVoiceSelect();
+    updateVoiceWarn();
+  };
+  pick();
+  window.speechSynthesis.onvoiceschanged = pick;
+  setTimeout(pick, 600);
+}
+function currentVoice() {
+  if (!state.voices.length) return null;
+  const want = state.settings.voiceURI;
+  return state.voices.find(v => v.voiceURI === want) || state.voices.find(v => /en[-_]US/i.test(v.lang)) || state.voices[0];
+}
+function speak(text, btn) {
+  if (!state.speechOK) return;
+  if (!state.englishVoice) { updateVoiceWarn(true); return; }
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    const v = currentVoice();
+    if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = 'en-US'; }
+    u.rate = state.settings.rate;
+    u.pitch = 1;
+    if (btn) {
+      btn.classList.add('on');
+      u.onend = u.onerror = () => btn.classList.remove('on');
+    }
+    window.speechSynthesis.speak(u);
+  } catch (e) { /* device refused speech */ }
+}
+function updateVoiceWarn(flash) {
+  const el = $('#voiceWarn');
+  if (!state.speechOK) {
+    el.hidden = false;
+    el.textContent = 'المتصفح ده مش بيدعم النطق، فزرار الصوت مش هيشتغل. جرّب تفتح التطبيق من كروم أو سفاري.';
+    return;
+  }
+  if (!state.englishVoice) {
+    el.hidden = false;
+    el.textContent = 'مفيش صوت إنجليزي متثبّت على الجهاز ده، فمش هنطق الجمل. ثبّت صوت إنجليزي: iPhone ← الإعدادات ← إمكانية الوصول ← المحتوى المنطوق ← الأصوات ← English، وبعدين افتح التطبيق تاني.';
+    return;
+  }
+  el.hidden = true;
+  if (flash) {
+    el.hidden = false;
+    el.textContent = 'مش لاقي صوت إنجليزي دلوقتي. جرّب تقفل التطبيق وتفتحه تاني.';
+    setTimeout(() => { el.hidden = true; }, 5000);
+  }
+}
+function renderVoiceSelect() {
+  const sel = $('#voiceSelect');
+  if (!sel) return;
+  if (!state.speechOK) { sel.innerHTML = '<option>النطق مش متاح على الجهاز</option>'; sel.disabled = true; return; }
+  if (!state.voices.length) { sel.innerHTML = '<option>مفيش صوت إنجليزي</option>'; sel.disabled = true; return; }
+  sel.disabled = false;
+  const cur = currentVoice();
+  sel.innerHTML = state.voices.map(v =>
+    `<option value="${esc(v.voiceURI)}"${cur && v.voiceURI === cur.voiceURI ? ' selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`
+  ).join('');
+}
+
+/* ---------- data loading ---------- */
+async function boot() {
+  loadStorage();
+  initSpeech();
+  try {
+    const res = await fetch('data/index.json', { cache: 'no-cache' });
+    const data = await res.json();
+    state.index = data.topics || [];
+    state.order = state.index.map(t => t.id);
+  } catch (e) {
+    main.innerHTML = '<div class="empty"><span class="big">⚠️</span>مش قادر أحمّل البيانات. اتأكد إن النت شغال وافتح التطبيق تاني.</div>';
+    return;
+  }
+  render();
+  // progressive load of every topic file (search, review and progress need them all)
+  const queue = state.index.slice();
+  const workers = Array.from({ length: 4 }, async () => {
+    while (queue.length) {
+      const meta = queue.shift();
+      await loadTopic(meta.id);
+      if (location.hash.startsWith('#/') && (location.hash === '#/' || location.hash === '')) renderHomeCounts();
+    }
+  });
+  await Promise.all(workers);
+  render();
+}
+
+async function loadTopic(id) {
+  if (state.topics[id]) return state.topics[id];
+  const meta = state.index.find(t => t.id === id);
+  if (!meta) return null;
+  try {
+    const res = await fetch(meta.file, { cache: 'no-cache' });
+    const data = await res.json();
+    state.topics[id] = { meta, sentences: data.sentences || [] };
+    return state.topics[id];
+  } catch (e) {
+    state.topics[id] = { meta, sentences: [], failed: true };
+    return state.topics[id];
+  }
+}
+
+/* ---------- rendering ---------- */
+function setHeader(title, sub, showBack) {
+  $('#screenTitle').textContent = title;
+  $('#screenSub').textContent = sub;
+  $('#backBtn').hidden = !showBack;
+}
+function setTab(tab) {
+  document.querySelectorAll('.tabbar a').forEach(a => a.classList.toggle('active', a.dataset.tab === tab));
+}
+function render() {
+  const hash = location.hash || '#/';
+  const parts = hash.replace(/^#\/?/, '').split('/');
+  const view = parts[0] || '';
+  window.scrollTo(0, 0);
+  if (view === 'topic' && parts[1]) return renderTopic(decodeURIComponent(parts[1]));
+  if (view === 'search') return renderSearch();
+  if (view === 'fav') return renderFav();
+  if (view === 'review') return renderReview();
+  return renderHome();
+}
+
+function renderHome() {
+  setHeader('جمل إنجليزي', 'جمل من الحياة الحقيقية بالعربي', false);
+  setTab('home');
+  const learned = state.learned.size;
+  const total = totalCount();
+  const pct = total ? Math.round((learned / total) * 100) : 0;
+  main.innerHTML = `
+    <div class="progress-card">
+      <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
+      <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
+    </div>
+    <div class="searchbox">
+      <input id="homeSearch" type="search" inputmode="search" placeholder="دوّر بجملة إنجليزي أو عربي…" aria-label="بحث">
+    </div>
+    <h2 class="sec">المواضيع (${state.index.length})</h2>
+    <div class="topics" id="topicGrid">${state.index.map(topicCard).join('')}</div>
+    <p class="sticky-note">اضغط على أي موضوع تشوف جمله. علامة ✓ معناها اتعلمتها، والنجمة تحفظها في المفضلة.</p>
+  `;
+  const s = $('#homeSearch');
+  s.addEventListener('input', () => {
+    const q = s.value.trim();
+    if (q.length >= 2) { location.hash = '#/search'; pendingSearch = q; }
+  });
+}
+let pendingSearch = '';
+function topicCard(t) {
+  const n = state.topics[t.id] ? state.topics[t.id].sentences.length : (t.count || 0);
+  const d = learnedIn(t.id);
+  const pct = n ? Math.round((d / n) * 100) : 0;
+  return `<a class="topic" href="#/topic/${encodeURIComponent(t.id)}">
+    <span class="ring" style="transform:scaleY(${pct / 100})"></span>
+    <span class="emoji">${esc(t.icon || '💬')}</span>
+    <span class="name">${esc(t.title)}</span>
+    <span class="count">${n} جملة${d ? ` · <span class="done">اتعلمت ${d}</span>` : ''}</span>
+  </a>`;
+}
+function renderHomeCounts() {
+  const grid = $('#topicGrid');
+  if (grid) grid.innerHTML = state.index.map(topicCard).join('');
+  const l = $('#learnedN'), tt = $('#totalN'), p = $('#pctN'), b = $('#barFill');
+  if (l && tt && p && b) {
+    const total = totalCount(), learned = state.learned.size;
+    l.textContent = learned; tt.textContent = total;
+    const pct = total ? Math.round((learned / total) * 100) : 0;
+    p.textContent = pct + '%'; b.style.width = pct + '%';
+  }
+}
+
+async function renderTopic(id) {
+  const meta = state.index.find(t => t.id === id);
+  if (!meta) { location.hash = '#/'; return; }
+  setTab('');
+  const data = state.topics[id] || await loadTopic(id);
+  setHeader(meta.title, `${data.sentences.length} جملة · ${learnedIn(id)} اتعلمتها`, true);
+  main.innerHTML = `<div id="sentList">${data.sentences.map(s => sentenceCard(s, id)).join('') || '<div class="empty">الموضوع ده لسه فاضي.</div>'}</div>`;
+  wireSentenceCards();
+}
+
+function sentenceCard(s, topicId) {
+  const learned = state.learned.has(s.id);
+  const fav = state.fav.has(s.id);
+  const open = state.expanded.has(s.id);
+  return `<article class="sent${learned ? ' learned' : ''}" data-id="${esc(s.id)}">
+    <div class="sent-head">
+      <div class="sent-txt" data-act="toggle">
+        <div class="en" dir="ltr">${esc(s.en)}</div>
+        <div class="ar">${esc(s.ar)}</div>
+      </div>
+      <div class="sent-actions">
+        <button class="mini play" data-act="play" aria-label="اسمع النطق" ${state.englishVoice ? '' : 'disabled'}>🔊</button>
+        <button class="mini${fav ? ' on' : ''}" data-act="fav" aria-label="المفضلة">${fav ? '★' : '☆'}</button>
+        <button class="mini${learned ? ' on' : ''}" data-act="learned" aria-label="اتعلمتها">${learned ? '✓' : '○'}</button>
+      </div>
+    </div>
+    <div class="detail" ${open ? '' : 'hidden'}>
+      <div class="note"><h4>النطق</h4><p class="ipa" dir="ltr">${esc(s.ipa)}</p></div>
+      <div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>
+      <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p></div>
+      <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
+      <span class="tag">${esc(topicId || '')}</span>
+    </div>
+  </article>`;
+}
+
+function wireSentenceCards(root = document) {
+  root.querySelectorAll('.sent').forEach(card => {
+    if (card.dataset.wired) return;
+    card.dataset.wired = '1';
+    card.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-act]');
+      if (!btn) return;
+      const id = card.dataset.id;
+      const act = btn.dataset.act;
+      const sent = findSentence(id);
+      if (!sent) return;
+      if (act === 'play') { speak(sent.en, btn); return; }
+      if (act === 'fav') {
+        if (state.fav.has(id)) state.fav.delete(id); else state.fav.add(id);
+        saveFav();
+        btn.classList.toggle('on', state.fav.has(id));
+        btn.textContent = state.fav.has(id) ? '★' : '☆';
+        return;
+      }
+      if (act === 'learned') {
+        if (state.learned.has(id)) state.learned.delete(id); else state.learned.add(id);
+        saveLearned();
+        const on = state.learned.has(id);
+        btn.classList.toggle('on', on);
+        btn.textContent = on ? '✓' : '○';
+        card.classList.toggle('learned', on);
+        if (location.hash.startsWith('#/review')) { nextReview(); }
+        return;
+      }
+      if (act === 'toggle') {
+        const d = card.querySelector('.detail');
+        if (!d) return;
+        d.hidden = !d.hidden;
+        if (d.hidden) state.expanded.delete(id); else state.expanded.add(id);
+      }
+    });
+  });
+}
+
+function findSentence(id) {
+  for (const tid of state.order) {
+    const t = state.topics[tid];
+    if (!t) continue;
+    const s = t.sentences.find(x => x.id === id);
+    if (s) return { ...s, topic: tid };
+  }
+  return null;
+}
+
+function renderSearch() {
+  setHeader('بحث', 'بالعربي أو الإنجليزي', false);
+  setTab('search');
+  main.innerHTML = `
+    <div class="searchbox"><input id="q" type="search" placeholder="اكتب كلمة… مثلاً sorry أو آسف" value="${esc(state.searchQuery)}" aria-label="بحث"></div>
+    <p class="sticky-note" id="qinfo"></p>
+    <div id="qres"></div>`;
+  const input = $('#q');
+  const run = () => { state.searchQuery = input.value; runSearch(); };
+  input.addEventListener('input', run);
+  input.focus();
+  if (pendingSearch) { input.value = pendingSearch; state.searchQuery = pendingSearch; pendingSearch = ''; }
+  runSearch();
+}
+function runSearch() {
+  const q = state.searchQuery.trim().toLowerCase();
+  const res = $('#qres'), info = $('#qinfo');
+  if (!q) { res.innerHTML = ''; info.textContent = 'اكتب كلمة إنجليزي أو عربي وهتلاقي كل الجمل اللي فيها.'; return; }
+  const hits = allSentences().filter(s => s.en.toLowerCase().includes(q) || s.ar.includes(state.searchQuery.trim()));
+  info.textContent = `${hits.length} نتيجة${loadedCount() < totalCount() ? ' (لسه بحمّل باقي المواضيع…)' : ''}`;
+  res.innerHTML = hits.slice(0, 200).map(s => sentenceCard(s, s.topic)).join('') ||
+    '<div class="empty"><span class="big">🤷</span>مفيش جملة فيها الكلمة دي. جرّب كلمة تانية.</div>';
+  wireSentenceCards(res);
+}
+
+function renderFav() {
+  setHeader('المفضلة', `${state.fav.size} جملة محفوظة`, false);
+  setTab('fav');
+  const list = allSentences().filter(s => state.fav.has(s.id));
+  main.innerHTML = list.length
+    ? `<div id="sentList">${list.map(s => sentenceCard(s, s.topic)).join('')}</div>`
+    : '<div class="empty"><span class="big">⭐</span>لسه مفيش جمل في المفضلة. دوس على النجمة جنب أي جملة تحب ترجع لها.</div>';
+  wireSentenceCards();
+}
+
+function renderReview() {
+  setHeader('مراجعة', 'الجمل اللي لسه ما اتعلمتهاش', false);
+  setTab('review');
+  const unlearned = allSentences().filter(s => !state.learned.has(s.id));
+  if (!unlearned.length) {
+    main.innerHTML = `<div class="empty"><span class="big">🎉</span>${loadedCount() < totalCount() ? 'بحمّل باقي المواضيع…' : 'خلصت كل الجمل! كل جملة اتعلمتها.'}</div>`;
+    return;
+  }
+  if (!state.review.queue.length || state.review.done) {
+    state.review.queue = shuffle(unlearned.map(s => s.id));
+    state.review.i = 0;
+    state.review.done = false;
+  }
+  const queue = state.review.queue.filter(id => !state.learned.has(id));
+  state.review.queue = queue;
+  if (!queue.length) { state.review.done = true; return renderReview(); }
+  const id = queue[0];
+  const s = findSentence(id);
+  if (!s) { state.review.queue.shift(); return renderReview(); }
+  main.innerHTML = `
+    <p class="sticky-note">${queue.length} جملة لسه. اسمعها، شوف القاعدة، وبعدين قرر.</p>
+    <article class="sent" data-id="${esc(s.id)}">
+      <div class="sent-head">
+        <div class="sent-txt">
+          <div class="en" dir="ltr" style="font-size:20px">${esc(s.en)}</div>
+          <div class="ar" style="font-size:15px;margin-top:6px">${esc(s.ar)}</div>
+        </div>
+        <div class="sent-actions">
+          <button class="mini play" data-act="play" aria-label="اسمع" ${state.englishVoice ? '' : 'disabled'}>🔊</button>
+        </div>
+      </div>
+      <div class="detail">
+        <div class="note"><h4>النطق</h4><p class="ipa" dir="ltr">${esc(s.ipa)}</p></div>
+        <div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>
+        <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p></div>
+        <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
+      </div>
+    </article>
+    <div class="sheet-actions" style="margin-top:14px">
+      <button class="btn ghost" id="nextBtn">لسه · اللي بعدها</button>
+      <button class="btn" id="knowBtn">اتعلمتها ✓</button>
+    </div>`;
+  wireSentenceCards(main);
+  $('#knowBtn').onclick = () => { state.learned.add(id); saveLearned(); state.review.queue.shift(); renderReview(); };
+  $('#nextBtn').onclick = () => { state.review.queue.shift(); renderReview(); };
+}
+function nextReview() { state.review.queue.shift(); renderReview(); }
+function shuffle(a) {
+  const arr = a.slice();
+  for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; }
+  return arr;
+}
+
+/* ---------- settings ---------- */
+function wireSettings() {
+  $('#settingsBtn').onclick = () => {
+    $('#settingsSheet').hidden = false;
+    renderVoiceSelect();
+    $('#rateRange').value = state.settings.rate;
+    $('#rateVal').textContent = state.settings.rate.toFixed(1) + '×';
+    $('#voiceHint').textContent = state.englishVoice
+      ? 'النطق بيجي من صوت الجهاز نفسه، مفيش ملفات صوت. لو الصوت مش عاجبك جرّب صوت تاني.'
+      : 'مفيش صوت إنجليزي متثبّت على الجهاز، فزرار الصوت مقفول.';
+  };
+  $('#closeSettings').onclick = () => { $('#settingsSheet').hidden = true; };
+  $('#settingsSheet').addEventListener('click', (e) => { if (e.target.id === 'settingsSheet') $('#settingsSheet').hidden = true; });
+  $('#voiceSelect').onchange = (e) => { state.settings.voiceURI = e.target.value; saveSettings(); };
+  $('#rateRange').oninput = (e) => {
+    state.settings.rate = parseFloat(e.target.value);
+    $('#rateVal').textContent = state.settings.rate.toFixed(1) + '×';
+    saveSettings();
+  };
+  $('#resetProgress').onclick = () => {
+    if (!confirm('هتمسح كل علامات «اتعلمتها» والمفضلة. متأكد؟')) return;
+    state.learned.clear(); state.fav.clear(); saveLearned(); saveFav();
+    $('#settingsSheet').hidden = true;
+    render();
+  };
+  $('#backBtn').onclick = () => { history.length > 1 ? history.back() : (location.hash = '#/'); };
+}
+
+/* ---------- start ---------- */
+wireSettings();
+window.addEventListener('hashchange', render);
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+}
+boot();
