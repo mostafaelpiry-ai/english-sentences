@@ -258,6 +258,81 @@
         "general",
         "accounting"
       ]
+    },
+    {
+      "id": "iv-salary-011",
+      "q": "We have a fixed budget for this role. What if our offer is below your expectation?",
+      "ar": "عندنا ميزانية ثابتة للوظيفة دي. لو العرض أقل من اللي بتتوقعه؟",
+      "ipa": "/wi hæv ə fɪkst ˈbʌdʒɪt fər ðɪs roʊl wʌt ɪf aʊər ˈɔfər ɪz bɪˈloʊ jʊr ˌɛkspɛkˈteɪʃən/",
+      "why": "بيختبروا مرونتك من غير ما يورطوا نفسهم. أهم حاجة: متوافقش على طول ومترفضش على طول، اسأل عن الصورة الكاملة.",
+      "answerBasic": "I would look at the whole package, not only the salary.",
+      "answerStrong": "I would rather understand the whole package before I answer. If the base is fixed, I would like to know how the bonus works, when the review happens, and whether the budget can move after the first year. If the total is close to my number I can be flexible, but I will not agree to a figure that I know will make me leave in a year, because replacing me costs more than the difference.",
+      "answerAr": "الرد الصح: اسأل عن البونص والمراجعة السنوية وإمكانية الزيادة بعد سنة، وقول إنك مرن لو الإجمالي قريب. متقولش رقم جديد على طول ولا توافق فوراً.",
+      "keyPhrases": [
+        "the whole package",
+        "how the bonus works",
+        "when the review happens",
+        "replacing me costs more"
+      ],
+      "mistakes": "متوافقش على طول بـ «تمام» ولا تقول «مستحيل». ومتذكرش رقم مش متأكد منه.",
+      "followUps": [
+        "What number would work for you today?",
+        "Is the bonus guaranteed?"
+      ],
+      "star": false,
+      "tracks": [
+        "accounting",
+        "general"
+      ]
+    },
+    {
+      "id": "iv-salary-012",
+      "q": "Would you accept a lower job title for a higher salary?",
+      "ar": "تقبل بمسمى وظيفي أقل مقابل راتب أعلى؟",
+      "ipa": "/wʊd ju əkˈsɛpt ə ˈloʊər dʒɑb ˈtaɪtəl fər ə ˈhaɪər ˈsæləri/",
+      "why": "بيشوف أولوياتك وطموحك. الإجابة محتاجة توازن: متبانش جشع ومتبانش مش مهتم بالفلوس.",
+      "answerBasic": "I care more about the work and the salary than the title.",
+      "answerStrong": "For the right role, yes. The title matters to me in one way only: it has to match what I am responsible for, because it affects how the team and the auditors treat my work. If the scope is a senior accountant's scope, I am happy with a senior accountant's title and a salary that reflects the work. What I would not accept is a junior title with senior responsibility, because then the responsibility has no protection.",
+      "answerAr": "وضّح إن المسمى بيهمك بقدر ما بيوصف مسؤوليتك. وده رد محترم ومقنع، وأحسن من «مش بتفرق» أو «مهم جداً».",
+      "keyPhrases": [
+        "has to match what I am responsible for",
+        "senior accountant's scope",
+        "senior responsibility"
+      ],
+      "mistakes": "متقولش «الفلوس بس هي المهمة» ولا «المسمى مش مهم خالص». الاتنين بيضروا.",
+      "followUps": [
+        "What title do you think fits this role?",
+        "Have you held a senior title before?"
+      ],
+      "star": false,
+      "tracks": [
+        "accounting",
+        "general"
+      ]
+    },
+    {
+      "id": "iv-salary-013",
+      "q": "How do you feel about overtime during the month-end close?",
+      "ar": "رأيك إيه في الساعات الإضافية وقت إقفال الشهر؟",
+      "ipa": "/haʊ du ju fil əˈbaʊt ˈoʊvərˌtaɪm ˈdʊrɪŋ ðə mʌnθ ɛnd kloʊz/",
+      "why": "بيسألوا لأن الإقفال فعلاً فيه ضغط. الإجابة لازم تبان فيها مرونة + إنك بتخطط مش بتستنى.",
+      "answerBasic": "I am fine with overtime during the close. I know the first week is the busy one.",
+      "answerStrong": "It is part of the job and I plan for it: the first five working days are heavy, and I keep them clear. What I do not want is overtime every week because the process is broken. In my current job we cut the close from nine days to six by moving the supplier statements earlier, and the overtime went down with it. I am happy to stay late when the deadline is real, and I would rather fix the reason than make it a habit.",
+      "answerAr": "قول إنك مرن لأن ده جزء من الشغل، بس فرّق بين ضغط حقيقي ومشكلة تنظيم. واذكر إنك بتخطط للخمس أيام الأولى.",
+      "keyPhrases": [
+        "part of the job",
+        "keep them clear",
+        "fix the reason than make it a habit"
+      ],
+      "mistakes": "متقولش «مش بحب الساعات الإضافية» ولا «مستعد أشتغل كل يوم لآخر الليل». الاتنين بيقللوا فرصك.",
+      "followUps": [
+        "How many days does your close take now?",
+        "Are weekends ever needed?"
+      ],
+      "star": false,
+      "tracks": [
+        "accounting"
+      ]
     }
   ]
 }

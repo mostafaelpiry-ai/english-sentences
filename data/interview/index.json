@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "total": 87,
+  "total": 101,
   "tracks": [
     {
       "id": "general",
       "title": "عام",
-      "count": 55
+      "count": 59
     },
     {
       "id": "accounting",
       "title": "محاسبة",
-      "count": 52
+      "count": 66
     },
     {
       "id": "developer",
@@ -33,7 +33,7 @@
       "id": "about-you",
       "title": "أسئلة عنك",
       "titleEn": "About you",
-      "count": 5,
+      "count": 8,
       "kind": "questions",
       "file": "data/interview/about-you.json"
     },
@@ -49,7 +49,7 @@
       "id": "motivation",
       "title": "الدافع والوظيفة",
       "titleEn": "Motivation",
-      "count": 5,
+      "count": 8,
       "kind": "questions",
       "file": "data/interview/motivation.json"
     },
@@ -65,7 +65,7 @@
       "id": "questions-to-ask",
       "title": "أسئلة تسألها",
       "titleEn": "Questions to ask",
-      "count": 10,
+      "count": 12,
       "kind": "questions",
       "file": "data/interview/questions-to-ask.json"
     },
@@ -73,7 +73,7 @@
       "id": "salary",
       "title": "الراتب والتفاوض",
       "titleEn": "Salary",
-      "count": 10,
+      "count": 13,
       "kind": "questions",
       "file": "data/interview/salary.json"
     },
@@ -89,7 +89,7 @@
       "id": "strengths-weaknesses",
       "title": "قوتك وضعفك",
       "titleEn": "Strengths and weaknesses",
-      "count": 5,
+      "count": 8,
       "kind": "questions",
       "file": "data/interview/strengths-weaknesses.json"
     }

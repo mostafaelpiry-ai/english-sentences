@@ -1,0 +1,78 @@
+{
+ "kind": "interview",
+ "category": "about-you",
+ "source": "agent",
+ "questions": [
+  {
+   "q": "Tell me about the accounting systems you have used.",
+   "ar": "كلمني عن الأنظمة المحاسبية اللي اشتغلت عليها.",
+   "ipa": "/tɛl mi əˈbaʊt ði əˈkaʊntɪŋ ˈsɪstəmz ju hæv juzd/",
+   "why": "بيتحقق من خبرتك الحقيقية في ERP. الاسم لوحده مش كفاية، عايز يعرف انت عملت إيه جواه.",
+   "answerBasic": "I have used Odoo and Excel. In Odoo I handle invoices, payments and the monthly reports.",
+   "answerStrong": "I worked three years on Odoo, mainly accounts payable, the general ledger and the monthly reports, and I set up the cost centers myself when the company opened a second branch. Before that I used a small local system and Excel for everything, so I am comfortable building a reconciliation from scratch. I have not used SAP, but the logic of documents, postings and periods is the same, and I learn systems fast because I read the posting rules before I enter anything.",
+   "answerAr": "اذكر النظام، وانت كنت مسؤول عن إيه جواه، وحاجة عملتها بنفسك. ولو النظام اللي بيسألوا عنه مش عندك، قولها بصراحة واربطها بالمنطق المشترك (مستندات، قيود، فترات).",
+   "keyPhrases": [
+    "accounts payable",
+    "general ledger",
+    "set up the cost centers",
+    "posting rules"
+   ],
+   "mistakes": "متقولش أسماء أنظمة كتير من غير تفاصيل. ومتقولش إنك خبير في نظام مشتغلتش عليه.",
+   "followUps": [
+    "Did you do any system setup yourself?",
+    "How long did it take you to learn it?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "What size of company do you work best in?",
+   "ar": "بتشتغل أحسن في شركة كبيرة ولا صغيرة؟",
+   "ipa": "/wʌt saɪz əv ˈkʌmpəni du ju wɜrk bɛst ɪn/",
+   "why": "السؤال ده عن ملاءمتك للبيئة. الإجابة الصح مش «أي حجم»، لكن ربط الحجم بطريقة شغلك.",
+   "answerBasic": "I am comfortable in both, but I do my best work in a small team where I see the whole cycle.",
+   "answerStrong": "I do my best work in a company where the finance team is small enough that I see the whole cycle, from the invoice to the financial statements. In my current company we are four people, and I cover payables, part of the close and the audit file, so I understand how one wrong entry shows up in three places. In a bigger team I would not see that, but I would get depth in one area and better systems, and I am happy with that trade if the role is clear.",
+   "answerAr": "اربط الحجم باللي بتعمله: فريق صغير = دورة كاملة ومسؤولية واسعة، فريق كبير = تخصص أعمق ونظم أحسن. وقول إنك مرتاح للاتنين بس وضّح فين بتدي أكتر.",
+   "keyPhrases": [
+    "see the whole cycle",
+    "from the invoice to the financial statements",
+    "the audit file"
+   ],
+   "mistakes": "متقولش «مش بتفرق» من غير سبب، ومتقولش حاجة تتعارض مع حجم الشركة اللي بتقابل فيها.",
+   "followUps": [
+    "How many people are in your current team?",
+    "Would you be comfortable in a bigger structure?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "Describe the monthly reports you prepare now.",
+   "ar": "اوصف التقارير الشهرية اللي بتجهزها دلوقتي.",
+   "ipa": "/dɪˈskraɪb ðə ˈmʌnθli rɪˈpɔrts ju prɪˈpɛr naʊ/",
+   "why": "بيشوف انت بتفهم الأرقام ولا بتنقلها بس. اللي بيذكر مين بيستخدم التقرير وليه بيبان إنه محاسب شاطر.",
+   "answerBasic": "I prepare the payables report, the cash report and the expense report by cost center.",
+   "answerStrong": "Three reports. The first is the payables aging, which the procurement team uses to plan payments; I add a line showing what is due in the next two weeks. The second is a cash position for the finance manager, updated weekly but issued with the monthly pack. The third is actual versus budget by cost center, and I write three lines explaining the biggest variances, because the managers read that page and not the tables.",
+   "answerAr": "لكل تقرير: مين بيستخدمه، وبيجاوب على إيه، وانت بتضيف إيه من عندك (شرح الفروقات مثلاً). ده اللي بيفرّق بين محاسب بيسجل ومحاسب بيفكر.",
+   "keyPhrases": [
+    "payables aging",
+    "cash position",
+    "actual versus budget",
+    "explaining the biggest variances"
+   ],
+   "mistakes": "متسردش أسماء تقارير بس. ومتقولش إنك بتعمل تقارير مش عارف مين بيقراها.",
+   "followUps": [
+    "Who reads the variance report?",
+    "Do you build any of it in Excel yourself?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  }
+ ]
+}

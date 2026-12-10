@@ -262,6 +262,54 @@
         "general",
         "accounting"
       ]
+    },
+    {
+      "id": "iv-questions-to-ask-011",
+      "q": "Which ERP are you running, and how much of the close is automated?",
+      "ar": "بتستخدموا أنهي نظام، وقد إيه من الإقفال مؤتمت؟",
+      "ipa": "/wɪtʃ i ɑr pi ɑr ju ˈrʌnɪŋ ænd haʊ mʌtʃ əv ðə kloʊz ɪz ˈɔtəˌmeɪtɪd/",
+      "why": "سؤال بيوريهم إنك بتفكر في العملية. وبيوريك انت داخل على إيه: إقفال يدوي بالكامل ولا نظام شغال.",
+      "answerBasic": "Which system do you use, and how many days does the close take?",
+      "answerStrong": "Which ERP are you running, and how much of the close is automated today? I am asking because the difference between a six-day close and a twelve-day close is usually the interfaces, not the people. If the supplier invoices still come in on paper, I would want to know that before I promise anything in the first three months.",
+      "answerAr": "ده سؤال محترم جداً في مقابلة محاسبة. بيبين إنك بتفكر في السبب مش في الشكل، وبيديك معلومة مهمة عن حجم الشغل اليدوي.",
+      "keyPhrases": [
+        "how much of the close is automated",
+        "the interfaces, not the people",
+        "supplier invoices still come in on paper"
+      ],
+      "mistakes": "متسألش سؤال تقني عميق عن نظام مش عارفه. خلي السؤال عن العملية والوقت.",
+      "followUps": [
+        "How many days does the close take?",
+        "Who owns the interfaces?"
+      ],
+      "star": false,
+      "tracks": [
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-questions-to-ask-012",
+      "q": "How is the finance team split between payables, receivables and the general ledger?",
+      "ar": "فريق المالية متقسم إزاي بين المدفوعات والتحصيل والأستاذ العام؟",
+      "ipa": "/haʊ ɪz ðə ˈfaɪnæns tim splɪt bɪˈtwin ˈpeɪəbəlz rɪˈsivəbəlz ænd ðə ˈdʒɛnərəl ˈlɛdʒər/",
+      "why": "السؤال ده بيوريك الشكل الحقيقي للوظيفة: هتشتغل جزء واحد ولا الدورة كلها، وفين حدود مسؤوليتك.",
+      "answerBasic": "How is the team organised, and which part would I own?",
+      "answerStrong": "How is the team split between payables, receivables and the general ledger, and which part would I own? I ask because in my current role I cover payables and part of the close, and I want to know whether this role is one slice of the cycle or the whole thing, and who I hand off to at the end.",
+      "answerAr": "سؤال بيوصف الوظيفة بدقة وسهل إنك تسأله. وبيبان إنك بتفكر في المسؤولية والحدود مش بس في المسمى.",
+      "keyPhrases": [
+        "which part would I own",
+        "one slice of the cycle or the whole thing",
+        "who I hand off to"
+      ],
+      "mistakes": "متسألش «هل الشغل كتير؟» بنفس المعنى. خلي السؤال عن التقسيم والمسؤولية.",
+      "followUps": [
+        "Who prepares the financial statements?",
+        "Is there a separate tax person?"
+      ],
+      "star": false,
+      "tracks": [
+        "accounting"
+      ]
     }
   ]
 }

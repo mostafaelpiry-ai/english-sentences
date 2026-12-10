@@ -1,0 +1,80 @@
+{
+ "kind": "interview",
+ "category": "strengths-weaknesses",
+ "source": "agent",
+ "questions": [
+  {
+   "q": "Which accounting task do you do better than most accountants?",
+   "ar": "إيه الشغل المحاسبي اللي بتعمله أحسن من أغلب المحاسبين؟",
+   "ipa": "/wɪtʃ əˈkaʊntɪŋ tæsk du ju du ˈbɛtər ðæn moʊst əˈkaʊntənts/",
+   "why": "بيدور على تخصص حقيقي مش كلام عام. الإجابة اللي فيها رقم ونتيجة أقوى بكتير من «أنا دقيق».",
+   "answerBasic": "I am fastest at bank reconciliations. I clear the accounts and find the old items that nobody looks at.",
+   "answerStrong": "Bank reconciliations. In my last job two accounts had items older than a year, and everyone treated them as normal. I went back to the source documents, matched them one by one, and found three duplicate payments and a bank charge we had never recorded. I cleared both accounts and wrote a one-page checklist so the team does it monthly. After that the reconciliation went from three days to half a day.",
+   "answerAr": "متقولش «أنا دقيق» لأن كل واحد بيقولها. اختار مهمة واحدة، وادّي مثال برقم: الحساب كان فيه بنود قديمة، لقيت إيه، عملت إيه، والنتيجة كانت إيه.",
+   "keyPhrases": [
+    "bank reconciliations",
+    "duplicate payments",
+    "one-page checklist",
+    "went from three days to half a day"
+   ],
+   "mistakes": "متقولش «كل حاجة» ولا تختار مهمة أساسية جداً زي «إعداد القوائم المالية» من غير مثال، لأنهم هيسألوك بالتفصيل.",
+   "followUps": [
+    "How did you find the duplicate payments?",
+    "Who else was involved in clearing those items?"
+   ],
+   "star": true,
+   "tracks": [
+    "accounting",
+    "general"
+   ]
+  },
+  {
+   "q": "What accounting mistake taught you the most?",
+   "ar": "إيه الغلطة المحاسبية اللي اتعلمت منها أكتر حاجة؟",
+   "ipa": "/wʌt əˈkaʊntɪŋ mɪˈsteɪk tɔt ju ðə moʊst/",
+   "why": "بيسأل عن غلطة حقيقية عشان يشوف هل بتعترف وتتعلم ولا بتجمّل. الغلطة لازم تكون حقيقية والدرس واضح.",
+   "answerBasic": "I once posted an invoice to the wrong cost center. I fixed it the same day and now I check the cost center before posting.",
+   "answerStrong": "Early in my career I posted a supplier invoice twice, because I relied on the invoice number in the email subject instead of the actual invoice. The supplier's statement showed the double payment a month later. I told my supervisor the same day, prepared the credit note, and got the refund. Since then I match on the invoice number on the document itself, and I ask for a monthly supplier statement from anyone I pay more than once.",
+   "answerAr": "الترتيب: الغلطة إيه، اكتشفتها إزاي، عملت إيه فوراً، والقاعدة اللي بقت معاك من ساعتها. متقولش غلطة بتخليك تبدو مش كفء زي «نسيت أدفع الضرايب».",
+   "keyPhrases": [
+    "posted a supplier invoice twice",
+    "credit note",
+    "monthly supplier statement"
+   ],
+   "mistakes": "متقولش «مفيش غلطات» ومتختارش غلطة كارثية. ولا تنسى تقول إزاي اتعالجت في نفس اليوم.",
+   "followUps": [
+    "Did anyone else catch it?",
+    "What control did you add afterwards?"
+   ],
+   "star": true,
+   "tracks": [
+    "accounting",
+    "general"
+   ]
+  },
+  {
+   "q": "How do you stay accurate when the month-end close is running late?",
+   "ar": "بتحافظ على دقتك إزاي وقت إقفال الشهر لما الوقت بيضيق؟",
+   "ipa": "/haʊ du ju steɪ ˈækjərət wɛn ðə mʌnθ ɛnd kloʊz ɪz ˈrʌnɪŋ leɪt/",
+   "why": "الإقفال هو أخطر وقت للمحاسب. بيدوروا على طريقة عملية مش على «أنا مركز». أهم حاجة: إيه اللي بتأجله وإيه اللي مستحيل تأجله.",
+   "answerBasic": "I keep a checklist by day and I never rush the reconciliations, because that is where errors hide.",
+   "answerStrong": "I work from a checklist that is fixed before the close starts, so on the busy days I am not deciding what to do next. If time is short I cut the reporting detail, not the controls: reconciliations, cut-off and accruals still get done, and the extra analysis waits. I also tell my manager on day three if a number will be late, before it is late, and I write down anything I posted without support so it gets cleaned in the next month.",
+   "answerAr": "اللي بيتقاس: هل عندك ترتيب ثابت؟ وهل بتعرف تفرّق بين حاجة ممكن تتأجل (تحليل زيادة) وحاجة مستحيل (تسويات، cut-off، استحقاقات)؟ وقول إنك بتنبّه بدري مش بعد ما يتأخر.",
+   "keyPhrases": [
+    "fixed checklist",
+    "cut the reporting detail, not the controls",
+    "cut-off and accruals",
+    "tell my manager on day three"
+   ],
+   "mistakes": "متقولش «بشتغل أطول» بس، لأن ده مش إجابة عن الدقة. ومتقولش إنك بتأجل التسويات.",
+   "followUps": [
+    "What would you drop first?",
+    "How do you make sure nothing is forgotten?"
+   ],
+   "star": true,
+   "tracks": [
+    "accounting"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "kind": "interview",
+ "category": "motivation",
+ "source": "agent",
+ "questions": [
+  {
+   "q": "Why did you choose accounting as a career?",
+   "ar": "ليه اخترت المحاسبة كمهنة؟",
+   "ipa": "/waɪ dɪd ju tʃuz əˈkaʊntɪŋ æz ə kəˈrɪr/",
+   "why": "بيسأل عن الدافع الحقيقي. إجابة فيها سبب شخصي وقصة قصيرة أحسن من «لأني بحب الأرقام».",
+   "answerBasic": "I chose accounting because I like numbers and I like work that has a clear right answer.",
+   "answerStrong": "I chose it because accounting is where you can prove whether a business story is true. I started in a family business where the owner believed he was making money and the accounts said otherwise, and I was the one who had to explain the difference. That taught me that the numbers are only useful if someone explains them in plain language, and that is the part I enjoy.",
+   "answerAr": "متقولش «بحب الأرقام» وخلاص. احكي موقف صغير خلاك تختار المجال، وبيّن الجزء اللي بتستمتع بيه فعلاً.",
+   "keyPhrases": [
+    "prove whether a business story is true",
+    "explain the difference",
+    "in plain language"
+   ],
+   "mistakes": "متقولش «عشان مفيش شغل تاني» ولا «عشان الفلوس». ومتخليش الحكاية طويلة أكتر من دقيقة.",
+   "followUps": [
+    "Did you always want to be an accountant?",
+    "What part of the work do you enjoy least?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "Why do you want to move from audit into a company's finance team?",
+   "ar": "ليه عايز تسيب المراجعة وتنقل لفريق مالية في شركة؟",
+   "ipa": "/waɪ du ju wɑnt tu muv frʌm ˈɔdɪt ˈɪntu ə ˈkʌmpəniz ˈfaɪnæns tim/",
+   "why": "سؤال شائع جداً في مصر للمحاسبين الجايين من مكاتب المراجعة. بيدوروا على سبب مقنع مش هروب.",
+   "answerBasic": "I want to see the results of my work over time instead of moving to a new client every month.",
+   "answerStrong": "In audit I see a company for three weeks and then I leave, and I never see whether my recommendations worked. I want to own the close, fix the process and see next month's numbers improve because of something I did. I also want to go deeper in one business instead of staying general, and I know the reporting pressure is different from audit: in a company the deadline is real and nobody waits for you.",
+   "answerAr": "قول الحاجة اللي بتكسبها مش بس اللي بتسي بها: ملكية العملية، متابعة النتيجة، عمق في بيزنس واحد. وقول إنك فاهم إن الضغط مختلف.",
+   "keyPhrases": [
+    "own the close",
+    "see next month's numbers improve",
+    "the deadline is real"
+   ],
+   "mistakes": "متشتكيش من مكتب المراجعة ولا من المدير. ومتقولش إنك عايز «راحة».",
+   "followUps": [
+    "What will you miss about audit?",
+    "How do you handle a hard deadline every month?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "What would you change about how your current team closes the books?",
+   "ar": "هتغيّر إيه في طريقة إقفال الحسابات في فريقك الحالي؟",
+   "ipa": "/wʌt wʊd ju tʃeɪndʒ əˈbaʊt haʊ jʊr ˈkɜrənt tim kloʊzɪz ðə bʊks/",
+   "why": "سؤال ذكي: بيقيس هل انت بتفكر في التحسين ولا بتنفّذ بس. لازم تكون محترم في الكلام عن فريقك.",
+   "answerBasic": "I would start the close earlier, so the last three days are not so crowded.",
+   "answerStrong": "I would move three tasks earlier: the supplier statement matching, the accruals for services we already received, and the fixed asset additions. Today they all land in the last week. If the statements come in on day two, the differences get resolved while people still remember the invoices. I would also keep a list of the adjustments we repeat every month, because half of them could be automated or posted on a schedule.",
+   "answerAr": "اختار تحسين واحد أو اتنين محددين، وقول الفايدة بالوقت. واتكلم عن العملية مش عن الأشخاص.",
+   "keyPhrases": [
+    "move three tasks earlier",
+    "supplier statement matching",
+    "adjustments we repeat every month"
+   ],
+   "mistakes": "متقولش إن الفريق فاشل أو إن المدير مش منظم. ومتتكلمش عن تغيير محتاج سلطة مش عندك.",
+   "followUps": [
+    "Why has nobody done that yet?",
+    "Would you need approval for that?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  }
+ ]
+}
