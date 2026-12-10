@@ -83,7 +83,7 @@ const CAST = {
     rightProp: 'headset', leftProp: 'none'
   },
   yuki: {
-    ar: 'يوكي', en: 'Yuki',
+    ar: 'يوكي', en: 'Yuki', pose: 'up',
     skin: '#f8d3b4', skinShade: '#eabd9a', skinDark: '#d29a76', blush: '#f0a08f',
     hair: 'bob', hairColor: '#20222b', hairShade: '#12141a',
     top: '#3a4f8a', topShade: '#2c3d6c', topLight: '#5570b0', topStyle: 'kimono',
@@ -93,7 +93,7 @@ const CAST = {
     rightProp: 'fan', leftProp: 'none'
   },
   priya: {
-    ar: 'بريا', en: 'Priya',
+    ar: 'بريا', en: 'Priya', pose: 'pocket',
     skin: '#a9714b', skinShade: '#94603d', skinDark: '#7c4d2d', blush: '#c4715a',
     hair: 'braid', hairColor: '#241a18', hairShade: '#150f0e',
     top: '#d94f70', topShade: '#b93a58', topLight: '#f07795', topStyle: 'sari',
@@ -103,7 +103,7 @@ const CAST = {
     rightProp: 'diya', leftProp: 'none'
   },
   dmitri: {
-    ar: 'ديمتري', en: 'Dmitri',
+    ar: 'ديمتري', en: 'Dmitri', pose: 'shoulder',
     skin: '#f2c6a6', skinShade: '#e0ae8c', skinDark: '#c48f6d', blush: '#e39482',
     hair: 'short', hairColor: '#4a3a2e', hairShade: '#362a20',
     hat: 'ushanka', hatColor: '#6b4a33', hatShade: '#8a6a4d',
@@ -113,7 +113,7 @@ const CAST = {
     rightProp: 'doll', leftProp: 'none'
   },
   tyler: {
-    ar: 'تايلر', en: 'Tyler',
+    ar: 'تايلر', en: 'Tyler', pose: 'hip',
     skin: '#7a4a2f', skinShade: '#683c25', skinDark: '#54301d', blush: '#a9603f',
     hair: 'short', hairColor: '#241a16', hairShade: '#150f0d',
     hat: 'cap', hatColor: '#d13b3b', hatShade: '#a92c2c',
@@ -123,7 +123,7 @@ const CAST = {
     rightProp: 'basketball', leftProp: 'none'
   },
   rafael: {
-    ar: 'رافاييل', en: 'Rafael',
+    ar: 'رافاييل', en: 'Rafael', pose: 'front',
     skin: '#c98a58', skinShade: '#b47646', skinDark: '#96602f', blush: '#d9765a',
     hair: 'curly', hairColor: '#2a1d17', hairShade: '#1a110d',
     top: '#f2c94c', topShade: '#d8ab2c', topLight: '#ffe082', topStyle: 'jersey',
@@ -133,7 +133,7 @@ const CAST = {
     rightProp: 'football', leftProp: 'none'
   },
   amelie: {
-    ar: 'أميلي', en: 'Amélie',
+    ar: 'أميلي', en: 'Amélie', pose: 'shoulderL',
     skin: '#f6cdb0', skinShade: '#e4b693', skinDark: '#c99a76', blush: '#ee9b88',
     hair: 'bun', hairColor: '#8a5a34', hairShade: '#6b4324',
     hat: 'beret', hatColor: '#c0392b', hatShade: '#96291d',
@@ -143,7 +143,7 @@ const CAST = {
     rightProp: 'none', leftProp: 'baguette'
   },
   chidi: {
-    ar: 'تشيدي', en: 'Chidi',
+    ar: 'تشيدي', en: 'Chidi', pose: 'chest',
     skin: '#6b4326', skinShade: '#5a3720', skinDark: '#472a17', blush: '#9c5a3a',
     hair: 'buzz', hairColor: '#1a1310', hairShade: '#0e0a08',
     hat: 'wrap', hatColor: '#1f8a5b', hatShade: '#166a45',
@@ -154,7 +154,7 @@ const CAST = {
     rightProp: 'drum', leftProp: 'none'
   },
   minjun: {
-    ar: 'مين-جون', en: 'Min-jun',
+    ar: 'مين-جون', en: 'Min-jun', pose: 'up',
     skin: '#f4c9a5', skinShade: '#e2b48c', skinDark: '#c9946b', blush: '#ee9d8a',
     hair: 'short', hairColor: '#1c1e26', hairShade: '#0f1116',
     top: '#5f6b46', topShade: '#4a5436', topLight: '#7d8a5e', topStyle: 'bomber',
@@ -434,7 +434,14 @@ function torsoSVG(c) {
 /* ---------------- الإكسسوارات ---------------- */
 function propSVG(kind, x, y, rot = 0) {
   const OL = `stroke="${LINE}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"`;
-  const wrap = (inner) => `<g transform="rotate(${rot} ${x} ${y})">${inner}</g>`;
+  const BIG = new Set(['fan', 'diya', 'doll', 'basketball', 'football', 'drum', 'camera', 'baguette']);
+  const wrap = (inner) => {
+    const k = BIG.has(kind) ? 1.35 : 1;
+    const t = k === 1
+      ? `rotate(${rot} ${x} ${y})`
+      : `rotate(${rot} ${x} ${y}) translate(${x} ${y}) scale(${k}) translate(${-x} ${-y})`;
+    return `<g transform="${t}">${inner}</g>`;
+  };
   if (kind === 'phone') {
     return wrap(`<rect x="${x - 10}" y="${y - 17}" width="20" height="34" rx="5" fill="#2c313a" ${OL}/>
       <rect x="${x - 7}" y="${y - 14}" width="14" height="24" rx="3" fill="#5aa9e6"/>
@@ -543,6 +550,18 @@ function backpackSVG(c, side) {
 }
 
 /* ---------------- الأذرع ---------------- */
+/* ---------------- الوضعيات: كل شخصية لها وقفة ----------------
+   l/r = شكل الذراع، lh/rh = مكان الإيد، pr = مكان الأداة اليمين، pl = الأداة الشمال */
+const POSES = {
+  hip:       { l: 'hip',  lh: [99, 173],  r: 'in',    rh: [160, 186], pr: [170, 192], pl: [82, 158] },
+  up:        { l: 'down', lh: [77, 190],  r: 'up',    rh: [172, 116], pr: [180, 102], pl: [82, 158] },
+  shoulder:  { l: 'down', lh: [77, 190],  r: 'bent',  rh: [166, 128], pr: [178, 118], pl: [82, 158] },
+  chest:     { l: 'down', lh: [77, 190],  r: 'front', rh: [148, 166], pr: [146, 176], pl: [82, 158] },
+  front:     { l: 'in',   lh: [94, 182],  r: 'front', rh: [150, 176], pr: [148, 186], pl: [82, 158] },
+  pocket:    { l: 'in',   lh: [86, 180],  r: 'in',    rh: [152, 186], pr: [176, 208], pl: [82, 158] },
+  shoulderL: { l: 'up',   lh: [96, 132],  r: 'out',   rh: [168, 176], pr: [176, 178], pl: [86, 104] },
+};
+
 function armsSVG(c, state) {
   const OL = `stroke="${LINE}" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"`;
   const sleeveL = `<path d="M90 138 c-13 7 -17 22 -16 37 l14 2 c0 -14 4 -25 11 -30 z" fill="${c.top}" ${OL}/>`;
@@ -584,6 +603,37 @@ function armsSVG(c, state) {
   }
   /* idle / talk */
   const rp = c.rightProp;
+  const P = POSES[c.pose];
+  if (P) {
+    const tube = (d, w = 15.5) => `<path d="${d}" fill="none" stroke="${LINE}" stroke-width="${w + 3.4}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${c.top}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+    const armL = {
+      down: `<path d="M90 138 c-13 7 -17 22 -16 37 l14 2 c0 -14 4 -25 11 -30 z" fill="${c.top}" ${OL}/><rect x="68" y="176" width="19" height="10" rx="5" fill="${c.topShade}" ${OL} stroke-width="1.8"/>`,
+      hip: tube('M92 142 L68 168 L96 174'),
+      in: tube('M92 142 L86 176'),
+      up: tube('M92 142 L76 152 L94 130')
+    }[P.l] || '';
+    const armR = {
+      out: `<path d="M150 138 c15 1 24 10 26 23 l-14 5 c-2 -10 -7 -17 -16 -20 z" fill="${c.top}" ${OL}/>`,
+      in: tube('M150 142 L158 178'),
+      up: tube('M150 142 L170 120'),
+      bent: tube('M150 142 L170 132'),
+      front: tube('M150 142 L146 172')
+    }[P.r] || '';
+    const px = P.pr[0], py = P.pr[1], lx = P.pl[0], ly = P.pl[1];
+    return `
+      ${armL}
+      ${c.leftProp === 'baguette' ? propSVG('baguette', lx, ly, -42) : ''}
+      ${armR}
+      ${rp === 'fan' ? propSVG('fan', px, py, 6) : ''}
+      ${rp === 'diya' ? propSVG('diya', px, py, 0) : ''}
+      ${rp === 'doll' ? propSVG('doll', px, py, 0) : ''}
+      ${rp === 'basketball' ? propSVG('basketball', px, py, 0) : ''}
+      ${rp === 'football' ? propSVG('football', px, py, 0) : ''}
+      ${rp === 'drum' ? propSVG('drum', px, py, 0) : ''}
+      ${rp === 'camera' ? propSVG('camera', px, py, -4) : ''}
+      ${hand(P.lh[0], P.lh[1])}
+      ${hand(P.rh[0], P.rh[1])}`;
+  }
   return `
     ${sleeveL}${cuffL}${hand(77, 190)}
     ${leftProp(c.leftProp)}
