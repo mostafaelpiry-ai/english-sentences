@@ -4254,7 +4254,7 @@ async function renderReadingText(id, kind) {
     <h2 class="sec">أسئلة الفهم (${(t.qs || []).length})</h2>
     <div id="readQs"></div>
     ${prev ? `<p class="hint">آخر مرة: ${prev.correct} من ${prev.total} صح.</p>` : ''}
-    <button class="btn" id="readRestart">ابدأ الأسئلة من الأول</button>
+    <button class="btn full" id="readRestart">ابدأ الأسئلة من الأول</button>
     <p class="sticky-note">مش لازم تفهم كل كلمة. اقرأ الفقرة مرة بسرعة، بعدها مرة تانية وانت واقف على الكلمات اللي تحتها خط.</p>`;
   main.querySelectorAll('[data-tr]').forEach(b => {
     b.onclick = () => {
