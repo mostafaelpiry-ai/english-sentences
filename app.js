@@ -431,7 +431,7 @@ function sentenceCard(s, topicId) {
       <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
       ${SR ? `<div class="mic-row">
         <button class="mini mic" data-act="mic" aria-label="جرّب نطقك">🎤</button>
-        <span class="mic-hint">جرّب تنطقها</span>
+        <span class="mic-hint">جرّب تنطقها — المتصفح هو اللي بيسمع، وممكن يحتاج نت</span>
       </div>
       <div class="mic-result"></div>` : ''}
       <span class="tag">${esc(topicTitle(topicId) || '')}</span>${s.level ? ` <span class="tag lvl">${esc(s.level)}</span>` : ''}
@@ -484,7 +484,8 @@ function startListen(card, s, btn) {
   if (!SR) return;
   const box = card.querySelector('.mic-result');
   if (!box) return;
-  box.innerHTML = '<p class="hint">بسمعك… اتكلم دلوقتي.</p>';
+  // تنبيه واضح قبل إذن الميكروفون: المتصفح هو اللي بيسمع، وممكن يحتاج نت
+  box.innerHTML = '<p class="hint">المتصفح هيفتح الميكروفون ويسمع الجملة، والتعرّف على الكلام ممكن يحتاج نت. الدروس نفسها شغالة أوفلاين، الصوت لأ.</p>';
   let rec;
   try {
     rec = new SR();
@@ -498,9 +499,18 @@ function startListen(card, s, btn) {
     showSpeechScore(box, s.en, heard);
   };
   rec.onerror = (ev) => {
-    box.innerHTML = `<p class="hint">${ev && ev.error === 'not-allowed'
-      ? 'التطبيق محتاج إذن الميكروفون. اسمح له من إعدادات المتصفح.'
-      : 'مش سمعتك كويس. جرّب تاني في مكان هادي.'}</p>`;
+    const err = ev && ev.error;
+    let msg;
+    if (err === 'not-allowed' || err === 'service-not-allowed') {
+      msg = 'التطبيق محتاج إذن الميكروفون. اسمح له من إعدادات المتصفح.';
+    } else if (err === 'network') {
+      msg = 'مفيش نت أو خدمة التعرّف على الكلام مش متاحة دلوقتي. التمرين ده محتاج نت، والجمل نفسها شغالة أوفلاين.';
+    } else if (err === 'no-speech' || err === 'audio-capture') {
+      msg = 'المتصفح مش سامع حاجة. قرّب الموبايل واتكلم تاني في مكان هادي.';
+    } else {
+      msg = 'المتصفح مقدرش يسمعك دلوقتي. جرّب تاني — ده مش تقييم لنطقك.';
+    }
+    box.innerHTML = `<p class="hint">${msg}</p>`;
   };
   rec.onend = () => { btn.classList.remove('on'); };
   try { rec.start(); } catch (e) { btn.classList.remove('on'); box.innerHTML = '<p class="hint">جرّب تاني بعد لحظة.</p>'; }
@@ -513,7 +523,9 @@ function showSpeechScore(box, target, heard) {
   const pct = tw.length ? Math.round((right / tw.length) * 100) : 0;
   box.innerHTML = `
     <div class="words-check" dir="ltr">${wordsOf(target).map((w, i) => `<span class="${ok[i] ? 'w-ok' : 'w-bad'}">${esc(w)}</span>`).join(' ')}</div>
-    <p class="hint">سمعتك: <b dir="ltr">${esc(heard || '—')}</b> · ${pct}%</p>`;
+    <p class="hint">سمعتك: <b dir="ltr">${esc(heard || '—')}</b></p>
+    <p class="hint">نسبة الكلمات اللي المتصفح سمعها: <b>${pct}%</b> — دي مش دقة نطقك، دي بس اللي اتعرّف عليه.</p>${pct === 0
+      ? '<p class="hint">المتصفح سمع كلام مختلف خالص: يا إما النطق بعيد، يا إما سمع كلمة تانية. جرّب تبطّأ.</p>' : ''}`;
 }
 
 function findSentence(id) {

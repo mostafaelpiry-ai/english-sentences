@@ -1,0 +1,209 @@
+{
+  "topic": "travel",
+  "level": "A2",
+  "source": "agent",
+  "model": "agent-authored",
+  "generatedAt": "2026-12-10T02:07:57",
+  "sentences": [
+    {
+      "id": "tmp-1",
+      "en": "Which terminal does EgyptAir use?",
+      "ar": "مصر للطيران على أي ترمينال؟",
+      "ipa": "/wɪtʃ ˈtɝmɪnəl dʌz ˌidʒɪptˈer juz/",
+      "pron": "terminal الضغط على ter، والـ al في الآخر /əl/ مش /æl/.",
+      "grammar": "Which + الاسم، وبعدها الفعل المساعد does.",
+      "usage": "لمكتب الاستعلامات أو أي موظف في المطار.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-2",
+      "en": "My flight was cancelled. What should I do?",
+      "ar": "طيارتي اتلغت. أعمل إيه؟",
+      "ipa": "/maɪ flaɪt wʌz ˈkænsəld wʌt ʃʊd aɪ du/",
+      "pron": "cancelled الـ ed /d/ بعد /l/، والضغط على can.",
+      "grammar": "was + التصريف التالت للفعل (cancelled).",
+      "usage": "للكاونتر أو خدمة العملاء، بذوق حتى لو متضايق.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-3",
+      "en": "Can I get on an earlier flight?",
+      "ar": "ينفع أطلع طيارة أبدر؟",
+      "ipa": "/kæn aɪ ɡɛt ɑn ən ˈɝliər flaɪt/",
+      "pron": "earlier الـ ear /ɝ/ مش /i/، والضغط على ear.",
+      "grammar": "earlier صفة مقارنة معناها أبدر من الميعاد.",
+      "usage": "للكاونتر، لو عايز تسافر بدري.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-4",
+      "en": "Is there an extra fee for extra luggage?",
+      "ar": "فيه رسوم زيادة على الشنطة الزيادة؟",
+      "ipa": "/ɪz ðɛr ən ˈɛkstrə fi fɔr ˈɛkstrə ˈlʌɡɪdʒ/",
+      "pron": "luggage الـ u /ʌ/ والـ gg /ɡ/، والضغط على lug.",
+      "grammar": "Is there + اسم = فيه حاجة؟ و fee بتتقال /fi/.",
+      "usage": "للكاونتر وقت تسجيل الشنط.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-5",
+      "en": "Where can I charge my phone?",
+      "ar": "أشحن تليفوني منين؟",
+      "ipa": "/wɛr kæn aɪ tʃɑrdʒ maɪ foʊn/",
+      "pron": "charge الـ ch /tʃ/ والـ ar /ɑr/، والـ ge في الآخر /dʒ/.",
+      "grammar": "Where can I + فعل من غير to.",
+      "usage": "لأي موظف في المطار أو الكافيه.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-6",
+      "en": "Is there Wi-Fi at the airport?",
+      "ar": "فيه واي فاي في المطار؟",
+      "ipa": "/ɪz ðɛr ˈwaɪfaɪ æt ði ˈɛrpɔrt/",
+      "pron": "Wi-Fi بتنطق /ˈwaɪfaɪ/ والضغط على wi، والـ airport الضغط على air.",
+      "grammar": "at + المكان، و the بتنطق /ði/ قبل حرف متحرك زي airport.",
+      "usage": "للموظف أو لأي حد حواليك، عادي.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-7",
+      "en": "I lost my boarding pass.",
+      "ar": "ضاعت مني ورقة الصعود للطيارة.",
+      "ipa": "/aɪ lɔst maɪ ˈbɔrdɪŋ pæs/",
+      "pron": "boarding الـ oa /ɔr/ والـ ing /ɪŋ/ من غير g، و pass الـ a /æ/.",
+      "grammar": "الماضي lost من lose، ومفيش was مع الفعل.",
+      "usage": "للكاونتر أو البوابة، بسرعة.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-8",
+      "en": "The boarding pass is on my phone.",
+      "ar": "ورقة الصعود على الموبايل.",
+      "ipa": "/ðə ˈbɔrdɪŋ pæs ɪz ɑn maɪ foʊn/",
+      "pron": "on /ɑn/ مش /ɒn/، و pass الـ a قصيرة /æ/.",
+      "grammar": "on my phone = على الموبايل (مش in).",
+      "usage": "للموظف على البوابة لما يطلب الورقة.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-9",
+      "en": "Do I have to change trains?",
+      "ar": "لازم أغير قطارات؟",
+      "ipa": "/du aɪ hæv tə tʃeɪndʒ treɪnz/",
+      "pron": "change الـ ch /tʃ/ والـ a /eɪ/، والـ trains الـ ai /eɪ/.",
+      "grammar": "have to = لازم، وبتتقال /hæv tə/ سريعة.",
+      "usage": "في المحطة، للسائق أو لأي مسافر.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-10",
+      "en": "What time is the last train?",
+      "ar": "آخر قطار الساعة كام؟",
+      "ipa": "/wʌt taɪm ɪz ðə læst treɪn/",
+      "pron": "last الـ a /æ/، والـ t في الآخر واضحة.",
+      "grammar": "What time + فعل to be + الاسم.",
+      "usage": "في المحطة، لأي موظف أو مسافر.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-11",
+      "en": "Please take the shortest way.",
+      "ar": "خد أقرب طريق، لو سمحت.",
+      "ipa": "/pliz teɪk ðə ˈʃɔrtəst weɪ/",
+      "pron": "shortest الـ or /ɔr/ والـ est /əst/ مش /ɛst/.",
+      "grammar": "الأمر بيبدأ بالفعل من غير فاعل، و please بتلطّف الطلب.",
+      "usage": "للسواق تاكسي، بذوق.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-12",
+      "en": "Can you drop me at the corner?",
+      "ar": "ممكن تنزلني عند الناصية؟",
+      "ipa": "/kæn ju drɑp mi æt ðə ˈkɔrnər/",
+      "pron": "drop الـ o /ɑ/، و corner الـ or /ɔr/ والـ er /ər/.",
+      "grammar": "drop somebody at = تنزّل حد في مكان.",
+      "usage": "للسواق، عادي.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-13",
+      "en": "Is there a bus to the hotel?",
+      "ar": "فيه باص للفندق؟",
+      "ipa": "/ɪz ðɛr ə bʌs tə ðə hoʊˈtɛl/",
+      "pron": "hotel الضغط على tel، والـ o الأول /oʊ/.",
+      "grammar": "a لأول مرة، the للفندق اللي انت عارفه.",
+      "usage": "في المطار أو الشارع، لأي حد.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-14",
+      "en": "Where can I buy a SIM card?",
+      "ar": "أشتري خط موبايل منين؟",
+      "ipa": "/wɛr kæn aɪ baɪ ə sɪm kɑrd/",
+      "pron": "SIM بتنطق حروف /sɪm/ مش كلمة، و card الـ ar /ɑr/.",
+      "grammar": "buy من غير to بعد can.",
+      "usage": "في المطار أو أي كشك موبايلات.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-15",
+      "en": "Do you have a map of the city?",
+      "ar": "عندك خريطة للمدينة؟",
+      "ipa": "/du ju hæv ə mæp əv ðə ˈsɪti/",
+      "pron": "city الـ c /s/ مش /k/، والـ map الـ a /æ/.",
+      "grammar": "Do you have = عندك؟، والرد بـ I do أو I don't.",
+      "usage": "لمكتب الاستعلامات أو الاستقبال.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-16",
+      "en": "Can I leave my bag here for two hours?",
+      "ar": "ممكن أسيب شنطتي هنا ساعتين؟",
+      "ipa": "/kæn aɪ liv maɪ bæɡ hɪr fɔr tu ˈaʊərz/",
+      "pron": "leave الـ ea /i/، و hours الـ h ساكتة والـ our /aʊər/.",
+      "grammar": "for + المدة = لمدة، ومش بنقول for two hours ago.",
+      "usage": "لأمانة الفندق أو الكافيه.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-17",
+      "en": "I am travelling with my family.",
+      "ar": "مسافر مع عيلتي.",
+      "ipa": "/aɪ æm ˈtrævəlɪŋ wɪð maɪ ˈfæməli/",
+      "pron": "travelling الـ ll /l/ واحدة في الأمريكي، والـ ing /ɪŋ/.",
+      "grammar": "with = مع، و my قبل العيلة من غير the.",
+      "usage": "للكاونتر أو أي حد بيسأل معاك مين.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-18",
+      "en": "Can I sit next to my wife?",
+      "ar": "ينفع أقعد جنب مراتي؟",
+      "ipa": "/kæn aɪ sɪt nɛkst tə maɪ waɪf/",
+      "pron": "wife الـ i /aɪ/ والـ e في الآخر ساكتة.",
+      "grammar": "next to = جنب، ومش next of.",
+      "usage": "للكاونتر أو للمسافرين اللي جنبك.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-19",
+      "en": "How do I get to the airport at four in the morning?",
+      "ar": "أوصل المطار الساعة أربعة الصبح إزاي؟",
+      "ipa": "/haʊ du aɪ ɡɛt tə ði ˈɛrpɔrt æt fɔr ɪn ðə ˈmɔrnɪŋ/",
+      "pron": "morning الـ or /ɔr/ والـ ing /ɪŋ/، والـ airport الضغط على air.",
+      "grammar": "How do I + فعل = إزاي أعمل حاجة؟ و at للساعة.",
+      "usage": "للسواق أو موظف الفندق، بليل.",
+      "level": "A2"
+    },
+    {
+      "id": "tmp-20",
+      "en": "Where do I pick up the rental car?",
+      "ar": "أستلم عربية الإيجار منين؟",
+      "ipa": "/wɛr du aɪ pɪk ʌp ðə ˈrɛntəl kɑr/",
+      "pron": "rental الـ al /əl/، و car الـ ar /ɑr/.",
+      "grammar": "pick up فعل مركب وبينفصل: pick the car up.",
+      "usage": "لموظف تأجير السيارات.",
+      "level": "A2"
+    }
+  ]
+}
