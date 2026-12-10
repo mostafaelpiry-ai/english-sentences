@@ -1,0 +1,139 @@
+{
+ "id": "interview",
+ "title": "فيديو المقابلات",
+ "cast": "david",
+ "scenes": [
+  {
+   "type": "title",
+   "title": "المقابلات",
+   "sub": "إزاي تعدّي أول دقيقة بأمان",
+   "sec": 6
+  },
+  {
+   "type": "line",
+   "id": "iv-phrases-001",
+   "n": 1,
+   "en": "Could you repeat the question, please?",
+   "ar": "ممكن تعيد السؤال لو سمحت؟",
+   "tip": "لو السؤال جرى بسرعة، اطلبها بهدوء وابتسامة.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-about-you-001",
+   "n": 2,
+   "en": "Tell me about yourself.",
+   "ar": "عرّفنا بنفسك.",
+   "tip": "أول سؤال في أغلب المقابلات: اختصر في ٦٠ ثانية.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-about-you-002",
+   "n": 3,
+   "en": "Walk me through your CV.",
+   "ar": "عدّي على السي في بتاعك.",
+   "tip": "اختار اللي يخص الوظيفة بس، مش السي في كله.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-motivation-001",
+   "n": 4,
+   "en": "Why do you want to work here?",
+   "ar": "ليه عايز تشتغل هنا؟",
+   "tip": "سبب حقيقي يخص الشركة دي، مش كلام عام.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-strengths-weaknesses-001",
+   "n": 5,
+   "en": "What is your greatest strength?",
+   "ar": "إيه أقوى حاجة فيك؟",
+   "tip": "صفة + دليل حصل فعلاً، مش كلام عن نفسك.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-strengths-weaknesses-002",
+   "n": 6,
+   "en": "What is your biggest weakness?",
+   "ar": "إيه أكبر نقطة ضعف فيك؟",
+   "tip": "نقطة ضعف حقيقية + إنت بتعمل إيه عشان تصلحها.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-behavioral-002",
+   "n": 7,
+   "en": "Tell me about a time you had to meet a tight deadline.",
+   "ar": "احكيلي عن مرة كان معاك وقت ضيق جداً.",
+   "tip": "احكي موقف: الموقف، اللي عملته، النتيجة.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-situational-001",
+   "n": 8,
+   "en": "What would you do if you found a serious error in a report after sending it?",
+   "ar": "هتعمل إيه لو لقيت غلطة كبيرة في تقرير بعد ما بعتّه؟",
+   "tip": "اعترف بالغلطة بسرعة واعرض الحل.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-salary-001",
+   "n": 9,
+   "en": "What are your salary expectations?",
+   "ar": "توقعاتك في الراتب إيه؟",
+   "tip": "مدى واضح بدل رقم واحد، وقول إنك مرن.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-questions-to-ask-001",
+   "n": 10,
+   "en": "What does a typical day look like in this role?",
+   "ar": "اليوم العادي في الوظيفة دي شكله إيه؟",
+   "tip": "سؤال واحد بيوريهم إنك مهتم بالشغل نفسه.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-phrases-002",
+   "n": 11,
+   "en": "Sorry, I did not catch that.",
+   "ar": "معلش، مسمعتش الكلام ده.",
+   "tip": "أبسط من «ممكن تعيد» ولما تفوتك آخر كلمة.",
+   "sec": 9
+  },
+  {
+   "type": "line",
+   "id": "iv-motivation-002",
+   "n": 12,
+   "en": "Why are you leaving your current job?",
+   "ar": "ليه سايب شغلك الحالي؟",
+   "tip": "اتكلم عن اللي بتدور عليه، مش عن مشاكل الشغل القديم.",
+   "sec": 9
+  },
+  {
+   "type": "outro",
+   "title": "جرّب مقابلة تجريبية",
+   "sub": "من قسم المقابلات في التطبيق",
+   "sec": 6
+  }
+ ],
+ "presenter": {
+  "img": "img/videos/kyoko.png",
+  "w": 270,
+  "h": 260,
+  "name": "Kyoko",
+  "mouth": {
+   "x": 131,
+   "y": 97,
+   "rx": 5.6,
+   "ry": 3.1
+  }
+ }
+}

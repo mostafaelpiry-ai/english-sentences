@@ -1163,6 +1163,7 @@ function renderInterviewHome() {
       <p class="batch-note">المقابلات قسم لوحده، مش من المواضيع. كل سؤال فيه إجابة بسيطة وإجابة أقوى وليه بيسألوه.</p>
     </div>
     <button class="btn iv-start" id="ivStart"${total ? '' : ' disabled'}>🎬 ابدأ مقابلة تجريبية</button>
+    <button class="btn ghost iv-video" id="ivVideo">▶ فيديو المقابلات (دقيقتين)</button>
     <h2 class="sec">اختار المسار</h2>
     <div class="chips" id="ivTracks">
       ${IV_TRACKS.map(t => `<button class="chip${t.id === track ? ' on' : ''}" data-iv-track="${t.id}">${esc(t.title)}</button>`).join('')}
@@ -1180,6 +1181,8 @@ function renderInterviewHome() {
     renderInterviewHome();
   });
   $('#ivStart').onclick = () => { location.hash = '#/interview/mock'; };
+  const ivVid = $('#ivVideo');
+  if (ivVid) ivVid.onclick = () => { if (window.VideoKit) window.VideoKit.open('interview'); };
 }
 
 function ivCategoryCard(c, track) {
