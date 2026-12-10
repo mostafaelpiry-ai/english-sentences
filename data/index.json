@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1023,
+  "total": 1118,
   "topics": [
     {
       "id": "greetings",
@@ -8,8 +8,13 @@
       "titleEn": "Greetings and introductions",
       "icon": "👋",
       "file": "data/greetings.json",
-      "count": 45,
-      "levels": {}
+      "count": 77,
+      "levels": {
+        "A1": 7,
+        "B1": 9,
+        "A2": 15,
+        "B2": 1
+      }
     },
     {
       "id": "smalltalk",
@@ -100,8 +105,13 @@
       "titleEn": "Doctor and pharmacy",
       "icon": "🩺",
       "file": "data/doctor.json",
-      "count": 40,
-      "levels": {}
+      "count": 71,
+      "levels": {
+        "A2": 15,
+        "A1": 3,
+        "B1": 12,
+        "B2": 1
+      }
     },
     {
       "id": "phone",
@@ -109,8 +119,12 @@
       "titleEn": "Phone calls",
       "icon": "📞",
       "file": "data/phone.json",
-      "count": 35,
-      "levels": {}
+      "count": 67,
+      "levels": {
+        "A2": 19,
+        "A1": 3,
+        "B1": 10
+      }
     },
     {
       "id": "work",
