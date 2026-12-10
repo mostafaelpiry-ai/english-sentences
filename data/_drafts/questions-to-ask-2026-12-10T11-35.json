@@ -1,0 +1,79 @@
+{
+ "kind": "interview",
+ "category": "questions-to-ask",
+ "source": "agent",
+ "questions": [
+  {
+   "q": "What does the monthly target look like in this branch?",
+   "ar": "التارجت الشهري في الفرع ده شكله إيه؟",
+   "ipa": "/wʌt dʌz ðə ˈmʌnθli ˈtɑrɡɪt lʊk laɪk ɪn ðɪs bræntʃ/",
+   "why": "سؤال بيوريهم إنك بتفكر في الشغل الحقيقي، وبيخليك تعرف انت داخل على إيه.",
+   "answerBasic": "I would like to know the target number for this branch, and how much of it comes from cards, accounts and loans.",
+   "answerStrong": "Could you tell me the monthly target for this branch, and how it is split between cards, accounts and loans? I would also like to know what percentage of the team usually reaches it, because that tells me more than the number itself.",
+   "answerAr": "عايز أعرف رقم التارجت الشهري للفرع ده، ومقسوم إزاي بين الكروت والحسابات والقروض. وكمان نسبة الفريق اللي بيوصلوه عادةً، لأن دي بتقول أكتر من الرقم نفسه.",
+   "keyPhrases": [
+    "how it is split",
+    "what percentage of the team",
+    "reaches it",
+    "more than the number itself"
+   ],
+   "mistakes": "متسألش عن التارجت وكأنك خايف منه. ومتسألش عن العمولة قبل ما تسأل عن الشغل نفسه.",
+   "followUps": [
+    "Who sets the target?",
+    "Is it per person or per branch?"
+   ],
+   "star": false,
+   "tracks": [
+    "sales"
+   ]
+  },
+  {
+   "q": "How is the commission calculated here?",
+   "ar": "العمولة بتتحسب هنا إزاي؟",
+   "ipa": "/haʊ ɪz ðə kəˈmɪʃən ˈkælkjəˌleɪtɪd hɪr/",
+   "why": "بيسأل عن العمولة بذكاء: بعد ما فهم الشغل، وبطريقة مهنية مش بشراهة.",
+   "answerBasic": "I would like to understand how the commission is calculated, and when it is usually paid.",
+   "answerStrong": "I would like to understand how the commission works: is it a fixed amount per product, or a percentage? And is it paid monthly or after the customer keeps the account for a period? I ask because it changes how I follow up with a customer after the sale.",
+   "answerAr": "عايز أفهم العمولة: مبلغ ثابت لكل منتج ولا نسبة؟ وبتتصرف شهري ولا بعد ما العميل يفضل مع البنك فترة؟ بسأل لأن ده بيغيّر طريقة متابعتي للعميل بعد البيع.",
+   "keyPhrases": [
+    "a fixed amount per product",
+    "a percentage",
+    "paid monthly",
+    "how I follow up"
+   ],
+   "mistakes": "متسألش \"هاخد كام في إيدي\" كأول سؤال. ومتسألش عن عمولة منتج انت مش فاهمه.",
+   "followUps": [
+    "Is there a clawback if the customer leaves?",
+    "What is the average commission for a new hire?"
+   ],
+   "star": false,
+   "tracks": [
+    "sales"
+   ]
+  },
+  {
+   "q": "What training do new sales staff get in the first month?",
+   "ar": "الموظفين الجدد في المبيعات بياخدوا تدريب إيه في أول شهر؟",
+   "ipa": "/wʌt ˈtreɪnɪŋ du nu seɪlz stæf ɡɛt ɪn ðə fɜrst mʌnθ/",
+   "why": "بيبيّن إنك بتخطط تتعلم، وإنك بتاخد الشغل بجدية من أول يوم.",
+   "answerBasic": "I would like to know what training I get in the first month, and whether I can listen to experienced staff on calls.",
+   "answerStrong": "I would like to know what the first month looks like: is there product training, and can I sit with an experienced salesperson and listen to real calls before I start alone? I learn fastest that way, and it means I do not practise on the customers.",
+   "answerAr": "عايز أعرف أول شهر شكله إيه: في تدريب على المنتجات؟ وأقدر أقعد مع حد خبير وأسمع مكالمات حقيقية قبل ما أبدأ لوحدي؟ بتعلم أسرع بالطريقة دي، ومش هتدرّب على حساب العملاء.",
+   "keyPhrases": [
+    "product training",
+    "listen to real calls",
+    "before I start alone",
+    "I learn fastest that way"
+   ],
+   "mistakes": "متقولش إنك مش محتاج تدريب. ومتسألش سؤال بيّن إنك مش قاري عن البنك.",
+   "followUps": [
+    "Who would be my direct supervisor?",
+    "How soon do new staff start taking customers?"
+   ],
+   "star": false,
+   "tracks": [
+    "sales"
+   ]
+  }
+ ]
+}

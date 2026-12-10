@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 111,
+  "total": 122,
   "tracks": [
     {
       "id": "general",
@@ -20,12 +20,12 @@
     {
       "id": "sales",
       "title": "مبيعات",
-      "count": 7
+      "count": 18
     },
     {
       "id": "customer-service",
       "title": "خدمة عملاء",
-      "count": 8
+      "count": 10
     }
   ],
   "categories": [
@@ -41,7 +41,7 @@
       "id": "behavioral",
       "title": "مواقف وسلوك",
       "titleEn": "Behavioral",
-      "count": 14,
+      "count": 17,
       "kind": "questions",
       "file": "data/interview/behavioral.json"
     },
@@ -49,7 +49,7 @@
       "id": "motivation",
       "title": "الدافع والوظيفة",
       "titleEn": "Motivation",
-      "count": 8,
+      "count": 11,
       "kind": "questions",
       "file": "data/interview/motivation.json"
     },
@@ -65,7 +65,7 @@
       "id": "questions-to-ask",
       "title": "أسئلة تسألها",
       "titleEn": "Questions to ask",
-      "count": 12,
+      "count": 15,
       "kind": "questions",
       "file": "data/interview/questions-to-ask.json"
     },
@@ -73,7 +73,7 @@
       "id": "salary",
       "title": "الراتب والتفاوض",
       "titleEn": "Salary",
-      "count": 13,
+      "count": 15,
       "kind": "questions",
       "file": "data/interview/salary.json"
     },

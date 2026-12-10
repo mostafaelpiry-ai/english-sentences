@@ -197,6 +197,81 @@
       "tracks": [
         "accounting"
       ]
+    },
+    {
+      "id": "iv-motivation-009",
+      "q": "Why do you want to work in sales?",
+      "ar": "ليه عايز تشتغل في المبيعات؟",
+      "ipa": "/waɪ du ju wɑnt tə wɜrk ɪn seɪlz/",
+      "why": "بيدوروا على حد مرتاح إن شغله بيتقاس بأرقام، ومش شايف ده عيب.",
+      "answerBasic": "I like work where I can see the result. In sales I know every day if I did well or not, and I like talking to people.",
+      "answerStrong": "I like work where the result is clear. In my last job the part I enjoyed most was following up with people until the file was finished, and I was the one who called them, not the manager. Sales is the same thing with a number next to it. I am not afraid of a target, because I prefer a job where I know exactly what is expected from me this month, instead of waiting for someone to tell me at the end of the year.",
+      "answerAr": "بحب الشغل اللي نتيجته واضحة. في شغلي القديم أكتر حاجة عجبتني كانت المتابعة لحد ما الملف يخلص. المبيعات نفس الحكاية بس معاها رقم، والتارجت مش بخوّفني.",
+      "keyPhrases": [
+        "the result is clear",
+        "following up with people",
+        "a number next to it",
+        "I am not afraid of a target"
+      ],
+      "mistakes": "متقولش إنك بتحب الفلوس بس ولا إنك اجتماعي وخلاص. ومتقولش إن التارجت سهل.",
+      "followUps": [
+        "What part of sales is hardest for you?",
+        "What if you dislike a product you must sell?"
+      ],
+      "star": false,
+      "tracks": [
+        "sales"
+      ]
+    },
+    {
+      "id": "iv-motivation-010",
+      "q": "Why banking, and why this bank in particular?",
+      "ar": "ليه البنوك، وليه البنك ده بالتحديد؟",
+      "ipa": "/waɪ ˈbæŋkɪŋ ænd waɪ ðɪs bæŋk ɪn pərˈtɪkjələr/",
+      "why": "بيفرّقوا بين اللي قدّم في عشر بنوك واللي عارف البنك ده بيعمل إيه.",
+      "answerBasic": "I want banking because the products are real and people need them. I applied to your bank because you have many branches and a strong name with small businesses.",
+      "answerStrong": "I want banking because the customer comes back every month; it is not a one-time sale. You see the same people, so your reputation is what sells next time. I chose your bank for two reasons I can see from outside: the number of branches, which means customers can reach a person, and the work with small businesses, which is the part I understand best because I grew up around a family shop. I would like to sell a product I can explain honestly to a neighbour.",
+      "answerAr": "البنك أحسن من بيعة لمرة واحدة: العميل بيرجع كل شهر، وسمعتك هي اللي بتبيع المرة الجاية. اخترت البنك ده لسببين واضحين: عدد الفروع، والشغل مع المشروعات الصغيرة اللي أفهمه.",
+      "keyPhrases": [
+        "the customer comes back every month",
+        "your reputation is what sells",
+        "I can see from outside",
+        "explain honestly"
+      ],
+      "mistakes": "متقولش كلام عام زي \"بنك كبير ومحترم\" من غير سبب. ومتقولش إنك مش لاقي شغل تاني.",
+      "followUps": [
+        "What do you know about our products?",
+        "Which of our competitors do you respect?"
+      ],
+      "star": false,
+      "tracks": [
+        "sales"
+      ]
+    },
+    {
+      "id": "iv-motivation-011",
+      "q": "Why should we hire you and not someone with more experience?",
+      "ar": "ليه نوظّفك انت مش حد عنده خبرة أكتر؟",
+      "ipa": "/waɪ ʃʊd wi haɪr ju ænd nɑt ˈsʌmˌwʌn wɪð mɔr ɪkˈspɪriəns/",
+      "why": "بيدوروا على ثقة من غير غرور: تعرف اللي ناقصك وتقول بتعوّضه إزاي.",
+      "answerBasic": "I may have less experience, but I learn fast and I am not afraid of calls. I can start with the customers who come to the branch and build from there.",
+      "answerStrong": "I will not pretend to have more years than I have. What I bring is speed at learning and no bad habits: I will use the script the branch gives me, record every call, and ask my supervisor to listen to three of them in the first week. In my last job I learned a new system in four days because I stayed after work until I could do it without the manual. Give me the first month and judge me on the numbers, not on the interview.",
+      "answerAr": "مش هدّعي خبرة أكبر من اللي عندي. اللي بقدّمه إني بتعلم بسرعة ومش خايف من المكالمات، وهسجّل كل مكالمة وأطلب من المشرف يسمع تلاتة منها أول أسبوع. احكم عليّا بالأرقام بعد أول شهر.",
+      "keyPhrases": [
+        "I will not pretend",
+        "no bad habits",
+        "record every call",
+        "judge me on the numbers"
+      ],
+      "mistakes": "متبصّش على خبرة غيرك ولا تقول إن الخبرة مش مهمة. ومتوعدش بأرقام مش عارف مصدرها.",
+      "followUps": [
+        "How would you catch up in the first month?",
+        "What if your numbers are low in month one?"
+      ],
+      "star": false,
+      "tracks": [
+        "sales"
+      ]
     }
   ]
 }

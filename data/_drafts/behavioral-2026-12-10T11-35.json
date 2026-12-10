@@ -1,0 +1,81 @@
+{
+ "kind": "interview",
+ "category": "behavioral",
+ "source": "agent",
+ "questions": [
+  {
+   "q": "Tell me about a time you persuaded someone who said no.",
+   "ar": "احكيلي عن مرة أقنعت حد قالك لأ.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju pərˈsweɪdɪd ˈsʌmˌwʌn hu sɛd noʊ/",
+   "why": "بيدوروا على قصة فيها اعتراض حقيقي ونتيجة، مش موقف سهل.",
+   "answerBasic": "A customer said no to a service. I asked why, answered his one real worry, and he agreed after two days.",
+   "answerStrong": "A customer refused a paid service twice. The third time I stopped repeating the benefits and asked what he was afraid of. He said he did not want to pay for something he would not use. So I showed him one month of real use from another customer like him, and said he could stop it after a month with one call. He agreed. It was not my explanation that changed his mind; it was finding the one worry behind the no.",
+   "answerAr": "عميل رفض خدمة مدفوعة مرتين. المرة التالتة بطّلت أكرر المزايا وسألته خايف من إيه. قال مش عايز يدفع في حاجة مش هيستخدمها. وريته شهر حقيقي من عميل زيه، وقولتله يقدر يوقفها بمكالمة. وافق. اللي غيّر رأيه مش شرحى، لكن إني لقيت الخوف اللي ورا الـ«لأ».",
+   "keyPhrases": [
+    "asked what he was afraid of",
+    "the one worry behind the no",
+    "one month of real use",
+    "stop it after a month"
+   ],
+   "mistakes": "متحكيش قصة إن العميل وافق من أول كلمة. ومتقولش إنك ضغطت عليه أو لففت عليه.",
+   "followUps": [
+    "What if he had still said no?",
+    "How do you know when to stop pushing?"
+   ],
+   "star": true,
+   "tracks": [
+    "sales",
+    "customer-service"
+   ]
+  },
+  {
+   "q": "Tell me about a time you missed a target.",
+   "ar": "احكيلي عن مرة موصلتش التارجت.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju mɪst ə ˈtɑrɡɪt/",
+   "why": "بيدوروا على صدق: حد بيقول فشل ويشرح السبب واللي اتعلمه، مش حد بيرمي اللوم.",
+   "answerBasic": "I missed my monthly number once. I told my manager early, changed my calls, and reached it the next month.",
+   "answerStrong": "In my last job I missed the monthly number by about fifteen percent. I told my manager on the twenty-fifth, not on the last day. When we looked at it, I had spent most of my time on easy customers who were never going to buy, because they were pleasant to talk to. So I moved the first hour of every day to the hard list, and I asked a colleague to take the easy calls. The next month I finished at a hundred and ten percent. The lesson was not to work more hours; it was to work on the right names.",
+   "answerAr": "موصلتش الرقم بحوالي 15% في شهر. قولت للمدير يوم 25 مش آخر يوم. لما بصينا، لقيت إني صرفت وقتي على عملاء سهلين مش هشتروا. نقلت أول ساعة كل يوم للقائمة الصعبة، والشهر اللي بعده خلصت بـ110%. الدرس مش ساعات أكتر، لكن أسماء صح.",
+   "keyPhrases": [
+    "I told my manager on the twenty-fifth",
+    "the hard list",
+    "a hundred and ten percent",
+    "work on the right names"
+   ],
+   "mistakes": "متحكيش عن تارجت مش واقعي كأنك مش مسؤول. ومتخبّيش الفشل ولا تحوّله لقصة نجاح من غير رقم.",
+   "followUps": [
+    "What did your manager say?",
+    "How did you choose the hard list?"
+   ],
+   "star": true,
+   "tracks": [
+    "sales"
+   ]
+  },
+  {
+   "q": "Tell me about a time you handled an angry customer.",
+   "ar": "احكيلي عن مرة اتعاملت مع عميل غضبان.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju ˈhændəld ən ˈæŋɡri ˈkʌstəmər/",
+   "why": "بيدوروا على حد بيهدى الموقف مش بيولّع فيه، وبيسيب العميل مقتنع.",
+   "answerBasic": "A customer shouted in the branch about a late transfer. I took him to a desk, checked it, and called him when it arrived.",
+   "answerStrong": "A man came in shouting because his transfer had not arrived. I did not ask him to lower his voice in front of the queue, because that would have made it worse. I took him to the side desk, gave him water, and checked the reference number with him. The transfer was stuck because one digit was wrong in the name. I fixed it, called him the same evening when the money arrived, and he came back the next week to open a second account. He was not angry at me; he was afraid about the money.",
+   "answerAr": "راجل جه الفرع بيزعق لأن التحويل مجاش. مطلبتش منه يوطّي صوته قدام الصف. خدته على المكتب الجانبي، واديته مياه، وراجعنا الرقم المرجعي. التحويل كان واقف لأن حرف غلط في الاسم. صلّحته واتصلت بيه نفس المسا. جه الأسبوع اللي بعده يفتح حساب تاني. هو ماكانش غضبان مني، كان خايف على الفلوس.",
+   "keyPhrases": [
+    "I did not ask him to lower his voice",
+    "took him to the side desk",
+    "one digit was wrong",
+    "he was afraid about the money"
+   ],
+   "mistakes": "متقولش إنك رديت عليه بنفس الأسلوب ولا إنك سكت وخلاص. ومتقولش إن العميل كان غلطان من الأول.",
+   "followUps": [
+    "What if he had refused to move to the side desk?",
+    "What do you do when the customer is wrong?"
+   ],
+   "star": true,
+   "tracks": [
+    "sales",
+    "customer-service"
+   ]
+  }
+ ]
+}

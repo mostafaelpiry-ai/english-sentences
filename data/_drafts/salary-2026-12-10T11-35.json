@@ -1,0 +1,55 @@
+{
+ "kind": "interview",
+ "category": "salary",
+ "source": "agent",
+ "questions": [
+  {
+   "q": "What are your salary expectations for this role?",
+   "ar": "توقعاتك في الراتب للوظيفة دي إيه؟",
+   "ipa": "/wʌt ɑr jər ˈsæləri ˌɛkspɛkˈteɪʃənz fər ðɪs roʊl/",
+   "why": "بيشوفوا لو عارف إن وظايف المبيعات فيها أساسي + عمولة، ولو رقمك واقعي.",
+   "answerBasic": "I am looking at the market range for bank sales. I would like to hear how the basic and the commission work here before I give a final number.",
+   "answerStrong": "From what I know, a bank sales role at this level is usually a basic salary plus a commission on cards and accounts. I would like to understand the split before I answer with a number, because the total is what matters to me. If the basic is around what I expect and the commission is realistic, I am flexible on the exact figure. What I do not want is a high basic with a target nobody reaches.",
+   "answerAr": "وظايف المبيعات في البنوك أساسي + عمولة، وعايز أفهم النسبة قبل ما أقول رقم نهائي، لأن المجموع هو المهم. لو الأساسي قريب من توقعي والعمولة واقعية، أنا مرن في الرقم.",
+   "keyPhrases": [
+    "a basic salary plus a commission",
+    "understand the split",
+    "the total is what matters",
+    "a target nobody reaches"
+   ],
+   "mistakes": "متقولش رقم من غير ما تسأل عن العمولة، ومتقولش \"أي حاجة\" لأن ده بيقلل قيمتك. ومتبالغش برقم مش عارف تجيبه.",
+   "followUps": [
+    "What number would make you say yes today?",
+    "What was your commission last year?"
+   ],
+   "star": false,
+   "tracks": [
+    "sales"
+   ]
+  },
+  {
+   "q": "Our target is high. What will you do if you do not reach it?",
+   "ar": "التارجت عندنا عالي. هتعمل إيه لو موصلتوش؟",
+   "ipa": "/aʊər ˈtɑrɡɪt ɪz haɪ wʌt wɪl ju du ɪf ju du nɑt ritʃ ɪt/",
+   "why": "بيختبروا الصدق والخطة: هل هتقول الحقيقة وتشوف السبب، ولا هتدوّر على أعذار؟",
+   "answerBasic": "I would say it early, not at the end of the month. I would look at where the number dropped and change the way I work the next week.",
+   "answerStrong": "I would tell my manager in week three, not on the last day, because by then there is still time to move. Then I would look at the numbers: is it too few conversations, or too few yes answers? If it is conversations, I take more customers from the queue and two hours of calls a day. If it is the yes ratio, I ask my supervisor to listen to three calls and correct my questions. And I would write down what I learned, so the same month does not happen twice.",
+   "answerAr": "هقول للمدير في الأسبوع التالت مش آخر يوم. وبعدها أشوف الرقم ناقص فين: كلام قليل ولا موافقات قليلة؟ ولو الموافقات قليلة، أطلب من المشرف يسمع تلات مكالمات ويصحح أسئلتي.",
+   "keyPhrases": [
+    "I would tell my manager in week three",
+    "too few conversations",
+    "ask my supervisor to listen",
+    "the same month does not happen twice"
+   ],
+   "mistakes": "متقولش \"هعمل أوفر تايم\" كحل وحيد، ومتقولش إن التارجت مش واقعي. ومتخبّيش الرقم لحد آخر الشهر.",
+   "followUps": [
+    "What if the target is unrealistic by design?",
+    "How do you keep going after a bad month?"
+   ],
+   "star": false,
+   "tracks": [
+    "sales"
+   ]
+  }
+ ]
+}
