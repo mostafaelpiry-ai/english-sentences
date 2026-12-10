@@ -1,0 +1,108 @@
+{
+ "kind": "interview",
+ "category": "situational",
+ "source": "agent",
+ "questions": [
+  {
+   "q": "A customer calls you angry about a fee he did not expect. What do you do?",
+   "ar": "عميل بيتصل غضبان على مصاريف مش كان متوقعها. بتعمل إيه؟",
+   "ipa": "/ə ˈkʌstəmər kɔlz ju ˈæŋɡri əˈbaʊt ə fi hi dɪd nɑt ɪkˈspɛkt/",
+   "why": "بيشوفوا لو بتسمح للعميل يفضفض الأول، وبتدور على السبب قبل ما تدافع عن البنك.",
+   "answerBasic": "I would let him finish, then check the account and tell him exactly what the fee was for and when it was charged.",
+   "answerStrong": "I would say: \"I understand, let me look at it with you now.\" Then I stay quiet while he talks, because most people calm down when they finish. I open the account, find the charge, and read the date and the reason from the system, not from memory. If it was a mistake, I reverse it and tell him when he will see the money. If it was correct, I explain the condition in one sentence and show him how to avoid it next month. Either way he leaves knowing the number.",
+   "answerAr": "سيبه يخلص كلامه الأول، وبعدها افتح الحساب وقول التاريخ والسبب من النظام مش من دماغك. لو غلطتنا، ارجّع المبلغ وقوله هيوصل إمتى.",
+   "keyPhrases": [
+    "let him finish",
+    "read the date and the reason",
+    "I reverse it",
+    "how to avoid it next month"
+   ],
+   "mistakes": "متقاطعوش ولا تقول دي سياسة البنك كأول رد. ومتسيبوش من غير رقم واضح ولا ميعاد.",
+   "followUps": [
+    "What if the fee was correct and he refuses to accept it?",
+    "How do you note the call?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "customer-service"
+   ]
+  },
+  {
+   "q": "Five people are waiting and the system is slow. What do you do?",
+   "ar": "خمسة واقفين في الصف والنظام بطيء. بتعمل إيه؟",
+   "ipa": "/faɪv ˈpipəl ɑr ˈweɪtɪŋ ænd ðə ˈsɪstəm ɪz sloʊ/",
+   "why": "بيدوروا على حد بيتصرّف مع الناس قبل ما يتصرّف مع الجهاز.",
+   "answerBasic": "I would tell the queue honestly that the system is slow, then take the papers and details of the simple cases while they wait.",
+   "answerStrong": "First I tell them out loud: \"The system is slow today, I am sorry, I am taking your papers now so you do not wait twice.\" Then I do the work that does not need the system: check the forms, copy the IDs, sign the ones that are ready. The customer who only came to ask a question I answer in the queue, so he can leave. And I call the support line in front of them, so they see I am doing something, not just waiting.",
+   "answerAr": "قول للصف بصوت عالي إن النظام بطيء وانت بتاخد الورق دلوقتي. اعمل الشغل اللي مش محتاج النظام، ورد على اللي جاي يسأل بس. واتصل بالدعم وانت واقف قدامهم.",
+   "keyPhrases": [
+    "I am taking your papers now",
+    "the work that does not need the system",
+    "answer in the queue",
+    "call the support line"
+   ],
+   "mistakes": "متسيبش الناس واقفة من غير كلام، ومتقولش استنى شوية عشر مرات. ومتشتكيش من النظام قدامهم.",
+   "followUps": [
+    "What if the system stays down for an hour?",
+    "How do you decide who to serve first?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "customer-service"
+   ]
+  },
+  {
+   "q": "A customer brings the wrong documents twice. How do you respond?",
+   "ar": "عميل جاب ورق غلط مرتين. بترد عليه إزاي؟",
+   "ipa": "/ə ˈkʌstəmər brɪŋz ðə rɔŋ ˈdɑkjəmənts twaɪs/",
+   "why": "بيشوفوا لو بتشيل اللوم عن العميل وبتوضح المطلوب بشكل مكتوب.",
+   "answerBasic": "I would not show that I am annoyed. I would write the list myself and give it to him, with one example of each paper.",
+   "answerStrong": "The second time is my mistake as much as his, because the first time I explained it with words. So I take a paper, write the three items, and next to each one I put what it must show: the address on the bill, the stamp on the salary certificate. Then I read it back to him and ask him to read it to me. If he lives far, I ask him to send a photo on WhatsApp before he travels again.",
+   "answerAr": "المرة التانية غلطتي أنا كمان لأني شرحت بالكلام. اكتب القايمة بإيدك، وحط جنب كل ورقة الحاجة اللي لازم تكون فيها. واقراها له واتأكد إنه فهم.",
+   "keyPhrases": [
+    "write the list myself",
+    "what it must show",
+    "read it back to him",
+    "send a photo before he travels"
+   ],
+   "mistakes": "متبيّنش إنك زهقت ولا تقول قلت لك المرة اللي فاتت. متسيبوش يمشي بشرح شفهي تاني.",
+   "followUps": [
+    "What if he blames you for the first explanation?",
+    "How do you keep the file moving meanwhile?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "customer-service"
+   ]
+  },
+  {
+   "q": "How would you explain a rejected application without losing the customer?",
+   "ar": "هتشرح رفض طلب من غير ما تخسر العميل إزاي؟",
+   "ipa": "/haʊ wʊd ju ɪkˈspleɪn ə rɪˈdʒɛktɪd ˌæpləˈkeɪʃən wɪˈðaʊt ˈluzɪŋ ðə ˈkʌstəmər/",
+   "why": "بيشوفوا لو بتفرّق بين الرفض والقيمة الشخصية، وبتسيب للعميل طريق واضح.",
+   "answerBasic": "I would say the decision is about the file, not about him, then give him one thing that would change the answer.",
+   "answerStrong": "I would use the word \"the file\", not \"you\": \"The file did not meet two conditions this time.\" Then I name them, in plain words, and give one next step: pay the card for three months and come back, or add a co-signer, or apply for a smaller amount. I also tell him what is already fine, because people hear only the no. And I put a date in my calendar to call him, so the next visit is mine, not his.",
+   "answerAr": "استخدم كلمة «الملف» مش «انت»: الملف مش مطابق شرطين. سمّي الشرطين بكلام بسيط، واعرض خطوة واحدة واضحة. وقوله كمان إيه اللي تمام عنده.",
+   "keyPhrases": [
+    "The file did not meet two conditions",
+    "in plain words",
+    "one next step",
+    "put a date in my calendar"
+   ],
+   "mistakes": "متقولش مرفوض وخلاص ولا تشرح بأكواد داخلية. ومتوعدش إنه هيتقبل بعد كذا شهر من غير ما تتأكد.",
+   "followUps": [
+    "What if he asks who rejected it?",
+    "How do you say no to a friend of the manager?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "customer-service",
+    "sales"
+   ]
+  }
+ ]
+}

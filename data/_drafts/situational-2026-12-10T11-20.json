@@ -1,0 +1,159 @@
+{
+ "kind": "interview",
+ "category": "situational",
+ "source": "agent",
+ "questions": [
+  {
+   "q": "A customer says our fees are higher than another bank. What do you say?",
+   "ar": "عميل بيقول إن مصاريفنا أعلى من بنك تاني. تقول له إيه؟",
+   "ipa": "/ə ˈkʌstəmər sez aʊər fiz ɑr ˈhaɪər ðæn əˈnʌðər bæŋk/",
+   "why": "بيشوفوا لو بتبيع بالسعر ولا بالقيمة: العميل عايز يعرف الفرق بياخد إيه مقابل الفلوس.",
+   "answerBasic": "I would ask what the other bank charges and what it includes. Then I would show the customer what our account gives him for the difference.",
+   "answerStrong": "I would not argue about the number first. I would ask: \"Which fees are you comparing, and what does that account include?\" Usually the other offer is cheaper on the monthly fee but charges for transfers or for a card he uses every month. I would put the two on one paper, add the fees he actually pays, and show the total. If we are still more expensive, I say it honestly and show him the part he cannot get cheaper: the branch near his work and the free transfers. He can decide with the full picture instead of one line.",
+   "answerAr": "اسأل الأول: بيقارن أنهي مصاريف وإيه اللي داخل في العرض التاني. اعرض الاتنين على ورقة واحدة بمجموع اللي بيدفعه فعلاً. لو لسه أغلى، قولها بصراحة ووريه الميزة اللي مش هيلاقيها.",
+   "keyPhrases": [
+    "Which fees are you comparing?",
+    "what that account includes",
+    "add the fees he actually pays",
+    "He can decide with the full picture"
+   ],
+   "mistakes": "متقولش إن البنك التاني وحش، ومتوعدش بإلغاء مصاريف مش من حقك تلغيها. ومتقارنش بعرض مش متأكد من أرقامه.",
+   "followUps": [
+    "What if the other bank is genuinely cheaper?",
+    "How do you know which fees he actually pays?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "sales"
+   ]
+  },
+  {
+   "q": "How would you sell a credit card to someone who already has two?",
+   "ar": "هتبيع كارت ائتمان لحد عنده كارتين خلاص إزاي؟",
+   "ipa": "/haʊ wʊd ju sɛl ə ˈkrɛdɪt kɑrd tu ˈsʌmˌwʌn hu ɔlˈrɛdi hæz tu/",
+   "why": "بيختبروا لو بتبيع بالحاجة اللي ناقصة عند العميل، مش بتكرر نفس الكلام على كل حد.",
+   "answerBasic": "I would ask how he uses the two cards now, then show one thing our card does better, like installments at shops he already buys from.",
+   "answerStrong": "First I ask how he uses the two cards: one for online, one for travel, for example. Then I look for a real gap. If he pays for his children's school in installments, I show him that our card gives him six months on that, and that the two cards he has do not. If there is no gap, I do not push a third card. I tell him what would make it worth it later and I keep his number for the offer that fits.",
+   "answerAr": "اسأل الأول بيستخدم الكارتين في إيه. دوّر على حاجة ناقصة عنده فعلاً، زي تقسيط المدرسة. لو مفيش فرق حقيقي، متدفعش كارت تالت، سيب الباب مفتوح.",
+   "keyPhrases": [
+    "how he uses the two cards",
+    "a real gap",
+    "six months on that",
+    "If there is no gap, I do not push"
+   ],
+   "mistakes": "متبيعش لمجرد إن عندك تارجت. عميل بياخد كارت مش محتاجه بيلغي بعد شهر وبيسيب سمعة وحشة.",
+   "followUps": [
+    "What if your manager asks why you did not sell?",
+    "How do you follow up without annoying him?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "sales"
+   ]
+  },
+  {
+   "q": "A customer is about to close his account. What do you do?",
+   "ar": "عميل على وشك يقفل حسابه. بتعمل إيه؟",
+   "ipa": "/ə ˈkʌstəmər ɪz əˈbaʊt tu kloʊz hɪz əˈkaʊnt/",
+   "why": "بيدوروا على حد بيسأل قبل ما يخسر العميل، ومش بيحاول يمسكه بالوعود.",
+   "answerBasic": "I would ask why he wants to close it, and listen to the whole answer before I offer anything.",
+   "answerStrong": "I would say: \"Before I close it, can I ask what happened?\" Then I listen without interrupting. If it is a problem I can fix, like a fee or a card that never arrived, I fix it today and tell him when it is done. If he is moving to another bank for a salary transfer, I show him what we can match, but I do not promise what I cannot deliver. If he still wants to close it, I close it well, because a customer who leaves badly never comes back and never recommends us.",
+   "answerAr": "اسأل: \"قبل ما أقفله، أقدر أعرف إيه اللي حصل؟\" واسمعه للآخر. لو المشكلة في إيدك، حلها النهارده وقوله اتصلحت. لو لسه عايز يقفل، اقفله باحترام.",
+   "keyPhrases": [
+    "Before I close it, can I ask what happened?",
+    "I fix it today",
+    "I do not promise what I cannot deliver",
+    "I close it well"
+   ],
+   "mistakes": "متقولش \"مش هينفع تقفله\" ولا تعلّق على قراره. ومتوعدش بحاجة مش موافق عليها من الإدارة.",
+   "followUps": [
+    "What if the reason is a mistake by our branch?",
+    "How do you record what he told you?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "sales",
+    "customer-service"
+   ]
+  },
+  {
+   "q": "How would you reach your monthly target in your first three months?",
+   "ar": "هتوصل لتارجت الشهر في أول تلات شهور إزاي؟",
+   "ipa": "/haʊ wʊd ju ritʃ jɔr ˈmʌnθli ˈtɑrɡɪt ɪn jɔr fɜrst θri mʌnθs/",
+   "why": "بيدوروا على خطة بأرقام مش حماس. عايزين يعرفوا لو فاهم إن التارجت بيتقسم لعملاء ومكالمات.",
+   "answerBasic": "I would break the target into weekly numbers: how many customers a day, how many calls, and how many of them usually say yes.",
+   "answerStrong": "I would start from the number and work backwards. If my monthly target is thirty cards, and one in five conversations ends in a sale, I need a hundred and fifty real conversations a month, about seven a day. So my plan is: the customers who come to the branch, the list the branch manager gives me, and the follow-up calls on Thursday. In the first month I would measure my own ratio, and if it is one in eight instead of one in five, I know I need more conversations or better questions, not more hours.",
+   "answerAr": "ابدأ من الرقم وارجع لورا: تارجت شهري 30 كارت، وواحد من كل خمسة بيوافق، يعني محتاج 150 كلام حقيقي في الشهر ≈ 7 في اليوم. قيس نسبتك أنت في أول شهر.",
+   "keyPhrases": [
+    "work backwards",
+    "one in five conversations",
+    "about seven a day",
+    "measure my own ratio"
+   ],
+   "mistakes": "متقولش \"هعمل اللي عليّا\" ولا رقم مش عارف مصدره. ومتقولش إن التارجت سهل.",
+   "followUps": [
+    "What if you are behind in week three?",
+    "Which part of the target is hardest for you?"
+   ],
+   "star": true,
+   "tracks": [
+    "general",
+    "sales"
+   ]
+  },
+  {
+   "q": "A customer wants a loan but his salary does not meet the policy. What do you tell him?",
+   "ar": "عميل عايز قرض بس راتبه مش مطابق للسياسة. تقول له إيه؟",
+   "ipa": "/ə ˈkʌstəmər wɑnts ə loʊn bʌt hɪz ˈsæləri dʌz nɑt mit ðə ˈpɑləsi/",
+   "why": "بيشوفوا لو بتقول لا بطريقة محترمة وبتقترح بديل، ولا بتسيب العميل يلف ويدور.",
+   "answerBasic": "I would tell him clearly that the salary does not meet the policy, then show him the options that do fit, like a smaller amount or a longer period.",
+   "answerStrong": "I would not keep him waiting or send him to another desk with no answer. I would say: \"The amount you asked for needs a salary above what your statement shows, so I cannot approve it today.\" Then I give him something real: a smaller amount inside the policy, a longer period to lower the installment, or the same file after six months with a salary certificate. And I write down what he needs to bring, so his second visit is short.",
+   "answerAr": "قولها واضحة من غير لف: المبلغ المطلوب محتاج راتب أعلى من كشف الحساب. وبعدها اعرض بديل حقيقي: مبلغ أقل، مدة أطول، أو نفس الملف بعد ست شهور. واكتبله اللي محتاج يجيبه.",
+   "keyPhrases": [
+    "does not meet the policy",
+    "I cannot approve it today",
+    "a smaller amount inside the policy",
+    "his second visit is short"
+   ],
+   "mistakes": "متحاولش تلف حول الرفض ولا تقول \"هنشوف\" من غير ميعاد. ومتوعدش بموافقة مش مضمونة.",
+   "followUps": [
+    "What if he asks you to change the salary on the form?",
+    "How do you keep him as a customer?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "sales",
+    "customer-service"
+   ]
+  },
+  {
+   "q": "Tell me how you would sell a savings account to a customer who keeps his money at home.",
+   "ar": "هتبيع حساب توفير لعميل بيحتفظ بفلوسه في البيت إزاي؟",
+   "ipa": "/tɛl mi haʊ ju wʊd sɛl ə ˈseɪvɪŋz əˈkaʊnt tu ə ˈkʌstəmər hu kips hɪz ˈmʌni ət hoʊm/",
+   "why": "السؤال بيقيس لو بتفهم مخاوف الناس من البنوك، مش بس بتحفظ كلام المنتج.",
+   "answerBasic": "I would ask why he keeps it at home, then answer that reason with one clear benefit and no pressure.",
+   "answerStrong": "Most customers who keep cash at home are not careless; they are afraid of paperwork, of a fee they do not understand, or of not being able to take their money when they need it. So I ask which one it is. If it is access, I show him the card and the ATM near his flat, and that he can withdraw any day. If it is fees, I show him the account with no monthly fee. I open it with the smallest amount he is comfortable with, so the first step is small.",
+   "answerAr": "أغلب اللي بيسيبوا فلوسهم في البيت خايفين من الورق أو المصاريف أو إنهم ما يقدروش يسحبوا. اسأل هو خايف من إيه بالظبط، وجاوب على النقطة دي بحاجة واحدة واضحة.",
+   "keyPhrases": [
+    "keeps his money at home",
+    "afraid of paperwork",
+    "withdraw any day",
+    "the smallest amount he is comfortable with"
+   ],
+   "mistakes": "متقولش إنه غلط إنه بيحتفظ بفلوسه في البيت. ومتضغطش عليه بمبلغ كبير في أول مرة.",
+   "followUps": [
+    "What if he says banks are haram for him?",
+    "How do you explain the fees in one minute?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "sales"
+   ]
+  }
+ ]
+}
