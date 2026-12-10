@@ -21,6 +21,7 @@ const state = {
   loadingTopics: 0,
   searchQuery: '',
   searchIdx: [],     // [id, topic, enN, arN] من data/search.json
+  topicMap: new Map(),
   review: { queue: [], i: 0, revealed: false },
   practice: { mode: 'listen', source: 'review', item: null },
   expanded: new Set(),
@@ -208,6 +209,7 @@ async function boot() {
       const sres = await fetch('data/search.json', { cache: 'no-cache' });
       state.searchIdx = await sres.json();
       if (!Array.isArray(state.searchIdx)) state.searchIdx = [];
+      state.topicMap = new Map(state.searchIdx.map(r => [r[0], r[1]]));
     } catch (e) { state.searchIdx = []; }
   } catch (e) {
     main.innerHTML = '<div class="empty"><span class="big">⚠️</span>مش قادر أحمّل البيانات. اتأكد إن النت شغال وافتح التطبيق تاني.</div>';
@@ -264,6 +266,40 @@ async function loadTopic(id) {
     state.topics[id] = { meta, sentences: [], failed: true };
     return state.topics[id];
   }
+}
+
+/* ---------- رسم على دفعات ---------- */
+function renderBatched(container, items, cardFn, opts = {}) {
+  const chunk = opts.chunk || 40;
+  let shown = 0, loading = false, io = null;
+  container.innerHTML = '<div class="batch-list"></div><div class="batch-sentinel"></div>';
+  const listEl = container.querySelector('.batch-list');
+  const sentinel = container.querySelector('.batch-sentinel');
+  const append = async () => {
+    if (loading || shown >= items.length) return;
+    loading = true;
+    const slice = items.slice(shown, shown + chunk);
+    if (opts.prepare) { try { await opts.prepare(slice); } catch (e) { /* كمّل باللي متحمّل */ } }
+    listEl.insertAdjacentHTML('beforeend', slice.map(cardFn).join(''));
+    shown += slice.length;
+    loading = false;
+    wireSentenceCards(listEl);
+    if (shown >= items.length) {
+      if (io) io.disconnect();
+      if (sentinel.parentNode) sentinel.remove();
+    }
+  };
+  if ('IntersectionObserver' in window) {
+    io = new IntersectionObserver((entries) => {
+      if (entries.some(e => e.isIntersecting)) append();
+    }, { rootMargin: '400px' });
+    io.observe(sentinel);
+  }
+  append();
+  return { append, shown: () => shown };
+}
+function topicOf(id) {
+  return state.topicMap.get(id) || topicOfId(id);
 }
 
 /* ---------- rendering ---------- */
@@ -364,9 +400,12 @@ async function renderTopic(id) {
   const data = state.topics[id] || await loadTopic(id);
   const list = data.sentences.filter(levelMatch);
   setHeader(meta.title, `${list.length} جملة · ${learnedIn(id)} اتعلمتها`, true);
-  main.innerHTML = `<div id="sentList">${list.map(s => sentenceCard(s, id)).join('') ||
-    '<div class="empty"><span class="big">🔎</span>مفيش جمل بالمستوى ده في الموضوع ده.</div>'}</div>`;
-  wireSentenceCards();
+  if (!list.length) {
+    main.innerHTML = '<div class="empty"><span class="big">🔎</span>مفيش جمل بالمستوى ده في الموضوع ده.</div>';
+    return;
+  }
+  main.innerHTML = '<div id="sentList"></div>';
+  renderBatched($('#sentList'), list, s => sentenceCard(s, id));
 }
 
 function sentenceCard(s, topicId) {
@@ -527,24 +566,26 @@ async function runSearch() {
     res.innerHTML = '<div class="empty"><span class="big">🤷</span>مفيش جملة فيها الكلمة دي. جرّب كلمة تانية.</div>';
     return;
   }
-  const shown = hits.slice(0, 40);
-  await ensureTopicsFor(shown.map(h => h.topic));
   info.textContent = `${hits.length} نتيجة`;
-  res.innerHTML = shown.map(h => {
+  renderBatched(res, hits, h => {
     const s = findSentence(h.id);
     return s ? sentenceCard(s, h.topic) : '';
-  }).join('');
-  wireSentenceCards(res);
+  }, { prepare: (chunk) => ensureTopicsFor(chunk.map(h => h.topic)) });
 }
 
 function renderFav() {
   setHeader('المفضلة', `${state.fav.size} جملة محفوظة`, false);
   setTab('fav');
-  const list = allSentences().filter(s => state.fav.has(s.id));
-  main.innerHTML = list.length
-    ? `<div id="sentList">${list.map(s => sentenceCard(s, s.topic)).join('')}</div>`
-    : '<div class="empty"><span class="big">⭐</span>لسه مفيش جمل في المفضلة. دوس على النجمة جنب أي جملة تحب ترجع لها.</div>';
-  wireSentenceCards();
+  const ids = [...state.fav];
+  if (!ids.length) {
+    main.innerHTML = '<div class="empty"><span class="big">⭐</span>لسه مفيش جمل في المفضلة. دوس على النجمة جنب أي جملة تحب ترجع لها.</div>';
+    return;
+  }
+  main.innerHTML = '<div id="sentList"></div>';
+  renderBatched($('#sentList'), ids, id => {
+    const s = findSentence(id);
+    return s ? sentenceCard(s, topicOf(id)) : '';
+  }, { prepare: (chunk) => ensureTopicsFor(chunk.map(topicOf)) });
 }
 
 /* ---------- التكرار المتباعد (لايتنر) ---------- */

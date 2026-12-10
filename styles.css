@@ -254,3 +254,5 @@ input[type=range]{accent-color:var(--accent)}
 
 /* ---------- شارة المستوى ---------- */
 .tag.lvl{color:var(--accent);border-color:#1d8f6a;font-weight:700;direction:ltr}
+
+.batch-sentinel{height:1px}
