@@ -208,17 +208,38 @@ async function boot() {
     return;
   }
   render();
-  // progressive load of every topic file (search, review and progress need them all)
-  const queue = state.index.slice();
-  const workers = Array.from({ length: 4 }, async () => {
-    while (queue.length) {
-      const meta = queue.shift();
-      await loadTopic(meta.id);
-      if (location.hash.startsWith('#/') && (location.hash === '#/' || location.hash === '')) renderHomeCounts();
-    }
-  });
-  await Promise.all(workers);
-  render();
+  // باقي المواضيع بتتحمّل في الخلفية وقت ما المتصفح فاضي، مش على حساب أول رسمة
+  idleLoadTopics();
+}
+
+/* ---------- تحميل على الطلب ---------- */
+function topicOfId(id) {
+  const i = String(id).lastIndexOf('-');
+  return i > 0 ? String(id).slice(0, i) : null;
+}
+async function ensureTopicsFor(topicIds) {
+  const uniq = [...new Set(topicIds.filter(Boolean))]
+    .filter(t => state.index.some(m => m.id === t) && !state.topics[t]);
+  if (!uniq.length) return;
+  await Promise.all(uniq.map(t => loadTopic(t)));
+}
+function idleLoadTopics() {
+  const pending = state.index.map(t => t.id);
+  let i = 0;
+  const schedule = () => {
+    if (typeof requestIdleCallback === 'function') requestIdleCallback(step, { timeout: 2000 });
+    else setTimeout(step, 150);
+  };
+  const step = () => {
+    while (i < pending.length && state.topics[pending[i]]) i++;
+    if (i >= pending.length) return;
+    const id = pending[i++];
+    loadTopic(id).then(() => {
+      if (location.hash === '' || location.hash === '#/' || location.hash === '#') renderHomeCounts();
+      schedule();
+    }).catch(() => schedule());
+  };
+  schedule();
 }
 
 async function loadTopic(id) {
@@ -575,19 +596,30 @@ function dueToday() {
   return Object.keys(state.srs).filter(id => (state.srs[id].due || t) <= t).length;
 }
 function newLeft() { return Math.max(0, totalCount() - Object.keys(state.srs).length); }
-function buildReviewQueue() {
+async function buildReviewQueue() {
   const t = todayKey();
-  const all = allSentences();
-  const due = all.filter(s => state.srs[s.id] && (state.srs[s.id].due || t) <= t).map(s => s.id);
-  const fresh = all.filter(s => !state.srs[s.id] && levelMatch(s)).map(s => s.id);
+  // المستحق: بنحمّل بس المواضيع اللي فيها جمل مستحقة
+  const dueIds = Object.keys(state.srs).filter(id => (state.srs[id].due || t) <= t);
+  await ensureTopicsFor(dueIds.map(topicOfId));
+  const due = dueIds.filter(id => { const s = findSentence(id); return s && levelMatch(s); });
+  // الجديد: بنلف على المواضيع بالترتيب ونحمّل بس اللي محتاجينه لحد السقف اليومي
   const cap = Math.max(1, state.settings.newPerDay || 10);
-  return [...shuffle(due), ...shuffle(fresh).slice(0, cap)];
+  const fresh = [];
+  for (const meta of state.index) {
+    if (fresh.length >= cap) break;
+    const data = await loadTopic(meta.id);
+    for (const s of data.sentences) {
+      if (!state.srs[s.id] && levelMatch(s)) fresh.push(s.id);
+      if (fresh.length >= cap) break;
+    }
+  }
+  return [...shuffle(due), ...fresh];
 }
 
-function renderReview() {
+async function renderReview() {
   setHeader('مراجعة', 'اللي مستحق النهارده', false);
   setTab('review');
-  if (!state.review.queue.length) state.review.queue = buildReviewQueue();
+  if (!state.review.queue.length) state.review.queue = await buildReviewQueue();
   const id = state.review.queue[0];
   if (!id) {
     main.innerHTML = `<div class="empty"><span class="big">🎉</span>${loadedCount() < totalCount()
@@ -840,15 +872,19 @@ function wordsOf(str) {
 function normWord(w) { return String(w).toLowerCase().replace(/[^a-z0-9']/g, ''); }
 function normSentence(str) { return wordsOf(str).map(normWord).filter(Boolean).join(' '); }
 
-function practicePool() {
+async function practicePool() {
   const all = allSentences();
-  if (state.practice.source === 'fav') return all.filter(s => state.fav.has(s.id) && levelMatch(s));
-  const ids = buildReviewQueue();
+  if (state.practice.source === 'fav') {
+    await ensureTopicsFor([...state.fav].map(topicOfId));
+    return allSentences().filter(s => state.fav.has(s.id) && levelMatch(s));
+  }
+  const ids = await buildReviewQueue();
+  await ensureTopicsFor(ids.map(topicOfId));
   const pool = ids.map(id => findSentence(id)).filter(Boolean);
-  return pool.length ? pool : all.filter(s => !state.learned.has(s.id) && levelMatch(s));
+  return pool.length ? pool : allSentences().filter(s => !state.learned.has(s.id) && levelMatch(s));
 }
-function pickPracticeItem() {
-  const pool = practicePool();
+async function pickPracticeItem() {
+  const pool = await practicePool();
   if (!pool.length) { state.practice.item = null; return null; }
   const s = pool[Math.floor(Math.random() * pool.length)];
   const item = { id: s.id, mode: state.practice.mode, answered: false, correct: null, chosen: null, typed: '', result: null };
@@ -863,16 +899,16 @@ function pickPracticeItem() {
   return item;
 }
 
-function renderPractice() {
+async function renderPractice() {
   setHeader('تمرين', 'اختبر نفسك بطرق مختلفة', false);
   setTab('practice');
   const p = state.practice;
-  const pool = practicePool();
+  const pool = await practicePool();
   if (!pool.length) {
     main.innerHTML = `<div class="empty"><span class="big">🎯</span>مفيش جمل جاهزة للتمرين${p.source === 'fav' ? ' في المفضلة. علّم نجمة على أي جملة تحبها.' : '.'}</div>`;
     return;
   }
-  if (!p.item || !findSentence(p.item.id) || p.item.mode !== p.mode) pickPracticeItem();
+  if (!p.item || !findSentence(p.item.id) || p.item.mode !== p.mode) await pickPracticeItem();
   const item = p.item;
   const s = findSentence(item.id);
   const modeChip = (m, label) => `<button class="chip${p.mode === m ? ' on' : ''}" data-mode="${m}">${label}</button>`;
