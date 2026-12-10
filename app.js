@@ -5113,7 +5113,39 @@ wireSettings();
 wireImport();
 window.addEventListener('hashchange', render);
 watchEmoji();
+/* ---------- نسخة جديدة: شريط تحديث من غير ما نقطع اللي بيعمله ---------- */
+function wireUpdateBar() {
+  const bar = $('#updateBar');
+  if (!bar) return null;
+  const show = () => { bar.hidden = false; document.body.classList.add('has-update'); };
+  const hide = () => { bar.hidden = true; document.body.classList.remove('has-update'); };
+  const go = $('#updateGo');
+  const later = $('#updateLater');
+  if (go) go.addEventListener('click', () => { try { location.reload(); } catch (e) {} });
+  if (later) later.addEventListener('click', hide);
+  return { show, hide };
+}
 if ('serviceWorker' in navigator) {
-  window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  const bar = wireUpdateBar();
+  const hadController = !!navigator.serviceWorker.controller;
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('sw.js').then((reg) => {
+      // أول تشغيل مالوش لازمة يطلع شريط: لازم تكون فيه نسخة قديمة هي اللي شغالة
+      if (bar) {
+        navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController) bar.show(); });
+        reg.addEventListener('updatefound', () => {
+          const w = reg.installing;
+          if (!w) return;
+          w.addEventListener('statechange', () => {
+            if (w.state === 'installed' && navigator.serviceWorker.controller) bar.show();
+          });
+        });
+      }
+      // رجوع المستخدم للتطبيق = فرصة نشوف لو فيه نسخة جديدة
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') reg.update().catch(() => {});
+      });
+    }).catch(() => {});
+  });
 }
 boot();
