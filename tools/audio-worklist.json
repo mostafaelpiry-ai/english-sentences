@@ -3890,6 +3890,76 @@
   "text": "Can you recommend a good clinic near here?"
  },
  {
+  "id": "doctor-072",
+  "topic": "doctor",
+  "text": "I am sick."
+ },
+ {
+  "id": "doctor-073",
+  "topic": "doctor",
+  "text": "I have a cold."
+ },
+ {
+  "id": "doctor-074",
+  "topic": "doctor",
+  "text": "My head hurts."
+ },
+ {
+  "id": "doctor-075",
+  "topic": "doctor",
+  "text": "I feel weak."
+ },
+ {
+  "id": "doctor-076",
+  "topic": "doctor",
+  "text": "I cannot eat."
+ },
+ {
+  "id": "doctor-077",
+  "topic": "doctor",
+  "text": "I need a doctor now."
+ },
+ {
+  "id": "doctor-078",
+  "topic": "doctor",
+  "text": "The medicine helps."
+ },
+ {
+  "id": "doctor-079",
+  "topic": "doctor",
+  "text": "I take one pill a day."
+ },
+ {
+  "id": "doctor-080",
+  "topic": "doctor",
+  "text": "I am in the hospital."
+ },
+ {
+  "id": "doctor-081",
+  "topic": "doctor",
+  "text": "The pharmacy is near."
+ },
+ {
+  "id": "doctor-082",
+  "topic": "doctor",
+  "text": "I sleep eight hours."
+ },
+ {
+  "id": "doctor-083",
+  "topic": "doctor",
+  "text": "Call the doctor, please."
+ },
+ {
+  "id": "doctor-084",
+  "topic": "doctor",
+  "text": "I am better today."
+ },
+ {
+  "id": "doctor-085",
+  "topic": "doctor",
+  "text": "My son is sick."
+ },
+ {
   "id": "email-001",
   "topic": "email",
   "text": "I am writing about the invoice you sent last week."
@@ -4258,6 +4328,206 @@
   "id": "email-074",
   "topic": "email",
   "text": "Looking forward to working with you."
+ },
+ {
+  "id": "email-075",
+  "topic": "email",
+  "text": "I send an email every day."
+ },
+ {
+  "id": "email-076",
+  "topic": "email",
+  "text": "This is my email address."
+ },
+ {
+  "id": "email-077",
+  "topic": "email",
+  "text": "I read your message."
+ },
+ {
+  "id": "email-078",
+  "topic": "email",
+  "text": "I write a short message."
+ },
+ {
+  "id": "email-079",
+  "topic": "email",
+  "text": "Please send me the photo."
+ },
+ {
+  "id": "email-080",
+  "topic": "email",
+  "text": "I got your email."
+ },
+ {
+  "id": "email-081",
+  "topic": "email",
+  "text": "I call the office."
+ },
+ {
+  "id": "email-082",
+  "topic": "email",
+  "text": "He sends me a file."
+ },
+ {
+  "id": "email-083",
+  "topic": "email",
+  "text": "The file is big."
+ },
+ {
+  "id": "email-084",
+  "topic": "email",
+  "text": "I open the file."
+ },
+ {
+  "id": "email-085",
+  "topic": "email",
+  "text": "I need your name."
+ },
+ {
+  "id": "email-086",
+  "topic": "email",
+  "text": "My laptop is old."
+ },
+ {
+  "id": "email-087",
+  "topic": "email",
+  "text": "I write the date first."
+ },
+ {
+  "id": "email-088",
+  "topic": "email",
+  "text": "Thank you for your message."
+ },
+ {
+  "id": "email-089",
+  "topic": "email",
+  "text": "I call my friend."
+ },
+ {
+  "id": "email-090",
+  "topic": "email",
+  "text": "I am busy now."
+ },
+ {
+  "id": "email-091",
+  "topic": "email",
+  "text": "I am free tomorrow."
+ },
+ {
+  "id": "email-092",
+  "topic": "email",
+  "text": "Send me a message, please."
+ },
+ {
+  "id": "email-093",
+  "topic": "email",
+  "text": "I look at the screen."
+ },
+ {
+  "id": "email-094",
+  "topic": "email",
+  "text": "The computer is on."
+ },
+ {
+  "id": "email-095",
+  "topic": "email",
+  "text": "I type very slowly."
+ },
+ {
+  "id": "email-096",
+  "topic": "email",
+  "text": "I do not know this word."
+ },
+ {
+  "id": "email-097",
+  "topic": "email",
+  "text": "Please write it again."
+ },
+ {
+  "id": "email-098",
+  "topic": "email",
+  "text": "I delete the old email."
+ },
+ {
+  "id": "email-099",
+  "topic": "email",
+  "text": "My email is new."
+ },
+ {
+  "id": "email-100",
+  "topic": "email",
+  "text": "I wait for your reply."
+ },
+ {
+  "id": "email-101",
+  "topic": "email",
+  "text": "The message is short."
+ },
+ {
+  "id": "email-102",
+  "topic": "email",
+  "text": "I save the file."
+ },
+ {
+  "id": "email-103",
+  "topic": "email",
+  "text": "Where is the printer?"
+ },
+ {
+  "id": "email-104",
+  "topic": "email",
+  "text": "I print two pages."
+ },
+ {
+  "id": "email-105",
+  "topic": "email",
+  "text": "This email is for you."
+ },
+ {
+  "id": "email-106",
+  "topic": "email",
+  "text": "I work on my laptop."
+ },
+ {
+  "id": "email-107",
+  "topic": "email",
+  "text": "The internet is slow."
+ },
+ {
+  "id": "email-108",
+  "topic": "email",
+  "text": "I send the photo now."
+ },
+ {
+  "id": "email-109",
+  "topic": "email",
+  "text": "My brother calls me."
+ },
+ {
+  "id": "email-110",
+  "topic": "email",
+  "text": "I say hello to my boss."
+ },
+ {
+  "id": "email-111",
+  "topic": "email",
+  "text": "The letter is on the desk."
+ },
+ {
+  "id": "email-112",
+  "topic": "email",
+  "text": "I read the news online."
+ },
+ {
+  "id": "email-113",
+  "topic": "email",
+  "text": "Please send it today."
+ },
+ {
+  "id": "email-114",
+  "topic": "email",
+  "text": "I check my email in the morning."
  },
  {
   "id": "emergency-001",

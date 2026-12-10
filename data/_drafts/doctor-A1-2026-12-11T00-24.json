@@ -1,0 +1,147 @@
+{
+ "topic": "doctor",
+ "level": "A1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I am sick.",
+   "ar": "أنا عيان.",
+   "ipa": "/aɪ æm sɪk/",
+   "pron": "sick فيها /sɪk/.",
+   "grammar": "I am + صفة = أنا كذا.",
+   "usage": "أول حاجة تقولها للدكتور.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "I have a cold.",
+   "ar": "عندي برد.",
+   "ipa": "/aɪ hæv ə koʊld/",
+   "pron": "cold فيها /oʊ/.",
+   "grammar": "have a + اسم = عندي حاجة.",
+   "usage": "في الصيدلية.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "My head hurts.",
+   "ar": "دماغي بتوجعني.",
+   "ipa": "/maɪ hɛd hɜrts/",
+   "pron": "hurts آخرها /ts/.",
+   "grammar": "my + عضو + hurts = العضو بيوجعني.",
+   "usage": "للدكتور.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I feel weak.",
+   "ar": "حاسس إن جسمي ضعيف.",
+   "ipa": "/aɪ fil wik/",
+   "pron": "weak فيها /i/ ممدودة.",
+   "grammar": "feel + صفة = حاسس بكذا.",
+   "usage": "للدكتور.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I cannot eat.",
+   "ar": "مش قادر آكل.",
+   "ipa": "/aɪ ˈkænɑt it/",
+   "pron": "cannot فيها /nɑt/.",
+   "grammar": "cannot + فعل = مش قادر.",
+   "usage": "لما تكون تعبان.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I need a doctor now.",
+   "ar": "محتاج دكتور دلوقتي.",
+   "ipa": "/aɪ nid ə ˈdɑktər naʊ/",
+   "pron": "doctor فيها /ɑ/.",
+   "grammar": "need a + حد = محتاج حد.",
+   "usage": "في الطوارئ.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "The medicine helps.",
+   "ar": "الدوا بيساعد.",
+   "ipa": "/ðə ˈmɛdəsɪn hɛlps/",
+   "pron": "medicine الضغط على مِد.",
+   "grammar": "he/it + فعل + s.",
+   "usage": "بعد ما تاخد الدوا.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I take one pill a day.",
+   "ar": "باخد قرص في اليوم.",
+   "ipa": "/aɪ teɪk wʌn pɪl ə deɪ/",
+   "pron": "pill فيها /pɪl/.",
+   "grammar": "a day = في اليوم.",
+   "usage": "في تعليمات الدوا.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I am in the hospital.",
+   "ar": "أنا في المستشفى.",
+   "ipa": "/aɪ æm ɪn ðə ˈhɑspɪtəl/",
+   "pron": "hospital فيها /ɑ/.",
+   "grammar": "in the + مكان = في المكان.",
+   "usage": "في التليفون.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "The pharmacy is near.",
+   "ar": "الصيدلية قريبة.",
+   "ipa": "/ðə ˈfɑrməsi ɪz nɪr/",
+   "pron": "pharmacy أولها /f/.",
+   "grammar": "is + صفة = المكان صفة.",
+   "usage": "وانت بتدور على صيدلية.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I sleep eight hours.",
+   "ar": "بنام تمان ساعات.",
+   "ipa": "/aɪ slip eɪt ˈaʊərz/",
+   "pron": "hours أولها /aʊ/.",
+   "grammar": "رقم + hours = مدة بالساعات.",
+   "usage": "في الكلام عن صحتك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Call the doctor, please.",
+   "ar": "نادي الدكتور لو سمحت.",
+   "ipa": "/kɔl ðə ˈdɑktər pliz/",
+   "pron": "call فيها /kɔl/.",
+   "grammar": "Please في الآخر = لو سمحت.",
+   "usage": "لما حد يحتاج دكتور.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I am better today.",
+   "ar": "أنا أحسن النهاردة.",
+   "ipa": "/aɪ æm ˈbɛtər təˈdeɪ/",
+   "pron": "better فيها /bɛt/.",
+   "grammar": "better = أحسن.",
+   "usage": "في الزيارة التانية.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "My son is sick.",
+   "ar": "ابني عيان.",
+   "ipa": "/maɪ sʌn ɪz sɪk/",
+   "pron": "son فيها /sʌn/.",
+   "grammar": "my + حد + is + صفة.",
+   "usage": "للدكتور.",
+   "level": "A1"
+  }
+ ]
+}

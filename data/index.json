@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2813,
+  "total": 2867,
   "topics": [
     {
       "id": "greetings",
@@ -109,10 +109,10 @@
       "titleEn": "Doctor and pharmacy",
       "icon": "🩺",
       "file": "data/doctor.json",
-      "count": 71,
+      "count": 85,
       "levels": {
         "A2": 31,
-        "A1": 26,
+        "A1": 40,
         "B1": 13,
         "B2": 1
       }
@@ -255,11 +255,12 @@
       "titleEn": "Email and messages",
       "icon": "📧",
       "file": "data/email.json",
-      "count": 74,
+      "count": 114,
       "levels": {
         "B1": 18,
         "B2": 6,
-        "A2": 50
+        "A2": 50,
+        "A1": 40
       }
     },
     {

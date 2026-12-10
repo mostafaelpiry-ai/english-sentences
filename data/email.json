@@ -742,6 +742,406 @@
       "grammar": "جملة ناقصة الفاعل، عادي في ختام الإيميلات.",
       "usage": "آخر سطر بعد اتفاق شغل جديد.",
       "level": "A2"
+    },
+    {
+      "id": "email-075",
+      "en": "I send an email every day.",
+      "ar": "ببعت إيميل كل يوم.",
+      "ipa": "/aɪ sɛnd ən ˈimeɪl ˈɛvri deɪ/",
+      "pron": "email أولها /i/.",
+      "grammar": "I + فعل = بعمل حاجة.",
+      "usage": "في الشغل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-076",
+      "en": "This is my email address.",
+      "ar": "ده عنوان الإيميل بتاعي.",
+      "ipa": "/ðɪs ɪz maɪ ˈimeɪl əˈdrɛs/",
+      "pron": "address الضغط على drɛs.",
+      "grammar": "my email address = عنوان إيميلي.",
+      "usage": "وانت بتدي حد إيميلك.",
+      "level": "A1"
+    },
+    {
+      "id": "email-077",
+      "en": "I read your message.",
+      "ar": "قريت رسالتك.",
+      "ipa": "/aɪ rid jʊr ˈmɛsɪdʒ/",
+      "pron": "message فيها /mɛs/.",
+      "grammar": "your + اسم = بتاعك.",
+      "usage": "بعد ما حد يبعتلك.",
+      "level": "A1"
+    },
+    {
+      "id": "email-078",
+      "en": "I write a short message.",
+      "ar": "بكتب رسالة قصيرة.",
+      "ipa": "/aɪ raɪt ə ʃɔrt ˈmɛsɪdʒ/",
+      "pron": "write أولها /r/ والـw ساكتة.",
+      "grammar": "write a + اسم = بكتب حاجة.",
+      "usage": "في الشغل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-079",
+      "en": "Please send me the photo.",
+      "ar": "ابعتلي الصورة لو سمحت.",
+      "ipa": "/pliz sɛnd mi ðə ˈfoʊtoʊ/",
+      "pron": "photo أولها /f/ وآخرها /oʊ/.",
+      "grammar": "send me = ابعتلي.",
+      "usage": "وانت بتطلب حاجة.",
+      "level": "A1"
+    },
+    {
+      "id": "email-080",
+      "en": "I got your email.",
+      "ar": "وصلني إيميلك.",
+      "ipa": "/aɪ ɡɑt jʊr ˈimeɪl/",
+      "pron": "got فيها /ɑ/.",
+      "grammar": "got = وصلني / خدت.",
+      "usage": "في الرد السريع.",
+      "level": "A1"
+    },
+    {
+      "id": "email-081",
+      "en": "I call the office.",
+      "ar": "بتصل بالمكتب.",
+      "ipa": "/aɪ kɔl ði ˈɔfɪs/",
+      "pron": "office أولها /ɔ/.",
+      "grammar": "call + مكان = بتصل بمكان.",
+      "usage": "في الشغل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-082",
+      "en": "He sends me a file.",
+      "ar": "هو بيبعتلي ملف.",
+      "ipa": "/hi sɛndz mi ə faɪl/",
+      "pron": "sends آخرها /dz/.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "في الشغل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-083",
+      "en": "The file is big.",
+      "ar": "الملف كبير.",
+      "ipa": "/ðə faɪl ɪz bɪɡ/",
+      "pron": "file فيها /aɪ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتبعت ملف.",
+      "level": "A1"
+    },
+    {
+      "id": "email-084",
+      "en": "I open the file.",
+      "ar": "بفتح الملف.",
+      "ipa": "/aɪ ˈoʊpən ðə faɪl/",
+      "pron": "open فيها /oʊ/.",
+      "grammar": "open the + حاجة = بفتح حاجة.",
+      "usage": "قبل ما تقرا.",
+      "level": "A1"
+    },
+    {
+      "id": "email-085",
+      "en": "I need your name.",
+      "ar": "محتاج اسمك.",
+      "ipa": "/aɪ nid jʊr neɪm/",
+      "pron": "name فيها /eɪ/.",
+      "grammar": "need your + اسم = محتاج بتاعك.",
+      "usage": "في أي فورم.",
+      "level": "A1"
+    },
+    {
+      "id": "email-086",
+      "en": "My laptop is old.",
+      "ar": "اللابتوب بتاعي قديم.",
+      "ipa": "/maɪ ˈlæptɑp ɪz oʊld/",
+      "pron": "old فيها /oʊ/.",
+      "grammar": "my + اسم + is + صفة.",
+      "usage": "في الكلام عن نفسك.",
+      "level": "A1"
+    },
+    {
+      "id": "email-087",
+      "en": "I write the date first.",
+      "ar": "بكتب التاريخ الأول.",
+      "ipa": "/aɪ raɪt ðə deɪt fɜrst/",
+      "pron": "date فيها /eɪ/.",
+      "grammar": "the + اسم = الحاجة المحددة.",
+      "usage": "في أول أي إيميل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-088",
+      "en": "Thank you for your message.",
+      "ar": "شكراً على رسالتك.",
+      "ipa": "/θæŋk jʊ fər jʊr ˈmɛsɪdʒ/",
+      "pron": "Thank فيها /θ/.",
+      "grammar": "Thank you for + حاجة = شكراً على.",
+      "usage": "في الرد على إيميل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-089",
+      "en": "I call my friend.",
+      "ar": "بتصل بصاحبي.",
+      "ipa": "/aɪ kɔl maɪ frɛnd/",
+      "pron": "friend فيها /frɛnd/.",
+      "grammar": "call + حد = بتصل بحد.",
+      "usage": "في أي وقت.",
+      "level": "A1"
+    },
+    {
+      "id": "email-090",
+      "en": "I am busy now.",
+      "ar": "أنا مشغول دلوقتي.",
+      "ipa": "/aɪ æm ˈbɪzi naʊ/",
+      "pron": "busy فيها /bɪz/.",
+      "grammar": "I am + صفة = أنا كذا.",
+      "usage": "في التليفون.",
+      "level": "A1"
+    },
+    {
+      "id": "email-091",
+      "en": "I am free tomorrow.",
+      "ar": "أنا فاضي بكرة.",
+      "ipa": "/aɪ æm fri təˈmɑroʊ/",
+      "pron": "free فيها /fri/.",
+      "grammar": "I am + صفة = أنا كذا.",
+      "usage": "وانت بتحدد ميعاد.",
+      "level": "A1"
+    },
+    {
+      "id": "email-092",
+      "en": "Send me a message, please.",
+      "ar": "ابعتلي رسالة لو سمحت.",
+      "ipa": "/sɛnd mi ə ˈmɛsɪdʒ pliz/",
+      "pron": "message الضغط على مɛs.",
+      "grammar": "Send me + حاجة = ابعتلي.",
+      "usage": "لما تحتاج رد.",
+      "level": "A1"
+    },
+    {
+      "id": "email-093",
+      "en": "I look at the screen.",
+      "ar": "ببص على الشاشة.",
+      "ipa": "/aɪ lʊk ət ðə skrin/",
+      "pron": "screen أولها /skr/.",
+      "grammar": "look at = ببص على.",
+      "usage": "وانت قاعد على الكمبيوتر.",
+      "level": "A1"
+    },
+    {
+      "id": "email-094",
+      "en": "The computer is on.",
+      "ar": "الكمبيوتر شغال.",
+      "ipa": "/ðə kəmˈpjutər ɪz ɑn/",
+      "pron": "computer فيها /pju/.",
+      "grammar": "is on = شغال.",
+      "usage": "قبل ما تبدأ شغل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-095",
+      "en": "I type very slowly.",
+      "ar": "بكتب على الكيبورد ببطء.",
+      "ipa": "/aɪ taɪp ˈvɛri ˈsloʊli/",
+      "pron": "type آخرها /p/.",
+      "grammar": "very + ظرف = جداً.",
+      "usage": "وانت بتعتذر.",
+      "level": "A1"
+    },
+    {
+      "id": "email-096",
+      "en": "I do not know this word.",
+      "ar": "مش عارف الكلمة دي.",
+      "ipa": "/aɪ du nɑt noʊ ðɪs wɜrd/",
+      "pron": "word فيها /ɜr/.",
+      "grammar": "do not + فعل = مش بعمل.",
+      "usage": "لما الرسالة تبقى صعبة.",
+      "level": "A1"
+    },
+    {
+      "id": "email-097",
+      "en": "Please write it again.",
+      "ar": "اكتبها تاني لو سمحت.",
+      "ipa": "/pliz raɪt ɪt əˈɡɛn/",
+      "pron": "again فيها /ɡɛn/.",
+      "grammar": "again = تاني.",
+      "usage": "لما مافهمتش.",
+      "level": "A1"
+    },
+    {
+      "id": "email-098",
+      "en": "I delete the old email.",
+      "ar": "بمسح الإيميل القديم.",
+      "ipa": "/aɪ dɪˈlit ði oʊld ˈimeɪl/",
+      "pron": "delete الضغط على lit.",
+      "grammar": "the old + اسم = القديم.",
+      "usage": "لما الإيميلات تكتر.",
+      "level": "A1"
+    },
+    {
+      "id": "email-099",
+      "en": "My email is new.",
+      "ar": "إيميلي جديد.",
+      "ipa": "/maɪ ˈimeɪl ɪz nu/",
+      "pron": "email أولها /i/.",
+      "grammar": "my + اسم + is + صفة.",
+      "usage": "وانت بتدي حد إيميلك.",
+      "level": "A1"
+    },
+    {
+      "id": "email-100",
+      "en": "I wait for your reply.",
+      "ar": "بستنى ردك.",
+      "ipa": "/aɪ weɪt fər jʊr rɪˈplaɪ/",
+      "pron": "reply آخرها /plaɪ/.",
+      "grammar": "wait for = بستنى.",
+      "usage": "في نهاية الإيميل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-101",
+      "en": "The message is short.",
+      "ar": "الرسالة قصيرة.",
+      "ipa": "/ðə ˈmɛsɪdʒ ɪz ʃɔrt/",
+      "pron": "short فيها /ʃ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتوصف الرسالة.",
+      "level": "A1"
+    },
+    {
+      "id": "email-102",
+      "en": "I save the file.",
+      "ar": "بحفظ الملف.",
+      "ipa": "/aɪ seɪv ðə faɪl/",
+      "pron": "save فيها /eɪ/.",
+      "grammar": "save the + حاجة = بحفظ حاجة.",
+      "usage": "قبل ما تقفل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-103",
+      "en": "Where is the printer?",
+      "ar": "فين الطابعة؟",
+      "ipa": "/wɛr ɪz ðə ˈprɪntər/",
+      "pron": "printer فيها /pr/.",
+      "grammar": "Where is = فين.",
+      "usage": "في المكتب.",
+      "level": "A1"
+    },
+    {
+      "id": "email-104",
+      "en": "I print two pages.",
+      "ar": "بطبع صفحتين.",
+      "ipa": "/aɪ prɪnt tu ˈpeɪdʒɪz/",
+      "pron": "pages آخرها /ɪz/.",
+      "grammar": "رقم + pages = عدد الصفحات.",
+      "usage": "في المكتب.",
+      "level": "A1"
+    },
+    {
+      "id": "email-105",
+      "en": "This email is for you.",
+      "ar": "الإيميل ده ليك.",
+      "ipa": "/ðɪs ˈimeɪl ɪz fər ju/",
+      "pron": "for you = ليك.",
+      "grammar": "for + حد = لـ حد.",
+      "usage": "وانت بتبعت لحد.",
+      "level": "A1"
+    },
+    {
+      "id": "email-106",
+      "en": "I work on my laptop.",
+      "ar": "بشتغل على اللابتوب.",
+      "ipa": "/aɪ wɜrk ɑn maɪ ˈlæptɑp/",
+      "pron": "laptop فيها /læp/.",
+      "grammar": "work on = بشتغل على.",
+      "usage": "في الكلام عن يومك.",
+      "level": "A1"
+    },
+    {
+      "id": "email-107",
+      "en": "The internet is slow.",
+      "ar": "النت بطيء.",
+      "ipa": "/ði ˈɪntərnɛt ɪz sloʊ/",
+      "pron": "internet أولها /ɪn/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتشتغل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-108",
+      "en": "I send the photo now.",
+      "ar": "ببعت الصورة دلوقتي.",
+      "ipa": "/aɪ sɛnd ðə ˈfoʊtoʊ naʊ/",
+      "pron": "now فيها /aʊ/.",
+      "grammar": "now = دلوقتي.",
+      "usage": "في الشات.",
+      "level": "A1"
+    },
+    {
+      "id": "email-109",
+      "en": "My brother calls me.",
+      "ar": "أخويا بيتصل بي.",
+      "ipa": "/maɪ ˈbrʌðər kɔlz mi/",
+      "pron": "calls آخرها /z/.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "في أي وقت.",
+      "level": "A1"
+    },
+    {
+      "id": "email-110",
+      "en": "I say hello to my boss.",
+      "ar": "بسلّم على مديري.",
+      "ipa": "/aɪ seɪ həˈloʊ tu maɪ bɔs/",
+      "pron": "boss فيها /bɔs/.",
+      "grammar": "say hello to = بسلّم على.",
+      "usage": "الصبح في الشغل.",
+      "level": "A1"
+    },
+    {
+      "id": "email-111",
+      "en": "The letter is on the desk.",
+      "ar": "الخطاب على المكتب.",
+      "ipa": "/ðə ˈlɛtər ɪz ɑn ðə dɛsk/",
+      "pron": "letter فيها /lɛt/.",
+      "grammar": "on the desk = على المكتب.",
+      "usage": "في المكتب.",
+      "level": "A1"
+    },
+    {
+      "id": "email-112",
+      "en": "I read the news online.",
+      "ar": "بقرا الأخبار أونلاين.",
+      "ipa": "/aɪ rid ðə nuz ˈɑnlaɪn/",
+      "pron": "news فيها /nuz/.",
+      "grammar": "online = أونلاين.",
+      "usage": "في وقت الفراغ.",
+      "level": "A1"
+    },
+    {
+      "id": "email-113",
+      "en": "Please send it today.",
+      "ar": "ابعتها النهاردة لو سمحت.",
+      "ipa": "/pliz sɛnd ɪt təˈdeɪ/",
+      "pron": "send فيها /sɛnd/.",
+      "grammar": "Please + فعل = لو سمحت اعمل حاجة.",
+      "usage": "لما تحتاجها بسرعة.",
+      "level": "A1"
+    },
+    {
+      "id": "email-114",
+      "en": "I check my email in the morning.",
+      "ar": "بتشيك على إيميلي الصبح.",
+      "ipa": "/aɪ tʃɛk maɪ ˈimeɪl ɪn ðə ˈmɔrnɪŋ/",
+      "pron": "check فيها /tʃ/.",
+      "grammar": "in the morning = الصبح.",
+      "usage": "في روتينك اليومي.",
+      "level": "A1"
     }
   ]
 }
