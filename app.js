@@ -2218,7 +2218,7 @@ async function renderPronDrill(id) {
     const prev = state.pron.progress[id] || {};
     main.innerHTML = `
       <div class="quiz-result">
-        <div class="qr-score">${st.right}/${total}</div>
+        ${qrScoreHTML(st.right, total)}
         <p class="qr-msg">${pct >= 80 ? 'ودنك ماسكة الفرق. جرّب تنطقها دلوقتي.' : pct >= 50 ? 'تمام، بس لسه فيه خلط. اسمع الزوجين تاني قبل ما تجاوب.' : 'الزوج ده محتاج تركيز. اسمع الفرق 3 مرات قبل ما تجاوب.'}</p>
         <button class="btn ghost" id="pronRetry">جرّب تاني</button>
       </div>
@@ -2228,6 +2228,7 @@ async function renderPronDrill(id) {
       ${shadowHTML(pair.words[0][0] + '. ' + pair.words[0][1] + '.')}
       <p class="sticky-note">التسجيل بيتم على جهازك ومش بيتحفظ. التقييم الآلي (لو ظاهر) بيحتاج نت.</p>
       <div class="lesson-nav"><a class="btn ghost" href="#/pron">كل الأصوات</a></div>`;
+    wireQrScore(main);
     const prevBest = prev.best || 0;
     state.pron.progress[id] = {
       best: Math.max(prevBest, st.right), total,
@@ -2494,11 +2495,12 @@ async function renderFastDrill() {
     const pct = Math.round((st.right / total) * 100);
     main.innerHTML = `
       <div class="quiz-result">
-        <div class="qr-score">${st.right}/${total}</div>
+        ${qrScoreHTML(st.right, total)}
         <p class="qr-msg">${pct >= 80 ? 'ودنك بقت ماسكة الكلام الطبيعي.' : pct >= 50 ? 'كويس، بس محتاج تسمع السريع أكتر.' : 'ابدأ بقاموس الاختصارات وارجع تاني.'}</p>
         <button class="btn ghost" id="fastRetry">جرّب تاني</button>
       </div>
       <div class="lesson-nav"><a class="btn ghost" href="#/fast/glossary">الاختصارات</a></div>`;
+    wireQrScore(main);
     $('#fastRetry').onclick = () => { fastState = null; renderFastDrill(); };
     return;
   }
@@ -3431,11 +3433,12 @@ function renderQuiz(l) {
     </div>`;
   }).join('') + (answered === quiz.length && answered
     ? `<div class="quiz-result">
-        <div class="qr-score">${score}/${quiz.length}</div>
+        ${qrScoreHTML(score, quiz.length)}
         <p class="qr-msg">${score === quiz.length ? 'كامل، مفيش غلطة.' : score >= Math.ceil(quiz.length * 0.6) ? 'تمام، راجع الغلطات اللي فوق ويثبت.' : 'الدرس ده محتاج قراية تانية. اقرأ الأمثلة تاني وجرّب.'}</p>
         <button class="btn ghost" id="grRetry">جرّب تاني</button>
       </div>`
     : `<p class="hint">جاوب الأسئلة وهتلاقي نتيجتك هنا.</p>`);
+  wireQrScore(box);
   box.querySelectorAll('.opt').forEach(b => {
     b.onclick = () => {
       const qi = Number(b.dataset.q), oi = Number(b.dataset.o);
@@ -3459,6 +3462,28 @@ function renderQuiz(l) {
   if (retry) retry.onclick = () => { grAnswers[l.id] = quiz.map(() => null); renderQuiz(l); };
 }
 
+
+/* ---------- نتيجة التمرين: عدّاد + علامة بتترسم ---------- */
+function qrScoreHTML(score, total) {
+  const perfect = score === total;
+  return `<div class="qr-score${perfect ? ' perfect' : ''}" data-final="${score}">${perfect ? ocCheckSVG() : ''}<span class="qr-num">0</span><span class="qr-of">/${total}</span></div>`;
+}
+function wireQrScore(root) {
+  (root || document).querySelectorAll('.qr-score[data-final]').forEach(el => {
+    if (el.dataset.wired) return;
+    el.dataset.wired = '1';
+    const final = Number(el.dataset.final) || 0;
+    const num = el.querySelector('.qr-num');
+    if (!num) return;
+    const t0 = performance.now(), dur = 600;
+    const step = (t) => {
+      const k = Math.min(1, (t - t0) / dur);
+      num.textContent = String(Math.round(final * (1 - Math.pow(1 - k, 2))));
+      if (k < 1) requestAnimationFrame(step); else num.textContent = String(final);
+    };
+    requestAnimationFrame(step);
+  });
+}
 /* ---------- رتّب الجملة: سحب باللمس + بديل بالدوس ---------- */
 let grOrderState = {};
 function ocWords(en) { return en.replace(/[.?!]+$/, '').split(/\s+/).filter(Boolean); }

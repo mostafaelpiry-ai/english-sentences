@@ -642,3 +642,8 @@ input[type=range]{accent-color:var(--accent)}
 .oc-fix{font-size:13px;color:#ffc9c9;margin:8px 0 4px;line-height:1.8}
 .btn.oc-reset{width:auto;display:inline-block;padding:7px 14px;font-size:13px;margin-top:2px}
 .oc-done,.oc-fix{margin-bottom:6px}
+.quiz-result{animation:qrIn .4s ease}
+@keyframes qrIn{0%{opacity:0;transform:translateY(8px) scale(.98)}100%{opacity:1;transform:none}}
+.qr-score{display:flex;direction:ltr;align-items:center;justify-content:center;gap:2px}
+.qr-score .oc-check{width:26px;height:26px;margin-inline-end:6px}
+.qr-of{font-size:20px;opacity:.75;font-weight:700}
