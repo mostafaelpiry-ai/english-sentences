@@ -7,7 +7,7 @@
       "id": "complaints-001",
       "en": "I would like to make a complaint.",
       "ar": "عايز أقدّم شكوى.",
-      "ipa": "/aɪ wʊd laɪk tuː meɪk ə kəmˈpleɪnt/",
+      "ipa": "/aɪ wʊd laɪk tu meɪk ə kəmˈpleɪnt/",
       "pron": "complaint الضغط على plaint، والـ ai /eɪ/؛ مفيش /t/ في الآخر واضحة.",
       "grammar": "make a complaint تعبير ثابت، من غير about في الأول.",
       "usage": "في خدمة عملاء أو فندق، بتبدأ بجملة واضحة."
@@ -16,7 +16,7 @@
       "id": "complaints-002",
       "en": "This is not acceptable.",
       "ar": "ده مش مقبول.",
-      "ipa": "/ðɪs ɪz nɒt əkˈseptəbl/",
+      "ipa": "/ðɪs ɪz nɑt əkˈseptəbl/",
       "pron": "acceptable الضغط على cep، والـ a في الأول /ə/.",
       "grammar": "be + not + صفة: حكم قوي وواضح.",
       "usage": "في الشغل، رسمي وحاد شوية، استخدمه لما تستاهل."
@@ -25,7 +25,7 @@
       "id": "complaints-003",
       "en": "I am not happy with the service.",
       "ar": "مش راضي عن الخدمة.",
-      "ipa": "/aɪ æm nɒt ˈhæpi wɪð ðə ˈsɜːvɪs/",
+      "ipa": "/aɪ æm nɑt ˈhæpi wɪð ðə ˈsɝvɪs/",
       "pron": "service الضغط على ser، والـ e في الآخر ساكتة.",
       "grammar": "happy with + اسم: حرف الجر with.",
       "usage": "في مطعم أو فندق، ألطف من This is bad."
@@ -34,7 +34,7 @@
       "id": "complaints-004",
       "en": "I have been waiting for an hour.",
       "ar": "مستني من ساعة.",
-      "ipa": "/aɪ hæv biːn ˈweɪtɪŋ fər ən ˈaʊər/",
+      "ipa": "/aɪ hæv bin ˈweɪtɪŋ fər ən ˈaʊr/",
       "pron": "hour الـ h ساكتة خالص، فبتتقال /ˈaʊər/ زي our.",
       "grammar": "Present perfect continuous: have been + ing + for + مدة.",
       "usage": "في مطعم أو عيادة، بيوضح حجم المشكلة."
@@ -43,7 +43,7 @@
       "id": "complaints-005",
       "en": "This is the third time I have called.",
       "ar": "دي تالت مرة أتصل.",
-      "ipa": "/ðɪs ɪz ðə θɜːd taɪm aɪ hæv kɔːld/",
+      "ipa": "/ðɪs ɪz ðə θɝd taɪm aɪ hæv kɔld/",
       "pron": "third فيها /θ/ والـ r، صعبة: /θɜːd/ مش /tɜːd/.",
       "grammar": "Present perfect بعد It is the first/second time.",
       "usage": "في متابعة شكوى قديمة، بيوريهم الجدية."
@@ -52,7 +52,7 @@
       "id": "complaints-006",
       "en": "Nobody told me about that.",
       "ar": "محدش قالّي على ده.",
-      "ipa": "/ˈnəʊbədi təʊld miː əˈbaʊt ðæt/",
+      "ipa": "/ˈnoʊbədi toʊld mi əˈbaʊt ðæt/",
       "pron": "nobody الضغط على no، والـ o في النص /ə/ خفيفة.",
       "grammar": "Nobody فاعل مفرد، والفعل من غير s في الماضي.",
       "usage": "لما تتفاجئ بشرط أو رسوم، بلطف."
@@ -61,7 +61,7 @@
       "id": "complaints-007",
       "en": "That is not what I asked for.",
       "ar": "ده مش اللي طلبته.",
-      "ipa": "/ðæt ɪz nɒt wɒt aɪ ɑːskt fɔːr/",
+      "ipa": "/ðæt ɪz nɑt wɑt aɪ ɑskt fɔr/",
       "pron": "asked الـ ed /t/ بعد /k/، والـ for في الآخر بتتقال.",
       "grammar": "جملة اسمية بعد what، والـ for في الآخر لازم.",
       "usage": "في مطعم أو محل، واضحة ومش عدوانية."
@@ -70,7 +70,7 @@
       "id": "complaints-008",
       "en": "Could I speak to someone in charge?",
       "ar": "ممكن أتكلم مع المسؤول؟",
-      "ipa": "/kʊd aɪ spiːk tuː ˈsʌmwʌn ɪn tʃɑːdʒ/",
+      "ipa": "/kʊd aɪ spik tu ˈsʌmwʌn ɪn tʃɑdʒ/",
       "pron": "charge الـ ch /tʃ/ والـ ar /ɑː/، فبتتقال /tʃɑːdʒ/.",
       "grammar": "someone in charge = المسؤول، تعبير ثابت.",
       "usage": "لما الموظف مش قادر يحل المشكلة."
@@ -79,7 +79,7 @@
       "id": "complaints-009",
       "en": "I want a refund.",
       "ar": "عايز أسترد فلوسي.",
-      "ipa": "/aɪ wɒnt ə ˈriːfʌnd/",
+      "ipa": "/aɪ wɑnt ə ˈrifʌnd/",
       "pron": "refund كاسم الضغط على re، وكفعل /rɪˈfʌnd/.",
       "grammar": "want + اسم: طلب مباشر.",
       "usage": "في محل أو خدمة، ومعاك الإيصال."
@@ -88,7 +88,7 @@
       "id": "complaints-010",
       "en": "I want to speak to your manager.",
       "ar": "عايز أتكلم مع مديرك.",
-      "ipa": "/aɪ wɒnt tuː spiːk tuː jɔːr ˈmænɪdʒər/",
+      "ipa": "/aɪ wɑnt tu spik tu jɔr ˈmænɪdʒər/",
       "pron": "manager الضغط على ma، والـ g /dʒ/.",
       "grammar": "want to + مصدر: نية مباشرة.",
       "usage": "بعد ما الحل يترفض، بنبرة هادية."
@@ -97,7 +97,7 @@
       "id": "complaints-011",
       "en": "The product is faulty.",
       "ar": "المنتج فيه عيب.",
-      "ipa": "/ðə ˈprɒdʌkt ɪz ˈfɔːlti/",
+      "ipa": "/ðə ˈprɑdʌkt ɪz ˈfɔlti/",
       "pron": "faulty الـ au /ɔː/ والـ l ساكتة، فبتتقال /ˈfɔːlti/.",
       "grammar": "faulty صفة قبل الاسم، بمعنى «فيه عيب صناعة».",
       "usage": "في الضمان أو الاسترجاع."
@@ -106,7 +106,7 @@
       "id": "complaints-012",
       "en": "It stopped working after two days.",
       "ar": "بطل يشتغل بعد يومين.",
-      "ipa": "/ɪt stɒpt ˈwɜːkɪŋ ˈɑːftər tuː deɪz/",
+      "ipa": "/ɪt stɑpt ˈwɝkɪŋ ˈɑftər tu deɪz/",
       "pron": "stopped الـ pp /p/ واحدة والـ ed /t/.",
       "grammar": "stop + فعل بـ ing: الفعل بعد stop بياخد ing.",
       "usage": "في الشكوى، المدة بتقوّي موقفك."
@@ -115,7 +115,7 @@
       "id": "complaints-013",
       "en": "I was charged twice.",
       "ar": "اتخصم مني مرتين.",
-      "ipa": "/aɪ wɒz tʃɑːdʒd twaɪs/",
+      "ipa": "/aɪ wɑz tʃɑdʒd twaɪs/",
       "pron": "charged الـ ed /d/ بعد /dʒ/، فبتتقال /tʃɑːdʒd/.",
       "grammar": "مبني للمجهول: was + التصريف التالت.",
       "usage": "مع البنك أو خدمة العملاء، وراجع كشف الحساب."
@@ -124,7 +124,7 @@
       "id": "complaints-014",
       "en": "I never received the order.",
       "ar": "الطلب ما وصلش خالص.",
-      "ipa": "/aɪ ˈnevər rɪˈsiːvd ði ˈɔːdər/",
+      "ipa": "/aɪ ˈnevər rɪˈsivd ði ˈɔdər/",
       "pron": "received الـ ei /iː/ والـ ed /d/، و order الضغط على or.",
       "grammar": "never + ماضي بسيط: نفي قوي للحدث.",
       "usage": "مع المتجر، ومعاك رقم الطلب."
@@ -133,7 +133,7 @@
       "id": "complaints-015",
       "en": "This is not what the website said.",
       "ar": "ده مش اللي مكتوب على الموقع.",
-      "ipa": "/ðɪs ɪz nɒt wɒt ðə ˈwebsaɪt sed/",
+      "ipa": "/ðɪs ɪz nɑt wɑt ðə ˈwebsaɪt sed/",
       "pron": "website اسم مركب الضغط على web، و said /sed/ مش /seɪd/.",
       "grammar": "جملة اسمية بعد what، والماضي لأن الكلام كان مكتوب.",
       "usage": "في شكوى شراء أونلاين، ووري سكرين شوت."
@@ -151,7 +151,7 @@
       "id": "complaints-017",
       "en": "Could you check that again?",
       "ar": "ممكن تراجع ده تاني؟",
-      "ipa": "/kʊd juː tʃek ðæt əˈɡen/",
+      "ipa": "/kʊd ju tʃek ðæt əˈɡen/",
       "pron": "again الضغط على gen، والـ ai /e/ قصيرة في الأمريكي.",
       "grammar": "check + مفعول + again: طلب مراجعة.",
       "usage": "لما الحل الأول مش مظبوط، بأدب."
@@ -160,7 +160,7 @@
       "id": "complaints-018",
       "en": "I need this fixed today.",
       "ar": "محتاج ده يتصلّح النهاردة.",
-      "ipa": "/aɪ niːd ðɪs fɪkst təˈdeɪ/",
+      "ipa": "/aɪ nid ðɪs fɪkst təˈdeɪ/",
       "pron": "fixed الـ ed /t/ بعد /s/، ومفيش /ɪd/.",
       "grammar": "need + شيء + التصريف التالت: بناء سببي.",
       "usage": "في الشغل أو مع فني، بيحدد ميعاد."
@@ -169,7 +169,7 @@
       "id": "complaints-019",
       "en": "That is not good enough.",
       "ar": "ده مش كفاية.",
-      "ipa": "/ðæt ɪz nɒt ɡʊd ɪˈnʌf/",
+      "ipa": "/ðæt ɪz nɑt ɡʊd ɪˈnʌf/",
       "pron": "enough الـ gh بتتقال /f/، والـ ou /ʌ/، فبتتقال /ɪˈnʌf/.",
       "grammar": "صفة + enough: ترتيب ثابت، الصفة قبلها.",
       "usage": "في تفاوض على حل، حاد شوية."
@@ -178,7 +178,7 @@
       "id": "complaints-020",
       "en": "I have the receipt here.",
       "ar": "الإيصال معايا هنا.",
-      "ipa": "/aɪ hæv ðə rɪˈsiːt hɪər/",
+      "ipa": "/aɪ hæv ðə rɪˈsit hɪr/",
       "pron": "receipt الـ p ساكتة خالص، فبتتقال /rɪˈsiːt/.",
       "grammar": "have + اسم: ملكية.",
       "usage": "في محل أو خدمة عملاء، بتقوّي موقفك."
@@ -187,7 +187,7 @@
       "id": "complaints-021",
       "en": "I would like to escalate this.",
       "ar": "عايز أرفع الموضوع لمستوى أعلى.",
-      "ipa": "/aɪ wʊd laɪk tuː ˈeskəleɪt ðɪs/",
+      "ipa": "/aɪ wʊd laɪk tu ˈeskəleɪt ðɪs/",
       "pron": "escalate الضغط على es، والـ c /s/ مش /k/.",
       "grammar": "escalate + مفعول: فعل مباشر.",
       "usage": "في خدمة عملاء، يعني هتروح لمسؤول أعلى."
@@ -196,7 +196,7 @@
       "id": "complaints-022",
       "en": "Please log my complaint.",
       "ar": "سجّل شكواي، لو سمحت.",
-      "ipa": "/pliːz lɒɡ maɪ kəmˈpleɪnt/",
+      "ipa": "/pliz lɑɡ maɪ kəmˈpleɪnt/",
       "pron": "log الـ o /ɒ/، ومفيش /əʊ/.",
       "grammar": "log + مفعول: فعل بمعنى «يسجّل رسمياً».",
       "usage": "في مكالمة خدمة عملاء، عشان يبقى فيه رقم شكوى."
@@ -205,7 +205,7 @@
       "id": "complaints-023",
       "en": "I am still waiting for an answer.",
       "ar": "لسه مستني رد.",
-      "ipa": "/aɪ æm stɪl ˈweɪtɪŋ fər ən ˈɑːnsər/",
+      "ipa": "/aɪ æm stɪl ˈweɪtɪŋ fər ən ˈɑnsər/",
       "pron": "answer الـ w ساكتة، فبتتقال /ˈɑːnsər/.",
       "grammar": "still في النص بين الفعل المساعد والصفة.",
       "usage": "في متابعة شكوى مفتوحة."
@@ -214,7 +214,7 @@
       "id": "complaints-024",
       "en": "This has happened before.",
       "ar": "ده حصل قبل كده.",
-      "ipa": "/ðɪs hæz ˈhæpənd bɪˈfɔːr/",
+      "ipa": "/ðɪs hæz ˈhæpənd bɪˈfɔr/",
       "pron": "happened الضغط على hap، والـ ed /d/.",
       "grammar": "Present perfect: خبرة متكررة.",
       "usage": "لما المشكلة تتكرر، بتوضح إنها نمط."
@@ -223,7 +223,7 @@
       "id": "complaints-025",
       "en": "I understand, but that does not solve my problem.",
       "ar": "فاهم، بس ده مش بيحل مشكلتي.",
-      "ipa": "/aɪ ˌʌndəˈstænd bʌt ðæt dʌz nɒt sɒlv maɪ ˈprɒbləm/",
+      "ipa": "/aɪ ˌʌndəˈstænd bʌt ðæt dʌz nɑt sɑlv maɪ ˈprɑbləm/",
       "pron": "solve الـ o /ɒ/ والـ v، ومفيش /sɒljuː/ خيالية.",
       "grammar": "but بيربط تعاطف مع رفض.",
       "usage": "في خدمة عملاء، بيوقف الأعذار الجاهزة."
@@ -232,7 +232,7 @@
       "id": "complaints-026",
       "en": "Could you offer a replacement?",
       "ar": "ممكن تعرضوا بديل؟",
-      "ipa": "/kʊd juː ˈɒfər ə rɪˈpleɪsmənt/",
+      "ipa": "/kʊd ju ˈɑfər ə rɪˈpleɪsmənt/",
       "pron": "replacement الضغط على place، والـ ment /mənt/.",
       "grammar": "offer + مفعول: فعل مباشر.",
       "usage": "لما الإصلاح مش ممكن، اسأل عن البديل."
@@ -241,7 +241,7 @@
       "id": "complaints-027",
       "en": "I will take this further.",
       "ar": "هروح بالموضوع أبعد.",
-      "ipa": "/aɪl teɪk ðɪs ˈfɜːðər/",
+      "ipa": "/aɪl teɪk ðɪs ˈfɝðər/",
       "pron": "further فيها /ɜː/ و/ð/، والـ th مجهورة.",
       "grammar": "take further تعبير معناه «يشتكي لمستوى أعلى».",
       "usage": "آخر خطوة في شكوى، قولها بعد ما استنفدت الحلول."
@@ -250,7 +250,7 @@
       "id": "complaints-028",
       "en": "I would like a written confirmation.",
       "ar": "عايز تأكيد مكتوب.",
-      "ipa": "/aɪ wʊd laɪk ə ˈrɪtn ˌkɒnfəˈmeɪʃən/",
+      "ipa": "/aɪ wʊd laɪk ə ˈrɪtn ˌkɑnfəˈmeɪʃən/",
       "pron": "written الـ w ساكتة، والـ tt /t/، فبتتقال /ˈrɪtn/.",
       "grammar": "اسم + اسم: الأول بيوصف التاني.",
       "usage": "بعد أي اتفاق في الشغل، اطلبها دايماً."
@@ -259,7 +259,7 @@
       "id": "complaints-029",
       "en": "The room was not clean.",
       "ar": "الأوضة مكانتش نضيفة.",
-      "ipa": "/ðə ruːm wɒz nɒt kliːn/",
+      "ipa": "/ðə rum wɑz nɑt klin/",
       "pron": "room /ruːm/ بـ /uː/ طويلة، ومفيش /ʊ/.",
       "grammar": "was not + صفة: وصف حالة في الماضي.",
       "usage": "في فندق، وأفضل تقولها بدري."
@@ -268,7 +268,7 @@
       "id": "complaints-030",
       "en": "The food arrived cold.",
       "ar": "الأكل وصل بارد.",
-      "ipa": "/ðə fuːd əˈraɪvd kəʊld/",
+      "ipa": "/ðə fud əˈraɪvd koʊld/",
       "pron": "arrived الـ ed /d/ بعد /v/، و cold /əʊ/ مع l ساكتة قبلها.",
       "grammar": "arrive + صفة: الفعل بيوصف حالة الوصول.",
       "usage": "في مطعم أو دليفري، بيطلب تعويض."
@@ -277,7 +277,7 @@
       "id": "complaints-031",
       "en": "Your colleague promised me a call.",
       "ar": "زميلك وعدني بمكالمة.",
-      "ipa": "/jɔːr ˈkɒliːɡ ˈprɒmɪst miː ə kɔːl/",
+      "ipa": "/jɔr ˈkɑliɡ ˈprɑmɪst mi ə kɔl/",
       "pron": "colleague الضغط على col، والـ league /liːɡ/؛ promised الـ ed /t/.",
       "grammar": "promise + شخص + شيء: الفعل بياخد مفعولين.",
       "usage": "في متابعة، بيوضح إن فيه وعد اتاخد."
@@ -286,7 +286,7 @@
       "id": "complaints-032",
       "en": "I am not asking for much.",
       "ar": "أنا مش بطلب كتير.",
-      "ipa": "/aɪ æm nɒt ˈɑːskɪŋ fər mʌtʃ/",
+      "ipa": "/aɪ æm nɑt ˈɑskɪŋ fər mʌtʃ/",
       "pron": "asking الـ a /ɑː/ في الأمريكي، والـ ng /ŋ/.",
       "grammar": "Present continuous مع نفي: بيخفف الطلب.",
       "usage": "في تفاوض على حل، بنبرة معقولة."
@@ -295,7 +295,7 @@
       "id": "complaints-033",
       "en": "Can we find a solution?",
       "ar": "ممكن نلاقي حل؟",
-      "ipa": "/kæn wiː faɪnd ə səˈluːʃən/",
+      "ipa": "/kæn wi faɪnd ə səˈluʃən/",
       "pron": "solution الضغط على lu، والـ tion /ʃən/.",
       "grammar": "Can we + مصدر: اقتراح تعاوني.",
       "usage": "في أي خلاف، بتحول الجو من مواجهة لحل."
@@ -304,7 +304,7 @@
       "id": "complaints-034",
       "en": "Thank you for sorting it out.",
       "ar": "شكراً إنك حلّيتها.",
-      "ipa": "/θæŋk juː fər ˈsɔːtɪŋ ɪt aʊt/",
+      "ipa": "/θæŋk ju fər ˈsɔtɪŋ ɪt aʊt/",
       "pron": "sorting الـ or /ɔː/، و sort out فعل مركب معناه «يحل».",
       "grammar": "sort out فعل مركب، والضمير في النص.",
       "usage": "لما المشكلة تتحل، بتسيب العلاقة كويسة."
@@ -313,7 +313,7 @@
       "id": "complaints-035",
       "en": "I appreciate your help with this.",
       "ar": "شكراً على مساعدتك في الموضوع ده.",
-      "ipa": "/aɪ əˈpriːʃieɪt jɔːr help wɪð ðɪs/",
+      "ipa": "/aɪ əˈpriʃieɪt jɔr help wɪð ðɪs/",
       "pron": "appreciate الضغط على pre، والـ ci /ʃi/؛ كلمة طويلة، خد وقتك.",
       "grammar": "appreciate + مفعول مباشر: من غير it لو الكلام واضح.",
       "usage": "إيميل شغل، بيقفل الشكوى بأدب."

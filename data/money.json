@@ -7,7 +7,7 @@
       "id": "money-001",
       "en": "Where is the nearest ATM?",
       "ar": "أقرب ماكينة صراف آلي فين؟",
-      "ipa": "/weər ɪz ðə ˈnɪərɪst ˌeɪ tiː ˈem/",
+      "ipa": "/wer ɪz ðə ˈnɪrɪst ˌeɪ ti ˈem/",
       "pron": "ATM بتتقال حرف حرف /ˌeɪ tiː ˈem/، و nearest الضغط على near.",
       "grammar": "nearest صيغة تفضيل عليا من near، وبعدها اسم.",
       "usage": "في الشارع أو المول، لأي حد."
@@ -16,7 +16,7 @@
       "id": "money-002",
       "en": "The ATM is out of order.",
       "ar": "الماكينة مش شغالة.",
-      "ipa": "/ði ˌeɪ tiː ˈem ɪz aʊt əv ˈɔːdər/",
+      "ipa": "/ði ˌeɪ ti ˈem ɪz aʊt əv ˈɔdər/",
       "pron": "order الـ er في الآخر /ər/ خفيفة، ومفيش تشديد على of.",
       "grammar": "out of order تعبير ثابت معناه «معطل».",
       "usage": "في البنك أو المحل، قبل ما تحاول تستخدمها."
@@ -25,7 +25,7 @@
       "id": "money-003",
       "en": "I would like to open a bank account.",
       "ar": "عايز أفتح حساب بنكي.",
-      "ipa": "/aɪ wʊd laɪk tuː ˈəʊpən ə bæŋk əˈkaʊnt/",
+      "ipa": "/aɪ wʊd laɪk tu ˈoʊpən ə bæŋk əˈkaʊnt/",
       "pron": "would الـ l ساكتة، و account الضغط على count.",
       "grammar": "would like + to + مصدر: طلب رسمي مؤدب.",
       "usage": "في البنك، أول جملة لموظف الاستقبال."
@@ -34,7 +34,7 @@
       "id": "money-004",
       "en": "What documents do I need?",
       "ar": "محتاج إيه أوراق؟",
-      "ipa": "/wɒt ˈdɒkjumənts duː aɪ niːd/",
+      "ipa": "/wɑt ˈdɑkjumənts du aɪ nid/",
       "pron": "documents الضغط على doc، والـ u في النص بتتقال /ju/.",
       "grammar": "What + اسم جمع + do I need: سؤال عن المتطلبات.",
       "usage": "قبل ما تروح البنك، عشان متضيعش وقت."
@@ -43,7 +43,7 @@
       "id": "money-005",
       "en": "I want to withdraw some cash.",
       "ar": "عايز أسحب كاش.",
-      "ipa": "/aɪ wɒnt tuː wɪðˈdrɔː sʌm kæʃ/",
+      "ipa": "/aɪ wɑnt tu wɪðˈdrɔ sʌm kæʃ/",
       "pron": "withdraw الـ th /ð/، والضغط على draw في الآخر.",
       "grammar": "want to + مصدر: نية مباشرة، أقل رسمية من would like.",
       "usage": "في البنك أو عند الموظف."
@@ -52,7 +52,7 @@
       "id": "money-006",
       "en": "What is the exchange rate today?",
       "ar": "سعر الصرف النهاردة كام؟",
-      "ipa": "/wɒt ɪz ði ɪksˈtʃeɪndʒ reɪt təˈdeɪ/",
+      "ipa": "/wɑt ɪz ði ɪksˈtʃeɪndʒ reɪt təˈdeɪ/",
       "pron": "exchange فيها /ks/ وبعدها /tʃ/، والضغط على change.",
       "grammar": "What is + اسم: سؤال عن رقم أو معلومة.",
       "usage": "في محل صرافة، قبل أي تحويل."
@@ -61,7 +61,7 @@
       "id": "money-007",
       "en": "I would like to exchange dollars for Egyptian pounds.",
       "ar": "عايز أحوّل دولار لجنيه مصري.",
-      "ipa": "/aɪ wʊd laɪk tuː ɪksˈtʃeɪndʒ ˈdɒlərz fər ɪˈdʒɪpʃən paʊndz/",
+      "ipa": "/aɪ wʊd laɪk tu ɪksˈtʃeɪndʒ ˈdɑlərz fər ɪˈdʒɪpʃən paʊndz/",
       "pron": "Egyptian الـ g الأول /dʒ/ مش /g/، والـ tian /ʃən/.",
       "grammar": "exchange A for B: حرف الجر for بين العملتين.",
       "usage": "في البنك أو الصرافة."
@@ -70,7 +70,7 @@
       "id": "money-008",
       "en": "Is there a commission?",
       "ar": "فيه عمولة؟",
-      "ipa": "/ɪz ðeər ə kəˈmɪʃən/",
+      "ipa": "/ɪz ðer ə kəˈmɪʃən/",
       "pron": "commission الضغط على mi، والـ ssion /ʃən/ زي station.",
       "grammar": "Is there + اسم: سؤال وجود.",
       "usage": "قبل أي تحويل أو صرف، عشان تعرف التكلفة الحقيقية."
@@ -79,7 +79,7 @@
       "id": "money-009",
       "en": "Could you check my balance?",
       "ar": "ممكن تشوف رصيدي؟",
-      "ipa": "/kʊd juː tʃek maɪ ˈbæləns/",
+      "ipa": "/kʊd ju tʃek maɪ ˈbæləns/",
       "pron": "balance الضغط على ba، والـ a في النص /ə/ خفيفة.",
       "grammar": "check + مفعول: فعل مباشر من غير حرف جر.",
       "usage": "في البنك أو على التليفون."
@@ -88,7 +88,7 @@
       "id": "money-010",
       "en": "My card was declined.",
       "ar": "الكارت اترفض.",
-      "ipa": "/maɪ kɑːd wɒz dɪˈklaɪnd/",
+      "ipa": "/maɪ kɑd wɑz dɪˈklaɪnd/",
       "pron": "declined الـ i /aɪ/ والـ e في الآخر ساكتة.",
       "grammar": "مبني للمجهول في الماضي: was + التصريف التالت.",
       "usage": "عند الكاشير أو مع خدمة العملاء."
@@ -97,7 +97,7 @@
       "id": "money-011",
       "en": "My card has been blocked.",
       "ar": "الكارت اتقفل.",
-      "ipa": "/maɪ kɑːd hæz biːn blɒkt/",
+      "ipa": "/maɪ kɑd hæz bin blɑkt/",
       "pron": "blocked الـ ck /k/ والـ ed /t/ لأن الفعل بينتهي بصوت مهموس.",
       "grammar": "Present perfect مبني للمجهول: has been + التصريف التالت.",
       "usage": "لما الكارت يترفض أكتر من مرة، مع البنك."
@@ -106,7 +106,7 @@
       "id": "money-012",
       "en": "I need to report a lost card.",
       "ar": "عايز أبلّغ عن كارت ضايع.",
-      "ipa": "/aɪ niːd tuː rɪˈpɔːt ə lɒst kɑːd/",
+      "ipa": "/aɪ nid tu rɪˈpɔt ə lɑst kɑd/",
       "pron": "report الضغط على port، و lost الـ o /ɒ/ قصيرة.",
       "grammar": "report + اسم: فعل مباشر، و lost صفة قبل الاسم.",
       "usage": "اتصل بالبنك فوراً، دي مسألة أمان."
@@ -115,7 +115,7 @@
       "id": "money-013",
       "en": "I did not receive the money.",
       "ar": "الفلوس ما وصلتش.",
-      "ipa": "/aɪ dɪd nɒt rɪˈsiːv ðə ˈmʌni/",
+      "ipa": "/aɪ dɪd nɑt rɪˈsiv ðə ˈmʌni/",
       "pron": "receive الـ ei /iː/، والـ c /s/؛ money الـ o /ʌ/.",
       "grammar": "did not + مصدر: نفي الماضي.",
       "usage": "مع خدمة العملاء، ومعاك رقم العملية."
@@ -124,7 +124,7 @@
       "id": "money-014",
       "en": "There is a charge I do not recognise.",
       "ar": "فيه خصم مش عارفه.",
-      "ipa": "/ðeər ɪz ə tʃɑːdʒ aɪ duː nɒt ˈrekəɡnaɪz/",
+      "ipa": "/ðer ɪz ə tʃɑdʒ aɪ du nɑt ˈrekəɡnaɪz/",
       "pron": "recognise الـ g ساكتة، فبتتقال /ˈrekənaɪz/ من غير /g/.",
       "grammar": "جملة وصفية من غير which/that: I do not recognise.",
       "usage": "في كشف الحساب، بلّغ البنك فوراً."
@@ -133,7 +133,7 @@
       "id": "money-015",
       "en": "Could you print a statement for me?",
       "ar": "ممكن تطبعلي كشف حساب؟",
-      "ipa": "/kʊd juː prɪnt ə ˈsteɪtmənt fər miː/",
+      "ipa": "/kʊd ju prɪnt ə ˈsteɪtmənt fər mi/",
       "pron": "statement الضغط على state، والـ ment /mənt/ خفيفة.",
       "grammar": "print + شيء + for me: الفعل لصالح المتكلم.",
       "usage": "في البنك، خصوصاً للسفارة أو التأشيرة."
@@ -142,7 +142,7 @@
       "id": "money-016",
       "en": "What is the monthly fee?",
       "ar": "الرسوم الشهرية كام؟",
-      "ipa": "/wɒt ɪz ðə ˈmʌnθli fiː/",
+      "ipa": "/wɑt ɪz ðə ˈmʌnθli fi/",
       "pron": "monthly فيها /θ/ بين الأسنان بعدها l، وفيه /iː/ في fee.",
       "grammar": "What is + اسم: سؤال عن مبلغ.",
       "usage": "قبل فتح حساب أو طلب كارت."
@@ -151,7 +151,7 @@
       "id": "money-017",
       "en": "Can I transfer money to this account?",
       "ar": "ممكن أحوّل فلوس للحساب ده؟",
-      "ipa": "/kæn aɪ trænsˈfɜːr ˈmʌni tuː ðɪs əˈkaʊnt/",
+      "ipa": "/kæn aɪ trænsˈfɝ ˈmʌni tu ðɪs əˈkaʊnt/",
       "pron": "transfer كفعل الضغط على fer، والـ s /s/ مش /z/.",
       "grammar": "transfer + شيء + to + مكان: حرف الجر to.",
       "usage": "في البنك أو التطبيق."
@@ -160,7 +160,7 @@
       "id": "money-018",
       "en": "What is the IBAN?",
       "ar": "الآيبان إيه؟",
-      "ipa": "/wɒt ɪz ði ˈaɪbæn/",
+      "ipa": "/wɑt ɪz ði ˈaɪbæn/",
       "pron": "IBAN بتتقال كلمة واحدة /ˈaɪbæn/، الضغط على I.",
       "grammar": "What is + اختصار: سؤال عن معلومة محددة.",
       "usage": "لأي تحويل بنكي دولي."
@@ -169,7 +169,7 @@
       "id": "money-019",
       "en": "I need a receipt for this transaction.",
       "ar": "عايز إيصال للمعاملة دي.",
-      "ipa": "/aɪ niːd ə rɪˈsiːt fər ðɪs trænˈzækʃən/",
+      "ipa": "/aɪ nid ə rɪˈsit fər ðɪs trænˈzækʃən/",
       "pron": "receipt الـ p ساكتة، و transaction الضغط على zack.",
       "grammar": "for + اسم: بيحدد الغرض أو المرجع.",
       "usage": "بعد أي إيداع أو سحب، مهم للسجلات."
@@ -178,7 +178,7 @@
       "id": "money-020",
       "en": "Is there a minimum deposit?",
       "ar": "فيه حد أدنى للإيداع؟",
-      "ipa": "/ɪz ðeər ə ˈmɪnɪməm dɪˈpɒzɪt/",
+      "ipa": "/ɪz ðer ə ˈmɪnɪməm dɪˈpɑzɪt/",
       "pron": "minimum تلات مقاطع كلها /ɪ/، و deposit الضغط على po.",
       "grammar": "Is there + اسم: سؤال وجود.",
       "usage": "قبل فتح حساب أو حساب توفير."
@@ -187,7 +187,7 @@
       "id": "money-021",
       "en": "Can I pay in instalments?",
       "ar": "ممكن أقسّط؟",
-      "ipa": "/kæn aɪ peɪ ɪn ɪnˈstɔːlmənts/",
+      "ipa": "/kæn aɪ peɪ ɪn ɪnˈstɔlmənts/",
       "pron": "instalments الضغط على stall، والـ ts في الآخر بتتقال.",
       "grammar": "pay in + طريقة الدفع: حرف الجر in.",
       "usage": "في محل أو بنك، قبل الشراء."
@@ -196,7 +196,7 @@
       "id": "money-022",
       "en": "What is the interest rate?",
       "ar": "نسبة الفايدة كام؟",
-      "ipa": "/wɒt ɪz ði ˈɪntrəst reɪt/",
+      "ipa": "/wɑt ɪz ði ˈɪntrəst reɪt/",
       "pron": "interest بتتقال تلات مقاطع سريعة /ˈɪntrəst/ مش أربعة.",
       "grammar": "What is + اسم: سؤال عن نسبة.",
       "usage": "لحساب توفير أو قرض."
@@ -205,7 +205,7 @@
       "id": "money-023",
       "en": "I would like to deposit this cheque.",
       "ar": "عايز أودع الشيك ده.",
-      "ipa": "/aɪ wʊd laɪk tuː dɪˈpɒzɪt ðɪs tʃek/",
+      "ipa": "/aɪ wʊd laɪk tu dɪˈpɑzɪt ðɪs tʃek/",
       "pron": "cheque الـ que /k/ والـ ch /tʃ/، فبتتقال زي check بالظبط.",
       "grammar": "would like + to + مصدر، وبعدها مفعول مباشر.",
       "usage": "في البنك عند شباك المعاملات."
@@ -214,7 +214,7 @@
       "id": "money-024",
       "en": "How long will the transfer take?",
       "ar": "التحويل هياخد قد إيه؟",
-      "ipa": "/haʊ lɒŋ wɪl ðə ˈtrænsfɜːr teɪk/",
+      "ipa": "/haʊ lɑŋ wɪl ðə ˈtrænsfɝ teɪk/",
       "pron": "transfer كاسم الضغط على trans، مش على fer.",
       "grammar": "How long + will + فاعل + take: سؤال عن المدة.",
       "usage": "قبل ما تحوّل، خصوصاً لو دولي."
@@ -223,7 +223,7 @@
       "id": "money-025",
       "en": "I am expecting a transfer from abroad.",
       "ar": "مستني تحويل من بره.",
-      "ipa": "/aɪ æm ɪkˈspektɪŋ ə ˈtrænsfɜːr frəm əˈbrɔːd/",
+      "ipa": "/aɪ æm ɪkˈspektɪŋ ə ˈtrænsfɝ frəm əˈbrɔd/",
       "pron": "abroad الضغط على broad، ومفيش حرف جر قبلها.",
       "grammar": "Present continuous لحاجة متوقعة في المستقبل القريب.",
       "usage": "في البنك، لو التحويل اتأخر."
@@ -232,7 +232,7 @@
       "id": "money-026",
       "en": "Could you help me use this machine?",
       "ar": "ممكن تساعدني أستخدم الماكينة دي؟",
-      "ipa": "/kʊd juː help miː juːz ðɪs məˈʃiːn/",
+      "ipa": "/kʊd ju help mi juz ðɪs məˈʃin/",
       "pron": "use كفعل الـ s /z/ مش /s/، و machine الضغط على sheen.",
       "grammar": "help + شخص + مصدر، من غير to في الكلام العادي.",
       "usage": "عند ماكينة دفع أو صراف آلي."
@@ -241,7 +241,7 @@
       "id": "money-027",
       "en": "The machine kept my card.",
       "ar": "الماكينة خدت الكارت.",
-      "ipa": "/ðə məˈʃiːn kept maɪ kɑːd/",
+      "ipa": "/ðə məˈʃin kept maɪ kɑd/",
       "pron": "kept الـ e /e/ قصيرة والـ ed /t/، مفيش /ɪd/.",
       "grammar": "keep هنا بمعنى «يحتفظ»، ماضي kept.",
       "usage": "في البنك فوراً، قبل ما تسيب المكان."
@@ -250,7 +250,7 @@
       "id": "money-028",
       "en": "I forgot my PIN.",
       "ar": "نسيت الرقم السري.",
-      "ipa": "/aɪ fərˈɡɒt maɪ pɪn/",
+      "ipa": "/aɪ fərˈɡɑt maɪ pɪn/",
       "pron": "forgot الضغط على got، و PIN بتتقال كلمة /pɪn/ مش حروف.",
       "grammar": "forgot ماضي شاذ من forget.",
       "usage": "في البنك أو على التليفون."
@@ -259,7 +259,7 @@
       "id": "money-029",
       "en": "Can I change my PIN here?",
       "ar": "ممكن أغيّر الرقم السري هنا؟",
-      "ipa": "/kæn aɪ tʃeɪndʒ maɪ pɪn hɪər/",
+      "ipa": "/kæn aɪ tʃeɪndʒ maɪ pɪn hɪr/",
       "pron": "change الـ ch /tʃ/ والـ a /eɪ/، مفيش /g/ في الآخر.",
       "grammar": "Can I + مصدر: طلب إمكانية.",
       "usage": "عند ماكينة البنك أو الشباك."
@@ -268,7 +268,7 @@
       "id": "money-030",
       "en": "I need small notes, please.",
       "ar": "عايز فكة صغيرة، لو سمحت.",
-      "ipa": "/aɪ niːd smɔːl nəʊts pliːz/",
+      "ipa": "/aɪ nid smɔl noʊts pliz/",
       "pron": "notes الـ o /əʊ/ والـ tes /ts/، و small الـ all /ɔːl/.",
       "grammar": "small notes = ورق فلوس صغير، تعبير شائع.",
       "usage": "في البنك أو الصرافة أو مع السواق."
@@ -277,7 +277,7 @@
       "id": "money-031",
       "en": "Do you accept this currency?",
       "ar": "بتقبلوا العملة دي؟",
-      "ipa": "/duː juː əkˈsept ðɪs ˈkʌrənsi/",
+      "ipa": "/du ju əkˈsept ðɪs ˈkʌrənsi/",
       "pron": "currency الضغط على cur، والـ c في الآخر /s/.",
       "grammar": "accept + اسم: فعل مباشر.",
       "usage": "قبل الدفع في بلد تاني."
@@ -286,7 +286,7 @@
       "id": "money-032",
       "en": "Could you break this note?",
       "ar": "ممكن تفكك الورقة دي؟",
-      "ipa": "/kʊd juː breɪk ðɪs nəʊt/",
+      "ipa": "/kʊd ju breɪk ðɪs noʊt/",
       "pron": "break فيها /eɪ/ وده صوت واحد مش /e/ و/i/، زي brake.",
       "grammar": "break a note تعبير عامي معناه «يفكّها لفكة».",
       "usage": "في محل أو كشك، بأدب."
@@ -295,7 +295,7 @@
       "id": "money-033",
       "en": "I would like to close my account.",
       "ar": "عايز أقفل حسابي.",
-      "ipa": "/aɪ wʊd laɪk tuː kləʊz maɪ əˈkaʊnt/",
+      "ipa": "/aɪ wʊd laɪk tu kloʊz maɪ əˈkaʊnt/",
       "pron": "close كفعل الـ s /z/، والـ o /əʊ/؛ account الضغط على count.",
       "grammar": "would like + to + مصدر: طلب رسمي.",
       "usage": "في البنك، ومعاك إثبات هوية."
@@ -304,7 +304,7 @@
       "id": "money-034",
       "en": "I think there is a mistake in my account.",
       "ar": "أظن فيه غلطة في حسابي.",
-      "ipa": "/aɪ θɪŋk ðeər ɪz ə mɪˈsteɪk ɪn maɪ əˈkaʊnt/",
+      "ipa": "/aɪ θɪŋk ðer ɪz ə mɪˈsteɪk ɪn maɪ əˈkaʊnt/",
       "pron": "think /θ/ بين الأسنان، و mistake الضغط على stake.",
       "grammar": "I think + جملة كاملة: بتلطّف الشكوى.",
       "usage": "مع خدمة العملاء، قبل ما تطلب مراجعة."
@@ -313,7 +313,7 @@
       "id": "money-035",
       "en": "Thank you, that is all I needed.",
       "ar": "شكراً، ده كل اللي كنت محتاجه.",
-      "ipa": "/θæŋk juː ðæt ɪz ɔːl aɪ ˈniːdɪd/",
+      "ipa": "/θæŋk ju ðæt ɪz ɔl aɪ ˈnidɪd/",
       "pron": "needed الـ ed بتتقال /ɪd/ لأن الفعل بينتهي بصوت /d/.",
       "grammar": "جملة وصفية بعد all من غير that.",
       "usage": "قفل الكلام مع الموظف بلطف."

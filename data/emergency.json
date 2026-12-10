@@ -16,7 +16,7 @@
       "id": "emergency-002",
       "en": "Call the police.",
       "ar": "اتصل بالشرطة.",
-      "ipa": "/kɔːl ðə pəˈliːs/",
+      "ipa": "/kɔl ðə pəˈlis/",
       "pron": "police الضغط على lice، والـ o في النص /ə/ خفيفة.",
       "grammar": "فعل أمر + مفعول: طلب تنفيذ فوري.",
       "usage": "في أي موقف خطر أو سرقة."
@@ -25,7 +25,7 @@
       "id": "emergency-003",
       "en": "I need an ambulance.",
       "ar": "محتاج إسعاف.",
-      "ipa": "/aɪ niːd ən ˈæmbjələns/",
+      "ipa": "/aɪ nid ən ˈæmbjələns/",
       "pron": "ambulance الـ b ساكتة، فبتتقال /ˈæmbjələns/ من غير /b/ واضحة.",
       "grammar": "a/an حسب صوت أول حرف: an ambulance.",
       "usage": "في أي إصابة خطيرة، اتصل بالرقم المحلي."
@@ -34,7 +34,7 @@
       "id": "emergency-004",
       "en": "There has been an accident.",
       "ar": "حصل حادثة.",
-      "ipa": "/ðeər hæz biːn ən ˈæksɪdənt/",
+      "ipa": "/ðer hæz bin ən ˈæksɪdənt/",
       "pron": "accident الضغط على ac، والـ cc /ks/.",
       "grammar": "Present perfect: has been، الحدث لسه أثره موجود.",
       "usage": "في مكالمة طوارئ، أول معلومة تقولها."
@@ -43,7 +43,7 @@
       "id": "emergency-005",
       "en": "Someone is hurt.",
       "ar": "فيه حد مصاب.",
-      "ipa": "/ˈsʌmwʌn ɪz hɜːt/",
+      "ipa": "/ˈsʌmwʌn ɪz hɝt/",
       "pron": "someone بتتقال كلمة واحدة، و hurt الـ ur /ɜː/.",
       "grammar": "Someone + is + صفة/اسم: فاعل غير محدد.",
       "usage": "في مكان حادثة، لللي بيتصل بالإسعاف."
@@ -52,7 +52,7 @@
       "id": "emergency-006",
       "en": "He is not breathing.",
       "ar": "مش بيتنفس.",
-      "ipa": "/hiː ɪz nɒt ˈbriːðɪŋ/",
+      "ipa": "/hi ɪz nɑt ˈbriðɪŋ/",
       "pron": "breathing الـ ea /iː/ والـ th /ð/ مجهورة، مش /θ/.",
       "grammar": "Present continuous منفي: حالة جارية دلوقتي.",
       "usage": "معلومة حرجة في مكالمة إسعاف."
@@ -61,7 +61,7 @@
       "id": "emergency-007",
       "en": "She has fainted.",
       "ar": "غاب عن الوعي.",
-      "ipa": "/ʃiː hæz ˈfeɪntɪd/",
+      "ipa": "/ʃi hæz ˈfeɪntɪd/",
       "pron": "fainted الـ ai /eɪ/ والـ ed /ɪd/ لأن الفعل بينتهي بـ /t/.",
       "grammar": "Present perfect: has + التصريف التالت.",
       "usage": "لمسعف أو أي حد قريب."
@@ -70,7 +70,7 @@
       "id": "emergency-008",
       "en": "I need help right now.",
       "ar": "محتاج مساعدة دلوقتي.",
-      "ipa": "/aɪ niːd help raɪt naʊ/",
+      "ipa": "/aɪ nid help raɪt naʊ/",
       "pron": "right الـ gh ساكتة، والجملة كلها ضغط على need و now.",
       "grammar": "right now ظرف زمني بيقوّي الاستعجال.",
       "usage": "لما الموقف مستعجل جداً، بنبرة واضحة."
@@ -79,7 +79,7 @@
       "id": "emergency-009",
       "en": "My bag has been stolen.",
       "ar": "شنطتي اتسرقت.",
-      "ipa": "/maɪ bæɡ hæz biːn ˈstəʊlən/",
+      "ipa": "/maɪ bæɡ hæz bin ˈstoʊlən/",
       "pron": "stolen التصريف التالت من steal، الـ o /əʊ/.",
       "grammar": "Present perfect مبني للمجهول: has been + التصريف التالت.",
       "usage": "في قسم الشرطة أو مع الفندق."
@@ -88,7 +88,7 @@
       "id": "emergency-010",
       "en": "I lost my passport.",
       "ar": "ضيّعت جواز سفري.",
-      "ipa": "/aɪ lɒst maɪ ˈpɑːspɔːt/",
+      "ipa": "/aɪ lɑst maɪ ˈpɑspɔt/",
       "pron": "passport الضغط على pass، والـ port /pɔːt/.",
       "grammar": "lost ماضي بسيط من lose.",
       "usage": "اتصل بسفارتك فوراً، ومعاك صورة الجواز."
@@ -97,7 +97,7 @@
       "id": "emergency-011",
       "en": "Someone took my phone.",
       "ar": "حد خد تليفوني.",
-      "ipa": "/ˈsʌmwʌn tʊk maɪ fəʊn/",
+      "ipa": "/ˈsʌmwʌn tʊk maɪ foʊn/",
       "pron": "took /tʊk/ مش /tuːk/، و phone الـ ph /f/.",
       "grammar": "took ماضي شاذ من take.",
       "usage": "في قسم الشرطة، وبيوصف المكان والوقت."
@@ -106,7 +106,7 @@
       "id": "emergency-012",
       "en": "There is a fire.",
       "ar": "فيه حريقة.",
-      "ipa": "/ðeər ɪz ə ˈfaɪər/",
+      "ipa": "/ðer ɪz ə ˈfaɪr/",
       "pron": "fire فيها /aɪə/ صوتين ورا بعض، ومفيش /f/ تانية في الآخر.",
       "grammar": "There is + اسم: بيعلن وجود شيء.",
       "usage": "في أي مبنى، اصرخ بيها واطلع بره."
@@ -115,7 +115,7 @@
       "id": "emergency-013",
       "en": "The building is on fire.",
       "ar": "العمارة بتولّع.",
-      "ipa": "/ðə ˈbɪldɪŋ ɪz ɒn ˈfaɪər/",
+      "ipa": "/ðə ˈbɪldɪŋ ɪz ɑn ˈfaɪr/",
       "pron": "building الـ u ساكتة، فبتتقال /ˈbɪldɪŋ/ من غير /ju/.",
       "grammar": "on fire تعبير ثابت معناه «بيحترق».",
       "usage": "في مكالمة مطافي، مع العنوان."
@@ -124,7 +124,7 @@
       "id": "emergency-014",
       "en": "Call the fire brigade.",
       "ar": "اتصل بالمطافي.",
-      "ipa": "/kɔːl ðə ˈfaɪə brɪˈɡeɪd/",
+      "ipa": "/kɔl ðə ˈfaɪə brɪˈɡeɪd/",
       "pron": "brigade الضغط على gade، والـ a /eɪ/.",
       "grammar": "فعل أمر + مفعول.",
       "usage": "في بريطانيا ومصر، وفي أمريكا: fire department."
@@ -133,7 +133,7 @@
       "id": "emergency-015",
       "en": "I am locked out.",
       "ar": "أنا مقفول عليّا بره.",
-      "ipa": "/aɪ æm lɒkt aʊt/",
+      "ipa": "/aɪ æm lɑkt aʊt/",
       "pron": "locked الـ ed /t/، و out /aʊt/ مع /t/ في الآخر.",
       "grammar": "lock out فعل مركب في صيغة المبني للمجهول.",
       "usage": "لما الباب يتقفل وانت بره، للفندق أو الجيران."
@@ -142,7 +142,7 @@
       "id": "emergency-016",
       "en": "Where is the nearest hospital?",
       "ar": "أقرب مستشفى فين؟",
-      "ipa": "/weər ɪz ðə ˈnɪərɪst ˈhɒspɪtl/",
+      "ipa": "/wer ɪz ðə ˈnɪrɪst ˈhɑspɪtl/",
       "pron": "hospital الضغط على hos، والـ al /tl/ سريعة.",
       "grammar": "nearest + اسم: صيغة تفضيل.",
       "usage": "في أي طارئ صحي، لأي حد في الشارع."
@@ -151,7 +151,7 @@
       "id": "emergency-017",
       "en": "Is there a doctor here?",
       "ar": "فيه دكتور هنا؟",
-      "ipa": "/ɪz ðeər ə ˈdɒktər hɪər/",
+      "ipa": "/ɪz ðer ə ˈdɑktər hɪr/",
       "pron": "doctor الضغط على doc، و here /hɪər/.",
       "grammar": "Is there + اسم + ظرف مكان.",
       "usage": "في مكان عام لما حد يتعب."
@@ -160,7 +160,7 @@
       "id": "emergency-018",
       "en": "I am bleeding.",
       "ar": "أنا بنزف.",
-      "ipa": "/aɪ æm ˈbliːdɪŋ/",
+      "ipa": "/aɪ æm ˈblidɪŋ/",
       "pron": "bleeding الـ ee /iː/ طويلة، والـ ng /ŋ/ من غير g.",
       "grammar": "Present continuous: حاجة بتحصل دلوقتي.",
       "usage": "للمسعف أو أي حد قريب، وبتحدد مكان الجرح."
@@ -169,7 +169,7 @@
       "id": "emergency-019",
       "en": "I have been robbed.",
       "ar": "اتسرقت مني حاجتي.",
-      "ipa": "/aɪ hæv biːn rɒbd/",
+      "ipa": "/aɪ hæv bin rɑbd/",
       "pron": "robbed الـ bb /b/ واحدة والـ ed /d/.",
       "grammar": "Present perfect مبني للمجهول: have been + التصريف التالت.",
       "usage": "في قسم الشرطة، للتبليغ الرسمي."
@@ -178,7 +178,7 @@
       "id": "emergency-020",
       "en": "Please help me, I am in trouble.",
       "ar": "ساعدني لو سمحت، أنا في مشكلة.",
-      "ipa": "/pliːz help miː aɪ æm ɪn ˈtrʌbl/",
+      "ipa": "/pliz help mi aɪ æm ɪn ˈtrʌbl/",
       "pron": "trouble الـ ou /ʌ/ والـ ble /bl/، فبتتقال /ˈtrʌbl/.",
       "grammar": "in trouble تعبير ثابت معناه «في مشكلة».",
       "usage": "لما تحتاج مساعدة من غريب، بنبرة هادية."
@@ -187,7 +187,7 @@
       "id": "emergency-021",
       "en": "I need to contact my family.",
       "ar": "محتاج أتواصل مع أهلي.",
-      "ipa": "/aɪ niːd tuː ˈkɒntækt maɪ ˈfæməli/",
+      "ipa": "/aɪ nid tu ˈkɑntækt maɪ ˈfæməli/",
       "pron": "contact كفعل الضغط على con، والـ t في الآخر بتتقال.",
       "grammar": "contact + مفعول مباشر، مفيش with في الاستخدام الشائع.",
       "usage": "في مستشفى أو قسم شرطة."
@@ -196,7 +196,7 @@
       "id": "emergency-022",
       "en": "I do not speak much English.",
       "ar": "مش بتكلم إنجليزي كتير.",
-      "ipa": "/aɪ duː nɒt spiːk mʌtʃ ˈɪŋɡlɪʃ/",
+      "ipa": "/aɪ du nɑt spik mʌtʃ ˈɪŋɡlɪʃ/",
       "pron": "English الـ ng /ŋ/ بعدها /g/ هنا، فبتتقال /ˈɪŋɡlɪʃ/.",
       "grammar": "much مع النفي: كمية قليلة.",
       "usage": "قولها بصراحة، والناس هتتكلم أبسط وأبطأ."
@@ -205,7 +205,7 @@
       "id": "emergency-023",
       "en": "Where is the police station?",
       "ar": "قسم الشرطة فين؟",
-      "ipa": "/weər ɪz ðə pəˈliːs ˈsteɪʃən/",
+      "ipa": "/wer ɪz ðə pəˈlis ˈsteɪʃən/",
       "pron": "police الضغط على lice، و station الـ tion /ʃən/.",
       "grammar": "Where is + اسم: سؤال مكان.",
       "usage": "في أي مدينة، لأي حد في الشارع."
@@ -214,7 +214,7 @@
       "id": "emergency-024",
       "en": "I need to report an accident.",
       "ar": "عايز أبلّغ عن حادثة.",
-      "ipa": "/aɪ niːd tuː rɪˈpɔːt ən ˈæksɪdənt/",
+      "ipa": "/aɪ nid tu rɪˈpɔt ən ˈæksɪdənt/",
       "pron": "report الضغط على port، و accident الضغط على ac.",
       "grammar": "report + مفعول: فعل مباشر.",
       "usage": "في قسم شرطة، ومعاك تفاصيل الوقت والمكان."
@@ -232,7 +232,7 @@
       "id": "emergency-026",
       "en": "Please hurry.",
       "ar": "بسرعة، لو سمحت.",
-      "ipa": "/pliːz ˈhʌri/",
+      "ipa": "/pliz ˈhʌri/",
       "pron": "hurry الـ ur /ʌ/ مش /ɜː/، والـ rr /r/ واحدة.",
       "grammar": "فعل أمر في كلمة واحدة، بيستعجل الطرف التاني.",
       "usage": "في مكالمة طوارئ، بنبرة واضحة مش صراخ."
@@ -241,7 +241,7 @@
       "id": "emergency-027",
       "en": "Stay calm.",
       "ar": "اهدى.",
-      "ipa": "/steɪ kɑːm/",
+      "ipa": "/steɪ kɑm/",
       "pron": "calm الـ l ساكتة، فبتتقال /kɑːm/ زي come في النطق تقريباً.",
       "grammar": "فعل أمر + صفة: تعليمة مطمّنة.",
       "usage": "لمصاب أو لحد متوتر، في موقف طارئ."
@@ -250,7 +250,7 @@
       "id": "emergency-028",
       "en": "Watch out!",
       "ar": "خد بالك!",
-      "ipa": "/wɒtʃ aʊt/",
+      "ipa": "/wɑtʃ aʊt/",
       "pron": "watch الـ tch /tʃ/، و out /aʊt/.",
       "grammar": "فعل مركب بمعنى «احترس»، بيتقال لوحده.",
       "usage": "لما حد على وشك خطر فوري."
@@ -259,7 +259,7 @@
       "id": "emergency-029",
       "en": "Are you okay?",
       "ar": "انت كويس؟",
-      "ipa": "/ɑːr juː əʊˈkeɪ/",
+      "ipa": "/ɑr ju oʊˈkeɪ/",
       "pron": "okay الضغط على kay، و are /ɑːr/ واضحة في السؤال.",
       "grammar": "be + صفة في سؤال: حالة الشخص.",
       "usage": "لما حد يقع أو يحصله حاجة."
@@ -268,7 +268,7 @@
       "id": "emergency-030",
       "en": "I am fine, thank you.",
       "ar": "أنا كويس، شكراً.",
-      "ipa": "/aɪ æm faɪn θæŋk juː/",
+      "ipa": "/aɪ æm faɪn θæŋk ju/",
       "pron": "fine /aɪ/، و thank /θ/ بين الأسنان.",
       "grammar": "be + صفة: وصف الحالة.",
       "usage": "رد على Are you okay، بيطمّن اللي بيسأل."

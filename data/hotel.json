@@ -7,7 +7,7 @@
       "id": "hotel-001",
       "en": "I have a reservation under the name Ahmed.",
       "ar": "عندي حجز باسم أحمد.",
-      "ipa": "/aɪ hæv ə ˌrezəˈveɪʃən ˈʌndər ðə neɪm ˈɑːhmed/",
+      "ipa": "/aɪ hæv ə ˌrezəˈveɪʃən ˈʌndər ðə neɪm ˈɑhmed/",
       "pron": "reservation الضغط على va، والـ tion /ʃən/.",
       "grammar": "under the name + اسم: تعبير ثابت في الحجوزات.",
       "usage": "أول جملة في الريسبشن عند الوصول."
@@ -16,7 +16,7 @@
       "id": "hotel-002",
       "en": "I would like to book a room for two nights.",
       "ar": "عايز أحجز أوضة لليلتين.",
-      "ipa": "/aɪ wʊd laɪk tuː bʊk ə ruːm fər tuː naɪts/",
+      "ipa": "/aɪ wʊd laɪk tu bʊk ə rum fər tu naɪts/",
       "pron": "book كفعل الـ oo /ʊ/ قصيرة، مش /buːk/.",
       "grammar": "book + اسم + for + مدة: المدة الكاملة للحجز.",
       "usage": "في الريسبشن أو على التليفون."
@@ -25,7 +25,7 @@
       "id": "hotel-003",
       "en": "Do you have any rooms available?",
       "ar": "عندكم أوض فاضية؟",
-      "ipa": "/duː juː hæv ˈeni ruːmz əˈveɪləbl/",
+      "ipa": "/du ju hæv ˈeni rumz əˈveɪləbl/",
       "pron": "available الضغط على vail، وأربع مقاطع مش تلاتة.",
       "grammar": "available صفة بتيجي بعد الاسم، ومعناها «متاح».",
       "usage": "وانت مش حاجز، في الريسبشن أو التليفون."
@@ -34,7 +34,7 @@
       "id": "hotel-004",
       "en": "How much is a double room per night?",
       "ar": "الأوضة المزدوجة بكام في الليلة؟",
-      "ipa": "/haʊ mʌtʃ ɪz ə ˈdʌbl ruːm pɜː naɪt/",
+      "ipa": "/haʊ mʌtʃ ɪz ə ˈdʌbl rum pɝ naɪt/",
       "pron": "double بتتقال /ˈdʌbl/، والـ ou /ʌ/ مش /uː/.",
       "grammar": "per + وحدة = لكل وحدة، تعبير ثابت للسعر.",
       "usage": "قبل ما تحجز، اسأل دايماً عن السعر لليلة."
@@ -43,7 +43,7 @@
       "id": "hotel-005",
       "en": "Is breakfast included?",
       "ar": "الفطار شامل؟",
-      "ipa": "/ɪz ˈbrekfəst ɪnˈkluːdɪd/",
+      "ipa": "/ɪz ˈbrekfəst ɪnˈkludɪd/",
       "pron": "breakfast الضغط على break، والـ ea /e/ قصيرة.",
       "grammar": "مبني للمجهول: is + التصريف التالت، من غير فاعل.",
       "usage": "قبل الحجز، بيفرق في التكلفة."
@@ -52,7 +52,7 @@
       "id": "hotel-006",
       "en": "Does the room have air conditioning?",
       "ar": "الأوضة فيها تكييف؟",
-      "ipa": "/dʌz ðə ruːm hæv eər kənˈdɪʃənɪŋ/",
+      "ipa": "/dʌz ðə rum hæv er kənˈdɪʃənɪŋ/",
       "pron": "conditioning الضغط على di، والـ tion /ʃən/.",
       "grammar": "Does + فاعل + مصدر: سؤال Present simple.",
       "usage": "في مصر بيفرق جداً، اسأل قبل ما تدفع."
@@ -61,7 +61,7 @@
       "id": "hotel-007",
       "en": "Could I see the room first?",
       "ar": "ممكن أشوف الأوضة الأول؟",
-      "ipa": "/kʊd aɪ siː ðə ruːm fɜːst/",
+      "ipa": "/kʊd aɪ si ðə rum fɝst/",
       "pron": "first فيها /ɜː/، ومفيش /fɪəst/.",
       "grammar": "Could I + مصدر: طلب إذن مؤدب.",
       "usage": "قبل ما تحجز أو تستلم، حق طبيعي."
@@ -70,7 +70,7 @@
       "id": "hotel-008",
       "en": "What time is check-in?",
       "ar": "الدخول الساعة كام؟",
-      "ipa": "/wɒt taɪm ɪz ˈtʃekɪn/",
+      "ipa": "/wɑt taɪm ɪz ˈtʃekɪn/",
       "pron": "check-in اسم مركب الضغط على check، والـ ch /tʃ/.",
       "grammar": "What time is + اسم: سؤال عن ميعاد.",
       "usage": "في الفندق أو على الحجز."
@@ -79,7 +79,7 @@
       "id": "hotel-009",
       "en": "What time is check-out?",
       "ar": "الخروج الساعة كام؟",
-      "ipa": "/wɒt taɪm ɪz ˈtʃekaʊt/",
+      "ipa": "/wɑt taɪm ɪz ˈtʃekaʊt/",
       "pron": "check-out الضغط على check، والـ out /aʊt/.",
       "grammar": "نفس صيغة السؤال عن الميعاد.",
       "usage": "يوم الوصول، عشان تعرف تنظم وقتك."
@@ -97,7 +97,7 @@
       "id": "hotel-011",
       "en": "I would like a room with a view.",
       "ar": "عايز أوضة بمنظر.",
-      "ipa": "/aɪ wʊd laɪk ə ruːm wɪð ə vjuː/",
+      "ipa": "/aɪ wʊd laɪk ə rum wɪð ə vju/",
       "pron": "view /vjuː/ بـ /v/ بعدها /juː/.",
       "grammar": "with + اسم: بيوصف مواصفات الأوضة.",
       "usage": "عند الحجز، بيترتب عليها سعر أعلى."
@@ -106,7 +106,7 @@
       "id": "hotel-012",
       "en": "The air conditioning is not working.",
       "ar": "التكييف مش شغال.",
-      "ipa": "/ði eər kənˈdɪʃənɪŋ ɪz nɒt ˈwɜːkɪŋ/",
+      "ipa": "/ði er kənˈdɪʃənɪŋ ɪz nɑt ˈwɝkɪŋ/",
       "pron": "working الـ or /ɜː/، والـ ng /ŋ/ من غير g.",
       "grammar": "is not + فعل بـ ing: نفي الحالة المستمرة.",
       "usage": "للريسبشن، جملة واضحة من غير لف."
@@ -115,7 +115,7 @@
       "id": "hotel-013",
       "en": "There is no hot water.",
       "ar": "مفيش مياه سخنة.",
-      "ipa": "/ðeər ɪz nəʊ hɒt ˈwɔːtər/",
+      "ipa": "/ðer ɪz noʊ hɑt ˈwɔtər/",
       "pron": "water الـ a /ɔː/، والـ t خفيفة شبه d في الأمريكي.",
       "grammar": "There is + no + اسم: نفي وجود حاجة.",
       "usage": "للريسبشن أو للصيانة."
@@ -124,7 +124,7 @@
       "id": "hotel-014",
       "en": "Could you send someone to fix it?",
       "ar": "ممكن تبعت حد يصلّحها؟",
-      "ipa": "/kʊd juː send ˈsʌmwʌn tuː fɪks ɪt/",
+      "ipa": "/kʊd ju send ˈsʌmwʌn tu fɪks ɪt/",
       "pron": "fix الـ x /ks/، والضمير it خفيف.",
       "grammar": "send someone to + مصدر: طلب إجراء.",
       "usage": "بعد ما تشتكي من عطل في الأوضة."
@@ -142,7 +142,7 @@
       "id": "hotel-016",
       "en": "Can I leave my luggage here?",
       "ar": "ممكن أسيب شنطي هنا؟",
-      "ipa": "/kæn aɪ liːv maɪ ˈlʌɡɪdʒ hɪər/",
+      "ipa": "/kæn aɪ liv maɪ ˈlʌɡɪdʒ hɪr/",
       "pron": "luggage الضغط على lug، والـ gg /ɡ/ واحدة.",
       "grammar": "leave + مفعول + مكان: فعل بمعنى «يسيب».",
       "usage": "بعد الخروج وانت لسه مستني طيارة."
@@ -151,7 +151,7 @@
       "id": "hotel-017",
       "en": "Is there Wi-Fi in the room?",
       "ar": "فيه واي فاي في الأوضة؟",
-      "ipa": "/ɪz ðeər ˈwaɪfaɪ ɪn ðə ruːm/",
+      "ipa": "/ɪz ðer ˈwaɪfaɪ ɪn ðə rum/",
       "pron": "Wi-Fi بتتقال /ˈwaɪfaɪ/، مش حروف منفصلة.",
       "grammar": "Is there + اسم: سؤال وجود.",
       "usage": "قبل الحجز أو في الريسبشن."
@@ -160,7 +160,7 @@
       "id": "hotel-018",
       "en": "What is the Wi-Fi password?",
       "ar": "باسورد الواي فاي إيه؟",
-      "ipa": "/wɒt ɪz ðə ˈwaɪfaɪ ˈpɑːswɜːd/",
+      "ipa": "/wɑt ɪz ðə ˈwaɪfaɪ ˈpɑswɝd/",
       "pron": "password اسم مركب الضغط على pass، والـ word /wɜːd/.",
       "grammar": "What is + اسم: سؤال عن معلومة محددة.",
       "usage": "في الريسبشن أو على كارت في الأوضة."
@@ -169,7 +169,7 @@
       "id": "hotel-019",
       "en": "Could you call a taxi for me?",
       "ar": "ممكن تناديلي تاكسي؟",
-      "ipa": "/kʊd juː kɔːl ə ˈtæksi fər miː/",
+      "ipa": "/kʊd ju kɔl ə ˈtæksi fər mi/",
       "pron": "taxi الضغط على tax، والـ x /ks/.",
       "grammar": "call + اسم + for me: الفعل لصالح المتكلم.",
       "usage": "في الريسبشن قبل ما تنزل."
@@ -178,7 +178,7 @@
       "id": "hotel-020",
       "en": "Where is the lift?",
       "ar": "الأسانسير فين؟",
-      "ipa": "/weər ɪz ðə lɪft/",
+      "ipa": "/wer ɪz ðə lɪft/",
       "pron": "lift /lɪft/ فيها /ft/ في الآخر.",
       "grammar": "Where is + اسم: سؤال مكان.",
       "usage": "في أي مبنى، سؤال قصير ومباشر."
@@ -187,7 +187,7 @@
       "id": "hotel-021",
       "en": "I would like to check out now.",
       "ar": "عايز أعمل خروج دلوقتي.",
-      "ipa": "/aɪ wʊd laɪk tuː tʃek aʊt naʊ/",
+      "ipa": "/aɪ wʊd laɪk tu tʃek aʊt naʊ/",
       "pron": "check out فعل مركب، والـ out /aʊt/.",
       "grammar": "would like + to + مصدر: طلب مؤدب.",
       "usage": "في الريسبشن، قبل ما تسيب الفندق."
@@ -196,7 +196,7 @@
       "id": "hotel-022",
       "en": "Could I have the bill, please?",
       "ar": "ممكن الحساب، لو سمحت؟",
-      "ipa": "/kʊd aɪ hæv ðə bɪl pliːz/",
+      "ipa": "/kʊd aɪ hæv ðə bɪl pliz/",
       "pron": "bill /bɪl/ قصيرة، ومفيش /biːl/.",
       "grammar": "Could I have + اسم: طلب مؤدب في مكان خدمي.",
       "usage": "في الفندق أو المطعم."
@@ -205,7 +205,7 @@
       "id": "hotel-023",
       "en": "I think there is a mistake in the bill.",
       "ar": "أظن فيه غلطة في الحساب.",
-      "ipa": "/aɪ θɪŋk ðeər ɪz ə mɪˈsteɪk ɪn ðə bɪl/",
+      "ipa": "/aɪ θɪŋk ðer ɪz ə mɪˈsteɪk ɪn ðə bɪl/",
       "pron": "mistake الضغط على stake، والـ a /eɪ/.",
       "grammar": "I think + جملة كاملة، بتلطّف الشكوى.",
       "usage": "قبل ما تدفع، بأدب ومش باتهام."
@@ -214,7 +214,7 @@
       "id": "hotel-024",
       "en": "Could I pay by card, please?",
       "ar": "ممكن أدفع بالكارت، لو سمحت؟",
-      "ipa": "/kʊd aɪ peɪ baɪ kɑːd pliːz/",
+      "ipa": "/kʊd aɪ peɪ baɪ kɑd pliz/",
       "pron": "could الـ l ساكتة، والـ please /pliːz/ بـ /z/ في الآخر.",
       "grammar": "pay by + وسيلة الدفع.",
       "usage": "في الريسبشن أو أي مكان."
@@ -223,7 +223,7 @@
       "id": "hotel-025",
       "en": "I am checking out tomorrow morning.",
       "ar": "هعمل خروج بكرة الصبح.",
-      "ipa": "/aɪm ˈtʃekɪŋ aʊt təˈmɒrəʊ ˈmɔːnɪŋ/",
+      "ipa": "/aɪm ˈtʃekɪŋ aʊt təˈmɑroʊ ˈmɔnɪŋ/",
       "pron": "checking الـ ch /tʃ/، والـ ng /ŋ/ من غير g.",
       "grammar": "Present continuous لمستقبل قريب مخطط له.",
       "usage": "قولها في الريسبشن بدري عشان يجهزوا الحساب."
@@ -232,7 +232,7 @@
       "id": "hotel-026",
       "en": "Is the hotel close to the beach?",
       "ar": "الفندق قريب من البحر؟",
-      "ipa": "/ɪz ðə həʊˈtel kləʊs tuː ðə biːtʃ/",
+      "ipa": "/ɪz ðə hoʊˈtel kloʊs tu ðə bitʃ/",
       "pron": "close كصفة الـ s /s/، و beach /biːtʃ/.",
       "grammar": "close to + مكان: صفة + حرف جر ثابت.",
       "usage": "قبل الحجز، أو في الريسبشن."
@@ -241,7 +241,7 @@
       "id": "hotel-027",
       "en": "Could you recommend a good restaurant nearby?",
       "ar": "ممكن ترشّح مطعم حلو قريب؟",
-      "ipa": "/kʊd juː ˌrekəˈmend ə ɡʊd ˈrestrɒnt ˈnɪəbaɪ/",
+      "ipa": "/kʊd ju ˌrekəˈmend ə ɡʊd ˈrestrɑnt ˈnɪəbaɪ/",
       "pron": "restaurant بتتقال /ˈrestrɒnt/ تلات مقاطع، والـ au ساكتة.",
       "grammar": "recommend + مفعول مباشر، مفيش حرف جر.",
       "usage": "في الريسبشن، نصيحة محلية أحسن من الخريطة."
@@ -250,7 +250,7 @@
       "id": "hotel-028",
       "en": "I lost my key card.",
       "ar": "ضيّعت كارت الأوضة.",
-      "ipa": "/aɪ lɒst maɪ kiː kɑːd/",
+      "ipa": "/aɪ lɑst maɪ ki kɑd/",
       "pron": "key /kiː/، و lost /lɒst/ قصيرة.",
       "grammar": "lost ماضي بسيط من lose، حدث مكتمل.",
       "usage": "في الريسبشن، غالباً هتدفع غرامة صغيرة."
@@ -259,7 +259,7 @@
       "id": "hotel-029",
       "en": "The room is too noisy.",
       "ar": "الأوضة دوشة أوي.",
-      "ipa": "/ðə ruːm ɪz tuː ˈnɔɪzi/",
+      "ipa": "/ðə rum ɪz tu ˈnɔɪzi/",
       "pron": "noisy فيها /ɔɪ/ زي boy، والـ s /z/.",
       "grammar": "too + صفة = أكتر من اللازم، مختلفة عن very.",
       "usage": "شكوى للريسبشن، وممكن تطلب تغيير أوضة."
@@ -268,7 +268,7 @@
       "id": "hotel-030",
       "en": "Thank you, the stay was lovely.",
       "ar": "شكراً، الإقامة كانت حلوة.",
-      "ipa": "/θæŋk juː ðə steɪ wɒz ˈlʌvli/",
+      "ipa": "/θæŋk ju ðə steɪ wɑz ˈlʌvli/",
       "pron": "stay /steɪ/، و lovely الضغط على love.",
       "grammar": "the stay اسم من الفعل stay، فاعل الجملة.",
       "usage": "وقت الخروج، بتسيب انطباع حلو."
