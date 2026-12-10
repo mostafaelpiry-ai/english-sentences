@@ -21,6 +21,16 @@
       "desc": "ذكر أمريكي، هادي وطبيعي",
       "count": 1450,
       "bytes": 12849053
+    },
+    {
+      "id": "layla",
+      "name": "ليلى",
+      "en": "Layla",
+      "engine": "kokoro",
+      "model": "af_bella",
+      "desc": "أنثى، نبرة أخف",
+      "count": 1450,
+      "bytes": 10963501
     }
   ]
 }
