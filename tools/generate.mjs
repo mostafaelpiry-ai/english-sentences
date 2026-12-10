@@ -23,7 +23,7 @@ const count = parseInt(arg('count', '20'), 10);
 const level = arg('level', 'A2');
 if (!topic) die('لازم تحدد الموضوع: --topic travel');
 if (!LEVELS.includes(level)) die(`--level لازم يكون واحد من ${LEVELS.join('|')}`);
-if (!Number.isFinite(count) || count < 1 || count > 100) die('--count لازم يكون رقم من 1 لـ 100');
+if (!Number.isFinite(count) || count < 1 || count > 40) die('--count لازم يكون من 1 لـ 40 جملة في الدفعة الواحدة');
 
 const file = join(root, 'data', `${topic}.json`);
 if (!existsSync(file)) die(`مفيش ملف للموضوع ده: data/${topic}.json`);
@@ -47,7 +47,7 @@ ${FIELDS.map(f => `  - ${f}`).join('\n')}
 القواعد:
 - en: جملة إنجليزي طبيعية من الحياة الحقيقية، تبدأ بحرف كابيتال وتنتهي بـ . أو ? أو !، وأقل من ${LIMITS.en} حرف.
 - ar: ترجمة بالعامية المصرية (زي ملفات المشروع بالظبط، مش فصحى).
-- ipa: النطق بين سلاش، أمريكي أو بريطاني قياسي، زي /haɪ haʊ ɑːr juː/ — ممنوع أي حرف عربي.
+- ipa: النطق بين سلاش بالنطق الأمريكي العام (General American) لأن الصوت الافتراضي en-US: /ɑ/ مش /ɒ/، /oʊ/ مش /əʊ/، والـ r بعد الحرف المتحرك بتتكتب (/ˈmɔrnɪŋ/)، زي /haɪ haʊ ɑr ju/ — ممنوع أي حرف عربي.
 - pron: شرح بالعربي للكلمات الصعبة (حرف سايلنت، أو نطق مختلف عن الكتابة) — أقل من ${LIMITS.pron} حرف.
 - grammar: القاعدة بشكل قصير وواضح بالعربي — أقل من ${LIMITS.grammar} حرف.
 - usage: امتى تقولها ولمين، رسمي ولا عامي — أقل من ${LIMITS.usage} حرف.
@@ -125,6 +125,7 @@ const outFile = join(outDir, `${topic}-${ts}.json`);
 writeFileSync(outFile, JSON.stringify({
   topic,
   level,
+  source: 'api',          // merge.mjs بيشيل الحقل ده وقت الدمج
   model,
   generatedAt: new Date().toISOString(),
   sentences,

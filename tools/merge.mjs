@@ -41,6 +41,7 @@ for (const s of incoming) {
   const key = norm(s.en);
   if (!key || seen.has(key)) { skipped.push(s.en || s.id || '?'); continue; }
   seen.add(key);
+  // بنبني العنصر من الحقول المعروفة بس — أي حقل زيادة زي "source" بيتشال هنا
   added.push({
     id: `${topicId}-${String(next).padStart(3, '0')}`,
     en: String(s.en || '').trim(),
