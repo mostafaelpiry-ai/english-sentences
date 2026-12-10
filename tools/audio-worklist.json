@@ -280,6 +280,186 @@
   "text": "I need a letter from the bank for the embassy."
  },
  {
+  "id": "banking-025",
+  "topic": "banking",
+  "text": "Which counter should I go to for a deposit?"
+ },
+ {
+  "id": "banking-026",
+  "topic": "banking",
+  "text": "Do I need an appointment, or can I walk in?"
+ },
+ {
+  "id": "banking-027",
+  "topic": "banking",
+  "text": "I am here to update my phone number."
+ },
+ {
+  "id": "banking-028",
+  "topic": "banking",
+  "text": "Will the money arrive today or tomorrow?"
+ },
+ {
+  "id": "banking-029",
+  "topic": "banking",
+  "text": "The transfer has been pending for three days."
+ },
+ {
+  "id": "banking-030",
+  "topic": "banking",
+  "text": "Can you show me the transaction on the screen?"
+ },
+ {
+  "id": "banking-031",
+  "topic": "banking",
+  "text": "I did not receive a message about this charge."
+ },
+ {
+  "id": "banking-032",
+  "topic": "banking",
+  "text": "Please send the statement to my email."
+ },
+ {
+  "id": "banking-033",
+  "topic": "banking",
+  "text": "Is the card delivered to my home or to the branch?"
+ },
+ {
+  "id": "banking-034",
+  "topic": "banking",
+  "text": "I want to set a monthly transfer for my rent."
+ },
+ {
+  "id": "banking-035",
+  "topic": "banking",
+  "text": "What happens if I go below the minimum balance?"
+ },
+ {
+  "id": "banking-036",
+  "topic": "banking",
+  "text": "Can I have two signatories on this account?"
+ },
+ {
+  "id": "banking-037",
+  "topic": "banking",
+  "text": "I would like to link my card to the app."
+ },
+ {
+  "id": "banking-038",
+  "topic": "banking",
+  "text": "The app says my card is not supported."
+ },
+ {
+  "id": "banking-039",
+  "topic": "banking",
+  "text": "How do I block my card if I lose it?"
+ },
+ {
+  "id": "banking-040",
+  "topic": "banking",
+  "text": "I want to report a card I lost yesterday."
+ },
+ {
+  "id": "banking-041",
+  "topic": "banking",
+  "text": "Is there a fee for a replacement card?"
+ },
+ {
+  "id": "banking-042",
+  "topic": "banking",
+  "text": "I would like to change my address on the account."
+ },
+ {
+  "id": "banking-043",
+  "topic": "banking",
+  "text": "Which papers prove my address?"
+ },
+ {
+  "id": "banking-044",
+  "topic": "banking",
+  "text": "Can you confirm the balance by phone?"
+ },
+ {
+  "id": "banking-045",
+  "topic": "banking",
+  "text": "The exchange office closed at two today."
+ },
+ {
+  "id": "banking-046",
+  "topic": "banking",
+  "text": "Do you accept old dollar notes?"
+ },
+ {
+  "id": "banking-047",
+  "topic": "banking",
+  "text": "I need a certified copy of my statement."
+ },
+ {
+  "id": "banking-048",
+  "topic": "banking",
+  "text": "Please write the amount in words as well."
+ },
+ {
+  "id": "banking-049",
+  "topic": "banking",
+  "text": "I have been waiting for this card for two weeks."
+ },
+ {
+  "id": "banking-050",
+  "topic": "banking",
+  "text": "The fee should have been explained before I signed."
+ },
+ {
+  "id": "banking-051",
+  "topic": "banking",
+  "text": "I would rather pay a monthly fee than pay for every transfer."
+ },
+ {
+  "id": "banking-052",
+  "topic": "banking",
+  "text": "They told me the account was free, but I was charged twice."
+ },
+ {
+  "id": "banking-053",
+  "topic": "banking",
+  "text": "If I keep the minimum balance, the fee is waived."
+ },
+ {
+  "id": "banking-054",
+  "topic": "banking",
+  "text": "I have already submitted the form, but nobody has called me."
+ },
+ {
+  "id": "banking-055",
+  "topic": "banking",
+  "text": "Could you check whether the payment went out on Friday?"
+ },
+ {
+  "id": "banking-056",
+  "topic": "banking",
+  "text": "By the time I arrived, the branch had closed."
+ },
+ {
+  "id": "banking-057",
+  "topic": "banking",
+  "text": "I am not sure whether the rate includes the commission."
+ },
+ {
+  "id": "banking-058",
+  "topic": "banking",
+  "text": "You should keep the receipt in case there is a problem later."
+ },
+ {
+  "id": "banking-059",
+  "topic": "banking",
+  "text": "The bank requires two copies of the ID unless you already have an account."
+ },
+ {
+  "id": "banking-060",
+  "topic": "banking",
+  "text": "I would like to know if there is a penalty for early repayment."
+ },
+ {
   "id": "complaints-001",
   "topic": "complaints",
   "text": "I would like to make a complaint."

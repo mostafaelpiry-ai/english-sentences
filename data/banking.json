@@ -242,6 +242,366 @@
       "grammar": "a letter from + جهة = خطاب من.",
       "usage": "للتأشيرات والسفر.",
       "level": "A2"
+    },
+    {
+      "id": "banking-025",
+      "en": "Which counter should I go to for a deposit?",
+      "ar": "أروح أنهي شباك للإيداع؟",
+      "ipa": "/wɪtʃ ˈkaʊntər ʃʊd aɪ ɡoʊ tu fər ə dɪˈpɑzɪt/",
+      "pron": "counter /ˈkaʊntər/ الضغط على COUN.",
+      "grammar": "Which + اسم: سؤال عن الاختيار من مجموعة.",
+      "usage": "أول ما تدخل الفرع.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-026",
+      "en": "Do I need an appointment, or can I walk in?",
+      "ar": "محتاج ميعاد ولا أقدر أدخل على طول؟",
+      "ipa": "/du aɪ nid ən əˈpɔɪntmənt ɔr kæn aɪ wɔk ɪn/",
+      "pron": "appointment /əˈpɔɪntmənt/ الضغط على POINT.",
+      "grammar": "سؤال بالاختيار: A or B. walk in = تدخل من غير ميعاد.",
+      "usage": "في الفروع المزدحمة.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-027",
+      "en": "I am here to update my phone number.",
+      "ar": "أنا هنا أحدّث رقم التليفون.",
+      "ipa": "/aɪ æm hɪr tə ˈʌpdeɪt maɪ foʊn ˈnʌmbər/",
+      "pron": "update /ˈʌpdeɪt/ الضغط على UP.",
+      "grammar": "I am here to + فعل: بيقول سبب زيارتك في جملة واحدة.",
+      "usage": "لما الموظف يسألك جاي ليه.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-028",
+      "en": "Will the money arrive today or tomorrow?",
+      "ar": "الفلوس هتوصل النهارده ولا بكره؟",
+      "ipa": "/wɪl ðə ˈmʌni əˈraɪv təˈdeɪ ɔr təˈmɑroʊ/",
+      "pron": "arrive /əˈraɪv/ الضغط على RIVE.",
+      "grammar": "سؤال بـ will في الأول للمستقبل، وor بين اختيارين.",
+      "usage": "بعد أي تحويل مهم وانت مستعجل.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-029",
+      "en": "The transfer has been pending for three days.",
+      "ar": "التحويل معلّق من تلات أيام.",
+      "ipa": "/ðə ˈtrænsfər həz bɪn ˈpɛndɪŋ fər θri deɪz/",
+      "pron": "pending /ˈpɛndɪŋ/ الضغط على PEN.",
+      "grammar": "has been + ing: المضارع التام المستمر، لسه مستمر لحد دلوقتي.",
+      "usage": "لما تحويل يتأخر عن المعتاد.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-030",
+      "en": "Can you show me the transaction on the screen?",
+      "ar": "تقدر توريني العملية على الشاشة؟",
+      "ipa": "/kæn ju ʃoʊ mi ðə trænˈzækʃən ɑn ðə skrin/",
+      "pron": "transaction /trænˈzækʃən/ الضغط على ZAC.",
+      "grammar": "Can you + فعل: طلب مؤدب. on the screen = على الشاشة.",
+      "usage": "لما تحب تشوف بعينك.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-031",
+      "en": "I did not receive a message about this charge.",
+      "ar": "مجاش لي رسالة عن المصاريف دي.",
+      "ipa": "/aɪ dɪd nɑt rɪˈsiv ə ˈmɛsɪdʒ əˈbaʊt ðɪs tʃɑrdʒ/",
+      "pron": "receive /rɪˈsiv/ الضغط على CEIVE.",
+      "grammar": "did not + المصدر للنفي في الماضي.",
+      "usage": "أول جملة في أي شكوى مصاريف.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-032",
+      "en": "Please send the statement to my email.",
+      "ar": "ابعت الكشف على الإيميل لو سمحت.",
+      "ipa": "/pliz sɛnd ðə ˈsteɪtmənt tu maɪ ˈimeɪl/",
+      "pron": "email /ˈimeɪl/ الضغط على E.",
+      "grammar": "send + حاجة + to + مكان: أمر مهذب بـ please.",
+      "usage": "بدل ما تروح الفرع.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-033",
+      "en": "Is the card delivered to my home or to the branch?",
+      "ar": "الكارت بيوصل البيت ولا الفرع؟",
+      "ipa": "/ɪz ðə kɑrd dɪˈlɪvərd tu maɪ hoʊm ɔr tu ðə bræntʃ/",
+      "pron": "delivered /dɪˈlɪvərd/ الضغط على LIV.",
+      "grammar": "سؤال بالاختيار بين مكانين بـ or.",
+      "usage": "بعد ما تطلب كارت جديد.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-034",
+      "en": "I want to set a monthly transfer for my rent.",
+      "ar": "عايز أعمل تحويل شهري للإيجار.",
+      "ipa": "/aɪ wɑnt tə sɛt ə ˈmʌnθli ˈtrænsfər fər maɪ rɛnt/",
+      "pron": "rent /rɛnt/ بحرف e مفتوح.",
+      "grammar": "set + اسم = يظبط إعداد. for + الغرض.",
+      "usage": "لتوفير وقت كل شهر.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-035",
+      "en": "What happens if I go below the minimum balance?",
+      "ar": "لو نزلت تحت الحد الأدنى هيحصل إيه؟",
+      "ipa": "/wʌt ˈhæpənz ɪf aɪ ɡoʊ bɪˈloʊ ðə ˈmɪnəməm ˈbæləns/",
+      "pron": "minimum /ˈmɪnəməm/ الضغط على MIN.",
+      "grammar": "if + مضارع: الشرط، والنتيجة في السؤال.",
+      "usage": "سؤال مهم قبل فتح حساب.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-036",
+      "en": "Can I have two signatories on this account?",
+      "ar": "أقدر أعمل توقيعين على الحساب ده؟",
+      "ipa": "/kæn aɪ hæv tu ˈsɪɡnəˌtɔriz ɑn ðɪs əˈkaʊnt/",
+      "pron": "signatories /ˈsɪɡnəˌtɔriz/ الضغط على SIG.",
+      "grammar": "Can I have + اسم: طلب أو سؤال عن إمكانية.",
+      "usage": "في حسابات الشركات والحسابات المشتركة.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-037",
+      "en": "I would like to link my card to the app.",
+      "ar": "عايز أربط الكارت بالتطبيق.",
+      "ipa": "/aɪ wʊd laɪk tə lɪŋk maɪ kɑrd tu ði æp/",
+      "pron": "link /lɪŋk/ بحرف i قصير.",
+      "grammar": "link + حاجة + to + حاجة: يربط بينهم.",
+      "usage": "لما تنزّل التطبيق أول مرة.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-038",
+      "en": "The app says my card is not supported.",
+      "ar": "التطبيق بيقول الكارت مش مدعوم.",
+      "ipa": "/ði æp sɛz maɪ kɑrd ɪz nɑt səˈpɔrtɪd/",
+      "pron": "supported /səˈpɔrtɪd/ الضغط على PORT.",
+      "grammar": "is not + التصريف التالت: مبني للمجهول.",
+      "usage": "لما التطبيق يرفض الكارت.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-039",
+      "en": "How do I block my card if I lose it?",
+      "ar": "أوقف الكارت إزاي لو ضاع مني؟",
+      "ipa": "/haʊ du aɪ blɑk maɪ kɑrd ɪf aɪ luz ɪt/",
+      "pron": "lose /luz/ بحرف z في الآخر.",
+      "grammar": "How do I + فعل: سؤال عن الطريقة.",
+      "usage": "لازم تعرفها قبل ما تحتاجها.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-040",
+      "en": "I want to report a card I lost yesterday.",
+      "ar": "عايز أبلّغ عن كارت ضاع مني أمس.",
+      "ipa": "/aɪ wɑnt tə rɪˈpɔrt ə kɑrd aɪ lɔst ˈjɛstərdeɪ/",
+      "pron": "report /rɪˈpɔrt/ الضغط على PORT.",
+      "grammar": "a card I lost: جملة وصف من غير that.",
+      "usage": "في أول مكالمة مع البنك.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-041",
+      "en": "Is there a fee for a replacement card?",
+      "ar": "في مصاريف لكارت بديل؟",
+      "ipa": "/ɪz ðɛr ə fi fər ə rɪˈpleɪsmənt kɑrd/",
+      "pron": "replacement /rɪˈpleɪsmənt/ الضغط على PLACE.",
+      "grammar": "fee for + حاجة: مصاريف مقابل إيه.",
+      "usage": "قبل ما تطلب كارت جديد.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-042",
+      "en": "I would like to change my address on the account.",
+      "ar": "عايز أغيّر العنوان على الحساب.",
+      "ipa": "/aɪ wʊd laɪk tə tʃeɪndʒ maɪ əˈdrɛs ɑn ði əˈkaʊnt/",
+      "pron": "address /əˈdrɛs/ الضغط على DRESS.",
+      "grammar": "change + اسم + on + حساب: غيّر حاجة مرتبطة بحاجة.",
+      "usage": "بعد الانتقال لبيت جديد.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-043",
+      "en": "Which papers prove my address?",
+      "ar": "أنهي ورق يثبت العنوان؟",
+      "ipa": "/wɪtʃ ˈpeɪpərz pruv maɪ əˈdrɛs/",
+      "pron": "prove /pruv/ بحرف o طويل.",
+      "grammar": "Which + اسم + فعل: سؤال عن الاختيار.",
+      "usage": "لازم في فتح الحساب وتغيير العنوان.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-044",
+      "en": "Can you confirm the balance by phone?",
+      "ar": "تقدر تأكد الرصيد على التليفون؟",
+      "ipa": "/kæn ju kənˈfɜrm ðə ˈbæləns baɪ foʊn/",
+      "pron": "confirm /kənˈfɜrm/ الضغط على FIRM.",
+      "grammar": "confirm + اسم = يأكد. by phone = على التليفون.",
+      "usage": "لما تكون مش قادر تروح الفرع.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-045",
+      "en": "The exchange office closed at two today.",
+      "ar": "شباك الصرافة قفل الساعة اتنين النهارده.",
+      "ipa": "/ði ɪksˈtʃeɪndʒ ˈɔfɪs kloʊzd æt tu təˈdeɪ/",
+      "pron": "office /ˈɔfɪs/ الضغط على O.",
+      "grammar": "closed في الماضي بـ ed، وat + الساعة.",
+      "usage": "قبل ما تخطط تصرف عملة.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-046",
+      "en": "Do you accept old dollar notes?",
+      "ar": "بتاخدوا دولارات قديمة؟",
+      "ipa": "/du ju əkˈsɛpt oʊld ˈdɑlər noʊts/",
+      "pron": "accept /əkˈsɛpt/ الضغط على CEPT.",
+      "grammar": "Do you accept + اسم: سؤال عن القبول.",
+      "usage": "في الصرافة، قبل ما تقف في الصف.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-047",
+      "en": "I need a certified copy of my statement.",
+      "ar": "محتاج نسخة مصدّق عليها من الكشف.",
+      "ipa": "/aɪ nid ə ˈsɜrtəˌfaɪd kɑpi əv maɪ ˈsteɪtmənt/",
+      "pron": "certified /ˈsɜrtəˌfaɪd/ الضغط على CER.",
+      "grammar": "a certified copy = نسخة مصدقة. صفة قبل الاسم.",
+      "usage": "للسفارة أو جهة عمل.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-048",
+      "en": "Please write the amount in words as well.",
+      "ar": "اكتب المبلغ بالحروف كمان لو سمحت.",
+      "ipa": "/pliz raɪt ði əˈmaʊnt ɪn wɜrdz æz wɛl/",
+      "pron": "amount /əˈmaʊnt/ الضغط على MOUNT.",
+      "grammar": "in words = بالحروف، وas well = كمان.",
+      "usage": "في الشيكات والأوراق الرسمية.",
+      "level": "A2"
+    },
+    {
+      "id": "banking-049",
+      "en": "I have been waiting for this card for two weeks.",
+      "ar": "مستني الكارت ده أسبوعين.",
+      "ipa": "/aɪ həv bɪn ˈweɪtɪŋ fər ðɪs kɑrd fər tu wiks/",
+      "pron": "waiting /ˈweɪtɪŋ/ الضغط على WAIT.",
+      "grammar": "have been + ing: المضارع التام المستمر، بدأت ولسه مستمرة.",
+      "usage": "لما تشتكي من تأخير مستمر.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-050",
+      "en": "The fee should have been explained before I signed.",
+      "ar": "المصاريف كان لازم تتشرح قبل ما أوقّع.",
+      "ipa": "/ðə fi ʃʊd həv bɪn ɪkˈspleɪnd bɪˈfɔr aɪ saɪnd/",
+      "pron": "explained /ɪkˈspleɪnd/ الضغط على PLAIN.",
+      "grammar": "should have been + التصريف التالت: كان لازم يحصل ومحصلش.",
+      "usage": "في شكوى محترمة عن مصاريف مخفية.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-051",
+      "en": "I would rather pay a monthly fee than pay for every transfer.",
+      "ar": "أفضّل أدفع مصاريف شهرية على إني أدفع على كل تحويل.",
+      "ipa": "/aɪ wʊd ˈræðər peɪ ə ˈmʌnθli fi ðæn peɪ fər ˈɛvri ˈtrænsfər/",
+      "pron": "rather /ˈræðər/ الضغط على RA.",
+      "grammar": "would rather A than B: أفضّل A على B.",
+      "usage": "وانت بتقارن بين نوعين حساب.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-052",
+      "en": "They told me the account was free, but I was charged twice.",
+      "ar": "قالولي الحساب مجاني، بس اتخصم مني مرتين.",
+      "ipa": "/ðeɪ toʊld mi ði əˈkaʊnt wəz fri bʌt aɪ wəz tʃɑrdʒd twaɪs/",
+      "pron": "charged /tʃɑrdʒd/ بحرف tʃ.",
+      "grammar": "was + التصريف التالت: مبني للمجهول في الماضي.",
+      "usage": "في شكوى واضحة ومحددة.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-053",
+      "en": "If I keep the minimum balance, the fee is waived.",
+      "ar": "لو حافظت على الحد الأدنى، المصاريف بتتلغي.",
+      "ipa": "/ɪf aɪ kip ðə ˈmɪnəməm ˈbæləns ðə fi ɪz weɪvd/",
+      "pron": "waived /weɪvd/ معناها اتلغت.",
+      "grammar": "if + مضارع في الشرط والنتيجة في المضارع.",
+      "usage": "قبل ما تختار الحساب.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-054",
+      "en": "I have already submitted the form, but nobody has called me.",
+      "ar": "قدّمت الفورم خلاص، بس محدش اتصل بيا.",
+      "ipa": "/aɪ həv ɔlˈrɛdi səbˈmɪtɪd ðə fɔrm bʌt ˈnoʊbədi həz kɔld mi/",
+      "pron": "submitted /səbˈmɪtɪd/ الضغط على MIT.",
+      "grammar": "already مع المضارع التام، وbut بتربط التناقض.",
+      "usage": "لما تتابع طلب متأخر.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-055",
+      "en": "Could you check whether the payment went out on Friday?",
+      "ar": "تقدر تتأكد إذا كان الدفع خرج يوم الجمعة؟",
+      "ipa": "/kʊd ju tʃɛk ˈwɛðər ðə ˈpeɪmənt wɛnt aʊt ɑn ˈfraɪdeɪ/",
+      "pron": "whether /ˈwɛðər/ بنفس نطق weather.",
+      "grammar": "whether = إذا كان، بعد check.",
+      "usage": "في أي متابعة دفع.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-056",
+      "en": "By the time I arrived, the branch had closed.",
+      "ar": "لما وصلت، كان الفرع قفل.",
+      "ipa": "/baɪ ðə taɪm aɪ əˈraɪvd ðə bræntʃ həd kloʊzd/",
+      "pron": "arrived /əˈraɪvd/ الضغط على RIVED.",
+      "grammar": "By the time + ماضي بسيط، والتاني had + التصريف التالت.",
+      "usage": "لما تحكي موقف حصل متأخر.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-057",
+      "en": "I am not sure whether the rate includes the commission.",
+      "ar": "مش متأكد إذا كان السعر شامل العمولة.",
+      "ipa": "/aɪ æm nɑt ʃʊr ˈwɛðər ðə reɪt ɪnˈkludz ðə kəˈmɪʃən/",
+      "pron": "includes /ɪnˈkludz/ الضغط على CLUDES.",
+      "grammar": "I am not sure whether: سؤال غير مباشر.",
+      "usage": "في الصرافة قبل ما تصرف.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-058",
+      "en": "You should keep the receipt in case there is a problem later.",
+      "ar": "خليك محتفظ بالإيصال في حالة حصلت مشكلة بعدين.",
+      "ipa": "/ju ʃʊd kip ðə rɪˈsit ɪn keɪs ðɛr ɪz ə ˈprɑbləm ˈleɪtər/",
+      "pron": "in case /ɪn keɪs/ = في حالة إن.",
+      "grammar": "in case + جملة كاملة: احتياط لحاجة ممكن تحصل.",
+      "usage": "نصيحة عملية لأي عميل.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-059",
+      "en": "The bank requires two copies of the ID unless you already have an account.",
+      "ar": "البنك بيطلب نسختين من البطاقة إلا لو عندك حساب خلاص.",
+      "ipa": "/ðə bæŋk rɪˈkwaɪərz tu ˈkɑpiz əv ði aɪ ˈdi ʌnˈlɛs ju ɔlˈrɛdi hæv ən əˈkaʊnt/",
+      "pron": "requires /rɪˈkwaɪərz/ الضغط على QUIRE.",
+      "grammar": "unless = إلا لو، وبعدها جملة من غير not.",
+      "usage": "قبل زيارة الفرع.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-060",
+      "en": "I would like to know if there is a penalty for early repayment.",
+      "ar": "عايز أعرف لو في غرامة على السداد المبكر.",
+      "ipa": "/aɪ wʊd laɪk tə noʊ ɪf ðɛr ɪz ə ˈpɛnəlti fər ˈɜrli rɪˈpeɪmənt/",
+      "pron": "repayment /rɪˈpeɪmənt/ الضغط على PAY.",
+      "grammar": "if في سؤال غير مباشر بعد know = إذا كان.",
+      "usage": "قبل توقيع أي قرض.",
+      "level": "B1"
     }
   ]
 }

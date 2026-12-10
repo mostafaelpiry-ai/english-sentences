@@ -1,0 +1,226 @@
+{
+ "topic": "banking",
+ "id": "banking-new-002",
+ "title": "البنك والصرافة",
+ "titleEn": "Bank and exchange",
+ "level": "A2",
+ "source": "agent",
+ "sentences": [
+  {
+   "en": "Which counter should I go to for a deposit?",
+   "ar": "أروح أنهي شباك للإيداع؟",
+   "ipa": "/wɪtʃ ˈkaʊntər ʃʊd aɪ ɡoʊ tu fər ə dɪˈpɑzɪt/",
+   "pron": "counter /ˈkaʊntər/ الضغط على COUN.",
+   "grammar": "Which + اسم: سؤال عن الاختيار من مجموعة.",
+   "usage": "أول ما تدخل الفرع.",
+   "level": "A2"
+  },
+  {
+   "en": "Do I need an appointment, or can I walk in?",
+   "ar": "محتاج ميعاد ولا أقدر أدخل على طول؟",
+   "ipa": "/du aɪ nid ən əˈpɔɪntmənt ɔr kæn aɪ wɔk ɪn/",
+   "pron": "appointment /əˈpɔɪntmənt/ الضغط على POINT.",
+   "grammar": "سؤال بالاختيار: A or B. walk in = تدخل من غير ميعاد.",
+   "usage": "في الفروع المزدحمة.",
+   "level": "A2"
+  },
+  {
+   "en": "I am here to update my phone number.",
+   "ar": "أنا هنا أحدّث رقم التليفون.",
+   "ipa": "/aɪ æm hɪr tə ˈʌpdeɪt maɪ foʊn ˈnʌmbər/",
+   "pron": "update /ˈʌpdeɪt/ الضغط على UP.",
+   "grammar": "I am here to + فعل: بيقول سبب زيارتك في جملة واحدة.",
+   "usage": "لما الموظف يسألك جاي ليه.",
+   "level": "A2"
+  },
+  {
+   "en": "Will the money arrive today or tomorrow?",
+   "ar": "الفلوس هتوصل النهارده ولا بكره؟",
+   "ipa": "/wɪl ðə ˈmʌni əˈraɪv təˈdeɪ ɔr təˈmɑroʊ/",
+   "pron": "arrive /əˈraɪv/ الضغط على RIVE.",
+   "grammar": "سؤال بـ will في الأول للمستقبل، وor بين اختيارين.",
+   "usage": "بعد أي تحويل مهم وانت مستعجل.",
+   "level": "A2"
+  },
+  {
+   "en": "The transfer has been pending for three days.",
+   "ar": "التحويل معلّق من تلات أيام.",
+   "ipa": "/ðə ˈtrænsfər həz bɪn ˈpɛndɪŋ fər θri deɪz/",
+   "pron": "pending /ˈpɛndɪŋ/ الضغط على PEN.",
+   "grammar": "has been + ing: المضارع التام المستمر، لسه مستمر لحد دلوقتي.",
+   "usage": "لما تحويل يتأخر عن المعتاد.",
+   "level": "A2"
+  },
+  {
+   "en": "Can you show me the transaction on the screen?",
+   "ar": "تقدر توريني العملية على الشاشة؟",
+   "ipa": "/kæn ju ʃoʊ mi ðə trænˈzækʃən ɑn ðə skrin/",
+   "pron": "transaction /trænˈzækʃən/ الضغط على ZAC.",
+   "grammar": "Can you + فعل: طلب مؤدب. on the screen = على الشاشة.",
+   "usage": "لما تحب تشوف بعينك.",
+   "level": "A2"
+  },
+  {
+   "en": "I did not receive a message about this charge.",
+   "ar": "مجاش لي رسالة عن المصاريف دي.",
+   "ipa": "/aɪ dɪd nɑt rɪˈsiv ə ˈmɛsɪdʒ əˈbaʊt ðɪs tʃɑrdʒ/",
+   "pron": "receive /rɪˈsiv/ الضغط على CEIVE.",
+   "grammar": "did not + المصدر للنفي في الماضي.",
+   "usage": "أول جملة في أي شكوى مصاريف.",
+   "level": "A2"
+  },
+  {
+   "en": "Please send the statement to my email.",
+   "ar": "ابعت الكشف على الإيميل لو سمحت.",
+   "ipa": "/pliz sɛnd ðə ˈsteɪtmənt tu maɪ ˈimeɪl/",
+   "pron": "email /ˈimeɪl/ الضغط على E.",
+   "grammar": "send + حاجة + to + مكان: أمر مهذب بـ please.",
+   "usage": "بدل ما تروح الفرع.",
+   "level": "A2"
+  },
+  {
+   "en": "Is the card delivered to my home or to the branch?",
+   "ar": "الكارت بيوصل البيت ولا الفرع؟",
+   "ipa": "/ɪz ðə kɑrd dɪˈlɪvərd tu maɪ hoʊm ɔr tu ðə bræntʃ/",
+   "pron": "delivered /dɪˈlɪvərd/ الضغط على LIV.",
+   "grammar": "سؤال بالاختيار بين مكانين بـ or.",
+   "usage": "بعد ما تطلب كارت جديد.",
+   "level": "A2"
+  },
+  {
+   "en": "I want to set a monthly transfer for my rent.",
+   "ar": "عايز أعمل تحويل شهري للإيجار.",
+   "ipa": "/aɪ wɑnt tə sɛt ə ˈmʌnθli ˈtrænsfər fər maɪ rɛnt/",
+   "pron": "rent /rɛnt/ بحرف e مفتوح.",
+   "grammar": "set + اسم = يظبط إعداد. for + الغرض.",
+   "usage": "لتوفير وقت كل شهر.",
+   "level": "A2"
+  },
+  {
+   "en": "What happens if I go below the minimum balance?",
+   "ar": "لو نزلت تحت الحد الأدنى هيحصل إيه؟",
+   "ipa": "/wʌt ˈhæpənz ɪf aɪ ɡoʊ bɪˈloʊ ðə ˈmɪnəməm ˈbæləns/",
+   "pron": "minimum /ˈmɪnəməm/ الضغط على MIN.",
+   "grammar": "if + مضارع: الشرط، والنتيجة في السؤال.",
+   "usage": "سؤال مهم قبل فتح حساب.",
+   "level": "A2"
+  },
+  {
+   "en": "Can I have two signatories on this account?",
+   "ar": "أقدر أعمل توقيعين على الحساب ده؟",
+   "ipa": "/kæn aɪ hæv tu ˈsɪɡnəˌtɔriz ɑn ðɪs əˈkaʊnt/",
+   "pron": "signatories /ˈsɪɡnəˌtɔriz/ الضغط على SIG.",
+   "grammar": "Can I have + اسم: طلب أو سؤال عن إمكانية.",
+   "usage": "في حسابات الشركات والحسابات المشتركة.",
+   "level": "A2"
+  },
+  {
+   "en": "I would like to link my card to the app.",
+   "ar": "عايز أربط الكارت بالتطبيق.",
+   "ipa": "/aɪ wʊd laɪk tə lɪŋk maɪ kɑrd tu ði æp/",
+   "pron": "link /lɪŋk/ بحرف i قصير.",
+   "grammar": "link + حاجة + to + حاجة: يربط بينهم.",
+   "usage": "لما تنزّل التطبيق أول مرة.",
+   "level": "A2"
+  },
+  {
+   "en": "The app says my card is not supported.",
+   "ar": "التطبيق بيقول الكارت مش مدعوم.",
+   "ipa": "/ði æp sɛz maɪ kɑrd ɪz nɑt səˈpɔrtɪd/",
+   "pron": "supported /səˈpɔrtɪd/ الضغط على PORT.",
+   "grammar": "is not + التصريف التالت: مبني للمجهول.",
+   "usage": "لما التطبيق يرفض الكارت.",
+   "level": "A2"
+  },
+  {
+   "en": "How do I block my card if I lose it?",
+   "ar": "أوقف الكارت إزاي لو ضاع مني؟",
+   "ipa": "/haʊ du aɪ blɑk maɪ kɑrd ɪf aɪ luz ɪt/",
+   "pron": "lose /luz/ بحرف z في الآخر.",
+   "grammar": "How do I + فعل: سؤال عن الطريقة.",
+   "usage": "لازم تعرفها قبل ما تحتاجها.",
+   "level": "A2"
+  },
+  {
+   "en": "I want to report a card I lost yesterday.",
+   "ar": "عايز أبلّغ عن كارت ضاع مني أمس.",
+   "ipa": "/aɪ wɑnt tə rɪˈpɔrt ə kɑrd aɪ lɔst ˈjɛstərdeɪ/",
+   "pron": "report /rɪˈpɔrt/ الضغط على PORT.",
+   "grammar": "a card I lost: جملة وصف من غير that.",
+   "usage": "في أول مكالمة مع البنك.",
+   "level": "A2"
+  },
+  {
+   "en": "Is there a fee for a replacement card?",
+   "ar": "في مصاريف لكارت بديل؟",
+   "ipa": "/ɪz ðɛr ə fi fər ə rɪˈpleɪsmənt kɑrd/",
+   "pron": "replacement /rɪˈpleɪsmənt/ الضغط على PLACE.",
+   "grammar": "fee for + حاجة: مصاريف مقابل إيه.",
+   "usage": "قبل ما تطلب كارت جديد.",
+   "level": "A2"
+  },
+  {
+   "en": "I would like to change my address on the account.",
+   "ar": "عايز أغيّر العنوان على الحساب.",
+   "ipa": "/aɪ wʊd laɪk tə tʃeɪndʒ maɪ əˈdrɛs ɑn ði əˈkaʊnt/",
+   "pron": "address /əˈdrɛs/ الضغط على DRESS.",
+   "grammar": "change + اسم + on + حساب: غيّر حاجة مرتبطة بحاجة.",
+   "usage": "بعد الانتقال لبيت جديد.",
+   "level": "A2"
+  },
+  {
+   "en": "Which papers prove my address?",
+   "ar": "أنهي ورق يثبت العنوان؟",
+   "ipa": "/wɪtʃ ˈpeɪpərz pruv maɪ əˈdrɛs/",
+   "pron": "prove /pruv/ بحرف o طويل.",
+   "grammar": "Which + اسم + فعل: سؤال عن الاختيار.",
+   "usage": "لازم في فتح الحساب وتغيير العنوان.",
+   "level": "A2"
+  },
+  {
+   "en": "Can you confirm the balance by phone?",
+   "ar": "تقدر تأكد الرصيد على التليفون؟",
+   "ipa": "/kæn ju kənˈfɜrm ðə ˈbæləns baɪ foʊn/",
+   "pron": "confirm /kənˈfɜrm/ الضغط على FIRM.",
+   "grammar": "confirm + اسم = يأكد. by phone = على التليفون.",
+   "usage": "لما تكون مش قادر تروح الفرع.",
+   "level": "A2"
+  },
+  {
+   "en": "The exchange office closed at two today.",
+   "ar": "شباك الصرافة قفل الساعة اتنين النهارده.",
+   "ipa": "/ði ɪksˈtʃeɪndʒ ˈɔfɪs kloʊzd æt tu təˈdeɪ/",
+   "pron": "office /ˈɔfɪs/ الضغط على O.",
+   "grammar": "closed في الماضي بـ ed، وat + الساعة.",
+   "usage": "قبل ما تخطط تصرف عملة.",
+   "level": "A2"
+  },
+  {
+   "en": "Do you accept old dollar notes?",
+   "ar": "بتاخدوا دولارات قديمة؟",
+   "ipa": "/du ju əkˈsɛpt oʊld ˈdɑlər noʊts/",
+   "pron": "accept /əkˈsɛpt/ الضغط على CEPT.",
+   "grammar": "Do you accept + اسم: سؤال عن القبول.",
+   "usage": "في الصرافة، قبل ما تقف في الصف.",
+   "level": "A2"
+  },
+  {
+   "en": "I need a certified copy of my statement.",
+   "ar": "محتاج نسخة مصدّق عليها من الكشف.",
+   "ipa": "/aɪ nid ə ˈsɜrtəˌfaɪd kɑpi əv maɪ ˈsteɪtmənt/",
+   "pron": "certified /ˈsɜrtəˌfaɪd/ الضغط على CER.",
+   "grammar": "a certified copy = نسخة مصدقة. صفة قبل الاسم.",
+   "usage": "للسفارة أو جهة عمل.",
+   "level": "A2"
+  },
+  {
+   "en": "Please write the amount in words as well.",
+   "ar": "اكتب المبلغ بالحروف كمان لو سمحت.",
+   "ipa": "/pliz raɪt ði əˈmaʊnt ɪn wɜrdz æz wɛl/",
+   "pron": "amount /əˈmaʊnt/ الضغط على MOUNT.",
+   "grammar": "in words = بالحروف، وas well = كمان.",
+   "usage": "في الشيكات والأوراق الرسمية.",
+   "level": "A2"
+  }
+ ]
+}
