@@ -4018,7 +4018,7 @@ async function renderLessonRoute(id) {
           <button class="dlg-play" data-i="${i}" aria-label="اسمع">▶</button>
         </div>`).join('')}
     </div>
-    <p class="hint">${esc(les.tip || '')}</p>
+    <p class="hint">${bidiText(les.tip)}</p>
     <button class="btn" id="lessonFinish">${isDone ? 'خلصته قبل كده — رجّعني للمسار' : 'خلصت الدرس ✓'}</button>
     <p class="sticky-note">الجمل دي موجودة كمان في مواضيعها، فبترجع في المراجعة عادي.</p>`;
   const list = $('#lessonSents');
@@ -4044,6 +4044,17 @@ async function renderLessonRoute(id) {
 }
 
 /* ---------- قسم القراءة ---------- */
+function bidiText(t) {
+  const raw = String(t || '');
+  return raw.split(/(«[^»]*»)/).map(chunk => {
+    if (/^«/.test(chunk)) return '<bdi>' + esc(chunk) + '</bdi>';
+    return chunk.split(/([A-Za-z][A-Za-z0-9'’,.%\- ]*[A-Za-z0-9.%]?)/).map(part =>
+      /^[A-Za-z]/.test(part) ? '<bdi>' + esc(part) + '</bdi>' : esc(part)
+    ).join('');
+  }).join('');
+}
+
+
 function readingState() {
   if (!state.reading.loaded) {
     try { state.reading.done = JSON.parse(localStorage.getItem(LS.reading) || '{}') || {}; } catch (e) { state.reading.done = {}; }
@@ -4119,7 +4130,7 @@ async function renderReadingText(id) {
           <div class="para-en" dir="ltr">${esc(p.en)}</div>
           <div class="para-ar" id="paraAr${i}" hidden>${esc(p.ar)}</div>
           <div class="para-acts">
-            <button class="mini" data-play="${i}">▶ اسمع</button>
+            <button class="mini" data-play="${i}">اسمع</button>
             <button class="mini" data-tr="${i}">الترجمة</button>
           </div>
         </div>`).join('')}
@@ -4180,7 +4191,7 @@ function renderReadingQuiz(t) {
         if (cur.answered && k === cur.pick && k !== q.a) cls += ' wrong';
         return `<button class="${cls}" data-k="${k}" dir="ltr">${esc(o)}</button>`;
       }).join('')}</div>
-      ${cur.answered ? `<p class="q-why">${esc(q.why || '')}</p>
+      ${cur.answered ? `<p class="q-why">${bidiText(q.why)}</p>
         <button class="mini" id="qNext">${cur.i + 1 === qs.length ? 'شوف النتيجة' : 'السؤال اللي بعده ›'}</button>` : ''}
       <p class="hint">سؤال ${cur.i + 1} من ${qs.length} · صح ${cur.correct}</p>
     </div>`;
