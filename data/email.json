@@ -342,6 +342,406 @@
       "grammar": "Apologies for: اعتذار رسمي مختصر.",
       "usage": "لما رسالتك تفهم غلط.",
       "level": "B1"
+    },
+    {
+      "id": "email-035",
+      "en": "I'm writing to ask about the meeting.",
+      "ar": "بكتبلك أسأل عن الاجتماع.",
+      "ipa": "/aɪm ˈraɪtɪŋ tə æsk əˈbaʊt ðə ˈmitɪŋ/",
+      "pron": "writing /ˈraɪtɪŋ/ الضغط على WRI، والـt الوسطى خفيفة.",
+      "grammar": "I'm writing to + مصدر = سبب الرسالة الرسمي.",
+      "usage": "أول سطر في إيميل شغل.",
+      "level": "A2"
+    },
+    {
+      "id": "email-036",
+      "en": "Please find the file attached.",
+      "ar": "الملف مرفق مع الرسالة.",
+      "ipa": "/pliz faɪnd ðə faɪl əˈtætʃt/",
+      "pron": "attached /əˈtætʃt/ الضغط على TACH، وآخرها /tʃt/ مجموعة صعبة.",
+      "grammar": "find + اسم + attached = صيغة رسمية للمرفقات.",
+      "usage": "لما تبعت ملف مع إيميل.",
+      "level": "A2"
+    },
+    {
+      "id": "email-037",
+      "en": "Thank you for your quick reply.",
+      "ar": "شكرًا على ردك السريع.",
+      "ipa": "/θæŋk ju fɚ jɔr kwɪk rɪˈplaɪ/",
+      "pron": "thank /θæŋk/ بـth المهموسة زي «ث»، وreply /rɪˈplaɪ/ الضغط على PLY.",
+      "grammar": "thank you for + اسم = شكرًا على.",
+      "usage": "لما حد يرد عليك بسرعة.",
+      "level": "A2"
+    },
+    {
+      "id": "email-038",
+      "en": "Could you send me the report by Friday?",
+      "ar": "ممكن تبعتلي التقرير قبل الجمعة؟",
+      "ipa": "/kʊd ju sɛnd mi ðə rɪˈpɔrt baɪ ˈfraɪdeɪ/",
+      "pron": "could /kʊd/ فيها /ʊ/ قصيرة، وreport /rɪˈpɔrt/ الضغط على PORT.",
+      "grammar": "by + يوم = في حدود اليوم ده (مش until).",
+      "usage": "لما تحدد ميعاد لزميلك.",
+      "level": "A2"
+    },
+    {
+      "id": "email-039",
+      "en": "I'll get back to you tomorrow.",
+      "ar": "هرد عليك بكرة.",
+      "ipa": "/aɪl ɡɛt bæk tə ju təˈmɑroʊ/",
+      "pron": "get back to بتتلزق في الكلام، وtomorrow /təˈmɑroʊ/ الضغط على MOR.",
+      "grammar": "get back to someone = يرد على حد بعدين.",
+      "usage": "لما مش عارف ترد دلوقتي.",
+      "level": "A2"
+    },
+    {
+      "id": "email-040",
+      "en": "Apologies for the delay.",
+      "ar": "آسف على التأخير.",
+      "ipa": "/əˈpɑlədʒiz fɚ ðə dɪˈleɪ/",
+      "pron": "apologies /əˈpɑlədʒiz/ الضغط على POL، والـgies بتتقال /dʒiz/.",
+      "grammar": "apologies جمع apology، وبنستخدمها بدل sorry في الإيميل الرسمي.",
+      "usage": "أول سطر لما تتأخر في الرد على إيميل.",
+      "level": "A2"
+    },
+    {
+      "id": "email-041",
+      "en": "Please let me know if you need anything.",
+      "ar": "قولّي لو محتاج حاجة.",
+      "ipa": "/pliz lɛt mi noʊ ɪf ju nid ˈɛniθɪŋ/",
+      "pron": "know /noʊ/ الـk ساكنة، وanything /ˈɛniθɪŋ/ الضغط على EN.",
+      "grammar": "let me know = بلّغني؛ if + جملة كاملة.",
+      "usage": "آخر سطر في إيميل خدمة أو مساعدة.",
+      "level": "A2"
+    },
+    {
+      "id": "email-042",
+      "en": "I've forwarded your email to the team.",
+      "ar": "بعتّ إيميلك للفريق.",
+      "ipa": "/aɪv ˈfɔrwɚdɪd jɔr ˈimeɪl tə ðə tim/",
+      "pron": "forwarded /ˈfɔrwɚdɪd/ الضغط على FOR، والـwar مش /wa/.",
+      "grammar": "forward = يبعت لقدام لحد تاني.",
+      "usage": "لما تحوّل رسالة لحد في الشغل.",
+      "level": "A2"
+    },
+    {
+      "id": "email-043",
+      "en": "Can we move the meeting to Monday?",
+      "ar": "ممكن نأجل الاجتماع للاتنين؟",
+      "ipa": "/kən wi muv ðə ˈmitɪŋ tə ˈmʌndeɪ/",
+      "pron": "move /muv/ فيها /u/ طويلة، وMonday /ˈmʌndeɪ/ الضغط على MUN.",
+      "grammar": "move + حاجة + to + وقت = تأجيلها.",
+      "usage": "لما تحتاج تغيّر ميعاد اجتماع.",
+      "level": "A2"
+    },
+    {
+      "id": "email-044",
+      "en": "I attached my CV to this email.",
+      "ar": "رفقت الـCV مع الإيميل ده.",
+      "ipa": "/aɪ əˈtætʃt maɪ ˌsiˈvi tə ðɪs ˈimeɪl/",
+      "pron": "CV بتتقال حرفين: /ˌsiˈvi/، الضغط على VI.",
+      "grammar": "attach + حاجة + to + إيميل.",
+      "usage": "لما تبعت سيرتك الذاتية.",
+      "level": "A2"
+    },
+    {
+      "id": "email-045",
+      "en": "Best regards, Mostafa.",
+      "ar": "مع أطيب التحيات، مصطفى.",
+      "ipa": "/bɛst rɪˈɡɑrdz/",
+      "pron": "regards /rɪˈɡɑrdz/ الضغط على GARDS، والـs الأخيرة بتتقال.",
+      "grammar": "ختام رسمي للإيميلات.",
+      "usage": "آخر سطر قبل اسمك.",
+      "level": "A2"
+    },
+    {
+      "id": "email-046",
+      "en": "To whom it may concern.",
+      "ar": "لمن يهمه الأمر.",
+      "ipa": "/tə hum ɪt meɪ kənˈsɝn/",
+      "pron": "concern /kənˈsɝn/ الضغط على CERN، والـc الأولى بتتقال /k/.",
+      "grammar": "صيغة رسمية جدًا لما متعرفش اسم المستلم.",
+      "usage": "أول سطر في إيميل رسمي لجهة مش معروفة.",
+      "level": "A2"
+    },
+    {
+      "id": "email-047",
+      "en": "I hope this email finds you well.",
+      "ar": "أتمنى تكون بخير.",
+      "ipa": "/aɪ hoʊp ðɪs ˈimeɪl faɪndz ju wɛl/",
+      "pron": "hope /hoʊp/ فيها /oʊ/، وfinds /faɪndz/ فيها /aɪ/.",
+      "grammar": "جملة افتتاحية رسمية، مش حرفية.",
+      "usage": "بداية إيميل شغل رسمي.",
+      "level": "A2"
+    },
+    {
+      "id": "email-048",
+      "en": "Please confirm you received it.",
+      "ar": "أكدلي إنك استلمته.",
+      "ipa": "/pliz kənˈfɝm ju rɪˈsivd ɪt/",
+      "pron": "confirm /kənˈfɝm/ الضغط على FIRM، وreceived /rɪˈsivd/ الضغط على CEIVED.",
+      "grammar": "confirm + جملة من غير that في الكلام العادي.",
+      "usage": "لما تبعت حاجة مهمة ومحتاج تأكيد.",
+      "level": "A2"
+    },
+    {
+      "id": "email-049",
+      "en": "I'll be out of the office next week.",
+      "ar": "هكون بره المكتب الأسبوع الجاي.",
+      "ipa": "/aɪl bi aʊt əv ði ˈɔfɪs nɛkst wik/",
+      "pron": "office /ˈɔfɪs/ الضغط على OF، والـf بتتقال.",
+      "grammar": "out of the office = مسافر أو مش موجود.",
+      "usage": "قبل ما تسافر أو تغيب.",
+      "level": "A2"
+    },
+    {
+      "id": "email-050",
+      "en": "Could you check the numbers again?",
+      "ar": "ممكن تراجع الأرقام تاني؟",
+      "ipa": "/kʊd ju tʃɛk ðə ˈnʌmbɚz əˈɡɛn/",
+      "pron": "numbers /ˈnʌmbɚz/ الـb ساكنة خالص.",
+      "grammar": "check = يراجع؛ again في الآخر = تاني.",
+      "usage": "لما تلاقي غلطة في شيت أو تقرير.",
+      "level": "A2"
+    },
+    {
+      "id": "email-051",
+      "en": "The attachment didn't open for me.",
+      "ar": "المرفق مش فاتح عندي.",
+      "ipa": "/ði əˈtætʃmənt ˈdɪdnt ˈoʊpən fɚ mi/",
+      "pron": "attachment /əˈtætʃmənt/ الضغط على TACH، وdidn't /ˈdɪdnt/.",
+      "grammar": "didn't + مصدر = نفي في الماضي.",
+      "usage": "لما الملف ميفتحش عندك.",
+      "level": "A2"
+    },
+    {
+      "id": "email-052",
+      "en": "I'm copying Ahmed on this email.",
+      "ar": "بحط أحمد في نسخة من الإيميل.",
+      "ipa": "/aɪm ˈkɑpiɪŋ ˈɑmɛd ɑn ðɪs ˈimeɪl/",
+      "pron": "copying /ˈkɑpiɪŋ/ الضغط على CO.",
+      "grammar": "copy someone on = يحطه في نسخة (CC).",
+      "usage": "لما تدخل حد تاني في الموضوع.",
+      "level": "A2"
+    },
+    {
+      "id": "email-053",
+      "en": "Let me know your thoughts.",
+      "ar": "قولّي رأيك.",
+      "ipa": "/lɛt mi noʊ jɔr θɔts/",
+      "pron": "thoughts /θɔts/ فيها /θ/ وo مدوّرة وآخرها /ts/.",
+      "grammar": "thoughts = أفكار أو رأي، جمع thought.",
+      "usage": "آخر سطر لما تطلب رأي.",
+      "level": "A2"
+    },
+    {
+      "id": "email-054",
+      "en": "I'll send you the details later today.",
+      "ar": "هبعتلك التفاصيل النهارده بالليل.",
+      "ipa": "/aɪl sɛnd ju ðə dɪˈteɪlz ˈleɪtɚ təˈdeɪ/",
+      "pron": "details /dɪˈteɪlz/ الضغط على TAILS، وlater /ˈleɪtɚ/ الراء /ɚ/.",
+      "grammar": "later today = النهارده بعدين.",
+      "usage": "لما محتاج وقت تجهّز حاجة.",
+      "level": "A2"
+    },
+    {
+      "id": "email-055",
+      "en": "Please reply by the end of the day.",
+      "ar": "ردّ قبل آخر اليوم لو سمحت.",
+      "ipa": "/pliz rɪˈplaɪ baɪ ði ɛnd əv ðə deɪ/",
+      "pron": "end /ɛnd/ فيها /ɛ/ قصيرة، والـd واضحة.",
+      "grammar": "by the end of the day = قبل ما اليوم يخلص.",
+      "usage": "لما تحتاج رد سريع.",
+      "level": "A2"
+    },
+    {
+      "id": "email-056",
+      "en": "Thanks for your help with this.",
+      "ar": "شكرًا على مساعدتك في ده.",
+      "ipa": "/θæŋks fɚ jɔr hɛlp wɪð ðɪs/",
+      "pron": "thanks /θæŋks/ مجموعة /θ ŋ k s/ — خدها بالراحة.",
+      "grammar": "help with = مساعدة في حاجة.",
+      "usage": "لما حد يساعدك في شغلة.",
+      "level": "A2"
+    },
+    {
+      "id": "email-057",
+      "en": "Sorry, I sent that by mistake.",
+      "ar": "آسف، بعتّها بالغلط.",
+      "ipa": "/ˈsɑri aɪ sɛnt ðæt baɪ mɪˈsteɪk/",
+      "pron": "mistake /mɪˈsteɪk/ الضغط على STAKE.",
+      "grammar": "by mistake = بالغلط، تعبير ثابت.",
+      "usage": "لما تبعت رسالة غلط.",
+      "level": "A2"
+    },
+    {
+      "id": "email-058",
+      "en": "Could we have a quick call?",
+      "ar": "ممكن نعمل مكالمة سريعة؟",
+      "ipa": "/kʊd wi hæv ə kwɪk kɔl/",
+      "pron": "call /kɔl/ بـo مدوّرة.",
+      "grammar": "have a call = يعمل مكالمة.",
+      "usage": "لما الموضوع محتاج كلام مش كتابة.",
+      "level": "A2"
+    },
+    {
+      "id": "email-059",
+      "en": "I've added the new prices to the sheet.",
+      "ar": "ضفت الأسعار الجديدة في الشيت.",
+      "ipa": "/aɪv ˈædɪd ðə nu ˈpraɪsɪz tə ðə ʃit/",
+      "pron": "prices /ˈpraɪsɪz/ الضغط على PRI، وآخرها /ɪz/.",
+      "grammar": "add + حاجة + to + مكان.",
+      "usage": "لما تحدّث ملف أسعار.",
+      "level": "A2"
+    },
+    {
+      "id": "email-060",
+      "en": "Your message didn't reach me.",
+      "ar": "رسالتك ما وصلتنيش.",
+      "ipa": "/jɔr ˈmɛsɪdʒ ˈdɪdnt ritʃ mi/",
+      "pron": "reach /ritʃ/ فيها /i/ طويلة وآخرها /tʃ/ زي «تش».",
+      "grammar": "didn't + مصدر = نفي في الماضي.",
+      "usage": "لما حد يقولك بعتلك ومجالكش.",
+      "level": "A2"
+    },
+    {
+      "id": "email-061",
+      "en": "Please use the link below.",
+      "ar": "استخدم اللينك اللي تحت.",
+      "ipa": "/pliz juz ðə lɪŋk bɪˈloʊ/",
+      "pron": "use (فعل) /juz/ بـz، مش /jus/.",
+      "grammar": "below = تحت، في آخر الرسالة.",
+      "usage": "لما تحط لينك في الإيميل.",
+      "level": "A2"
+    },
+    {
+      "id": "email-062",
+      "en": "I need the invoice before Thursday.",
+      "ar": "محتاج الفاتورة قبل الخميس.",
+      "ipa": "/aɪ nid ði ˈɪnvɔɪs bɪˈfɔr ˈθɝzdeɪ/",
+      "pron": "invoice /ˈɪnvɔɪs/ الضغط على IN، وآخرها /vɔɪs/.",
+      "grammar": "before + يوم = قبل اليوم ده (مش by).",
+      "usage": "لما تحتاج مستند قبل ميعاد.",
+      "level": "A2"
+    },
+    {
+      "id": "email-063",
+      "en": "Kindly note that the office is closed.",
+      "ar": "خد بالك إن المكتب مقفول.",
+      "ipa": "/ˈkaɪndli noʊt ðæt ði ˈɔfɪs ɪz kloʊzd/",
+      "pron": "kindly /ˈkaɪndli/ الضغط على KIND، وclosed /kloʊzd/ بـoʊ/.",
+      "grammar": "kindly note = خد بالك (رسمي).",
+      "usage": "إعلان رسمي للموظفين أو العملاء.",
+      "level": "A2"
+    },
+    {
+      "id": "email-064",
+      "en": "I look forward to hearing from you.",
+      "ar": "مستني ردك.",
+      "ipa": "/aɪ lʊk ˈfɔrwɚd tə ˈhɪrɪŋ frəm ju/",
+      "pron": "forward /ˈfɔrwɚd/ الضغط على FOR، وhearing /ˈhɪrɪŋ/.",
+      "grammar": "look forward to + فعل+ing = متشوق لـ.",
+      "usage": "ختام رسمي مهذب.",
+      "level": "A2"
+    },
+    {
+      "id": "email-065",
+      "en": "This is a reminder about tomorrow's meeting.",
+      "ar": "ده تذكير باجتماع بكرة.",
+      "ipa": "/ðɪs ɪz ə rɪˈmaɪndɚ əˈbaʊt təˈmɑroʊz ˈmitɪŋ/",
+      "pron": "reminder /rɪˈmaɪndɚ/ الضغط على MIND، وtomorrow's /təˈmɑroʊz/.",
+      "grammar": "reminder about = تذكير بحاجة.",
+      "usage": "قبل اجتماع بيوم.",
+      "level": "A2"
+    },
+    {
+      "id": "email-066",
+      "en": "Let's keep this between us for now.",
+      "ar": "خلّيها بينا دلوقتي.",
+      "ipa": "/lɛts kip ðɪs bɪˈtwin ʌs fɚ naʊ/",
+      "pron": "between /bɪˈtwin/ الضغط على TWEEN، وfor now = دلوقتي.",
+      "grammar": "keep this between us = سر بينا.",
+      "usage": "لما الكلام يكون حساس.",
+      "level": "A2"
+    },
+    {
+      "id": "email-067",
+      "en": "I've updated the subject line.",
+      "ar": "غيرت عنوان الرسالة.",
+      "ipa": "/aɪv ʌpˈdeɪtɪd ðə ˈsʌbdʒɛkt laɪn/",
+      "pron": "updated /ʌpˈdeɪtɪd/ الضغط على DATE، وsubject /ˈsʌbdʒɛkt/.",
+      "grammar": "subject line = عنوان الإيميل.",
+      "usage": "لما تعدّل عنوان رسالة قديمة.",
+      "level": "A2"
+    },
+    {
+      "id": "email-068",
+      "en": "Please don't reply to all.",
+      "ar": "لو سمحت ما تردش على الكل.",
+      "ipa": "/pliz doʊnt rɪˈplaɪ tə ɔl/",
+      "pron": "reply /rɪˈplaɪ/ الضغط على PLY، وall /ɔl/ مدوّرة.",
+      "grammar": "reply to all = رد على الكل.",
+      "usage": "تحذير في إيميل جماعي.",
+      "level": "A2"
+    },
+    {
+      "id": "email-069",
+      "en": "I'll be on leave from Sunday.",
+      "ar": "هكون في أجازة من الحد.",
+      "ipa": "/aɪl bi ɑn liv frəm ˈsʌndeɪ/",
+      "pron": "leave /liv/ فيها /i/ طويلة، مش /lɛv/.",
+      "grammar": "on leave = في أجازة (رسمي).",
+      "usage": "قبل أجازة تعلنها للفريق.",
+      "level": "A2"
+    },
+    {
+      "id": "email-070",
+      "en": "Can you resend it in PDF?",
+      "ar": "ممكن تبعتها تاني PDF؟",
+      "ipa": "/kən ju riˈsɛnd ɪt ɪn ˌpi di ˈɛf/",
+      "pron": "resend /riˈsɛnd/ الضغط على SEND، وPDF حروف منفصلة.",
+      "grammar": "re- في الأول = تاني أو من جديد.",
+      "usage": "لما الملف مفتحش أو الصيغة غلط.",
+      "level": "A2"
+    },
+    {
+      "id": "email-071",
+      "en": "My email address has changed.",
+      "ar": "إيميلي اتغير.",
+      "ipa": "/maɪ ˈimeɪl əˈdrɛs hæz tʃeɪndʒd/",
+      "pron": "address (إيميل) /əˈdrɛs/ الضغط على DRESS، وchanged /tʃeɪndʒd/.",
+      "grammar": "has changed = اتغير (مضارع تام).",
+      "usage": "لما تغيّر إيميلك.",
+      "level": "A2"
+    },
+    {
+      "id": "email-072",
+      "en": "Thanks for the update.",
+      "ar": "شكرًا على التحديث.",
+      "ipa": "/θæŋks fɚ ði ˈʌpdeɪt/",
+      "pron": "update (اسم) /ˈʌpdeɪt/ الضغط على UP، عكس الفعل /ʌpˈdeɪt/.",
+      "grammar": "الاسم الضغط في الأول، الفعل في الآخر.",
+      "usage": "رد قصير على رسالة فيها أخبار.",
+      "level": "A2"
+    },
+    {
+      "id": "email-073",
+      "en": "I've attached the signed contract.",
+      "ar": "رفقت العقد الموقّع.",
+      "ipa": "/aɪv əˈtætʃt ðə saɪnd ˈkɑntrækt/",
+      "pron": "signed /saɪnd/ الـg ساكنة، وcontract /ˈkɑntrækt/ الضغط على CON.",
+      "grammar": "signed = موقّع (صفة من sign).",
+      "usage": "لما تبعت عقد بعد التوقيع.",
+      "level": "A2"
+    },
+    {
+      "id": "email-074",
+      "en": "Looking forward to working with you.",
+      "ar": "متشوق للشغل معاك.",
+      "ipa": "/ˈlʊkɪŋ ˈfɔrwɚd tə ˈwɝkɪŋ wɪð ju/",
+      "pron": "working /ˈwɝkɪŋ/ الراء هي الصوت كله.",
+      "grammar": "جملة ناقصة الفاعل، عادي في ختام الإيميلات.",
+      "usage": "آخر سطر بعد اتفاق شغل جديد.",
+      "level": "A2"
     }
   ]
 }

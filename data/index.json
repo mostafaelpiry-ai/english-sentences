@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1513,
+  "total": 1553,
   "topics": [
     {
       "id": "greetings",
@@ -255,11 +255,11 @@
       "titleEn": "Email and messages",
       "icon": "📧",
       "file": "data/email.json",
-      "count": 34,
+      "count": 74,
       "levels": {
         "B1": 18,
         "B2": 6,
-        "A2": 10
+        "A2": 50
       }
     },
     {
