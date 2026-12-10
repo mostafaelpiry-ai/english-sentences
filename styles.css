@@ -644,6 +644,13 @@ input[type=range]{accent-color:var(--accent)}
 .oc-done,.oc-fix{margin-bottom:6px}
 .quiz-result{animation:qrIn .4s ease}
 @keyframes qrIn{0%{opacity:0;transform:translateY(8px) scale(.98)}100%{opacity:1;transform:none}}
+.qr-wrap{position:relative;display:flex;align-items:center;justify-content:center;gap:6px;padding:2px 0}
+.qr-wrap .mascot{width:56px;height:56px;flex:0 0 56px}
+.qr-burst{position:absolute;left:50%;top:50%;width:0;height:0;pointer-events:none}
+.qr-burst i{position:absolute;left:0;top:0;width:7px;height:7px;border-radius:2px;background:var(--accent);opacity:0;animation:qrBurst .95s ease-out forwards;animation-delay:var(--dl,0ms)}
+.qr-burst i:nth-child(3n){background:#ffd166}
+.qr-burst i:nth-child(3n+1){background:#8ff0c4}
+@keyframes qrBurst{0%{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(0)}70%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(.4) rotate(160deg)}}
 .qr-score{display:flex;direction:ltr;align-items:center;justify-content:center;gap:2px}
 .qr-score .oc-check{width:26px;height:26px;margin-inline-end:6px}
 .qr-of{font-size:20px;opacity:.75;font-weight:700}
@@ -681,7 +688,7 @@ input[type=range]{accent-color:var(--accent)}
 .pron-play.on{animation:playPulse .9s ease-in-out infinite}
 @keyframes playPulse{0%,100%{box-shadow:0 0 0 0 rgba(61,220,151,.35)}50%{box-shadow:0 0 0 12px rgba(61,220,151,0)}}
 @media (prefers-reduced-motion: reduce){
-  .m-body,.m-shadow,.m-eye,.mascot.happy .m-body,.mascot.sad .m-body,.mouth.live .jaw,.mouth.talking .jaw,.topic.tapped .emoji,.topic.tapped .ring,.pron-play.on{animation:none}
+  .m-body,.m-shadow,.m-eye,.mascot.happy .m-body,.mascot.sad .m-body,.mouth.live .jaw,.mouth.talking .jaw,.topic.tapped .emoji,.topic.tapped .ring,.pron-play.on,.qr-burst i{animation:none}
 }
 
 /* موشن: انتقال بين الشاشات ولمسة على الأزرار */

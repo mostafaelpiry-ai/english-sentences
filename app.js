@@ -3506,10 +3506,23 @@ function mascotLine() {
   if (t > 0) return `فاضل ${g - t} جملة وتبقى خلصت النهارده.`;
   return 'يلا نبدأ بجملة واحدة، وأنا هوفّه عليك.';
 }
-/* ---------- نتيجة التمرين: عدّاد + علامة بتترسم ---------- */
+/* ---------- نتيجة التمرين: عدّاد + علامة بتترسم + احتفال ---------- */
+function qrBurstHTML() {
+  let dots = '';
+  for (let i = 0; i < 12; i++) {
+    const a = (i / 12) * Math.PI * 2 + 0.3;
+    const d = 46 + (i % 3) * 14;
+    const x = Math.round(Math.cos(a) * d), y = Math.round(Math.sin(a) * d);
+    dots += `<i style="--x:${x}px;--y:${y}px;--dl:${(i % 4) * 45}ms"></i>`;
+  }
+  return `<div class="qr-burst" aria-hidden="true">${dots}</div>`;
+}
 function qrScoreHTML(score, total) {
   const perfect = score === total;
-  return `<div class="qr-score${perfect ? ' perfect' : ''}" data-final="${score}">${perfect ? ocCheckSVG() : ''}<span class="qr-num">0</span><span class="qr-of">/${total}</span></div>`;
+  return `<div class="qr-wrap">${mascotSVG(perfect ? 'happy' : 'small')}`
+    + `<div class="qr-score${perfect ? ' perfect' : ''}" data-final="${score}">${perfect ? ocCheckSVG() : ''}<span class="qr-num">0</span><span class="qr-of">/${total}</span></div>`
+    + (perfect ? qrBurstHTML() : '')
+    + `</div>`;
 }
 function wireQrScore(root) {
   (root || document).querySelectorAll('.qr-score[data-final]').forEach(el => {
