@@ -618,3 +618,7 @@ input[type=range]{accent-color:var(--accent)}
 .j-line svg{width:15px;height:15px;vertical-align:-2px;margin-inline-end:3px;color:var(--accent)}
 
 .streak-row svg,.today-line svg{width:14px;height:14px;vertical-align:-2px;margin-inline-end:2px;color:var(--accent)}
+
+.mouth-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px 12px;margin-bottom:10px;color:var(--accent)}
+.mouth{display:block;width:100%;max-width:270px;height:auto;margin:0 auto 6px}
+.mouth-cap{margin:0;font-size:12px;color:var(--muted);line-height:1.7}
