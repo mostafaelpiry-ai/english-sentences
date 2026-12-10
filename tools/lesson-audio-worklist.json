@@ -1,0 +1,197 @@
+[
+ {
+  "id": "L01-1",
+  "topic": "lessons",
+  "text": "Good morning, how are you?"
+ },
+ {
+  "id": "L01-2",
+  "topic": "lessons",
+  "text": "Good morning. I am fine, thanks. And you?"
+ },
+ {
+  "id": "L01-3",
+  "topic": "lessons",
+  "text": "Not bad at all."
+ },
+ {
+  "id": "L01-4",
+  "topic": "lessons",
+  "text": "Have a nice day."
+ },
+ {
+  "id": "L01-5",
+  "topic": "lessons",
+  "text": "You too. See you later."
+ },
+ {
+  "id": "L02-1",
+  "topic": "lessons",
+  "text": "Hi, I am Mostafa. What is your name?"
+ },
+ {
+  "id": "L02-2",
+  "topic": "lessons",
+  "text": "Nice to meet you. I am Sara."
+ },
+ {
+  "id": "L02-3",
+  "topic": "lessons",
+  "text": "Nice to meet you too. This is my friend, Omar."
+ },
+ {
+  "id": "L02-4",
+  "topic": "lessons",
+  "text": "Good to see you again, Omar."
+ },
+ {
+  "id": "L02-5",
+  "topic": "lessons",
+  "text": "Please say hi to your family for me."
+ },
+ {
+  "id": "L03-1",
+  "topic": "lessons",
+  "text": "I am sorry I am late."
+ },
+ {
+  "id": "L03-2",
+  "topic": "lessons",
+  "text": "No problem at all."
+ },
+ {
+  "id": "L03-3",
+  "topic": "lessons",
+  "text": "Take care. See you tomorrow."
+ },
+ {
+  "id": "L03-4",
+  "topic": "lessons",
+  "text": "See you. Bye for now."
+ },
+ {
+  "id": "L04-1",
+  "topic": "lessons",
+  "text": "What time is it?"
+ },
+ {
+  "id": "L04-2",
+  "topic": "lessons",
+  "text": "It is half past nine."
+ },
+ {
+  "id": "L04-3",
+  "topic": "lessons",
+  "text": "My appointment is at ten. How long will it take?"
+ },
+ {
+  "id": "L04-4",
+  "topic": "lessons",
+  "text": "About twenty minutes. I will be back in ten."
+ },
+ {
+  "id": "L05-1",
+  "topic": "lessons",
+  "text": "Are you free tomorrow evening?"
+ },
+ {
+  "id": "L05-2",
+  "topic": "lessons",
+  "text": "I am available after five."
+ },
+ {
+  "id": "L05-3",
+  "topic": "lessons",
+  "text": "Let us meet at six then."
+ },
+ {
+  "id": "L05-4",
+  "topic": "lessons",
+  "text": "The meeting starts at six sharp, right?"
+ },
+ {
+  "id": "L05-5",
+  "topic": "lessons",
+  "text": "Exactly. I will call you tomorrow morning."
+ },
+ {
+  "id": "L06-1",
+  "topic": "lessons",
+  "text": "I am running late. I will be there in five minutes."
+ },
+ {
+  "id": "L06-2",
+  "topic": "lessons",
+  "text": "No problem. Could we move it to Thursday instead?"
+ },
+ {
+  "id": "L06-3",
+  "topic": "lessons",
+  "text": "Is it too late to change?"
+ },
+ {
+  "id": "L06-4",
+  "topic": "lessons",
+  "text": "Not at all. Let us do it next week."
+ },
+ {
+  "id": "L07-1",
+  "topic": "lessons",
+  "text": "Could you help me, please?"
+ },
+ {
+  "id": "L07-2",
+  "topic": "lessons",
+  "text": "Of course. What do you need?"
+ },
+ {
+  "id": "L07-3",
+  "topic": "lessons",
+  "text": "May I come in for a minute?"
+ },
+ {
+  "id": "L07-4",
+  "topic": "lessons",
+  "text": "Sure, come in."
+ },
+ {
+  "id": "L07-5",
+  "topic": "lessons",
+  "text": "Thank you so much. That is very kind of you."
+ },
+ {
+  "id": "L07-6",
+  "topic": "lessons",
+  "text": "Do not mention it."
+ },
+ {
+  "id": "L08-1",
+  "topic": "lessons",
+  "text": "How is the weather today?"
+ },
+ {
+  "id": "L08-2",
+  "topic": "lessons",
+  "text": "It is really hot today."
+ },
+ {
+  "id": "L08-3",
+  "topic": "lessons",
+  "text": "Where are you from?"
+ },
+ {
+  "id": "L08-4",
+  "topic": "lessons",
+  "text": "I am from Egypt. Do you live around here?"
+ },
+ {
+  "id": "L08-5",
+  "topic": "lessons",
+  "text": "Yes, just two streets away."
+ },
+ {
+  "id": "L08-6",
+  "topic": "lessons",
+  "text": "Nice. What do you do for a living?"
+ }
+]

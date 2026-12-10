@@ -29,11 +29,11 @@ def out_path(voice, item):
     return os.path.join(ROOT, "audio", voice, item["topic"], item["id"] + ".m4a")
 
 
-def encode(wav_path, opus_path, bitrate="32k"):
+def encode(wav_path, opus_path, bitrate="48k"):
     os.makedirs(os.path.dirname(opus_path), exist_ok=True)
     subprocess.run(
         ["ffmpeg", "-v", "error", "-y", "-i", wav_path, "-ac", "1", "-ar", "24000",
-         "-c:a", "libopus", "-b:a", bitrate, opus_path],
+         "-c:a", "aac", "-b:a", bitrate, opus_path],
         check=True)
 
 
@@ -69,7 +69,7 @@ def main():
         for i, (wav, opus) in enumerate(batch):
             os.makedirs(os.path.dirname(opus), exist_ok=True)
             cmd += ["-map", "%d:a" % i, "-ac", "1", "-ar", "24000",
-                    "-c:a", "libopus", "-b:a", "32k", opus]
+                    "-c:a", "aac", "-b:a", "48k", opus]
         subprocess.run(cmd, check=True)
         for wav, _ in batch:
             os.remove(wav)

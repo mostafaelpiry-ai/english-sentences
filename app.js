@@ -4024,7 +4024,10 @@ async function renderLessonRoute(id) {
     b.onclick = () => {
       const i = Number(b.getAttribute('data-i'));
       const ln = les.dialogue.lines[i];
-      if (ln) speak(ln.en, b);
+      if (!ln) return;
+      const v = state.settings.appVoice;
+      if (v) playClip(`audio/${v}/lessons/${les.id}-${i + 1}.${state.audio.ext || 'm4a'}`, ln.en, b);
+      else speak(ln.en, b);
     };
   });
   const fin = $('#lessonFinish');

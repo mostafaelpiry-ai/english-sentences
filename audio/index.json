@@ -11,7 +11,7 @@
       "model": "af_heart",
       "desc": "أنثى أمريكية، دافية وواضحة",
       "count": 1450,
-      "bytes": 18125869
+      "bytes": 18610715
     },
     {
       "id": "adam",
@@ -21,7 +21,7 @@
       "model": "am_michael",
       "desc": "ذكر أمريكي، هادي وطبيعي",
       "count": 1450,
-      "bytes": 20943389
+      "bytes": 21499634
     },
     {
       "id": "layla",
@@ -31,7 +31,7 @@
       "model": "af_bella",
       "desc": "أنثى، نبرة أخف",
       "count": 1450,
-      "bytes": 17868301
+      "bytes": 18349401
     },
     {
       "id": "omar",
@@ -41,7 +41,7 @@
       "model": "am_fenrir",
       "desc": "ذكر، نبرة أعمق",
       "count": 1450,
-      "bytes": 16967383
+      "bytes": 17426492
     },
     {
       "id": "karim",
@@ -51,7 +51,7 @@
       "model": "ryan-high",
       "desc": "ذكر أبطأ وأوضح، زي مدرّس",
       "count": 1450,
-      "bytes": 15665945
+      "bytes": 16080933
     },
     {
       "id": "nour",
@@ -61,7 +61,7 @@
       "model": "lessac-high",
       "desc": "أنثى واضحة جداً",
       "count": 1450,
-      "bytes": 18380255
+      "bytes": 18883972
     }
   ]
 }
