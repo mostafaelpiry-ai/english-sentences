@@ -4,7 +4,7 @@
 const LS = {
   fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
   srs: 'eng6k.srs', streak: 'eng6k.streak', interview: 'eng6k.interview',
-  grammar: 'eng6k.grammar', mine: 'eng6k.mine',
+  grammar: 'eng6k.grammar', mine: 'eng6k.mine', pron: 'eng6k.pron',
 };
 
 const state = {
@@ -29,6 +29,7 @@ const state = {
   interview: { track: 'general', answers: {}, ready: [], fav: [], sessions: [] },
   gr: { index: null, lessons: {}, progress: {}, loading: false },
   mine: [],           // جمل المستخدم نفسه — في localStorage بس، مش في data/
+  pron: { index: null, progress: {}, loading: false },
   review: { queue: [], i: 0, revealed: false },
   practice: { mode: 'listen', source: 'review', item: null },
   expanded: new Set(),
@@ -77,6 +78,8 @@ function loadStorage() {
     }
     const mine = JSON.parse(localStorage.getItem(LS.mine) || '[]');
     if (Array.isArray(mine)) state.mine = mine.filter(x => x && typeof x === 'object' && typeof x.en === 'string' && typeof x.ar === 'string' && typeof x.id === 'string').map(x => ({ ...x, source: 'mine' }));
+    const pr = JSON.parse(localStorage.getItem(LS.pron) || '{}');
+    if (pr && typeof pr === 'object' && !Array.isArray(pr)) state.pron.progress = pr;
     const gr = JSON.parse(localStorage.getItem(LS.grammar) || '{}');
     if (gr && typeof gr === 'object' && !Array.isArray(gr)) state.gr.progress = gr;
   } catch (e) { /* ignore corrupt storage */ }
@@ -405,6 +408,7 @@ function render() {
   if (view === 'interview') return renderInterview(parts.slice(1).join('/'));
   if (view === 'grammar') return renderGrammar(parts.slice(1));
   if (view === 'mine') return renderMineRoute(parts.slice(1));
+  if (view === 'pron') return renderPronRoute(parts.slice(1));
   if (view === 'install') return renderInstall();
   return renderHome();
 }
@@ -519,6 +523,7 @@ function sentenceCard(s, topicId) {
         <span class="mic-hint">جرّب تنطقها — المتصفح هو اللي بيسمع، وممكن يحتاج نت</span>
       </div>
       <div class="mic-result"></div>` : ''}
+      ${shadowHTML(s.en)}
       ${isMine(s) ? '' : `<span class="tag">${esc(topicTitle(topicId) || '')}</span>`}${s.level ? ` <span class="tag lvl">${esc(s.level)}</span>` : ''}${isMine(s) ? '<span class="tag mine">من عندك</span>' : ''}
       ${isMine(s) ? '' : `<a class="lesson-link copy-link" href="#/mine/new" data-act="copy">خدها من هنا وابدأ منها</a>`}
     </div>
@@ -529,6 +534,7 @@ function wireSentenceCards(root = document) {
   root.querySelectorAll('.sent').forEach(card => {
     if (card.dataset.wired) return;
     card.dataset.wired = '1';
+    wireShadow(card);
     card.addEventListener('click', (e) => {
       const btn = e.target.closest('[data-act]');
       if (!btn) return;
@@ -1884,6 +1890,252 @@ function renderMineImport() {
     location.hash = '#/mine';
   };
 }
+/* ---------- مدرب النطق ---------- */
+function renderPronRoute(sub) {
+  const a = sub && sub[0];
+  if (a) return renderPronDrill(decodeURIComponent(a));
+  return renderPronHome();
+}
+async function loadPron() {
+  if (state.pron.index) return state.pron.index;
+  if (!state.pron.loading) {
+    state.pron.loading = true;
+    try {
+      const res = await fetch('data/pron/pairs.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error('pron');
+      state.pron.index = await res.json();
+    } catch (e) {
+      state.pron.index = { pairs: [] };
+    } finally {
+      state.pron.loading = false;
+    }
+  }
+  return state.pron.index;
+}
+function savePron() { localStorage.setItem(LS.pron, JSON.stringify(state.pron.progress)); }
+function shuffleArr(arr) {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+async function renderPronHome() {
+  setTab('');
+  await loadPron();
+  const pairs = (state.pron.index && state.pron.index.pairs) || [];
+  setHeader('مدرب النطق', 'الأصوات اللي المصريين بيلخبطوها', true);
+  if (!pairs.length) {
+    main.innerHTML = '<div class="empty"><span class="big">🎧</span>بنك الأصوات مش متاح دلوقتي. جرّب تفتح التطبيق تاني.</div>';
+    return;
+  }
+  const done = pairs.filter(p => state.pron.progress[p.id] && state.pron.progress[p.id].best > 0).length;
+  main.innerHTML = `
+    <div class="mine-hero"><p>اسمع الكلمة، اختار اللي سمعته، وبعدين انطقها إنت. الأزواج دي هي الأصوات اللي بتفرّق بين كلمة وكلمة في الإنجليزي.</p></div>
+    <p class="today-line">جرّبت ${done} من ${pairs.length} صوت</p>
+    <div class="pron-list">${pairs.map((p, i) => pronRow(p, i)).join('')}</div>
+    <p class="sticky-note">${SR
+      ? 'التقييم الآلي بيقيس الكلمات اللي المتصفح سمعها، مش دقة نطقك بالظبط، ومحتاج نت. التسجيل والتظليل شغالين أوفلاين.'
+      : 'المتصفح ده مش بيدعم التعرّف على الكلام، فالتقييم الآلي مش هيشتغل. التمرين بالسمع والتسجيل شغال عادي.'}</p>`;
+}
+function pronRow(p, i) {
+  const g = state.pron.progress[p.id];
+  const score = g && typeof g.best === 'number' ? `${g.best}/${g.total}` : '';
+  return `<a class="gram-item${score ? ' done' : ''}" href="#/pron/${encodeURIComponent(p.id)}">
+    <span class="gi-num">${i + 1}</span>
+    <span class="gi-body">
+      <span class="gi-title">${esc(p.ar)}</span>
+      <span class="gi-sub" dir="ltr">${esc(p.label)} · ${p.words.length}</span>
+    </span>
+    <span class="gi-score">${score}</span>
+  </a>`;
+}
+let pronState = null;
+async function renderPronDrill(id) {
+  setTab('');
+  await loadPron();
+  const pair = ((state.pron.index && state.pron.index.pairs) || []).find(p => p.id === id);
+  if (!pair) { location.hash = '#/pron'; return; }
+  if (!pronState || pronState.pairId !== id) {
+    pronState = {
+      pairId: id,
+      items: shuffleArr(pair.words).slice(0, 8).map(w => ({ a: w[0], b: w[1], side: Math.random() < 0.5 ? 0 : 1 })),
+      i: 0, right: 0, wrong: 0, chosen: null,
+    };
+  }
+  const st = pronState;
+  const total = st.items.length;
+  const finished = st.i >= total;
+  setHeader(pair.ar, `${pair.label} · ${Math.min(st.i + 1, total)}/${total}`, true);
+  if (finished) {
+    const pct = Math.round((st.right / total) * 100);
+    const prev = state.pron.progress[id] || {};
+    main.innerHTML = `
+      <div class="quiz-result">
+        <div class="qr-score">${st.right}/${total}</div>
+        <p class="qr-msg">${pct >= 80 ? 'ودنك ماسكة الفرق. جرّب تنطقها دلوقتي.' : pct >= 50 ? 'تمام، بس لسه فيه خلط. اسمع الزوجين تاني قبل ما تجاوب.' : 'الزوج ده محتاج تركيز. اسمع الفرق 3 مرات قبل ما تجاوب.'}</p>
+        <button class="btn ghost" id="pronRetry">جرّب تاني</button>
+      </div>
+      <h2 class="sec">انطقها إنت</h2>
+      ${SR ? pronScoreHTML(pair.words[0][st.right % 2]) : '<p class="hint">التقييم الآلي مش متاح على المتصفح ده. استخدم التظليل تحت.</p>'}
+      <h2 class="sec">ظلّل الصوت</h2>
+      ${shadowHTML(pair.words[0][0] + '. ' + pair.words[0][1] + '.')}
+      <p class="sticky-note">التسجيل بيتم على جهازك ومش بيتحفظ. التقييم الآلي (لو ظاهر) بيحتاج نت.</p>
+      <div class="lesson-nav"><a class="btn ghost" href="#/pron">كل الأصوات</a></div>`;
+    const prevBest = prev.best || 0;
+    state.pron.progress[id] = {
+      best: Math.max(prevBest, st.right), total,
+      tries: (prev.tries || 0) + 1,
+      at: new Date().toISOString().slice(0, 10),
+    };
+    savePron();
+    $('#pronRetry').onclick = () => { pronState = null; renderPronDrill(id); };
+    wirePronScore(main);
+    wireShadow(main);
+    return;
+  }
+  const item = st.items[st.i];
+  const target = item.side === 0 ? item.a : item.b;
+  const answered = st.chosen !== null;
+  const pickCls = (side) => {
+    let c = 'opt';
+    if (answered) {
+      if (side === item.side) c += ' ok';
+      else if (side === st.chosen) c += ' bad';
+    }
+    return c;
+  };
+  main.innerHTML = `
+    <div class="pron-tip"><b>الفرق:</b> ${esc(pair.tip)}</div>
+    <div class="bar gram-bar"><i style="width:${Math.round((st.i / total) * 100)}%"></i></div>
+    <div class="pron-card">
+      <button class="pron-play" id="pronPlay" aria-label="اسمع الكلمة">🔊</button>
+      <p class="hint">${answered ? 'اللي سمعته:' : 'اسمع واختار الكلمة اللي سمعتها'}</p>
+      <div class="pron-opts">
+        <button class="${pickCls(0)}" data-pick="0" dir="ltr"${answered ? ' disabled' : ''}>${esc(item.a)}</button>
+        <button class="${pickCls(1)}" data-pick="1" dir="ltr"${answered ? ' disabled' : ''}>${esc(item.b)}</button>
+      </div>
+      <div class="pron-fb">${answered
+        ? (st.chosen === item.side
+          ? `<p class="q-why good">صح — كانت <b dir="ltr">${esc(target)}</b>. اسمع الاتنين ورا بعض.</p>`
+          : `<p class="q-why bad-w">لأ — كانت <b dir="ltr">${esc(target)}</b>. اسمع الاتنين ورا بعض وكرّر.</p>`)
+        : ''}</div>
+      ${answered ? '<button class="btn" id="pronNext">التالي</button>' : ''}
+    </div>
+    <h2 class="sec">ظلّل الصوت</h2>
+    ${shadowHTML(item.a + '. ' + item.b + '.')}`;
+  $('#pronPlay').onclick = () => speak(target);
+  main.querySelectorAll('[data-pick]').forEach(b => {
+    b.onclick = () => {
+      if (answered) return;
+      st.chosen = Number(b.dataset.pick);
+      if (st.chosen === item.side) st.right++; else st.wrong++;
+      renderPronDrill(id);
+      setTimeout(() => { speak(item.a); setTimeout(() => speak(item.b), 900); }, 150);
+    };
+  });
+  const next = $('#pronNext');
+  if (next) next.onclick = () => { st.i++; st.chosen = null; renderPronDrill(id); };
+  wireShadow(main);
+  if (!answered) setTimeout(() => { const b = $('#pronPlay'); if (b) b.click(); }, 350);
+}
+function pronScoreHTML(word) {
+  return `<div class="pron-score" data-target="${esc(word)}">
+    <div class="ps-row">
+      <button class="mini mic" data-ps="mic" aria-label="انطق الكلمة">🎤</button>
+      <span class="ps-word" dir="ltr">${esc(word)}</span>
+    </div>
+    <div class="ps-out"></div>
+    <p class="hint">التقييم بيقيس الكلمات اللي المتصفح سمعها، مش دقة نطقك بالظبط. محتاج نت.</p>
+  </div>`;
+}
+function wirePronScore(root) {
+  root.querySelectorAll('.pron-score').forEach(box => {
+    const btn = box.querySelector('[data-ps=mic]');
+    if (!btn || btn.dataset.wired) return;
+    btn.dataset.wired = '1';
+    const word = box.dataset.target;
+    const out = box.querySelector('.ps-out');
+    btn.onclick = () => {
+      if (!SR) { out.innerHTML = '<p class="hint">المتصفح ده مش بيدعم التعرّف على الكلام.</p>'; return; }
+      let rec;
+      try { rec = new SR(); rec.lang = 'en-US'; rec.interimResults = false; rec.maxAlternatives = 1; }
+      catch (e) { out.innerHTML = '<p class="hint">المتصفح مش قادر يفتح الميكروفون.</p>'; return; }
+      btn.classList.add('on');
+      out.innerHTML = '<p class="hint">بسمعك…</p>';
+      rec.onresult = (ev) => {
+        const heard = (ev.results && ev.results[0] && ev.results[0][0] && ev.results[0][0].transcript) || '';
+        showSpeechScore(out, word, heard);
+      };
+      rec.onerror = (ev) => {
+        const err = ev && ev.error;
+        out.innerHTML = `<p class="hint">${err === 'not-allowed' || err === 'service-not-allowed'
+          ? 'التطبيق محتاج إذن الميكروفون. اسمح له من إعدادات المتصفح.'
+          : err === 'network'
+            ? 'التقييم محتاج نت، ومفيش نت دلوقتي. التمرين بالسمع والتسجيل شغال عادي.'
+            : 'المتصفح مقدرش يسمعك. جرّب تاني — ده مش تقييم لنطقك.'}</p>`;
+      };
+      rec.onend = () => btn.classList.remove('on');
+      try { rec.start(); } catch (e) { btn.classList.remove('on'); out.innerHTML = '<p class="hint">جرّب تاني بعد لحظة.</p>'; }
+    };
+  });
+}
+function shadowHTML(text) {
+  return `<div class="shadow" data-shadow="${esc(text)}">
+    <div class="shadow-actions">
+      <button class="btn ghost" data-sh="rec">🎙 سجّل صوتك</button>
+      <button class="btn ghost" data-sh="tts" disabled>🔊 النطق الأصلي</button>
+    </div>
+    <audio class="shadow-audio" controls hidden></audio>
+    <p class="hint shadow-msg">سجّل، اسمع نفسك، وبعدين اسمع النطق الأصلي. التسجيل على جهازك بس ومش بيتحفظ.</p>
+  </div>`;
+}
+function wireShadow(root) {
+  root.querySelectorAll('[data-shadow]').forEach(box => {
+    if (box.dataset.wired) return;
+    box.dataset.wired = '1';
+    const text = box.dataset.shadow;
+    const recBtn = box.querySelector('[data-sh=rec]');
+    const ttsBtn = box.querySelector('[data-sh=tts]');
+    const audio = box.querySelector('.shadow-audio');
+    const msg = box.querySelector('.shadow-msg');
+    let rec = null, chunks = [], timer = null;
+    ttsBtn.onclick = () => speak(text);
+    recBtn.onclick = async () => {
+      if (rec && rec.state === 'recording') { rec.stop(); return; }
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || typeof MediaRecorder === 'undefined') {
+        msg.textContent = 'المتصفح ده مش بيسجّل صوت. جرّب كروم أو سفاري.';
+        return;
+      }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        chunks = [];
+        rec = new MediaRecorder(stream);
+        rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+        rec.onstop = () => {
+          stream.getTracks().forEach(t => t.stop());
+          try {
+            const blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' });
+            if (audio.src) URL.revokeObjectURL(audio.src);
+            audio.src = URL.createObjectURL(blob);
+            audio.hidden = false;
+            ttsBtn.disabled = false;
+            recBtn.textContent = '🎙 سجّل تاني';
+            msg.textContent = 'اسمع نفسك، وبعدين اسمع النطق الأصلي. كرّرها لحد ما تقرب.';
+          } catch (e) { msg.textContent = 'التسجيل اتقطع. جرّب تاني.'; }
+          clearTimeout(timer);
+        };
+        rec.start();
+        recBtn.textContent = '⏹ وقف التسجيل';
+        msg.textContent = 'بيسجّل… اتكلم بصوت عادي.';
+        timer = setTimeout(() => { try { if (rec && rec.state === 'recording') rec.stop(); } catch (e) { /* خلص لوحده */ } }, 8000);
+      } catch (e) {
+        msg.textContent = 'محتاج إذن الميكروفون عشان تسجّل. اسمح له من المتصفح وجرّب تاني.';
+      }
+    };
+  });
+}
 /* ---------- دروس النحو ---------- */
 async function loadGrammarIndex() {
   if (state.gr.index) return state.gr.index;
@@ -2138,6 +2390,7 @@ function exportProgress() {
     interview: state.interview,
     grammar: state.gr.progress || {},
     mine: state.mine,
+    pron: state.pron.progress || {},
   };
 }
 function downloadProgress() {
@@ -2161,6 +2414,7 @@ function checkImportShape(d) {
   if (d.streak !== undefined && (typeof d.streak !== 'object' || d.streak === null)) return 'الملف فيه جزء السلسلة بشكل غلط.';
   if (d.interview !== undefined && (typeof d.interview !== 'object' || d.interview === null || Array.isArray(d.interview))) return 'الملف فيه جزء المقابلات بشكل غلط.';
   if (d.grammar !== undefined && (typeof d.grammar !== 'object' || d.grammar === null || Array.isArray(d.grammar))) return 'الملف فيه جزء دروس النحو بشكل غلط.';
+  if (d.pron !== undefined && (typeof d.pron !== 'object' || d.pron === null || Array.isArray(d.pron))) return 'الملف فيه جزء النطق بشكل غلط.';
   if (d.mine !== undefined && (!Array.isArray(d.mine) || d.mine.some(x => !x || typeof x !== 'object' || typeof x.en !== 'string' || typeof x.ar !== 'string'))) return 'الملف فيه جزء «جمل من عندي» بشكل غلط.';
   return '';
 }
@@ -2242,6 +2496,16 @@ function applyImport(d, mode) {
     }
     saveMine();
     syncMineTopic();
+  }
+  const prIn = d.pron;
+  if (prIn && typeof prIn === 'object' && !Array.isArray(prIn)) {
+    if (mode === 'replace') state.pron.progress = { ...prIn };
+    else for (const [pid, v] of Object.entries(prIn)) {
+      if (!v || typeof v !== 'object') continue;
+      const cur = state.pron.progress[pid] || {};
+      state.pron.progress[pid] = { ...cur, ...v, best: Math.max(cur.best || 0, v.best || 0) };
+    }
+    savePron();
   }
   const gr = d.grammar;
   if (gr && typeof gr === 'object' && !Array.isArray(gr)) {
@@ -2377,6 +2641,7 @@ async function renderPractice() {
     : '';
   main.innerHTML = `
     <div class="chips">${modeChip('listen', 'اسمع واختار')}${modeChip('order', 'رتّب الكلمات')}${modeChip('write', 'اكتبها')}</div>
+    <div class="chips"><a class="chip pron-chip" href="#/pron">🎤 تدريب النطق</a></div>
     <div class="chips">${srcChip('review', 'من المراجعة')}${srcChip('fav', 'من المفضلة')}</div>
     ${body}
     <div id="practiceResult">${item.result || ''}</div>
@@ -2497,6 +2762,7 @@ function wireSettings() {
     if (!confirm('هتمسح كل علامات «اتعلمتها» والمفضلة وتقدّم دروس النحو. متأكد؟')) return;
     state.learned.clear(); state.fav.clear(); state.gr.progress = {}; saveGrammar(); saveLearned(); saveFav();
     state.mine = []; saveMine(); syncMineTopic();
+    state.pron.progress = {}; savePron();
     $('#settingsSheet').hidden = true;
     render();
   };

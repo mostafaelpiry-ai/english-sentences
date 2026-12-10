@@ -403,3 +403,23 @@ input[type=range]{accent-color:var(--accent)}
 .tag.mine{background:#12352a;border:1px solid #1d8f6a;color:#8ff0c4}
 .mini.del{font-size:14px}
 .copy-link{display:inline-block;margin-top:8px}
+/* ---------- مدرب النطق ---------- */
+.pron-chip{text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.pron-list{display:flex;flex-direction:column;gap:7px}
+.pron-tip{background:#12202b;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.7;color:#cbd8e5;margin-bottom:10px}
+.pron-tip b{color:var(--accent)}
+.pron-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
+.pron-play{width:82px;height:82px;border-radius:50%;border:1px solid #1d8f6a;background:linear-gradient(160deg,#123a2e,#0f151c);color:#8ff0c4;font-size:30px;cursor:pointer;margin-bottom:8px}
+.pron-play:active{transform:scale(.96)}
+.pron-opts{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.pron-opts .opt{font-size:15px;padding:13px 12px;text-align:center}
+.pron-fb p{margin:0 0 10px}
+.pron-card .btn{width:100%}
+.pron-score{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px}
+.ps-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.ps-word{font-size:17px;font-weight:600}
+.shadow{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;margin-top:10px}
+.shadow-actions{display:flex;gap:8px;flex-wrap:wrap}
+.shadow-actions .btn{flex:1;font-size:13px;padding:10px}
+.shadow-audio{width:100%;margin-top:10px}
+.shadow .hint{margin:9px 0 0;font-size:11.5px;color:var(--muted);line-height:1.6}
