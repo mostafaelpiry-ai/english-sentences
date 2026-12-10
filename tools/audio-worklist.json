@@ -4685,6 +4685,91 @@
   "text": "Can I call you on video instead?"
  },
  {
+  "id": "phone-108",
+  "topic": "phone",
+  "text": "My phone is new."
+ },
+ {
+  "id": "phone-109",
+  "topic": "phone",
+  "text": "My phone is old."
+ },
+ {
+  "id": "phone-110",
+  "topic": "phone",
+  "text": "Where is my phone?"
+ },
+ {
+  "id": "phone-111",
+  "topic": "phone",
+  "text": "I lost my phone."
+ },
+ {
+  "id": "phone-112",
+  "topic": "phone",
+  "text": "I need a charger."
+ },
+ {
+  "id": "phone-113",
+  "topic": "phone",
+  "text": "My phone is charging."
+ },
+ {
+  "id": "phone-114",
+  "topic": "phone",
+  "text": "The battery is low."
+ },
+ {
+  "id": "phone-115",
+  "topic": "phone",
+  "text": "I send a message."
+ },
+ {
+  "id": "phone-116",
+  "topic": "phone",
+  "text": "He sends me a message."
+ },
+ {
+  "id": "phone-117",
+  "topic": "phone",
+  "text": "I read the message."
+ },
+ {
+  "id": "phone-118",
+  "topic": "phone",
+  "text": "The phone rings."
+ },
+ {
+  "id": "phone-119",
+  "topic": "phone",
+  "text": "I answer the call."
+ },
+ {
+  "id": "phone-120",
+  "topic": "phone",
+  "text": "The call is short."
+ },
+ {
+  "id": "phone-121",
+  "topic": "phone",
+  "text": "I put the phone in my bag."
+ },
+ {
+  "id": "phone-122",
+  "topic": "phone",
+  "text": "My phone has no internet."
+ },
+ {
+  "id": "phone-123",
+  "topic": "phone",
+  "text": "I use my phone at night."
+ },
+ {
+  "id": "phone-124",
+  "topic": "phone",
+  "text": "The screen is broken."
+ },
+ {
   "id": "work-001",
   "topic": "work",
   "text": "I have an interview tomorrow."
@@ -6908,6 +6993,81 @@
   "id": "feelings-107",
   "topic": "feelings",
   "text": "Talking to you always helps."
+ },
+ {
+  "id": "feelings-108",
+  "topic": "feelings",
+  "text": "I am happy now."
+ },
+ {
+  "id": "feelings-109",
+  "topic": "feelings",
+  "text": "I am sad."
+ },
+ {
+  "id": "feelings-110",
+  "topic": "feelings",
+  "text": "I am tired."
+ },
+ {
+  "id": "feelings-111",
+  "topic": "feelings",
+  "text": "I am fine."
+ },
+ {
+  "id": "feelings-112",
+  "topic": "feelings",
+  "text": "I am not okay."
+ },
+ {
+  "id": "feelings-113",
+  "topic": "feelings",
+  "text": "I am angry."
+ },
+ {
+  "id": "feelings-114",
+  "topic": "feelings",
+  "text": "I am afraid."
+ },
+ {
+  "id": "feelings-115",
+  "topic": "feelings",
+  "text": "I feel good."
+ },
+ {
+  "id": "feelings-116",
+  "topic": "feelings",
+  "text": "I feel sick."
+ },
+ {
+  "id": "feelings-117",
+  "topic": "feelings",
+  "text": "I miss my family."
+ },
+ {
+  "id": "feelings-118",
+  "topic": "feelings",
+  "text": "I love my mother."
+ },
+ {
+  "id": "feelings-119",
+  "topic": "feelings",
+  "text": "I am proud of my son."
+ },
+ {
+  "id": "feelings-120",
+  "topic": "feelings",
+  "text": "Do not be sad."
+ },
+ {
+  "id": "feelings-121",
+  "topic": "feelings",
+  "text": "Everything is fine."
+ },
+ {
+  "id": "feelings-122",
+  "topic": "feelings",
+  "text": "I need a hug."
  },
  {
   "id": "complaints-001",

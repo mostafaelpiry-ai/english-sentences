@@ -1072,6 +1072,176 @@
       "grammar": "on video = بالفيديو.",
       "usage": "اقتراح بديل.",
       "level": "B1"
+    },
+    {
+      "id": "phone-108",
+      "en": "My phone is new.",
+      "ar": "تليفوني جديد.",
+      "ipa": "/maɪ foʊn ɪz nu/",
+      "pron": "phone فيها /oʊ/؛ new فيها /nu/.",
+      "grammar": "my + اسم + is + صفة.",
+      "usage": "في الكلام عن تليفونك.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-109",
+      "en": "My phone is old.",
+      "ar": "تليفوني قديم.",
+      "ipa": "/maɪ foʊn ɪz oʊld/",
+      "pron": "old فيها /oʊ/ ممدودة.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما حد يسألك عنه.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-110",
+      "en": "Where is my phone?",
+      "ar": "فين تليفوني؟",
+      "ipa": "/wɛr ɪz maɪ foʊn/",
+      "pron": "Where بتبدأ بـ /w/.",
+      "grammar": "Where is + حاجة = فين الحاجة.",
+      "usage": "وانت بتدور عليه.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-111",
+      "en": "I lost my phone.",
+      "ar": "ضيعت تليفوني.",
+      "ipa": "/aɪ lɔst maɪ foʊn/",
+      "pron": "lost فيها /ɔ/ مفتوحة.",
+      "grammar": "lost = ضيعت (الماضي من lose).",
+      "usage": "لما تضيع التليفون.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-112",
+      "en": "I need a charger.",
+      "ar": "محتاج شاحن.",
+      "ipa": "/aɪ nid ə ˈtʃɑrdʒər/",
+      "pron": "charger فيها /tʃ/ زي ch.",
+      "grammar": "need a + اسم = محتاج حاجة.",
+      "usage": "لما البطارية تخلص.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-113",
+      "en": "My phone is charging.",
+      "ar": "تليفوني بيشحن.",
+      "ipa": "/maɪ foʊn ɪz ˈtʃɑrdʒɪŋ/",
+      "pron": "charging فيها /dʒ/.",
+      "grammar": "is + فعل + ing = بيعمل حاجة دلوقتي.",
+      "usage": "وانت مستني.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-114",
+      "en": "The battery is low.",
+      "ar": "البطارية فاضية.",
+      "ipa": "/ðə ˈbætəri ɪz loʊ/",
+      "pron": "battery فيها /t/ خفيفة زي د.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "قبل ما تخرج.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-115",
+      "en": "I send a message.",
+      "ar": "ببعت رسالة.",
+      "ipa": "/aɪ sɛnd ə ˈmɛsɪdʒ/",
+      "pron": "message فيها /dʒ/ في الآخر.",
+      "grammar": "send + حاجة = ببعت حاجة.",
+      "usage": "في الواتساب.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-116",
+      "en": "He sends me a message.",
+      "ar": "بيبعتلي رسالة.",
+      "ipa": "/hi sɛndz mi ə ˈmɛsɪdʒ/",
+      "pron": "sends فيها /dz/.",
+      "grammar": "he + فعل + s في المضارع.",
+      "usage": "في الكلام عن حد بيكلمك.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-117",
+      "en": "I read the message.",
+      "ar": "بقرا الرسالة.",
+      "ipa": "/aɪ rid ðə ˈmɛsɪdʒ/",
+      "pron": "read هنا تنطق /rid/ (مضارع).",
+      "grammar": "read + حاجة = بقرا حاجة.",
+      "usage": "لما الرسالة تيجي.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-118",
+      "en": "The phone rings.",
+      "ar": "التليفون بيرن.",
+      "ipa": "/ðə foʊn rɪŋz/",
+      "pron": "rings فيها /ŋz/ في الآخر.",
+      "grammar": "it + فعل + s في المضارع.",
+      "usage": "وانت في البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-119",
+      "en": "I answer the call.",
+      "ar": "برد على المكالمة.",
+      "ipa": "/aɪ ˈænsər ðə kɔl/",
+      "pron": "answer فيها /s/ والـw ساكتة.",
+      "grammar": "answer the call = برد على المكالمة.",
+      "usage": "لما حد يتصل.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-120",
+      "en": "The call is short.",
+      "ar": "المكالمة قصيرة.",
+      "ipa": "/ðə kɔl ɪz ʃɔrt/",
+      "pron": "short فيها /ʃ/ زي sh.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "في الكلام عن مكالمة.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-121",
+      "en": "I put the phone in my bag.",
+      "ar": "بحط التليفون في شنطتي.",
+      "ipa": "/aɪ pʊt ðə foʊn ɪn maɪ bæɡ/",
+      "pron": "put فيها /ʊ/ قصيرة.",
+      "grammar": "put + حاجة + in + مكان.",
+      "usage": "قبل ما تخرج.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-122",
+      "en": "My phone has no internet.",
+      "ar": "تليفوني مفيهوش نت.",
+      "ipa": "/maɪ foʊn hæz noʊ ˈɪntərnɛt/",
+      "pron": "internet الضغط على إن.",
+      "grammar": "has no + اسم = مفيهوش.",
+      "usage": "لما النت يقطع.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-123",
+      "en": "I use my phone at night.",
+      "ar": "بستخدم تليفوني بالليل.",
+      "ipa": "/aɪ juz maɪ foʊn ət naɪt/",
+      "pron": "use فيها /z/ مش /s/.",
+      "grammar": "at night = بالليل.",
+      "usage": "في الكلام عن يومك.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-124",
+      "en": "The screen is broken.",
+      "ar": "الشاشة مكسورة.",
+      "ipa": "/ðə skrin ɪz ˈbroʊkən/",
+      "pron": "screen فيها /skr/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما التليفون يقع.",
+      "level": "A1"
     }
   ]
 }

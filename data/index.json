@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2678,
+  "total": 2710,
   "topics": [
     {
       "id": "greetings",
@@ -123,10 +123,10 @@
       "titleEn": "Phone calls",
       "icon": "📞",
       "file": "data/phone.json",
-      "count": 107,
+      "count": 124,
       "levels": {
         "A2": 34,
-        "A1": 23,
+        "A1": 40,
         "B1": 50
       }
     },
@@ -175,9 +175,9 @@
       "titleEn": "Feelings and opinions",
       "icon": "💬",
       "file": "data/feelings.json",
-      "count": 107,
+      "count": 122,
       "levels": {
-        "A1": 25,
+        "A1": 40,
         "A2": 18,
         "B1": 56,
         "B2": 8

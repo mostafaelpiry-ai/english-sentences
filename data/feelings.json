@@ -1072,6 +1072,156 @@
       "grammar": "ing كفاعل للجملة.",
       "usage": "شكر.",
       "level": "B1"
+    },
+    {
+      "id": "feelings-108",
+      "en": "I am happy now.",
+      "ar": "أنا مبسوط دلوقتي.",
+      "ipa": "/aɪ æm ˈhæpi naʊ/",
+      "pron": "happy فيها /æ/؛ now فيها /aʊ/.",
+      "grammar": "I am + صفة = أنا صفة.",
+      "usage": "لما حد يسألك عن حالتك.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-109",
+      "en": "I am sad.",
+      "ar": "أنا زعلان.",
+      "ipa": "/aɪ æm sæd/",
+      "pron": "sad فيها /æ/ قصيرة.",
+      "grammar": "I am + صفة = أنا صفة.",
+      "usage": "لما تكون مش مبسوط.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-110",
+      "en": "I am tired.",
+      "ar": "أنا تعبان.",
+      "ipa": "/aɪ æm ˈtaɪərd/",
+      "pron": "tired فيها /aɪər/.",
+      "grammar": "I am + صفة = أنا صفة.",
+      "usage": "بعد يوم طويل.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-111",
+      "en": "I am fine.",
+      "ar": "أنا كويس.",
+      "ipa": "/aɪ æm faɪn/",
+      "pron": "fine فيها /aɪ/.",
+      "grammar": "I am fine = أنا كويس.",
+      "usage": "رد قصير على أي سؤال.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-112",
+      "en": "I am not okay.",
+      "ar": "أنا مش كويس.",
+      "ipa": "/aɪ æm nɑt oʊˈkeɪ/",
+      "pron": "okay الضغط على كَي.",
+      "grammar": "I am not + صفة = أنا مش.",
+      "usage": "لما حد يسألك بجدية.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-113",
+      "en": "I am angry.",
+      "ar": "أنا متعصب.",
+      "ipa": "/aɪ æm ˈæŋɡri/",
+      "pron": "angry فيها /ŋɡ/.",
+      "grammar": "I am + صفة = أنا صفة.",
+      "usage": "لما تكون متضايق.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-114",
+      "en": "I am afraid.",
+      "ar": "أنا خايف.",
+      "ipa": "/aɪ æm əˈfreɪd/",
+      "pron": "afraid الضغط على فريد.",
+      "grammar": "I am + صفة = أنا صفة.",
+      "usage": "لما تحس بخوف.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-115",
+      "en": "I feel good.",
+      "ar": "حاسس إني كويس.",
+      "ipa": "/aɪ fil ɡʊd/",
+      "pron": "feel فيها /i/ ممدودة.",
+      "grammar": "I feel + صفة = حاسس إني.",
+      "usage": "في الكلام عن حالتك.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-116",
+      "en": "I feel sick.",
+      "ar": "حاسس إني تعبان.",
+      "ipa": "/aɪ fil sɪk/",
+      "pron": "sick فيها /sɪk/.",
+      "grammar": "I feel sick = حاسس إني تعبان.",
+      "usage": "لما تحس بتعب.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-117",
+      "en": "I miss my family.",
+      "ar": "وحشتني عيلتي.",
+      "ipa": "/aɪ mɪs maɪ ˈfæməli/",
+      "pron": "miss فيها /s/ في الآخر.",
+      "grammar": "miss + حد = وحشني حد.",
+      "usage": "لما تكون بعيد.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-118",
+      "en": "I love my mother.",
+      "ar": "بحب أمي.",
+      "ipa": "/aɪ lʌv maɪ ˈmʌðər/",
+      "pron": "love فيها /lʌv/.",
+      "grammar": "love + حد = بحب حد.",
+      "usage": "في الكلام عن أهلك.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-119",
+      "en": "I am proud of my son.",
+      "ar": "أنا فخور بابني.",
+      "ipa": "/aɪ æm praʊd əv maɪ sʌn/",
+      "pron": "proud فيها /aʊ/؛ son فيها /ʌ/.",
+      "grammar": "proud of + حد = فخور بـ.",
+      "usage": "لما ابنك يعمل حاجة حلوة.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-120",
+      "en": "Do not be sad.",
+      "ar": "متزعلش.",
+      "ipa": "/du nɑt bi sæd/",
+      "pron": "Do not be = ماتبقاش.",
+      "grammar": "Do not be + صفة = متبقاش صفة.",
+      "usage": "لما تواسي حد.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-121",
+      "en": "Everything is fine.",
+      "ar": "كله تمام.",
+      "ipa": "/ˈɛvriˌθɪŋ ɪz faɪn/",
+      "pron": "Everything فيها /θ/ زي th.",
+      "grammar": "Everything is + صفة = كل حاجة صفة.",
+      "usage": "لما تطمن حد.",
+      "level": "A1"
+    },
+    {
+      "id": "feelings-122",
+      "en": "I need a hug.",
+      "ar": "محتاج حضن.",
+      "ipa": "/aɪ nid ə hʌɡ/",
+      "pron": "hug فيها /ʌ/ قصيرة.",
+      "grammar": "need a + اسم = محتاج حاجة.",
+      "usage": "مع حد قريب منك.",
+      "level": "A1"
     }
   ]
 }
