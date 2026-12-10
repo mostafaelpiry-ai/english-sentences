@@ -7060,6 +7060,206 @@
   "text": "The next bus comes at ten past three."
  },
  {
+  "id": "time-070",
+  "topic": "time",
+  "text": "I wake up at seven every morning."
+ },
+ {
+  "id": "time-071",
+  "topic": "time",
+  "text": "The bus comes at eight."
+ },
+ {
+  "id": "time-072",
+  "topic": "time",
+  "text": "My class starts at nine."
+ },
+ {
+  "id": "time-073",
+  "topic": "time",
+  "text": "We eat lunch at two."
+ },
+ {
+  "id": "time-074",
+  "topic": "time",
+  "text": "I go to bed at eleven."
+ },
+ {
+  "id": "time-075",
+  "topic": "time",
+  "text": "She works from nine to five."
+ },
+ {
+  "id": "time-076",
+  "topic": "time",
+  "text": "Today is a busy day."
+ },
+ {
+  "id": "time-077",
+  "topic": "time",
+  "text": "Tomorrow is Friday."
+ },
+ {
+  "id": "time-078",
+  "topic": "time",
+  "text": "Yesterday was Sunday."
+ },
+ {
+  "id": "time-079",
+  "topic": "time",
+  "text": "It is seven o'clock in the morning."
+ },
+ {
+  "id": "time-080",
+  "topic": "time",
+  "text": "It is twelve o'clock now."
+ },
+ {
+  "id": "time-081",
+  "topic": "time",
+  "text": "The film begins at eight thirty."
+ },
+ {
+  "id": "time-082",
+  "topic": "time",
+  "text": "I have ten minutes only."
+ },
+ {
+  "id": "time-083",
+  "topic": "time",
+  "text": "Wait for me one minute."
+ },
+ {
+  "id": "time-084",
+  "topic": "time",
+  "text": "Come at six, please."
+ },
+ {
+  "id": "time-085",
+  "topic": "time",
+  "text": "I am early today."
+ },
+ {
+  "id": "time-086",
+  "topic": "time",
+  "text": "You are late again."
+ },
+ {
+  "id": "time-087",
+  "topic": "time",
+  "text": "We meet every Saturday."
+ },
+ {
+  "id": "time-088",
+  "topic": "time",
+  "text": "My birthday is in April."
+ },
+ {
+  "id": "time-089",
+  "topic": "time",
+  "text": "It is a quarter past seven."
+ },
+ {
+  "id": "time-090",
+  "topic": "time",
+  "text": "I study English every evening."
+ },
+ {
+  "id": "time-091",
+  "topic": "time",
+  "text": "He calls me every night."
+ },
+ {
+  "id": "time-092",
+  "topic": "time",
+  "text": "The bakery opens at six in the morning."
+ },
+ {
+  "id": "time-093",
+  "topic": "time",
+  "text": "I finish work at four."
+ },
+ {
+  "id": "time-094",
+  "topic": "time",
+  "text": "Do you have five minutes?"
+ },
+ {
+  "id": "time-095",
+  "topic": "time",
+  "text": "Let us talk after lunch."
+ },
+ {
+  "id": "time-096",
+  "topic": "time",
+  "text": "Call me before eight."
+ },
+ {
+  "id": "time-097",
+  "topic": "time",
+  "text": "I am free in the evening."
+ },
+ {
+  "id": "time-098",
+  "topic": "time",
+  "text": "It is time for dinner."
+ },
+ {
+  "id": "time-099",
+  "topic": "time",
+  "text": "The week starts on Sunday."
+ },
+ {
+  "id": "time-100",
+  "topic": "time",
+  "text": "I have no time today."
+ },
+ {
+  "id": "time-101",
+  "topic": "time",
+  "text": "We wait for the train."
+ },
+ {
+  "id": "time-102",
+  "topic": "time",
+  "text": "The train is late today."
+ },
+ {
+  "id": "time-103",
+  "topic": "time",
+  "text": "My watch is slow."
+ },
+ {
+  "id": "time-104",
+  "topic": "time",
+  "text": "This clock is fast."
+ },
+ {
+  "id": "time-105",
+  "topic": "time",
+  "text": "I set the alarm for six."
+ },
+ {
+  "id": "time-106",
+  "topic": "time",
+  "text": "How many hours do you sleep?"
+ },
+ {
+  "id": "time-107",
+  "topic": "time",
+  "text": "I sleep eight hours a night."
+ },
+ {
+  "id": "time-108",
+  "topic": "time",
+  "text": "Time goes fast."
+ },
+ {
+  "id": "time-109",
+  "topic": "time",
+  "text": "I will see you in an hour."
+ },
+ {
   "id": "airport-001",
   "topic": "airport",
   "text": "Where is the check-in counter for this flight?"

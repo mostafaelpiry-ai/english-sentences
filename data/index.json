@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2309,
+  "total": 2349,
   "topics": [
     {
       "id": "greetings",
@@ -203,9 +203,9 @@
       "titleEn": "Time and appointments",
       "icon": "🕒",
       "file": "data/time.json",
-      "count": 69,
+      "count": 109,
       "levels": {
-        "A1": 22,
+        "A1": 62,
         "A2": 35,
         "B1": 12
       }

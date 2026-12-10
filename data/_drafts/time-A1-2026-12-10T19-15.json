@@ -1,0 +1,408 @@
+{
+ "topic": "time",
+ "level": "A1",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I wake up at seven every morning.",
+   "ar": "بصحى الساعة سبعة كل صباح.",
+   "ipa": "/aɪ weɪk ʌp æt ˈsɛvən ˈɛvri ˈmɔrnɪŋ/",
+   "pron": "wake فيها /eɪ/؛ seven الضغط على sev.",
+   "grammar": "at + الساعة = في الساعة كذا.",
+   "usage": "بتحكي روتينك الصباحي.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "The bus comes at eight.",
+   "ar": "الأتوبيس بييجي الساعة تمانية.",
+   "ipa": "/ðə bʌs kʌmz æt eɪt/",
+   "pron": "bus فيها /ʌ/؛ eight آخره /t/.",
+   "grammar": "المضارع البسيط للموعد الثابت.",
+   "usage": "بتطمن على ميعاد الأتوبيس.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "My class starts at nine.",
+   "ar": "كلايسي بيبدأ الساعة تسعة.",
+   "ipa": "/maɪ klæs stɑrts æt naɪn/",
+   "pron": "class فيها /æ/؛ starts آخره /ts/.",
+   "grammar": "starts at + وقت = بيبدأ في.",
+   "usage": "بتقول لصاحبك ميعادك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "We eat lunch at two.",
+   "ar": "بنتغدى الساعة اتنين.",
+   "ipa": "/wi it lʌntʃ æt tu/",
+   "pron": "eat فيها /i/ طويلة؛ lunch فيها /ʌ/.",
+   "grammar": "at + وقت = في معاد محدد.",
+   "usage": "كلام يومي عن مواعيد الأكل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I go to bed at eleven.",
+   "ar": "بروح أنام الساعة حداشر.",
+   "ipa": "/aɪ ɡoʊ tə bɛd æt ɪˈlɛvən/",
+   "pron": "go فيها /oʊ/؛ eleven الضغط على lev.",
+   "grammar": "go to bed = يروح ينام.",
+   "usage": "بتتكلم عن ميعاد نومك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "She works from nine to five.",
+   "ar": "هي بتشتغل من تسعة لخمسة.",
+   "ipa": "/ʃi wɜrks frəm naɪn tə faɪv/",
+   "pron": "works فيها /ɜr/؛ five فيها /aɪ/.",
+   "grammar": "from ... to ... = من ... لـ ....",
+   "usage": "بتشرح مواعيد شغل حد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Today is a busy day.",
+   "ar": "النهارده يوم مشغول.",
+   "ipa": "/təˈdeɪ ɪz ə ˈbɪzi deɪ/",
+   "pron": "today الضغط على day؛ busy فيها /ɪ/.",
+   "grammar": "اسم + is + وصف = وصف اليوم.",
+   "usage": "افتتاحية كلام عن يومك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Tomorrow is Friday.",
+   "ar": "بكرة الجمعة.",
+   "ipa": "/təˈmɑroʊ ɪz ˈfraɪdeɪ/",
+   "pron": "tomorrow الضغط على mor؛ Friday فيها /aɪ/.",
+   "grammar": "اسم اليوم مع is.",
+   "usage": "بتأكد اليوم لصاحبك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Yesterday was Sunday.",
+   "ar": "امبارح كان الأحد.",
+   "ipa": "/ˈjɛstərdeɪ wʌz ˈsʌndeɪ/",
+   "pron": "yesterday الضغط على yes؛ was فيها /ʌ/.",
+   "grammar": "was = كان، للماضي.",
+   "usage": "كلام عن اليوم اللي فات.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "It is seven o'clock in the morning.",
+   "ar": "الساعة سبعة الصبح.",
+   "ipa": "/ɪt ɪz ˈsɛvən əˈklɑk ɪn ðə ˈmɔrnɪŋ/",
+   "pron": "o'clock الضغط على clock؛ morning الضغط على mor.",
+   "grammar": "o'clock بعد الساعة بالظبط.",
+   "usage": "بتقول الوقت بدقة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "It is twelve o'clock now.",
+   "ar": "دلوقتي الساعة اتناشر.",
+   "ipa": "/ɪt ɪz twɛlv əˈklɑk naʊ/",
+   "pron": "twelve فيها /ɛ/؛ now فيها /aʊ/.",
+   "grammar": "now في آخر الجملة = دلوقتي.",
+   "usage": "لما حد يسألك عن الوقت.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The film begins at eight thirty.",
+   "ar": "الفيلم بيبدأ الساعة تمانية ونص.",
+   "ipa": "/ðə fɪlm bɪˈɡɪnz æt eɪt ˈθɜrti/",
+   "pron": "film فيها /ɪ/؛ thirty فيها /θ/.",
+   "grammar": "begins at + وقت = يبدأ في.",
+   "usage": "قبل ما تروح السينما.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I have ten minutes only.",
+   "ar": "عندي عشر دقايق بس.",
+   "ipa": "/aɪ hæv tɛn ˈmɪnɪts ˈoʊnli/",
+   "pron": "ten فيها /ɛ/؛ only الضغط على on.",
+   "grammar": "only في الآخر = بس.",
+   "usage": "لما وقتك ضيق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Wait for me one minute.",
+   "ar": "استناني دقيقة واحدة.",
+   "ipa": "/weɪt fər mi wʌn ˈmɪnɪt/",
+   "pron": "wait فيها /eɪ/؛ minute الضغط على min.",
+   "grammar": "wait for + شخص = يستنى حد.",
+   "usage": "في مكالمة أو قبل ما تخرج.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Come at six, please.",
+   "ar": "تعالى الساعة ستة، لو سمحت.",
+   "ipa": "/kʌm æt sɪks pliz/",
+   "pron": "come فيها /ʌ/؛ six فيها /ɪ/.",
+   "grammar": "أمر مؤدب + please.",
+   "usage": "بتحدد ميعاد مع حد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I am early today.",
+   "ar": "أنا بدري النهارده.",
+   "ipa": "/aɪ æm ˈɜrli təˈdeɪ/",
+   "pron": "early فيها /ɜr/؛ today الضغط على day.",
+   "grammar": "be + early = وصل بدري.",
+   "usage": "لما توصل قبل الميعاد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "You are late again.",
+   "ar": "إنت متأخر تاني.",
+   "ipa": "/ju ɑr leɪt əˈɡɛn/",
+   "pron": "late فيها /eɪ/؛ again الضغط على gain.",
+   "grammar": "be + late = متأخر.",
+   "usage": "بتعاتب حد بلطف.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "We meet every Saturday.",
+   "ar": "بنتقابل كل سبت.",
+   "ipa": "/wi mit ˈɛvri ˈsætərdeɪ/",
+   "pron": "meet فيها /i/؛ Saturday الضغط على sat.",
+   "grammar": "every + يوم = كل يوم كذا.",
+   "usage": "موعد أسبوعي ثابت.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "My birthday is in April.",
+   "ar": "عيد ميلادي في أبريل.",
+   "ipa": "/maɪ ˈbɜrθdeɪ ɪz ɪn ˈeɪprəl/",
+   "pron": "birthday فيها /θ/؛ April الضغط على A.",
+   "grammar": "in + شهر = في الشهر ده.",
+   "usage": "لما حد يسألك عن ميلادك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "It is a quarter past seven.",
+   "ar": "الساعة سبعة وربع.",
+   "ipa": "/ɪt ɪz ə ˈkwɔrtər pæst ˈsɛvən/",
+   "pron": "quarter فيها /kw/؛ past فيها /æ/.",
+   "grammar": "quarter past = وربع.",
+   "usage": "قراءة الساعة بالتفصيل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I study English every evening.",
+   "ar": "بدرس إنجليزي كل يوم بالليل.",
+   "ipa": "/aɪ ˈstʌdi ˈɪŋɡlɪʃ ˈɛvri ˈivnɪŋ/",
+   "pron": "study الضغط على stu؛ English الضغط على ing.",
+   "grammar": "every + وقت = كل فترة.",
+   "usage": "بتتكلم عن عادتك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "He calls me every night.",
+   "ar": "هو بيكلمني كل ليلة.",
+   "ipa": "/hi kɔlz mi ˈɛvri naɪt/",
+   "pron": "calls آخره /z/؛ night فيها /aɪ/.",
+   "grammar": "he + فعل + s في المضارع.",
+   "usage": "عن عادة حد تاني.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "The bakery opens at six in the morning.",
+   "ar": "الفرن بيفتح الساعة ستة الصبح.",
+   "ipa": "/ðə ˈbeɪkəri ˈoʊpənz æt sɪks ɪn ðə ˈmɔrnɪŋ/",
+   "pron": "bakery الضغط على ba؛ opens فيها /oʊ/.",
+   "grammar": "opens at + وقت = بيفتح في.",
+   "usage": "بتسأل أو بتقول مواعيد مكان.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I finish work at four.",
+   "ar": "بخلص شغل الساعة أربعة.",
+   "ipa": "/aɪ ˈfɪnɪʃ wɜrk æt fɔr/",
+   "pron": "finish الضغط على fin؛ work فيها /ɜr/.",
+   "grammar": "finish work = يخلص شغل.",
+   "usage": "بتقول ميعاد خلاصك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Do you have five minutes?",
+   "ar": "عندك خمس دقايق؟",
+   "ipa": "/du ju hæv faɪv ˈmɪnɪts/",
+   "pron": "five فيها /aɪ/؛ minutes الضغط على min.",
+   "grammar": "have + وقت = عنده وقت.",
+   "usage": "قبل ما تطلب حاجة قصيرة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Let us talk after lunch.",
+   "ar": "نتكلم بعد الغدا.",
+   "ipa": "/lɛt ʌs tɔk ˈæftər lʌntʃ/",
+   "pron": "talk فيها /ɔ/؛ after فيها /æ/.",
+   "grammar": "after + حدث = بعد حاجة.",
+   "usage": "بتأجل الكلام لوقت تاني.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Call me before eight.",
+   "ar": "كلمني قبل تمانية.",
+   "ipa": "/kɔl mi bɪˈfɔr eɪt/",
+   "pron": "call فيها /ɔ/؛ before الضغط على fore.",
+   "grammar": "before + وقت = قبل الوقت.",
+   "usage": "بتحدد آخر ميعاد للمكالمة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I am free in the evening.",
+   "ar": "أنا فاضي بالليل.",
+   "ipa": "/aɪ æm fri ɪn ði ˈivnɪŋ/",
+   "pron": "free فيها /i/؛ evening الضغط على eve.",
+   "grammar": "free = فاضي، متاح.",
+   "usage": "لما حد عايز يحدد ميعاد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "It is time for dinner.",
+   "ar": "ده وقت العشا.",
+   "ipa": "/ɪt ɪz taɪm fər ˈdɪnər/",
+   "pron": "time فيها /aɪ/؛ dinner الضغط على din.",
+   "grammar": "it is time for + اسم = ده وقت.",
+   "usage": "في البيت قبل الأكل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The week starts on Sunday.",
+   "ar": "الأسبوع بيبدأ يوم الحد.",
+   "ipa": "/ðə wik stɑrts ɑn ˈsʌndeɪ/",
+   "pron": "week فيها /i/؛ Sunday الضغط على sun.",
+   "grammar": "on + يوم = في اليوم ده.",
+   "usage": "كلام عن تقسيم الأسبوع.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I have no time today.",
+   "ar": "معنديش وقت النهارده.",
+   "ipa": "/aɪ hæv noʊ taɪm təˈdeɪ/",
+   "pron": "no فيها /oʊ/؛ time فيها /aɪ/.",
+   "grammar": "no + اسم = مفيش.",
+   "usage": "اعتذار سريع عن طلب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "We wait for the train.",
+   "ar": "بنتظر القطر.",
+   "ipa": "/wi weɪt fər ðə treɪn/",
+   "pron": "wait فيها /eɪ/؛ train فيها /eɪ/.",
+   "grammar": "wait for + حاجة = ينتظرها.",
+   "usage": "في المحطة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "The train is late today.",
+   "ar": "القطر متأخر النهارده.",
+   "ipa": "/ðə treɪn ɪz leɪt təˈdeɪ/",
+   "pron": "train فيها /eɪ/؛ late فيها /eɪ/.",
+   "grammar": "is + late = متأخر.",
+   "usage": "في المحطة أو في التطبيق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "My watch is slow.",
+   "ar": "ساعتي متأخرة.",
+   "ipa": "/maɪ wɑtʃ ɪz sloʊ/",
+   "pron": "watch فيها /ɑ/؛ slow فيها /oʊ/.",
+   "grammar": "slow للوقت = متأخر.",
+   "usage": "لما الوقت مش مظبوط.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "This clock is fast.",
+   "ar": "الساعة دي مقدّمة.",
+   "ipa": "/ðɪs klɑk ɪz fæst/",
+   "pron": "clock فيها /ɑ/؛ fast فيها /æ/.",
+   "grammar": "fast للوقت = مقدّم.",
+   "usage": "في البيت أو في الشغل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I set the alarm for six.",
+   "ar": "بظبط المنبه على ستة.",
+   "ipa": "/aɪ sɛt ði əˈlɑrm fər sɪks/",
+   "pron": "alarm الضغط على larm؛ set فيها /ɛ/.",
+   "grammar": "set + حاجة + for + وقت.",
+   "usage": "قبل النوم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "How many hours do you sleep?",
+   "ar": "بتنام كام ساعة؟",
+   "ipa": "/haʊ ˈmɛni ˈaʊərz du ju slip/",
+   "pron": "hours فيها /aʊər/؛ sleep فيها /i/.",
+   "grammar": "How many + جمع = كام عدد.",
+   "usage": "سؤال عن روتين النوم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I sleep eight hours a night.",
+   "ar": "بنام تمان ساعات في الليلة.",
+   "ipa": "/aɪ slip eɪt ˈaʊərz ə naɪt/",
+   "pron": "eight آخره /t/؛ hours فيها /aʊər/.",
+   "grammar": "a night = في الليلة الواحدة.",
+   "usage": "عن عادة النوم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Time goes fast.",
+   "ar": "الوقت بيجري.",
+   "ipa": "/taɪm ɡoʊz fæst/",
+   "pron": "goes فيها /oʊ/؛ fast فيها /æ/.",
+   "grammar": "المضارع البسيط للحقيقة العامة.",
+   "usage": "تعليق عام على الوقت.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I will see you in an hour.",
+   "ar": "هشوفك بعد ساعة.",
+   "ipa": "/aɪ wɪl si ju ɪn ən ˈaʊər/",
+   "pron": "hour الحرف h صامت؛ will فيها /ɪ/.",
+   "grammar": "in + مدة = بعد المدة دي.",
+   "usage": "قبل ما تقفل المكالمة.",
+   "level": "A1"
+  }
+ ]
+}
