@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2190,
+  "total": 2230,
   "topics": [
     {
       "id": "greetings",
@@ -175,11 +175,11 @@
       "titleEn": "Feelings and opinions",
       "icon": "💬",
       "file": "data/feelings.json",
-      "count": 67,
+      "count": 107,
       "levels": {
         "A1": 25,
         "A2": 18,
-        "B1": 16,
+        "B1": 56,
         "B2": 8
       }
     },

@@ -1,0 +1,409 @@
+{
+ "id": "feelings",
+ "topic": "feelings",
+ "title": "مشاعر وأحاسيس",
+ "source": "agent",
+ "level": "B1",
+ "sentences": [
+  {
+   "id": "fe-b1-1",
+   "en": "I've been feeling down all week.",
+   "ar": "حاسس إني مكتئب طول الأسبوع.",
+   "ipa": "/aɪv bɪn ˈfilɪŋ daʊn ɔl wik/",
+   "pron": "down /daʊn/؛ feeling /ˈfilɪŋ/.",
+   "grammar": "have been + ing للمدة.",
+   "usage": "كلام عن المزاج.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-2",
+   "en": "I'm a bit stressed about the exam.",
+   "ar": "متوتر شوية من الامتحان.",
+   "ipa": "/aɪm ə bɪt strɛst əˈbaʊt ði ɪɡˈzæm/",
+   "pron": "stressed /strɛst/؛ exam /ɪɡˈzæm/.",
+   "grammar": "stressed about + سبب.",
+   "usage": "قبل امتحان.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-3",
+   "en": "Hearing that really cheered me up.",
+   "ar": "سماع الكلام ده فرّحني بجد.",
+   "ipa": "/ˈhɪrɪŋ ðæt ˈrɪli tʃɪrd mi ʌp/",
+   "pron": "cheered up بتتلزق؛ hearing /ˈhɪrɪŋ/.",
+   "grammar": "cheer up = يفرّح.",
+   "usage": "لما تسمع خبر حلو.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-4",
+   "en": "I'm over the moon about the job.",
+   "ar": "طاير من الفرح بالشغل الجديد.",
+   "ipa": "/aɪm ˈoʊvɚ ðə mun əˈbaʊt ðə dʒɑb/",
+   "pron": "moon /mun/؛ job /dʒɑb/.",
+   "grammar": "over the moon = فرحان جدًا.",
+   "usage": "تهنئة.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-5",
+   "en": "I get nervous before speaking in public.",
+   "ar": "بتوتر قبل ما أتكلم قدام ناس.",
+   "ipa": "/aɪ ɡɛt ˈnɝvəs bɪˈfɔr ˈspikɪŋ ɪn ˈpʌblɪk/",
+   "pron": "nervous /ˈnɝvəs/؛ public /ˈpʌblɪk/.",
+   "grammar": "get + صفة = يبقى.",
+   "usage": "كلام عن الخوف.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-6",
+   "en": "I'm worried about my mother's health.",
+   "ar": "قلقان على صحة أمي.",
+   "ipa": "/aɪm ˈwɝid əˈbaʊt maɪ ˈmʌðɚz hɛlθ/",
+   "pron": "worried /ˈwɝid/؛ health /hɛlθ/.",
+   "grammar": "worried about + شخص/شيء.",
+   "usage": "قلق عائلي.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-7",
+   "en": "I feel much better after that walk.",
+   "ar": "حاسس إني أحسن بكتير بعد المشي ده.",
+   "ipa": "/aɪ fil mʌtʃ ˈbɛtɚ ˈæftɚ ðæt wɔk/",
+   "pron": "better /ˈbɛtɚ/؛ walk /wɔk/.",
+   "grammar": "feel + صفة.",
+   "usage": "بعد رياضة.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-8",
+   "en": "I'm exhausted, I need to sleep.",
+   "ar": "مرهق، محتاج أنام.",
+   "ipa": "/aɪm ɪɡˈzɔstɪd aɪ nid tə slip/",
+   "pron": "exhausted الضغط على ZAUS.",
+   "grammar": "need to + مصدر.",
+   "usage": "تعب.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-9",
+   "en": "It's hard to stay positive these days.",
+   "ar": "صعب تفضل متفائل الأيام دي.",
+   "ipa": "/ɪts hɑrd tə steɪ ˈpɑzətɪv ðiz deɪz/",
+   "pron": "positive الضغط على POS؛ hard /hɑrd/.",
+   "grammar": "it's hard to + مصدر.",
+   "usage": "كلام عام.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-10",
+   "en": "I'm proud of what you did.",
+   "ar": "فخور باللي عملته.",
+   "ipa": "/aɪm praʊd əv wʌt ju dɪd/",
+   "pron": "proud /praʊd/؛ did /dɪd/.",
+   "grammar": "proud of + شيء.",
+   "usage": "تشجيع.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-11",
+   "en": "I'm disappointed with the result.",
+   "ar": "مخيبة أملي في النتيجة.",
+   "ipa": "/aɪm ˌdɪsəˈpɔɪntɪd wɪθ ðə rɪˈzʌlt/",
+   "pron": "disappointed الضغط على POINT.",
+   "grammar": "disappointed with + شيء.",
+   "usage": "تقييم.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-12",
+   "en": "I feel lonely in this city.",
+   "ar": "حاسس بالوحدة في المدينة دي.",
+   "ipa": "/aɪ fil ˈloʊnli ɪn ðɪs ˈsɪti/",
+   "pron": "lonely /ˈloʊnli/؛ city /ˈsɪti/.",
+   "grammar": "feel + صفة + مكان.",
+   "usage": "كلام شخصي.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-13",
+   "en": "I'm grateful for your help.",
+   "ar": "ممتن لمساعدتك.",
+   "ipa": "/aɪm ˈɡreɪtfəl fɚ jɔr hɛlp/",
+   "pron": "grateful /ˈɡreɪtfəl/؛ help /hɛlp/.",
+   "grammar": "grateful for + اسم.",
+   "usage": "شكر.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-14",
+   "en": "I was scared when the lights went out.",
+   "ar": "خفت لما النور قطع.",
+   "ipa": "/aɪ wəz skɛrd wɛn ðə laɪts wɛnt aʊt/",
+   "pron": "scared /skɛrd/؛ went out بتتلزق.",
+   "grammar": "when + past simple.",
+   "usage": "موقف مفاجئ.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-15",
+   "en": "I'm embarrassed about yesterday.",
+   "ar": "محرج من اللي حصل امبارح.",
+   "ipa": "/aɪm ɪmˈbɛrəst əˈbaʊt ˈjɛstɚdeɪ/",
+   "pron": "embarrassed الضغط على BAR.",
+   "grammar": "embarrassed about + شيء.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-16",
+   "en": "I'm in a good mood today.",
+   "ar": "مزاجي حلو النهارده.",
+   "ipa": "/aɪm ɪn ə ɡʊd mud təˈdeɪ/",
+   "pron": "mood /mud/؛ good /ɡʊd/.",
+   "grammar": "in a good mood = مزاجه حلو.",
+   "usage": "كلام عادي.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-17",
+   "en": "He seems upset about something.",
+   "ar": "شكله زعلان من حاجة.",
+   "ipa": "/hi simz ʌpˈsɛt əˈbaʊt ˈsʌmθɪŋ/",
+   "pron": "upset /ʌpˈsɛt/؛ seems /simz/.",
+   "grammar": "seem + صفة = شكله.",
+   "usage": "ملاحظة.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-18",
+   "en": "I can't stop laughing at that video.",
+   "ar": "مش قادر أبطل ضحك على الفيديو ده.",
+   "ipa": "/aɪ kænt stɑp ˈlæfɪŋ æt ðæt ˈvɪdioʊ/",
+   "pron": "laughing /ˈlæfɪŋ/؛ video /ˈvɪdioʊ/.",
+   "grammar": "stop + ing.",
+   "usage": "ضحك.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-19",
+   "en": "I'm tired of hearing the same excuse.",
+   "ar": "زهقت من نفس العذر.",
+   "ipa": "/aɪm taɪɚd əv ˈhɪrɪŋ ðə seɪm ɪkˈskjuz/",
+   "pron": "tired /taɪɚd/؛ excuse /ɪkˈskjuz/.",
+   "grammar": "tired of + ing.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-20",
+   "en": "I feel safe when you're here.",
+   "ar": "حاسس بالأمان وإنت هنا.",
+   "ipa": "/aɪ fil seɪf wɛn jʊr hir/",
+   "pron": "safe /seɪf/؛ here /hir/.",
+   "grammar": "when + جملة.",
+   "usage": "كلام قريب.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-21",
+   "en": "I'm curious about what happened.",
+   "ar": "فضولي أعرف إيه اللي حصل.",
+   "ipa": "/aɪm ˈkjʊriəs əˈbaʊt wʌt ˈhæpənd/",
+   "pron": "curious /ˈkjʊriəs/؛ happened /ˈhæpənd/.",
+   "grammar": "curious about + شيء.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-22",
+   "en": "I get angry when people are late.",
+   "ar": "بتعصب لما الناس تتأخر.",
+   "ipa": "/aɪ ɡɛt ˈæŋɡri wɛn ˈpipəl ɚ leɪt/",
+   "pron": "angry /ˈæŋɡri/؛ late /leɪt/.",
+   "grammar": "get + صفة للمزاج.",
+   "usage": "كلام عن الطبع.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-23",
+   "en": "She was moved by the message.",
+   "ar": "الرسالة أثرت فيها.",
+   "ipa": "/ʃi wəz muvd baɪ ðə ˈmɛsɪdʒ/",
+   "pron": "moved /muvd/؛ message /ˈmɛsɪdʒ/.",
+   "grammar": "was moved = اتأثر.",
+   "usage": "رسالة مؤثرة.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-24",
+   "en": "I'm a little jealous, honestly.",
+   "ar": "حاسس بغيرة شوية بصراحة.",
+   "ipa": "/aɪm ə ˈlɪtəl ˈdʒɛləs ˈɑnəstli/",
+   "pron": "jealous /ˈdʒɛləs/؛ honestly /ˈɑnəstli/.",
+   "grammar": "a little + صفة.",
+   "usage": "كلام صريح.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-25",
+   "en": "I'm relieved it's finally over.",
+   "ar": "ارتحت إنه خلص أخيرًا.",
+   "ipa": "/aɪm rɪˈlivd ɪts ˈfaɪnəli ˈoʊvɚ/",
+   "pron": "relieved /rɪˈlivd/؛ finally /ˈfaɪnəli/.",
+   "grammar": "relieved + جملة.",
+   "usage": "بعد موقف صعب.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-26",
+   "en": "I feel guilty for forgetting her birthday.",
+   "ar": "حاسس بالذنب إني نسيت عيد ميلادها.",
+   "ipa": "/aɪ fil ˈɡɪlti fɚ fɚˈɡɛtɪŋ hɚ ˈbɝθdeɪ/",
+   "pron": "guilty /ˈɡɪlti/؛ birthday /ˈbɝθdeɪ/.",
+   "grammar": "guilty for + ing.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-27",
+   "en": "I'm hopeful about next year.",
+   "ar": "متفائل بالسنة الجاية.",
+   "ipa": "/aɪm ˈhoʊpfəl əˈbaʊt nɛkst jɪr/",
+   "pron": "hopeful /ˈhoʊpfəl/؛ year /jɪr/.",
+   "grammar": "hopeful about + شيء.",
+   "usage": "كلام عن المستقبل.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-28",
+   "en": "I'm confused about what to do next.",
+   "ar": "مشوش مش عارف أعمل إيه بعد كده.",
+   "ipa": "/aɪm kənˈfjuzd əˈbaʊt wʌt tə du nɛkst/",
+   "pron": "confused /kənˈfjuzd/؛ next /nɛkst/.",
+   "grammar": "confused about + سؤال.",
+   "usage": "قرار صعب.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-29",
+   "en": "I was surprised to see him there.",
+   "ar": "اتفاجئت إني شفته هناك.",
+   "ipa": "/aɪ wəz sɚˈpraɪzd tə si hɪm ðɛr/",
+   "pron": "surprised الضغط على PRIZED.",
+   "grammar": "surprised to + مصدر.",
+   "usage": "موقف مفاجئ.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-30",
+   "en": "I feel calm when I listen to music.",
+   "ar": "بحس بهدوء لما أسمع موسيقى.",
+   "ipa": "/aɪ fil kɑm wɛn aɪ ˈlɪsən tə ˈmjuzɪk/",
+   "pron": "calm /kɑm/؛ music /ˈmjuzɪk/.",
+   "grammar": "when + present simple.",
+   "usage": "روتين يومي.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-31",
+   "en": "I'm bored with this routine.",
+   "ar": "زهقت من الروتين ده.",
+   "ipa": "/aɪm bɔrd wɪθ ðɪs ruˈtin/",
+   "pron": "bored /bɔrd/؛ routine /ruˈtin/.",
+   "grammar": "bored with + شيء.",
+   "usage": "كلام عن الشغل.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-32",
+   "en": "I'm happy for you, really.",
+   "ar": "فرحان لك بجد.",
+   "ipa": "/aɪm ˈhæpi fɚ ju ˈrɪli/",
+   "pron": "happy /ˈhæpi/؛ really /ˈrɪli/.",
+   "grammar": "happy for + شخص.",
+   "usage": "تهنئة.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-33",
+   "en": "I'm scared of making the wrong choice.",
+   "ar": "خايف أختار غلط.",
+   "ipa": "/aɪm skɛrd əv ˈmeɪkɪŋ ðə rɔŋ tʃɔɪs/",
+   "pron": "choice /tʃɔɪs/؛ scared /skɛrd/.",
+   "grammar": "scared of + ing.",
+   "usage": "قرار مهم.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-34",
+   "en": "I felt left out at the party.",
+   "ar": "حسيت إني بره الجو في الحفلة.",
+   "ipa": "/aɪ fɛlt lɛft aʊt æt ðə ˈpɑrti/",
+   "pron": "left out بتتلزق؛ party /ˈpɑrti/.",
+   "grammar": "feel + صفة.",
+   "usage": "موقف اجتماعي.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-35",
+   "en": "I need some time alone.",
+   "ar": "محتاج وقت لوحدي.",
+   "ipa": "/aɪ nid sʌm taɪm əˈloʊn/",
+   "pron": "alone /əˈloʊn/؛ time /taɪm/.",
+   "grammar": "need + اسم.",
+   "usage": "طلب مساحة.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-36",
+   "en": "I'm excited about the trip.",
+   "ar": "متحمس للسفرة.",
+   "ipa": "/aɪm ɪkˈsaɪtɪd əˈbaʊt ðə trɪp/",
+   "pron": "excited الضغط على CI؛ trip /trɪp/.",
+   "grammar": "excited about + شيء.",
+   "usage": "قبل سفر.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-37",
+   "en": "I'm upset that nobody told me.",
+   "ar": "زعلان إن محدش قالي.",
+   "ipa": "/aɪm ʌpˈsɛt ðæt ˈnoʊbədi toʊld mi/",
+   "pron": "upset /ʌpˈsɛt/؛ nobody /ˈnoʊbədi/.",
+   "grammar": "upset that + جملة.",
+   "usage": "زعل.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-38",
+   "en": "I'm feeling better than yesterday.",
+   "ar": "حاسس إني أحسن من امبارح.",
+   "ipa": "/aɪm ˈfilɪŋ ˈbɛtɚ ðæn ˈjɛstɚdeɪ/",
+   "pron": "better /ˈbɛtɚ/؛ than /ðæn/.",
+   "grammar": "مقارنة er + than.",
+   "usage": "بعد تعب.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-39",
+   "en": "I can't hide how I feel.",
+   "ar": "مش قادر أخبي إحساسي.",
+   "ipa": "/aɪ kænt haɪd haʊ aɪ fil/",
+   "pron": "hide /haɪd/؛ feel /fil/.",
+   "grammar": "can't + فعل.",
+   "usage": "كلام صريح.",
+   "level": "B1"
+  },
+  {
+   "id": "fe-b1-40",
+   "en": "Talking to you always helps.",
+   "ar": "الكلام معاك بيساعد دايمًا.",
+   "ipa": "/ˈtɔkɪŋ tə ju ˈɔlweɪz hɛlps/",
+   "pron": "talking /ˈtɔkɪŋ/؛ always /ˈɔlweɪz/.",
+   "grammar": "ing كفاعل للجملة.",
+   "usage": "شكر.",
+   "level": "B1"
+  }
+ ]
+}
