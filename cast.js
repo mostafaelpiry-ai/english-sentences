@@ -81,6 +81,86 @@ const CAST = {
     bottom: '#3b6ea8', bottomShade: '#2d5684', bottomStyle: 'jeans',
     shoe: '#f0b24a', shoeShade: '#cf9134',
     rightProp: 'headset', leftProp: 'none'
+  },
+  yuki: {
+    ar: 'يوكي', en: 'Yuki',
+    skin: '#f8d3b4', skinShade: '#eabd9a', skinDark: '#d29a76', blush: '#f0a08f',
+    hair: 'bob', hairColor: '#20222b', hairShade: '#12141a',
+    top: '#3a4f8a', topShade: '#2c3d6c', topLight: '#5570b0', topStyle: 'kimono',
+    accent: '#d8b45a',
+    bottom: '#2f3648', bottomShade: '#232a38', bottomStyle: 'pants',
+    shoe: '#f4f0e6', shoeShade: '#d8d0be',
+    rightProp: 'fan', leftProp: 'none'
+  },
+  priya: {
+    ar: 'بريا', en: 'Priya',
+    skin: '#a9714b', skinShade: '#94603d', skinDark: '#7c4d2d', blush: '#c4715a',
+    hair: 'braid', hairColor: '#241a18', hairShade: '#150f0e',
+    top: '#d94f70', topShade: '#b93a58', topLight: '#f07795', topStyle: 'sari',
+    accent: '#f0c14e',
+    bottom: '#d94f70', bottomShade: '#b93a58', bottomStyle: 'skirt',
+    shoe: '#e8b4c8', shoeShade: '#c98ba6',
+    rightProp: 'diya', leftProp: 'none'
+  },
+  dmitri: {
+    ar: 'ديمتري', en: 'Dmitri',
+    skin: '#f2c6a6', skinShade: '#e0ae8c', skinDark: '#c48f6d', blush: '#e39482',
+    hair: 'short', hairColor: '#4a3a2e', hairShade: '#362a20',
+    hat: 'ushanka', hatColor: '#6b4a33', hatShade: '#8a6a4d',
+    top: '#3f4b63', topShade: '#313a4d', topLight: '#5a6a86', topStyle: 'coat',
+    bottom: '#2f3746', bottomShade: '#242b37', bottomStyle: 'pants',
+    shoe: '#2b2f38', shoeShade: '#1d2026',
+    rightProp: 'doll', leftProp: 'none'
+  },
+  tyler: {
+    ar: 'تايلر', en: 'Tyler',
+    skin: '#7a4a2f', skinShade: '#683c25', skinDark: '#54301d', blush: '#a9603f',
+    hair: 'short', hairColor: '#241a16', hairShade: '#150f0d',
+    hat: 'cap', hatColor: '#d13b3b', hatShade: '#a92c2c',
+    top: '#2f5f9e', topShade: '#244c80', topLight: '#4a7fbe', topStyle: 'hoodie',
+    bottom: '#3f5f8a', bottomShade: '#32506f', bottomStyle: 'jeans',
+    shoe: '#f2f4f8', shoeShade: '#cfd6e2',
+    rightProp: 'basketball', leftProp: 'none'
+  },
+  rafael: {
+    ar: 'رافاييل', en: 'Rafael',
+    skin: '#c98a58', skinShade: '#b47646', skinDark: '#96602f', blush: '#d9765a',
+    hair: 'curly', hairColor: '#2a1d17', hairShade: '#1a110d',
+    top: '#f2c94c', topShade: '#d8ab2c', topLight: '#ffe082', topStyle: 'jersey',
+    accent: '#1f6b3a',
+    bottom: '#1f9d55', bottomShade: '#177a41', bottomStyle: 'pants',
+    shoe: '#f2c94c', shoeShade: '#d8ab2c',
+    rightProp: 'football', leftProp: 'none'
+  },
+  amelie: {
+    ar: 'أميلي', en: 'Amélie',
+    skin: '#f6cdb0', skinShade: '#e4b693', skinDark: '#c99a76', blush: '#ee9b88',
+    hair: 'bun', hairColor: '#8a5a34', hairShade: '#6b4324',
+    hat: 'beret', hatColor: '#c0392b', hatShade: '#96291d',
+    top: '#f4f6fa', topShade: '#d9dfea', topLight: '#ffffff', topStyle: 'striped',
+    bottom: '#2c3c58', bottomShade: '#22304a', bottomStyle: 'skirt',
+    shoe: '#2b2f38', shoeShade: '#1d2026',
+    rightProp: 'none', leftProp: 'baguette'
+  },
+  chidi: {
+    ar: 'تشيدي', en: 'Chidi',
+    skin: '#6b4326', skinShade: '#5a3720', skinDark: '#472a17', blush: '#9c5a3a',
+    hair: 'buzz', hairColor: '#1a1310', hairShade: '#0e0a08',
+    hat: 'wrap', hatColor: '#1f8a5b', hatShade: '#166a45',
+    top: '#e07b39', topShade: '#c2642a', topLight: '#f19a5c', topStyle: 'dashiki',
+    accent: '#2f6f4a',
+    bottom: '#2f3b52', bottomShade: '#242d3f', bottomStyle: 'pants',
+    shoe: '#8a5a34', shoeShade: '#6b4324',
+    rightProp: 'drum', leftProp: 'none'
+  },
+  minjun: {
+    ar: 'مين-جون', en: 'Min-jun',
+    skin: '#f4c9a5', skinShade: '#e2b48c', skinDark: '#c9946b', blush: '#ee9d8a',
+    hair: 'short', hairColor: '#1c1e26', hairShade: '#0f1116',
+    top: '#5f6b46', topShade: '#4a5436', topLight: '#7d8a5e', topStyle: 'bomber',
+    bottom: '#3f5f8a', bottomShade: '#32506f', bottomStyle: 'jeans',
+    shoe: '#f2f4f8', shoeShade: '#cfd6e2',
+    rightProp: 'camera', leftProp: 'none'
   }
 };
 
@@ -160,7 +240,13 @@ function hairSVG(c, state) {
     headband: `<path d="M120 46 c-19 0 -33 13 -34 33 c-1 10 2 18 5 24 l6 -6 c-2 -8 -2 -16 0 -22 c4 -10 12 -15 23 -15 c11 0 19 5 23 15 c2 6 2 14 0 22 l6 6 c3 -6 6 -14 5 -24 c-1 -20 -15 -33 -34 -33 z" fill="${c.hairColor}" ${OL}/>
       <circle cx="88" cy="66" r="9" fill="${c.hairColor}" ${OL}/><circle cx="152" cy="66" r="9" fill="${c.hairColor}" ${OL}/>`,
     long: `<path d="M120 44 c-22 0 -36 15 -37 36 c-1 14 1 26 3 34 c-6 8 -8 18 -6 28 l14 2 c-2 -12 0 -22 4 -28 l2 0 c-2 8 -1 16 1 22 l14 -2 c-2 -10 -1 -20 2 -26 c3 6 4 16 2 26 l14 2 c2 -6 3 -14 1 -22 l2 0 c4 6 6 16 4 28 l14 -2 c2 -10 0 -20 -6 -28 c2 -8 4 -20 3 -34 c-1 -21 -15 -36 -37 -36 z" fill="${c.hairColor}" ${OL}/>`,
-    buzz: `<path d="M120 48 c-18 0 -31 12 -32 31 c0 6 1 11 3 15 c2 -10 4 -18 8 -22 c5 -6 12 -9 21 -9 c9 0 16 3 21 9 c4 4 6 12 8 22 c2 -4 3 -9 3 -15 c-1 -19 -14 -31 -32 -31 z" fill="${c.hairColor}" ${OL}/>`
+    buzz: `<path d="M120 48 c-18 0 -31 12 -32 31 c0 6 1 11 3 15 c2 -10 4 -18 8 -22 c5 -6 12 -9 21 -9 c9 0 16 3 21 9 c4 4 6 12 8 22 c2 -4 3 -9 3 -15 c-1 -19 -14 -31 -32 -31 z" fill="${c.hairColor}" ${OL}/>`,
+    bob: `<path d="M120 42 c-24 0 -38 16 -38 38 c0 13 2 24 7 31 l12 -3 c-5 -12 -6 -25 -3 -34 c4 -10 13 -16 22 -16 c9 0 18 6 22 16 c3 9 2 22 -3 34 l12 3 c5 -7 7 -18 7 -31 c0 -22 -14 -38 -38 -38 z" fill="${c.hairColor}" ${OL}/>`,
+    braid: `<path d="M120 42 c-23 0 -37 15 -37 37 c0 12 2 22 6 29 l8 -2 c-3 -11 -3 -23 -1 -31 c4 -10 12 -15 24 -15 c12 0 20 5 24 15 c2 8 2 20 -1 31 l8 2 c4 -7 6 -17 6 -29 c0 -22 -14 -37 -37 -37 z" fill="${c.hairColor}" ${OL}/>
+      <g fill="${c.hairColor}" ${OL}>
+        <circle cx="150" cy="108" r="6.6"/><circle cx="153" cy="121" r="5.9"/><circle cx="155" cy="133" r="5.2"/><circle cx="156" cy="144" r="4.6"/>
+      </g>`,
+    bun: `<circle cx="120" cy="36" r="13" fill="${c.hairColor}" ${OL}/><path d="M120 44 c-20 0 -34 14 -34 35 c0 11 2 20 5 26 l7 -3 c-2 -9 -2 -19 0 -26 c4 -9 12 -14 22 -14 c10 0 18 5 22 14 c2 7 2 17 0 26 l7 3 c3 -6 5 -15 5 -26 c0 -21 -14 -35 -34 -35 z" fill="${c.hairColor}" ${OL}/>`
   }[c.hair] || '';
 
   const fringe = c.hair === 'long'
@@ -178,7 +264,8 @@ function hairSVG(c, state) {
     <ellipse cx="120" cy="88" rx="29" ry="31" fill="${c.skin}" ${OL}/>
     ${faceSVG(c, state)}
     ${fringe}
-    ${band}`;
+    ${band}
+    ${hatSVG(c)}`;
 }
 
 /* ---------------- سماعة على الجنب (مش على الوش) ---------------- */
@@ -193,6 +280,34 @@ function headsetSVG(c) {
     <path d="M155 99 q-2 13 -12 16" fill="none" stroke="#4a5262" stroke-width="2.8" stroke-linecap="round"/>
     <circle cx="141" cy="116" r="3.4" fill="#4a5262" ${OL} stroke-width="1.6"/>
   </g>`;
+}
+
+/* ---------------- قبعات وأغطية راس ---------------- */
+function hatSVG(c) {
+  const OL = `stroke="${LINE}" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"`;
+  if (c.hat === 'ushanka') {
+    return `<path d="M120 38 c-23 0 -38 14 -38 30 l0 5 l76 0 l0 -5 c0 -16 -15 -30 -38 -30 z" fill="${c.hatColor}" ${OL}/>
+      <rect x="80" y="66" width="80" height="12" rx="6" fill="${c.hatShade}" ${OL}/>
+      <path d="M82 72 q-7 12 -2 24 q11 3 15 -4 q-6 -8 -6 -20 z" fill="${c.hatColor}" ${OL}/>
+      <path d="M158 72 q7 12 2 24 q-11 3 -15 -4 q6 -8 6 -20 z" fill="${c.hatColor}" ${OL}/>`;
+  }
+  if (c.hat === 'cap') {
+    return `<path d="M120 42 c-20 0 -34 13 -34 29 l68 0 c0 -16 -14 -29 -34 -29 z" fill="${c.hatColor}" ${OL}/>
+      <path d="M86 71 q34 -7 68 0 l0 5 q-34 -7 -68 0 z" fill="${c.hatShade}" ${OL}/>
+      <path d="M152 70 q26 2 31 11 q-2 6 -11 6 q-14 0 -21 -11 z" fill="${c.hatShade}" ${OL}/>
+      <circle cx="120" cy="46" r="3" fill="${c.hatShade}"/>`;
+  }
+  if (c.hat === 'beret') {
+    return `<ellipse cx="118" cy="52" rx="35" ry="18" transform="rotate(-8 118 52)" fill="${c.hatColor}" ${OL}/>
+      <circle cx="130" cy="34" r="4.2" fill="${c.hatShade}" ${OL} stroke-width="1.6"/>
+      <path d="M86 62 q32 -7 64 2" stroke="${c.hatShade}" stroke-width="3" fill="none"/>`;
+  }
+  if (c.hat === 'wrap') {
+    return `<path d="M120 30 c-22 0 -36 12 -36 26 c0 8 6 14 14 16 c-2 -10 4 -18 14 -20 l16 0 c10 2 16 10 14 20 c8 -2 14 -8 14 -16 c0 -14 -14 -26 -36 -26 z" fill="${c.hatColor}" ${OL}/>
+      <path d="M92 52 q28 -12 56 0" stroke="${c.hatShade}" stroke-width="3" fill="none"/>
+      <path d="M94 63 q26 -10 52 0" stroke="${c.hatShade}" stroke-width="2.6" fill="none"/>`;
+  }
+  return '';
 }
 
 /* ---------------- الرجلين / الجيبة / البنطلون ---------------- */
@@ -264,6 +379,50 @@ function torsoSVG(c) {
       <clipPath id="stripeClip"><path d="M120 126 c-16 0 -29 6 -31 18 l-4 50 q-1 11 10 12 l50 0 q11 -1 10 -12 l-4 -50 c-2 -12 -15 -18 -31 -18 z"/></clipPath>
       <path d="M109 122 q11 8 22 0 l-1 7 q-10 5 -20 0 z" fill="${c.topShade}" ${OL} stroke-width="2"/>`;
   }
+  if (c.topStyle === 'kimono') {
+    return `${base}
+      <path d="M120 128 l-20 10 l20 26 l20 -26 z" fill="${c.topLight}" ${OL}/>
+      <path d="M120 129 l-8 6 l8 12 l8 -12 z" fill="${c.skin}" ${OL} stroke-width="1.6"/>
+      <rect x="84" y="166" width="72" height="15" rx="4" fill="${c.accent}" ${OL}/>
+      <path d="M120 172 l0 9" stroke="${c.topShade}" stroke-width="2"/>`;
+  }
+  if (c.topStyle === 'sari') {
+    return `${base}
+      <path d="M120 126 c-16 0 -29 6 -31 18 l-4 50 q-1 11 10 12 l25 0 l0 -80 z" fill="${c.top}" ${OL}/>
+      <path d="M120 126 q24 6 30 22 l-8 42 q-10 -34 -22 -44 z" fill="${c.accent}" ${OL}/>
+      <path d="M92 152 q28 8 56 0" stroke="${c.topShade}" stroke-width="2" fill="none" opacity=".8"/>`;
+  }
+  if (c.topStyle === 'coat') {
+    return `${base}
+      <path d="M89 194 l62 0 l0 14 l-62 0 z" fill="${c.top}" ${OL}/>
+      <path d="M120 128 c-8 0 -15 2 -20 6 l-3 24 l23 0 z" fill="${c.topLight}" opacity=".95" ${OL}/>
+      <path d="M120 128 c8 0 15 2 20 6 l3 24 l-23 0 z" fill="${c.topLight}" opacity=".95" ${OL}/>
+      <path d="M100 126 q20 10 40 0 l0 9 q-20 9 -40 0 z" fill="#cfd8e6" ${OL}/>
+      <circle cx="120" cy="172" r="2.6" fill="${c.topShade}"/><circle cx="120" cy="186" r="2.6" fill="${c.topShade}"/>`;
+  }
+  if (c.topStyle === 'jersey') {
+    return `${base}
+      <path d="M109 122 q11 8 22 0 l-1 7 q-10 5 -20 0 z" fill="${c.topShade}" ${OL} stroke-width="2"/>
+      <path d="M88 142 l7 0 M145 142 l7 0" stroke="${c.accent}" stroke-width="4" stroke-linecap="round"/>
+      <path d="M92 192 q28 7 56 0" stroke="${c.accent}" stroke-width="4" fill="none"/>
+      <text x="120" y="184" text-anchor="middle" font-size="25" font-weight="800" fill="${c.accent}" font-family="system-ui,sans-serif">10</text>`;
+  }
+  if (c.topStyle === 'dashiki') {
+    return `${base}
+      <path d="M109 122 q11 8 22 0 l-1 7 q-10 5 -20 0 z" fill="${c.topShade}" ${OL} stroke-width="2"/>
+      <g fill="${c.accent}" opacity=".92">
+        <path d="M103 150 l6 -7 l6 7 l-6 7 z"/><path d="M125 150 l6 -7 l6 7 l-6 7 z"/>
+        <path d="M114 168 l6 -7 l6 7 l-6 7 z"/>
+        <path d="M99 178 l5 -6 l5 6 l-5 6 z"/><path d="M131 178 l5 -6 l5 6 l-5 6 z"/>
+      </g>`;
+  }
+  if (c.topStyle === 'bomber') {
+    return `${base}
+      <path d="M100 128 q20 10 40 0 l0 8 q-20 9 -40 0 z" fill="${c.topLight}" ${OL}/>
+      <rect x="88" y="192" width="64" height="11" rx="4" fill="${c.topShade}" ${OL}/>
+      <path d="M120 138 l0 54" stroke="${c.topShade}" stroke-width="2.2"/>
+      <circle cx="120" cy="160" r="2.6" fill="#eef4ff"/>`;
+  }
   /* jacket: جاكيت مفتوح فوق تيشيرت */
   return `${base}
     <path d="M120 128 c-7 0 -13 2 -18 5 l-3 58 q0 8 8 8 l6 0 z" fill="${c.topLight}" opacity=".9" ${OL}/>
@@ -317,6 +476,53 @@ function propSVG(kind, x, y, rot = 0) {
       <circle cx="${x}" cy="${y - 3}" r="6" fill="none" stroke="#e9d9a8" stroke-width="1.8"/>
       <path d="M${x - 8} ${y + 9} h16" stroke="#e9d9a8" stroke-width="1.8"/>`);
   }
+  if (kind === 'baguette') {
+    return wrap(`<ellipse cx="${x}" cy="${y}" rx="8.5" ry="21" fill="#d9a45b" ${OL}/>
+      <path d="M${x - 5} ${y - 12} l10 6 M${x - 6} ${y - 3} l11 6 M${x - 5} ${y + 6} l10 6" stroke="#b07d3a" stroke-width="2" fill="none" stroke-linecap="round"/>`);
+  }
+  if (kind === 'fan') {
+    return wrap(`<path d="M${x} ${y + 8} L${x - 28} ${y - 14} a32 32 0 0 1 56 0 Z" fill="#f4f6fa" ${OL}/>
+      <path d="M${x} ${y + 8} L${x - 28} ${y - 14} a32 32 0 0 1 28 -7 Z" fill="#d94f70" ${OL}/>
+      <path d="M${x} ${y + 8} L${x - 18} ${y - 21} M${x} ${y + 8} L${x - 6} ${y - 24} M${x} ${y + 8} L${x + 7} ${y - 24} M${x} ${y + 8} L${x + 19} ${y - 21}" stroke="#9aa4b4" stroke-width="1.5" fill="none"/>
+      <circle cx="${x}" cy="${y + 8}" r="3.6" fill="#d94f70" ${OL} stroke-width="1.6"/>`);
+  }
+  if (kind === 'diya') {
+    return wrap(`<path d="M${x - 15} ${y - 2} a15 10 0 0 0 30 0 z" fill="#c1663a" ${OL}/>
+      <path d="M${x - 15} ${y - 2} h30" stroke="#8f4526" stroke-width="2"/>
+      <path d="M${x - 15} ${y - 2} q15 6 30 0" stroke="#8f4526" stroke-width="1.4" fill="none" opacity=".45"/>
+      <path d="M${x} ${y - 17} q7.5 9 0 15 q-7.5 -6 0 -15 z" fill="#f7c948" ${OL} stroke-width="1.6"/>
+      <path d="M${x} ${y - 11} q3 5 0 8 q-3 -3 0 -8 z" fill="#fbe08a"/>`);
+  }
+  if (kind === 'doll') {
+    return wrap(`<path d="M${x} ${y - 20} c9 0 14 7 14 15 c0 9 -6 15 -14 15 c-8 0 -14 -6 -14 -15 c0 -8 5 -15 14 -15 z" fill="#e05a5a" ${OL}/>
+      <circle cx="${x}" cy="${y - 8}" r="7.6" fill="#f8f3e7" ${OL} stroke-width="1.8"/>
+      <circle cx="${x - 2.6}" cy="${y - 9}" r="1.1" fill="#3b3550"/><circle cx="${x + 2.6}" cy="${y - 9}" r="1.1" fill="#3b3550"/>
+      <path d="M${x - 2} ${y - 4.6} q2 1.8 4 0" stroke="#c0455f" stroke-width="1.3" fill="none" stroke-linecap="round"/>
+      <path d="M${x - 8} ${y + 4} q8 4 16 0" stroke="#f7c948" stroke-width="3" fill="none"/>`);
+  }
+  if (kind === 'basketball') {
+    return wrap(`<circle cx="${x}" cy="${y}" r="15" fill="#e07b39" ${OL}/>
+      <path d="M${x - 15} ${y} h30" stroke="#8f4526" stroke-width="2"/>
+      <path d="M${x} ${y - 15} v30" stroke="#8f4526" stroke-width="2"/>
+      <path d="M${x - 11} ${y - 11} q11 11 0 22 M${x + 11} ${y - 11} q-11 11 0 22" stroke="#8f4526" stroke-width="2" fill="none"/>`);
+  }
+  if (kind === 'football') {
+    return wrap(`<circle cx="${x}" cy="${y}" r="15" fill="#f4f6fa" ${OL}/>
+      <path d="M${x} ${y - 6.5} l6.2 4.5 l-2.4 7.3 l-7.6 0 l-2.4 -7.3 z" fill="#2c313a"/>
+      <path d="M${x - 15} ${y - 1} l4 -3 M${x + 15} ${y - 1} l-4 -3 M${x - 9} ${y + 12} l2 -4 M${x + 9} ${y + 12} l-2 -4" stroke="#2c313a" stroke-width="2.6" stroke-linecap="round"/>`);
+  }
+  if (kind === 'drum') {
+    return wrap(`<path d="M${x - 14} ${y - 16} L${x + 14} ${y - 16} L${x + 5} ${y} L${x + 14} ${y + 16} L${x - 14} ${y + 16} L${x - 5} ${y} Z" fill="#b5651d" ${OL}/>
+      <path d="M${x - 13} ${y - 13} l4 6 l-4 6 l4 6 M${x + 13} ${y - 13} l-4 6 l4 6 l-4 6" stroke="#f2e3c8" stroke-width="1.8" fill="none"/>
+      <path d="M${x - 14} ${y - 16} q14 -5 28 0" stroke="#8f4526" stroke-width="2.4" fill="none"/>`);
+  }
+  if (kind === 'camera') {
+    return wrap(`<rect x="${x - 16}" y="${y - 12}" width="32" height="24" rx="5" fill="#2c313a" ${OL}/>
+      <rect x="${x - 6}" y="${y - 16}" width="12" height="5" rx="2" fill="#3b4250" ${OL} stroke-width="1.6"/>
+      <circle cx="${x}" cy="${y}" r="8.4" fill="#8fb8e8" ${OL} stroke-width="1.8"/>
+      <circle cx="${x}" cy="${y}" r="4" fill="#3b6fa8"/>
+      <circle cx="${x + 11}" cy="${y - 6}" r="2" fill="#f7c948"/>`);
+  }
   if (kind === 'bubble') {
     return `<g transform="rotate(${rot} ${x} ${y})">
       <path d="M${x - 30} ${y - 26} l60 0 q7 0 7 7 l0 18 q0 7 -7 7 l-38 0 l-11 10 l0 -10 l-11 0 q-7 0 -7 -7 l0 -18 q0 -7 7 -7 z" fill="#fff" ${OL}/>
@@ -345,6 +551,7 @@ function armsSVG(c, state) {
 
   const leftProp = (kind) => {
     if (kind === 'book') return propSVG('book', 84, 158, -8);
+    if (kind === 'baguette') return propSVG('baguette', 82, 158, -22);
     return '';
   };
 
@@ -387,6 +594,13 @@ function armsSVG(c, state) {
     ${rp === 'globe' ? propSVG('globe', 176, 140, 0) : ''}
     ${rp === 'passport' ? propSVG('passport', 168, 148, -6) : ''}
     ${rp === 'bubble' ? propSVG('bubble', 186, 108, 0) : ''}
+    ${rp === 'fan' ? propSVG('fan', 170, 166, 8) : ''}
+    ${rp === 'diya' ? propSVG('diya', 201, 183, 0) : ''}
+    ${rp === 'doll' ? propSVG('doll', 174, 170, 0) : ''}
+    ${rp === 'basketball' ? propSVG('basketball', 176, 178, 0) : ''}
+    ${rp === 'football' ? propSVG('football', 176, 178, 0) : ''}
+    ${rp === 'drum' ? propSVG('drum', 174, 174, 0) : ''}
+    ${rp === 'camera' ? propSVG('camera', 170, 164, -6) : ''}
     ${hand(168, 176)}`;
 }
 

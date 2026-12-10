@@ -67,7 +67,7 @@
 <script type="module">
 import { CAST, charSVG, mountLipSync } from './cast2.js';
 
-const IDS = ['layla','kenji','mateo','aisha','david','maria','alex','oliver'];
+const IDS = Object.keys(CAST);
 
 document.getElementById('cast').innerHTML = IDS.map(id => {
   const c = CAST[id];
