@@ -4,7 +4,7 @@
 const LS = {
   fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
   srs: 'eng6k.srs', streak: 'eng6k.streak', interview: 'eng6k.interview',
-  grammar: 'eng6k.grammar', lessons: 'eng6k.lessons', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge', stats: 'eng6k.stats', goal: 'eng6k.goal', place: 'eng6k.place',
+  grammar: 'eng6k.grammar', lessons: 'eng6k.lessons', reading: 'eng6k.reading', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge', stats: 'eng6k.stats', goal: 'eng6k.goal', place: 'eng6k.place',
 };
 
 const state = {
@@ -30,6 +30,7 @@ const state = {
   interview: { track: 'general', answers: {}, ready: [], fav: [], sessions: [] },
   gr: { index: null, lessons: {}, progress: {}, loading: false },
   lessonIndex: null, lessonCache: {}, lessons: { done: [], last: '' }, lessonsLoaded: false,
+  reading: { index: null, texts: {}, done: {}, loaded: false },
   mine: [],           // جمل المستخدم نفسه — في localStorage بس، مش في data/
   pron: { index: null, progress: {}, loading: false },
   playRate: 1,        // سرعة النطق الحالية (0.7 / 1 / 1.25)
@@ -485,6 +486,7 @@ function render() {
   if (view === 'interview') return renderInterview(parts.slice(1).join('/'));
   if (view === 'grammar') return renderGrammar(parts.slice(1));
   if (view === 'path') return renderPath();
+  if (view === 'reading') return renderReadingRoute(parts.slice(1));
   if (view === 'lesson' && parts[1]) return renderLessonRoute(decodeURIComponent(parts[1]));
   if (view === 'mine') return renderMineRoute(parts.slice(1));
   if (view === 'pron') return renderPronRoute(parts.slice(1));
@@ -523,6 +525,7 @@ function renderHome() {
     <div class="topics" id="topicGrid">${visibleTopics().map(topicCard).join('')}</div>
     ${mineHomeCard()}
     ${lessonHomeCard()}
+    ${readingHomeCard()}
     ${grammarHomeCard()}
     ${goalHomeCard()}
     ${chHomeCard()}
@@ -4038,6 +4041,160 @@ async function renderLessonRoute(id) {
     saveLessons();
     location.hash = '#/path';
   };
+}
+
+/* ---------- قسم القراءة ---------- */
+function readingState() {
+  if (!state.reading.loaded) {
+    try { state.reading.done = JSON.parse(localStorage.getItem(LS.reading) || '{}') || {}; } catch (e) { state.reading.done = {}; }
+    state.reading.loaded = true;
+  }
+  return state.reading;
+}
+function saveReading() { localStorage.setItem(LS.reading, JSON.stringify(state.reading.done)); }
+async function loadReadingIndex() {
+  if (state.reading.index) return state.reading.index;
+  try { state.reading.index = await (await fetch('data/reading/index.json', { cache: 'no-cache' })).json(); } catch (e) { state.reading.index = null; }
+  return state.reading.index;
+}
+async function loadReadingText(id) {
+  if (state.reading.texts[id]) return state.reading.texts[id];
+  try { state.reading.texts[id] = await (await fetch('data/reading/' + encodeURIComponent(id) + '.json')).json(); } catch (e) { return null; }
+  return state.reading.texts[id];
+}
+function readingHomeCard() {
+  const st = readingState();
+  const n = Object.keys(st.done || {}).length;
+  return `<a class="gram-card" href="#/reading">
+    <span class="gc-icon">📖</span>
+    <span class="gc-body">
+      <span class="gc-title">القراءة</span>
+      <span class="gc-sub">نصوص قصيرة من الحياة + ترجمة كل فقرة + أسئلة فهم${n ? ' · خلصت ' + n : ''}</span>
+    </span>
+    <span class="gc-arrow">›</span>
+  </a>`;
+}
+async function renderReadingRoute(sub) {
+  const id = sub && sub[0];
+  if (id) return renderReadingText(decodeURIComponent(id));
+  setTab('');
+  setHeader('القراءة', 'اقرأ نص قصير، اسمع الفقرة، وجاوب على أسئلة الفهم', true);
+  main.innerHTML = '<div class="empty">بحمّل…</div>';
+  const idx = await loadReadingIndex();
+  if (!idx || !Array.isArray(idx.texts)) {
+    main.innerHTML = '<div class="empty"><span class="big">📖</span>مش قادر أحمّل النصوص. اتأكد إنك على النت وافتح التطبيق تاني.</div>';
+    return;
+  }
+  const st = readingState();
+  main.innerHTML = idx.texts.map(t => {
+    const sc = st.done[t.id];
+    return `<a class="lesson-row${sc ? ' done' : ''}" href="#/reading/${encodeURIComponent(t.id)}">
+      <span class="lstate">${sc ? Math.round((sc.correct / sc.total) * 100) + '%' : '▶'}</span>
+      <span class="lbody"><b>${esc(t.title)}</b>
+        <span class="lsub">${esc(t.titleEn)} · ${t.level} · ${t.minutes} دقايق · ${t.qs} أسئلة</span></span>
+      <span class="larrow">›</span>
+    </a>`;
+  }).join('') + '<p class="sticky-note">كل نص فيه ترجمة مصرية لكل فقرة، كلمات جديدة، وأسئلة بتصحح نفسها وتشرح ليه.</p>';
+}
+async function renderReadingText(id) {
+  setTab('');
+  main.innerHTML = '<div class="empty">بحمّل…</div>';
+  const t = await loadReadingText(id);
+  if (!t) {
+    setHeader('قراءة', '', true);
+    main.innerHTML = '<div class="empty"><span class="big">📖</span>النص مش موجود.</div>';
+    return;
+  }
+  setHeader(t.title, `${t.level} · ${t.minutes} دقايق`, true);
+  const st = readingState();
+  const prev = st.done[t.id];
+  main.innerHTML = `
+    <div class="lesson-head">
+      <div class="lmeta">${esc(t.titleEn)} · ${t.level}</div>
+      <p class="lgoal">اقرأ الفقرة بالإنجليزي، بعدها دوس «الترجمة» لو احتجت، واسمعها بالصوت اللي اخترته.</p>
+    </div>
+    <div id="readParas">
+      ${(t.paras || []).map((p, i) => `
+        <div class="para">
+          <div class="para-en" dir="ltr">${esc(p.en)}</div>
+          <div class="para-ar" id="paraAr${i}" hidden>${esc(p.ar)}</div>
+          <div class="para-acts">
+            <button class="mini" data-play="${i}">▶ اسمع</button>
+            <button class="mini" data-tr="${i}">الترجمة</button>
+          </div>
+        </div>`).join('')}
+    </div>
+    <h2 class="sec">كلمات مهمة</h2>
+    <div class="rule-box">
+      ${(t.words || []).map(w => `<div class="word-row"><b dir="ltr">${esc(w.en)}</b><span>${esc(w.ar)}</span></div>`).join('')}
+    </div>
+    <h2 class="sec">أسئلة الفهم (${(t.qs || []).length})</h2>
+    <div id="readQs"></div>
+    ${prev ? `<p class="hint">آخر مرة: ${prev.correct} من ${prev.total} صح.</p>` : ''}
+    <button class="btn" id="readRestart">ابدأ الأسئلة من الأول</button>
+    <p class="sticky-note">مش لازم تفهم كل كلمة. اقرأ الفقرة مرة بسرعة، بعدها مرة تانية وانت واقف على الكلمات اللي تحتها خط.</p>`;
+  main.querySelectorAll('[data-tr]').forEach(b => {
+    b.onclick = () => {
+      const i = b.getAttribute('data-tr');
+      const el = $('#paraAr' + i);
+      if (!el) return;
+      el.hidden = !el.hidden;
+      b.textContent = el.hidden ? 'الترجمة' : 'إخفاء';
+    };
+  });
+  main.querySelectorAll('[data-play]').forEach(b => {
+    b.onclick = () => {
+      const i = Number(b.getAttribute('data-play'));
+      const v = state.settings.appVoice;
+      if (v) playClip(`audio/${v}/reading/${t.id}-${i + 1}.${state.audio.ext || 'm4a'}`, (t.paras[i] || {}).en, b);
+      else speakDevice((t.paras[i] || {}).en, b);
+    };
+  });
+  renderReadingQuiz(t);
+  const rs = $('#readRestart');
+  if (rs) rs.onclick = () => { state.reading.cur = { id: t.id, i: 0, correct: 0, answered: false, pick: -1 }; renderReadingQuiz(t); };
+}
+function renderReadingQuiz(t) {
+  const box = $('#readQs');
+  if (!box) return;
+  if (!state.reading.cur || state.reading.cur.id !== t.id) state.reading.cur = { id: t.id, i: 0, correct: 0, answered: false, pick: -1 };
+  const cur = state.reading.cur;
+  const qs = t.qs || [];
+  if (cur.i >= qs.length) {
+    const st = readingState();
+    const prev = st.done[t.id];
+    const best = prev && prev.correct >= cur.correct ? prev : { correct: cur.correct, total: qs.length };
+    st.done[t.id] = best;
+    saveReading();
+    box.innerHTML = `<div class="rule-box"><b>خلصت النص ✓</b>
+      <p>${cur.correct} من ${qs.length} صح.</p>
+      <a class="rule-link" href="#/reading">ارجع لكل النصوص ←</a></div>`;
+    return;
+  }
+  const q = qs[cur.i];
+  box.innerHTML = `<div class="rule-box">
+      <b dir="ltr" class="q-text">${esc(q.q)}</b>
+      <div class="q-opts">${q.options.map((o, k) => {
+        let cls = 'q-opt';
+        if (cur.answered && k === q.a) cls += ' right';
+        if (cur.answered && k === cur.pick && k !== q.a) cls += ' wrong';
+        return `<button class="${cls}" data-k="${k}" dir="ltr">${esc(o)}</button>`;
+      }).join('')}</div>
+      ${cur.answered ? `<p class="q-why">${esc(q.why || '')}</p>
+        <button class="mini" id="qNext">${cur.i + 1 === qs.length ? 'شوف النتيجة' : 'السؤال اللي بعده ›'}</button>` : ''}
+      <p class="hint">سؤال ${cur.i + 1} من ${qs.length} · صح ${cur.correct}</p>
+    </div>`;
+  box.querySelectorAll('.q-opt').forEach(b => {
+    b.onclick = () => {
+      if (cur.answered) return;
+      cur.pick = Number(b.getAttribute('data-k'));
+      cur.answered = true;
+      if (cur.pick === q.a) cur.correct++;
+      renderReadingQuiz(t);
+    };
+  });
+  const nx = $('#qNext');
+  if (nx) nx.onclick = () => { cur.i++; cur.answered = false; cur.pick = -1; renderReadingQuiz(t); };
 }
 
 function renderAppVoices() {

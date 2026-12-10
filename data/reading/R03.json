@@ -1,0 +1,86 @@
+{
+ "id": "R03",
+ "level": "A2",
+ "minutes": 5,
+ "title": "مكالمة عن توصيل متأخر",
+ "titleEn": "A call about a late delivery",
+ "topic": "complaints",
+ "paras": [
+  {
+   "en": "Sara ordered a desk online. The website said it would arrive on Tuesday, but on Wednesday morning nothing had come. She called the shop and waited eight minutes on hold.",
+   "ar": "سارة طلبت مكتب أونلاين. الموقع قال هيوصل التلات، بس صباح الأربع مافيش حاجة وصلت. اتصلت بالمحل واستنت تمان دقايق على الانتظار."
+  },
+  {
+   "en": "The agent asked for the order number. Sara read it twice because the line was bad. He checked and said the desk was still in the warehouse, and the driver had been sick.",
+   "ar": "الموظف طلب رقم الطلب. سارة قرأته مرتين لأن الخط كان وحش. راجع وقال إن المكتب لسه في المخزن، والسواق كان عيان."
+  },
+  {
+   "en": "She did not shout. She said, \"I understand, but I need it before Friday. Can you tell me what is possible?\" The agent offered delivery on Thursday evening and took ten percent off the price.",
+   "ar": "هي مازعقتش. قالت: «أنا فاهمة، بس محتاجاه قبل الجمعة. ممكن تقولي إيه المتاح؟» الموظف عرض توصيل الخميس بالليل وخصم عشرة في المية من السعر."
+  },
+  {
+   "en": "The desk arrived on Thursday at seven. Sara checked it before signing and found a small scratch. The agent had written her complaint on the order, so the shop sent a repair kit for free.",
+   "ar": "المكتب وصل الخميس الساعة سبعة. سارة فحصته قبل ما توقّع ولقت خربشة صغيرة. الموظف كان كاتب شكواها على الطلب، فالمحل بعت طقم تصليح مجانًا."
+  }
+ ],
+ "words": [
+  {
+   "en": "on hold",
+   "ar": "في الانتظار"
+  },
+  {
+   "en": "warehouse",
+   "ar": "مخزن"
+  },
+  {
+   "en": "scratch",
+   "ar": "خربشة"
+  },
+  {
+   "en": "took ten percent off",
+   "ar": "خصم عشرة في المية"
+  }
+ ],
+ "qs": [
+  {
+   "q": "When did the desk actually arrive?",
+   "options": [
+    "Tuesday morning.",
+    "Wednesday morning.",
+    "Thursday evening."
+   ],
+   "a": 2,
+   "why": "وصل الخميس الساعة سبعة بالليل."
+  },
+  {
+   "q": "Why was the delivery late?",
+   "options": [
+    "The desk was still in the warehouse and the driver was sick.",
+    "Sara gave the wrong address.",
+    "The shop lost the order."
+   ],
+   "a": 0,
+   "why": "الموظف قال إنه لسه في المخزن والسواق كان عيان."
+  },
+  {
+   "q": "What did Sara do on the phone?",
+   "options": [
+    "She shouted at the agent.",
+    "She stayed calm and asked what was possible.",
+    "She cancelled the order."
+   ],
+   "a": 1,
+   "why": "مازعقتش، سألت «إيه المتاح؟»."
+  },
+  {
+   "q": "Why did she get a free repair kit?",
+   "options": [
+    "The desk was cheap.",
+    "The agent had written her complaint on the order.",
+    "She paid extra."
+   ],
+   "a": 1,
+   "why": "الشكوى كانت مكتوبة على الطلب فالمحل بعت الطقم ببلاش."
+  }
+ ]
+}

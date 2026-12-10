@@ -1,5 +1,5 @@
-const CACHE = 'eng6k-v50';
-const SHELL = ['./', './index.html', './styles.css?v=20261210av', './app.js?v=20261210av', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './audio/manifest.json', './data/words.json',
+const CACHE = 'eng6k-v51';
+const SHELL = ['./', './index.html', './styles.css?v=20261210aw', './app.js?v=20261210aw', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './audio/manifest.json', './data/words.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
@@ -20,6 +20,13 @@ self.addEventListener('install', (e) => {
       const ivFiles = ['./data/interview/index.json', ...(ivIdx.categories || []).map(c => './' + c.file)];
       await Promise.all(ivFiles.map(f => cache.add(f).catch(() => {})));
     } catch (err) { /* نفس الكلام: نكمّل باللي اتخزن */ }
+    // نصوص القراءة: الفهرس والنصوص تتخزن من أول تشغيل
+    try {
+      const res = await fetch('./data/reading/index.json', { cache: 'no-cache' });
+      const rIdx = await res.json();
+      const rFiles = ['./data/reading/index.json', ...(rIdx.texts || []).map(t => './' + t.file)];
+      await Promise.all(rFiles.map(f => cache.add(f).catch(() => {})));
+    } catch (err) { /* نكمّل باللي اتخزن */ }
     // مسار الدروس: الفهرس وملفات الدروس تتخزن من أول تشغيل
     try {
       const res = await fetch('./data/lessons/index.json', { cache: 'no-cache' });

@@ -1,0 +1,82 @@
+{
+ "id": "R01",
+ "level": "A2",
+ "minutes": 4,
+ "title": "أول يوم في شغل جديد",
+ "titleEn": "First day at a new job",
+ "topic": "greetings",
+ "paras": [
+  {
+   "en": "Nadia started a new job on Monday. She arrived at the office at eight thirty, half an hour early, because she did not want to be late on her first day.",
+   "ar": "نادية بدأت شغل جديد يوم الاثنين. وصلت المكتب تمانية ونص، قبل الميعاد بنص ساعة، لأنها ماكانتش عايزة تتأخر أول يوم."
+  },
+  {
+   "en": "The receptionist smiled and gave her a visitor card. She said the manager was in a meeting and would be free at nine. Nadia sat down, opened her notebook and wrote three questions she wanted to ask.",
+   "ar": "موظفة الاستقبال ابتسمت وأدتها كارت زائر. قالت لها إن المدير في اجتماع وهيكون فاضي الساعة تسعة. نادية قعدت، فتحت النوتبوك، وكتبت تلات أسئلة كانت عايزة تسألها."
+  },
+  {
+   "en": "At nine, the manager came out and shook her hand. He showed her the desk, the coffee machine and the printer. Then he said, \"Ask me anything. I prefer questions to silence.\"",
+   "ar": "الساعة تسعة المدير خرج وسلّم عليها بالسلام. ورّاها المكتب، وماكينة القهوة، والطابعة. بعدها قال: «اسأليني أي حاجة. أنا بفضّل الأسئلة على السكوت.»"
+  },
+  {
+   "en": "By the end of the day, Nadia had asked all three questions and written down ten more. She left the office tired but happy. The first day was easier than she expected.",
+   "ar": "آخر اليوم، نادية كانت سألت التلات أسئلة وكتبت عشرة كمان. خرجت من المكتب تعبانة بس مبسوطة. أول يوم كان أسهل مما كانت متوقعة."
+  }
+ ],
+ "words": [
+  {
+   "en": "receptionist",
+   "ar": "موظف/ة الاستقبال"
+  },
+  {
+   "en": "visitor card",
+   "ar": "كارت زائر"
+  },
+  {
+   "en": "shook her hand",
+   "ar": "سلّم عليها بالسلام"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Why did Nadia arrive early?",
+   "options": [
+    "She wanted to avoid being late.",
+    "The manager asked her to come early.",
+    "She had a meeting at eight."
+   ],
+   "a": 0,
+   "why": "النص بيقول إنها وصلت بدري «because she did not want to be late on her first day»."
+  },
+  {
+   "q": "What did the manager say about questions?",
+   "options": [
+    "He wanted them in writing.",
+    "He preferred questions to silence.",
+    "He had no time for questions."
+   ],
+   "a": 1,
+   "why": "قال بالحرف: «I prefer questions to silence»."
+  },
+  {
+   "q": "How did Nadia feel at the end of the day?",
+   "options": [
+    "She wanted to leave the job.",
+    "She was tired but happy.",
+    "She was angry with the receptionist."
+   ],
+   "a": 1,
+   "why": "آخر سطر: «tired but happy»، وأول يوم كان أسهل من المتوقع."
+  },
+  {
+   "q": "How many questions did she write before nine?",
+   "options": [
+    "Three.",
+    "Ten.",
+    "None."
+   ],
+   "a": 0,
+   "why": "كتبت تلاتة وهي قاعدة بتستنى، والعشرة كتبتهم بعد كده."
+  }
+ ]
+}

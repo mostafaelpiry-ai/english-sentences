@@ -1,0 +1,36 @@
+{
+ "version": 1,
+ "total": 3,
+ "texts": [
+  {
+   "id": "R01",
+   "title": "أول يوم في شغل جديد",
+   "titleEn": "First day at a new job",
+   "level": "A2",
+   "minutes": 4,
+   "words": 3,
+   "qs": 4,
+   "file": "data/reading/R01.json"
+  },
+  {
+   "id": "R02",
+   "title": "إيجار شقة في القاهرة",
+   "titleEn": "Renting a flat in Cairo",
+   "level": "A2",
+   "minutes": 5,
+   "words": 4,
+   "qs": 4,
+   "file": "data/reading/R02.json"
+  },
+  {
+   "id": "R03",
+   "title": "مكالمة عن توصيل متأخر",
+   "titleEn": "A call about a late delivery",
+   "level": "A2",
+   "minutes": 5,
+   "words": 4,
+   "qs": 4,
+   "file": "data/reading/R03.json"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "id": "R02",
+ "level": "A2",
+ "minutes": 5,
+ "title": "إيجار شقة في القاهرة",
+ "titleEn": "Renting a flat in Cairo",
+ "topic": "housing",
+ "paras": [
+  {
+   "en": "Omar found a small flat near the metro. The rent was seven thousand pounds a month, but the owner wanted three months in advance and one month as a deposit.",
+   "ar": "عمر لقى شقة صغيرة جنب المترو. الإيجار سبعة آلاف جنيه في الشهر، بس صاحب الشقة عايز تلات شهور مقدم وشهر تأمين."
+  },
+  {
+   "en": "He asked the owner if the price included the building fees. It did not. Water was included, but electricity and gas were separate, and the meter was old.",
+   "ar": "سأل صاحب الشقة لو السعر شامل مصاريف العمارة. لأ مش شامل. المياه كانت شاملة، بس الكهربا والغاز منفصلين، والعداد قديم."
+  },
+  {
+   "en": "Omar took photos of every wall and every tap before he signed. He also asked for the owner's phone number in the contract, not only his name.",
+   "ar": "عمر صوّر كل حيطة وكل حنفية قبل ما يوقّع. وطلب إن رقم تليفون صاحب الشقة يكون في العقد، مش اسمه بس."
+  },
+  {
+   "en": "The owner agreed to fix the bathroom before the move. Omar paid the deposit, got a receipt, and moved in two weeks later. He says the photos saved him an argument about a broken door.",
+   "ar": "صاحب الشقة وافق يصلّح الحمام قبل النقل. عمر دفع التأمين، خد إيصال، ونقل بعد أسبوعين. بيقول إن الصور وفّرت عليه خناقة على باب مكسور."
+  }
+ ],
+ "words": [
+  {
+   "en": "deposit",
+   "ar": "تأمين"
+  },
+  {
+   "en": "in advance",
+   "ar": "مقدمًا"
+  },
+  {
+   "en": "receipt",
+   "ar": "إيصال"
+  },
+  {
+   "en": "tap",
+   "ar": "حنفية"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did the owner want before moving in?",
+   "options": [
+    "One month only.",
+    "Three months in advance plus one month deposit.",
+    "Seven months in advance."
+   ],
+   "a": 1,
+   "why": "تلات شهور مقدم + شهر تأمين."
+  },
+  {
+   "q": "What was NOT included in the rent?",
+   "options": [
+    "Water.",
+    "Electricity and gas.",
+    "The metro."
+   ],
+   "a": 1,
+   "why": "المياه شاملة، الكهربا والغاز منفصلين."
+  },
+  {
+   "q": "Why did Omar take photos?",
+   "options": [
+    "To show his friends.",
+    "To prove the condition of the flat.",
+    "To sell the flat."
+   ],
+   "a": 1,
+   "why": "صوّر قبل التوقيع، والصورة وفّرت عليه خناقة على باب مكسور."
+  },
+  {
+   "q": "What did the owner agree to do?",
+   "options": [
+    "Fix the bathroom.",
+    "Lower the rent.",
+    "Change the meter."
+   ],
+   "a": 0,
+   "why": "وافق يصلّح الحمام قبل النقل."
+  }
+ ]
+}
