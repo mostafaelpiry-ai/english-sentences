@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2150,
+  "total": 2190,
   "topics": [
     {
       "id": "greetings",
@@ -307,6 +307,17 @@
       "count": 80,
       "levels": {
         "A2": 40,
+        "B1": 40
+      }
+    },
+    {
+      "id": "beauty",
+      "title": "عناية وجمال",
+      "titleEn": "Beauty and care",
+      "icon": "💅",
+      "file": "data/beauty.json",
+      "count": 40,
+      "levels": {
         "B1": 40
       }
     },

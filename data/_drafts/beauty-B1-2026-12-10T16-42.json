@@ -1,0 +1,410 @@
+{
+ "id": "beauty",
+ "topic": "beauty",
+ "title": "عناية وجمال",
+ "titleEn": "Beauty and care",
+ "source": "agent",
+ "level": "B1",
+ "sentences": [
+  {
+   "id": "be-b1-1",
+   "en": "I'd like a haircut, not too short.",
+   "ar": "عايز أقصّ شعري، مش قصير أوي.",
+   "ipa": "/aɪd laɪk ə ˈhɛrkʌt nɑt tu ʃɔrt/",
+   "pron": "haircut /ˈhɛrkʌt/؛ short /ʃɔrt/.",
+   "grammar": "I'd like + اسم.",
+   "usage": "عند الكوافير.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-2",
+   "en": "Just trim the ends, please.",
+   "ar": "قصّر الأطراف بس، لو سمحت.",
+   "ipa": "/dʒʌst trɪm ði ɛndz pliz/",
+   "pron": "trim /trɪm/؛ ends /ɛndz/.",
+   "grammar": "just + فعل = بس.",
+   "usage": "تحديد الطلب.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-3",
+   "en": "Do you have time for a beard trim?",
+   "ar": "عندك وقت تحلق اللحية؟",
+   "ipa": "/du ju hæv taɪm fɚ ə bɪrd trɪm/",
+   "pron": "beard /bɪrd/؛ trim /trɪm/.",
+   "grammar": "time for + اسم.",
+   "usage": "حلاقة.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-4",
+   "en": "How much is a wash and blow dry?",
+   "ar": "غسيل وسشوار بكام؟",
+   "ipa": "/haʊ mʌtʃ ɪz ə wɑʃ ænd bloʊ draɪ/",
+   "pron": "blow dry بتتلزق؛ wash /wɑʃ/.",
+   "grammar": "how much is + اسم.",
+   "usage": "سؤال سعر.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-5",
+   "en": "I booked a slot for half past four.",
+   "ar": "حجزت ميعاد الساعة أربعة ونص.",
+   "ipa": "/aɪ bʊkt ə slɑt fɚ hæf pæst fɔr/",
+   "pron": "booked /bʊkt/؛ half /hæf/.",
+   "grammar": "book a slot = يحجز ميعاد.",
+   "usage": "تأكيد ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-6",
+   "en": "Could you take a little more off the top?",
+   "ar": "ممكن تشيل شوية من فوق؟",
+   "ipa": "/kʊd ju teɪk ə ˈlɪtəl mɔr ɔf ðə tɑp/",
+   "pron": "off /ɔf/؛ top /tɑp/.",
+   "grammar": "take off = يشيل.",
+   "usage": "قبل ما يبدأ.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-7",
+   "en": "I'd like the same colour as last time.",
+   "ar": "عايز نفس اللون بتاع المرة اللي فاتت.",
+   "ipa": "/aɪd laɪk ðə seɪm ˈkʌlɚ æz læst taɪm/",
+   "pron": "colour /ˈkʌlɚ/؛ same /seɪm/.",
+   "grammar": "the same + اسم + as.",
+   "usage": "صبغة.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-8",
+   "en": "My scalp gets dry in winter.",
+   "ar": "فروة رأسي بتنشف في الشتا.",
+   "ipa": "/maɪ skælp ɡɛts draɪ ɪn ˈwɪntɚ/",
+   "pron": "scalp /skælp/؛ winter /ˈwɪntɚ/.",
+   "grammar": "get + صفة = يبقى.",
+   "usage": "مشكلة بشرة.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-9",
+   "en": "Which shampoo do you recommend?",
+   "ar": "بتنصحني بأنهي شامبو؟",
+   "ipa": "/wɪtʃ ʃæmˈpu du ju ˌrɛkəˈmɛnd/",
+   "pron": "shampoo الضغط على POO؛ recommend /ˌrɛkəˈmɛnd/.",
+   "grammar": "which + اسم + سؤال.",
+   "usage": "سؤال منتج.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-10",
+   "en": "This cream makes my skin red.",
+   "ar": "الكريم ده بيخلي وشي يحمر.",
+   "ipa": "/ðɪs krim meɪks maɪ skɪn rɛd/",
+   "pron": "cream /krim/؛ skin /skɪn/.",
+   "grammar": "make + شخص/شيء + صفة.",
+   "usage": "حساسية.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-11",
+   "en": "I'm looking for a sunscreen for oily skin.",
+   "ar": "بدور على صن بلوك للبشرة الدهنية.",
+   "ipa": "/aɪm ˈlʊkɪŋ fɚ ə ˈsʌnskrin fɚ ˈɔɪli skɪn/",
+   "pron": "sunscreen /ˈsʌnskrin/؛ oily /ˈɔɪli/.",
+   "grammar": "look for = يدور على.",
+   "usage": "في الصيدلية.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-12",
+   "en": "Can I try a sample first?",
+   "ar": "ممكن أجرب عينة الأول؟",
+   "ipa": "/kæn aɪ traɪ ə ˈsæmpəl fɝst/",
+   "pron": "sample /ˈsæmpəl/؛ first /fɝst/.",
+   "grammar": "try + شيء.",
+   "usage": "قبل الشراء.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-13",
+   "en": "Is there a travel size of this?",
+   "ar": "فيه حجم صغير للسفر من ده؟",
+   "ipa": "/ɪz ðɛr ə ˈtrævəl saɪz əv ðɪs/",
+   "pron": "travel size بتتلزق؛ size /saɪz/.",
+   "grammar": "is there + اسم.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-14",
+   "en": "How often should I use it?",
+   "ar": "أستخدمه كل قد إيه؟",
+   "ipa": "/haʊ ˈɔfən ʃʊd aɪ juz ɪt/",
+   "pron": "often /ˈɔfən/؛ should /ʃʊd/.",
+   "grammar": "how often = كل قد إيه.",
+   "usage": "تعليمات استخدام.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-15",
+   "en": "It stings a little when I put it on.",
+   "ar": "بيسيّح شوية لما أحطه.",
+   "ipa": "/ɪt stɪŋz ə ˈlɪtəl wɛn aɪ pʊt ɪt ɑn/",
+   "pron": "stings /stɪŋz/؛ put on بتتلزق. ",
+   "grammar": "when + present simple.",
+   "usage": "تجربة منتج.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-16",
+   "en": "My skin is sensitive to perfume.",
+   "ar": "بشرتي حساسة للعطر.",
+   "ipa": "/maɪ skɪn ɪz ˈsɛnsətɪv tə ˈpɝfjum/",
+   "pron": "sensitive الضغط على SEN؛ perfume /ˈpɝfjum/.",
+   "grammar": "sensitive to = حساس لـ.",
+   "usage": "تحذير مهم.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-17",
+   "en": "I need something for dark circles.",
+   "ar": "محتاج حاجة للهالات.",
+   "ipa": "/aɪ nid ˈsʌmθɪŋ fɚ dɑrk ˈsɝkəlz/",
+   "pron": "circles /ˈsɝkəlz/؛ dark /dɑrk/.",
+   "grammar": "something for + مشكلة.",
+   "usage": "في الصيدلية.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-18",
+   "en": "The hairdresser did a great job.",
+   "ar": "الكوافير عمل شغل حلو.",
+   "ipa": "/ðə ˈhɛrdrɛsɚ dɪd ə ɡreɪt dʒɑb/",
+   "pron": "hairdresser /ˈhɛrdrɛsɚ/؛ job /dʒɑb/.",
+   "grammar": "do a great job = يعمل شغل حلو.",
+   "usage": "شكر.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-19",
+   "en": "Can you make it a bit lighter?",
+   "ar": "ممكن تفتّحه شوية؟",
+   "ipa": "/kæn ju meɪk ɪt ə bɪt ˈlaɪtɚ/",
+   "pron": "lighter /ˈlaɪtɚ/؛ bit /bɪt/.",
+   "grammar": "make + شيء + صفة.",
+   "usage": "صبغة.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-20",
+   "en": "I'd like my nails done in a light colour.",
+   "ar": "عايز أظافري بلون فاتح.",
+   "ipa": "/aɪd laɪk maɪ neɪlz dʌn ɪn ə laɪt ˈkʌlɚ/",
+   "pron": "nails /neɪlz/؛ light /laɪt/.",
+   "grammar": "have/get + شيء + done.",
+   "usage": "منيكير.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-21",
+   "en": "Do you do threading here?",
+   "ar": "بتعملوا فتلة هنا؟",
+   "ipa": "/du ju du ˈθrɛdɪŋ hir/",
+   "pron": "threading /ˈθrɛdɪŋ/ فيها /θ/.",
+   "grammar": "do you do + خدمة.",
+   "usage": "سؤال خدمة.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-22",
+   "en": "The water is too hot.",
+   "ar": "المية سخنة أوي.",
+   "ipa": "/ðə ˈwɔtɚ ɪz tu hɑt/",
+   "pron": "water /ˈwɔtɚ/؛ hot /hɑt/.",
+   "grammar": "too + صفة = أكتر من اللازم.",
+   "usage": "شكوى بسيطة.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-23",
+   "en": "Please don't cut it above my ears.",
+   "ar": "متقصّهوش فوق وداني.",
+   "ipa": "/pliz doʊnt kʌt ɪt əˈbʌv maɪ ɪrz/",
+   "pron": "above /əˈbʌv/؛ ears /ɪrz/.",
+   "grammar": "don't + فعل = نهي.",
+   "usage": "تحديد الطلب.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-24",
+   "en": "I'll come back next month.",
+   "ar": "هرجع الشهر الجاي.",
+   "ipa": "/aɪl kʌm bæk nɛkst mʌnθ/",
+   "pron": "month /mʌnθ/ فيها /θ/.",
+   "grammar": "next + وقت.",
+   "usage": "موعد جاي.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-25",
+   "en": "How long will the colour take?",
+   "ar": "الصبغة تاخد وقت قد إيه؟",
+   "ipa": "/haʊ lɔŋ wɪl ðə ˈkʌlɚ teɪk/",
+   "pron": "colour /ˈkʌlɚ/؛ take /teɪk/.",
+   "grammar": "how long = قد إيه في الوقت.",
+   "usage": "قبل البدء.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-26",
+   "en": "It looks shorter than I asked.",
+   "ar": "طلع أقصر من اللي طلبته.",
+   "ipa": "/ɪt lʊks ˈʃɔrtɚ ðæn aɪ æskt/",
+   "pron": "shorter /ˈʃɔrtɚ/؛ than /ðæn/.",
+   "grammar": "مقارنة er + than.",
+   "usage": "شكوى مؤدبة.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-27",
+   "en": "Do you have any products for hair loss?",
+   "ar": "عندكم حاجة لتساقط الشعر؟",
+   "ipa": "/du ju hæv ˈɛni ˈprɑdəkts fɚ hɛr lɔs/",
+   "pron": "products /ˈprɑdəkts/؛ loss /lɔs/.",
+   "grammar": "products for + مشكلة.",
+   "usage": "في الصيدلية.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-28",
+   "en": "I'd like a facial before the wedding.",
+   "ar": "عايز فيشل قبل الفرح.",
+   "ipa": "/aɪd laɪk ə ˈfeɪʃəl bɪˈfɔr ðə ˈwɛdɪŋ/",
+   "pron": "facial /ˈfeɪʃəl/؛ wedding /ˈwɛdɪŋ/.",
+   "grammar": "before + اسم.",
+   "usage": "مناسبة.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-29",
+   "en": "Do you take cards for the tip?",
+   "ar": "بتاخدوا كارت للبقشيش؟",
+   "ipa": "/du ju teɪk kɑrdz fɚ ðə tɪp/",
+   "pron": "cards /kɑrdz/؛ tip /tɪp/.",
+   "grammar": "take + وسيلة دفع.",
+   "usage": "الدفع.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-30",
+   "en": "The salon closes at eight.",
+   "ar": "الصالون بيقفل الساعة تمانية.",
+   "ipa": "/ðə səˈlɑn ˈkloʊzɪz æt eɪt/",
+   "pron": "salon /səˈlɑn/؛ closes /ˈkloʊzɪz/.",
+   "grammar": "present simple للحقايق.",
+   "usage": "تنظيم وقت.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-31",
+   "en": "My hands get very dry from cleaning.",
+   "ar": "إيديا بتنشف أوي من التنضيف.",
+   "ipa": "/maɪ hændz ɡɛt ˈvɛri draɪ frəm ˈklinɪŋ/",
+   "pron": "hands /hændz/؛ cleaning /ˈklinɪŋ/.",
+   "grammar": "get + صفة + from.",
+   "usage": "عناية يومية.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-32",
+   "en": "Is this good for daily use?",
+   "ar": "ده ينفع للاستخدام اليومي؟",
+   "ipa": "/ɪz ðɪs ɡʊd fɚ ˈdeɪli jus/",
+   "pron": "daily /ˈdeɪli/؛ use /jus/.",
+   "grammar": "good for + اسم.",
+   "usage": "قبل الشراء.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-33",
+   "en": "I only want a little gel.",
+   "ar": "عايز جيل خفيف بس.",
+   "ipa": "/aɪ ˈoʊnli wɑnt ə ˈlɪtəl dʒɛl/",
+   "pron": "only /ˈoʊnli/؛ gel /dʒɛl/.",
+   "grammar": "only + فعل.",
+   "usage": "تحديد الكمية.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-34",
+   "en": "She cut my fringe too short.",
+   "ar": "قصّت الغرّة قصير أوي.",
+   "ipa": "/ʃi kʌt maɪ frɪndʒ tu ʃɔrt/",
+   "pron": "fringe /frɪndʒ/؛ cut /kʌt/.",
+   "grammar": "cut + شيء + صفة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-35",
+   "en": "Can you book me for Saturday morning?",
+   "ar": "ممكن تحجزلي السبت الصبح؟",
+   "ipa": "/kæn ju bʊk mi fɚ ˈsætɚdeɪ ˈmɔrnɪŋ/",
+   "pron": "book /bʊk/؛ Saturday /ˈsætɚdeɪ/.",
+   "grammar": "book + شخص + for.",
+   "usage": "حجز.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-36",
+   "en": "The mask should stay on for ten minutes.",
+   "ar": "الماسك يفضل عشر دقايق.",
+   "ipa": "/ðə mæsk ʃʊd steɪ ɑn fɚ tɛn ˈmɪnɪts/",
+   "pron": "mask /mæsk/؛ stay on بتتلزق.",
+   "grammar": "should + فعل للنصيحة.",
+   "usage": "تعليمات.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-37",
+   "en": "I'm allergic to ammonia.",
+   "ar": "عندي حساسية من الأمونيا.",
+   "ipa": "/aɪm əˈlɝdʒɪk tə əˈmoʊnjə/",
+   "pron": "allergic /əˈlɝdʒɪk/؛ ammonia /əˈmoʊnjə/.",
+   "grammar": "allergic to = حساسية من.",
+   "usage": "تحذير مهم.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-38",
+   "en": "Where can I find the nail polish?",
+   "ar": "ألاقي منيكير فين؟",
+   "ipa": "/wɛr kæn aɪ faɪnd ðə neɪl ˈpɑlɪʃ/",
+   "pron": "polish /ˈpɑlɪʃ/؛ find /faɪnd/.",
+   "grammar": "where can I + فعل.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-39",
+   "en": "That's more than I wanted to spend.",
+   "ar": "ده أكتر من اللي كنت عايز أصرفه.",
+   "ipa": "/ðæts mɔr ðæn aɪ ˈwɑntɪd tə spɛnd/",
+   "pron": "spend /spɛnd/؛ more /mɔr/.",
+   "grammar": "more than + جملة.",
+   "usage": "سعر عالي.",
+   "level": "B1"
+  },
+  {
+   "id": "be-b1-40",
+   "en": "Thanks, my hair feels much better.",
+   "ar": "شكراً، شعري بقى أحسن بكتير.",
+   "ipa": "/θæŋks maɪ hɛr filz mʌtʃ ˈbɛtɚ/",
+   "pron": "feels /filz/؛ better /ˈbɛtɚ/.",
+   "grammar": "feel + صفة.",
+   "usage": "شكر بعد الخدمة.",
+   "level": "B1"
+  }
+ ]
+}
