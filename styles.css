@@ -18,7 +18,7 @@ body{
 #app{max-width:620px;margin:0 auto;padding:0 0 92px}
 .topbar{
   position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;
-  padding:14px 14px 10px;background:rgba(11,15,20,.86);backdrop-filter:blur(12px);
+  padding:14px 14px 10px;background:rgba(11,15,20,.94);backdrop-filter:blur(12px);
   border-bottom:1px solid var(--line);
 }
 .brand{display:flex;align-items:center;gap:10px;flex:1;min-width:0}
