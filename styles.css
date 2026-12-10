@@ -749,7 +749,7 @@ main.page-in{animation:pageIn .26s cubic-bezier(.2,.7,.3,1)}
   background:var(--bg);border-top:1px solid var(--line);box-shadow:0 -10px 22px rgba(11,15,20,.9);
   opacity:0;transform:translateY(100%);transition:opacity .2s ease,transform .2s ease}
 .cast-companion.on{opacity:1;transform:none}
-.cast-companion-svg{width:42px;height:63px;display:block;filter:drop-shadow(0 4px 10px rgba(0,0,0,.55))}
+.cast-companion-img{width:42px;height:63px;display:block;filter:drop-shadow(0 4px 10px rgba(0,0,0,.55))}
 /* وهو بيتكلم: مساحة محجوزة تحت المحتوى عشان ما يغطّيش أي زرار */
 body.casting main{padding-bottom:86px}
 @media (prefers-reduced-motion: reduce){.cast-companion{transition:none}}
