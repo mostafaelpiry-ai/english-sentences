@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1212,
+  "total": 1349,
   "topics": [
     {
       "id": "greetings",
@@ -201,6 +201,58 @@
         "A2": 24,
         "A1": 3,
         "B1": 12
+      }
+    },
+    {
+      "id": "airport",
+      "title": "المطار",
+      "titleEn": "At the airport",
+      "icon": "🛫",
+      "file": "data/airport.json",
+      "count": 32,
+      "levels": {
+        "A2": 17,
+        "A1": 6,
+        "B1": 9
+      }
+    },
+    {
+      "id": "transport",
+      "title": "مواصلات",
+      "titleEn": "Transport",
+      "icon": "🚌",
+      "file": "data/transport.json",
+      "count": 35,
+      "levels": {
+        "A1": 8,
+        "A2": 24,
+        "B1": 3
+      }
+    },
+    {
+      "id": "housing",
+      "title": "سكن وإيجار",
+      "titleEn": "Housing and renting",
+      "icon": "🏠",
+      "file": "data/housing.json",
+      "count": 36,
+      "levels": {
+        "A2": 19,
+        "A1": 1,
+        "B1": 16
+      }
+    },
+    {
+      "id": "email",
+      "title": "إيميلات ومراسلات",
+      "titleEn": "Email and messages",
+      "icon": "📧",
+      "file": "data/email.json",
+      "count": 34,
+      "levels": {
+        "B1": 18,
+        "B2": 6,
+        "A2": 10
       }
     }
   ]

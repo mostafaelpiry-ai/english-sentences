@@ -2,5 +2,326 @@
   "id": "airport",
   "title": "المطار",
   "titleEn": "At the airport",
-  "sentences": []
+  "sentences": [
+    {
+      "id": "airport-001",
+      "en": "Where is the check-in counter for this flight?",
+      "ar": "كاونتر تسجيل الوصول للرحلة دي فين؟",
+      "ipa": "/wɛr ɪz ðə ˈtʃɛk ɪn ˈkaʊntər fər ðɪs flaɪt/",
+      "pron": "check-in موصولة، والضغط على check.",
+      "grammar": "Where is + مكان: السؤال الأساسي عن الموقع.",
+      "usage": "أول ما تدخل المطار.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-002",
+      "en": "I would like a window seat, please.",
+      "ar": "عايز كرسي جنب الشباك لو سمحت.",
+      "ipa": "/aɪ wʊd laɪk ə ˈwɪndoʊ sit pliz/",
+      "pron": "window /ˈwɪndoʊ/ الضغط على win.",
+      "grammar": "I would like + اسم: طلب مؤدب في أي مكان.",
+      "usage": "وانت بتسجل الوصول.",
+      "level": "A1"
+    },
+    {
+      "id": "airport-003",
+      "en": "How many bags are you checking in?",
+      "ar": "بتسجل كام شنطة؟",
+      "ipa": "/haʊ ˈmɛni bæɡz ɑr ju ˈtʃɛkɪŋ ɪn/",
+      "pron": "bags /bæɡz/ بـ æ، والـ s بتتقال z.",
+      "grammar": "How many + جمع: سؤال عن العدد في المطار.",
+      "usage": "سؤال الموظف ليك.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-004",
+      "en": "Is this bag within the weight limit?",
+      "ar": "الشنطة دي جوه حدود الوزن؟",
+      "ipa": "/ɪz ðɪs bæɡ wɪˈðɪn ðə weɪt ˈlɪmɪt/",
+      "pron": "weight /weɪt/ بـ eɪ، والـ gh ساكتة.",
+      "grammar": "within + حد: جوه الحد.",
+      "usage": "قبل ما تدفع زيادة وزن.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-005",
+      "en": "I have one carry-on and one checked bag.",
+      "ar": "معايا شنطة يد وشنطة مسجلة.",
+      "ipa": "/aɪ hæv wʌn ˈkæri ɑn ænd wʌn tʃɛkt bæɡ/",
+      "pron": "carry-on الضغط على car.",
+      "grammar": "carry-on اسم مركب معناه شنطة اليد.",
+      "usage": "في تسجيل الوصول.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-006",
+      "en": "What is the gate number?",
+      "ar": "رقم البوابة كام؟",
+      "ipa": "/wʌt ɪz ðə ɡeɪt ˈnʌmbər/",
+      "pron": "gate /ɡeɪt/، والضغط على num.",
+      "grammar": "What is + اسم: سؤال مباشر عن معلومة.",
+      "usage": "بعد ما تاخد بطاقة الصعود.",
+      "level": "A1"
+    },
+    {
+      "id": "airport-007",
+      "en": "Is the flight delayed?",
+      "ar": "الرحلة متأخرة؟",
+      "ipa": "/ɪz ðə flaɪt dɪˈleɪd/",
+      "pron": "delayed /dɪˈleɪd/ الضغط على layed.",
+      "grammar": "Is + اسم + صفة: سؤال عن الحالة.",
+      "usage": "لما الشاشة تقول حاجة غريبة.",
+      "level": "A1"
+    },
+    {
+      "id": "airport-008",
+      "en": "My flight is delayed by two hours.",
+      "ar": "رحلتي متأخرة ساعتين.",
+      "ipa": "/maɪ flaɪt ɪz dɪˈleɪd baɪ tu aʊərz/",
+      "pron": "hours /aʊərz/ بـ aʊ.",
+      "grammar": "delayed by + مدة: مقدار التأخير.",
+      "usage": "لما تحب تعرف حقك أو تغيّر حجز.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-009",
+      "en": "Where do I go through security?",
+      "ar": "أعدّي الأمن من فين؟",
+      "ipa": "/wɛr du aɪ ɡoʊ θru sɪˈkjʊrəti/",
+      "pron": "security الضغط على cu.",
+      "grammar": "go through: فعل مركب معناه يعدّي من جوه.",
+      "usage": "في المطار.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-010",
+      "en": "Do I need to take my laptop out?",
+      "ar": "لازم أطلع اللابتوب برة؟",
+      "ipa": "/du aɪ nid tu teɪk maɪ ˈlæptɑp aʊt/",
+      "pron": "laptop الضغط على lap.",
+      "grammar": "need to + مصدر: محتاج تعمل حاجة.",
+      "usage": "عند جهاز الأشعة.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-011",
+      "en": "Please put your liquids in a separate tray.",
+      "ar": "حط السوائل في صينية لوحدها لو سمحت.",
+      "ipa": "/pliz pʊt jʊr ˈlɪkwɪdz ɪn ə ˈsɛpərət treɪ/",
+      "pron": "liquids /ˈlɪkwɪdz/ الضغط على liq.",
+      "grammar": "put + شيء + in: ترتيب الفعل مع المكان.",
+      "usage": "تعليمات الأمن.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-012",
+      "en": "I am here for transit, not to enter the country.",
+      "ar": "أنا ترانزيت، مش داخل البلد.",
+      "ipa": "/aɪ æm hɪr fər ˈtrænzɪt nɑt tu ˈɛntər ðə ˈkʌntri/",
+      "pron": "transit /ˈtrænzɪt/ الضغط على tran.",
+      "grammar": "not to + مصدر: نفي الهدف.",
+      "usage": "في مطار أثناء ترانزيت.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-013",
+      "en": "Where is the baggage claim?",
+      "ar": "استلام الشنط فين؟",
+      "ipa": "/wɛr ɪz ðə ˈbæɡɪdʒ kleɪm/",
+      "pron": "baggage /ˈbæɡɪdʒ/ الضغط على bag.",
+      "grammar": "baggage claim: تعبير ثابت لسير الشنط.",
+      "usage": "بعد نزول الطيارة.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-014",
+      "en": "My suitcase did not arrive.",
+      "ar": "شنطتي مجتش.",
+      "ipa": "/maɪ ˈsutkeɪs dɪd nɑt əˈraɪv/",
+      "pron": "suitcase /ˈsutkeɪs/ الضغط على suit.",
+      "grammar": "الماضي المنفي لأنه حصل وخلص.",
+      "usage": "عند مكتب المفقودات.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-015",
+      "en": "I need to report a lost bag.",
+      "ar": "محتاج أبلّغ عن شنطة مفقودة.",
+      "ipa": "/aɪ nid tu rɪˈpɔrt ə lɔst bæɡ/",
+      "pron": "report /rɪˈpɔrt/ الضغط على port.",
+      "grammar": "report + اسم: يبلّغ عن شيء.",
+      "usage": "في مكتب المفقودات.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-016",
+      "en": "Will my bag be transferred automatically?",
+      "ar": "شنطتي هتتحول لوحدها؟",
+      "ipa": "/wɪl maɪ bæɡ bi trænsˈfɜrd ˌɔtəˈmætɪkli/",
+      "pron": "automatically الضغط على ma.",
+      "grammar": "will + مصدر: سؤال عن المستقبل.",
+      "usage": "في رحلة متصلة.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-017",
+      "en": "How long is the connection time?",
+      "ar": "وقت الترانزيت قد إيه؟",
+      "ipa": "/haʊ lɔŋ ɪz ðə kəˈnɛkʃən taɪm/",
+      "pron": "connection الضغط على neck.",
+      "grammar": "How long: سؤال عن المدة.",
+      "usage": "قبل حجز رحلة متصلة.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-018",
+      "en": "Is there a lounge I can use?",
+      "ar": "فيه صالة انتظار أقدر أستخدمها؟",
+      "ipa": "/ɪz ðer ə laʊndʒ aɪ kæn juz/",
+      "pron": "lounge /laʊndʒ/ بـ aʊ و dʒ.",
+      "grammar": "Is there + اسم: سؤال عن وجود شيء.",
+      "usage": "في ترانزيت طويل.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-019",
+      "en": "Can I get an upgrade to business class?",
+      "ar": "ينفع أترقى لدرجة رجال الأعمال؟",
+      "ipa": "/kæn aɪ ɡɛt ən ˈʌpɡreɪd tu ˈbɪznəs klæs/",
+      "pron": "upgrade الضغط على up.",
+      "grammar": "get an upgrade to: تعبير ثابت.",
+      "usage": "عند الكاونتر.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-020",
+      "en": "What is the baggage allowance for this fare?",
+      "ar": "وزن الشنط المسموح للتذكرة دي قد إيه؟",
+      "ipa": "/wʌt ɪz ðə ˈbæɡɪdʒ əˈlaʊəns fər ðɪs fɛr/",
+      "pron": "allowance الضغط على low.",
+      "grammar": "baggage allowance: تعبير ثابت للوزن المسموح.",
+      "usage": "قبل ما تحجز.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-021",
+      "en": "Could you print my boarding pass?",
+      "ar": "ممكن تطبعلي بطاقة الصعود؟",
+      "ipa": "/kʊd ju prɪnt maɪ ˈbɔrdɪŋ pæs/",
+      "pron": "boarding pass الضغط على board.",
+      "grammar": "Could you + مصدر: طلب مؤدب.",
+      "usage": "في الكاونتر أو الكشك.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-022",
+      "en": "Is this flight on time?",
+      "ar": "الرحلة في الميعاد؟",
+      "ipa": "/ɪz ðɪs flaɪt ɑn taɪm/",
+      "pron": "on time الضغط على time.",
+      "grammar": "on time: تعبير ثابت معناه في الميعاد.",
+      "usage": "وانت بتتطمن قبل ما تروح المطار.",
+      "level": "A1"
+    },
+    {
+      "id": "airport-023",
+      "en": "Where can I get a taxi from the airport?",
+      "ar": "ألاقي تاكسي من المطار فين؟",
+      "ipa": "/wɛr kæn aɪ ɡɛt ə ˈtæksi frʌm ði ˈɛrpɔrt/",
+      "pron": "airport الضغط على air.",
+      "grammar": "get a taxi: ترتيب الفعل مع الاسم.",
+      "usage": "بعد الوصول.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-024",
+      "en": "How much is the airport bus?",
+      "ar": "باص المطار بكام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ði ˈɛrpɔrt bʌs/",
+      "pron": "How much: سؤال عن السعر.",
+      "grammar": "How much is + اسم: سؤال عن التكلفة.",
+      "usage": "في موقف المطار.",
+      "level": "A1"
+    },
+    {
+      "id": "airport-025",
+      "en": "The last call for my flight is in ten minutes.",
+      "ar": "آخر نداء لرحلتي بعد عشر دقايق.",
+      "ipa": "/ðə læst kɔl fər maɪ flaɪt ɪz ɪn tɛn ˈmɪnɪts/",
+      "pron": "call /kɔl/ الـ l ساكتة.",
+      "grammar": "in + مدة: بعد كام دقيقة من دلوقتي.",
+      "usage": "لما تكون خايف تتأخر.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-026",
+      "en": "I need a wheelchair at the gate.",
+      "ar": "محتاج كرسي متحرك عند البوابة.",
+      "ipa": "/aɪ nid ə ˈwiltʃɛr ət ðə ɡeɪt/",
+      "pron": "wheelchair الضغط على wheel.",
+      "grammar": "need + اسم: محتاج شيء.",
+      "usage": "لما تسجل حاجة زي كده.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-027",
+      "en": "I am travelling with a child.",
+      "ar": "أنا مسافر مع طفل.",
+      "ipa": "/aɪ æm ˈtrævəlɪŋ wɪð ə tʃaɪld/",
+      "pron": "travelling الضغط على tra، والـ l بتتقال خفيفة.",
+      "grammar": "with + شخص: معاه.",
+      "usage": "في الكاونتر.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-028",
+      "en": "Could you help me with this bag, please?",
+      "ar": "ممكن تساعدني في الشنطة دي؟",
+      "ipa": "/kʊd ju hɛlp mi wɪð ðɪs bæɡ pliz/",
+      "pron": "help me with: الفعل بتيجي معاه with.",
+      "grammar": "Could you + مصدر: طلب مساعدة مؤدب.",
+      "usage": "في المطار.",
+      "level": "A1"
+    },
+    {
+      "id": "airport-029",
+      "en": "Is the duty free shop before or after security?",
+      "ar": "محل الديوتي فري قبل الأمن ولا بعده؟",
+      "ipa": "/ɪz ðə ˈduti fri ʃɑp bɪˈfɔr ɔr ˈæftər sɪˈkjʊrəti/",
+      "pron": "duty /ˈduti/ بـ u طويلة.",
+      "grammar": "before or after: سؤال عن الترتيب.",
+      "usage": "قبل ما تعدّي الأمن.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-030",
+      "en": "My passport expires in two months.",
+      "ar": "جوازي بينتهي بعد شهرين.",
+      "ipa": "/maɪ ˈpæspɔrt ɪkˈspaɪərz ɪn tu mʌnθs/",
+      "pron": "expires الضغط على pires.",
+      "grammar": "expire in: ينتهي بعد مدة، و in للوقت المستقبلي.",
+      "usage": "قبل السفر.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-031",
+      "en": "Where can I find a luggage trolley?",
+      "ar": "ألاقي ترولي شنط فين؟",
+      "ipa": "/wɛr kæn aɪ faɪnd ə ˈlʌɡɪdʒ ˈtrɑli/",
+      "pron": "luggage /ˈlʌɡɪdʒ/ الضغط على lug.",
+      "grammar": "find + شيء: يلاقي، و Where can I للبحث.",
+      "usage": "في الوصول.",
+      "level": "A2"
+    },
+    {
+      "id": "airport-032",
+      "en": "Is there a shuttle to the city center?",
+      "ar": "فيه باص للوسط البلد؟",
+      "ipa": "/ɪz ðer ə ˈʃʌtəl tu ðə ˈsɪti ˈsɛntər/",
+      "pron": "shuttle /ˈʃʌtəl/ بـ ʃ، والـ t بتتقال /d/ في الأمريكي.",
+      "grammar": "shuttle: باص بيتردد بين نقطتين.",
+      "usage": "بعد الوصول.",
+      "level": "A2"
+    }
+  ]
 }

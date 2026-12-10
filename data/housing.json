@@ -2,5 +2,366 @@
   "id": "housing",
   "title": "سكن وإيجار",
   "titleEn": "Housing and renting",
-  "sentences": []
+  "sentences": [
+    {
+      "id": "housing-001",
+      "en": "I am looking for a furnished flat.",
+      "ar": "بدور على شقة مفروشة.",
+      "ipa": "/aɪ æm ˈlʊkɪŋ fər ə ˈfɜrnɪʃt flæt/",
+      "pron": "furnished /ˈfɜrnɪʃt/ الضغط على fur.",
+      "grammar": "looking for: البحث عن، والـ ing بعد look.",
+      "usage": "أول كلام مع سمسار.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-002",
+      "en": "How much is the rent per month?",
+      "ar": "الإيجار في الشهر كام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ðə rɛnt pər mʌnθ/",
+      "pron": "rent /rɛnt/ بـ ɛ قصيرة.",
+      "grammar": "How much is + اسم: سؤال عن السعر.",
+      "usage": "في أول معاينة.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-003",
+      "en": "Is the deposit refundable?",
+      "ar": "التأمين بيرجع؟",
+      "ipa": "/ɪz ðə dɪˈpɑzɪt rɪˈfʌndəbəl/",
+      "pron": "deposit الضغط على po، و refundable الضغط على fund.",
+      "grammar": "refundable: صفة معناها قابل للاسترجاع.",
+      "usage": "قبل التوقيع.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-004",
+      "en": "Does the rent include utilities?",
+      "ar": "الإيجار شامل الكهربا والمية؟",
+      "ipa": "/dʌz ðə rɛnt ɪnˈklud juˈtɪlətiz/",
+      "pron": "utilities /juˈtɪlətiz/ الضغط على til.",
+      "grammar": "include + اسم: يشمل.",
+      "usage": "سؤال مهم قبل التعاقد.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-005",
+      "en": "The lease is for one year.",
+      "ar": "العقد لمدة سنة.",
+      "ipa": "/ðə lis ɪz fər wʌn jɪr/",
+      "pron": "lease /lis/ بـ i طويلة، مش /leɪz/.",
+      "grammar": "is for + مدة: مدة العقد.",
+      "usage": "في التفاوض.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-006",
+      "en": "When can I move in?",
+      "ar": "أقدر أنقل إمتى؟",
+      "ipa": "/wɛn kæn aɪ muv ɪn/",
+      "pron": "move in موصولة، الضغط على in.",
+      "grammar": "move in: فعل مركب معناه ينتقل للسكن.",
+      "usage": "قبل التوقيع.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-007",
+      "en": "The landlord wants three months in advance.",
+      "ar": "المالك عايز تلات شهور مقدم.",
+      "ipa": "/ðə ˈlændlɔrd wɑnts θri mʌnθs ɪn ədˈvæns/",
+      "pron": "landlord الضغط على land، و advance الضغط على vance.",
+      "grammar": "in advance: تعبير ثابت معناه مقدم.",
+      "usage": "في التفاوض.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-008",
+      "en": "The sink is leaking in the bathroom.",
+      "ar": "الحوض بينقط في الحمام.",
+      "ipa": "/ðə sɪŋk ɪz ˈlikɪŋ ɪn ðə ˈbæθrum/",
+      "pron": "sink /sɪŋk/ بـ ŋk.",
+      "grammar": "المضارع المستمر لأنه حاصل دلوقتي.",
+      "usage": "لما تتصل بالصيانة.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-009",
+      "en": "Could you send someone to fix the AC?",
+      "ar": "ممكن تبعت حد يصلح التكييف؟",
+      "ipa": "/kʊd ju sɛnd ˈsʌmwʌn tu fɪks ði ɛr kənˈdɪʃənɪŋ/",
+      "pron": "send someone الضغط على some.",
+      "grammar": "Could you + مصدر: طلب مؤدب.",
+      "usage": "مع المالك أو الصيانة.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-010",
+      "en": "The elevator has been broken for three days.",
+      "ar": "الأسانسير باظ من تلات أيام.",
+      "ipa": "/ði ˈɛləveɪtər hæz bɪn ˈbroʊkən fər θri deɪz/",
+      "pron": "broken /ˈbroʊkən/ الضغط على bro.",
+      "grammar": "المضارع التام + for: مدة مستمرة.",
+      "usage": "في شكوى للمالك.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-011",
+      "en": "Who pays for repairs?",
+      "ar": "مين بيدفع الإصلاحات؟",
+      "ipa": "/hu peɪz fər rɪˈpɛrz/",
+      "pron": "repairs الضغط على pairs.",
+      "grammar": "Who + فعل: سؤال عن الفاعل.",
+      "usage": "قبل التوقيع.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-012",
+      "en": "The water pressure is very low.",
+      "ar": "ضغط المية واطي جداً.",
+      "ipa": "/ðə ˈwɔtər ˈprɛʃər ɪz ˈvɛri loʊ/",
+      "pron": "pressure /ˈprɛʃər/ بـ ʃ.",
+      "grammar": "very + صفة: توكيد الدرجة.",
+      "usage": "في شكوى.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-013",
+      "en": "I want to give one month's notice.",
+      "ar": "عايز أبلغ بإخلاء بعد شهر.",
+      "ipa": "/aɪ wɑnt tu ɡɪv wʌn mʌnθs ˈnoʊtɪs/",
+      "pron": "notice /ˈnoʊtɪs/ الضغط على no.",
+      "grammar": "give notice: تعبير ثابت للإبلاغ بالإخلاء.",
+      "usage": "قبل ما تمشي من الشقة.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-014",
+      "en": "Can we renew the contract for another year?",
+      "ar": "ينفع نجدد العقد سنة كمان؟",
+      "ipa": "/kæn wi rɪˈnu ðə ˈkɑntrækt fər əˈnʌðər jɪr/",
+      "pron": "renew /rɪˈnu/ الضغط على new.",
+      "grammar": "renew + اسم: يجدد.",
+      "usage": "قبل انتهاء العقد.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-015",
+      "en": "The neighbours are very noisy at night.",
+      "ar": "الجيران دوشة جداً بالليل.",
+      "ipa": "/ðə ˈneɪbərz ɑr ˈvɛri ˈnɔɪzi ət naɪt/",
+      "pron": "neighbours الضغط على neigh.",
+      "grammar": "very + صفة، والجمع في noisy + neighbours.",
+      "usage": "في شكوى.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-016",
+      "en": "Is there a parking space with the flat?",
+      "ar": "فيه مكان ركنة مع الشقة؟",
+      "ipa": "/ɪz ðer ə ˈpɑrkɪŋ speɪs wɪð ðə flæt/",
+      "pron": "space /speɪs/ بـ eɪ.",
+      "grammar": "with + اسم: مع، بمعنى تابع.",
+      "usage": "في المعاينة.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-017",
+      "en": "How much is the electricity bill usually?",
+      "ar": "فاتورة الكهربا بتبقى كام عادةً؟",
+      "ipa": "/haʊ mʌtʃ ɪz ði ɪˌlɛkˈtrɪsəti bɪl ˈjuʒuəli/",
+      "pron": "electricity الضغط على tri.",
+      "grammar": "usually في آخر الجملة: عادةً.",
+      "usage": "قبل ما تستأجر.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-018",
+      "en": "I need a copy of the signed contract.",
+      "ar": "محتاج نسخة من العقد الموقّع.",
+      "ipa": "/aɪ nid ə ˈkɑpi əv ðə saɪnd ˈkɑntrækt/",
+      "pron": "signed /saɪnd/ الـ g ساكتة.",
+      "grammar": "need + اسم: محتاج.",
+      "usage": "بعد التوقيع.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-019",
+      "en": "Can I paint the walls?",
+      "ar": "ينفع أدهن الحيطة؟",
+      "ipa": "/kæn aɪ peɪnt ðə wɔlz/",
+      "pron": "paint /peɪnt/ بـ eɪ.",
+      "grammar": "Can I + مصدر: طلب إذن.",
+      "usage": "قبل ما تعدّل في الشقة.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-020",
+      "en": "The flat is on the third floor with no elevator.",
+      "ar": "الشقة في الدور التالت من غير أسانسير.",
+      "ipa": "/ðə flæt ɪz ɑn ðə θɜrd flɔr wɪð noʊ ˈɛləveɪtər/",
+      "pron": "third /θɜrd/ بـ θ.",
+      "grammar": "on the third floor: الطابق بتيجي بـ on.",
+      "usage": "في المعاينة.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-021",
+      "en": "I will be moving out at the end of the month.",
+      "ar": "همشي من الشقة آخر الشهر.",
+      "ipa": "/aɪ wɪl bi ˈmuvɪŋ aʊt ət ði ɛnd əv ðə mʌnθ/",
+      "pron": "moving out موصولة، الضغط على out.",
+      "grammar": "move out: فعل مركب معناه يسيب المكان.",
+      "usage": "قبل الميعاد بمدة.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-022",
+      "en": "We need to check the meter reading together.",
+      "ar": "لازم نقري العداد مع بعض.",
+      "ipa": "/wi nid tu tʃɛk ðə ˈmitər ˈridɪŋ təˈɡɛðər/",
+      "pron": "reading الضغط على read.",
+      "grammar": "need to + مصدر: لازم.",
+      "usage": "عند الخروج.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-023",
+      "en": "The landlord kept part of my deposit.",
+      "ar": "المالك خد جزء من التأمين.",
+      "ipa": "/ðə ˈlændlɔrd kɛpt pɑrt əv maɪ dɪˈpɑzɪt/",
+      "pron": "kept /kɛpt/ ماضي keep.",
+      "grammar": "keep + شيء: يحتفظ بحاجة.",
+      "usage": "في شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-024",
+      "en": "Is the building safe at night?",
+      "ar": "العمارة آمنة بالليل؟",
+      "ipa": "/ɪz ðə ˈbɪldɪŋ seɪf ət naɪt/",
+      "pron": "safe /seɪf/ بـ eɪ.",
+      "grammar": "Is + اسم + صفة: سؤال عن الحالة.",
+      "usage": "قبل ما تستأجر.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-025",
+      "en": "Could you show me the flat this evening?",
+      "ar": "ممكن توريني الشقة النهارده بالليل؟",
+      "ipa": "/kʊd ju ʃoʊ mi ðə flæt ðɪs ˈivnɪŋ/",
+      "pron": "show me الضغط على show.",
+      "grammar": "show someone something: الفعل بيااخد مفعولين.",
+      "usage": "مع سمسار.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-026",
+      "en": "How far is the nearest supermarket?",
+      "ar": "أقرب سوبر ماركت بعيد قد إيه؟",
+      "ipa": "/haʊ fɑr ɪz ðə ˈnɪrəst ˈsupərˌmɑrkət/",
+      "pron": "nearest مقطع واحد تقريباً.",
+      "grammar": "How far: سؤال عن المسافة.",
+      "usage": "في المعاينة.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-027",
+      "en": "The kitchen needs a new fridge.",
+      "ar": "المطبخ محتاج تلاجة جديدة.",
+      "ipa": "/ðə ˈkɪtʃɪn nidz ə nu frɪdʒ/",
+      "pron": "fridge /frɪdʒ/ بـ dʒ.",
+      "grammar": "needs + اسم: محتاج شيء، والـ s للفاعل المفرد.",
+      "usage": "في كلام مع المالك.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-028",
+      "en": "I would like to pay the rent by bank transfer.",
+      "ar": "عايز أدفع الإيجار بتحويل بنكي.",
+      "ipa": "/aɪ wʊd laɪk tu peɪ ðə rɛnt baɪ bæŋk ˈtrænsfɜr/",
+      "pron": "transfer الضغط على trans.",
+      "grammar": "pay by + وسيلة: الدفع بـ.",
+      "usage": "في الاتفاق.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-029",
+      "en": "Do we need a guarantor for the lease?",
+      "ar": "محتاجين ضامن للعقد؟",
+      "ipa": "/du wi nid ə ˈɡærəntɔr fər ðə lis/",
+      "pron": "guarantor الضغط على ran.",
+      "grammar": "need + اسم: محتاج، و for للغرض.",
+      "usage": "قبل التوقيع.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-030",
+      "en": "The apartment comes with a washing machine.",
+      "ar": "الشقة فيها غسالة.",
+      "ipa": "/ði əˈpɑrtmənt kʌmz wɪð ə ˈwɑʃɪŋ məˈʃin/",
+      "pron": "comes with موصولة، الضغط على with.",
+      "grammar": "comes with: تعبير معناه بييجي معاه.",
+      "usage": "في وصف الشقة.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-031",
+      "en": "There is a problem with the hot water.",
+      "ar": "فيه مشكلة في المية السخنة.",
+      "ipa": "/ðer ɪz ə ˈprɑbləm wɪð ðə hɑt ˈwɔtər/",
+      "pron": "problem /ˈprɑbləm/ الضغط على prob.",
+      "grammar": "There is + اسم: فيه حاجة.",
+      "usage": "في شكوى.",
+      "level": "A2"
+    },
+    {
+      "id": "housing-032",
+      "en": "Can I install a washing machine myself?",
+      "ar": "ينفع أركب غسالة بنفسي؟",
+      "ipa": "/kæn aɪ ɪnˈstɔl ə ˈwɑʃɪŋ məˈʃin maɪˈsɛlf/",
+      "pron": "install الضغط على stall.",
+      "grammar": "Can I + مصدر: طلب إذن.",
+      "usage": "قبل التعديل.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-033",
+      "en": "The flat was not clean when I moved in.",
+      "ar": "الشقة مكانتش نضيفة لما دخلت.",
+      "ipa": "/ðə flæt wʌz nɑt klin wɛn aɪ muvd ɪn/",
+      "pron": "clean /klin/ بـ i طويلة.",
+      "grammar": "was not + صفة: وصف حالة في الماضي.",
+      "usage": "في شكوى أول أسبوع.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-034",
+      "en": "I will pay the first month now and the rest next week.",
+      "ar": "هدفع أول شهر دلوقتي والباقي الأسبوع الجاي.",
+      "ipa": "/aɪ wɪl peɪ ðə fɜrst mʌnθ naʊ ænd ðə rɛst nɛkst wik/",
+      "pron": "rest /rɛst/ بـ ɛ.",
+      "grammar": "will للمستقبل، و rest معناها الباقي.",
+      "usage": "في التفاوض.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-035",
+      "en": "Please put the agreement in writing.",
+      "ar": "لو سمحت اكتب الاتفاق.",
+      "ipa": "/pliz pʊt ði əˈɡrimənt ɪn ˈraɪtɪŋ/",
+      "pron": "agreement الضغط على gree.",
+      "grammar": "in writing: تعبير معناه مكتوب.",
+      "usage": "لما تتفق شفهي.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-036",
+      "en": "Who do I call if there is an emergency in the building?",
+      "ar": "أكلم مين لو حصلت طوارئ في العمارة؟",
+      "ipa": "/hu du aɪ kɔl ɪf ðer ɪz ən ɪˈmɜrdʒənsi ɪn ðə ˈbɪldɪŋ/",
+      "pron": "emergency الضغط على mer.",
+      "grammar": "if + مضارع في الشرط.",
+      "usage": "أول يوم في الشقة.",
+      "level": "B1"
+    }
+  ]
 }

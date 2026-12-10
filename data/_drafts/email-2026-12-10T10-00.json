@@ -1,0 +1,351 @@
+{
+ "id": "email",
+ "title": "إيميلات شغل",
+ "titleEn": "Work email",
+ "sentences": [
+  {
+   "id": "email-new-001",
+   "en": "I am writing about the invoice you sent last week.",
+   "ar": "بكتبلك بخصوص الفاتورة اللي بعتها الأسبوع اللي فات.",
+   "ipa": "/aɪ æm ˈraɪtɪŋ əˈbaʊt ði ˈɪnvɔɪs ju sɛnt læst wik/",
+   "pron": "writing /ˈraɪtɪŋ/ الـ w ساكتة.",
+   "grammar": "I am writing about: افتتاحية رسمية شائعة.",
+   "usage": "أول سطر في إيميل شغل.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-002",
+   "en": "Could you confirm receipt of this email?",
+   "ar": "ممكن تأكدلي إنك استلمت الإيميل؟",
+   "ipa": "/kʊd ju kənˈfɜrm rɪˈsit əv ðɪs ˈimeɪl/",
+   "pron": "receipt /rɪˈsit/ الـ p ساكتة.",
+   "grammar": "confirm receipt: تعبير ثابت للتأكيد.",
+   "usage": "لما تبعت حاجة مهمة.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-003",
+   "en": "I am following up on my previous email.",
+   "ar": "بتابع بخصوص إيميلي السابق.",
+   "ipa": "/aɪ æm ˈfɑloʊɪŋ ʌp ɑn maɪ ˈpriviəs ˈimeɪl/",
+   "pron": "following up موصولة، الضغط على up.",
+   "grammar": "follow up on: فعل مركب معناه يتابع.",
+   "usage": "لما مفيش رد.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-004",
+   "en": "I have copied my colleague on this email.",
+   "ar": "حطيت زميلي في نسخة على الإيميل ده.",
+   "ipa": "/aɪ hæv ˈkɑpid maɪ ˈkɑliɡ ɑn ðɪs ˈimeɪl/",
+   "pron": "copied الضغط على cop.",
+   "grammar": "copy someone on: يحط حد في نسخة.",
+   "usage": "لما تدخل حد في الموضوع.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-005",
+   "en": "Could you loop in the finance team?",
+   "ar": "ممكن تضيف فريق المالية في الموضوع؟",
+   "ipa": "/kʊd ju lup ɪn ðə ˈfaɪnæns tim/",
+   "pron": "loop in موصولة، الضغط على loop.",
+   "grammar": "loop in: تعبير شغل معناه يضيف حد في المحادثة.",
+   "usage": "في إيميل شغل.",
+   "level": "B2"
+  },
+  {
+   "id": "email-new-006",
+   "en": "As discussed on the phone, I am sending the updated file.",
+   "ar": "زي ما اتكلمنا على التليفون، بعتلك الملف المحدّث.",
+   "ipa": "/æz dɪˈskʌst ɑn ðə foʊn aɪ æm ˈsɛndɪŋ ði ʌpˈdeɪtɪd faɪl/",
+   "pron": "discussed الضغط على cussed.",
+   "grammar": "As discussed: تعبير ثابت معناه زي ما اتفقنا.",
+   "usage": "لما تبعت حاجة بعد مكالمة.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-007",
+   "en": "Please let me know if anything is missing.",
+   "ar": "قولي لو فيه حاجة ناقصة.",
+   "ipa": "/pliz lɛt mi noʊ ɪf ˈɛniˌθɪŋ ɪz ˈmɪsɪŋ/",
+   "pron": "missing الضغط على miss.",
+   "grammar": "let me know: تعبير ثابت معناه بلّغني.",
+   "usage": "آخر سطر في إيميل.",
+   "level": "A2"
+  },
+  {
+   "id": "email-new-008",
+   "en": "I will get back to you by Thursday.",
+   "ar": "هرد عليك قبل الخميس.",
+   "ipa": "/aɪ wɪl ɡɛt bæk tu ju baɪ ˈθɜrzdeɪ/",
+   "pron": "by Thursday الضغط على Thurs.",
+   "grammar": "by + يوم: قبل أو في نفس اليوم.",
+   "usage": "لما تحتاج وقت.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-009",
+   "en": "Could we move this to a call?",
+   "ar": "ينفع ننقل الكلام لمكالمة؟",
+   "ipa": "/kʊd wi muv ðɪs tu ə kɔl/",
+   "pron": "move /muv/ بـ u طويلة.",
+   "grammar": "move something to: ينقل حاجة لوسيلة تانية.",
+   "usage": "لما الإيميل يطول.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-010",
+   "en": "Attached is the signed contract.",
+   "ar": "مرفق العقد الموقّع.",
+   "ipa": "/əˈtætʃt ɪz ðə saɪnd ˈkɑntrækt/",
+   "pron": "signed /saɪnd/ الـ g ساكتة.",
+   "grammar": "Attached is + اسم: صيغة مقلوبة شائعة.",
+   "usage": "في إيميل رسمي.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-011",
+   "en": "I am out of the office until Monday.",
+   "ar": "أنا برة المكتب لحد الاثنين.",
+   "ipa": "/aɪ æm aʊt əv ði ˈɔfɪs ənˈtɪl ˈmʌndeɪ/",
+   "pron": "until /ənˈtɪl/ الضغط على til.",
+   "grammar": "out of the office: تعبير الرد التلقائي.",
+   "usage": "في الرد التلقائي.",
+   "level": "A2"
+  },
+  {
+   "id": "email-new-012",
+   "en": "Please send it to my personal email.",
+   "ar": "ابعتها على إيميلي الشخصي.",
+   "ipa": "/pliz sɛnd ɪt tu maɪ ˈpɜrsənəl ˈimeɪl/",
+   "pron": "personal الضغط على per.",
+   "grammar": "send + شيء + to: ترتيب الفعل مع المكان.",
+   "usage": "لما تكون مسافر.",
+   "level": "A2"
+  },
+  {
+   "id": "email-new-013",
+   "en": "I think there is a typo in the second paragraph.",
+   "ar": "أظن فيه غلطة مطبعية في الفقرة التانية.",
+   "ipa": "/aɪ θɪŋk ðer ɪz ə ˈtaɪpoʊ ɪn ðə ˈsɛkənd ˈpærəɡræf/",
+   "pron": "typo /ˈtaɪpoʊ/ الضغط على ty.",
+   "grammar": "typo كلمة عامية معناه غلطة كتابة.",
+   "usage": "في مراجعة إيميل.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-014",
+   "en": "Could you resend the attachment? It did not open.",
+   "ar": "ممكن تبعت المرفق تاني؟ مش فاتح.",
+   "ipa": "/kʊd ju riˈsɛnd ði əˈtætʃmənt ɪt dɪd nɑt ˈoʊpən/",
+   "pron": "resend الضغط على send.",
+   "grammar": "re- في الأول معناها إعادة.",
+   "usage": "لما الملف يبقى تالف.",
+   "level": "A2"
+  },
+  {
+   "id": "email-new-015",
+   "en": "Please reply to all so everyone stays informed.",
+   "ar": "رد على الكل عشان الكل يبقى في الصورة.",
+   "ipa": "/pliz rɪˈplaɪ tu ɔl soʊ ˈɛvriˌwʌn steɪz ɪnˈfɔrmd/",
+   "pron": "reply to all الضغط على all.",
+   "grammar": "reply to + شخص: الرد بتيجي بـ to.",
+   "usage": "في إيميل جماعي.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-016",
+   "en": "I have attached the previous thread for context.",
+   "ar": "رفقت المحادثة السابقة للسياق.",
+   "ipa": "/aɪ hæv əˈtætʃt ðə ˈpriviəs θrɛd fər ˈkɑntɛkst/",
+   "pron": "thread /θrɛd/ بـ θ.",
+   "grammar": "for context: تعبير معناه للتوضيح.",
+   "usage": "لما تدخل حد جديد في الموضوع.",
+   "level": "B2"
+  },
+  {
+   "id": "email-new-017",
+   "en": "Thanks for the quick turnaround.",
+   "ar": "شكراً على السرعة في الرد.",
+   "ipa": "/θæŋks fər ðə kwɪk ˈtɜrnəˌraʊnd/",
+   "pron": "turnaround الضغط على turn.",
+   "grammar": "quick turnaround: تعبير شغل معناه إنجاز سريع.",
+   "usage": "في شكر لزميل.",
+   "level": "B2"
+  },
+  {
+   "id": "email-new-018",
+   "en": "Could you give me a call when you have a minute?",
+   "ar": "ممكن تكلمني لما يبقى عندك دقيقة؟",
+   "ipa": "/kʊd ju ɡɪv mi ə kɔl wɛn ju hæv ə ˈmɪnɪt/",
+   "pron": "minute /ˈmɪnɪt/ الضغط على min.",
+   "grammar": "when + مضارع: لما يحصل كذا.",
+   "usage": "بدل إيميل طويل.",
+   "level": "A2"
+  },
+  {
+   "id": "email-new-019",
+   "en": "Please disregard my previous message.",
+   "ar": "من فضلك اتجاهل رسالتي السابقة.",
+   "ipa": "/pliz ˌdɪsrɪˈɡɑrd maɪ ˈpriviəs ˈmɛsɪdʒ/",
+   "pron": "disregard الضغط على gard.",
+   "grammar": "disregard: كلمة رسمية معناها اتجاهل.",
+   "usage": "لما تبعت بالغلط.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-020",
+   "en": "I am writing to request a meeting next week.",
+   "ar": "بكتبلك أطلب اجتماع الأسبوع الجاي.",
+   "ipa": "/aɪ æm ˈraɪtɪŋ tu rɪˈkwɛst ə ˈmitɪŋ nɛkst wik/",
+   "pron": "request الضغط على quest.",
+   "grammar": "I am writing to + مصدر: افتتاحية رسمية.",
+   "usage": "في إيميل طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-021",
+   "en": "Kind regards, Mostafa.",
+   "ar": "تحياتي، مصطفى.",
+   "ipa": "/kaɪnd rɪˈɡɑrdz mʊˈstɑfə/",
+   "pron": "regards الضغط على gards.",
+   "grammar": "Kind regards: خاتمة رسمية شائعة.",
+   "usage": "آخر إيميل شغل.",
+   "level": "A2"
+  },
+  {
+   "id": "email-new-022",
+   "en": "Could you check the numbers in the last table?",
+   "ar": "ممكن تراجع الأرقام في الجدول الأخير؟",
+   "ipa": "/kʊd ju tʃɛk ðə ˈnʌmbərz ɪn ðə læst ˈteɪbəl/",
+   "pron": "table /ˈteɪbəl/ الضغط على ta.",
+   "grammar": "check + اسم: يراجع.",
+   "usage": "في مراجعة شغل.",
+   "level": "A2"
+  },
+  {
+   "id": "email-new-023",
+   "en": "I have added a comment in the document.",
+   "ar": "حطيت تعليق في المستند.",
+   "ipa": "/aɪ hæv ˈædɪd ə ˈkɑmɛnt ɪn ðə ˈdɑkjəmənt/",
+   "pron": "document الضغط على doc.",
+   "grammar": "المضارع التام لأن الأثر موجود.",
+   "usage": "في ملف مشترك.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-024",
+   "en": "Is it okay if I send this tomorrow morning?",
+   "ar": "ينفع أبعتها بكرة الصبح؟",
+   "ipa": "/ɪz ɪt oʊˈkeɪ ɪf aɪ sɛnd ðɪs təˈmɑroʊ ˈmɔrnɪŋ/",
+   "pron": "tomorrow /təˈmɑroʊ/ الضغط على mor.",
+   "grammar": "Is it okay if + جملة: طلب موافقة مؤدب.",
+   "usage": "لما تحتاج تأجيل.",
+   "level": "A2"
+  },
+  {
+   "id": "email-new-025",
+   "en": "Please keep me in the loop.",
+   "ar": "خليك بتعلمني أول بأول.",
+   "ipa": "/pliz kip mi ɪn ðə lup/",
+   "pron": "loop /lup/ بـ u طويلة.",
+   "grammar": "keep someone in the loop: تعبير شغل ثابت.",
+   "usage": "في إيميل شغل.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-026",
+   "en": "I would like to set up a quick call.",
+   "ar": "عايز نعمل مكالمة سريعة.",
+   "ipa": "/aɪ wʊd laɪk tu sɛt ʌp ə kwɪk kɔl/",
+   "pron": "set up موصولة، الضغط على up.",
+   "grammar": "set up: فعل مركب معناه يرتب أو يجهز.",
+   "usage": "في إيميل شغل.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-027",
+   "en": "Your email went to my spam folder.",
+   "ar": "إيميلك راح في السبام.",
+   "ipa": "/jʊr ˈimeɪl wɛnt tu maɪ spæm ˈfoʊldər/",
+   "pron": "went /wɛnt/ ماضي go.",
+   "grammar": "go to + مكان: يروح لمكان.",
+   "usage": "لما تشرح تأخير الرد.",
+   "level": "A2"
+  },
+  {
+   "id": "email-new-028",
+   "en": "Please sign the document and send it back.",
+   "ar": "لو سمحت وقّع المستند وابعته تاني.",
+   "ipa": "/pliz saɪn ðə ˈdɑkjəmənt ænd sɛnd ɪt bæk/",
+   "pron": "sign /saɪn/ الـ g ساكتة.",
+   "grammar": "أمر + and + أمر: تعليمات متتابعة.",
+   "usage": "في إيميل تعاقد.",
+   "level": "A2"
+  },
+  {
+   "id": "email-new-029",
+   "en": "I am copying the HR team for visibility.",
+   "ar": "بحط فريق الموارد البشرية في نسخة للعلم.",
+   "ipa": "/aɪ æm ˈkɑpiɪŋ ði eɪtʃ ɑr tim fər ˌvɪzəˈbɪləti/",
+   "pron": "visibility الضغط على bil.",
+   "grammar": "for visibility: تعبير معناه للعلم فقط.",
+   "usage": "في إيميل شغل.",
+   "level": "B2"
+  },
+  {
+   "id": "email-new-030",
+   "en": "Thanks for flagging this so quickly.",
+   "ar": "شكراً إنك نبهتني بسرعة.",
+   "ipa": "/θæŋks fər ˈflæɡɪŋ ðɪs soʊ ˈkwɪkli/",
+   "pron": "flagging الضغط على flag.",
+   "grammar": "flag something: تعبير شغل معناه ينبّه.",
+   "usage": "لما حد يكتشف مشكلة.",
+   "level": "B2"
+  },
+  {
+   "id": "email-new-031",
+   "en": "I will share the final version once it is approved.",
+   "ar": "هبعت النسخة النهائية بعد الموافقة.",
+   "ipa": "/aɪ wɪl ʃɛr ðə ˈfaɪnəl ˈvɜrʒən wʌns ɪt ɪz əˈpruvd/",
+   "pron": "version الضغط على ver.",
+   "grammar": "once + مضارع: بمعنى بعد ما.",
+   "usage": "في متابعة شغل.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-032",
+   "en": "Could you introduce me to the procurement contact?",
+   "ar": "ممكن تعرّفني بمسؤول المشتريات؟",
+   "ipa": "/kʊd ju ˌɪntrəˈdus mi tu ðə prəˈkjʊrmənt ˈkɑntækt/",
+   "pron": "procurement الضغط على cure.",
+   "grammar": "introduce someone to: يعرّف حد بحد.",
+   "usage": "في إيميل تواصل.",
+   "level": "B2"
+  },
+  {
+   "id": "email-new-033",
+   "en": "I have replied to your question in the thread below.",
+   "ar": "رديت على سؤالك في المحادثة تحت.",
+   "ipa": "/aɪ hæv rɪˈplaɪd tu jʊr ˈkwɛstʃən ɪn ðə θrɛd bɪˈloʊ/",
+   "pron": "replied الضغط على plied.",
+   "grammar": "reply to + شخص أو شيء: الرد بتيجي بـ to.",
+   "usage": "في إيميل طويل.",
+   "level": "B1"
+  },
+  {
+   "id": "email-new-034",
+   "en": "Apologies for the confusion in my last message.",
+   "ar": "معلش على اللبس في رسالتي الأخيرة.",
+   "ipa": "/əˈpɑlədʒiz fər ðə kənˈfjuʒən ɪn maɪ læst ˈmɛsɪdʒ/",
+   "pron": "apologies الضغط على pol.",
+   "grammar": "Apologies for: اعتذار رسمي مختصر.",
+   "usage": "لما رسالتك تفهم غلط.",
+   "level": "B1"
+  }
+ ],
+ "topic": "email",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand"
+}

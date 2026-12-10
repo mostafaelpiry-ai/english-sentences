@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "default": "sara",
+  "voices": [
+    {
+      "id": "sara",
+      "name": "سارة",
+      "en": "Sara",
+      "engine": "kokoro",
+      "model": "af_heart",
+      "desc": "أنثى أمريكية، دافية وواضحة",
+      "count": 1450,
+      "bytes": 10929318
+    }
+  ]
+}

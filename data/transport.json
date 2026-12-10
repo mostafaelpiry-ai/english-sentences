@@ -2,5 +2,356 @@
   "id": "transport",
   "title": "مواصلات",
   "titleEn": "Transport",
-  "sentences": []
+  "sentences": [
+    {
+      "id": "transport-001",
+      "en": "Could you take me to this address, please?",
+      "ar": "ممكن توديني العنوان ده لو سمحت؟",
+      "ipa": "/kʊd ju teɪk mi tu ðɪs əˈdrɛs pliz/",
+      "pron": "take me to الضغط على take.",
+      "grammar": "take someone to: يوصّل حد لمكان.",
+      "usage": "مع تاكسي أو أوبر.",
+      "level": "A1"
+    },
+    {
+      "id": "transport-002",
+      "en": "How long will the trip take?",
+      "ar": "الطريق هياخد قد إيه؟",
+      "ipa": "/haʊ lɔŋ wɪl ðə trɪp teɪk/",
+      "pron": "trip /trɪp/ بـ ɪ قصيرة.",
+      "grammar": "How long will + فعل: سؤال عن مدة مستقبلية.",
+      "usage": "قبل ما تتحرك.",
+      "level": "A1"
+    },
+    {
+      "id": "transport-003",
+      "en": "Please use the meter.",
+      "ar": "شغّل العداد لو سمحت.",
+      "ipa": "/pliz juz ðə ˈmitər/",
+      "pron": "meter /ˈmitər/ الضغط على me.",
+      "grammar": "use + the meter: تعبير ثابت مع التاكسي.",
+      "usage": "لما السواق يحاول يتفق على سعر.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-004",
+      "en": "Can I get a receipt?",
+      "ar": "ممكن فاتورة؟",
+      "ipa": "/kæn aɪ ɡɛt ə rɪˈsit/",
+      "pron": "receipt /rɪˈsit/ الـ p ساكتة.",
+      "grammar": "get a receipt: تعبير ثابت.",
+      "usage": "آخر المشوار.",
+      "level": "A1"
+    },
+    {
+      "id": "transport-005",
+      "en": "I am at the pickup point now.",
+      "ar": "أنا عند نقطة التحميل دلوقتي.",
+      "ipa": "/aɪ æm ət ðə ˈpɪkʌp pɔɪnt naʊ/",
+      "pron": "pickup الضغط على pick.",
+      "grammar": "pickup point: تعبير في تطبيقات النقل.",
+      "usage": "مع أوبر أو كريم.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-006",
+      "en": "The driver is five minutes away.",
+      "ar": "السواق على بعد خمس دقايق.",
+      "ipa": "/ðə ˈdraɪvər ɪz faɪv ˈmɪnɪts əˈweɪ/",
+      "pron": "away /əˈweɪ/ الضغط على way.",
+      "grammar": "minutes away: تعبير معناه قريب بالدقايق.",
+      "usage": "وانت مستني.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-007",
+      "en": "Which metro line goes to the university?",
+      "ar": "أنهي خط مترو بيروح الجامعة؟",
+      "ipa": "/wɪtʃ ˈmɛtroʊ laɪn ɡoʊz tu ðə ˌjunɪˈvɜrsəti/",
+      "pron": "university الضغط على ver.",
+      "grammar": "Which + اسم: سؤال عن الاختيار.",
+      "usage": "في المحطة.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-008",
+      "en": "Do I need to change at the next station?",
+      "ar": "لازم أغيّر في المحطة الجاية؟",
+      "ipa": "/du aɪ nid tu tʃeɪndʒ ət ðə nɛkst ˈsteɪʃən/",
+      "pron": "next /nɛkst/ بـ cluster في الآخر.",
+      "grammar": "need to + مصدر: محتاج.",
+      "usage": "في المترو.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-009",
+      "en": "Excuse me, this is my stop.",
+      "ar": "لو سمحت، ده وقفي.",
+      "ipa": "/ɪkˈskjuz mi ðɪs ɪz maɪ stɑp/",
+      "pron": "stop /stɑp/ بـ ɑ.",
+      "grammar": "this is my stop: تعبير ثابت.",
+      "usage": "وانت عايز تنزل.",
+      "level": "A1"
+    },
+    {
+      "id": "transport-010",
+      "en": "Where do I buy a monthly pass?",
+      "ar": "أشتري الاشتراك الشهري من فين؟",
+      "ipa": "/wɛr du aɪ baɪ ə ˈmʌnθli pæs/",
+      "pron": "monthly /ˈmʌnθli/ بـ θ.",
+      "grammar": "monthly pass: اسم مركب للتذكرة الشهرية.",
+      "usage": "في محطة أو تطبيق.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-011",
+      "en": "How much is a single ticket?",
+      "ar": "التذكرة الواحدة بكام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ə ˈsɪŋɡəl ˈtɪkɪt/",
+      "pron": "single /ˈsɪŋɡəl/ الـ g بتتقال.",
+      "grammar": "single ticket: تذكرة اتجاه واحد.",
+      "usage": "في شباك التذاكر.",
+      "level": "A1"
+    },
+    {
+      "id": "transport-012",
+      "en": "Does this bus stop at the museum?",
+      "ar": "الباص ده بيقف عند المتحف؟",
+      "ipa": "/dʌz ðɪs bʌs stɑp ət ðə mjuˈziəm/",
+      "pron": "stop at الضغط على stop.",
+      "grammar": "stop at + مكان: يقف عند.",
+      "usage": "وانت بتركب.",
+      "level": "A1"
+    },
+    {
+      "id": "transport-013",
+      "en": "There is heavy traffic on the ring road.",
+      "ar": "فيه زحمة على الدائري.",
+      "ipa": "/ðer ɪz ˈhɛvi ˈtræfɪk ɑn ðə rɪŋ roʊd/",
+      "pron": "traffic /ˈtræfɪk/ الضغط على tra.",
+      "grammar": "There is + اسم: بنقول فيه حاجة.",
+      "usage": "لما تتأخر بسبب الطريق.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-014",
+      "en": "Could you pull over here, please?",
+      "ar": "ممكن تقف هنا لو سمحت؟",
+      "ipa": "/kʊd ju pʊl ˈoʊvər hɪr pliz/",
+      "pron": "pull over موصولة، الضغط على over.",
+      "grammar": "pull over: فعل مركب معناه يوقف على جنب.",
+      "usage": "مع تاكسي.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-015",
+      "en": "I will get off at the next stop.",
+      "ar": "هنزل عند الوقفة الجاية.",
+      "ipa": "/aɪ wɪl ɡɛt ɔf ət ðə nɛkst stɑp/",
+      "pron": "get off موصولة، الضغط على off.",
+      "grammar": "get off: ينزل من وسيلة نقل، وعكسها get on.",
+      "usage": "في باص أو مترو.",
+      "level": "A1"
+    },
+    {
+      "id": "transport-016",
+      "en": "The train is running fifteen minutes late.",
+      "ar": "القطر متأخر ربع ساعة.",
+      "ipa": "/ðə treɪn ɪz ˈrʌnɪŋ ˈfɪftin ˈmɪnɪts leɪt/",
+      "pron": "fifteen /ˈfɪftin/ الضغط على fif.",
+      "grammar": "is running late: تعبير ثابت للتأخير.",
+      "usage": "في المحطة.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-017",
+      "en": "Where is the ticket machine?",
+      "ar": "ماكينة التذاكر فين؟",
+      "ipa": "/wɛr ɪz ðə ˈtɪkɪt məˈʃin/",
+      "pron": "machine /məˈʃin/ الضغط على shin.",
+      "grammar": "Where is + اسم: سؤال عن الموقع.",
+      "usage": "في المحطة.",
+      "level": "A1"
+    },
+    {
+      "id": "transport-018",
+      "en": "Can I pay by card on the bus?",
+      "ar": "ينفع أدفع بالكارت في الباص؟",
+      "ipa": "/kæn aɪ peɪ baɪ kɑrd ɑn ðə bʌs/",
+      "pron": "pay by card الضغط على card.",
+      "grammar": "pay by + وسيلة دفع: الدفع بـ.",
+      "usage": "وانت بتركب.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-019",
+      "en": "Is there a direct bus to the airport?",
+      "ar": "فيه باص مباشر للمطار؟",
+      "ipa": "/ɪz ðer ə dəˈrɛkt bʌs tu ði ˈɛrpɔrt/",
+      "pron": "direct /dəˈrɛkt/ الضغط على rect.",
+      "grammar": "direct: مباشر من غير تغيير.",
+      "usage": "قبل ما تنزل.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-020",
+      "en": "The driver did not take the shortest route.",
+      "ar": "السواق مشي مش أقصر طريق.",
+      "ipa": "/ðə ˈdraɪvər dɪd nɑt teɪk ðə ˈʃɔrtəst rut/",
+      "pron": "route /rut/ بـ u طويلة.",
+      "grammar": "shortest: تفضيل من short، بتيجي قبل الاسم.",
+      "usage": "لما الشكوى تخص المشوار.",
+      "level": "B1"
+    },
+    {
+      "id": "transport-021",
+      "en": "Could you wait for me for two minutes?",
+      "ar": "ممكن تستنيني دقيقتين؟",
+      "ipa": "/kʊd ju weɪt fər mi fər tu ˈmɪnɪts/",
+      "pron": "wait for someone: الانتظار بتيجي بـ for.",
+      "grammar": "Could you + مصدر: طلب مؤدب.",
+      "usage": "مع تاكسي.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-022",
+      "en": "I left my bag in the taxi.",
+      "ar": "نسيت شنطتي في التاكسي.",
+      "ipa": "/aɪ lɛft maɪ bæɡ ɪn ðə ˈtæksi/",
+      "pron": "left /lɛft/ ماضي leave.",
+      "grammar": "leave something in a place: ينسى حاجة في مكان.",
+      "usage": "بعد ما تنزل.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-023",
+      "en": "Do you have the driver's phone number?",
+      "ar": "معاك رقم السواق؟",
+      "ipa": "/du ju hæv ðə ˈdraɪvərz foʊn ˈnʌmbər/",
+      "pron": "driver's الضغط على dri.",
+      "grammar": "اسم + 's: الملكية.",
+      "usage": "لما تحتاج تكلم السواق.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-024",
+      "en": "How often does the train run?",
+      "ar": "القطر بيجي كل قد إيه؟",
+      "ipa": "/haʊ ˈɔfən dʌz ðə treɪn rʌn/",
+      "pron": "often /ˈɔfən/ الـ t ساكتة.",
+      "grammar": "How often: سؤال عن التكرار.",
+      "usage": "قبل ما تعتمد على القطر.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-025",
+      "en": "The metro is crowded in the morning.",
+      "ar": "المترو بيبقى زحمة الصبح.",
+      "ipa": "/ðə ˈmɛtroʊ ɪz ˈkraʊdɪd ɪn ðə ˈmɔrnɪŋ/",
+      "pron": "crowded /ˈkraʊdɪd/ بـ aʊ.",
+      "grammar": "crowded: زحمة، والـ ed بتتقال كاملة.",
+      "usage": "في كلام عن الروتين.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-026",
+      "en": "I need to top up my travel card.",
+      "ar": "محتاج أشحن كارت المواصلات.",
+      "ipa": "/aɪ nid tu tɑp ʌp maɪ ˈtrævəl kɑrd/",
+      "pron": "top up موصولة، الضغط على up.",
+      "grammar": "top up: فعل مركب معناه يشحن رصيد.",
+      "usage": "في الماكينة.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-027",
+      "en": "Is there a place to park near here?",
+      "ar": "فيه مكان أركن فيه قريب من هنا؟",
+      "ipa": "/ɪz ðer ə pleɪs tu pɑrk nɪr hɪr/",
+      "pron": "park /pɑrk/ بـ ɑ و r.",
+      "grammar": "a place to + مصدر: مكان لعمل حاجة.",
+      "usage": "وانت سايق.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-028",
+      "en": "How much is parking per hour?",
+      "ar": "الركنة بكام في الساعة؟",
+      "ipa": "/haʊ mʌtʃ ɪz ˈpɑrkɪŋ pər aʊər/",
+      "pron": "per /pər/ خفيفة، و hour /aʊər/.",
+      "grammar": "per + وحدة: لكل وحدة قياس.",
+      "usage": "في جراج.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-029",
+      "en": "Where can I find a gas station?",
+      "ar": "ألاقي محطة بنزين فين؟",
+      "ipa": "/wɛr kæn aɪ faɪnd ə ɡæs ˈsteɪʃən/",
+      "pron": "gas /ɡæs/ بـ æ قصيرة.",
+      "grammar": "gas station في الأمريكي، petrol station في البريطاني.",
+      "usage": "على الطريق.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-030",
+      "en": "The bus did not come on time.",
+      "ar": "الباص مجاش في الميعاد.",
+      "ipa": "/ðə bʌs dɪd nɑt kʌm ɑn taɪm/",
+      "pron": "come /kʌm/ بـ ʌ.",
+      "grammar": "الماضي المنفي، و on time تعبير ثابت.",
+      "usage": "في شكوى بسيطة.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-031",
+      "en": "Can you drop me at the main entrance?",
+      "ar": "ممكن تنزّلني عند المدخل الرئيسي؟",
+      "ipa": "/kæn ju drɑp mi ət ðə meɪn ˈɛntrəns/",
+      "pron": "main /meɪn/، و entrance الضغط على en.",
+      "grammar": "drop someone at: ينزّل حد عند.",
+      "usage": "مع تاكسي أو صاحبك.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-032",
+      "en": "I would rather take the metro than drive.",
+      "ar": "أفضل أركب المترو على إني أسوق.",
+      "ipa": "/aɪ wʊd ˈræðər teɪk ðə ˈmɛtroʊ ðæn draɪv/",
+      "pron": "rather /ˈræðər/ بـ ð.",
+      "grammar": "would rather + مصدر + than: التفضيل بين حاجتين.",
+      "usage": "في كلام عن الروتين.",
+      "level": "B1"
+    },
+    {
+      "id": "transport-033",
+      "en": "How far is the station on foot?",
+      "ar": "المحطة بعيدة قد إيه مشي؟",
+      "ipa": "/haʊ fɑr ɪz ðə ˈsteɪʃən ɑn fʊt/",
+      "pron": "foot /fʊt/ بـ ʊ قصيرة.",
+      "grammar": "on foot: تعبير ثابت معناه مشي.",
+      "usage": "وانت بتقرر تمشي ولا تركب.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-034",
+      "en": "Is there a taxi app that works here?",
+      "ar": "فيه تطبيق تاكسي شغال هنا؟",
+      "ipa": "/ɪz ðer ə ˈtæksi æp ðæt wɜrks hɪr/",
+      "pron": "works /wɜrks/ بـ cluster في الآخر.",
+      "grammar": "that + فعل: جملة وصف للاسم.",
+      "usage": "في مدينة جديدة.",
+      "level": "A2"
+    },
+    {
+      "id": "transport-035",
+      "en": "The announcement said the platform has changed.",
+      "ar": "الإعلان قال إن الرصيف اتغير.",
+      "ipa": "/ði əˈnaʊnsmənt sɛd ðə ˈplætfɔrm hæz tʃeɪndʒd/",
+      "pron": "announcement الضغط على noun.",
+      "grammar": "said + جملة: الكلام المنقول في الماضي.",
+      "usage": "في المحطة.",
+      "level": "B1"
+    }
+  ]
 }
