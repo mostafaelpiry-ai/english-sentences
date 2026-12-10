@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1990,
+  "total": 2030,
   "topics": [
     {
       "id": "greetings",
@@ -328,9 +328,10 @@
       "titleEn": "At the market",
       "icon": "💬",
       "file": "data/market.json",
-      "count": 64,
+      "count": 104,
       "levels": {
-        "A2": 64
+        "A2": 64,
+        "B1": 40
       }
     }
   ]

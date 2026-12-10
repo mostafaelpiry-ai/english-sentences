@@ -1,0 +1,409 @@
+{
+ "id": "market",
+ "topic": "market",
+ "title": "سوق ومشتريات",
+ "source": "agent",
+ "level": "B1",
+ "sentences": [
+  {
+   "id": "ma-b1-1",
+   "en": "What's the price for the whole tray?",
+   "ar": "صينية الفاكهة كلها بكام؟",
+   "ipa": "/wʌts ðə praɪs fɚ ðə hoʊl treɪ/",
+   "pron": "tray /treɪ/؛ whole /hoʊl/.",
+   "grammar": "what's the price for.",
+   "usage": "سؤال سعر.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-2",
+   "en": "That's a bit expensive for me.",
+   "ar": "ده غالي شوية عليّا.",
+   "ipa": "/ðæts ə bɪt ɪkˈspɛnsɪv fɚ mi/",
+   "pron": "expensive الضغط على SPEN.",
+   "grammar": "a bit = شوية.",
+   "usage": "ب bargaining بهدوء.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-3",
+   "en": "Can you give me a better price?",
+   "ar": "ممكن تعملي سعر أحسن؟",
+   "ipa": "/kæn ju ɡɪv mi ə ˈbɛtɚ praɪs/",
+   "pron": "better /ˈbɛtɚ/؛ price /praɪs/.",
+   "grammar": "give someone something.",
+   "usage": "فصال.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-4",
+   "en": "I'll take two of these.",
+   "ar": "هاخد اتنين من دول.",
+   "ipa": "/aɪl teɪk tu əv ðiz/",
+   "pron": "take = ياخد/يشتري.",
+   "grammar": "I'll take + كمية.",
+   "usage": "قرار شراء.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-5",
+   "en": "Do you have this in a smaller size?",
+   "ar": "عندك ده مقاس أصغر؟",
+   "ipa": "/du ju hæv ðɪs ɪn ə ˈsmɔlɚ saɪz/",
+   "pron": "smaller /ˈsmɔlɚ/؛ size /saɪz/.",
+   "grammar": "in a + صفة + size.",
+   "usage": "لبس.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-6",
+   "en": "The fruit looks fresh today.",
+   "ar": "الفاكهة شكلها طازة النهارده.",
+   "ipa": "/ðə frut lʊks frɛʃ təˈdeɪ/",
+   "pron": "fruit /frut/؛ fresh /frɛʃ/.",
+   "grammar": "looks + صفة.",
+   "usage": "في السوق.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-7",
+   "en": "Is this price per kilo or per piece?",
+   "ar": "السعر ده للكيلو ولا للواحدة؟",
+   "ipa": "/ɪz ðɪs praɪs pɚ ˈkiloʊ ɔr pɚ pis/",
+   "pron": "per /pɚ/؛ piece /pis/.",
+   "grammar": "per = لكل.",
+   "usage": "سؤال سعر.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-8",
+   "en": "I'll call you if I need anything.",
+   "ar": "هكلمك لو احتجت حاجة.",
+   "ipa": "/aɪl kɔl ju ɪf aɪ nid ˈɛniˌθɪŋ/",
+   "pron": "call /kɔl/؛ anything /ˈɛniˌθɪŋ/.",
+   "grammar": "if + جملة شرط.",
+   "usage": "رد مؤدب على البايع.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-9",
+   "en": "Is there a card machine at this stall?",
+   "ar": "في ماكينة كارت على الفرشة دي؟",
+   "ipa": "/ɪz ðɛr ə kɑrd məˈʃin æt ðɪs stɔl/",
+   "pron": "machine /məˈʃin/؛ stall /stɔl/.",
+   "grammar": "is there + اسم.",
+   "usage": "سؤال دفع.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-10",
+   "en": "You can keep the rest.",
+   "ar": "خد الباقي لنفسك.",
+   "ipa": "/ju kæn kip ðə rɛst/",
+   "pron": "rest /rɛst/ فيها /ɛ/.",
+   "grammar": "keep = يسيب/ياخد.",
+   "usage": "بعد الدفع.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-11",
+   "en": "Can you break a fifty?",
+   "ar": "ممكن تفكلي خمسين؟",
+   "ipa": "/kæn ju breɪk ə ˈfɪfti/",
+   "pron": "break /breɪk/؛ fifty /ˈfɪfti/.",
+   "grammar": "break a note = يفك ورقة.",
+   "usage": "فكة.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-12",
+   "en": "This one is cheaper than that one.",
+   "ar": "ده أرخص من ده.",
+   "ipa": "/ðɪs wʌn ɪz ˈtʃipɚ ðæn ðæt wʌn/",
+   "pron": "cheaper /ˈtʃipɚ/؛ than /ðæn/.",
+   "grammar": "مقارنة er + than.",
+   "usage": "مقارنة أسعار.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-13",
+   "en": "I'd like half a kilo of cheese.",
+   "ar": "عايز نص كيلو جبنة.",
+   "ipa": "/aɪd laɪk hæf ə ˈkiloʊ əv tʃiz/",
+   "pron": "half /hæf/؛ cheese /tʃiz/.",
+   "grammar": "half a + وحدة.",
+   "usage": "شراء بالوزن.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-14",
+   "en": "The market gets busy on Fridays.",
+   "ar": "السوق بيبقى زحمة يوم الجمعة.",
+   "ipa": "/ðə ˈmɑrkɪt ɡɛts ˈbɪzi ɑn ˈfraɪdeɪz/",
+   "pron": "market /ˈmɑrkɪt/؛ busy /ˈbɪzi/.",
+   "grammar": "get + صفة = يبقى.",
+   "usage": "كلام عن السوق.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-15",
+   "en": "They sell everything you need.",
+   "ar": "بيبيعوا كل حاجة محتاجها.",
+   "ipa": "/ðeɪ sɛl ˈɛvriˌθɪŋ ju nid/",
+   "pron": "sell /sɛl/ فيها /s/.",
+   "grammar": "everything + جملة وصف.",
+   "usage": "تعريف بمكان.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-16",
+   "en": "I bought too much again.",
+   "ar": "اشتريت كتير أوي تاني.",
+   "ipa": "/aɪ bɔt tu mʌtʃ əˈɡɛn/",
+   "pron": "bought /bɔt/؛ much /mʌtʃ/.",
+   "grammar": "too much = أكتر من اللازم.",
+   "usage": "بعد التسوق.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-17",
+   "en": "Is there a discount if I buy three?",
+   "ar": "في خصم لو اشتريت تلاتة؟",
+   "ipa": "/ɪz ðɛr ə ˈdɪskaʊnt ɪf aɪ baɪ θri/",
+   "pron": "discount الضغط على DIS.",
+   "grammar": "if + جملة شرط.",
+   "usage": "سؤال خصم.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-18",
+   "en": "It's cheaper at the shop next door.",
+   "ar": "أرخص في المحل اللي جنبه.",
+   "ipa": "/ɪts ˈtʃipɚ æt ðə ʃɑp nɛkst dɔr/",
+   "pron": "next door بتتلزق.",
+   "grammar": "at + مكان.",
+   "usage": "مقارنة.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-19",
+   "en": "Can you weigh it again?",
+   "ar": "ممكن توزنه تاني؟",
+   "ipa": "/kæn ju weɪ ɪt əˈɡɛn/",
+   "pron": "weigh الكاف والجيم ساكنة /weɪ/.",
+   "grammar": "can you + فعل.",
+   "usage": "تحقق من الوزن.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-20",
+   "en": "These aren't ripe yet.",
+   "ar": "دول لسه مش مستويين.",
+   "ipa": "/ðiz ɑrnt raɪp jɛt/",
+   "pron": "ripe /raɪp/؛ yet /jɛt/.",
+   "grammar": "not ... yet = لسه.",
+   "usage": "فاكهة.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-21",
+   "en": "I'll come back tomorrow.",
+   "ar": "هرجع تاني بكرة.",
+   "ipa": "/aɪl kʌm bæk təˈmɑroʊ/",
+   "pron": "come back بتتلزق.",
+   "grammar": "will للمستقبل.",
+   "usage": "تأجيل شراء.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-22",
+   "en": "How fresh is the fish?",
+   "ar": "السمك طازة قد إيه؟",
+   "ipa": "/haʊ frɛʃ ɪz ðə fɪʃ/",
+   "pron": "fresh /frɛʃ/؛ fish /fɪʃ/.",
+   "grammar": "how + صفة.",
+   "usage": "سؤال جودة.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-23",
+   "en": "Can you send it to my house?",
+   "ar": "ممكن تبعتوه لبيتي؟",
+   "ipa": "/kæn ju sɛnd ɪt tə maɪ haʊs/",
+   "pron": "send /sɛnd/؛ house /haʊs/.",
+   "grammar": "send + شيء + to.",
+   "usage": "توصيل.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-24",
+   "en": "The queue is really long today.",
+   "ar": "الطابور طويل أوي النهارده.",
+   "ipa": "/ðə kju ɪz ˈrɪli lɔŋ təˈdeɪ/",
+   "pron": "queue /kju/؛ long /lɔŋ/.",
+   "grammar": "is + صفة.",
+   "usage": "زحمة.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-25",
+   "en": "I need a bag, please.",
+   "ar": "محتاج شنطة، لو سمحت.",
+   "ipa": "/aɪ nid ə bæɡ pliz/",
+   "pron": "bag /bæɡ/ فيها /æ/.",
+   "grammar": "need + اسم.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-26",
+   "en": "Let's split the shopping between us.",
+   "ar": "خلينا نقسم التسوق بينا.",
+   "ipa": "/lɛts splɪt ðə ˈʃɑpɪŋ bɪˈtwin ʌs/",
+   "pron": "split /splɪt/؛ shopping /ˈʃɑpɪŋ/.",
+   "grammar": "split between = يقسم بين.",
+   "usage": "تنظيم.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-27",
+   "en": "Is the spice section upstairs?",
+   "ar": "قسم البهارات فوق؟",
+   "ipa": "/ɪz ðə spaɪs ˈsɛkʃən ʌpˈstɛrz/",
+   "pron": "section /ˈsɛkʃən/؛ upstairs الضغط على STAIRS.",
+   "grammar": "is + اسم + مكان.",
+   "usage": "سؤال في السوق.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-28",
+   "en": "He gave me the wrong change.",
+   "ar": "أداني الباقي غلط.",
+   "ipa": "/hi ɡeɪv mi ðə rɔŋ tʃeɪndʒ/",
+   "pron": "wrong /rɔŋ/؛ change /tʃeɪndʒ/.",
+   "grammar": "give someone something.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-29",
+   "en": "I'd like to return this, it's broken.",
+   "ar": "عايز أرجّع ده، هو مكسور.",
+   "ipa": "/aɪd laɪk tə rɪˈtɚn ðɪs ɪts ˈbroʊkən/",
+   "pron": "return /rɪˈtɚn/؛ broken /ˈbroʊkən/.",
+   "grammar": "return = يرجّع.",
+   "usage": "استرجاع.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-30",
+   "en": "Do you have a receipt?",
+   "ar": "عندك فاتورة؟",
+   "ipa": "/du ju hæv ə rɪˈsit/",
+   "pron": "receipt الكاف ساكنة /rɪˈsit/.",
+   "grammar": "have + اسم.",
+   "usage": "استرجاع.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-31",
+   "en": "The prices have gone up a lot.",
+   "ar": "الأسعار زادت كتير.",
+   "ipa": "/ðə ˈpraɪsɪz hæv ɡɔn ʌp ə lɑt/",
+   "pron": "gone up بتتلزق؛ prices /ˈpraɪsɪz/.",
+   "grammar": "present perfect.",
+   "usage": "كلام عن الغلا.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-32",
+   "en": "I only have a card on me.",
+   "ar": "معايا كارت بس.",
+   "ipa": "/aɪ ˈoʊnli hæv ə kɑrd ɑn mi/",
+   "pron": "only /ˈoʊnli/؛ on me = معايا.",
+   "grammar": "on me = معايا.",
+   "usage": "طريقة دفع.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-33",
+   "en": "Can you put it in two bags?",
+   "ar": "ممكن تحطها في شنطتين؟",
+   "ipa": "/kæn ju pʊt ɪt ɪn tu bæɡz/",
+   "pron": "put /pʊt/ مش بتتغير.",
+   "grammar": "put + شيء + في.",
+   "usage": "تغليف.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-34",
+   "en": "This stall is always crowded.",
+   "ar": "الفرشة دي دايمًا زحمة.",
+   "ipa": "/ðɪs stɔl ɪz ˈɔlweɪz ˈkraʊdɪd/",
+   "pron": "stall /stɔl/؛ crowded /ˈkraʊdɪd/.",
+   "grammar": "always + present simple.",
+   "usage": "السوق.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-35",
+   "en": "That's exactly what I needed.",
+   "ar": "ده بالظبط اللي كنت محتاجه.",
+   "ipa": "/ðæts ɪɡˈzæktli wʌt aɪ ˈnidɪd/",
+   "pron": "exactly الضغط على ZACT.",
+   "grammar": "what I needed = اللي احتاجه.",
+   "usage": "بعد الشراء.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-36",
+   "en": "I'll take a dozen eggs.",
+   "ar": "هاخد دستة بيض.",
+   "ipa": "/aɪl teɪk ə ˈdʌzən ɛɡz/",
+   "pron": "dozen /ˈdʌzən/؛ eggs /ɛɡz/.",
+   "grammar": "a dozen = دستة.",
+   "usage": "شراء بالعدد.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-37",
+   "en": "They ran out of bread this morning.",
+   "ar": "العيش خلص عندهم الصبح.",
+   "ipa": "/ðeɪ ræn aʊt əv brɛd ðɪs ˈmɔrnɪŋ/",
+   "pron": "ran out of بتتلزق.",
+   "grammar": "run out of = يخلص.",
+   "usage": "مشكلة توفر.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-38",
+   "en": "Let me check my list first.",
+   "ar": "خليني أبص على اللستة الأول.",
+   "ipa": "/lɛt mi tʃɛk maɪ lɪst fɚst/",
+   "pron": "list /lɪst/؛ first /fɚst/.",
+   "grammar": "let me + فعل.",
+   "usage": "تنظيم مشتريات.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-39",
+   "en": "It's worth the extra money.",
+   "ar": "يستاهل الفلوس الزيادة.",
+   "ipa": "/ɪts wɜrθ ði ˈɛkstrə ˈmʌni/",
+   "pron": "worth فيها /θ/ زي ث.",
+   "grammar": "worth + اسم.",
+   "usage": "تقييم شراء.",
+   "level": "B1"
+  },
+  {
+   "id": "ma-b1-40",
+   "en": "I'll compare prices before I buy.",
+   "ar": "هقارن الأسعار قبل ما أشتري.",
+   "ipa": "/aɪl kəmˈpɛr ˈpraɪsɪz bɪˈfɔr aɪ baɪ/",
+   "pron": "compare الضغط على PARE؛ before /bɪˈfɔr/.",
+   "grammar": "before + جملة.",
+   "usage": "قرار شراء.",
+   "level": "B1"
+  }
+ ]
+}

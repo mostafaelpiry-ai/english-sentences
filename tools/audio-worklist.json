@@ -9948,5 +9948,205 @@
   "id": "banking-100",
   "topic": "banking",
   "text": "I'm saving up for a car."
+ },
+ {
+  "id": "market-065",
+  "topic": "market",
+  "text": "What's the price for the whole tray?"
+ },
+ {
+  "id": "market-066",
+  "topic": "market",
+  "text": "That's a bit expensive for me."
+ },
+ {
+  "id": "market-067",
+  "topic": "market",
+  "text": "Can you give me a better price?"
+ },
+ {
+  "id": "market-068",
+  "topic": "market",
+  "text": "I'll take two of these."
+ },
+ {
+  "id": "market-069",
+  "topic": "market",
+  "text": "Do you have this in a smaller size?"
+ },
+ {
+  "id": "market-070",
+  "topic": "market",
+  "text": "The fruit looks fresh today."
+ },
+ {
+  "id": "market-071",
+  "topic": "market",
+  "text": "Is this price per kilo or per piece?"
+ },
+ {
+  "id": "market-072",
+  "topic": "market",
+  "text": "I'll call you if I need anything."
+ },
+ {
+  "id": "market-073",
+  "topic": "market",
+  "text": "Is there a card machine at this stall?"
+ },
+ {
+  "id": "market-074",
+  "topic": "market",
+  "text": "You can keep the rest."
+ },
+ {
+  "id": "market-075",
+  "topic": "market",
+  "text": "Can you break a fifty?"
+ },
+ {
+  "id": "market-076",
+  "topic": "market",
+  "text": "This one is cheaper than that one."
+ },
+ {
+  "id": "market-077",
+  "topic": "market",
+  "text": "I'd like half a kilo of cheese."
+ },
+ {
+  "id": "market-078",
+  "topic": "market",
+  "text": "The market gets busy on Fridays."
+ },
+ {
+  "id": "market-079",
+  "topic": "market",
+  "text": "They sell everything you need."
+ },
+ {
+  "id": "market-080",
+  "topic": "market",
+  "text": "I bought too much again."
+ },
+ {
+  "id": "market-081",
+  "topic": "market",
+  "text": "Is there a discount if I buy three?"
+ },
+ {
+  "id": "market-082",
+  "topic": "market",
+  "text": "It's cheaper at the shop next door."
+ },
+ {
+  "id": "market-083",
+  "topic": "market",
+  "text": "Can you weigh it again?"
+ },
+ {
+  "id": "market-084",
+  "topic": "market",
+  "text": "These aren't ripe yet."
+ },
+ {
+  "id": "market-085",
+  "topic": "market",
+  "text": "I'll come back tomorrow."
+ },
+ {
+  "id": "market-086",
+  "topic": "market",
+  "text": "How fresh is the fish?"
+ },
+ {
+  "id": "market-087",
+  "topic": "market",
+  "text": "Can you send it to my house?"
+ },
+ {
+  "id": "market-088",
+  "topic": "market",
+  "text": "The queue is really long today."
+ },
+ {
+  "id": "market-089",
+  "topic": "market",
+  "text": "I need a bag, please."
+ },
+ {
+  "id": "market-090",
+  "topic": "market",
+  "text": "Let's split the shopping between us."
+ },
+ {
+  "id": "market-091",
+  "topic": "market",
+  "text": "Is the spice section upstairs?"
+ },
+ {
+  "id": "market-092",
+  "topic": "market",
+  "text": "He gave me the wrong change."
+ },
+ {
+  "id": "market-093",
+  "topic": "market",
+  "text": "I'd like to return this, it's broken."
+ },
+ {
+  "id": "market-094",
+  "topic": "market",
+  "text": "Do you have a receipt?"
+ },
+ {
+  "id": "market-095",
+  "topic": "market",
+  "text": "The prices have gone up a lot."
+ },
+ {
+  "id": "market-096",
+  "topic": "market",
+  "text": "I only have a card on me."
+ },
+ {
+  "id": "market-097",
+  "topic": "market",
+  "text": "Can you put it in two bags?"
+ },
+ {
+  "id": "market-098",
+  "topic": "market",
+  "text": "This stall is always crowded."
+ },
+ {
+  "id": "market-099",
+  "topic": "market",
+  "text": "That's exactly what I needed."
+ },
+ {
+  "id": "market-100",
+  "topic": "market",
+  "text": "I'll take a dozen eggs."
+ },
+ {
+  "id": "market-101",
+  "topic": "market",
+  "text": "They ran out of bread this morning."
+ },
+ {
+  "id": "market-102",
+  "topic": "market",
+  "text": "Let me check my list first."
+ },
+ {
+  "id": "market-103",
+  "topic": "market",
+  "text": "It's worth the extra money."
+ },
+ {
+  "id": "market-104",
+  "topic": "market",
+  "text": "I'll compare prices before I buy."
  }
 ]
