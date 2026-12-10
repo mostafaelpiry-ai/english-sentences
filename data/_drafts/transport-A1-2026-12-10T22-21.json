@@ -1,0 +1,327 @@
+{
+ "topic": "transport",
+ "level": "A1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I go by bus.",
+   "ar": "بروح بالأتوبيس.",
+   "ipa": "/aɪ ɡoʊ baɪ bʌs/",
+   "pron": "bus فيها /ʌ/ قصيرة.",
+   "grammar": "go by + وسيلة = بروح بـ.",
+   "usage": "في الكلام عن مواصلاتك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "The bus is late.",
+   "ar": "الأتوبيس متأخر.",
+   "ipa": "/ðə bʌs ɪz leɪt/",
+   "pron": "late فيها /eɪ/ ممدودة.",
+   "grammar": "is late = متأخر.",
+   "usage": "وانت مستني في المحطة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "The bus is full.",
+   "ar": "الأتوبيس مليان.",
+   "ipa": "/ðə bʌs ɪz fʊl/",
+   "pron": "full فيها /ʊ/ قصيرة.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "الصبح وقت الزحمة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I wait at the bus stop.",
+   "ar": "بستنى في محطة الأتوبيس.",
+   "ipa": "/aɪ weɪt ət ðə bʌs stɑp/",
+   "pron": "stop فيها /ɑ/ مفتوحة في الأمريكي.",
+   "grammar": "at the bus stop = في محطة الأتوبيس.",
+   "usage": "كل يوم الصبح.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Where is the bus stop?",
+   "ar": "فين محطة الأتوبيس؟",
+   "ipa": "/wɛr ɪz ðə bʌs stɑp/",
+   "pron": "Where بتبدأ بـ /w/.",
+   "grammar": "Where is + مكان = فين المكان.",
+   "usage": "لما تسأل حد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I take the metro every day.",
+   "ar": "بركب المترو كل يوم.",
+   "ipa": "/aɪ teɪk ðə ˈmɛtroʊ ˈɛvri deɪ/",
+   "pron": "metro الضغط على مِت.",
+   "grammar": "every day = كل يوم.",
+   "usage": "في الكلام عن روتينك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "The metro is fast.",
+   "ar": "المترو سريع.",
+   "ipa": "/ðə ˈmɛtroʊ ɪz fæst/",
+   "pron": "fast فيها /æ/ مفتوحة.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "لما تقارن المواصلات.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "The train is clean.",
+   "ar": "القطر نضيف.",
+   "ipa": "/ðə treɪn ɪz klin/",
+   "pron": "train فيها /treɪn/.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "وانت راكب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I stand on the bus.",
+   "ar": "بوقف في الأتوبيس.",
+   "ipa": "/aɪ stænd ɑn ðə bʌs/",
+   "pron": "stand فيها /st/ ورا بعض.",
+   "grammar": "stand on the bus = بوقف في الأتوبيس.",
+   "usage": "لما مفيش كراسي.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "The taxi is not cheap.",
+   "ar": "التاكسي مش رخيص.",
+   "ipa": "/ðə ˈtæksi ɪz nɑt tʃip/",
+   "pron": "taxi بتيجي تَكسي؛ cheap فيها /tʃ/.",
+   "grammar": "is not + صفة = مش صفة.",
+   "usage": "لما تفكر تركب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I walk to the station.",
+   "ar": "بمشي للمحطة.",
+   "ipa": "/aɪ wɔk tu ðə ˈsteɪʃən/",
+   "pron": "station الضغط على سْتَي.",
+   "grammar": "walk to + مكان = بمشي للمكان.",
+   "usage": "لو المحطة قريبة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The station is near.",
+   "ar": "المحطة قريبة.",
+   "ipa": "/ðə ˈsteɪʃən ɪz nɪr/",
+   "pron": "near تنطق نِير.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "وانت بتوصف الطريق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I buy a ticket.",
+   "ar": "بشتري تذكرة.",
+   "ipa": "/aɪ baɪ ə ˈtɪkɪt/",
+   "pron": "ticket فيها /t/ خفيفة في الآخر.",
+   "grammar": "buy + حاجة = بشتري حاجة.",
+   "usage": "في المحطة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I have a ticket.",
+   "ar": "معايا تذكرة.",
+   "ipa": "/aɪ hæv ə ˈtɪkɪt/",
+   "pron": "have فيها /æ/ قصيرة.",
+   "grammar": "have a + اسم = معايا حاجة.",
+   "usage": "عند بوابة المترو.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "The driver is a nice man.",
+   "ar": "السواق راجل طيب.",
+   "ipa": "/ðə ˈdraɪvər ɪz ə naɪs mæn/",
+   "pron": "driver فيها /draɪ/.",
+   "grammar": "is a + اسم = هو اسم.",
+   "usage": "في الكلام عن السواق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I get on the bus.",
+   "ar": "بركب الأتوبيس.",
+   "ipa": "/aɪ ɡɛt ɑn ðə bʌs/",
+   "pron": "get on بتيجي ورا بعض.",
+   "grammar": "get on + وسيلة كبيرة = بركبها.",
+   "usage": "عند المحطة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I get off here.",
+   "ar": "بنزل هنا.",
+   "ipa": "/aɪ ɡɛt ɔf hɪr/",
+   "pron": "get off بتيجي ورا بعض.",
+   "grammar": "get off = بنزل.",
+   "usage": "قبل ما تقفل الباب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "The next stop is mine.",
+   "ar": "المحطة الجاية محطتي.",
+   "ipa": "/ðə nɛkst stɑp ɪz maɪn/",
+   "pron": "next فيها /nɛkst/.",
+   "grammar": "mine = بتاعي.",
+   "usage": "وانت راكب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I am late today.",
+   "ar": "أنا متأخر النهاردة.",
+   "ipa": "/aɪ æm leɪt təˈdeɪ/",
+   "pron": "today الضغط على دَي.",
+   "grammar": "I am + صفة = أنا صفة.",
+   "usage": "لما تتأخر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "The road is busy.",
+   "ar": "الطريق زحمة.",
+   "ipa": "/ðə roʊd ɪz ˈbɪzi/",
+   "pron": "busy فيها /z/ في الآخر.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "وقت الذروة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I go to work by metro.",
+   "ar": "بروح الشغل بالمترو.",
+   "ipa": "/aɪ ɡoʊ tu wɜrk baɪ ˈmɛtroʊ/",
+   "pron": "work فيها /ɜr/ زي إِر.",
+   "grammar": "go to + مكان + by + وسيلة.",
+   "usage": "كل يوم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "The car is old.",
+   "ar": "العربية قديمة.",
+   "ipa": "/ðə kɑr ɪz oʊld/",
+   "pron": "car فيها /ɑr/.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "في الكلام عن العربية.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "My friend has a bike.",
+   "ar": "صاحبي عنده عجلة.",
+   "ipa": "/maɪ frɛnd hæz ə baɪk/",
+   "pron": "bike فيها /aɪ/.",
+   "grammar": "he + has = عنده.",
+   "usage": "في الكلام عن صاحبك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I ride my bike to the shop.",
+   "ar": "بركب عجلتي للمحل.",
+   "ipa": "/aɪ raɪd maɪ baɪk tu ðə ʃɑp/",
+   "pron": "ride فيها /aɪ/.",
+   "grammar": "ride + وسيلة + to + مكان.",
+   "usage": "في الكلام عن يومك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "The bus is cheap.",
+   "ar": "الأتوبيس رخيص.",
+   "ipa": "/ðə bʌs ɪz tʃip/",
+   "pron": "cheap فيها /tʃ/ زي ch.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "لما تقارن السعر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "I pay the driver.",
+   "ar": "بدفع للسواق.",
+   "ipa": "/aɪ peɪ ðə ˈdraɪvər/",
+   "pron": "pay فيها /eɪ/.",
+   "grammar": "pay + حد = بدفع لحد.",
+   "usage": "في التاكسي أو الأتوبيس.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "The metro station is big.",
+   "ar": "محطة المترو كبيرة.",
+   "ipa": "/ðə ˈmɛtroʊ ˈsteɪʃən ɪz bɪɡ/",
+   "pron": "station الضغط على سْتَي.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "لما توصف المحطة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I need two tickets.",
+   "ar": "محتاج تذكرتين.",
+   "ipa": "/aɪ nid tu ˈtɪkɪts/",
+   "pron": "tickets فيها /ts/ في الآخر.",
+   "grammar": "need + رقم + اسم = محتاج كمية.",
+   "usage": "في الشباك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "The train is not here yet.",
+   "ar": "القطر لسه مجاش.",
+   "ipa": "/ðə treɪn ɪz nɑt hɪr jɛt/",
+   "pron": "yet فيها /jɛt/.",
+   "grammar": "is not here yet = لسه مجاش.",
+   "usage": "وانت مستني على الرصيف.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "I look at the road.",
+   "ar": "ببص على الطريق.",
+   "ipa": "/aɪ lʊk æt ðə roʊd/",
+   "pron": "look at بتيجي ورا بعض.",
+   "grammar": "look at + حاجة = ببص على حاجة.",
+   "usage": "وانت راكب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "We go by car.",
+   "ar": "بنروح بالعربية.",
+   "ipa": "/wi ɡoʊ baɪ kɑr/",
+   "pron": "we فيها /wi/.",
+   "grammar": "go by + وسيلة = بنروح بـ.",
+   "usage": "في الكلام عن الخروج.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "The taxi stops here.",
+   "ar": "التاكسي بيقف هنا.",
+   "ipa": "/ðə ˈtæksi stɑps hɪr/",
+   "pron": "stops فيها /s/ في الآخر.",
+   "grammar": "he/it + فعل + s في المضارع.",
+   "usage": "لما تنادي تاكسي.",
+   "level": "A1"
+  }
+ ]
+}

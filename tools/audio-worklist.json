@@ -5705,6 +5705,131 @@
   "text": "Thanks, I'll find it from here."
  },
  {
+  "id": "directions-108",
+  "topic": "directions",
+  "text": "Where is the station?"
+ },
+ {
+  "id": "directions-109",
+  "topic": "directions",
+  "text": "The station is near the park."
+ },
+ {
+  "id": "directions-110",
+  "topic": "directions",
+  "text": "Turn right at the corner."
+ },
+ {
+  "id": "directions-111",
+  "topic": "directions",
+  "text": "Go straight for two minutes."
+ },
+ {
+  "id": "directions-112",
+  "topic": "directions",
+  "text": "It is very near."
+ },
+ {
+  "id": "directions-113",
+  "topic": "directions",
+  "text": "I do not know the way."
+ },
+ {
+  "id": "directions-114",
+  "topic": "directions",
+  "text": "Can you show me the way?"
+ },
+ {
+  "id": "directions-115",
+  "topic": "directions",
+  "text": "Is it far?"
+ },
+ {
+  "id": "directions-116",
+  "topic": "directions",
+  "text": "It is behind the mosque."
+ },
+ {
+  "id": "directions-117",
+  "topic": "directions",
+  "text": "It is next to the school."
+ },
+ {
+  "id": "directions-118",
+  "topic": "directions",
+  "text": "Cross the street here."
+ },
+ {
+  "id": "directions-119",
+  "topic": "directions",
+  "text": "The street is narrow."
+ },
+ {
+  "id": "directions-120",
+  "topic": "directions",
+  "text": "The road is long."
+ },
+ {
+  "id": "directions-121",
+  "topic": "directions",
+  "text": "Follow me, please."
+ },
+ {
+  "id": "directions-122",
+  "topic": "directions",
+  "text": "I go left."
+ },
+ {
+  "id": "directions-123",
+  "topic": "directions",
+  "text": "The bank is on the left."
+ },
+ {
+  "id": "directions-124",
+  "topic": "directions",
+  "text": "The shop is on the right."
+ },
+ {
+  "id": "directions-125",
+  "topic": "directions",
+  "text": "Is the station open now?"
+ },
+ {
+  "id": "directions-126",
+  "topic": "directions",
+  "text": "Go up the stairs."
+ },
+ {
+  "id": "directions-127",
+  "topic": "directions",
+  "text": "Go down here."
+ },
+ {
+  "id": "directions-128",
+  "topic": "directions",
+  "text": "It is at the end of the street."
+ },
+ {
+  "id": "directions-129",
+  "topic": "directions",
+  "text": "The map is on my phone."
+ },
+ {
+  "id": "directions-130",
+  "topic": "directions",
+  "text": "I walk slowly."
+ },
+ {
+  "id": "directions-131",
+  "topic": "directions",
+  "text": "The car is in front of the house."
+ },
+ {
+  "id": "directions-132",
+  "topic": "directions",
+  "text": "We are near the market now."
+ },
+ {
   "id": "emergency-001",
   "topic": "emergency",
   "text": "Help!"
@@ -8758,6 +8883,166 @@
   "id": "transport-075",
   "topic": "transport",
   "text": "Thanks for the ride."
+ },
+ {
+  "id": "transport-076",
+  "topic": "transport",
+  "text": "I go by bus."
+ },
+ {
+  "id": "transport-077",
+  "topic": "transport",
+  "text": "The bus is late."
+ },
+ {
+  "id": "transport-078",
+  "topic": "transport",
+  "text": "The bus is full."
+ },
+ {
+  "id": "transport-079",
+  "topic": "transport",
+  "text": "I wait at the bus stop."
+ },
+ {
+  "id": "transport-080",
+  "topic": "transport",
+  "text": "Where is the bus stop?"
+ },
+ {
+  "id": "transport-081",
+  "topic": "transport",
+  "text": "I take the metro every day."
+ },
+ {
+  "id": "transport-082",
+  "topic": "transport",
+  "text": "The metro is fast."
+ },
+ {
+  "id": "transport-083",
+  "topic": "transport",
+  "text": "The train is clean."
+ },
+ {
+  "id": "transport-084",
+  "topic": "transport",
+  "text": "I stand on the bus."
+ },
+ {
+  "id": "transport-085",
+  "topic": "transport",
+  "text": "The taxi is not cheap."
+ },
+ {
+  "id": "transport-086",
+  "topic": "transport",
+  "text": "I walk to the station."
+ },
+ {
+  "id": "transport-087",
+  "topic": "transport",
+  "text": "The station is near."
+ },
+ {
+  "id": "transport-088",
+  "topic": "transport",
+  "text": "I buy a ticket."
+ },
+ {
+  "id": "transport-089",
+  "topic": "transport",
+  "text": "I have a ticket."
+ },
+ {
+  "id": "transport-090",
+  "topic": "transport",
+  "text": "The driver is a nice man."
+ },
+ {
+  "id": "transport-091",
+  "topic": "transport",
+  "text": "I get on the bus."
+ },
+ {
+  "id": "transport-092",
+  "topic": "transport",
+  "text": "I get off here."
+ },
+ {
+  "id": "transport-093",
+  "topic": "transport",
+  "text": "The next stop is mine."
+ },
+ {
+  "id": "transport-094",
+  "topic": "transport",
+  "text": "I am late today."
+ },
+ {
+  "id": "transport-095",
+  "topic": "transport",
+  "text": "The road is busy."
+ },
+ {
+  "id": "transport-096",
+  "topic": "transport",
+  "text": "I go to work by metro."
+ },
+ {
+  "id": "transport-097",
+  "topic": "transport",
+  "text": "The car is old."
+ },
+ {
+  "id": "transport-098",
+  "topic": "transport",
+  "text": "My friend has a bike."
+ },
+ {
+  "id": "transport-099",
+  "topic": "transport",
+  "text": "I ride my bike to the shop."
+ },
+ {
+  "id": "transport-100",
+  "topic": "transport",
+  "text": "The bus is cheap."
+ },
+ {
+  "id": "transport-101",
+  "topic": "transport",
+  "text": "I pay the driver."
+ },
+ {
+  "id": "transport-102",
+  "topic": "transport",
+  "text": "The metro station is big."
+ },
+ {
+  "id": "transport-103",
+  "topic": "transport",
+  "text": "I need two tickets."
+ },
+ {
+  "id": "transport-104",
+  "topic": "transport",
+  "text": "The train is not here yet."
+ },
+ {
+  "id": "transport-105",
+  "topic": "transport",
+  "text": "I look at the road."
+ },
+ {
+  "id": "transport-106",
+  "topic": "transport",
+  "text": "We go by car."
+ },
+ {
+  "id": "transport-107",
+  "topic": "transport",
+  "text": "The taxi stops here."
  },
  {
   "id": "housing-001",

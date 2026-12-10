@@ -1072,6 +1072,256 @@
       "grammar": "will + فعل.",
       "usage": "شكر بعد السؤال.",
       "level": "B1"
+    },
+    {
+      "id": "directions-108",
+      "en": "Where is the station?",
+      "ar": "فين المحطة؟",
+      "ipa": "/wɛr ɪz ðə ˈsteɪʃən/",
+      "pron": "station الضغط على سْتَي.",
+      "grammar": "Where is + مكان = فين المكان.",
+      "usage": "لما تسأل حد في الشارع.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-109",
+      "en": "The station is near the park.",
+      "ar": "المحطة جنب الحديقة.",
+      "ipa": "/ðə ˈsteɪʃən ɪz nɪr ðə pɑrk/",
+      "pron": "park فيها /ɑr/.",
+      "grammar": "near + مكان = جنب المكان.",
+      "usage": "وانت بتوصف الطريق.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-110",
+      "en": "Turn right at the corner.",
+      "ar": "خد يمين عند الناصية.",
+      "ipa": "/tɜrn raɪt ət ðə ˈkɔrnər/",
+      "pron": "right فيها /aɪ/؛ turn فيها /ɜr/.",
+      "grammar": "turn right = خد يمين.",
+      "usage": "واحد بيدلك.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-111",
+      "en": "Go straight for two minutes.",
+      "ar": "امشي على طول دقيقتين.",
+      "ipa": "/ɡoʊ streɪt fər tu ˈmɪnɪts/",
+      "pron": "straight فيها /streɪt/.",
+      "grammar": "go straight = امشي على طول.",
+      "usage": "لما الطريق سهل.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-112",
+      "en": "It is very near.",
+      "ar": "دي قريبة جداً.",
+      "ipa": "/ɪt ɪz ˈvɛri nɪr/",
+      "pron": "very الضغط على فيه.",
+      "grammar": "very + صفة = صفة جداً.",
+      "usage": "لما حد يسألك بعيدة ولا لأ.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-113",
+      "en": "I do not know the way.",
+      "ar": "أنا مش عارف الطريق.",
+      "ipa": "/aɪ du nɑt noʊ ðə weɪ/",
+      "pron": "know فيها /oʊ/ والـk ساكتة.",
+      "grammar": "do not know = مش عارف.",
+      "usage": "لما تضيع.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-114",
+      "en": "Can you show me the way?",
+      "ar": "ممكن تدلّني على الطريق؟",
+      "ipa": "/kæn ju ʃoʊ mi ðə weɪ/",
+      "pron": "show فيها /ʃ/ زي sh.",
+      "grammar": "Can you + فعل = ممكن تعمل؟",
+      "usage": "لما تضيع في الشارع.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-115",
+      "en": "Is it far?",
+      "ar": "هي بعيدة؟",
+      "ipa": "/ɪz ɪt fɑr/",
+      "pron": "far فيها /ɑr/ ممدودة.",
+      "grammar": "Is it + صفة = هل هي صفة؟",
+      "usage": "سؤال قصير ومهم.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-116",
+      "en": "It is behind the mosque.",
+      "ar": "هي ورا الجامع.",
+      "ipa": "/ɪt ɪz bɪˈhaɪnd ðə mɑsk/",
+      "pron": "behind الضغط على هايند.",
+      "grammar": "behind + مكان = ورا المكان.",
+      "usage": "لما تدلك على حاجة.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-117",
+      "en": "It is next to the school.",
+      "ar": "هي جنب المدرسة.",
+      "ipa": "/ɪt ɪz nɛkst tu ðə skul/",
+      "pron": "school فيها /sk/ والـch تنطق /k/.",
+      "grammar": "next to + مكان = جنب المكان.",
+      "usage": "في الشارع.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-118",
+      "en": "Cross the street here.",
+      "ar": "اعدي الشارع هنا.",
+      "ipa": "/krɔs ðə strit hɪr/",
+      "pron": "cross فيها /kr/.",
+      "grammar": "cross the street = اعدي الشارع.",
+      "usage": "عند الإشارة.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-119",
+      "en": "The street is narrow.",
+      "ar": "الشارع ضيق.",
+      "ipa": "/ðə strit ɪz ˈnæroʊ/",
+      "pron": "narrow فيها /næroʊ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتوصف المكان.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-120",
+      "en": "The road is long.",
+      "ar": "الطريق طويل.",
+      "ipa": "/ðə roʊd ɪz lɔŋ/",
+      "pron": "long فيها /ŋ/ من غير g.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما تحكي عن المسافة.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-121",
+      "en": "Follow me, please.",
+      "ar": "تعالى ورايا لو سمحت.",
+      "ipa": "/ˈfɑloʊ mi pliz/",
+      "pron": "Follow الضغط على فا.",
+      "grammar": "Follow me = تعالى ورايا.",
+      "usage": "وانت بتودي حد.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-122",
+      "en": "I go left.",
+      "ar": "أنا باخد شمال.",
+      "ipa": "/aɪ ɡoʊ lɛft/",
+      "pron": "left فيها /ɛ/ قصيرة.",
+      "grammar": "go left = خد شمال.",
+      "usage": "عند أول ناصية.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-123",
+      "en": "The bank is on the left.",
+      "ar": "البنك على الشمال.",
+      "ipa": "/ðə bæŋk ɪz ɑn ðə lɛft/",
+      "pron": "on the left = على الشمال.",
+      "grammar": "is on the + ناحية = على الناحية.",
+      "usage": "وانت بتدلك على بنك.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-124",
+      "en": "The shop is on the right.",
+      "ar": "المحل على اليمين.",
+      "ipa": "/ðə ʃɑp ɪz ɑn ðə raɪt/",
+      "pron": "right فيها /aɪ/.",
+      "grammar": "on the right = على اليمين.",
+      "usage": "في الشارع.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-125",
+      "en": "Is the station open now?",
+      "ar": "المحطة فاتحة دلوقتي؟",
+      "ipa": "/ɪz ðə ˈsteɪʃən ˈoʊpən naʊ/",
+      "pron": "open فيها /oʊ/ ممدودة.",
+      "grammar": "Is + اسم + صفة = هل الحاجة صفة؟",
+      "usage": "وانت في مكان جديد.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-126",
+      "en": "Go up the stairs.",
+      "ar": "اطلع السلم.",
+      "ipa": "/ɡoʊ ʌp ðə stɛrz/",
+      "pron": "stairs فيها /stɛrz/.",
+      "grammar": "go up = اطلع.",
+      "usage": "في المول أو المحطة.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-127",
+      "en": "Go down here.",
+      "ar": "انزل من هنا.",
+      "ipa": "/ɡoʊ daʊn hɪr/",
+      "pron": "down فيها /aʊ/ زي آو.",
+      "grammar": "go down = انزل.",
+      "usage": "في المحطة.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-128",
+      "en": "It is at the end of the street.",
+      "ar": "هي في آخر الشارع.",
+      "ipa": "/ɪt ɪz ət ði ɛnd əv ðə strit/",
+      "pron": "end فيها /ɛnd/.",
+      "grammar": "at the end of = في آخر.",
+      "usage": "لما المكان بعيد شوية.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-129",
+      "en": "The map is on my phone.",
+      "ar": "الخريطة على تليفوني.",
+      "ipa": "/ðə mæp ɪz ɑn maɪ foʊn/",
+      "pron": "map فيها /æ/؛ phone فيها /oʊ/.",
+      "grammar": "on my phone = على تليفوني.",
+      "usage": "لما حد يسألك الطريق.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-130",
+      "en": "I walk slowly.",
+      "ar": "بمشي بالراحة.",
+      "ipa": "/aɪ wɔk ˈsloʊli/",
+      "pron": "slowly الضغط على سلو.",
+      "grammar": "slowly = بالراحة.",
+      "usage": "لما تكون تعبان.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-131",
+      "en": "The car is in front of the house.",
+      "ar": "العربية قدام البيت.",
+      "ipa": "/ðə kɑr ɪz ɪn frʌnt əv ðə haʊs/",
+      "pron": "front فيها /frʌnt/.",
+      "grammar": "in front of + مكان = قدام المكان.",
+      "usage": "وانت بتوصف مكان عربيتك.",
+      "level": "A1"
+    },
+    {
+      "id": "directions-132",
+      "en": "We are near the market now.",
+      "ar": "إحنا قريبين من السوق دلوقتي.",
+      "ipa": "/wi ɑr nɪr ðə ˈmɑrkɪt naʊ/",
+      "pron": "are بتنطق /ɑr/.",
+      "grammar": "near + مكان = قريب من المكان.",
+      "usage": "وانت ماشي مع حد.",
+      "level": "A1"
     }
   ]
 }
