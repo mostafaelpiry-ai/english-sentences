@@ -8,7 +8,8 @@
       "titleEn": "Greetings and introductions",
       "icon": "👋",
       "file": "data/greetings.json",
-      "count": 45
+      "count": 45,
+      "levels": {}
     },
     {
       "id": "smalltalk",
@@ -16,7 +17,8 @@
       "titleEn": "Small talk",
       "icon": "☕",
       "file": "data/smalltalk.json",
-      "count": 40
+      "count": 40,
+      "levels": {}
     },
     {
       "id": "polite",
@@ -24,7 +26,8 @@
       "titleEn": "Polite requests and thanks",
       "icon": "🙏",
       "file": "data/polite.json",
-      "count": 40
+      "count": 40,
+      "levels": {}
     },
     {
       "id": "travel",
@@ -32,7 +35,8 @@
       "titleEn": "Travel and airport",
       "icon": "✈️",
       "file": "data/travel.json",
-      "count": 45
+      "count": 45,
+      "levels": {}
     },
     {
       "id": "hotel",
@@ -40,7 +44,8 @@
       "titleEn": "Hotel",
       "icon": "🏨",
       "file": "data/hotel.json",
-      "count": 30
+      "count": 30,
+      "levels": {}
     },
     {
       "id": "restaurant",
@@ -48,7 +53,8 @@
       "titleEn": "Restaurant and cafe",
       "icon": "🍽️",
       "file": "data/restaurant.json",
-      "count": 45
+      "count": 45,
+      "levels": {}
     },
     {
       "id": "shopping",
@@ -56,7 +62,8 @@
       "titleEn": "Shopping",
       "icon": "🛍️",
       "file": "data/shopping.json",
-      "count": 45
+      "count": 45,
+      "levels": {}
     },
     {
       "id": "money",
@@ -64,7 +71,8 @@
       "titleEn": "Money and banking",
       "icon": "🏦",
       "file": "data/money.json",
-      "count": 35
+      "count": 35,
+      "levels": {}
     },
     {
       "id": "doctor",
@@ -72,7 +80,8 @@
       "titleEn": "Doctor and pharmacy",
       "icon": "🩺",
       "file": "data/doctor.json",
-      "count": 40
+      "count": 40,
+      "levels": {}
     },
     {
       "id": "phone",
@@ -80,7 +89,8 @@
       "titleEn": "Phone calls",
       "icon": "📞",
       "file": "data/phone.json",
-      "count": 35
+      "count": 35,
+      "levels": {}
     },
     {
       "id": "work",
@@ -88,7 +98,8 @@
       "titleEn": "Work and interviews",
       "icon": "💼",
       "file": "data/work.json",
-      "count": 45
+      "count": 45,
+      "levels": {}
     },
     {
       "id": "directions",
@@ -96,7 +107,8 @@
       "titleEn": "Directions and transport",
       "icon": "🧭",
       "file": "data/directions.json",
-      "count": 35
+      "count": 35,
+      "levels": {}
     },
     {
       "id": "emergency",
@@ -104,7 +116,8 @@
       "titleEn": "Emergencies",
       "icon": "🚨",
       "file": "data/emergency.json",
-      "count": 30
+      "count": 30,
+      "levels": {}
     },
     {
       "id": "feelings",
@@ -112,7 +125,8 @@
       "titleEn": "Feelings and opinions",
       "icon": "💬",
       "file": "data/feelings.json",
-      "count": 35
+      "count": 35,
+      "levels": {}
     },
     {
       "id": "complaints",
@@ -120,7 +134,8 @@
       "titleEn": "Complaints and problems",
       "icon": "😤",
       "file": "data/complaints.json",
-      "count": 35
+      "count": 35,
+      "levels": {}
     },
     {
       "id": "time",
@@ -128,7 +143,8 @@
       "titleEn": "Time and appointments",
       "icon": "🕒",
       "file": "data/time.json",
-      "count": 30
+      "count": 30,
+      "levels": {}
     }
   ]
 }

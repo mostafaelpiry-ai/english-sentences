@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const index = JSON.parse(readFileSync(join(root, 'data/index.json'), 'utf8'));
+const LEVELS = ['A1', 'A2', 'B1', 'B2'];
 const errors = [];
 const warnings = [];
 const seenIds = new Map();
@@ -45,6 +46,11 @@ for (const topic of index.topics) {
     if (s.grammar && s.grammar.length > 190) errors.push(`${where}: grammar note too long (${s.grammar.length})`);
     if (s.usage && s.usage.length > 190) errors.push(`${where}: usage note too long (${s.usage.length})`);
     if (s.en && s.en.length > 120) warnings.push(`${where}: very long sentence (${s.en.length})`);
+    if (s.level === undefined) {
+      warnings.push(`${where}: no level (A1|A2|B1|B2)`);
+    } else if (typeof s.level !== 'string' || !LEVELS.includes(s.level)) {
+      errors.push(`${where}: level must be one of ${LEVELS.join('|')}, got ${JSON.stringify(s.level)}`);
+    }
   }
   console.log(`${String(list.length).padStart(4)}  ${topic.id.padEnd(14)} ${topic.title}`);
 }

@@ -16,6 +16,10 @@ const files = readdirSync(dataDir).filter(f => f.endsWith('.json') && f !== 'ind
 const topics = [];
 for (const file of files) {
   const t = JSON.parse(readFileSync(join(dataDir, file), 'utf8'));
+  const levels = {};
+  for (const s of (t.sentences || [])) {
+    if (s && typeof s.level === 'string') levels[s.level] = (levels[s.level] || 0) + 1;
+  }
   topics.push({
     id: t.id,
     title: t.title,
@@ -23,6 +27,7 @@ for (const file of files) {
     icon: ICONS[t.id] || '💬',
     file: `data/${file}`,
     count: (t.sentences || []).length,
+    levels,
   });
 }
 const ORDER = ['greetings','smalltalk','polite','travel','hotel','restaurant','shopping','money','doctor','phone','work','directions','emergency','feelings','complaints','time','family','numbers','weather','study'];
