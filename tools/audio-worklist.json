@@ -8020,6 +8020,176 @@
   "text": "Do we board from this gate?"
  },
  {
+  "id": "airport-073",
+  "topic": "airport",
+  "text": "I go to the airport by taxi."
+ },
+ {
+  "id": "airport-074",
+  "topic": "airport",
+  "text": "Is the airport far from here?"
+ },
+ {
+  "id": "airport-075",
+  "topic": "airport",
+  "text": "My flight is at nine."
+ },
+ {
+  "id": "airport-076",
+  "topic": "airport",
+  "text": "I have two bags."
+ },
+ {
+  "id": "airport-077",
+  "topic": "airport",
+  "text": "This bag is heavy."
+ },
+ {
+  "id": "airport-078",
+  "topic": "airport",
+  "text": "My passport is here."
+ },
+ {
+  "id": "airport-079",
+  "topic": "airport",
+  "text": "I need my ticket."
+ },
+ {
+  "id": "airport-080",
+  "topic": "airport",
+  "text": "The plane is big."
+ },
+ {
+  "id": "airport-081",
+  "topic": "airport",
+  "text": "I sit near the window."
+ },
+ {
+  "id": "airport-082",
+  "topic": "airport",
+  "text": "I want water, please."
+ },
+ {
+  "id": "airport-083",
+  "topic": "airport",
+  "text": "The airport is far from my house."
+ },
+ {
+  "id": "airport-084",
+  "topic": "airport",
+  "text": "I am at the gate."
+ },
+ {
+  "id": "airport-085",
+  "topic": "airport",
+  "text": "Where is gate five?"
+ },
+ {
+  "id": "airport-086",
+  "topic": "airport",
+  "text": "My bag is small."
+ },
+ {
+  "id": "airport-087",
+  "topic": "airport",
+  "text": "I take off my shoes."
+ },
+ {
+  "id": "airport-088",
+  "topic": "airport",
+  "text": "The man checks my bag."
+ },
+ {
+  "id": "airport-089",
+  "topic": "airport",
+  "text": "I wait for my flight."
+ },
+ {
+  "id": "airport-090",
+  "topic": "airport",
+  "text": "My flight is late today."
+ },
+ {
+  "id": "airport-091",
+  "topic": "airport",
+  "text": "I sit and wait."
+ },
+ {
+  "id": "airport-092",
+  "topic": "airport",
+  "text": "My seat is number ten."
+ },
+ {
+  "id": "airport-093",
+  "topic": "airport",
+  "text": "The plane goes to Dubai."
+ },
+ {
+  "id": "airport-094",
+  "topic": "airport",
+  "text": "I have a small bottle."
+ },
+ {
+  "id": "airport-095",
+  "topic": "airport",
+  "text": "I am hungry now."
+ },
+ {
+  "id": "airport-096",
+  "topic": "airport",
+  "text": "There is a shop here."
+ },
+ {
+  "id": "airport-097",
+  "topic": "airport",
+  "text": "I buy a sandwich."
+ },
+ {
+  "id": "airport-098",
+  "topic": "airport",
+  "text": "The food is expensive."
+ },
+ {
+  "id": "airport-099",
+  "topic": "airport",
+  "text": "I call my mother."
+ },
+ {
+  "id": "airport-100",
+  "topic": "airport",
+  "text": "I say goodbye to my friend."
+ },
+ {
+  "id": "airport-101",
+  "topic": "airport",
+  "text": "I show my passport."
+ },
+ {
+  "id": "airport-102",
+  "topic": "airport",
+  "text": "The line is long."
+ },
+ {
+  "id": "airport-103",
+  "topic": "airport",
+  "text": "I stand in the line."
+ },
+ {
+  "id": "airport-104",
+  "topic": "airport",
+  "text": "I put my bag here."
+ },
+ {
+  "id": "airport-105",
+  "topic": "airport",
+  "text": "My flight is not late."
+ },
+ {
+  "id": "airport-106",
+  "topic": "airport",
+  "text": "I am happy to travel."
+ },
+ {
   "id": "transport-001",
   "topic": "transport",
   "text": "Could you take me to this address, please?"
@@ -8758,6 +8928,201 @@
   "id": "housing-073",
   "topic": "housing",
   "text": "The water heater takes ten minutes to warm up."
+ },
+ {
+  "id": "housing-074",
+  "topic": "housing",
+  "text": "I live in a small flat."
+ },
+ {
+  "id": "housing-075",
+  "topic": "housing",
+  "text": "My flat is on the third floor."
+ },
+ {
+  "id": "housing-076",
+  "topic": "housing",
+  "text": "The flat has two rooms."
+ },
+ {
+  "id": "housing-077",
+  "topic": "housing",
+  "text": "My room is small but clean."
+ },
+ {
+  "id": "housing-078",
+  "topic": "housing",
+  "text": "I pay the rent every month."
+ },
+ {
+  "id": "housing-079",
+  "topic": "housing",
+  "text": "The rent is not cheap."
+ },
+ {
+  "id": "housing-080",
+  "topic": "housing",
+  "text": "I live with my family."
+ },
+ {
+  "id": "housing-081",
+  "topic": "housing",
+  "text": "My father pays the rent."
+ },
+ {
+  "id": "housing-082",
+  "topic": "housing",
+  "text": "The kitchen is small."
+ },
+ {
+  "id": "housing-083",
+  "topic": "housing",
+  "text": "I cook in the kitchen."
+ },
+ {
+  "id": "housing-084",
+  "topic": "housing",
+  "text": "There is a big window in my room."
+ },
+ {
+  "id": "housing-085",
+  "topic": "housing",
+  "text": "The door is open."
+ },
+ {
+  "id": "housing-086",
+  "topic": "housing",
+  "text": "I close the door at night."
+ },
+ {
+  "id": "housing-087",
+  "topic": "housing",
+  "text": "The key is in my bag."
+ },
+ {
+  "id": "housing-088",
+  "topic": "housing",
+  "text": "I clean my room on Friday."
+ },
+ {
+  "id": "housing-089",
+  "topic": "housing",
+  "text": "The bathroom is next to the kitchen."
+ },
+ {
+  "id": "housing-090",
+  "topic": "housing",
+  "text": "There is no lift in the building."
+ },
+ {
+  "id": "housing-091",
+  "topic": "housing",
+  "text": "I walk up the stairs."
+ },
+ {
+  "id": "housing-092",
+  "topic": "housing",
+  "text": "My neighbour is a nice man."
+ },
+ {
+  "id": "housing-093",
+  "topic": "housing",
+  "text": "The water is cold."
+ },
+ {
+  "id": "housing-094",
+  "topic": "housing",
+  "text": "The light is not working."
+ },
+ {
+  "id": "housing-095",
+  "topic": "housing",
+  "text": "I need a new lamp."
+ },
+ {
+  "id": "housing-096",
+  "topic": "housing",
+  "text": "The flat is near the market."
+ },
+ {
+  "id": "housing-097",
+  "topic": "housing",
+  "text": "I walk to the shop."
+ },
+ {
+  "id": "housing-098",
+  "topic": "housing",
+  "text": "My bed is next to the window."
+ },
+ {
+  "id": "housing-099",
+  "topic": "housing",
+  "text": "I sleep early."
+ },
+ {
+  "id": "housing-100",
+  "topic": "housing",
+  "text": "I wake up at six."
+ },
+ {
+  "id": "housing-101",
+  "topic": "housing",
+  "text": "The sofa is old."
+ },
+ {
+  "id": "housing-102",
+  "topic": "housing",
+  "text": "We have a small TV."
+ },
+ {
+  "id": "housing-103",
+  "topic": "housing",
+  "text": "I sit on the sofa."
+ },
+ {
+  "id": "housing-104",
+  "topic": "housing",
+  "text": "My mother cleans the house."
+ },
+ {
+  "id": "housing-105",
+  "topic": "housing",
+  "text": "The house is quiet at night."
+ },
+ {
+  "id": "housing-106",
+  "topic": "housing",
+  "text": "I want a bigger flat."
+ },
+ {
+  "id": "housing-107",
+  "topic": "housing",
+  "text": "A big flat is expensive."
+ },
+ {
+  "id": "housing-108",
+  "topic": "housing",
+  "text": "I put my clothes in the cupboard."
+ },
+ {
+  "id": "housing-109",
+  "topic": "housing",
+  "text": "My sister has her own room."
+ },
+ {
+  "id": "housing-110",
+  "topic": "housing",
+  "text": "The street is noisy."
+ },
+ {
+  "id": "housing-111",
+  "topic": "housing",
+  "text": "I open the window in the morning."
+ },
+ {
+  "id": "housing-112",
+  "topic": "housing",
+  "text": "I like my small flat."
  },
  {
   "id": "email-001",

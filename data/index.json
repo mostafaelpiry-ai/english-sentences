@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2429,
+  "total": 2502,
   "topics": [
     {
       "id": "greetings",
@@ -216,10 +216,10 @@
       "titleEn": "At the airport",
       "icon": "🛫",
       "file": "data/airport.json",
-      "count": 72,
+      "count": 106,
       "levels": {
         "A2": 41,
-        "A1": 6,
+        "A1": 40,
         "B1": 25
       }
     },
@@ -242,10 +242,10 @@
       "titleEn": "Housing and renting",
       "icon": "🏠",
       "file": "data/housing.json",
-      "count": 73,
+      "count": 112,
       "levels": {
         "A2": 56,
-        "A1": 1,
+        "A1": 40,
         "B1": 16
       }
     },

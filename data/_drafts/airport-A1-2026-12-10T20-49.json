@@ -1,0 +1,347 @@
+{
+ "topic": "airport",
+ "level": "A1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I go to the airport by taxi.",
+   "ar": "بروح المطار بالتاكسي.",
+   "ipa": "/aɪ ɡoʊ tu ði ˈɛrˌpɔrt baɪ ˈtæksi/",
+   "pron": "airport فيها الضغط على إير؛ taxi بتيجي تَكسي.",
+   "grammar": "go to + مكان = بروح مكان.",
+   "usage": "لما تحكي إزاي بتوصل المطار.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Is the airport far from here?",
+   "ar": "المطار بعيد من هنا؟",
+   "ipa": "/ɪz ði ˈɛrˌpɔrt fɑr frəm hɪr/",
+   "pron": "far فيها /ɑr/ ممدودة؛ from بتنطق /frəm/.",
+   "grammar": "Is + اسم + صفة = هل الحاجة صفة؟",
+   "usage": "لما تسأل حد في الشارع.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "My flight is at nine.",
+   "ar": "طيارتي الساعة تسعة.",
+   "ipa": "/maɪ flaɪt ɪz ət naɪn/",
+   "pron": "flight فيها /fl/ ورا بعض؛ at nine بسرعة واحدة.",
+   "grammar": "flight is at + وقت = الطيارة الساعة كذا.",
+   "usage": "لما حد يسألك طيارتك إمتى.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I have two bags.",
+   "ar": "معايا شنطتين.",
+   "ipa": "/aɪ hæv tu bæɡz/",
+   "pron": "two تنطق /tu/؛ bags فيها /z/ في الآخر.",
+   "grammar": "have + رقم + اسم = معايا عدد.",
+   "usage": "عند الشيك إن.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "This bag is heavy.",
+   "ar": "الشنطة دي تقيلة.",
+   "ipa": "/ðɪs bæɡ ɪz ˈhɛvi/",
+   "pron": "This فيها /ð/ زي th في the.",
+   "grammar": "This + اسم = الاسم ده.",
+   "usage": "لما حد يساعدك تشيلها.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "My passport is here.",
+   "ar": "الباسبور بتاعي هنا.",
+   "ipa": "/maɪ ˈpæsˌpɔrt ɪz hɪr/",
+   "pron": "passport الضغط على باس.",
+   "grammar": "my + اسم = اسمي أنا.",
+   "usage": "في الجوازات.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I need my ticket.",
+   "ar": "محتاج التذكرة بتاعتي.",
+   "ipa": "/aɪ nid maɪ ˈtɪkɪt/",
+   "pron": "ticket فيها /t/ خفيفة في الآخر.",
+   "grammar": "need + اسم = محتاج حاجة.",
+   "usage": "قبل ما تدخل الطيارة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "The plane is big.",
+   "ar": "الطيارة كبيرة.",
+   "ipa": "/ðə pleɪn ɪz bɪɡ/",
+   "pron": "plane فيها /pl/ ورا بعض.",
+   "grammar": "The + اسم + is + صفة.",
+   "usage": "لما تشوف الطيارة أول مرة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I sit near the window.",
+   "ar": "بقعد جنب الشباك.",
+   "ipa": "/aɪ sɪt nɪr ðə ˈwɪndoʊ/",
+   "pron": "near تنطق نِير؛ window فيها /w/.",
+   "grammar": "near + مكان = جنب المكان.",
+   "usage": "لما تختار كرسيك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I want water, please.",
+   "ar": "عايز مية لو سمحت.",
+   "ipa": "/aɪ wɑnt ˈwɔtər pliz/",
+   "pron": "water في الأمريكي فيها /t/ خفيفة زي د.",
+   "grammar": "want + اسم = عايز حاجة.",
+   "usage": "لما المضيفة تسألك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "The airport is far from my house.",
+   "ar": "المطار بعيد عن بيتي.",
+   "ipa": "/ði ˈɛrˌpɔrt ɪz fɑr frəm maɪ haʊs/",
+   "pron": "house فيها /aʊ/ زي آو.",
+   "grammar": "far from + مكان = بعيد عن المكان.",
+   "usage": "لما تحكي لحد عن المطار.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I am at the gate.",
+   "ar": "أنا عند البوابة.",
+   "ipa": "/aɪ æm ət ðə ɡeɪt/",
+   "pron": "at بتنطق /ət/ خفيفة.",
+   "grammar": "at the + مكان = عند المكان.",
+   "usage": "وانت مستني الطيارة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Where is gate five?",
+   "ar": "فين بوابة خمسة؟",
+   "ipa": "/wɛr ɪz ɡeɪt faɪv/",
+   "pron": "five فيها /v/ مش /f/.",
+   "grammar": "رقم البوابة بعد الاسم.",
+   "usage": "لما تضيع في المطار.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "My bag is small.",
+   "ar": "شنطتي صغيرة.",
+   "ipa": "/maɪ bæɡ ɪz smɔl/",
+   "pron": "small فيها /sm/ ورا بعض.",
+   "grammar": "my bag = شنطتي.",
+   "usage": "في الأمن.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I take off my shoes.",
+   "ar": "بخلع الجزمة.",
+   "ipa": "/aɪ teɪk ɔf maɪ ʃuz/",
+   "pron": "take off بتيجي ورا بعض كلمة واحدة.",
+   "grammar": "take off + حاجة = بخلعها.",
+   "usage": "عند جهاز الأشعة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "The man checks my bag.",
+   "ar": "الراجل بيفتش شنطتي.",
+   "ipa": "/ðə mæn tʃɛks maɪ bæɡ/",
+   "pron": "checks فيها /tʃ/ زي ch.",
+   "grammar": "he/she + فعل + s في المضارع.",
+   "usage": "عند الأمن.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I wait for my flight.",
+   "ar": "بستنى طيارتي.",
+   "ipa": "/aɪ weɪt fər maɪ flaɪt/",
+   "pron": "wait for بتيجي ورا بعض.",
+   "grammar": "wait for + حاجة = بستنى حاجة.",
+   "usage": "في صالة السفر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "My flight is late today.",
+   "ar": "طيارتي متأخرة النهاردة.",
+   "ipa": "/maɪ flaɪt ɪz leɪt təˈdeɪ/",
+   "pron": "today الضغط على دَي.",
+   "grammar": "is late = متأخر.",
+   "usage": "لما الطيارة تتأخر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I sit and wait.",
+   "ar": "بقعد وأستنى.",
+   "ipa": "/aɪ sɪt ænd weɪt/",
+   "pron": "and بتنطق /ən/ خفيفة.",
+   "grammar": "فعل + and + فعل = حاجتين ورا بعض.",
+   "usage": "في الصالة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "My seat is number ten.",
+   "ar": "كرسيي رقم عشرة.",
+   "ipa": "/maɪ sit ɪz ˈnʌmbər tɛn/",
+   "pron": "number فيها /b/ خفيفة؛ ten فيها /ɛ/.",
+   "grammar": "رقم + number = رقم كذا.",
+   "usage": "لما تدخل الطيارة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "The plane goes to Dubai.",
+   "ar": "الطيارة رايحة دبي.",
+   "ipa": "/ðə pleɪn ɡoʊz tu duˈbaɪ/",
+   "pron": "goes فيها /z/ في الآخر.",
+   "grammar": "goes to + مكان = رايح مكان.",
+   "usage": "لما حد يسألك رايح فين.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I have a small bottle.",
+   "ar": "معايا زجاجة صغيرة.",
+   "ipa": "/aɪ hæv ə smɔl ˈbɑtəl/",
+   "pron": "bottle فيها /t/ خفيفة زي د.",
+   "grammar": "a + اسم = حاجة واحدة.",
+   "usage": "قبل الأمن.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I am hungry now.",
+   "ar": "أنا جعان دلوقتي.",
+   "ipa": "/aɪ æm ˈhʌŋɡri naʊ/",
+   "pron": "hungry الضغط على هَن.",
+   "grammar": "I am + صفة = أنا صفة.",
+   "usage": "وانت مستني في الصالة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "There is a shop here.",
+   "ar": "فيه محل هنا.",
+   "ipa": "/ðɛr ɪz ə ʃɑp hɪr/",
+   "pron": "There is بتيجي ورا بعض.",
+   "grammar": "There is + اسم = فيه حاجة.",
+   "usage": "لما تدور على أكل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I buy a sandwich.",
+   "ar": "بشتري ساندويتش.",
+   "ipa": "/aɪ baɪ ə ˈsænwɪtʃ/",
+   "pron": "sandwich فيها /d/ مش واضحة في الكلام السريع.",
+   "grammar": "buy + حاجة = بشتري حاجة.",
+   "usage": "في محل المطار.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "The food is expensive.",
+   "ar": "الأكل غالي.",
+   "ipa": "/ðə fud ɪz ɪkˈspɛnsɪv/",
+   "pron": "expensive الضغط على سْبِن.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "قبل ما تشتري.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "I call my mother.",
+   "ar": "بتصل بأمي.",
+   "ipa": "/aɪ kɔl maɪ ˈmʌðər/",
+   "pron": "mother فيها /ð/ زي th.",
+   "grammar": "call + حد = بتصل بحد.",
+   "usage": "قبل ما تسافر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I say goodbye to my friend.",
+   "ar": "بسلم على صاحبي.",
+   "ipa": "/aɪ seɪ ɡʊdˈbaɪ tu maɪ frɛnd/",
+   "pron": "goodbye الضغط على باي.",
+   "grammar": "say goodbye to + حد = بأسلم على حد.",
+   "usage": "في المطار.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I show my passport.",
+   "ar": "بوريه الباسبور بتاعي.",
+   "ipa": "/aɪ ʃoʊ maɪ ˈpæsˌpɔrt/",
+   "pron": "show فيها /ʃ/ زي sh.",
+   "grammar": "show + حاجة = بوريه حاجة.",
+   "usage": "للموظف.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The line is long.",
+   "ar": "الطابور طويل.",
+   "ipa": "/ðə laɪn ɪz lɔŋ/",
+   "pron": "long فيها /ŋ/ من غير g.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "عند الجوازات.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I stand in the line.",
+   "ar": "بو قف في الطابور.",
+   "ipa": "/aɪ stænd ɪn ðə laɪn/",
+   "pron": "stand فيها /st/ ورا بعض.",
+   "grammar": "stand in the line = بو قف في الطابور.",
+   "usage": "عند الجوازات.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I put my bag here.",
+   "ar": "بحط شنطتي هنا.",
+   "ipa": "/aɪ pʊt maɪ bæɡ hɪr/",
+   "pron": "put فيها /ʊ/ قصيرة.",
+   "grammar": "put + حاجة + مكان = بحطها في المكان.",
+   "usage": "عند جهاز الأشعة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "My flight is not late.",
+   "ar": "طيارتي مش متأخرة.",
+   "ipa": "/maɪ flaɪt ɪz nɑt leɪt/",
+   "pron": "not فيها /ɑ/ مفتوحة في الأمريكي.",
+   "grammar": "is not = مش.",
+   "usage": "لما تطمن حد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "I am happy to travel.",
+   "ar": "أنا مبسوط إني مسافر.",
+   "ipa": "/aɪ æm ˈhæpi tu ˈtrævəl/",
+   "pron": "travel الضغط على تْرَف.",
+   "grammar": "happy to + فعل = مبسوط إني أعمل حاجة.",
+   "usage": "وانت خارج المطار.",
+   "level": "A1"
+  }
+ ]
+}

@@ -732,6 +732,396 @@
       "grammar": "take + وقت = ياخد وقت؛ warm up = يسخّن.",
       "usage": "في الشتا أول ما تدخل الحمام.",
       "level": "A2"
+    },
+    {
+      "id": "housing-074",
+      "en": "I live in a small flat.",
+      "ar": "بسكن في شقة صغيرة.",
+      "ipa": "/aɪ lɪv ɪn ə smɔl flæt/",
+      "pron": "live فيها /ɪ/ قصيرة؛ flat فيها /æ/.",
+      "grammar": "live in + مكان = بسكن في مكان.",
+      "usage": "لما حد يسألك ساكن فين.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-075",
+      "en": "My flat is on the third floor.",
+      "ar": "شقتي في الدور التالت.",
+      "ipa": "/maɪ flæt ɪz ɑn ðə θɜrd flɔr/",
+      "pron": "third فيها /θ/ زي th في think.",
+      "grammar": "on the + دور + floor = في الدور كذا.",
+      "usage": "في الأسانسير.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-076",
+      "en": "The flat has two rooms.",
+      "ar": "الشقة فيها أوضتين.",
+      "ipa": "/ðə flæt hæz tu rumz/",
+      "pron": "has فيها /z/ في الآخر.",
+      "grammar": "has = فيها (ملكية).",
+      "usage": "لما تحكي عن شقتك.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-077",
+      "en": "My room is small but clean.",
+      "ar": "أوضتي صغيرة بس نضيفة.",
+      "ipa": "/maɪ rum ɪz smɔl bʌt klin/",
+      "pron": "clean فيها /kl/ ورا بعض.",
+      "grammar": "صفة + but + صفة = صفة بس صفة.",
+      "usage": "لما حد يسأل عن أوضتك.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-078",
+      "en": "I pay the rent every month.",
+      "ar": "بدفع الإيجار كل شهر.",
+      "ipa": "/aɪ peɪ ðə rɛnt ˈɛvri mʌnθ/",
+      "pron": "month فيها /θ/ في الآخر.",
+      "grammar": "every + وقت = كل وقت.",
+      "usage": "في الكلام عن المصاريف.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-079",
+      "en": "The rent is not cheap.",
+      "ar": "الإيجار مش رخيص.",
+      "ipa": "/ðə rɛnt ɪz nɑt tʃip/",
+      "pron": "cheap فيها /tʃ/ زي ch.",
+      "grammar": "is not + صفة = مش صفة.",
+      "usage": "لما تحكي عن الإيجار.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-080",
+      "en": "I live with my family.",
+      "ar": "بسكن مع عيلتي.",
+      "ipa": "/aɪ lɪv wɪð maɪ ˈfæməli/",
+      "pron": "with فيها /ð/ زي th في this.",
+      "grammar": "live with + حد = بسكن مع حد.",
+      "usage": "لما حد يسألك بتسكن لوحدك.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-081",
+      "en": "My father pays the rent.",
+      "ar": "بابا بيدفع الإيجار.",
+      "ipa": "/maɪ ˈfɑðər peɪz ðə rɛnt/",
+      "pron": "father فيها /ð/؛ pays فيها /z/.",
+      "grammar": "he + فعل + s في المضارع.",
+      "usage": "في الكلام عن البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-082",
+      "en": "The kitchen is small.",
+      "ar": "المطبخ صغير.",
+      "ipa": "/ðə ˈkɪtʃɪn ɪz smɔl/",
+      "pron": "kitchen فيها /tʃ/ زي ch.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتطبخ.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-083",
+      "en": "I cook in the kitchen.",
+      "ar": "بطبخ في المطبخ.",
+      "ipa": "/aɪ kʊk ɪn ðə ˈkɪtʃɪn/",
+      "pron": "cook فيها /ʊ/ قصيرة.",
+      "grammar": "cook in + مكان = بطبخ في المكان.",
+      "usage": "في البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-084",
+      "en": "There is a big window in my room.",
+      "ar": "فيه شباك كبير في أوضتي.",
+      "ipa": "/ðɛr ɪz ə bɪɡ ˈwɪndoʊ ɪn maɪ rum/",
+      "pron": "window فيها /w/ في الأول.",
+      "grammar": "There is + اسم + مكان.",
+      "usage": "لما توصف أوضتك.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-085",
+      "en": "The door is open.",
+      "ar": "الباب مفتوح.",
+      "ipa": "/ðə dɔr ɪz ˈoʊpən/",
+      "pron": "open فيها /oʊ/ ممدودة.",
+      "grammar": "is open = مفتوح.",
+      "usage": "لما حد يخبط.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-086",
+      "en": "I close the door at night.",
+      "ar": "بقفل الباب بالليل.",
+      "ipa": "/aɪ kloʊz ðə dɔr ət naɪt/",
+      "pron": "close هنا فيها /z/ مش /s/.",
+      "grammar": "at night = بالليل.",
+      "usage": "قبل ما تنام.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-087",
+      "en": "The key is in my bag.",
+      "ar": "المفتاح في شنطتي.",
+      "ipa": "/ðə ki ɪz ɪn maɪ bæɡ/",
+      "pron": "key فيها /i/ ممدودة.",
+      "grammar": "in + مكان = جوه المكان.",
+      "usage": "لما تدور على المفتاح.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-088",
+      "en": "I clean my room on Friday.",
+      "ar": "بنضف أوضتي يوم الجمعة.",
+      "ipa": "/aɪ klin maɪ rum ɑn ˈfraɪdeɪ/",
+      "pron": "Friday الضغط على فراي.",
+      "grammar": "on + يوم = يوم كذا.",
+      "usage": "في الكلام عن التنضيف.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-089",
+      "en": "The bathroom is next to the kitchen.",
+      "ar": "الحمام جنب المطبخ.",
+      "ipa": "/ðə ˈbæθˌrum ɪz nɛkst tu ðə ˈkɪtʃɪn/",
+      "pron": "bathroom فيها /θ/ في النص.",
+      "grammar": "next to + مكان = جنب المكان.",
+      "usage": "لما حد يسأل عن الحمام.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-090",
+      "en": "There is no lift in the building.",
+      "ar": "مفيش أسانسير في العمارة.",
+      "ipa": "/ðɛr ɪz noʊ lɪft ɪn ðə ˈbɪldɪŋ/",
+      "pron": "lift فيها /lɪf/ وآخرها /t/.",
+      "grammar": "There is no + اسم = مفيش حاجة.",
+      "usage": "لما حد ييجي يزورك.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-091",
+      "en": "I walk up the stairs.",
+      "ar": "بطلع السلم.",
+      "ipa": "/aɪ wɔk ʌp ðə stɛrz/",
+      "pron": "walk فيها /w/ وصوت /l/ ساكت.",
+      "grammar": "walk up = بطلع على رجلي.",
+      "usage": "في عمارة من غير أسانسير.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-092",
+      "en": "My neighbour is a nice man.",
+      "ar": "جاري راجل طيب.",
+      "ipa": "/maɪ ˈneɪbər ɪz ə naɪs mæn/",
+      "pron": "neighbour الضغط على نَي.",
+      "grammar": "is a + اسم = هو اسم.",
+      "usage": "في الكلام عن الجيران.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-093",
+      "en": "The water is cold.",
+      "ar": "المية ساقعة.",
+      "ipa": "/ðə ˈwɔtər ɪz koʊld/",
+      "pron": "water فيها /t/ خفيفة زي د.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "في الحمام.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-094",
+      "en": "The light is not working.",
+      "ar": "النور مش شغال.",
+      "ipa": "/ðə laɪt ɪz nɑt ˈwɜrkɪŋ/",
+      "pron": "working فيها /ɜr/ زي إِر.",
+      "grammar": "is not working = مش شغال.",
+      "usage": "لما تحكي لصاحب الشقة.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-095",
+      "en": "I need a new lamp.",
+      "ar": "محتاج لمبة جديدة.",
+      "ipa": "/aɪ nid ə nu læmp/",
+      "pron": "lamp فيها /æ/ مفتوحة.",
+      "grammar": "need + حاجة = محتاج حاجة.",
+      "usage": "لما اللمبة تبوظ.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-096",
+      "en": "The flat is near the market.",
+      "ar": "الشقة قريبة من السوق.",
+      "ipa": "/ðə flæt ɪz nɪr ðə ˈmɑrkɪt/",
+      "pron": "near تنطق نِير.",
+      "grammar": "near + مكان = قريب من المكان.",
+      "usage": "وانت بتوصف شقتك.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-097",
+      "en": "I walk to the shop.",
+      "ar": "بمشي للمحل.",
+      "ipa": "/aɪ wɔk tu ðə ʃɑp/",
+      "pron": "to هنا بتنطق /tə/ خفيفة.",
+      "grammar": "walk to + مكان = بمشي للمكان.",
+      "usage": "في الكلام عن الحي.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-098",
+      "en": "My bed is next to the window.",
+      "ar": "سريري جنب الشباك.",
+      "ipa": "/maɪ bɛd ɪz nɛkst tu ðə ˈwɪndoʊ/",
+      "pron": "bed فيها /ɛ/ قصيرة.",
+      "grammar": "next to + مكان = جنب المكان.",
+      "usage": "وانت بتوصف أوضتك.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-099",
+      "en": "I sleep early.",
+      "ar": "بنام بدري.",
+      "ipa": "/aɪ slip ˈɜrli/",
+      "pron": "sleep فيها /i/ ممدودة.",
+      "grammar": "early = بدري.",
+      "usage": "في الكلام عن يومك.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-100",
+      "en": "I wake up at six.",
+      "ar": "بصحى الساعة ستة.",
+      "ipa": "/aɪ weɪk ʌp ət sɪks/",
+      "pron": "wake فيها /eɪ/ ممدودة.",
+      "grammar": "wake up = بصحى.",
+      "usage": "كل يوم الصبح.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-101",
+      "en": "The sofa is old.",
+      "ar": "الكنبة قديمة.",
+      "ipa": "/ðə ˈsoʊfə ɪz oʊld/",
+      "pron": "sofa الضغط على سو.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما تحكي عن البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-102",
+      "en": "We have a small TV.",
+      "ar": "عندنا تليفزيون صغير.",
+      "ipa": "/wi hæv ə smɔl ˌtiˈvi/",
+      "pron": "TV بتنطق تي ڤي.",
+      "grammar": "we have = عندنا.",
+      "usage": "في الصالة.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-103",
+      "en": "I sit on the sofa.",
+      "ar": "بقعد على الكنبة.",
+      "ipa": "/aɪ sɪt ɑn ðə ˈsoʊfə/",
+      "pron": "on للقعدة على حاجة.",
+      "grammar": "sit on + مكان = بقعد على المكان.",
+      "usage": "في الصالة.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-104",
+      "en": "My mother cleans the house.",
+      "ar": "أمي بتنضف البيت.",
+      "ipa": "/maɪ ˈmʌðər klinz ðə haʊs/",
+      "pron": "cleans فيها /z/ في الآخر.",
+      "grammar": "she + فعل + s في المضارع.",
+      "usage": "في الكلام عن البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-105",
+      "en": "The house is quiet at night.",
+      "ar": "البيت هادي بالليل.",
+      "ipa": "/ðə haʊs ɪz ˈkwaɪət ət naɪt/",
+      "pron": "quiet فيها /kwaɪ/ ورا بعض.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "بالليل.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-106",
+      "en": "I want a bigger flat.",
+      "ar": "عايز شقة أكبر.",
+      "ipa": "/aɪ wɑnt ə ˈbɪɡər flæt/",
+      "pron": "bigger فيها /ɡ/ واضحة.",
+      "grammar": "bigger = أكبر من اللي عندي.",
+      "usage": "لما تفكر تنقل.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-107",
+      "en": "A big flat is expensive.",
+      "ar": "الشقة الكبيرة غالية.",
+      "ipa": "/ə bɪɡ flæt ɪz ɪkˈspɛnsɪv/",
+      "pron": "expensive الضغط على سْبِن.",
+      "grammar": "صفة + اسم = اسم موصوف.",
+      "usage": "في الكلام عن الإيجار.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-108",
+      "en": "I put my clothes in the cupboard.",
+      "ar": "بحط هدومي في الدولاب.",
+      "ipa": "/aɪ pʊt maɪ kloʊðz ɪn ðə ˈkʌbərd/",
+      "pron": "clothes فيها /ðz/ صعبة شوية.",
+      "grammar": "put + حاجة + in + مكان.",
+      "usage": "وانت بترتب.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-109",
+      "en": "My sister has her own room.",
+      "ar": "أختي عندها أوضتها.",
+      "ipa": "/maɪ ˈsɪstər hæz hər oʊn rum/",
+      "pron": "own فيها /oʊ/ ممدودة.",
+      "grammar": "has her own = عندها بتاعها.",
+      "usage": "لما تحكي عن البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-110",
+      "en": "The street is noisy.",
+      "ar": "الشارع دوشة.",
+      "ipa": "/ðə strit ɪz ˈnɔɪzi/",
+      "pron": "noisy فيها /ɔɪ/ زي أوي.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما تسكر الشباك.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-111",
+      "en": "I open the window in the morning.",
+      "ar": "بفتح الشباك الصبح.",
+      "ipa": "/aɪ ˈoʊpən ðə ˈwɪndoʊ ɪn ðə ˈmɔrnɪŋ/",
+      "pron": "morning فيها /ɔr/ زي أور.",
+      "grammar": "in the morning = الصبح.",
+      "usage": "كل يوم.",
+      "level": "A1"
+    },
+    {
+      "id": "housing-112",
+      "en": "I like my small flat.",
+      "ar": "أنا بحب شقتي الصغيرة.",
+      "ipa": "/aɪ laɪk maɪ smɔl flæt/",
+      "pron": "like فيها /aɪ/ زي آي.",
+      "grammar": "like + حاجة = بحب حاجة.",
+      "usage": "لما حد يسألك بتحبها.",
+      "level": "A1"
     }
   ]
 }
