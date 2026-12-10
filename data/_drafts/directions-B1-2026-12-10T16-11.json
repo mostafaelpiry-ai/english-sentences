@@ -1,0 +1,409 @@
+{
+ "id": "directions",
+ "topic": "directions",
+ "title": "اتجاهات ووصف طريق",
+ "source": "agent",
+ "level": "B1",
+ "sentences": [
+  {
+   "id": "dr-b1-1",
+   "en": "Turn left right after the pharmacy.",
+   "ar": "خد شمال بعد الصيدلية على طول.",
+   "ipa": "/tɝn lɛft raɪt ˈæftɚ ðə ˈfɑrməsi/",
+   "pron": "turn /tɝn/؛ pharmacy /ˈfɑrməsi/.",
+   "grammar": "turn + اتجاه + مكان.",
+   "usage": "توصيف طريق.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-2",
+   "en": "It's the third building on your right.",
+   "ar": "دي تالت عمارة على يمينك.",
+   "ipa": "/ɪts ðə θɝd ˈbɪldɪŋ ɑn jɔr raɪt/",
+   "pron": "third /θɝd/ فيها /θ/؛ building /ˈbɪldɪŋ/.",
+   "grammar": "the + رقم ترتيبي + اسم.",
+   "usage": "تحديد مكان.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-3",
+   "en": "You'll see a big mosque on the corner.",
+   "ar": "هتشوف جامع كبير على الناصية.",
+   "ipa": "/jul si ə bɪɡ mɑsk ɑn ðə ˈkɔrnɚ/",
+   "pron": "mosque /mɑsk/؛ corner /ˈkɔrnɚ/.",
+   "grammar": "will للمستقبل.",
+   "usage": "علامة مميزة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-4",
+   "en": "Follow this road for about two kilometers.",
+   "ar": "امشي في الطريق ده حوالي كيلومترين.",
+   "ipa": "/ˈfɑloʊ ðɪs roʊd fɚ əˈbaʊt tu kɪˈlɑmətɚz/",
+   "pron": "follow /ˈfɑloʊ/؛ kilometers /kɪˈlɑmətɚz/.",
+   "grammar": "for + مسافة.",
+   "usage": "مسافة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-5",
+   "en": "The entrance is around the back.",
+   "ar": "المدخل من ورا.",
+   "ipa": "/ði ˈɛntrəns ɪz əˈraʊnd ðə bæk/",
+   "pron": "entrance /ˈɛntrəns/؛ around /əˈraʊnd/.",
+   "grammar": "around the back بتتلزق.",
+   "usage": "مدخل مبني.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-6",
+   "en": "Take the second exit at the roundabout.",
+   "ar": "خد المخرج التاني في الدوار.",
+   "ipa": "/teɪk ðə ˈsɛkənd ˈɛɡzɪt æt ðə ˈraʊndəbaʊt/",
+   "pron": "exit /ˈɛɡzɪt/؛ roundabout /ˈraʊndəbaʊt/.",
+   "grammar": "take + الطريق.",
+   "usage": "دوار.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-7",
+   "en": "It's within walking distance from here.",
+   "ar": "قريب مشي من هنا.",
+   "ipa": "/ɪts wɪˈθɪn ˈwɔkɪŋ ˈdɪstəns frəm hir/",
+   "pron": "within /wɪˈθɪn/ فيها /θ/؛ distance /ˈdɪstəns/.",
+   "grammar": "within + مسافة.",
+   "usage": "قرب المسافة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-8",
+   "en": "Cross the street at the crossing.",
+   "ar": "اعدي الشارع من العبّارة.",
+   "ipa": "/krɔs ðə strit æt ðə ˈkrɔsɪŋ/",
+   "pron": "cross /krɔs/؛ crossing /ˈkrɔsɪŋ/.",
+   "grammar": "at + مكان.",
+   "usage": "عبور الشارع.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-9",
+   "en": "The shop is between the bank and the bakery.",
+   "ar": "المحل بين البنك والفرن.",
+   "ipa": "/ðə ʃɑp ɪz bɪˈtwin ðə bæŋk ænd ðə ˈbeɪkɚi/",
+   "pron": "between /bɪˈtwin/؛ bakery /ˈbeɪkɚi/.",
+   "grammar": "between A and B.",
+   "usage": "علامتين حوالين المكان.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-10",
+   "en": "You're going the wrong way.",
+   "ar": "إنت ماشي في الاتجاه الغلط.",
+   "ipa": "/jɔr ˈɡoʊɪŋ ðə rɔŋ weɪ/",
+   "pron": "wrong /rɔŋ/؛ way /weɪ/.",
+   "grammar": "the wrong + اسم.",
+   "usage": "تصحيح المسار.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-11",
+   "en": "Keep going until you see the bridge.",
+   "ar": "كمّل لحد ما تشوف الكوبري.",
+   "ipa": "/kip ˈɡoʊɪŋ ənˈtɪl ju si ðə brɪdʒ/",
+   "pron": "until /ənˈtɪl/؛ bridge /brɪdʒ/.",
+   "grammar": "until + جملة.",
+   "usage": "مسار طويل.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-12",
+   "en": "It's opposite the school gate.",
+   "ar": "قصاد بوابة المدرسة.",
+   "ipa": "/ɪts ˈɑpəzɪt ðə skul ɡeɪt/",
+   "pron": "opposite /ˈɑpəzɪt/؛ gate /ɡeɪt/.",
+   "grammar": "opposite + مكان.",
+   "usage": "علامة مميزة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-13",
+   "en": "I'll drop a pin for you.",
+   "ar": "هبعتلك اللوكيشن.",
+   "ipa": "/aɪl drɑp ə pɪn fɚ ju/",
+   "pron": "drop a pin بتتلزق؛ pin /pɪn/.",
+   "grammar": "drop + شيء + for.",
+   "usage": "لوكيشن على الموبايل.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-14",
+   "en": "Turn right at the next junction.",
+   "ar": "خد يمين عند التقاطع الجاي.",
+   "ipa": "/tɝn raɪt æt ðə nɛkst ˈdʒʌŋkʃən/",
+   "pron": "junction /ˈdʒʌŋkʃən/؛ next /nɛkst/.",
+   "grammar": "at + نقطة.",
+   "usage": "تقاطع.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-15",
+   "en": "Is there a shortcut to the station?",
+   "ar": "فيه طريق أقصّر للمحطة؟",
+   "ipa": "/ɪz ðɛr ə ˈʃɔrtkʌt tə ðə ˈsteɪʃən/",
+   "pron": "shortcut /ˈʃɔrtkʌt/؛ station /ˈsteɪʃən/.",
+   "grammar": "is there + اسم.",
+   "usage": "سؤال عن طريق.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-16",
+   "en": "The street is one way.",
+   "ar": "الشارع اتجاه واحد.",
+   "ipa": "/ðə strit ɪz wʌn weɪ/",
+   "pron": "one way بتتلزق.",
+   "grammar": "is + وصف.",
+   "usage": "تحذير سواقة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-17",
+   "en": "It's on the left, just past the café.",
+   "ar": "على الشمال، بعد الكافيه بحاجة بسيطة.",
+   "ipa": "/ɪts ɑn ðə lɛft dʒʌst pæst ðə kæˈfeɪ/",
+   "pron": "past /pæst/؛ café /kæˈfeɪ/.",
+   "grammar": "just past = بعد بحاجة بسيطة.",
+   "usage": "علامة مميزة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-18",
+   "en": "How far is it from here on foot?",
+   "ar": "قد إيه من هنا مشي؟",
+   "ipa": "/haʊ fɑr ɪz ɪt frəm hir ɑn fʊt/",
+   "pron": "far /fɑr/؛ on foot بتتلزق.",
+   "grammar": "how far = المسافة قد إيه.",
+   "usage": "سؤال مسافة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-19",
+   "en": "Go up to the end and turn around.",
+   "ar": "اطلع لآخر الشارع وارجع تاني.",
+   "ipa": "/ɡoʊ ʌp tə ði ɛnd ænd tɝn əˈraʊnd/",
+   "pron": "end /ɛnd/؛ around /əˈraʊnd/.",
+   "grammar": "up to = لحد.",
+   "usage": "طريق مسدود.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-20",
+   "en": "The building has a blue door.",
+   "ar": "العمارة ليها باب أزرق.",
+   "ipa": "/ðə ˈbɪldɪŋ hæz ə blu dɔr/",
+   "pron": "building /ˈbɪldɪŋ/؛ blue /blu/.",
+   "grammar": "has + وصف.",
+   "usage": "علامة مميزة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-21",
+   "en": "Take the stairs to the second floor.",
+   "ar": "اطلع بالسلم للدور التاني.",
+   "ipa": "/teɪk ðə stɛrz tə ðə ˈsɛkənd flɔr/",
+   "pron": "stairs /stɛrz/؛ floor /flɔr/.",
+   "grammar": "to + الدور.",
+   "usage": "جوه مبني.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-22",
+   "en": "It's the last house on the left.",
+   "ar": "آخر بيت على الشمال.",
+   "ipa": "/ɪts ðə læst haʊs ɑn ðə lɛft/",
+   "pron": "last /læst/؛ house /haʊs/.",
+   "grammar": "the last + اسم.",
+   "usage": "تحديد دقيق.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-23",
+   "en": "Drive past the petrol station.",
+   "ar": "عدّي جنب محطة البنزين.",
+   "ipa": "/draɪv pæst ðə ˈpɛtroʊl ˈsteɪʃən/",
+   "pron": "petrol /ˈpɛtroʊl/؛ past /pæst/.",
+   "grammar": "drive past = يعدي جنب.",
+   "usage": "سواقة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-24",
+   "en": "It is hard to miss, it is the tallest tower.",
+   "ar": "مش هتغلط فيه، هو أعلى برج في المنطقة.",
+   "ipa": "/ɪt ɪz hɑrd tə mɪs ɪt ɪz ðə ˈtɔləst ˈtaʊɚ/",
+   "pron": "tallest /ˈtɔləst/؛ tower /ˈtaʊɚ/.",
+   "grammar": "it is + وصف + اسم.",
+   "usage": "تطمين.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-25",
+   "en": "Ask the guard at the gate.",
+   "ar": "اسأل الأمن على البوابة.",
+   "ipa": "/æsk ðə ɡɑrd æt ðə ɡeɪt/",
+   "pron": "guard /ɡɑrd/؛ gate /ɡeɪt/.",
+   "grammar": "ask + شخص.",
+   "usage": "لما تحتار.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-26",
+   "en": "They blocked the road this morning.",
+   "ar": "قفلوا الطريق الصبح.",
+   "ipa": "/ðeɪ blɑkt ðə roʊd ðɪs ˈmɔrnɪŋ/",
+   "pron": "blocked /blɑkt/؛ morning /ˈmɔrnɪŋ/.",
+   "grammar": "past simple.",
+   "usage": "تحويل طريق.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-27",
+   "en": "Turn around at the roundabout.",
+   "ar": "ارجع من الدوار.",
+   "ipa": "/tɝn əˈraʊnd æt ðə ˈraʊndəbaʊt/",
+   "pron": "turn around بتتلزق؛ roundabout /ˈraʊndəbaʊt/.",
+   "grammar": "turn around = يرجع.",
+   "usage": "غلط في الطريق.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-28",
+   "en": "It's a five minute walk from the metro.",
+   "ar": "خمس دقايق مشي من المترو.",
+   "ipa": "/ɪts ə faɪv ˈmɪnɪt wɔk frəm ðə ˈmɛtroʊ/",
+   "pron": "walk /wɔk/؛ metro /ˈmɛtroʊ/.",
+   "grammar": "a + مدة + walk.",
+   "usage": "قرب المسافة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-29",
+   "en": "Which way is the beach?",
+   "ar": "البحر من ناحية إيه؟",
+   "ipa": "/wɪtʃ weɪ ɪz ðə bitʃ/",
+   "pron": "which /wɪtʃ/؛ beach /bitʃ/.",
+   "grammar": "which way = من أي ناحية.",
+   "usage": "سؤال اتجاه.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-30",
+   "en": "Follow the signs to the airport.",
+   "ar": "امشي ورا اللافتات للمطار.",
+   "ipa": "/ˈfɑloʊ ðə saɪnz tə ði ˈɛrpɔrt/",
+   "pron": "signs /saɪnz/؛ airport /ˈɛrpɔrt/.",
+   "grammar": "follow + اسم.",
+   "usage": "لافتات.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-31",
+   "en": "The lift is next to the stairs.",
+   "ar": "الأسانسير جنب السلم.",
+   "ipa": "/ðə lɪft ɪz nɛkst tə ðə stɛrz/",
+   "pron": "lift /lɪft/؛ next to بتتلزق.",
+   "grammar": "next to = جنب.",
+   "usage": "جوه مبني.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-32",
+   "en": "It's just around the corner.",
+   "ar": "على الناصية على طول.",
+   "ipa": "/ɪts dʒʌst əˈraʊnd ðə ˈkɔrnɚ/",
+   "pron": "around /əˈraʊnd/؛ corner /ˈkɔrnɚ/.",
+   "grammar": "just + مكان = على طول.",
+   "usage": "تطمين.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-33",
+   "en": "Go through the tunnel and keep left.",
+   "ar": "عدّي من النفق وخليك شمال.",
+   "ipa": "/ɡoʊ θru ðə ˈtʌnəl ænd kip lɛft/",
+   "pron": "through /θru/ فيها /θ/؛ tunnel /ˈtʌnəl/.",
+   "grammar": "go through = يعدي من.",
+   "usage": "طريق سريع.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-34",
+   "en": "The taxi will stop in front of the gate.",
+   "ar": "التاكسي هيقف قدام البوابة.",
+   "ipa": "/ðə ˈtæksi wɪl stɑp ɪn frʌnt əv ðə ɡeɪt/",
+   "pron": "taxi /ˈtæksi/؛ in front of بتتلزق.",
+   "grammar": "in front of = قدام.",
+   "usage": "توصيل.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-35",
+   "en": "I'll meet you at the main entrance.",
+   "ar": "هقابلك عند المدخل الرئيسي.",
+   "ipa": "/aɪl mit ju æt ðə meɪn ˈɛntrəns/",
+   "pron": "main /meɪn/؛ entrance /ˈɛntrəns/.",
+   "grammar": "meet + شخص + at.",
+   "usage": "ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-36",
+   "en": "Is this the road to the highway?",
+   "ar": "ده الطريق بتاع الطريق السريع؟",
+   "ipa": "/ɪz ðɪs ðə roʊd tə ðə ˈhaɪweɪ/",
+   "pron": "highway /ˈhaɪweɪ/؛ road /roʊd/.",
+   "grammar": "the road to = الطريق بتاع.",
+   "usage": "تأكيد مسار.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-37",
+   "en": "Walk two blocks and then turn left.",
+   "ar": "امشي شارعين وبعدين خد شمال.",
+   "ipa": "/wɔk tu blɑks ænd ðɛn tɝn lɛft/",
+   "pron": "blocks /blɑks/؛ then /ðɛn/.",
+   "grammar": "and then = وبعدين.",
+   "usage": "مسافة قصيرة.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-38",
+   "en": "The car park is underground.",
+   "ar": "الجراج تحت الأرض.",
+   "ipa": "/ðə kɑr pɑrk ɪz ˈʌndɚɡraʊnd/",
+   "pron": "underground الضغط على UN.",
+   "grammar": "is + مكان.",
+   "usage": "باركنج.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-39",
+   "en": "Mind the step when you go in.",
+   "ar": "خد بالك من السلم لما تدخل.",
+   "ipa": "/maɪnd ðə stɛp wɛn ju ɡoʊ ɪn/",
+   "pron": "mind /maɪnd/؛ step /stɛp/.",
+   "grammar": "mind = خد بالك.",
+   "usage": "تحذير بسيط.",
+   "level": "B1"
+  },
+  {
+   "id": "dr-b1-40",
+   "en": "Thanks, I'll find it from here.",
+   "ar": "شكراً، هعرف أوصل من هنا.",
+   "ipa": "/θæŋks aɪl faɪnd ɪt frəm hir/",
+   "pron": "thanks فيها /θ/؛ find /faɪnd/.",
+   "grammar": "will + فعل.",
+   "usage": "شكر بعد السؤال.",
+   "level": "B1"
+  }
+ ]
+}

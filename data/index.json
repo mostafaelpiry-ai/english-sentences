@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2110,
+  "total": 2150,
   "topics": [
     {
       "id": "greetings",
@@ -149,11 +149,11 @@
       "titleEn": "Directions and transport",
       "icon": "🧭",
       "file": "data/directions.json",
-      "count": 67,
+      "count": 107,
       "levels": {
         "A2": 46,
         "A1": 15,
-        "B1": 6
+        "B1": 46
       }
     },
     {

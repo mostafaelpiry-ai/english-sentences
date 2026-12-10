@@ -10548,5 +10548,205 @@
   "id": "phone-107",
   "topic": "phone",
   "text": "Can I call you on video instead?"
+ },
+ {
+  "id": "directions-068",
+  "topic": "directions",
+  "text": "Turn left right after the pharmacy."
+ },
+ {
+  "id": "directions-069",
+  "topic": "directions",
+  "text": "It's the third building on your right."
+ },
+ {
+  "id": "directions-070",
+  "topic": "directions",
+  "text": "You'll see a big mosque on the corner."
+ },
+ {
+  "id": "directions-071",
+  "topic": "directions",
+  "text": "Follow this road for about two kilometers."
+ },
+ {
+  "id": "directions-072",
+  "topic": "directions",
+  "text": "The entrance is around the back."
+ },
+ {
+  "id": "directions-073",
+  "topic": "directions",
+  "text": "Take the second exit at the roundabout."
+ },
+ {
+  "id": "directions-074",
+  "topic": "directions",
+  "text": "It's within walking distance from here."
+ },
+ {
+  "id": "directions-075",
+  "topic": "directions",
+  "text": "Cross the street at the crossing."
+ },
+ {
+  "id": "directions-076",
+  "topic": "directions",
+  "text": "The shop is between the bank and the bakery."
+ },
+ {
+  "id": "directions-077",
+  "topic": "directions",
+  "text": "You're going the wrong way."
+ },
+ {
+  "id": "directions-078",
+  "topic": "directions",
+  "text": "Keep going until you see the bridge."
+ },
+ {
+  "id": "directions-079",
+  "topic": "directions",
+  "text": "It's opposite the school gate."
+ },
+ {
+  "id": "directions-080",
+  "topic": "directions",
+  "text": "I'll drop a pin for you."
+ },
+ {
+  "id": "directions-081",
+  "topic": "directions",
+  "text": "Turn right at the next junction."
+ },
+ {
+  "id": "directions-082",
+  "topic": "directions",
+  "text": "Is there a shortcut to the station?"
+ },
+ {
+  "id": "directions-083",
+  "topic": "directions",
+  "text": "The street is one way."
+ },
+ {
+  "id": "directions-084",
+  "topic": "directions",
+  "text": "It's on the left, just past the café."
+ },
+ {
+  "id": "directions-085",
+  "topic": "directions",
+  "text": "How far is it from here on foot?"
+ },
+ {
+  "id": "directions-086",
+  "topic": "directions",
+  "text": "Go up to the end and turn around."
+ },
+ {
+  "id": "directions-087",
+  "topic": "directions",
+  "text": "The building has a blue door."
+ },
+ {
+  "id": "directions-088",
+  "topic": "directions",
+  "text": "Take the stairs to the second floor."
+ },
+ {
+  "id": "directions-089",
+  "topic": "directions",
+  "text": "It's the last house on the left."
+ },
+ {
+  "id": "directions-090",
+  "topic": "directions",
+  "text": "Drive past the petrol station."
+ },
+ {
+  "id": "directions-091",
+  "topic": "directions",
+  "text": "It is hard to miss, it is the tallest tower."
+ },
+ {
+  "id": "directions-092",
+  "topic": "directions",
+  "text": "Ask the guard at the gate."
+ },
+ {
+  "id": "directions-093",
+  "topic": "directions",
+  "text": "They blocked the road this morning."
+ },
+ {
+  "id": "directions-094",
+  "topic": "directions",
+  "text": "Turn around at the roundabout."
+ },
+ {
+  "id": "directions-095",
+  "topic": "directions",
+  "text": "It's a five minute walk from the metro."
+ },
+ {
+  "id": "directions-096",
+  "topic": "directions",
+  "text": "Which way is the beach?"
+ },
+ {
+  "id": "directions-097",
+  "topic": "directions",
+  "text": "Follow the signs to the airport."
+ },
+ {
+  "id": "directions-098",
+  "topic": "directions",
+  "text": "The lift is next to the stairs."
+ },
+ {
+  "id": "directions-099",
+  "topic": "directions",
+  "text": "It's just around the corner."
+ },
+ {
+  "id": "directions-100",
+  "topic": "directions",
+  "text": "Go through the tunnel and keep left."
+ },
+ {
+  "id": "directions-101",
+  "topic": "directions",
+  "text": "The taxi will stop in front of the gate."
+ },
+ {
+  "id": "directions-102",
+  "topic": "directions",
+  "text": "I'll meet you at the main entrance."
+ },
+ {
+  "id": "directions-103",
+  "topic": "directions",
+  "text": "Is this the road to the highway?"
+ },
+ {
+  "id": "directions-104",
+  "topic": "directions",
+  "text": "Walk two blocks and then turn left."
+ },
+ {
+  "id": "directions-105",
+  "topic": "directions",
+  "text": "The car park is underground."
+ },
+ {
+  "id": "directions-106",
+  "topic": "directions",
+  "text": "Mind the step when you go in."
+ },
+ {
+  "id": "directions-107",
+  "topic": "directions",
+  "text": "Thanks, I'll find it from here."
  }
 ]
