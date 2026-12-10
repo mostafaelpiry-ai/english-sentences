@@ -876,7 +876,7 @@ function renderInterviewHome() {
       <div class="bar"><i style="width:${pct}%"></i></div>
       <p class="batch-note">المقابلات قسم لوحده، مش من المواضيع. كل سؤال فيه إجابة بسيطة وإجابة أقوى وليه بيسألوه.</p>
     </div>
-    <button class="btn iv-start" id="ivStart">🎬 ابدأ مقابلة تجريبية</button>
+    <button class="btn iv-start" id="ivStart"${total ? '' : ' disabled'}>🎬 ابدأ مقابلة تجريبية</button>
     <h2 class="sec">اختار المسار</h2>
     <div class="chips" id="ivTracks">
       ${IV_TRACKS.map(t => `<button class="chip${t.id === track ? ' on' : ''}" data-iv-track="${t.id}">${esc(t.title)}</button>`).join('')}
