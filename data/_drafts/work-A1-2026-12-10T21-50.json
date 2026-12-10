@@ -1,0 +1,227 @@
+{
+ "topic": "work",
+ "level": "A1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I work in a shop.",
+   "ar": "بشتغل في محل.",
+   "ipa": "/aɪ wɜrk ɪn ə ʃɑp/",
+   "pron": "work فيها /ɜr/ زي إِر.",
+   "grammar": "I work in + مكان = بشتغل في مكان.",
+   "usage": "لما حد يسألك بتشتغل فين.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "I go to work at eight.",
+   "ar": "بروح الشغل الساعة تمانية.",
+   "ipa": "/aɪ ɡoʊ tu wɜrk ət eɪt/",
+   "pron": "eight فيها /eɪt/ وآخرها /t/.",
+   "grammar": "go to work = بروح الشغل (من غير the).",
+   "usage": "الصبح قبل ما تخرج.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I work five days a week.",
+   "ar": "بشتغل خمس أيام في الأسبوع.",
+   "ipa": "/aɪ wɜrk faɪv deɪz ə wik/",
+   "pron": "days فيها /z/؛ week فيها /i/ ممدودة.",
+   "grammar": "رقم + days a week = كام يوم في الأسبوع.",
+   "usage": "في الكلام عن شغلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "My work is near my house.",
+   "ar": "شغلي قريب من بيتي.",
+   "ipa": "/maɪ wɜrk ɪz nɪr maɪ haʊs/",
+   "pron": "near تنطق نِير.",
+   "grammar": "near + مكان = قريب من المكان.",
+   "usage": "لما حد يسألك شغلك بعيد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I like my work.",
+   "ar": "بحب شغلي.",
+   "ipa": "/aɪ laɪk maɪ wɜrk/",
+   "pron": "like فيها /aɪ/.",
+   "grammar": "like + حاجة = بحب حاجة.",
+   "usage": "في الكلام عن شغلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "My boss is kind.",
+   "ar": "المدير بتاعي طيب.",
+   "ipa": "/maɪ bɔs ɪz kaɪnd/",
+   "pron": "boss فيها /ɔ/؛ kind فيها /aɪ/.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "لما تحكي عن شغلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I have a lot of work today.",
+   "ar": "عندي شغل كتير النهاردة.",
+   "ipa": "/aɪ hæv ə lɑt əv wɜrk təˈdeɪ/",
+   "pron": "a lot of بتيجي ورا بعض.",
+   "grammar": "a lot of + اسم = كتير من.",
+   "usage": "لما تكون مشغول.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I am tired after work.",
+   "ar": "بتعب بعد الشغل.",
+   "ipa": "/aɪ æm ˈtaɪərd ˈæftər wɜrk/",
+   "pron": "tired فيها /aɪər/؛ after فيها /æf/.",
+   "grammar": "tired after + حاجة = تعبان بعد الحاجة.",
+   "usage": "وانت راجع البيت.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I drink tea at work.",
+   "ar": "بشرب شاي في الشغل.",
+   "ipa": "/aɪ drɪŋk ti ət wɜrk/",
+   "pron": "drink فيها /dr/ ورا بعض.",
+   "grammar": "at work = في الشغل.",
+   "usage": "في البريك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I work with good people.",
+   "ar": "بشتغل مع ناس طيبين.",
+   "ipa": "/aɪ wɜrk wɪð ɡʊd ˈpipəl/",
+   "pron": "with فيها /ð/ زي th في this.",
+   "grammar": "work with + حد = بشتغل مع حد.",
+   "usage": "لما تحكي عن زمايلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I finish work at five.",
+   "ar": "بخلص شغل الساعة خمسة.",
+   "ipa": "/aɪ ˈfɪnɪʃ wɜrk ət faɪv/",
+   "pron": "finish فيها /ʃ/ زي sh.",
+   "grammar": "finish work at + وقت = بخلص الساعة كذا.",
+   "usage": "آخر اليوم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I go home after work.",
+   "ar": "بروح البيت بعد الشغل.",
+   "ipa": "/aɪ ɡoʊ hoʊm ˈæftər wɜrk/",
+   "pron": "home فيها /oʊ/ ممدودة.",
+   "grammar": "go home = بروح البيت.",
+   "usage": "كل يوم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "My office is small.",
+   "ar": "المكتب بتاعي صغير.",
+   "ipa": "/maɪ ˈɔfɪs ɪz smɔl/",
+   "pron": "office فيها /ɔ/؛ small فيها /sm/.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "لما توصف مكان شغلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I have my own desk.",
+   "ar": "عندي ترابيزة بتاعتي.",
+   "ipa": "/aɪ hæv maɪ oʊn dɛsk/",
+   "pron": "own فيها /oʊ/؛ desk فيها /ɛ/.",
+   "grammar": "my own + اسم = بتاعي أنا.",
+   "usage": "في المكتب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I answer the phone.",
+   "ar": "برد على التليفون.",
+   "ipa": "/aɪ ˈænsər ðə foʊn/",
+   "pron": "answer فيها /s/ والـw ساكتة.",
+   "grammar": "answer the phone = برد على التليفون.",
+   "usage": "في الشغل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I send emails every day.",
+   "ar": "ببعت إيميلات كل يوم.",
+   "ipa": "/aɪ sɛnd ˈimeɪlz ˈɛvri deɪ/",
+   "pron": "emails فيها /z/ في الآخر.",
+   "grammar": "every day = كل يوم.",
+   "usage": "في الشغل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I write in a notebook.",
+   "ar": "بكتب في نوتة.",
+   "ipa": "/aɪ raɪt ɪn ə ˈnoʊtbʊk/",
+   "pron": "notebook فيها /noʊt/.",
+   "grammar": "write in + حاجة = بكتب في حاجة.",
+   "usage": "في الشغل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I learn new things at work.",
+   "ar": "بتعلم حاجات جديدة في الشغل.",
+   "ipa": "/aɪ lɜrn nu θɪŋz ət wɜrk/",
+   "pron": "things فيها /θ/ زي th في think.",
+   "grammar": "learn + حاجة = بتعلم حاجة.",
+   "usage": "لما تحكي عن شغلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "My work starts early.",
+   "ar": "شغلي بيبدأ بدري.",
+   "ipa": "/maɪ wɜrk stɑrts ˈɜrli/",
+   "pron": "starts فيها /ts/ في الآخر.",
+   "grammar": "starts + وقت/صفة = بيبدأ.",
+   "usage": "في الكلام عن يومك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I take a break at noon.",
+   "ar": "بأخد بريك الضهر.",
+   "ipa": "/aɪ teɪk ə breɪk ət nun/",
+   "pron": "break فيها /breɪk/.",
+   "grammar": "take a break = بأخد بريك.",
+   "usage": "وقت الضهر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I get my money every month.",
+   "ar": "باخد فلوسي كل شهر.",
+   "ipa": "/aɪ ɡɛt maɪ ˈmʌni ˈɛvri mʌnθ/",
+   "pron": "month فيها /θ/ في الآخر.",
+   "grammar": "get + حاجة = باخد حاجة.",
+   "usage": "آخر الشهر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I want a better job.",
+   "ar": "عايز شغل أحسن.",
+   "ipa": "/aɪ wɑnt ə ˈbɛtər dʒɑb/",
+   "pron": "better فيها /t/ خفيفة زي د.",
+   "grammar": "a better + اسم = حاجة أحسن.",
+   "usage": "في الكلام عن مستقبلك.",
+   "level": "A1"
+  }
+ ]
+}

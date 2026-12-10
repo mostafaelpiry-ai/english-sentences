@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2582,
+  "total": 2621,
   "topics": [
     {
       "id": "greetings",
@@ -72,9 +72,9 @@
       "titleEn": "Restaurant and cafe",
       "icon": "🍽️",
       "file": "data/restaurant.json",
-      "count": 74,
+      "count": 91,
       "levels": {
-        "A1": 23,
+        "A1": 40,
         "A2": 51
       }
     },
@@ -136,9 +136,9 @@
       "titleEn": "Work and interviews",
       "icon": "💼",
       "file": "data/work.json",
-      "count": 75,
+      "count": 97,
       "levels": {
-        "A1": 18,
+        "A1": 40,
         "A2": 25,
         "B1": 32
       }

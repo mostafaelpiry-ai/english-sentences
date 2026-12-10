@@ -2960,6 +2960,91 @@
   "text": "We'll come back another time."
  },
  {
+  "id": "restaurant-075",
+  "topic": "restaurant",
+  "text": "I want a cup of tea."
+ },
+ {
+  "id": "restaurant-076",
+  "topic": "restaurant",
+  "text": "The food is good."
+ },
+ {
+  "id": "restaurant-077",
+  "topic": "restaurant",
+  "text": "I am very hungry."
+ },
+ {
+  "id": "restaurant-078",
+  "topic": "restaurant",
+  "text": "This table is clean."
+ },
+ {
+  "id": "restaurant-079",
+  "topic": "restaurant",
+  "text": "I sit near the door."
+ },
+ {
+  "id": "restaurant-080",
+  "topic": "restaurant",
+  "text": "The waiter is kind."
+ },
+ {
+  "id": "restaurant-081",
+  "topic": "restaurant",
+  "text": "I want the menu, please."
+ },
+ {
+  "id": "restaurant-082",
+  "topic": "restaurant",
+  "text": "I do not want rice."
+ },
+ {
+  "id": "restaurant-083",
+  "topic": "restaurant",
+  "text": "I want chicken and bread."
+ },
+ {
+  "id": "restaurant-084",
+  "topic": "restaurant",
+  "text": "The soup is hot."
+ },
+ {
+  "id": "restaurant-085",
+  "topic": "restaurant",
+  "text": "I eat with my friend."
+ },
+ {
+  "id": "restaurant-086",
+  "topic": "restaurant",
+  "text": "The bill is small."
+ },
+ {
+  "id": "restaurant-087",
+  "topic": "restaurant",
+  "text": "I pay for my friend."
+ },
+ {
+  "id": "restaurant-088",
+  "topic": "restaurant",
+  "text": "The chairs are not comfortable."
+ },
+ {
+  "id": "restaurant-089",
+  "topic": "restaurant",
+  "text": "I want to drink coffee after lunch."
+ },
+ {
+  "id": "restaurant-090",
+  "topic": "restaurant",
+  "text": "The restaurant is full today."
+ },
+ {
+  "id": "restaurant-091",
+  "topic": "restaurant",
+  "text": "I come here every Friday."
+ },
+ {
   "id": "shopping-001",
   "topic": "shopping",
   "text": "How much is this?"
@@ -4973,6 +5058,116 @@
   "id": "work-075",
   "topic": "work",
   "text": "Thanks everyone, good session today."
+ },
+ {
+  "id": "work-076",
+  "topic": "work",
+  "text": "I work in a shop."
+ },
+ {
+  "id": "work-077",
+  "topic": "work",
+  "text": "I go to work at eight."
+ },
+ {
+  "id": "work-078",
+  "topic": "work",
+  "text": "I work five days a week."
+ },
+ {
+  "id": "work-079",
+  "topic": "work",
+  "text": "My work is near my house."
+ },
+ {
+  "id": "work-080",
+  "topic": "work",
+  "text": "I like my work."
+ },
+ {
+  "id": "work-081",
+  "topic": "work",
+  "text": "My boss is kind."
+ },
+ {
+  "id": "work-082",
+  "topic": "work",
+  "text": "I have a lot of work today."
+ },
+ {
+  "id": "work-083",
+  "topic": "work",
+  "text": "I am tired after work."
+ },
+ {
+  "id": "work-084",
+  "topic": "work",
+  "text": "I drink tea at work."
+ },
+ {
+  "id": "work-085",
+  "topic": "work",
+  "text": "I work with good people."
+ },
+ {
+  "id": "work-086",
+  "topic": "work",
+  "text": "I finish work at five."
+ },
+ {
+  "id": "work-087",
+  "topic": "work",
+  "text": "I go home after work."
+ },
+ {
+  "id": "work-088",
+  "topic": "work",
+  "text": "My office is small."
+ },
+ {
+  "id": "work-089",
+  "topic": "work",
+  "text": "I have my own desk."
+ },
+ {
+  "id": "work-090",
+  "topic": "work",
+  "text": "I answer the phone."
+ },
+ {
+  "id": "work-091",
+  "topic": "work",
+  "text": "I send emails every day."
+ },
+ {
+  "id": "work-092",
+  "topic": "work",
+  "text": "I write in a notebook."
+ },
+ {
+  "id": "work-093",
+  "topic": "work",
+  "text": "I learn new things at work."
+ },
+ {
+  "id": "work-094",
+  "topic": "work",
+  "text": "My work starts early."
+ },
+ {
+  "id": "work-095",
+  "topic": "work",
+  "text": "I take a break at noon."
+ },
+ {
+  "id": "work-096",
+  "topic": "work",
+  "text": "I get my money every month."
+ },
+ {
+  "id": "work-097",
+  "topic": "work",
+  "text": "I want a better job."
  },
  {
   "id": "directions-001",

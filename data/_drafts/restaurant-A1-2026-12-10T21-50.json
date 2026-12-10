@@ -1,0 +1,177 @@
+{
+ "topic": "restaurant",
+ "level": "A1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I want a cup of tea.",
+   "ar": "عايز كوباية شاي.",
+   "ipa": "/aɪ wɑnt ə kʌp əv ti/",
+   "pron": "cup فيها /ʌ/ قصيرة.",
+   "grammar": "a cup of + حاجة = كوباية من.",
+   "usage": "أول ما تقعد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "The food is good.",
+   "ar": "الأكل حلو.",
+   "ipa": "/ðə fud ɪz ɡʊd/",
+   "pron": "food فيها /u/ ممدودة.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "بعد ما تاكل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I am very hungry.",
+   "ar": "أنا جعان أوي.",
+   "ipa": "/aɪ æm ˈvɛri ˈhʌŋɡri/",
+   "pron": "hungry الضغط على هَن.",
+   "grammar": "very + صفة = صفة أوي.",
+   "usage": "قبل ما تطلب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "This table is clean.",
+   "ar": "الترابيزة دي نضيفة.",
+   "ipa": "/ðɪs ˈteɪbəl ɪz klin/",
+   "pron": "table فيها /t/ خفيفة زي د.",
+   "grammar": "This + اسم = الاسم ده.",
+   "usage": "وانت بتختار تقعد فين.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I sit near the door.",
+   "ar": "بقعد جنب الباب.",
+   "ipa": "/aɪ sɪt nɪr ðə dɔr/",
+   "pron": "near تنطق نِير.",
+   "grammar": "near + مكان = جنب المكان.",
+   "usage": "للجرسون.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "The waiter is kind.",
+   "ar": "الجرسون طيب.",
+   "ipa": "/ðə ˈweɪtər ɪz kaɪnd/",
+   "pron": "waiter فيها /weɪ/.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "في الكلام عن المطعم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I want the menu, please.",
+   "ar": "عايز المنيو لو سمحت.",
+   "ipa": "/aɪ wɑnt ðə ˈmɛnju pliz/",
+   "pron": "menu الضغط على مَن.",
+   "grammar": "want the + اسم = عايز الحاجة دي.",
+   "usage": "أول ما تقعد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I do not want rice.",
+   "ar": "مش عايز رز.",
+   "ipa": "/aɪ du nɑt wɑnt raɪs/",
+   "pron": "rice فيها /aɪ/ وآخرها /s/.",
+   "grammar": "do not want = مش عايز.",
+   "usage": "وانت بتطلب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I want chicken and bread.",
+   "ar": "عايز فراخ وعيش.",
+   "ipa": "/aɪ wɑnt ˈtʃɪkɪn ænd brɛd/",
+   "pron": "chicken فيها /tʃ/ زي ch.",
+   "grammar": "and = و.",
+   "usage": "وانت بتطلب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "The soup is hot.",
+   "ar": "الشوربة سخنة.",
+   "ipa": "/ðə sup ɪz hɑt/",
+   "pron": "soup فيها /u/ ممدودة.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "لما الأكل ييجي.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I eat with my friend.",
+   "ar": "بأكل مع صاحبي.",
+   "ipa": "/aɪ it wɪð maɪ frɛnd/",
+   "pron": "eat فيها /i/ ممدودة.",
+   "grammar": "eat with + حد = بأكل مع حد.",
+   "usage": "في المطعم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The bill is small.",
+   "ar": "الفاتورة صغيرة.",
+   "ipa": "/ðə bɪl ɪz smɔl/",
+   "pron": "bill فيها /ɪ/ قصيرة.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "وقت الحساب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I pay for my friend.",
+   "ar": "بدفع عن صاحبي.",
+   "ipa": "/aɪ peɪ fər maɪ frɛnd/",
+   "pron": "pay for بتيجي ورا بعض.",
+   "grammar": "pay for + حد = بدفع عن حد.",
+   "usage": "وقت الحساب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "The chairs are not comfortable.",
+   "ar": "الكراسي مش مريحة.",
+   "ipa": "/ðə tʃɛrz ɑr nɑt ˈkʌmftəbəl/",
+   "pron": "chairs فيها /tʃ/؛ comfortable الضغط على كَمف.",
+   "grammar": "are not + صفة = مش صفة.",
+   "usage": "لما تقعد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I want to drink coffee after lunch.",
+   "ar": "عايز أشرب قهوة بعد الغدا.",
+   "ipa": "/aɪ wɑnt tu drɪŋk ˈkɔfi ˈæftər lʌntʃ/",
+   "pron": "coffee الضغط على كو.",
+   "grammar": "after + حاجة = بعد الحاجة.",
+   "usage": "آخر الأكل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "The restaurant is full today.",
+   "ar": "المطعم مليان النهاردة.",
+   "ipa": "/ðə ˈrɛstərɑnt ɪz fʊl təˈdeɪ/",
+   "pron": "restaurant الضغط على رَس.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "لما تلاقيه مليان.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I come here every Friday.",
+   "ar": "باجي هنا كل جمعة.",
+   "ipa": "/aɪ kʌm hɪr ˈɛvri ˈfraɪdeɪ/",
+   "pron": "come فيها /kʌm/.",
+   "grammar": "every + يوم = كل يوم كذا.",
+   "usage": "في الكلام عن عادتك.",
+   "level": "A1"
+  }
+ ]
+}

@@ -1,747 +1,917 @@
 {
- "id": "restaurant",
- "title": "مطعم وكافيه",
- "titleEn": "Restaurant and cafe",
- "sentences": [
-  {
-   "id": "restaurant-001",
-   "en": "A table for two, please.",
-   "ar": "طربيزة لاتنين، لو سمحت.",
-   "ipa": "/ə ˈteɪbl fər tu pliz/",
-   "pron": "table الضغط على ta، والـ ble /bl/ في الآخر.",
-   "grammar": "اسم + for + عدد: طلب مختصر، الفعل محذوف.",
-   "usage": "أول حاجة تقولها للمضيف في المطعم.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-002",
-   "en": "Do you have a table by the window?",
-   "ar": "عندكم طربيزة جنب الشباك؟",
-   "ipa": "/du ju hæv ə ˈteɪbl baɪ ðə ˈwɪndoʊ/",
-   "pron": "window الضغط على win، والـ ow /oʊ/.",
-   "grammar": "by + اسم = جنب، حرف جر للمكان.",
-   "usage": "لو بتحب المكان الهادي، اسأل قبل ما تقعد.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-003",
-   "en": "Could I see the menu, please?",
-   "ar": "ممكن أشوف المنيو، لو سمحت؟",
-   "ipa": "/kʊd aɪ si ðə ˈmenju pliz/",
-   "pron": "menu الضغط على men، والـ u /ju/.",
-   "grammar": "Could I + مصدر: طلب مؤدب.",
-   "usage": "للويتر بعد ما تقعد.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-004",
-   "en": "What do you recommend?",
-   "ar": "ترشّح إيه؟",
-   "ipa": "/wɑt du ju ˌrekəˈmend/",
-   "pron": "recommend الضغط على mend، والـ cc /k/ واحدة.",
-   "grammar": "What + do + فاعل + فعل: سؤال مفتوح عن الرأي.",
-   "usage": "للويتر، خصوصاً في مطعم جديد عليك.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-005",
-   "en": "What is the dish of the day?",
-   "ar": "طبق اليوم إيه؟",
-   "ipa": "/wɑt ɪz ðə dɪʃ əv ðə deɪ/",
-   "pron": "dish /dɪʃ/ قصيرة، ومفيش /diʃ/.",
-   "grammar": "of the day صفة مركبة بتيجي بعد الاسم.",
-   "usage": "في مطاعم بتقدم طبق يومي بسعر أقل.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-006",
-   "en": "Is this dish spicy?",
-   "ar": "الطبق ده حار؟",
-   "ipa": "/ɪz ðɪs dɪʃ ˈspaɪsi/",
-   "pron": "spicy الضغط على spi، والـ c /s/.",
-   "grammar": "Is + اسم + صفة: سؤال عن صفة حاجة.",
-   "usage": "قبل الطلب، مهم لو مش متعوّد على الحار.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-007",
-   "en": "I am allergic to nuts.",
-   "ar": "عندي حساسية من المكسرات.",
-   "ipa": "/aɪm əˈlɝdʒɪk tu nʌts/",
-   "pron": "allergic الـ g /dʒ/ والضغط على ler، والـ ts في nuts بتتقال.",
-   "grammar": "allergic to: حرف الجر to ثابت مع allergic.",
-   "usage": "قولها بوضوح قبل الطلب، دي مسألة صحة.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-008",
-   "en": "I do not eat meat.",
-   "ar": "مش باكل لحمة.",
-   "ipa": "/aɪ du nɑt it mit/",
-   "pron": "meat /mit/ زي meet، ومفيش /met/.",
-   "grammar": "Present simple منفي: do not + مصدر.",
-   "usage": "للويتر، بسيطة ومفهومة أكتر من I am vegetarian.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-009",
-   "en": "Does this contain pork?",
-   "ar": "ده فيه لحم خنزير؟",
-   "ipa": "/dʌz ðɪs kənˈteɪn pɔk/",
-   "pron": "contain الضغط على tain، و pork /pɔk/.",
-   "grammar": "Does + فاعل + مصدر: سؤال Present simple.",
-   "usage": "سؤال مهم جداً في بلاد أجنبية.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-010",
-   "en": "Could I have the chicken, please?",
-   "ar": "ممكن الفراخ، لو سمحت؟",
-   "ipa": "/kʊd aɪ hæv ðə ˈtʃɪkɪn pliz/",
-   "pron": "chicken الـ ch /tʃ/ والـ ck /k/، فالكلمة فيها صوتين مختلفين.",
-   "grammar": "Could I have + اسم: الطلب المؤدب في المطعم.",
-   "usage": "أسهل صيغة طلب، بتشتغل في أي مطعم.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-011",
-   "en": "I will have the same.",
-   "ar": "هطلب نفس الحاجة.",
-   "ipa": "/aɪl hæv ðə seɪm/",
-   "pron": "same /seɪm/، ومفيش /sæm/.",
-   "grammar": "will + مصدر: قرار في لحظة الكلام.",
-   "usage": "لما حد معاك طلب حاجة وعاجبتك.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-012",
-   "en": "Could I have some water, please?",
-   "ar": "ممكن مياه، لو سمحت؟",
-   "ipa": "/kʊd aɪ hæv sʌm ˈwɔtər pliz/",
-   "pron": "water الـ a /ɔ/، والـ t خفيفة شبه d في الأمريكي.",
-   "grammar": "some مع الأسماء غير المعدودة زي water.",
-   "usage": "للويتر في أي وقت.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-013",
-   "en": "One coffee and one tea, please.",
-   "ar": "قهوة واحدة وشاي واحد، لو سمحت.",
-   "ipa": "/wʌn ˈkɑfi ənd wʌn ti pliz/",
-   "pron": "coffee الضغط على co، والـ ff /f/ واحدة.",
-   "grammar": "العدد قبل الاسم، والاسم مفرد في الطلب المختصر.",
-   "usage": "في الكافيه، أسرع من جملة كاملة.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-014",
-   "en": "Could I get this without onions?",
-   "ar": "ممكن من غير بصل؟",
-   "ipa": "/kʊd aɪ ɡet ðɪs wɪˈðaʊt ˈʌnjənz/",
-   "pron": "onions الضغط على on، والـ ion /jən/.",
-   "grammar": "without + اسم: نفي وجود حاجة.",
-   "usage": "قبل الطلب، بعض المطاعم بتوافق.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-015",
-   "en": "Could you make it less spicy?",
-   "ar": "ممكن تخليها أقل حرارة؟",
-   "ipa": "/kʊd ju meɪk ɪt les ˈspaɪsi/",
-   "pron": "less /les/ قصيرة، ومفيش /lis/.",
-   "grammar": "make + مفعول + صفة: الفعل make مع وصف النتيجة.",
-   "usage": "للمطبخ عن طريق الويتر، قبل التحضير.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-016",
-   "en": "How long will the food take?",
-   "ar": "الأكل هياخد قد إيه؟",
-   "ipa": "/haʊ lɑŋ wɪl ðə fud teɪk/",
-   "pron": "food /fud/ طويلة، ومفيش /fʊd/.",
-   "grammar": "How long + will + فاعل + take: سؤال عن المدة.",
-   "usage": "لو مستعجل، أو المطعم زحمة.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-017",
-   "en": "Excuse me, I think this is not what I ordered.",
-   "ar": "عن إذنك، أظن ده مش اللي طلبته.",
-   "ipa": "/ɪkˈskjuz mi aɪ θɪŋk ðɪs ɪz nɑt wɑt aɪ ˈɔdəd/",
-   "pron": "ordered الضغط على or، والـ ed /d/ بعد /r/.",
-   "grammar": "I think + جملة: بتلطّف الاعتراض.",
-   "usage": "لما الطلب ييجي غلط، بأدب مش بزعيق.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-018",
-   "en": "My order has not arrived yet.",
-   "ar": "طلبي ما وصلش لسه.",
-   "ipa": "/maɪ ˈɔdər hæz nɑt əˈraɪvd jet/",
-   "pron": "yet /jet/ في الآخر، و arrived الـ ed /d/.",
-   "grammar": "Present perfect منفي + yet: حاجة مستنية لسه.",
-   "usage": "بعد انتظار طويل، للويتر.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-019",
-   "en": "This is cold.",
-   "ar": "ده بارد.",
-   "ipa": "/ðɪs ɪz koʊld/",
-   "pron": "cold /koʊld/ فيها /l/ قبل /d/، مش /kɔd/.",
-   "grammar": "This is + صفة: جملة وصف قصيرة.",
-   "usage": "للويتر، وبتفتح باب طلب التسخين أو التغيير.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-020",
-   "en": "Could you warm it up?",
-   "ar": "ممكن تسخّنه؟",
-   "ipa": "/kʊd ju wɔm ɪt ʌp/",
-   "pron": "warm /wɔm/، و up /ʌp/ في الآخر.",
-   "grammar": "warm up فعل مركب، الضمير في النص.",
-   "usage": "لما الأكل ييجي بارد.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-021",
-   "en": "Everything was delicious.",
-   "ar": "كل حاجة كانت لذيذة.",
-   "ipa": "/ˈevriθɪŋ wɑz dɪˈlɪʃəs/",
-   "pron": "delicious الضغط على li، والـ cious /ʃəs/.",
-   "grammar": "was ماضي لأن الأكل خلص، والصفة بعد الفعل.",
-   "usage": "للمضيف أو الشيف، بتفرحهم بجد.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-022",
-   "en": "Could we have the bill, please?",
-   "ar": "ممكن الحساب، لو سمحت؟",
-   "ipa": "/kʊd wi hæv ðə bɪl pliz/",
-   "pron": "bill /bɪl/ قصيرة، ومفيش /bil/.",
-   "grammar": "Could we have + اسم: طلب جماعي مؤدب.",
-   "usage": "في مصر: الحساب. في أمريكا: the check.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-023",
-   "en": "Can we pay separately?",
-   "ar": "ممكن ندفع كل واحد لوحده؟",
-   "ipa": "/kæn wi peɪ ˈseprətli/",
-   "pron": "separately الضغط على se، والـ a في النص ساكتة تقريباً.",
-   "grammar": "separately ظرف، مكانه آخر الجملة.",
-   "usage": "مع أصحاب، بيوفّر إحراج تقسيم الحساب.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-024",
-   "en": "Is service included?",
-   "ar": "الخدمة شاملة؟",
-   "ipa": "/ɪz ˈsɝvɪs ɪnˈkludɪd/",
-   "pron": "service الضغط على ser، والـ ed في included /ɪd/.",
-   "grammar": "مبني للمجهول: is + التصريف التالت.",
-   "usage": "قبل ما تضيف بخشيش، خصوصاً في أوروبا.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-025",
-   "en": "Keep the change.",
-   "ar": "خلي الباقي.",
-   "ipa": "/kip ðə tʃeɪndʒ/",
-   "pron": "change الـ ch /tʃ/ والـ a /eɪ/، ومفيش /g/ في الآخر.",
-   "grammar": "فعل أمر + مفعول: تعبير ثابت للبخشيش.",
-   "usage": "وانت بتدفع كاش للويتر أو السواق.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-026",
-   "en": "Do you take cards?",
-   "ar": "بتقبلوا كروت؟",
-   "ipa": "/du ju teɪk kɑdz/",
-   "pron": "cards الـ ds /dz/، ومفيش /ts/.",
-   "grammar": "take cards تعبير ثابت، من غير the.",
-   "usage": "قبل الطلب، لو مش معاك كاش.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-027",
-   "en": "Could I get a takeaway box?",
-   "ar": "ممكن علبة تيك أواي؟",
-   "ipa": "/kʊd aɪ ɡet ə ˈteɪkəweɪ bɑks/",
-   "pron": "takeaway الضغط على take، والمقطع التاني /əweɪ/.",
-   "grammar": "takeaway صفة قبل الاسم، بتوصف الأكل للخارج.",
-   "usage": "لما الأكل يفضل، اطلبها من غير حرج.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-028",
-   "en": "I would like to order for delivery.",
-   "ar": "عايز أطلب دليفري.",
-   "ipa": "/aɪ wʊd laɪk tu ˈɔdər fər dɪˈlɪvəri/",
-   "pron": "delivery الضغط على liv، والـ e في الأول /ɪ/.",
-   "grammar": "order for + نوع الخدمة: حرف الجر for.",
-   "usage": "على التليفون أو في المطعم.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-029",
-   "en": "What is your phone number for delivery?",
-   "ar": "رقمكم للتوصيل إيه؟",
-   "ipa": "/wɑt ɪz jɔr foʊn ˈnʌmbər fər dɪˈlɪvəri/",
-   "pron": "number الـ b ساكتة خالص، فبتتقال /ˈnʌmər/.",
-   "grammar": "What is + اسم: سؤال عن معلومة.",
-   "usage": "لو بتطلب من مطعم مش مسجل عندك.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-030",
-   "en": "Do you deliver to this area?",
-   "ar": "بتوصلوا للمنطقة دي؟",
-   "ipa": "/du ju dɪˈlɪvər tu ðɪs ˈeriə/",
-   "pron": "area الضغط على ea، وفيه /ɪə/ في الآخر.",
-   "grammar": "deliver to + مكان: حرف الجر to مع الفعل.",
-   "usage": "قبل ما تعمل أوردر، بتوفّر وقت.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-031",
-   "en": "How much is the delivery fee?",
-   "ar": "رسوم التوصيل بكام؟",
-   "ipa": "/haʊ mʌtʃ ɪz ðə dɪˈlɪvəri fi/",
-   "pron": "fee /fi/ طويلة، ومفيش /feɪ/.",
-   "grammar": "How much is + اسم: سؤال عن السعر.",
-   "usage": "قبل تأكيد الطلب، عشان تعرف التكلفة الكاملة.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-032",
-   "en": "Could we sit outside?",
-   "ar": "ممكن نقعد بره؟",
-   "ipa": "/kʊd wi sɪt aʊtˈsaɪd/",
-   "pron": "outside الضغط على side، والـ ou /aʊ/.",
-   "grammar": "sit + ظرف مكان، من غير حرف جر.",
-   "usage": "في كافيه أو مطعم فيه جلسة خارجية.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-033",
-   "en": "Is this seat free?",
-   "ar": "الكرسي ده فاضي؟",
-   "ipa": "/ɪz ðɪs sit fri/",
-   "pron": "free /fri/ فيها /fr/ ورا بعض.",
-   "grammar": "Is + اسم + صفة: سؤال عن حالة.",
-   "usage": "قبل ما تقعد جنب حد في كافيه زحمة.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-034",
-   "en": "We are ready to order.",
-   "ar": "إحنا جاهزين نطلب.",
-   "ipa": "/wɪr ˈredi tu ˈɔdər/",
-   "pron": "we are بتتوصل /wɪr/، و ready الضغط على re.",
-   "grammar": "be ready + to + مصدر: الاستعداد لفعل.",
-   "usage": "لما الويتر يعدّي عليكم.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-035",
-   "en": "I am still deciding.",
-   "ar": "لسه بختار.",
-   "ipa": "/aɪm stɪl dɪˈsaɪdɪŋ/",
-   "pron": "deciding الضغط على ci، والـ ng /ŋ/ من غير g.",
-   "grammar": "Present continuous لحاجة بتحصل دلوقتي.",
-   "usage": "لما الويتر يستعجلك، بأدب.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-036",
-   "en": "Could I have some more bread?",
-   "ar": "ممكن عيش زيادة؟",
-   "ipa": "/kʊd aɪ hæv sʌm mɔr bred/",
-   "pron": "bread الـ ea /e/ قصيرة، ومفيش /brid/.",
-   "grammar": "more + اسم غير معدود: طلب كمية إضافية.",
-   "usage": "في مطعم بيقدم عيش مجاني.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-037",
-   "en": "No ice, please.",
-   "ar": "من غير تلج، لو سمحت.",
-   "ipa": "/noʊ aɪs pliz/",
-   "pron": "ice /aɪs/ فيها /aɪ/ و/s/، ومفيش /is/.",
-   "grammar": "No + اسم: نفي مختصر في الطلبات.",
-   "usage": "في مصر الناس بتحب من غير تلج، بره العكس.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-038",
-   "en": "Could I have the dessert menu?",
-   "ar": "ممكن منيو الحلويات؟",
-   "ipa": "/kʊd aɪ hæv ðə dɪˈzɝt ˈmenju/",
-   "pron": "dessert الـ ss /z/ والضغط على sert، عكس desert.",
-   "grammar": "اسم + اسم: الأول بيوصف التاني.",
-   "usage": "بعد الأكل الرئيسي.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-039",
-   "en": "What flavours do you have?",
-   "ar": "عندكم إيه نكهات؟",
-   "ipa": "/wɑt ˈfleɪvərz du ju hæv/",
-   "pron": "flavours الضغط على fla، والـ s /z/.",
-   "grammar": "What + اسم جمع + do you have: سؤال عن الاختيارات.",
-   "usage": "في محل آيس كريم أو عصير.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-040",
-   "en": "Could you bring me a fork?",
-   "ar": "ممكن تجيبلي شوكة؟",
-   "ipa": "/kʊd ju brɪŋ mi ə fɔk/",
-   "pron": "bring الـ ng /ŋ/، و fork الـ or /ɔ/.",
-   "grammar": "bring + شخص + شيء: الفعل بياخد مفعولين.",
-   "usage": "لما الأدوات ناقصة على الطربيزة.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-041",
-   "en": "This is too salty.",
-   "ar": "ده مالح أوي.",
-   "ipa": "/ðɪs ɪz tu ˈsɔlti/",
-   "pron": "salty الـ al /ɔl/، والـ l بتتقال.",
-   "grammar": "too + صفة: أكتر من المقبول، مختلفة عن very.",
-   "usage": "شكوى هادية، ممكن تطلب بديل.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-042",
-   "en": "It is on me.",
-   "ar": "الحساب عليّا.",
-   "ipa": "/ɪts ɑn mi/",
-   "pron": "on me بتتوصل /ɑnmi/ في الكلام السريع.",
-   "grammar": "on + ضمير: تعبير ثابت معناه «أنا هادفع».",
-   "usage": "مع أصحاب، بتبان كريمة ومحترمة.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-043",
-   "en": "Let us split the bill.",
-   "ar": "خلينا نقسم الحساب.",
-   "ipa": "/lets splɪt ðə bɪl/",
-   "pron": "split فيها /spl/ تلات أصوات ورا بعض، خد وقتك.",
-   "grammar": "Let us + مصدر: اقتراح جماعي.",
-   "usage": "بين الأصحاب، أوضح من محاولة دفع كل واحد.",
-   "level": "A1"
-  },
-  {
-   "id": "restaurant-044",
-   "en": "Thank you, it was a lovely meal.",
-   "ar": "شكراً، الأكل كان حلو.",
-   "ipa": "/θæŋk ju ɪt wɑz ə ˈlʌvli mil/",
-   "pron": "meal /mil/ طويلة، و lovely الضغط على love.",
-   "grammar": "was + صفة + اسم: تقييم تجربة كاملة.",
-   "usage": "وانت ماشي، للمضيف أو الويتر.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-045",
-   "en": "Could you call us a taxi, please?",
-   "ar": "ممكن تناديلنا تاكسي، لو سمحت؟",
-   "ipa": "/kʊd ju kɔl ʌs ə ˈtæksi pliz/",
-   "pron": "call us بتتوصل /ˈkɔləs/، و taxi الضغط على tax.",
-   "grammar": "call + شخص + شيء: الفعل بياخد مفعولين.",
-   "usage": "بعد الأكل، من المطعم أو الكافيه.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-046",
-   "en": "Do you have a table for two?",
-   "ar": "عندكم طاولة لاتنين؟",
-   "ipa": "/du ju hæv ə ˈteɪbəl fɔr tu/",
-   "pron": "table فيها /eɪ/، والـ two فيها /u/ طويلة.",
-   "grammar": "Do you have + اسم: سؤال عن توفر حاجة.",
-   "usage": "أول ما تدخل المطعم.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-047",
-   "en": "We'd like to see the menu, please.",
-   "ar": "عايزين نشوف المنيو لو سمحت.",
-   "ipa": "/wid laɪk tə si ðə ˈmɛnju pliz/",
-   "pron": "menu الضغط على men، والـ we'd = we would.",
-   "grammar": "We'd like to + مصدر: طلب جماعي مؤدب.",
-   "usage": "بعد ما تقعد على الطاولة.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-048",
-   "en": "What's good here?",
-   "ar": "إيه الحلو هنا؟",
-   "ipa": "/wʌts ɡʊd hɪr/",
-   "pron": "What's = What is، والـ good فيها /ʊ/.",
-   "grammar": "What's + صفة: سؤال عامي عن أحسن حاجة.",
-   "usage": "في مطعم شعبي أو كافيه، أسهل من «recommend».",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-049",
-   "en": "I'll have the grilled chicken, please.",
-   "ar": "هاخد الفراخ المشوية لو سمحت.",
-   "ipa": "/aɪl hæv ðə ɡrɪld ˈtʃɪkɪn pliz/",
-   "pron": "grilled فيها /ɡr/، والـ chicken الضغط على chick.",
-   "grammar": "I'll have: صيغة الطلب في المطاعم.",
-   "usage": "وانت بتطلب من الويتر.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-050",
-   "en": "Could we get some more bread?",
-   "ar": "ممكن عيش زيادة؟",
-   "ipa": "/kʊd wi ɡɛt sʌm mɔr brɛd/",
-   "pron": "bread فيها /ɛ/، والـ more فيها /ɔr/.",
-   "grammar": "Could we get: طلب مؤدب للجروب.",
-   "usage": "في نص الأكل لما العيش يخلص.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-051",
-   "en": "Is this very hot?",
-   "ar": "ده حراق قوي؟",
-   "ipa": "/ɪz ðɪs ˈvɛri hɑt/",
-   "pron": "hot فيها /ɑ/ أمريكية مش /ɒ/.",
-   "grammar": "Is this + صفة: سؤال عن درجة حاجة.",
-   "usage": "وانت بتسأل الويتر عن طبق قبل ما تطلبه.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-052",
-   "en": "I'm allergic to nuts.",
-   "ar": "عندي حساسية من المكسرات.",
-   "ipa": "/aɪm əˈlɜrdʒɪk tə nʌts/",
-   "pron": "allergic الضغط على ler، والـ nuts فيها /ʌ/.",
-   "grammar": "allergic to: تعبير ثابت للحساسية.",
-   "usage": "لازم تقولها للويتر قبل أي طلب.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-053",
-   "en": "Can I have the bill, please?",
-   "ar": "ممكن الحساب لو سمحت؟",
-   "ipa": "/kæn aɪ hæv ðə bɪl pliz/",
-   "pron": "bill فيها /ɪ/ قصيرة.",
-   "grammar": "Can I have: طلب بسيط ومباشر.",
-   "usage": "في آخر الأكل لما تخلص.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-054",
-   "en": "Could we have the same thing again?",
-   "ar": "ممكن نفس الطلب تاني؟",
-   "ipa": "/kʊd wi hæv ðə seɪm θɪŋ əˈɡɛn/",
-   "pron": "same فيها /eɪ/، والـ thing فيها /θ/.",
-   "grammar": "the same thing: نفس الحاجة، تعبير ثابت.",
-   "usage": "لما يعجبكم الطبق وعايزين تاني.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-055",
-   "en": "The food is cold, sorry.",
-   "ar": "الأكل بارد للأسف.",
-   "ipa": "/ðə fud ɪz koʊld ˈsɑri/",
-   "pron": "cold فيها /oʊ/، والـ food فيها /u/ طويلة.",
-   "grammar": "is + صفة: وصف مباشر للمشكلة.",
-   "usage": "لما الأكل يوصل بارد وتحتاج تقول للويتر.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-056",
-   "en": "We'd like a table outside.",
-   "ar": "عايزين طاولة بره.",
-   "ipa": "/wid laɪk ə ˈteɪbəl aʊtˈsaɪd/",
-   "pron": "outside فيها /aʊ/، والـ table فيها /eɪ/.",
-   "grammar": "We'd like: طلب جماعي مؤدب.",
-   "usage": "وانت داخل المطعم وبتختار المكان.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-057",
-   "en": "What time do you close?",
-   "ar": "بتقفلوا الساعة كام؟",
-   "ipa": "/wʌt taɪm du ju kloʊz/",
-   "pron": "close فيها /oʊ/، والـ time فيها /aɪ/.",
-   "grammar": "What time do you: سؤال عن موعد ثابت.",
-   "usage": "قبل ما تروح متأخر أو تحجز.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-058",
-   "en": "Can we split the bill?",
-   "ar": "ممكن نقسم الحساب؟",
-   "ipa": "/kæn wi splɪt ðə bɪl/",
-   "pron": "split فيها /ɪ/، والـ bill قصيرة.",
-   "grammar": "split the bill: نقسم الحساب، تعبير ثابت.",
-   "usage": "مع أصحابك في آخر الأكل.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-059",
-   "en": "I'll take it without onions.",
-   "ar": "هاخده من غير بصل.",
-   "ipa": "/aɪl teɪk ɪt wɪˈðaʊt ˈʌnjənz/",
-   "pron": "without فيها /ð/، والـ onions الضغط على un.",
-   "grammar": "without + اسم: من غير مكوّن.",
-   "usage": "وانت بتطلب وبتشيل حاجة مش بتحبها.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-060",
-   "en": "Is the tip included in the bill?",
-   "ar": "البقشيش داخل في الفاتورة؟",
-   "ipa": "/ɪz ðə tɪp ɪnˈkludɪd ɪn ðə bɪl/",
-   "pron": "tip فيها /ɪ/، والـ bill قصيرة.",
-   "grammar": "Is + اسم + p.p + in: سؤال عن حاجة داخل في غيرها.",
-   "usage": "قبل ما تدفع، عشان متدفعش البقشيش مرتين.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-061",
-   "en": "This isn't what I ordered.",
-   "ar": "ده مش اللي طلبته.",
-   "ipa": "/ðɪs ˈɪzənt wʌt aɪ ˈɔrdərd/",
-   "pron": "ordered فيها /ɔr/، والـ isn't فيها t خفيفة.",
-   "grammar": "isn't what I ordered: تصحيح مهذب للطلب.",
-   "usage": "لما الويتر يجيب طلب غلط.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-062",
-   "en": "Could we take the rest home?",
-   "ar": "ممكن ناخد الباقي معانا؟",
-   "ipa": "/kʊd wi teɪk ðə rɛst hoʊm/",
-   "pron": "rest فيها /ɛ/، والـ home فيها /oʊ/.",
-   "grammar": "Could we + مصدر: طلب مؤدب للجروب.",
-   "usage": "لما الأكل يفضل وعايز تاخده، ألطف من كلمة box.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-063",
-   "en": "We're in a bit of a hurry.",
-   "ar": "إحنا مستعجلين شوية.",
-   "ipa": "/wɪr ɪn ə bɪt əv ə ˈhɜri/",
-   "pron": "hurry فيها /ɜr/، والـ bit فيها /ɪ/.",
-   "grammar": "in a hurry: مستعجل، تعبير ثابت.",
-   "usage": "أول ما تقعد عشان يخدموك بسرعة.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-064",
-   "en": "Do you have a vegetarian option?",
-   "ar": "عندكم حاجة نباتي؟",
-   "ipa": "/du ju hæv ə ˌvɛdʒəˈtɛriən ˈɑpʃən/",
-   "pron": "vegetarian الضغط على tar، والـ option الضغط على op.",
-   "grammar": "Do you have + اسم: سؤال عن توفر بديل.",
-   "usage": "وانت بتطلب ومعاك حد نباتي.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-065",
-   "en": "Could you bring some water, please?",
-   "ar": "ممكن تجيب مية لو سمحت؟",
-   "ipa": "/kʊd ju brɪŋ sʌm ˈwɔtər pliz/",
-   "pron": "bring فيها /br/، والـ water فيها /ɔ/.",
-   "grammar": "Could you bring: طلب مؤدب من الويتر.",
-   "usage": "أول ما تقعد على الطاولة.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-066",
-   "en": "The table is a bit dirty.",
-   "ar": "الطاولة مش نضيفة قوي.",
-   "ipa": "/ðə ˈteɪbəl ɪz ə bɪt ˈdɜrti/",
-   "pron": "dirty فيها /ɜr/، والـ table فيها /eɪ/.",
-   "grammar": "a bit + صفة: تلطيف الوصف.",
-   "usage": "لما تقعد وتلاقي الطاولة مش نضيفة.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-067",
-   "en": "Can we book a table for Friday night?",
-   "ar": "ممكن نحجز طاولة ليلة الجمعة؟",
-   "ipa": "/kæn wi bʊk ə ˈteɪbəl fɔr ˈfraɪdeɪ naɪt/",
-   "pron": "book فيها /ʊ/، والـ Friday فيها /aɪ/.",
-   "grammar": "book a table: تحجز طاولة، تعبير ثابت.",
-   "usage": "على التليفون أو في المطعم قبل المعاد.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-068",
-   "en": "How long is the wait?",
-   "ar": "الانتظار قد إيه؟",
-   "ipa": "/haʊ lɔŋ ɪz ðə weɪt/",
-   "pron": "wait فيها /eɪ/، والـ long فيها /ɔ/.",
-   "grammar": "How long: سؤال عن المدة.",
-   "usage": "لما المطعم مليان وبتستنى دور.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-069",
-   "en": "I'd like my steak well done.",
-   "ar": "عايز الستيك مستوي كويس.",
-   "ipa": "/aɪd laɪk maɪ steɪk wɛl dʌn/",
-   "pron": "steak فيها /eɪ/، والـ done فيها /ʌ/.",
-   "grammar": "well done: درجة استواء اللحمة، تعبير ثابت.",
-   "usage": "وانت بتطلب ستيك أو لحمة.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-070",
-   "en": "Could we have two separate bills?",
-   "ar": "ممكن فاتورتين منفصلين؟",
-   "ipa": "/kʊd wi hæv tu ˈsɛpərət bɪlz/",
-   "pron": "separate الضغط على sep، والـ bills فيها /ɪ/.",
-   "grammar": "separate bills: فاتورة لكل واحد.",
-   "usage": "مع زمايل شغل في آخر الأكل.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-071",
-   "en": "Everything was delicious, thank you.",
-   "ar": "كل حاجة كانت لذيذة، شكراً.",
-   "ipa": "/ˈɛvriθɪŋ wəz dɪˈlɪʃəs θæŋk ju/",
-   "pron": "delicious الضغط على li، والـ everything فيها /θ/.",
-   "grammar": "was + صفة: تعليق على تجربة خلصت.",
-   "usage": "وانت بتمشي من المطعم أو للويتر.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-072",
-   "en": "Do you have anything without dairy?",
-   "ar": "عندكم حاجة من غير ألبان؟",
-   "ipa": "/du ju hæv ˈɛniθɪŋ wɪˈðaʊt ˈdɛri/",
-   "pron": "dairy فيها /ɛr/، والـ anything فيها /θ/.",
-   "grammar": "anything without: سؤال عن بديل بمكوّن مختلف.",
-   "usage": "لو عندك حساسية من الألبان.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-073",
-   "en": "Could you turn the music down a bit?",
-   "ar": "ممكن توطي الموسيقى شوية؟",
-   "ipa": "/kʊd ju tɜrn ðə ˈmjuzɪk daʊn ə bɪt/",
-   "pron": "music فيها /z/، والـ turn فيها /ɜr/.",
-   "grammar": "turn down: يوطّي، فعل مركب.",
-   "usage": "لما الموسيقى عالية ومش قادر تتكلم.",
-   "level": "A2"
-  },
-  {
-   "id": "restaurant-074",
-   "en": "We'll come back another time.",
-   "ar": "هنرجع تاني في وقت تاني.",
-   "ipa": "/wil kʌm bæk əˈnʌðər taɪm/",
-   "pron": "another فيها /ʌ/، والـ time فيها /aɪ/.",
-   "grammar": "will + فعل: قرار أو وعد بسيط.",
-   "usage": "لما المطعم زحمة ومش عايز تستنى.",
-   "level": "A2"
-  }
- ]
+  "id": "restaurant",
+  "title": "مطعم وكافيه",
+  "titleEn": "Restaurant and cafe",
+  "sentences": [
+    {
+      "id": "restaurant-001",
+      "en": "A table for two, please.",
+      "ar": "طربيزة لاتنين، لو سمحت.",
+      "ipa": "/ə ˈteɪbl fər tu pliz/",
+      "pron": "table الضغط على ta، والـ ble /bl/ في الآخر.",
+      "grammar": "اسم + for + عدد: طلب مختصر، الفعل محذوف.",
+      "usage": "أول حاجة تقولها للمضيف في المطعم.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-002",
+      "en": "Do you have a table by the window?",
+      "ar": "عندكم طربيزة جنب الشباك؟",
+      "ipa": "/du ju hæv ə ˈteɪbl baɪ ðə ˈwɪndoʊ/",
+      "pron": "window الضغط على win، والـ ow /oʊ/.",
+      "grammar": "by + اسم = جنب، حرف جر للمكان.",
+      "usage": "لو بتحب المكان الهادي، اسأل قبل ما تقعد.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-003",
+      "en": "Could I see the menu, please?",
+      "ar": "ممكن أشوف المنيو، لو سمحت؟",
+      "ipa": "/kʊd aɪ si ðə ˈmenju pliz/",
+      "pron": "menu الضغط على men، والـ u /ju/.",
+      "grammar": "Could I + مصدر: طلب مؤدب.",
+      "usage": "للويتر بعد ما تقعد.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-004",
+      "en": "What do you recommend?",
+      "ar": "ترشّح إيه؟",
+      "ipa": "/wɑt du ju ˌrekəˈmend/",
+      "pron": "recommend الضغط على mend، والـ cc /k/ واحدة.",
+      "grammar": "What + do + فاعل + فعل: سؤال مفتوح عن الرأي.",
+      "usage": "للويتر، خصوصاً في مطعم جديد عليك.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-005",
+      "en": "What is the dish of the day?",
+      "ar": "طبق اليوم إيه؟",
+      "ipa": "/wɑt ɪz ðə dɪʃ əv ðə deɪ/",
+      "pron": "dish /dɪʃ/ قصيرة، ومفيش /diʃ/.",
+      "grammar": "of the day صفة مركبة بتيجي بعد الاسم.",
+      "usage": "في مطاعم بتقدم طبق يومي بسعر أقل.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-006",
+      "en": "Is this dish spicy?",
+      "ar": "الطبق ده حار؟",
+      "ipa": "/ɪz ðɪs dɪʃ ˈspaɪsi/",
+      "pron": "spicy الضغط على spi، والـ c /s/.",
+      "grammar": "Is + اسم + صفة: سؤال عن صفة حاجة.",
+      "usage": "قبل الطلب، مهم لو مش متعوّد على الحار.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-007",
+      "en": "I am allergic to nuts.",
+      "ar": "عندي حساسية من المكسرات.",
+      "ipa": "/aɪm əˈlɝdʒɪk tu nʌts/",
+      "pron": "allergic الـ g /dʒ/ والضغط على ler، والـ ts في nuts بتتقال.",
+      "grammar": "allergic to: حرف الجر to ثابت مع allergic.",
+      "usage": "قولها بوضوح قبل الطلب، دي مسألة صحة.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-008",
+      "en": "I do not eat meat.",
+      "ar": "مش باكل لحمة.",
+      "ipa": "/aɪ du nɑt it mit/",
+      "pron": "meat /mit/ زي meet، ومفيش /met/.",
+      "grammar": "Present simple منفي: do not + مصدر.",
+      "usage": "للويتر، بسيطة ومفهومة أكتر من I am vegetarian.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-009",
+      "en": "Does this contain pork?",
+      "ar": "ده فيه لحم خنزير؟",
+      "ipa": "/dʌz ðɪs kənˈteɪn pɔk/",
+      "pron": "contain الضغط على tain، و pork /pɔk/.",
+      "grammar": "Does + فاعل + مصدر: سؤال Present simple.",
+      "usage": "سؤال مهم جداً في بلاد أجنبية.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-010",
+      "en": "Could I have the chicken, please?",
+      "ar": "ممكن الفراخ، لو سمحت؟",
+      "ipa": "/kʊd aɪ hæv ðə ˈtʃɪkɪn pliz/",
+      "pron": "chicken الـ ch /tʃ/ والـ ck /k/، فالكلمة فيها صوتين مختلفين.",
+      "grammar": "Could I have + اسم: الطلب المؤدب في المطعم.",
+      "usage": "أسهل صيغة طلب، بتشتغل في أي مطعم.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-011",
+      "en": "I will have the same.",
+      "ar": "هطلب نفس الحاجة.",
+      "ipa": "/aɪl hæv ðə seɪm/",
+      "pron": "same /seɪm/، ومفيش /sæm/.",
+      "grammar": "will + مصدر: قرار في لحظة الكلام.",
+      "usage": "لما حد معاك طلب حاجة وعاجبتك.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-012",
+      "en": "Could I have some water, please?",
+      "ar": "ممكن مياه، لو سمحت؟",
+      "ipa": "/kʊd aɪ hæv sʌm ˈwɔtər pliz/",
+      "pron": "water الـ a /ɔ/، والـ t خفيفة شبه d في الأمريكي.",
+      "grammar": "some مع الأسماء غير المعدودة زي water.",
+      "usage": "للويتر في أي وقت.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-013",
+      "en": "One coffee and one tea, please.",
+      "ar": "قهوة واحدة وشاي واحد، لو سمحت.",
+      "ipa": "/wʌn ˈkɑfi ənd wʌn ti pliz/",
+      "pron": "coffee الضغط على co، والـ ff /f/ واحدة.",
+      "grammar": "العدد قبل الاسم، والاسم مفرد في الطلب المختصر.",
+      "usage": "في الكافيه، أسرع من جملة كاملة.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-014",
+      "en": "Could I get this without onions?",
+      "ar": "ممكن من غير بصل؟",
+      "ipa": "/kʊd aɪ ɡet ðɪs wɪˈðaʊt ˈʌnjənz/",
+      "pron": "onions الضغط على on، والـ ion /jən/.",
+      "grammar": "without + اسم: نفي وجود حاجة.",
+      "usage": "قبل الطلب، بعض المطاعم بتوافق.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-015",
+      "en": "Could you make it less spicy?",
+      "ar": "ممكن تخليها أقل حرارة؟",
+      "ipa": "/kʊd ju meɪk ɪt les ˈspaɪsi/",
+      "pron": "less /les/ قصيرة، ومفيش /lis/.",
+      "grammar": "make + مفعول + صفة: الفعل make مع وصف النتيجة.",
+      "usage": "للمطبخ عن طريق الويتر، قبل التحضير.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-016",
+      "en": "How long will the food take?",
+      "ar": "الأكل هياخد قد إيه؟",
+      "ipa": "/haʊ lɑŋ wɪl ðə fud teɪk/",
+      "pron": "food /fud/ طويلة، ومفيش /fʊd/.",
+      "grammar": "How long + will + فاعل + take: سؤال عن المدة.",
+      "usage": "لو مستعجل، أو المطعم زحمة.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-017",
+      "en": "Excuse me, I think this is not what I ordered.",
+      "ar": "عن إذنك، أظن ده مش اللي طلبته.",
+      "ipa": "/ɪkˈskjuz mi aɪ θɪŋk ðɪs ɪz nɑt wɑt aɪ ˈɔdəd/",
+      "pron": "ordered الضغط على or، والـ ed /d/ بعد /r/.",
+      "grammar": "I think + جملة: بتلطّف الاعتراض.",
+      "usage": "لما الطلب ييجي غلط، بأدب مش بزعيق.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-018",
+      "en": "My order has not arrived yet.",
+      "ar": "طلبي ما وصلش لسه.",
+      "ipa": "/maɪ ˈɔdər hæz nɑt əˈraɪvd jet/",
+      "pron": "yet /jet/ في الآخر، و arrived الـ ed /d/.",
+      "grammar": "Present perfect منفي + yet: حاجة مستنية لسه.",
+      "usage": "بعد انتظار طويل، للويتر.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-019",
+      "en": "This is cold.",
+      "ar": "ده بارد.",
+      "ipa": "/ðɪs ɪz koʊld/",
+      "pron": "cold /koʊld/ فيها /l/ قبل /d/، مش /kɔd/.",
+      "grammar": "This is + صفة: جملة وصف قصيرة.",
+      "usage": "للويتر، وبتفتح باب طلب التسخين أو التغيير.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-020",
+      "en": "Could you warm it up?",
+      "ar": "ممكن تسخّنه؟",
+      "ipa": "/kʊd ju wɔm ɪt ʌp/",
+      "pron": "warm /wɔm/، و up /ʌp/ في الآخر.",
+      "grammar": "warm up فعل مركب، الضمير في النص.",
+      "usage": "لما الأكل ييجي بارد.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-021",
+      "en": "Everything was delicious.",
+      "ar": "كل حاجة كانت لذيذة.",
+      "ipa": "/ˈevriθɪŋ wɑz dɪˈlɪʃəs/",
+      "pron": "delicious الضغط على li، والـ cious /ʃəs/.",
+      "grammar": "was ماضي لأن الأكل خلص، والصفة بعد الفعل.",
+      "usage": "للمضيف أو الشيف، بتفرحهم بجد.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-022",
+      "en": "Could we have the bill, please?",
+      "ar": "ممكن الحساب، لو سمحت؟",
+      "ipa": "/kʊd wi hæv ðə bɪl pliz/",
+      "pron": "bill /bɪl/ قصيرة، ومفيش /bil/.",
+      "grammar": "Could we have + اسم: طلب جماعي مؤدب.",
+      "usage": "في مصر: الحساب. في أمريكا: the check.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-023",
+      "en": "Can we pay separately?",
+      "ar": "ممكن ندفع كل واحد لوحده؟",
+      "ipa": "/kæn wi peɪ ˈseprətli/",
+      "pron": "separately الضغط على se، والـ a في النص ساكتة تقريباً.",
+      "grammar": "separately ظرف، مكانه آخر الجملة.",
+      "usage": "مع أصحاب، بيوفّر إحراج تقسيم الحساب.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-024",
+      "en": "Is service included?",
+      "ar": "الخدمة شاملة؟",
+      "ipa": "/ɪz ˈsɝvɪs ɪnˈkludɪd/",
+      "pron": "service الضغط على ser، والـ ed في included /ɪd/.",
+      "grammar": "مبني للمجهول: is + التصريف التالت.",
+      "usage": "قبل ما تضيف بخشيش، خصوصاً في أوروبا.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-025",
+      "en": "Keep the change.",
+      "ar": "خلي الباقي.",
+      "ipa": "/kip ðə tʃeɪndʒ/",
+      "pron": "change الـ ch /tʃ/ والـ a /eɪ/، ومفيش /g/ في الآخر.",
+      "grammar": "فعل أمر + مفعول: تعبير ثابت للبخشيش.",
+      "usage": "وانت بتدفع كاش للويتر أو السواق.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-026",
+      "en": "Do you take cards?",
+      "ar": "بتقبلوا كروت؟",
+      "ipa": "/du ju teɪk kɑdz/",
+      "pron": "cards الـ ds /dz/، ومفيش /ts/.",
+      "grammar": "take cards تعبير ثابت، من غير the.",
+      "usage": "قبل الطلب، لو مش معاك كاش.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-027",
+      "en": "Could I get a takeaway box?",
+      "ar": "ممكن علبة تيك أواي؟",
+      "ipa": "/kʊd aɪ ɡet ə ˈteɪkəweɪ bɑks/",
+      "pron": "takeaway الضغط على take، والمقطع التاني /əweɪ/.",
+      "grammar": "takeaway صفة قبل الاسم، بتوصف الأكل للخارج.",
+      "usage": "لما الأكل يفضل، اطلبها من غير حرج.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-028",
+      "en": "I would like to order for delivery.",
+      "ar": "عايز أطلب دليفري.",
+      "ipa": "/aɪ wʊd laɪk tu ˈɔdər fər dɪˈlɪvəri/",
+      "pron": "delivery الضغط على liv، والـ e في الأول /ɪ/.",
+      "grammar": "order for + نوع الخدمة: حرف الجر for.",
+      "usage": "على التليفون أو في المطعم.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-029",
+      "en": "What is your phone number for delivery?",
+      "ar": "رقمكم للتوصيل إيه؟",
+      "ipa": "/wɑt ɪz jɔr foʊn ˈnʌmbər fər dɪˈlɪvəri/",
+      "pron": "number الـ b ساكتة خالص، فبتتقال /ˈnʌmər/.",
+      "grammar": "What is + اسم: سؤال عن معلومة.",
+      "usage": "لو بتطلب من مطعم مش مسجل عندك.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-030",
+      "en": "Do you deliver to this area?",
+      "ar": "بتوصلوا للمنطقة دي؟",
+      "ipa": "/du ju dɪˈlɪvər tu ðɪs ˈeriə/",
+      "pron": "area الضغط على ea، وفيه /ɪə/ في الآخر.",
+      "grammar": "deliver to + مكان: حرف الجر to مع الفعل.",
+      "usage": "قبل ما تعمل أوردر، بتوفّر وقت.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-031",
+      "en": "How much is the delivery fee?",
+      "ar": "رسوم التوصيل بكام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ðə dɪˈlɪvəri fi/",
+      "pron": "fee /fi/ طويلة، ومفيش /feɪ/.",
+      "grammar": "How much is + اسم: سؤال عن السعر.",
+      "usage": "قبل تأكيد الطلب، عشان تعرف التكلفة الكاملة.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-032",
+      "en": "Could we sit outside?",
+      "ar": "ممكن نقعد بره؟",
+      "ipa": "/kʊd wi sɪt aʊtˈsaɪd/",
+      "pron": "outside الضغط على side، والـ ou /aʊ/.",
+      "grammar": "sit + ظرف مكان، من غير حرف جر.",
+      "usage": "في كافيه أو مطعم فيه جلسة خارجية.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-033",
+      "en": "Is this seat free?",
+      "ar": "الكرسي ده فاضي؟",
+      "ipa": "/ɪz ðɪs sit fri/",
+      "pron": "free /fri/ فيها /fr/ ورا بعض.",
+      "grammar": "Is + اسم + صفة: سؤال عن حالة.",
+      "usage": "قبل ما تقعد جنب حد في كافيه زحمة.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-034",
+      "en": "We are ready to order.",
+      "ar": "إحنا جاهزين نطلب.",
+      "ipa": "/wɪr ˈredi tu ˈɔdər/",
+      "pron": "we are بتتوصل /wɪr/، و ready الضغط على re.",
+      "grammar": "be ready + to + مصدر: الاستعداد لفعل.",
+      "usage": "لما الويتر يعدّي عليكم.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-035",
+      "en": "I am still deciding.",
+      "ar": "لسه بختار.",
+      "ipa": "/aɪm stɪl dɪˈsaɪdɪŋ/",
+      "pron": "deciding الضغط على ci، والـ ng /ŋ/ من غير g.",
+      "grammar": "Present continuous لحاجة بتحصل دلوقتي.",
+      "usage": "لما الويتر يستعجلك، بأدب.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-036",
+      "en": "Could I have some more bread?",
+      "ar": "ممكن عيش زيادة؟",
+      "ipa": "/kʊd aɪ hæv sʌm mɔr bred/",
+      "pron": "bread الـ ea /e/ قصيرة، ومفيش /brid/.",
+      "grammar": "more + اسم غير معدود: طلب كمية إضافية.",
+      "usage": "في مطعم بيقدم عيش مجاني.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-037",
+      "en": "No ice, please.",
+      "ar": "من غير تلج، لو سمحت.",
+      "ipa": "/noʊ aɪs pliz/",
+      "pron": "ice /aɪs/ فيها /aɪ/ و/s/، ومفيش /is/.",
+      "grammar": "No + اسم: نفي مختصر في الطلبات.",
+      "usage": "في مصر الناس بتحب من غير تلج، بره العكس.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-038",
+      "en": "Could I have the dessert menu?",
+      "ar": "ممكن منيو الحلويات؟",
+      "ipa": "/kʊd aɪ hæv ðə dɪˈzɝt ˈmenju/",
+      "pron": "dessert الـ ss /z/ والضغط على sert، عكس desert.",
+      "grammar": "اسم + اسم: الأول بيوصف التاني.",
+      "usage": "بعد الأكل الرئيسي.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-039",
+      "en": "What flavours do you have?",
+      "ar": "عندكم إيه نكهات؟",
+      "ipa": "/wɑt ˈfleɪvərz du ju hæv/",
+      "pron": "flavours الضغط على fla، والـ s /z/.",
+      "grammar": "What + اسم جمع + do you have: سؤال عن الاختيارات.",
+      "usage": "في محل آيس كريم أو عصير.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-040",
+      "en": "Could you bring me a fork?",
+      "ar": "ممكن تجيبلي شوكة؟",
+      "ipa": "/kʊd ju brɪŋ mi ə fɔk/",
+      "pron": "bring الـ ng /ŋ/، و fork الـ or /ɔ/.",
+      "grammar": "bring + شخص + شيء: الفعل بياخد مفعولين.",
+      "usage": "لما الأدوات ناقصة على الطربيزة.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-041",
+      "en": "This is too salty.",
+      "ar": "ده مالح أوي.",
+      "ipa": "/ðɪs ɪz tu ˈsɔlti/",
+      "pron": "salty الـ al /ɔl/، والـ l بتتقال.",
+      "grammar": "too + صفة: أكتر من المقبول، مختلفة عن very.",
+      "usage": "شكوى هادية، ممكن تطلب بديل.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-042",
+      "en": "It is on me.",
+      "ar": "الحساب عليّا.",
+      "ipa": "/ɪts ɑn mi/",
+      "pron": "on me بتتوصل /ɑnmi/ في الكلام السريع.",
+      "grammar": "on + ضمير: تعبير ثابت معناه «أنا هادفع».",
+      "usage": "مع أصحاب، بتبان كريمة ومحترمة.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-043",
+      "en": "Let us split the bill.",
+      "ar": "خلينا نقسم الحساب.",
+      "ipa": "/lets splɪt ðə bɪl/",
+      "pron": "split فيها /spl/ تلات أصوات ورا بعض، خد وقتك.",
+      "grammar": "Let us + مصدر: اقتراح جماعي.",
+      "usage": "بين الأصحاب، أوضح من محاولة دفع كل واحد.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-044",
+      "en": "Thank you, it was a lovely meal.",
+      "ar": "شكراً، الأكل كان حلو.",
+      "ipa": "/θæŋk ju ɪt wɑz ə ˈlʌvli mil/",
+      "pron": "meal /mil/ طويلة، و lovely الضغط على love.",
+      "grammar": "was + صفة + اسم: تقييم تجربة كاملة.",
+      "usage": "وانت ماشي، للمضيف أو الويتر.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-045",
+      "en": "Could you call us a taxi, please?",
+      "ar": "ممكن تناديلنا تاكسي، لو سمحت؟",
+      "ipa": "/kʊd ju kɔl ʌs ə ˈtæksi pliz/",
+      "pron": "call us بتتوصل /ˈkɔləs/، و taxi الضغط على tax.",
+      "grammar": "call + شخص + شيء: الفعل بياخد مفعولين.",
+      "usage": "بعد الأكل، من المطعم أو الكافيه.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-046",
+      "en": "Do you have a table for two?",
+      "ar": "عندكم طاولة لاتنين؟",
+      "ipa": "/du ju hæv ə ˈteɪbəl fɔr tu/",
+      "pron": "table فيها /eɪ/، والـ two فيها /u/ طويلة.",
+      "grammar": "Do you have + اسم: سؤال عن توفر حاجة.",
+      "usage": "أول ما تدخل المطعم.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-047",
+      "en": "We'd like to see the menu, please.",
+      "ar": "عايزين نشوف المنيو لو سمحت.",
+      "ipa": "/wid laɪk tə si ðə ˈmɛnju pliz/",
+      "pron": "menu الضغط على men، والـ we'd = we would.",
+      "grammar": "We'd like to + مصدر: طلب جماعي مؤدب.",
+      "usage": "بعد ما تقعد على الطاولة.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-048",
+      "en": "What's good here?",
+      "ar": "إيه الحلو هنا؟",
+      "ipa": "/wʌts ɡʊd hɪr/",
+      "pron": "What's = What is، والـ good فيها /ʊ/.",
+      "grammar": "What's + صفة: سؤال عامي عن أحسن حاجة.",
+      "usage": "في مطعم شعبي أو كافيه، أسهل من «recommend».",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-049",
+      "en": "I'll have the grilled chicken, please.",
+      "ar": "هاخد الفراخ المشوية لو سمحت.",
+      "ipa": "/aɪl hæv ðə ɡrɪld ˈtʃɪkɪn pliz/",
+      "pron": "grilled فيها /ɡr/، والـ chicken الضغط على chick.",
+      "grammar": "I'll have: صيغة الطلب في المطاعم.",
+      "usage": "وانت بتطلب من الويتر.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-050",
+      "en": "Could we get some more bread?",
+      "ar": "ممكن عيش زيادة؟",
+      "ipa": "/kʊd wi ɡɛt sʌm mɔr brɛd/",
+      "pron": "bread فيها /ɛ/، والـ more فيها /ɔr/.",
+      "grammar": "Could we get: طلب مؤدب للجروب.",
+      "usage": "في نص الأكل لما العيش يخلص.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-051",
+      "en": "Is this very hot?",
+      "ar": "ده حراق قوي؟",
+      "ipa": "/ɪz ðɪs ˈvɛri hɑt/",
+      "pron": "hot فيها /ɑ/ أمريكية مش /ɒ/.",
+      "grammar": "Is this + صفة: سؤال عن درجة حاجة.",
+      "usage": "وانت بتسأل الويتر عن طبق قبل ما تطلبه.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-052",
+      "en": "I'm allergic to nuts.",
+      "ar": "عندي حساسية من المكسرات.",
+      "ipa": "/aɪm əˈlɜrdʒɪk tə nʌts/",
+      "pron": "allergic الضغط على ler، والـ nuts فيها /ʌ/.",
+      "grammar": "allergic to: تعبير ثابت للحساسية.",
+      "usage": "لازم تقولها للويتر قبل أي طلب.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-053",
+      "en": "Can I have the bill, please?",
+      "ar": "ممكن الحساب لو سمحت؟",
+      "ipa": "/kæn aɪ hæv ðə bɪl pliz/",
+      "pron": "bill فيها /ɪ/ قصيرة.",
+      "grammar": "Can I have: طلب بسيط ومباشر.",
+      "usage": "في آخر الأكل لما تخلص.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-054",
+      "en": "Could we have the same thing again?",
+      "ar": "ممكن نفس الطلب تاني؟",
+      "ipa": "/kʊd wi hæv ðə seɪm θɪŋ əˈɡɛn/",
+      "pron": "same فيها /eɪ/، والـ thing فيها /θ/.",
+      "grammar": "the same thing: نفس الحاجة، تعبير ثابت.",
+      "usage": "لما يعجبكم الطبق وعايزين تاني.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-055",
+      "en": "The food is cold, sorry.",
+      "ar": "الأكل بارد للأسف.",
+      "ipa": "/ðə fud ɪz koʊld ˈsɑri/",
+      "pron": "cold فيها /oʊ/، والـ food فيها /u/ طويلة.",
+      "grammar": "is + صفة: وصف مباشر للمشكلة.",
+      "usage": "لما الأكل يوصل بارد وتحتاج تقول للويتر.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-056",
+      "en": "We'd like a table outside.",
+      "ar": "عايزين طاولة بره.",
+      "ipa": "/wid laɪk ə ˈteɪbəl aʊtˈsaɪd/",
+      "pron": "outside فيها /aʊ/، والـ table فيها /eɪ/.",
+      "grammar": "We'd like: طلب جماعي مؤدب.",
+      "usage": "وانت داخل المطعم وبتختار المكان.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-057",
+      "en": "What time do you close?",
+      "ar": "بتقفلوا الساعة كام؟",
+      "ipa": "/wʌt taɪm du ju kloʊz/",
+      "pron": "close فيها /oʊ/، والـ time فيها /aɪ/.",
+      "grammar": "What time do you: سؤال عن موعد ثابت.",
+      "usage": "قبل ما تروح متأخر أو تحجز.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-058",
+      "en": "Can we split the bill?",
+      "ar": "ممكن نقسم الحساب؟",
+      "ipa": "/kæn wi splɪt ðə bɪl/",
+      "pron": "split فيها /ɪ/، والـ bill قصيرة.",
+      "grammar": "split the bill: نقسم الحساب، تعبير ثابت.",
+      "usage": "مع أصحابك في آخر الأكل.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-059",
+      "en": "I'll take it without onions.",
+      "ar": "هاخده من غير بصل.",
+      "ipa": "/aɪl teɪk ɪt wɪˈðaʊt ˈʌnjənz/",
+      "pron": "without فيها /ð/، والـ onions الضغط على un.",
+      "grammar": "without + اسم: من غير مكوّن.",
+      "usage": "وانت بتطلب وبتشيل حاجة مش بتحبها.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-060",
+      "en": "Is the tip included in the bill?",
+      "ar": "البقشيش داخل في الفاتورة؟",
+      "ipa": "/ɪz ðə tɪp ɪnˈkludɪd ɪn ðə bɪl/",
+      "pron": "tip فيها /ɪ/، والـ bill قصيرة.",
+      "grammar": "Is + اسم + p.p + in: سؤال عن حاجة داخل في غيرها.",
+      "usage": "قبل ما تدفع، عشان متدفعش البقشيش مرتين.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-061",
+      "en": "This isn't what I ordered.",
+      "ar": "ده مش اللي طلبته.",
+      "ipa": "/ðɪs ˈɪzənt wʌt aɪ ˈɔrdərd/",
+      "pron": "ordered فيها /ɔr/، والـ isn't فيها t خفيفة.",
+      "grammar": "isn't what I ordered: تصحيح مهذب للطلب.",
+      "usage": "لما الويتر يجيب طلب غلط.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-062",
+      "en": "Could we take the rest home?",
+      "ar": "ممكن ناخد الباقي معانا؟",
+      "ipa": "/kʊd wi teɪk ðə rɛst hoʊm/",
+      "pron": "rest فيها /ɛ/، والـ home فيها /oʊ/.",
+      "grammar": "Could we + مصدر: طلب مؤدب للجروب.",
+      "usage": "لما الأكل يفضل وعايز تاخده، ألطف من كلمة box.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-063",
+      "en": "We're in a bit of a hurry.",
+      "ar": "إحنا مستعجلين شوية.",
+      "ipa": "/wɪr ɪn ə bɪt əv ə ˈhɜri/",
+      "pron": "hurry فيها /ɜr/، والـ bit فيها /ɪ/.",
+      "grammar": "in a hurry: مستعجل، تعبير ثابت.",
+      "usage": "أول ما تقعد عشان يخدموك بسرعة.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-064",
+      "en": "Do you have a vegetarian option?",
+      "ar": "عندكم حاجة نباتي؟",
+      "ipa": "/du ju hæv ə ˌvɛdʒəˈtɛriən ˈɑpʃən/",
+      "pron": "vegetarian الضغط على tar، والـ option الضغط على op.",
+      "grammar": "Do you have + اسم: سؤال عن توفر بديل.",
+      "usage": "وانت بتطلب ومعاك حد نباتي.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-065",
+      "en": "Could you bring some water, please?",
+      "ar": "ممكن تجيب مية لو سمحت؟",
+      "ipa": "/kʊd ju brɪŋ sʌm ˈwɔtər pliz/",
+      "pron": "bring فيها /br/، والـ water فيها /ɔ/.",
+      "grammar": "Could you bring: طلب مؤدب من الويتر.",
+      "usage": "أول ما تقعد على الطاولة.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-066",
+      "en": "The table is a bit dirty.",
+      "ar": "الطاولة مش نضيفة قوي.",
+      "ipa": "/ðə ˈteɪbəl ɪz ə bɪt ˈdɜrti/",
+      "pron": "dirty فيها /ɜr/، والـ table فيها /eɪ/.",
+      "grammar": "a bit + صفة: تلطيف الوصف.",
+      "usage": "لما تقعد وتلاقي الطاولة مش نضيفة.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-067",
+      "en": "Can we book a table for Friday night?",
+      "ar": "ممكن نحجز طاولة ليلة الجمعة؟",
+      "ipa": "/kæn wi bʊk ə ˈteɪbəl fɔr ˈfraɪdeɪ naɪt/",
+      "pron": "book فيها /ʊ/، والـ Friday فيها /aɪ/.",
+      "grammar": "book a table: تحجز طاولة، تعبير ثابت.",
+      "usage": "على التليفون أو في المطعم قبل المعاد.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-068",
+      "en": "How long is the wait?",
+      "ar": "الانتظار قد إيه؟",
+      "ipa": "/haʊ lɔŋ ɪz ðə weɪt/",
+      "pron": "wait فيها /eɪ/، والـ long فيها /ɔ/.",
+      "grammar": "How long: سؤال عن المدة.",
+      "usage": "لما المطعم مليان وبتستنى دور.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-069",
+      "en": "I'd like my steak well done.",
+      "ar": "عايز الستيك مستوي كويس.",
+      "ipa": "/aɪd laɪk maɪ steɪk wɛl dʌn/",
+      "pron": "steak فيها /eɪ/، والـ done فيها /ʌ/.",
+      "grammar": "well done: درجة استواء اللحمة، تعبير ثابت.",
+      "usage": "وانت بتطلب ستيك أو لحمة.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-070",
+      "en": "Could we have two separate bills?",
+      "ar": "ممكن فاتورتين منفصلين؟",
+      "ipa": "/kʊd wi hæv tu ˈsɛpərət bɪlz/",
+      "pron": "separate الضغط على sep، والـ bills فيها /ɪ/.",
+      "grammar": "separate bills: فاتورة لكل واحد.",
+      "usage": "مع زمايل شغل في آخر الأكل.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-071",
+      "en": "Everything was delicious, thank you.",
+      "ar": "كل حاجة كانت لذيذة، شكراً.",
+      "ipa": "/ˈɛvriθɪŋ wəz dɪˈlɪʃəs θæŋk ju/",
+      "pron": "delicious الضغط على li، والـ everything فيها /θ/.",
+      "grammar": "was + صفة: تعليق على تجربة خلصت.",
+      "usage": "وانت بتمشي من المطعم أو للويتر.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-072",
+      "en": "Do you have anything without dairy?",
+      "ar": "عندكم حاجة من غير ألبان؟",
+      "ipa": "/du ju hæv ˈɛniθɪŋ wɪˈðaʊt ˈdɛri/",
+      "pron": "dairy فيها /ɛr/، والـ anything فيها /θ/.",
+      "grammar": "anything without: سؤال عن بديل بمكوّن مختلف.",
+      "usage": "لو عندك حساسية من الألبان.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-073",
+      "en": "Could you turn the music down a bit?",
+      "ar": "ممكن توطي الموسيقى شوية؟",
+      "ipa": "/kʊd ju tɜrn ðə ˈmjuzɪk daʊn ə bɪt/",
+      "pron": "music فيها /z/، والـ turn فيها /ɜr/.",
+      "grammar": "turn down: يوطّي، فعل مركب.",
+      "usage": "لما الموسيقى عالية ومش قادر تتكلم.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-074",
+      "en": "We'll come back another time.",
+      "ar": "هنرجع تاني في وقت تاني.",
+      "ipa": "/wil kʌm bæk əˈnʌðər taɪm/",
+      "pron": "another فيها /ʌ/، والـ time فيها /aɪ/.",
+      "grammar": "will + فعل: قرار أو وعد بسيط.",
+      "usage": "لما المطعم زحمة ومش عايز تستنى.",
+      "level": "A2"
+    },
+    {
+      "id": "restaurant-075",
+      "en": "I want a cup of tea.",
+      "ar": "عايز كوباية شاي.",
+      "ipa": "/aɪ wɑnt ə kʌp əv ti/",
+      "pron": "cup فيها /ʌ/ قصيرة.",
+      "grammar": "a cup of + حاجة = كوباية من.",
+      "usage": "أول ما تقعد.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-076",
+      "en": "The food is good.",
+      "ar": "الأكل حلو.",
+      "ipa": "/ðə fud ɪz ɡʊd/",
+      "pron": "food فيها /u/ ممدودة.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "بعد ما تاكل.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-077",
+      "en": "I am very hungry.",
+      "ar": "أنا جعان أوي.",
+      "ipa": "/aɪ æm ˈvɛri ˈhʌŋɡri/",
+      "pron": "hungry الضغط على هَن.",
+      "grammar": "very + صفة = صفة أوي.",
+      "usage": "قبل ما تطلب.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-078",
+      "en": "This table is clean.",
+      "ar": "الترابيزة دي نضيفة.",
+      "ipa": "/ðɪs ˈteɪbəl ɪz klin/",
+      "pron": "table فيها /t/ خفيفة زي د.",
+      "grammar": "This + اسم = الاسم ده.",
+      "usage": "وانت بتختار تقعد فين.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-079",
+      "en": "I sit near the door.",
+      "ar": "بقعد جنب الباب.",
+      "ipa": "/aɪ sɪt nɪr ðə dɔr/",
+      "pron": "near تنطق نِير.",
+      "grammar": "near + مكان = جنب المكان.",
+      "usage": "للجرسون.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-080",
+      "en": "The waiter is kind.",
+      "ar": "الجرسون طيب.",
+      "ipa": "/ðə ˈweɪtər ɪz kaɪnd/",
+      "pron": "waiter فيها /weɪ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "في الكلام عن المطعم.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-081",
+      "en": "I want the menu, please.",
+      "ar": "عايز المنيو لو سمحت.",
+      "ipa": "/aɪ wɑnt ðə ˈmɛnju pliz/",
+      "pron": "menu الضغط على مَن.",
+      "grammar": "want the + اسم = عايز الحاجة دي.",
+      "usage": "أول ما تقعد.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-082",
+      "en": "I do not want rice.",
+      "ar": "مش عايز رز.",
+      "ipa": "/aɪ du nɑt wɑnt raɪs/",
+      "pron": "rice فيها /aɪ/ وآخرها /s/.",
+      "grammar": "do not want = مش عايز.",
+      "usage": "وانت بتطلب.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-083",
+      "en": "I want chicken and bread.",
+      "ar": "عايز فراخ وعيش.",
+      "ipa": "/aɪ wɑnt ˈtʃɪkɪn ænd brɛd/",
+      "pron": "chicken فيها /tʃ/ زي ch.",
+      "grammar": "and = و.",
+      "usage": "وانت بتطلب.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-084",
+      "en": "The soup is hot.",
+      "ar": "الشوربة سخنة.",
+      "ipa": "/ðə sup ɪz hɑt/",
+      "pron": "soup فيها /u/ ممدودة.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما الأكل ييجي.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-085",
+      "en": "I eat with my friend.",
+      "ar": "بأكل مع صاحبي.",
+      "ipa": "/aɪ it wɪð maɪ frɛnd/",
+      "pron": "eat فيها /i/ ممدودة.",
+      "grammar": "eat with + حد = بأكل مع حد.",
+      "usage": "في المطعم.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-086",
+      "en": "The bill is small.",
+      "ar": "الفاتورة صغيرة.",
+      "ipa": "/ðə bɪl ɪz smɔl/",
+      "pron": "bill فيها /ɪ/ قصيرة.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وقت الحساب.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-087",
+      "en": "I pay for my friend.",
+      "ar": "بدفع عن صاحبي.",
+      "ipa": "/aɪ peɪ fər maɪ frɛnd/",
+      "pron": "pay for بتيجي ورا بعض.",
+      "grammar": "pay for + حد = بدفع عن حد.",
+      "usage": "وقت الحساب.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-088",
+      "en": "The chairs are not comfortable.",
+      "ar": "الكراسي مش مريحة.",
+      "ipa": "/ðə tʃɛrz ɑr nɑt ˈkʌmftəbəl/",
+      "pron": "chairs فيها /tʃ/؛ comfortable الضغط على كَمف.",
+      "grammar": "are not + صفة = مش صفة.",
+      "usage": "لما تقعد.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-089",
+      "en": "I want to drink coffee after lunch.",
+      "ar": "عايز أشرب قهوة بعد الغدا.",
+      "ipa": "/aɪ wɑnt tu drɪŋk ˈkɔfi ˈæftər lʌntʃ/",
+      "pron": "coffee الضغط على كو.",
+      "grammar": "after + حاجة = بعد الحاجة.",
+      "usage": "آخر الأكل.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-090",
+      "en": "The restaurant is full today.",
+      "ar": "المطعم مليان النهاردة.",
+      "ipa": "/ðə ˈrɛstərɑnt ɪz fʊl təˈdeɪ/",
+      "pron": "restaurant الضغط على رَس.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما تلاقيه مليان.",
+      "level": "A1"
+    },
+    {
+      "id": "restaurant-091",
+      "en": "I come here every Friday.",
+      "ar": "باجي هنا كل جمعة.",
+      "ipa": "/aɪ kʌm hɪr ˈɛvri ˈfraɪdeɪ/",
+      "pron": "come فيها /kʌm/.",
+      "grammar": "every + يوم = كل يوم كذا.",
+      "usage": "في الكلام عن عادتك.",
+      "level": "A1"
+    }
+  ]
 }
