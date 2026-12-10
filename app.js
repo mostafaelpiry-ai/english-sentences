@@ -2140,45 +2140,62 @@ const MOUTH_INFO = {
 };
 function mouthSVG(kind) {
   const A = 'var(--accent)';
-  const cav = 'M252,72 C228,64 198,60 170,62 C140,65 116,74 106,90 C104,98 104,102 106,108 C118,122 150,128 180,126 C210,124 238,118 252,112 Z';
-  const frame = `<path d="${cav}" fill="currentColor" fill-opacity=".05"/>`
-    + `<path d="M252,72 C228,64 198,60 170,62 C140,65 116,74 106,90" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>`
-    + `<path d="M106,108 C118,122 150,128 180,126 C210,124 238,118 252,112" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="3" stroke-linecap="round"/>`
-    + `<path d="M106,90 C98,96 96,102 100,110" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"/>`;
-  const teeth = `<path d="M228,74 h13 v11 h-13 z M212,75 h13 v10 h-13 z" fill="currentColor" fill-opacity=".25" stroke="currentColor" stroke-opacity=".7" stroke-width="1.6"/>`
-    + `<path d="M228,101 h13 v11 h-13 z M212,102 h13 v10 h-13 z" fill="currentColor" fill-opacity=".25" stroke="currentColor" stroke-opacity=".7" stroke-width="1.6"/>`;
-  const lipU = `<path d="M254,70 C240,56 220,54 208,62 C224,72 242,76 254,78 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
-  const lipL = `<path d="M254,114 C240,128 220,130 208,122 C224,112 242,108 254,106 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
-  const air = `<path d="M268 92 h30" stroke="${A}" stroke-width="2.5" stroke-dasharray="6 5" stroke-linecap="round"/><path d="M292 85 l8 7 -8 7" fill="none" stroke="${A}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>`;
-  const T = (d) => `<path d="${d}" fill="${A}" fill-opacity=".5" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
-  const label = (x, y, t) => `<text x="${x}" y="${y}" fill="currentColor" fill-opacity=".55" font-size="12.5" text-anchor="middle">${t}</text>`;
-  const rest = 'M110,118 C130,104 170,98 206,96 C216,95 222,96 226,98 C220,110 196,118 168,122 C144,125 126,122 110,118 Z';
-  let lips = lipU + lipL, tongue = T(rest), extra = air;
-  if (kind === 'bilabial') {
-    lips = `<path d="M254,68 C240,56 220,56 210,66 C218,78 218,102 210,114 C222,124 240,122 254,110 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/><path d="M252,90 C240,88 226,88 214,90" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="3 4" stroke-opacity=".65"/>`;
-  } else if (kind === 'labiodental') {
-    lips = lipU + `<path d="M254,114 C242,118 228,106 224,86 C216,90 214,100 214,110 C226,122 242,126 254,110 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
-  } else if (kind === 'dental') {
-    tongue = T('M110,118 C130,102 176,94 216,88 C232,86 246,87 252,88 C246,99 224,107 196,113 C162,120 128,122 110,118 Z');
-  } else if (kind === 'alveolar') {
-    tongue = T('M110,118 C128,100 170,90 210,82 C220,80 230,78 234,78 C232,91 214,101 190,109 C160,119 130,122 110,118 Z');
-  } else if (kind === 'postalveolar') {
-    tongue = T('M110,118 C130,102 172,92 210,84 C216,83 222,82 226,82 C222,95 206,105 184,112 C158,120 130,122 110,118 Z');
-  } else if (kind === 'velar') {
-    tongue = T('M110,118 C122,102 138,82 150,70 C158,63 166,67 166,76 C166,94 186,106 210,112 C226,116 240,116 250,113 C238,121 200,127 168,125 C142,123 122,121 110,118 Z');
-  } else if (kind === 'vowelHigh') {
-    lips = `<path d="M254,66 C240,54 220,53 208,60 C224,69 242,72 254,72 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/><path d="M254,118 C240,130 220,131 208,124 C224,115 242,112 254,112 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
-    tongue = T('M110,118 C130,102 172,88 208,80 C218,78 224,80 226,84 C222,96 204,106 182,114 C156,122 130,122 110,118 Z');
-  } else if (kind === 'vowelMid') {
-    lips = `<path d="M254,60 C240,46 218,44 206,54 C222,64 242,68 254,68 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/><path d="M254,124 C240,138 218,140 206,130 C222,120 242,116 254,116 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
-    tongue = T('M110,120 C132,112 172,108 208,104 C218,102 226,102 230,104 C226,114 206,122 180,126 C154,130 128,126 110,120 Z');
+  const P = {
+    bilabial:     { dy: 0,  lips: 'closed',  tongue: 'rest',   tip: [230, 98] },
+    labiodental:  { dy: 2,  lips: 'tuck',    tongue: 'rest',   tip: [230, 98] },
+    dental:       { dy: 14, lips: 'open',    tongue: 'dental', tip: [296, 95] },
+    alveolar:     { dy: 6,  lips: 'retract', tongue: 'alveolar', tip: [232, 75] },
+    postalveolar: { dy: 16, lips: 'round',   tongue: 'curl',   tip: [214, 92] },
+    velar:        { dy: 22, lips: 'open',    tongue: 'velar',  tip: [240, 116] },
+    vowelHigh:    { dy: 10, lips: 'spread',  tongue: 'high',   tip: [214, 82] },
+    vowelMid:     { dy: 26, lips: 'open',    tongue: 'low',    tip: [228, 120] },
+  }[kind] || { dy: 16, lips: 'open', tongue: 'mid', tip: [222, 104] };
+  const st = 'fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="3" stroke-linecap="round"';
+  const TONGUE = {
+    rest: 'M118,118 C124,104 152,94 186,92 C204,91 220,94 230,98 C222,110 196,118 166,122 C142,124 126,123 118,118 Z',
+    dental: 'M118,118 C126,102 156,92 190,90 C216,88 244,91 288,93 C298,94 298,100 288,101 C252,105 220,110 194,116 C164,123 128,124 118,118 Z',
+    alveolar: 'M118,118 C124,104 150,94 184,88 C202,84 220,78 232,75 C238,88 218,102 194,112 C164,122 128,124 118,118 Z',
+    curl: 'M118,118 C124,104 150,94 184,89 C200,87 212,88 214,96 C206,108 188,115 170,119 C150,125 128,124 118,118 Z',
+    velar: 'M118,122 C120,96 132,74 146,66 C158,59 170,64 170,80 C170,98 190,110 214,116 C230,120 242,119 250,115 C238,126 198,130 166,128 C140,126 122,126 118,122 Z',
+    high: 'M118,118 C122,102 148,90 180,82 C198,78 212,78 218,86 C214,100 198,109 180,116 C156,124 128,124 118,118 Z',
+    low: 'M118,124 C126,112 158,106 190,104 C208,103 222,105 228,110 C222,120 200,126 176,130 C150,134 126,132 118,124 Z',
+    mid: 'M118,120 C126,108 156,100 188,98 C206,97 220,100 228,104 C220,116 198,122 170,126 C146,129 126,127 118,120 Z',
+  };
+  const teeth = (y) => `<path d="M224,${y} h18 v13 h-18 z M202,${y + 2} h18 v11 h-18 z" fill="currentColor" fill-opacity=".22" stroke="currentColor" stroke-opacity=".65" stroke-width="1.6"/>`;
+  const lipU = `<path d="M252,66 C234,54 212,52 202,60 C216,72 234,76 252,78 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
+  const upper = `<path d="M250,74 C226,66 196,62 168,64 C138,67 114,78 104,96" ${st}/>`
+    + `<path d="M104,96 C96,104 96,112 100,120" ${st}/>`
+    + teeth(74) + (P.lips === 'closed' ? '' : lipU);
+  let lipLow = '';
+  if (P.lips === 'closed') {
+    lipLow = `<path d="M252,64 C236,52 214,52 204,62 C214,84 214,102 204,118 C216,128 238,124 252,112 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/><path d="M252,88 C238,84 222,84 210,88 C222,92 238,94 252,92 Z" fill="currentColor" fill-opacity=".18" stroke="currentColor" stroke-opacity=".5" stroke-width="1.6"/>`;
+  } else if (P.lips === 'round') {
+    lipLow = `<path d="M272,118 C256,130 230,132 218,124 C234,114 254,112 270,110 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
+  } else if (P.lips === 'spread') {
+    lipLow = `<path d="M246,110 C234,116 216,118 208,114 C220,106 234,104 246,102 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
+  } else if (P.lips === 'retract') {
+    lipLow = `<path d="M244,112 C232,120 214,122 206,116 C218,108 232,106 244,104 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
+  } else if (P.lips === 'tuck') {
+    lipLow = `<path d="M252,110 C240,112 230,98 228,86 C218,90 214,102 214,110 C226,120 240,120 252,110 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
+  } else {
+    lipLow = `<path d="M252,116 C236,128 214,130 204,120 C218,110 236,106 252,106 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
   }
-  const marks = label(150, 44, 'سقف الحلق') + `<path d="M150,48 L158,62" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>`
-    + label(224, 34, 'سنان') + `<path d="M224,38 L226,70" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>`
-    + label(152, 158, 'لسان') + `<path d="M152,150 L164,128" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>`
-    + label(286, 60, 'شفايف') + `<path d="M282,64 L258,72" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>`;
-  return `<svg class="mouth" viewBox="0 0 330 175" aria-hidden="true">`
-    + frame + teeth + tongue + lips + extra + marks + '</svg>';
+  if (P.lips === 'round') {
+    lipLow += `<path d="M272,72 C256,60 232,58 220,66 C236,76 254,78 270,80 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
+  }
+  const jaw = `<g transform="translate(0,${P.dy})">`
+    + `<path d="${TONGUE[P.tongue]}" fill="${A}" fill-opacity=".55" stroke="${A}" stroke-width="3" stroke-linejoin="round"/>`
+    + teeth(96) + lipLow
+    + `<circle cx="${P.tip[0]}" cy="${P.tip[1]}" r="5.5" fill="${A}"/>`
+    + `</g>`;
+  const air = `<path d="M${P.lips === 'round' ? 292 : 278} 94 h${P.lips === 'round' ? 24 : 32}" stroke="${A}" stroke-width="2.5" stroke-dasharray="6 5" stroke-linecap="round"/><path d="M${P.lips === 'round' ? 308 : 302} 87 l8 7 -8 7" fill="none" stroke="${A}" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const label = (x, y, t) => `<text x="${x}" y="${y}" fill="currentColor" fill-opacity=".55" font-size="12.5" text-anchor="middle">${t}</text>`;
+  const marks = label(148, 44, 'سقف الحلق') + `<path d="M148,48 L156,64" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>`
+    + label(226, 34, 'سنان') + `<path d="M226,38 L228,72" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>`
+    + label(158, 194, 'لسان') + `<path d="M158,186 L176,${134 + P.dy}" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>`
+    + label(296, 56, 'شفايف') + `<path d="M292,60 L${P.lips === 'round' ? 274 : 260},70" stroke="currentColor" stroke-opacity=".3" stroke-width="1.4"/>`;
+  return `<svg class="mouth" viewBox="0 0 340 205" aria-hidden="true">`
+    + upper + jaw + air + marks + '</svg>';
 }
 async function renderPronDrill(id) {
   setTab('');
