@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2389,
+  "total": 2429,
   "topics": [
     {
       "id": "greetings",
@@ -59,10 +59,10 @@
       "titleEn": "Hotel",
       "icon": "🏨",
       "file": "data/hotel.json",
-      "count": 71,
+      "count": 111,
       "levels": {
         "A2": 45,
-        "A1": 16,
+        "A1": 56,
         "B1": 10
       }
     },

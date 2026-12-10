@@ -1,0 +1,408 @@
+{
+ "topic": "hotel",
+ "level": "A1",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I need a room for tonight.",
+   "ar": "محتاج أوضة لليلة دي.",
+   "ipa": "/aɪ nid ə rum fər təˈnaɪt/",
+   "pron": "room فيها /u/؛ tonight الضغط على night.",
+   "grammar": "need + اسم = محتاج حاجة.",
+   "usage": "في الاستقبال من غير حجز.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "We need two rooms for tonight.",
+   "ar": "محتاجين أوضتين لليلة دي.",
+   "ipa": "/wi nid tu rumz fər təˈnaɪt/",
+   "pron": "two فيها /u/؛ rooms آخره /mz/.",
+   "grammar": "we + فعل = إحنا محتاجين.",
+   "usage": "لما تكون معاك عيلة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "My room number is three hundred and five.",
+   "ar": "رقم أوضتي تلتمية وخمسة.",
+   "ipa": "/maɪ rum ˈnʌmbər ɪz θri ˈhʌndrəd ænd faɪv/",
+   "pron": "number الضغط على num؛ three فيها /θ/.",
+   "grammar": "room number = رقم الأوضة.",
+   "usage": "لما حد يسألك عن رقم أوضتك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Where is my room?",
+   "ar": "فين أوضتي؟",
+   "ipa": "/wɛr ɪz maɪ rum/",
+   "pron": "where فيها /ɛr/؛ room فيها /u/.",
+   "grammar": "Where is + حاجة = فين.",
+   "usage": "في الاستقبال.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "The key does not work.",
+   "ar": "المفتاح مش شغال.",
+   "ipa": "/ðə ki dʌz nɑt wɜrk/",
+   "pron": "key فيها /i/؛ work فيها /ɜr/.",
+   "grammar": "does not + فعل = نفي المضارع.",
+   "usage": "واقف عند باب الأوضة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I want a room with a big bed.",
+   "ar": "عايز أوضة فيها سرير كبير.",
+   "ipa": "/aɪ wɑnt ə rum wɪð ə bɪɡ bɛd/",
+   "pron": "with فيها /ð/؛ big فيها /ɪ/.",
+   "grammar": "with + اسم = فيها حاجة.",
+   "usage": "وقت الحجز.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Is there a bathroom in the room?",
+   "ar": "في حمام في الأوضة؟",
+   "ipa": "/ɪz ðɛr ə ˈbæθrum ɪn ðə rum/",
+   "pron": "bathroom فيها /θ/؛ there فيها /ɛr/.",
+   "grammar": "Is there + اسم = في ولا لأ.",
+   "usage": "بتسأل قبل ما تحجز.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "The room is very clean.",
+   "ar": "الأوضة نضيفة جدًا.",
+   "ipa": "/ðə rum ɪz ˈvɛri klin/",
+   "pron": "clean فيها /i/؛ very فيها /ɛ/.",
+   "grammar": "be + صفة = وصف.",
+   "usage": "بتقيّم الأوضة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "The bed is soft.",
+   "ar": "السرير طري.",
+   "ipa": "/ðə bɛd ɪz sɔft/",
+   "pron": "bed فيها /ɛ/؛ soft فيها /ɔ/.",
+   "grammar": "be + صفة للسرير.",
+   "usage": "بتقول رأيك في الأوضة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I am in room twelve.",
+   "ar": "أنا في أوضة اتناشر.",
+   "ipa": "/aɪ æm ɪn rum twɛlv/",
+   "pron": "room فيها /u/؛ twelve فيها /ɛ/.",
+   "grammar": "in + رقم = في المكان ده.",
+   "usage": "في مكالمة مع الاستقبال.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Please send the breakfast to my room.",
+   "ar": "لو سمحت ابعت الفطار لأوضتي.",
+   "ipa": "/pliz sɛnd ðə ˈbrɛkfəst tə maɪ rum/",
+   "pron": "send فيها /ɛ/؛ breakfast الضغط على break.",
+   "grammar": "send + حاجة + to = يبعت لـ.",
+   "usage": "في فندق فيه خدمة أوض.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Breakfast is at seven.",
+   "ar": "الفطار الساعة سبعة.",
+   "ipa": "/ˈbrɛkfəst ɪz æt ˈsɛvən/",
+   "pron": "breakfast الضغط على break؛ seven الضغط على sev.",
+   "grammar": "is at + وقت = الساعة كذا.",
+   "usage": "بتسأل عن ميعاد الفطار.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I am hungry after the trip.",
+   "ar": "أنا جعان بعد المشوار.",
+   "ipa": "/aɪ æm ˈhʌŋɡri ˈæftər ðə trɪp/",
+   "pron": "hungry الضغط على hun؛ trip فيها /ɪ/.",
+   "grammar": "after + حدث = بعد حاجة.",
+   "usage": "لما توصل الفندق تعبان.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Where can I eat?",
+   "ar": "آكل فين؟",
+   "ipa": "/wɛr kæn aɪ it/",
+   "pron": "where فيها /ɛr/؛ eat فيها /i/.",
+   "grammar": "Where can I + فعل = فين أقدر.",
+   "usage": "في فندق أو مدينة جديدة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "The lift is on the left.",
+   "ar": "الأسانسير على الشمال.",
+   "ipa": "/ðə lɪft ɪz ɑn ðə lɛft/",
+   "pron": "lift فيها /ɪ/؛ left فيها /ɛ/.",
+   "grammar": "on the left = على الشمال.",
+   "usage": "لما حد يدلك على المكان.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "My bag is in the room.",
+   "ar": "شنطتي في الأوضة.",
+   "ipa": "/maɪ bæɡ ɪz ɪn ðə rum/",
+   "pron": "bag فيها /æ/؛ room فيها /u/.",
+   "grammar": "in + مكان = جوه.",
+   "usage": "بتقول لموظف الفندق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I go out at nine.",
+   "ar": "بخرج الساعة تسعة.",
+   "ipa": "/aɪ ɡoʊ aʊt æt naɪn/",
+   "pron": "go out = يخرج؛ nine فيها /aɪ/.",
+   "grammar": "go out = يخرج من المكان.",
+   "usage": "بتوضح مواعيدك للفندق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I come back at night.",
+   "ar": "برجع بالليل.",
+   "ipa": "/aɪ kʌm bæk æt naɪt/",
+   "pron": "come فيها /ʌ/؛ night فيها /aɪ/.",
+   "grammar": "come back = يرجع.",
+   "usage": "بتطمن الفندق إنك راجع.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "The hotel is near the market.",
+   "ar": "الفندق قريب من السوق.",
+   "ipa": "/ðə hoʊˈtɛl ɪz nɪr ðə ˈmɑrkɪt/",
+   "pron": "hotel الضغط على tel؛ near فيها /ɪr/.",
+   "grammar": "near + مكان = قريب من.",
+   "usage": "بتسأل عن الموقع.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "There is a shop next to the hotel.",
+   "ar": "في محل جنب الفندق.",
+   "ipa": "/ðɛr ɪz ə ʃɑp nɛkst tə ðə hoʊˈtɛl/",
+   "pron": "shop فيها /ɑ/؛ next فيها /ɛ/.",
+   "grammar": "next to = جنب.",
+   "usage": "بتوصف المكان لصاحبك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I want to stay one night.",
+   "ar": "عايز أقعد ليلة واحدة.",
+   "ipa": "/aɪ wɑnt tə steɪ wʌn naɪt/",
+   "pron": "stay فيها /eɪ/؛ night فيها /aɪ/.",
+   "grammar": "stay + مدة = يقعد مدة.",
+   "usage": "وقت الحجز.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "How much for one night?",
+   "ar": "الليلة بكام؟",
+   "ipa": "/haʊ mʌtʃ fər wʌn naɪt/",
+   "pron": "much فيها /ʌ/؛ night فيها /aɪ/.",
+   "grammar": "How much for + مدة = بكام.",
+   "usage": "سؤال سعر مباشر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I pay now.",
+   "ar": "هأدفع دلوقتي.",
+   "ipa": "/aɪ peɪ naʊ/",
+   "pron": "pay فيها /eɪ/؛ now فيها /aʊ/.",
+   "grammar": "المضارع البسيط للقرار الفوري.",
+   "usage": "في الاستقبال.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Here is my passport.",
+   "ar": "اتفضل الباسبور بتاعي.",
+   "ipa": "/hɪr ɪz maɪ ˈpæspɔrt/",
+   "pron": "passport الضغط على pass؛ here فيها /ɪr/.",
+   "grammar": "here is + حاجة = اتفضل.",
+   "usage": "وقت تسجيل الوصول.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Please write the address.",
+   "ar": "لو سمحت اكتب العنوان.",
+   "ipa": "/pliz raɪt ði əˈdrɛs/",
+   "pron": "write الحرف w صامت؛ address الضغط على dress.",
+   "grammar": "write + حاجة = يكتبها.",
+   "usage": "لما تحتاج عنوان الفندق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "I need a taxi in the morning.",
+   "ar": "محتاج تاكسي الصبح.",
+   "ipa": "/aɪ nid ə ˈtæksi ɪn ðə ˈmɔrnɪŋ/",
+   "pron": "taxi الضغط على tax؛ morning الضغط على mor.",
+   "grammar": "need + اسم + وقت.",
+   "usage": "بتطلب من الاستقبال.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "The taxi is here.",
+   "ar": "التاكسي وصل.",
+   "ipa": "/ðə ˈtæksi ɪz hɪr/",
+   "pron": "taxi فيها /æ/؛ here فيها /ɪr/.",
+   "grammar": "is here = وصل المكان.",
+   "usage": "قبل ما تنزل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I am ready to go.",
+   "ar": "أنا جاهز أمشي.",
+   "ipa": "/aɪ æm ˈrɛdi tə ɡoʊ/",
+   "pron": "ready الضغط على rea؛ go فيها /oʊ/.",
+   "grammar": "ready to + فعل = جاهز لـ.",
+   "usage": "في أي مشوار.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Can I have a bottle of water?",
+   "ar": "ممكن أزازة ماية؟",
+   "ipa": "/kæn aɪ hæv ə ˈbɑtəl əv ˈwɔtər/",
+   "pron": "bottle الضغط على bot؛ water فيها /ɔ/.",
+   "grammar": "Can I have + حاجة = ممكن حاجة.",
+   "usage": "من الاستقبال أو المطعم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The room is cold.",
+   "ar": "الأوضة ساقعة.",
+   "ipa": "/ðə rum ɪz koʊld/",
+   "pron": "cold فيها /oʊ/؛ room فيها /u/.",
+   "grammar": "be + صفة = وصف الجو.",
+   "usage": "بتشتكي بلطف.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I need a blanket.",
+   "ar": "محتاج بطانية.",
+   "ipa": "/aɪ nid ə ˈblæŋkɪt/",
+   "pron": "blanket فيها /æ/؛ need فيها /i/.",
+   "grammar": "need + اسم = محتاج.",
+   "usage": "لما الجو ساقع.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "The TV does not work.",
+   "ar": "التليفزيون مش شغال.",
+   "ipa": "/ðə ˌtiˈvi dʌz nɑt wɜrk/",
+   "pron": "TV الحرفين متصلين؛ work فيها /ɜr/.",
+   "grammar": "does not + فعل = نفي.",
+   "usage": "بتقول مشكلة في الأوضة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Please clean the room today.",
+   "ar": "لو سمحت نضّف الأوضة النهارده.",
+   "ipa": "/pliz klin ðə rum təˈdeɪ/",
+   "pron": "clean فيها /i/؛ today الضغط على day.",
+   "grammar": "please + أمر = طلب مؤدب.",
+   "usage": "للعاملة في الفندق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "I want clean towels.",
+   "ar": "عايز فوط نضيفة.",
+   "ipa": "/aɪ wɑnt klin ˈtaʊəlz/",
+   "pron": "towels فيها /aʊ/؛ clean فيها /i/.",
+   "grammar": "صفة + جمع = وصف الحاجة.",
+   "usage": "من الاستقبال أو العاملة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I leave tomorrow.",
+   "ar": "أنا ماشي بكرة.",
+   "ipa": "/aɪ liv təˈmɑroʊ/",
+   "pron": "leave فيها /i/؛ tomorrow الضغط على mor.",
+   "grammar": "leave = يسيب المكان.",
+   "usage": "قبل تسجيل الخروج.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Thank you for the room.",
+   "ar": "شكرًا على الأوضة.",
+   "ipa": "/θæŋk ju fər ðə rum/",
+   "pron": "thank فيها /θ/؛ room فيها /u/.",
+   "grammar": "thank you for + اسم.",
+   "usage": "وإنت بتسيب الفندق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Where is the breakfast room?",
+   "ar": "فين أوضة الفطار؟",
+   "ipa": "/wɛr ɪz ðə ˈbrɛkfəst rum/",
+   "pron": "breakfast الضغط على break؛ where فيها /ɛr/.",
+   "grammar": "Where is + مكان = فين.",
+   "usage": "الصبح في الفندق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I like this hotel.",
+   "ar": "أنا حبيت الفندق ده.",
+   "ipa": "/aɪ laɪk ðɪs hoʊˈtɛl/",
+   "pron": "like فيها /aɪ/؛ hotel الضغط على tel.",
+   "grammar": "like + اسم = بيحب حاجة.",
+   "usage": "بتقول رأيك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "The staff are very nice.",
+   "ar": "الموظفين لطفاء جدًا.",
+   "ipa": "/ðə stæf ɑr ˈvɛri naɪs/",
+   "pron": "staff فيها /æ/؛ nice فيها /aɪ/.",
+   "grammar": "are + جمع = وصف مجموعة.",
+   "usage": "في تقييم الفندق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Good night.",
+   "ar": "تصبح على خير.",
+   "ipa": "/ɡʊd naɪt/",
+   "pron": "good فيها /ʊ/؛ night فيها /aɪ/.",
+   "grammar": "good + وقت = تحية.",
+   "usage": "بالليل قبل النوم.",
+   "level": "A1"
+  }
+ ]
+}

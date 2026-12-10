@@ -2390,6 +2390,206 @@
   "text": "Do you have connecting rooms? We are a family of five."
  },
  {
+  "id": "hotel-072",
+  "topic": "hotel",
+  "text": "I need a room for tonight."
+ },
+ {
+  "id": "hotel-073",
+  "topic": "hotel",
+  "text": "We need two rooms for tonight."
+ },
+ {
+  "id": "hotel-074",
+  "topic": "hotel",
+  "text": "My room number is three hundred and five."
+ },
+ {
+  "id": "hotel-075",
+  "topic": "hotel",
+  "text": "Where is my room?"
+ },
+ {
+  "id": "hotel-076",
+  "topic": "hotel",
+  "text": "The key does not work."
+ },
+ {
+  "id": "hotel-077",
+  "topic": "hotel",
+  "text": "I want a room with a big bed."
+ },
+ {
+  "id": "hotel-078",
+  "topic": "hotel",
+  "text": "Is there a bathroom in the room?"
+ },
+ {
+  "id": "hotel-079",
+  "topic": "hotel",
+  "text": "The room is very clean."
+ },
+ {
+  "id": "hotel-080",
+  "topic": "hotel",
+  "text": "The bed is soft."
+ },
+ {
+  "id": "hotel-081",
+  "topic": "hotel",
+  "text": "I am in room twelve."
+ },
+ {
+  "id": "hotel-082",
+  "topic": "hotel",
+  "text": "Please send the breakfast to my room."
+ },
+ {
+  "id": "hotel-083",
+  "topic": "hotel",
+  "text": "Breakfast is at seven."
+ },
+ {
+  "id": "hotel-084",
+  "topic": "hotel",
+  "text": "I am hungry after the trip."
+ },
+ {
+  "id": "hotel-085",
+  "topic": "hotel",
+  "text": "Where can I eat?"
+ },
+ {
+  "id": "hotel-086",
+  "topic": "hotel",
+  "text": "The lift is on the left."
+ },
+ {
+  "id": "hotel-087",
+  "topic": "hotel",
+  "text": "My bag is in the room."
+ },
+ {
+  "id": "hotel-088",
+  "topic": "hotel",
+  "text": "I go out at nine."
+ },
+ {
+  "id": "hotel-089",
+  "topic": "hotel",
+  "text": "I come back at night."
+ },
+ {
+  "id": "hotel-090",
+  "topic": "hotel",
+  "text": "The hotel is near the market."
+ },
+ {
+  "id": "hotel-091",
+  "topic": "hotel",
+  "text": "There is a shop next to the hotel."
+ },
+ {
+  "id": "hotel-092",
+  "topic": "hotel",
+  "text": "I want to stay one night."
+ },
+ {
+  "id": "hotel-093",
+  "topic": "hotel",
+  "text": "How much for one night?"
+ },
+ {
+  "id": "hotel-094",
+  "topic": "hotel",
+  "text": "I pay now."
+ },
+ {
+  "id": "hotel-095",
+  "topic": "hotel",
+  "text": "Here is my passport."
+ },
+ {
+  "id": "hotel-096",
+  "topic": "hotel",
+  "text": "Please write the address."
+ },
+ {
+  "id": "hotel-097",
+  "topic": "hotel",
+  "text": "I need a taxi in the morning."
+ },
+ {
+  "id": "hotel-098",
+  "topic": "hotel",
+  "text": "The taxi is here."
+ },
+ {
+  "id": "hotel-099",
+  "topic": "hotel",
+  "text": "I am ready to go."
+ },
+ {
+  "id": "hotel-100",
+  "topic": "hotel",
+  "text": "Can I have a bottle of water?"
+ },
+ {
+  "id": "hotel-101",
+  "topic": "hotel",
+  "text": "The room is cold."
+ },
+ {
+  "id": "hotel-102",
+  "topic": "hotel",
+  "text": "I need a blanket."
+ },
+ {
+  "id": "hotel-103",
+  "topic": "hotel",
+  "text": "The TV does not work."
+ },
+ {
+  "id": "hotel-104",
+  "topic": "hotel",
+  "text": "Please clean the room today."
+ },
+ {
+  "id": "hotel-105",
+  "topic": "hotel",
+  "text": "I want clean towels."
+ },
+ {
+  "id": "hotel-106",
+  "topic": "hotel",
+  "text": "I leave tomorrow."
+ },
+ {
+  "id": "hotel-107",
+  "topic": "hotel",
+  "text": "Thank you for the room."
+ },
+ {
+  "id": "hotel-108",
+  "topic": "hotel",
+  "text": "Where is the breakfast room?"
+ },
+ {
+  "id": "hotel-109",
+  "topic": "hotel",
+  "text": "I like this hotel."
+ },
+ {
+  "id": "hotel-110",
+  "topic": "hotel",
+  "text": "The staff are very nice."
+ },
+ {
+  "id": "hotel-111",
+  "topic": "hotel",
+  "text": "Good night."
+ },
+ {
   "id": "restaurant-001",
   "topic": "restaurant",
   "text": "A table for two, please."
