@@ -277,6 +277,8 @@ async function loadAudioIndex() {
 function setMouthTalking(on) {
   const list = document.querySelectorAll('.mouth');
   for (let i = 0; i < list.length; i++) list[i].classList.toggle('talking', !!on);
+  const chars = document.querySelectorAll('.pron-char-img');
+  for (let i = 0; i < chars.length; i++) chars[i].classList.toggle('talking', !!on);
   castSpeak(!!on);
 }
 function playClip(url, text, btn, rate) {
@@ -2294,7 +2296,12 @@ async function renderPronDrill(id) {
   };
   main.innerHTML = `
     <div class="pron-tip"><b>الفرق:</b> ${esc(pair.tip)}</div>
-    ${(()=>{const mi = MOUTH_INFO[pair.id] || ['neutral', ''];return `<div class="mouth-card">${mouthSVG(mi[0]).replace('class="mouth"', 'class="mouth live"')}<p class="mouth-cap"><b>شكل الفم:</b> ${esc(mi[1])}</p></div>`;})()}
+    ${(()=>{const mi = MOUTH_INFO[pair.id] || ['neutral', ''];return `<div class="pron-char-card">
+      <div class="pron-char-stage">
+        <img class="pron-char-img" src="img/cast/mia.png" alt="" width="441" height="877" decoding="async">
+      </div>
+      <p class="mouth-cap"><b>شكل الفم:</b> ${esc(mi[1])}</p>
+    </div>`;})()}
     <div class="bar gram-bar"><i style="width:${Math.round((st.i / total) * 100)}%"></i></div>
     <div class="pron-card">
       <button class="pron-play" id="pronPlay" aria-label="اسمع الكلمة">🔊</button>
@@ -3676,6 +3683,8 @@ function companionTopic() {
 }
 function castSpeak(on) {
   if (on) {
+    // شاشة النطق عندها شخصيتها جوه البطاقة، مش محتاجة شخصية كمان تحت
+    if ((location.hash.split('/')[1] || '') === 'pron') return;
     const topic = companionTopic();
     const portrait = castPhoto(topic, 'cast-companion-img');
     if (!portrait) return;
