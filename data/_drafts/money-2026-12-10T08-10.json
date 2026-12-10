@@ -1,0 +1,408 @@
+{
+ "topic": "money",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand",
+ "sentences": [
+  {
+   "id": "money-new-001",
+   "en": "Does this ATM accept foreign cards?",
+   "ar": "الماكينة دي بتقبل كروت أجنبية؟",
+   "ipa": "/dʌz ðɪs ˌeɪ ti ˈem əkˈsept ˈfɔrən kɑrdz/",
+   "pron": "foreign /ˈfɔrən/ الـ g ساكتة.",
+   "grammar": "Does this + اسم + فعل: سؤال عن ماكينة معينة.",
+   "usage": "لما تكون مسافر ومحتاج تسحب بكارتي.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-002",
+   "en": "The machine did not give me my money.",
+   "ar": "الماكينة مطلعتليش فلوسي.",
+   "ipa": "/ðə məˈʃin dɪd nɑt ɡɪv mi maɪ ˈmʌni/",
+   "pron": "machine الضغط على shin.",
+   "grammar": "did not + فعل: نفي في الماضي.",
+   "usage": "في البنك أو على تليفون خدمة العملاء.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-003",
+   "en": "I want to open a savings account for my daughter.",
+   "ar": "عايز أفتح حساب توفير لبنتي.",
+   "ipa": "/aɪ wɑnt tu ˈoʊpən ə ˈseɪvɪŋz əˈkaʊnt fər maɪ ˈdɔtər/",
+   "pron": "savings الضغط على sa، والـ ings /ɪŋz/.",
+   "grammar": "a savings account: حساب توفير.",
+   "usage": "في البنك لما تحب تحوش لهدف.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-004",
+   "en": "What documents do I need to open an account?",
+   "ar": "إيه المستندات المطلوبة لفتح حساب؟",
+   "ipa": "/wʌt ˈdɑkjumənts du aɪ nid tu ˈoʊpən ən əˈkaʊnt/",
+   "pron": "documents الضغط على doc.",
+   "grammar": "What documents do I need: سؤال عن المتطلبات.",
+   "usage": "قبل ما تروح البنك تجهز أوراقك.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-005",
+   "en": "Can I see my balance on the app?",
+   "ar": "أقدر أشوف الرصيد على التطبيق؟",
+   "ipa": "/kæn aɪ si maɪ ˈbæləns ɑn ði æp/",
+   "pron": "app /æp/ مش حروف منفصلة.",
+   "grammar": "on the app: على التطبيق.",
+   "usage": "لما تكون بعيد عن البنك.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-006",
+   "en": "I want to transfer money to another account.",
+   "ar": "عايز أحوّل فلوس لحساب تاني.",
+   "ipa": "/aɪ wɑnt tu trænsˈfɜr ˈmʌni tu əˈnʌðər əˈkaʊnt/",
+   "pron": "transfer كفعل الضغط على fer.",
+   "grammar": "transfer + شيء + to: يحوّل حاجة لـ.",
+   "usage": "تحويل لصاحب أو لشركة.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-007",
+   "en": "What is the transfer fee?",
+   "ar": "رسوم التحويل كام؟",
+   "ipa": "/wʌt ɪz ðə ˈtrænsfər fi/",
+   "pron": "fee /fi/ مش /feɪ/.",
+   "grammar": "What is the + اسم: سؤال عن قيمة.",
+   "usage": "قبل ما تأكد التحويل.",
+   "level": "A1"
+  },
+  {
+   "id": "money-new-008",
+   "en": "How long does the transfer take?",
+   "ar": "التحويل بياخد قد إيه؟",
+   "ipa": "/haʊ lɔŋ dʌz ðə ˈtrænsfər teɪk/",
+   "pron": "take /teɪk/ هنا معناها «ياخد وقت».",
+   "grammar": "How long does it take: سؤال عن المدة.",
+   "usage": "لما تكون مستعجل على وصول الفلوس.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-009",
+   "en": "My card was declined at the shop.",
+   "ar": "الكارت اترفض في المحل.",
+   "ipa": "/maɪ kɑrd wəz dɪˈklaɪnd ət ðə ʃɑp/",
+   "pron": "declined الضغط على clined.",
+   "grammar": "was declined: اترفض (مبني للمجهول).",
+   "usage": "لما الكارت مايعديش في الدفع.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-010",
+   "en": "I think my card was blocked. Can you check?",
+   "ar": "أعتقد الكارت اتقفل. ممكن تتأكد؟",
+   "ipa": "/aɪ θɪŋk maɪ kɑrd wəz blɑkt kæn ju tʃek/",
+   "pron": "blocked /blɑkt/ الـ ed /t/.",
+   "grammar": "was blocked: اتقفل.",
+   "usage": "أول ما تلاقي الكارت مش شغال.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-011",
+   "en": "I forgot my PIN. How can I reset it?",
+   "ar": "نسيت الرقم السري. أعمله إعادة تعيين إزاي؟",
+   "ipa": "/aɪ fərˈɡɑt maɪ pɪn haʊ kæn aɪ riˈset ɪt/",
+   "pron": "PIN بتتنطق كلمة واحدة /pɪn/ مش حروف.",
+   "grammar": "reset + it: إعادة تعيين.",
+   "usage": "في البنك أو من التطبيق.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-012",
+   "en": "Could you send me a statement for last month?",
+   "ar": "ممكن تبعتولي كشف حساب الشهر اللي فات؟",
+   "ipa": "/kʊd ju send mi ə ˈsteɪtmənt fər læst mʌnθ/",
+   "pron": "statement الضغط على state.",
+   "grammar": "statement for + فترة: كشف حساب لفترة.",
+   "usage": "لو محتاج كشف للشركة أو للسفارة.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-013",
+   "en": "Is there a minimum balance on this account?",
+   "ar": "فيه حد أدنى للرصيد في الحساب ده؟",
+   "ipa": "/ɪz ðer ə ˈmɪnɪməm ˈbæləns ɑn ðɪs əˈkaʊnt/",
+   "pron": "minimum تلات مقاطع والضغط على min.",
+   "grammar": "minimum balance: أقل رصيد لازم يفضل.",
+   "usage": "قبل ما تفتح حساب جديد.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-014",
+   "en": "I would like to withdraw two thousand pounds.",
+   "ar": "عايز أسحب ألفين جنيه.",
+   "ipa": "/aɪ wʊd laɪk tu wɪðˈdrɔ tu ˈθaʊzənd paʊndz/",
+   "pron": "withdraw الضغط على draw.",
+   "grammar": "withdraw + مبلغ: يسحب فلوس.",
+   "usage": "في الشباك.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-015",
+   "en": "Can I deposit cash into this account?",
+   "ar": "ممكن أودع كاش في الحساب ده؟",
+   "ipa": "/kæn aɪ dɪˈpɑzɪt kæʃ ˈɪntu ðɪs əˈkaʊnt/",
+   "pron": "deposit الضغط على pos.",
+   "grammar": "deposit + cash + into: يودع كاش في.",
+   "usage": "لما معاك كاش وعايز تحطه في البنك.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-016",
+   "en": "The exchange rate is better at the bank.",
+   "ar": "سعر الصرف أحسن في البنك.",
+   "ipa": "/ði ɪksˈtʃeɪndʒ reɪt ɪz ˈbetər ət ðə bæŋk/",
+   "pron": "exchange الضغط على change.",
+   "grammar": "exchange rate: سعر الصرف.",
+   "usage": "لما تحوّل عملة وتقارن الأسعار.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-017",
+   "en": "Could you break this into smaller notes?",
+   "ar": "ممكن تفكها ورق أصغر؟",
+   "ipa": "/kʊd ju breɪk ðɪs ˈɪntu ˈsmɔlər noʊts/",
+   "pron": "break هنا معناها «يفك» مش «يكسر».",
+   "grammar": "break + مبلغ + into: يفك الفلوس لـ.",
+   "usage": "بعد ما تسحب مبلغ كبير.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-018",
+   "en": "Do you take cards or cash only?",
+   "ar": "بتاخدوا كارت ولا كاش بس؟",
+   "ipa": "/du ju teɪk kɑrdz ɔr kæʃ ˈoʊnli/",
+   "pron": "cards الـ s /z/.",
+   "grammar": "or ... only: اختيار بين حاجتين.",
+   "usage": "في أي محل أو مطعم.",
+   "level": "A1"
+  },
+  {
+   "id": "money-new-019",
+   "en": "I need a receipt for my expenses.",
+   "ar": "محتاج إيصال للمصاريف.",
+   "ipa": "/aɪ nid ə rɪˈsit fər maɪ ɪkˈspensɪz/",
+   "pron": "expenses الـ es /ɪz/ والضغط على spen.",
+   "grammar": "a receipt for + سبب: إيصال لغرض معين.",
+   "usage": "لو الشركة بترجّعلك مصاريفك.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-020",
+   "en": "I was charged twice for the same order.",
+   "ar": "اتحسبت عليّا مرتين على نفس الطلب.",
+   "ipa": "/aɪ wəz tʃɑrdʒd twaɪs fər ðə seɪm ˈɔrdər/",
+   "pron": "charged /tʃɑrdʒd/ الـ ed /d/.",
+   "grammar": "was charged: اتحسب عليّا (مبني للمجهول).",
+   "usage": "شكوى على كشف الحساب.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-021",
+   "en": "When will the refund reach my account?",
+   "ar": "الاسترداد هيوصل حسابي إمتى؟",
+   "ipa": "/wen wɪl ðə ˈrifʌnd ritʃ maɪ əˈkaʊnt/",
+   "pron": "refund الضغط على re.",
+   "grammar": "reach + حساب: يوصل لـ.",
+   "usage": "بعد ما ترجّع حاجة اشتريتها.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-022",
+   "en": "I want to cancel this transaction.",
+   "ar": "عايز ألغي العملية دي.",
+   "ipa": "/aɪ wɑnt tu ˈkænsəl ðɪs trænˈzækʃən/",
+   "pron": "transaction أربع مقاطع والضغط على zack.",
+   "grammar": "cancel + اسم: يلغي.",
+   "usage": "لما تلاقي عملية مش بتاعتك.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-023",
+   "en": "Someone used my card online. What should I do?",
+   "ar": "حد استخدم كارتي أونلاين. أعمل إيه؟",
+   "ipa": "/ˈsʌmwʌn juzd maɪ kɑrd ɑnˈlaɪn wʌt ʃʊd aɪ du/",
+   "pron": "used /juzd/ الـ s /z/.",
+   "grammar": "What should I do: سؤال عن الخطوة الصح.",
+   "usage": "في حالة نصب أو سرقة كارت.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-024",
+   "en": "Please block my card immediately.",
+   "ar": "من فضلك اقفلوا الكارت فورًا.",
+   "ipa": "/pliz blɑk maɪ kɑrd ɪˈmidiətli/",
+   "pron": "immediately الضغط على me.",
+   "grammar": "Please + فعل أمر: طلب عاجل مهذب.",
+   "usage": "أول ما تحس إن الكارت في خطر.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-025",
+   "en": "Is there a monthly fee on this card?",
+   "ar": "فيه رسوم شهرية على الكارت ده؟",
+   "ipa": "/ɪz ðer ə ˈmʌnθli fi ɑn ðɪs kɑrd/",
+   "pron": "monthly الضغط على month.",
+   "grammar": "monthly fee: رسوم شهرية.",
+   "usage": "قبل ما تختار كارت.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-026",
+   "en": "I would like to set up a standing order.",
+   "ar": "عايز أعمل أمر دفع ثابت.",
+   "ipa": "/aɪ wʊd laɪk tu set ʌp ə ˈstændɪŋ ˈɔrdər/",
+   "pron": "standing الضغط على stand.",
+   "grammar": "standing order: تحويل ثابت كل شهر.",
+   "usage": "لدفع إيجار أو قسط شهري.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-027",
+   "en": "Can I link this card to my phone wallet?",
+   "ar": "ممكن أربط الكارت بمحفظة الموبايل؟",
+   "ipa": "/kæn aɪ lɪŋk ðɪs kɑrd tu maɪ foʊn ˈwɑlɪt/",
+   "pron": "link /lɪŋk/ الـ n خفيفة.",
+   "grammar": "link + شيء + to: يربط حاجة بـ.",
+   "usage": "لما تحب تدفع من الموبايل.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-028",
+   "en": "The transfer did not arrive yet.",
+   "ar": "التحويل لسه ما وصلش.",
+   "ipa": "/ðə ˈtrænsfər dɪd nɑt əˈraɪv jet/",
+   "pron": "arrive الضغط على rive.",
+   "grammar": "did not ... yet: لسه ما حصلش.",
+   "usage": "متابعة تحويل متأخر.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-029",
+   "en": "Could you print the IBAN for me?",
+   "ar": "ممكن تطبعلي الآيبان؟",
+   "ipa": "/kʊd ju prɪnt ði ˈaɪbæn fər mi/",
+   "pron": "IBAN بتتنطق /ˈaɪbæn/ كلمة واحدة.",
+   "grammar": "print + شيء + for me: يطبع حاجة ليا.",
+   "usage": "لما تحتاج رقم الحساب الدولي.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-030",
+   "en": "I need a letter from the bank for my visa.",
+   "ar": "محتاج خطاب من البنك للسفارة.",
+   "ipa": "/aɪ nid ə ˈletər frəm ðə bæŋk fər maɪ ˈvizə/",
+   "pron": "letter /ˈletər/ الـ tt بتتنطق /t/ خفيفة.",
+   "grammar": "a letter from + جهة: خطاب من جهة.",
+   "usage": "لتقديم أوراق فيزا أو شغل.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-031",
+   "en": "What is the interest rate on this loan?",
+   "ar": "فايدة القرض ده كام؟",
+   "ipa": "/wʌt ɪz ði ˈɪntrəst reɪt ɑn ðɪs loʊn/",
+   "pron": "interest /ˈɪntrəst/ تلات مقاطع.",
+   "grammar": "interest rate: نسبة الفايدة.",
+   "usage": "قبل ما توافق على قرض.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-032",
+   "en": "I want to pay off my loan early.",
+   "ar": "عايز أسدد القرض بدري.",
+   "ipa": "/aɪ wɑnt tu peɪ ɔf maɪ loʊn ˈɜrli/",
+   "pron": "pay off كلمتين والضغط على off.",
+   "grammar": "pay off: يسدد بالكامل.",
+   "usage": "لما يبقى معاك مبلغ زيادة.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-033",
+   "en": "Can I split this payment into instalments?",
+   "ar": "ممكن أقسم الدفع أقساط؟",
+   "ipa": "/kæn aɪ splɪt ðɪs ˈpeɪmənt ˈɪntu ɪnˈstɔlmənts/",
+   "pron": "instalments الضغط على stal.",
+   "grammar": "split + شيء + into: يقسّم حاجة لـ.",
+   "usage": "لما الشراء غالي.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-034",
+   "en": "My salary should arrive on the first of the month.",
+   "ar": "مرتبي المفروض يوصل أول الشهر.",
+   "ipa": "/maɪ ˈsæləri ʃʊd əˈraɪv ɑn ðə fɜrst əv ðə mʌnθ/",
+   "pron": "salary الضغط على sal.",
+   "grammar": "should + فعل: المفروض.",
+   "usage": "لو بتتابع مرتبك مع البنك.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-035",
+   "en": "There is a difference between the receipt and the statement.",
+   "ar": "فيه فرق بين الإيصال وكشف الحساب.",
+   "ipa": "/ðer ɪz ə ˈdɪfərəns bɪˈtwin ðə rɪˈsit ænd ðə ˈsteɪtmənt/",
+   "pron": "difference الضغط على dif.",
+   "grammar": "difference between A and B: الفرق بين.",
+   "usage": "في شكوى على حساب بنكي.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-036",
+   "en": "Do you accept payment in dollars?",
+   "ar": "بتقبلوا الدفع بالدولار؟",
+   "ipa": "/du ju əkˈsept ˈpeɪmənt ɪn ˈdɑlərz/",
+   "pron": "accept الضغط على cept.",
+   "grammar": "payment in + عملة: الدفع بعملة.",
+   "usage": "في مكان سياحي أو فندق.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-037",
+   "en": "I would like to close this account.",
+   "ar": "عايز أقفل الحساب ده.",
+   "ipa": "/aɪ wʊd laɪk tu kloʊz ðɪs əˈkaʊnt/",
+   "pron": "close كفعل /kloʊz/ بالـ z.",
+   "grammar": "close + account: يقفل حساب.",
+   "usage": "لما تسافر أو تغيّر البنك.",
+   "level": "A2"
+  },
+  {
+   "id": "money-new-038",
+   "en": "Could you explain these charges on my bill?",
+   "ar": "ممكن تشرحلي الرسوم دي في الفاتورة؟",
+   "ipa": "/kʊd ju ɪkˈspleɪn ðiz ˈtʃɑrdʒɪz ɑn maɪ bɪl/",
+   "pron": "charges الـ es /ɪz/.",
+   "grammar": "explain + شيء: يشرح حاجة.",
+   "usage": "لما تلاقي رسوم مش فاهمها.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-039",
+   "en": "What is the maximum I can withdraw per day?",
+   "ar": "أقصى مبلغ أقدر أسحبه في اليوم كام؟",
+   "ipa": "/wʌt ɪz ðə ˈmæksɪməm aɪ kæn wɪðˈdrɔ pər deɪ/",
+   "pron": "maximum الضغط على max.",
+   "grammar": "the maximum I can + فعل: أقصى حاجة أقدر أعملها.",
+   "usage": "قبل ما تحتاج مبلغ كبير كاش.",
+   "level": "B1"
+  },
+  {
+   "id": "money-new-040",
+   "en": "Can I pay the rest by card?",
+   "ar": "أقدر أدفع الباقي بالكارت؟",
+   "ipa": "/kæn aɪ peɪ ðə rest baɪ kɑrd/",
+   "pron": "rest /rest/ هنا معناها «الباقي».",
+   "grammar": "pay the rest: يدفع الباقي.",
+   "usage": "لما الكاش اللي معاك مش كفاية.",
+   "level": "A2"
+  }
+ ]
+}

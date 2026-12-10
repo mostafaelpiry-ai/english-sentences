@@ -1,0 +1,398 @@
+{
+ "topic": "emergency",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand",
+ "sentences": [
+  {
+   "id": "emergency-new-001",
+   "en": "Call an ambulance, please. It is an emergency.",
+   "ar": "اتصلوا بالإسعاف لو سمحت. دي حالة طوارئ.",
+   "ipa": "/kɔl ən ˈæmbjələns pliz ɪt ɪz ən ɪˈmɜrdʒənsi/",
+   "pron": "ambulance الضغط على am، والـ u خفيفة.",
+   "grammar": "It is an emergency: جملة ثابتة للإبلاغ عن خطر.",
+   "usage": "أول جملة تقولها في أي خطر صحي.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-002",
+   "en": "Someone has fainted. We need help now.",
+   "ar": "فيه حد غاب عن الوعي. محتاجين مساعدة دلوقتي.",
+   "ipa": "/ˈsʌmwʌn hæz ˈfeɪntɪd wi nid help naʊ/",
+   "pron": "fainted /ˈfeɪntɪd/ الـ ed /ɪd/.",
+   "grammar": "has fainted: حصل دلوقتي وأثره مستمر.",
+   "usage": "في الشارع أو الشغل.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-003",
+   "en": "There is a fire on the third floor.",
+   "ar": "فيه حريقة في الدور التالت.",
+   "ipa": "/ðer ɪz ə faɪər ɑn ðə θɜrd flɔr/",
+   "pron": "third /θɜrd/ بالـ th.",
+   "grammar": "There is + اسم: الإبلاغ عن وجود شيء.",
+   "usage": "في فندق أو عمارة.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-004",
+   "en": "My friend is bleeding. What should I do?",
+   "ar": "صاحبي بينزف. أعمل إيه؟",
+   "ipa": "/maɪ frend ɪz ˈblidɪŋ wʌt ʃʊd aɪ du/",
+   "pron": "bleeding الضغط على blee.",
+   "grammar": "is + فعل ing: حاصل دلوقتي.",
+   "usage": "لما تحتاج تعرف الخطوة الأولى.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-005",
+   "en": "He fell and he cannot stand up.",
+   "ar": "وقع ومش قادر يقف.",
+   "ipa": "/hi fel ænd hi kænɑt stænd ʌp/",
+   "pron": "fell /fel/ ماضي fall، والضغط على stand.",
+   "grammar": "cannot + فعل: مش قادر.",
+   "usage": "لما حد يقع في الشارع أو السلم.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-006",
+   "en": "She is having an allergic reaction to nuts.",
+   "ar": "عندها حساسية من المكسرات وبتتفاعل دلوقتي.",
+   "ipa": "/ʃi ɪz ˈhævɪŋ ən əˈlɜrdʒɪk riˈækʃən tu nʌts/",
+   "pron": "reaction الضغط على ac.",
+   "grammar": "an allergic reaction to + حاجة: تفاعل تحسسي من.",
+   "usage": "في مطعم أو بعد أكل.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-007",
+   "en": "Is there a hospital near here?",
+   "ar": "فيه مستشفى قريب من هنا؟",
+   "ipa": "/ɪz ðer ə ˈhɑspɪtl nɪr hɪr/",
+   "pron": "hospital /ˈhɑspɪtl/ الـ tal خفيفة.",
+   "grammar": "Is there: سؤال وجود.",
+   "usage": "لما تحتاج مستشفى بسرعة.",
+   "level": "A1"
+  },
+  {
+   "id": "emergency-new-008",
+   "en": "I lost my passport. Where is the police station?",
+   "ar": "ضعت جواز سفري. قسم الشرطة فين؟",
+   "ipa": "/aɪ lɔst maɪ ˈpæspɔrt wer ɪz ðə pəˈlis ˈsteɪʃən/",
+   "pron": "police الضغط على lice.",
+   "grammar": "I lost + شيء: ضيّعت حاجة.",
+   "usage": "أول خطوة بعد فقدان الجواز.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-009",
+   "en": "My phone was stolen on the metro.",
+   "ar": "تليفوني اتسرق في المترو.",
+   "ipa": "/maɪ foʊn wəz ˈstoʊlən ɑn ðə ˈmetroʊ/",
+   "pron": "stolen /ˈstoʊlən/ الضغط على sto.",
+   "grammar": "was stolen: اتسرق (مبني للمجهول).",
+   "usage": "لما تعمل محضر في القسم.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-010",
+   "en": "Could you call the police, please?",
+   "ar": "ممكن تتصلي بالبوليس؟",
+   "ipa": "/kʊd ju kɔl ðə pəˈlis pliz/",
+   "pron": "police الـ o /ə/ خفيفة.",
+   "grammar": "Could you + فعل: طلب مهذب.",
+   "usage": "لما حد يعتدي عليك أو يسرقك.",
+   "level": "A1"
+  },
+  {
+   "id": "emergency-new-011",
+   "en": "I do not feel well. Can I sit down?",
+   "ar": "مش حاسس إنّي كويس. ممكن أقعد؟",
+   "ipa": "/aɪ du nɑt fil wel kæn aɪ sɪt daʊn/",
+   "pron": "feel well: الإحساس العام بالصحة.",
+   "grammar": "Can I + فعل: طلب إذن.",
+   "usage": "لو دايخ في مكان زحمة.",
+   "level": "A1"
+  },
+  {
+   "id": "emergency-new-012",
+   "en": "I need to see a doctor as soon as possible.",
+   "ar": "محتاج أشوف دكتور في أسرع وقت.",
+   "ipa": "/aɪ nid tu si ə ˈdɑktər əz sun əz ˈpɑsəbl/",
+   "pron": "as soon as possible بتتقال سريعة زي «أز سون أز بوسبل».",
+   "grammar": "as soon as possible: في أسرع وقت.",
+   "usage": "في الطوارئ أو الصيدلية.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-013",
+   "en": "He is not breathing. Please hurry.",
+   "ar": "مش بيتنفس. بسرعة لو سمحت.",
+   "ipa": "/hi ɪz nɑt ˈbriðɪŋ pliz ˈhɜri/",
+   "pron": "breathing الضغط على brea.",
+   "grammar": "is not + ing: نفي لحالة حاصلة دلوقتي.",
+   "usage": "في حالة خطر شديدة.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-014",
+   "en": "Where is the nearest pharmacy that is open now?",
+   "ar": "أقرب صيدلية مفتوحة دلوقتي فين؟",
+   "ipa": "/wer ɪz ðə ˈnɪrɪst ˈfɑrməsi ðæt ɪz ˈoʊpən naʊ/",
+   "pron": "pharmacy الضغط على phar.",
+   "grammar": "that is open now: جملة وصف للصيدلية.",
+   "usage": "بالليل لما الصيدليات تقفل.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-015",
+   "en": "My wallet was stolen. I need a police report.",
+   "ar": "محفظتي اتسرقت. محتاج محضر شرطة.",
+   "ipa": "/maɪ ˈwɑlɪt wəz ˈstoʊlən aɪ nid ə pəˈlis rɪˈpɔrt/",
+   "pron": "wallet الضغط على wal.",
+   "grammar": "a police report: محضر شرطة.",
+   "usage": "للتأمين أو للسفارة.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-016",
+   "en": "There has been an accident on the road.",
+   "ar": "فيه حادثة على الطريق.",
+   "ipa": "/ðer hæz bɪn ən ˈæksɪdənt ɑn ðə roʊd/",
+   "pron": "accident الضغط على ac والـ c /k/.",
+   "grammar": "There has been: حصل (خبر عن حادثة).",
+   "usage": "لما تبلغ عن حادثة مرور.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-017",
+   "en": "I am diabetic. I need something sweet now.",
+   "ar": "عندي سكر. محتاج حاجة سكرية دلوقتي.",
+   "ipa": "/aɪ æm ˌdaɪəˈbetɪk aɪ nid ˈsʌmθɪŋ swit naʊ/",
+   "pron": "diabetic أربع مقاطع والضغط على bet.",
+   "grammar": "I am + صفة: وصف حالة صحية.",
+   "usage": "لو هبوط سكر وأنت برا البيت.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-018",
+   "en": "She cut her hand and it will not stop bleeding.",
+   "ar": "جرحت إيدها والنزيف مش بيقف.",
+   "ipa": "/ʃi kʌt hɜr hænd ænd ɪt wɪl nɑt stɑp ˈblidɪŋ/",
+   "pron": "cut /kʌt/ نفس الشكل في الماضي.",
+   "grammar": "will not stop: مش هيقف.",
+   "usage": "في المطبخ أو الشغل.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-019",
+   "en": "Could you help me? I fell down the stairs.",
+   "ar": "ممكن تساعدني؟ وقعت من السلم.",
+   "ipa": "/kʊd ju help mi aɪ fel daʊn ðə sterz/",
+   "pron": "fell /fel/ ماضي fall.",
+   "grammar": "fall down + مكان: يقع من.",
+   "usage": "لما تتعور ومش قادر تقف.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-020",
+   "en": "Is this seat taken? I feel dizzy.",
+   "ar": "المكان ده محجوز؟ حاسس بدوخة.",
+   "ipa": "/ɪz ðɪs sit ˈteɪkən aɪ fil ˈdɪzi/",
+   "pron": "dizzy الضغط على diz.",
+   "grammar": "Is this seat taken: تعبير ثابت.",
+   "usage": "في المترو أو الأتوبيس لو تعبان.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-021",
+   "en": "My son is missing. He was wearing a blue shirt.",
+   "ar": "ابني ضايع. كان لابس قميص أزرق.",
+   "ipa": "/maɪ sʌn ɪz ˈmɪsɪŋ hi wəz ˈwerɪŋ ə blu ʃɜrt/",
+   "pron": "wearing /ˈwerɪŋ/ الضغط على wear.",
+   "grammar": "was wearing: كان لابس (وصف مستمر في الماضي).",
+   "usage": "لما تبلغ البوليس عن طفل ضايع.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-022",
+   "en": "Please send someone to the room immediately.",
+   "ar": "ابعتوا حد للأوضة فورًا لو سمحت.",
+   "ipa": "/pliz send ˈsʌmwʌn tu ðə rum ɪˈmidiətli/",
+   "pron": "immediately أربع مقاطع والضغط على me.",
+   "grammar": "send + شخص + to + مكان: يبعت حد لمكان.",
+   "usage": "في فندق لو حصلت مشكلة كبيرة.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-023",
+   "en": "I cannot move my leg. It hurts a lot.",
+   "ar": "مش قادر أحرك رجلي. بتوجعني جدًا.",
+   "ipa": "/aɪ kænɑt muv maɪ leɡ ɪt hɜrts ə lɑt/",
+   "pron": "hurts /hɜrts/ الـ s بتتنطق.",
+   "grammar": "cannot + فعل: مش قادر.",
+   "usage": "بعد وقعة أو شد عضلي.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-024",
+   "en": "Is there an emergency number I can call?",
+   "ar": "فيه رقم طوارئ أتصل بيه؟",
+   "ipa": "/ɪz ðer ən ɪˈmɜrdʒənsi ˈnʌmbər aɪ kæn kɔl/",
+   "pron": "emergency أربع مقاطع والضغط على mer.",
+   "grammar": "a number I can call: رقم أقدر أتصل بيه.",
+   "usage": "أول ما توصل بلد جديدة.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-025",
+   "en": "The elevator stopped and I am stuck inside.",
+   "ar": "الأسانسير وقف وأنا محبوس جواه.",
+   "ipa": "/ði ˈeləveɪtər stɑpt ænd aɪ æm stʌk ɪnˈsaɪd/",
+   "pron": "stuck /stʌk/ مش /stukt/.",
+   "grammar": "I am stuck: أنا محبوس/عالق.",
+   "usage": "اتصال بالطوارئ أو الاستقبال.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-026",
+   "en": "I need to report a theft at the hotel.",
+   "ar": "عايز أبلّغ عن سرقة في الفندق.",
+   "ipa": "/aɪ nid tu rɪˈpɔrt ə θeft ət ðə hoʊˈtel/",
+   "pron": "theft /θeft/ بالـ th مش /teft/.",
+   "grammar": "report + شيء: يبلّغ عن.",
+   "usage": "في الاستقبال أو القسم.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-027",
+   "en": "Do you have a first aid kit?",
+   "ar": "فيه شنطة إسعافات أولية؟",
+   "ipa": "/du ju hæv ə fɜrst eɪd kɪt/",
+   "pron": "first aid الضغط على first.",
+   "grammar": "a first aid kit: شنطة إسعافات.",
+   "usage": "في أي مكان عام أو فندق.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-028",
+   "en": "My friend needs water and a place to lie down.",
+   "ar": "صاحبي محتاج مية ومكان ينام فيه.",
+   "ipa": "/maɪ frend nidz ˈwɔtər ænd ə pleɪs tu laɪ daʊn/",
+   "pron": "lie down كلمتين والضغط على down.",
+   "grammar": "need + شيء: محتاج حاجة.",
+   "usage": "لما حد يتعب في مكان عام.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-029",
+   "en": "The smoke alarm is going off. Is there a fire?",
+   "ar": "إنذار الدخان شغال. فيه حريقة؟",
+   "ipa": "/ðə smoʊk əˈlɑrm ɪz ˈɡoʊɪŋ ɔf ɪz ðer ə faɪər/",
+   "pron": "alarm الضغط على larm.",
+   "grammar": "is going off: بيرن (إنذار).",
+   "usage": "في فندق أو مبنى.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-030",
+   "en": "I was in a car accident. My shoulder hurts.",
+   "ar": "كنت في حادثة عربية. كتفي بيوجعني.",
+   "ipa": "/aɪ wəz ɪn ə kɑr ˈæksɪdənt maɪ ˈʃoʊldər hɜrts/",
+   "pron": "shoulder /ˈʃoʊldər/ الـ l ساكتة.",
+   "grammar": "was in + حادثة: كنت في.",
+   "usage": "لما البوليس أو التأمين يسألك.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-031",
+   "en": "Could you stay with me until the ambulance comes?",
+   "ar": "ممكن تفضل معايا لحد ما الإسعاف تيجي؟",
+   "ipa": "/kʊd ju steɪ wɪð mi ənˈtɪl ði ˈæmbjələns kʌmz/",
+   "pron": "comes /kʌmz/ الـ s /z/.",
+   "grammar": "until + جملة: لحد ما.",
+   "usage": "لو حد تعبان ومحتاج حد جنبه.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-032",
+   "en": "Can you show me on the map where the police station is?",
+   "ar": "ممكن توريني على الخريطة قسم الشرطة فين؟",
+   "ipa": "/kæn ju ʃoʊ mi ɑn ðə mæp wer ðə pəˈlis ˈsteɪʃən ɪz/",
+   "pron": "map /mæp/ مش /mɑp/.",
+   "grammar": "show me on the map: يوريني على الخريطة.",
+   "usage": "لما تكون تايه أو مش فاهم الاتجاهات.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-033",
+   "en": "I have chest pain and I cannot breathe well.",
+   "ar": "عندي وجع في صدري ومش قادر أتنفس كويس.",
+   "ipa": "/aɪ hæv tʃest peɪn ænd aɪ kænɑt brið wel/",
+   "pron": "chest /tʃest/ مش /kest/.",
+   "grammar": "have + وجع: عندي وجع.",
+   "usage": "حالة طوارئ لازم تروح مستشفى فورًا.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-034",
+   "en": "Please call my emergency contact.",
+   "ar": "اتصلوا بجهة الاتصال في الطوارئ بتاعتي.",
+   "ipa": "/pliz kɔl maɪ ɪˈmɜrdʒənsi ˈkɑntækt/",
+   "pron": "contact الضغط على con.",
+   "grammar": "emergency contact: جهة اتصال للطوارئ.",
+   "usage": "في المستشفى.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-035",
+   "en": "The water is not safe to drink here.",
+   "ar": "المية هنا مش آمنة للشرب.",
+   "ipa": "/ðə ˈwɔtər ɪz nɑt seɪf tu drɪŋk hɪr/",
+   "pron": "safe /seɪf/ مش /sæf/.",
+   "grammar": "safe to + فعل: آمن لـ.",
+   "usage": "في السفر لأماكن جديدة.",
+   "level": "A2"
+  },
+  {
+   "id": "emergency-new-036",
+   "en": "I need help filling this medical form.",
+   "ar": "محتاج مساعدة في تعبئة الفورم الطبي ده.",
+   "ipa": "/aɪ nid help ˈfɪlɪŋ ðɪs ˈmedɪkəl fɔrm/",
+   "pron": "filling الضغط على fill.",
+   "grammar": "help + فعل ing: مساعدة في عمل حاجة.",
+   "usage": "في المستشفى أو العيادة.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-037",
+   "en": "Is it serious? Do I need to stay in hospital?",
+   "ar": "الموضوع خطير؟ محتاج أبات في المستشفى؟",
+   "ipa": "/ɪz ɪt ˈsɪriəs du aɪ nid tu steɪ ɪn ˈhɑspɪtl/",
+   "pron": "serious الضغط على se.",
+   "grammar": "Do I need to + فعل: محتاج أعمل كذا؟",
+   "usage": "لما تسأل الدكتور بعد الكشف.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-038",
+   "en": "My insurance covers emergency treatment.",
+   "ar": "تأميني بيغطي العلاج الطارئ.",
+   "ipa": "/maɪ ɪnˈʃʊrəns ˈkʌvərz ɪˈmɜrdʒənsi ˈtritmənt/",
+   "pron": "insurance الضغط على sur والـ ance خفيفة.",
+   "grammar": "covers + حاجة: بيغطي.",
+   "usage": "لما تعمل محضر في المستشفى.",
+   "level": "B1"
+  },
+  {
+   "id": "emergency-new-039",
+   "en": "Could you write down the address for the driver?",
+   "ar": "ممكن تكتب العنوان للسواق؟",
+   "ipa": "/kʊd ju raɪt daʊn ði əˈdres fər ðə ˈdraɪvər/",
+   "pron": "write down كلمتين والضغط على write.",
+   "grammar": "write down: يكتب حاجة على ورق.",
+   "usage": "لما تكون مش قادر تتكلم أو مش عارف المكان.",
+   "level": "A2"
+  }
+ ]
+}
