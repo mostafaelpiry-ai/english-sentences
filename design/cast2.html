@@ -3,20 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>كاست الشخصيات الجديد — عيّنة</title>
+<title>كاست الشخصيات — 8 شخصيات + lip-sync</title>
 <style>
   :root{--bg:#0e1419;--card:#161f27;--line:#243141;--ink:#eaf2fb;--muted:#9fb0c2;--accent:#3ddc97}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
-  .wrap{max-width:980px;margin:0 auto;padding:18px 14px 60px}
+  .wrap{max-width:1040px;margin:0 auto;padding:18px 14px 60px}
   h1{font-size:19px;margin:6px 0 2px}
   h2{font-size:15px;margin:26px 0 10px;color:var(--accent)}
   p.sub{color:var(--muted);font-size:13px;margin:0 0 12px}
-  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
-  @media (max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
-  .cell{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 6px 10px;text-align:center}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .grid.five{grid-template-columns:repeat(5,1fr)}
+  @media (max-width:760px){.grid{grid-template-columns:repeat(2,1fr)}.grid.five{grid-template-columns:repeat(2,1fr)}}
+  .cell{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 6px 10px;text-align:center;cursor:pointer}
+  .cell.pick{border-color:var(--accent)}
   .cell svg{width:100%;height:auto;max-height:230px;display:block}
   .cell .lab{font-size:12px;color:var(--muted);margin-top:2px}
+  .cell .lab b{color:var(--ink)}
   .demo{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
   .demo .stage{flex:0 0 210px}
   .demo .stage svg{width:210px;height:auto;display:block}
@@ -33,18 +36,24 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>ليلى — عيّنة الكاست الجديد</h1>
-  <p class="sub">شخصية كاملة الجسم بأسلوب flat vector، مرسومة SVG جوه الكود، من غير صور خارجية ولا مكتبات. تحت: الخمس حالات + تجربة lip-sync حقيقية على صوت من التطبيق.</p>
+  <h1>كاست الشخصيات — 8 شخصيات كاملة الجسم</h1>
+  <p class="sub">كلها SVG جوه الكود، من غير صور خارجية ولا مكتبات. تحت: الكاست كله، خمس حالات، وتجربة lip-sync حقيقية على صوت من التطبيق. دوس على أي شخصية تشوفها في الهارموني.</p>
 
-  <h2>الخمس حالات</h2>
-  <div class="grid" id="grid"></div>
+  <h2>الكاست</h2>
+  <div class="grid" id="cast"></div>
+
+  <h2>خمس حالات (ليلى)</h2>
+  <div class="grid five" id="grid"></div>
 
   <h2>الشفايف بتتحرك على الصوت فعليًا</h2>
   <div class="demo">
     <div class="stage" id="stage"></div>
     <div class="side">
       <div class="row">
+        <select id="who"></select>
         <select id="clip"></select>
+      </div>
+      <div class="row">
         <button id="play">شغّل</button>
         <button class="ghost" id="stop">وقّف</button>
       </div>
@@ -55,32 +64,47 @@
   </div>
 </div>
 <script type="module">
-import { laylaSVG, mountLipSync } from './cast2.js';
+import { CAST, charSVG, mountLipSync } from './cast2.js';
+
+const IDS = ['layla','kenji','mateo','aisha','david','maria','alex','oliver'];
+
+document.getElementById('cast').innerHTML = IDS.map(id => {
+  const c = CAST[id];
+  return `<div class="cell" data-id="${id}">${charSVG(id,'idle','c-'+id)}<div class="lab"><b>${c.ar}</b> · ${c.en}</div></div>`;
+}).join('');
 
 const STATES = [['idle','واقفة (idle)'],['happy','مبسوطة (happy)'],['sad','زعلانة (sad)'],['think','بتفكر (think)'],['talk','بتتكلم (talk)']];
 document.getElementById('grid').innerHTML = STATES.map(([s,lab]) =>
-  `<div class="cell">${laylaSVG(s, 's-'+s)}<div class="lab">${lab}</div></div>`).join('');
+  `<div class="cell">${charSVG('layla', s, 's-'+s)}<div class="lab">${lab}</div></div>`).join('');
 
-document.getElementById('stage').innerHTML = laylaSVG('talk', 'demo-cast');
-const svg = document.querySelector('#stage svg');
+const stage = document.getElementById('stage');
 const au = document.getElementById('au');
 const bar = document.getElementById('bar');
+const who = document.getElementById('who');
+const clip = document.getElementById('clip');
+let current = 'layla', lip = null;
+
+function renderStage() {
+  stage.innerHTML = charSVG(current, 'talk', 'demo-cast');
+  lip = mountLipSync(stage.querySelector('svg'), au);
+}
+
+who.innerHTML = IDS.map(id => `<option value="${id}">${CAST[id].ar}</option>`).join('');
+who.onchange = () => { current = who.value; renderStage(); };
 
 const CLIPS = [
   ['../audio/sara/greetings/greetings-001.m4a','Good morning. (سارة)'],
   ['../audio/sara/market/market-002.m4a','That is too expensive. (سارة)'],
   ['../audio/adam/work/work-010.m4a','آدم — جملة من الشغل']
 ];
-const sel = document.getElementById('clip');
-sel.innerHTML = CLIPS.map(([p,l])=>`<option value="${p}">${l}</option>`).join('');
+clip.innerHTML = CLIPS.map(([p,l])=>`<option value="${p}">${l}</option>`).join('');
 au.src = CLIPS[0][0];
-sel.onchange = () => { au.pause(); au.src = sel.value; au.load(); };
+clip.onchange = () => { au.pause(); au.src = clip.value; au.load(); };
 
-const lip = mountLipSync(svg, au);
+renderStage();
 document.getElementById('play').onclick = () => { au.currentTime = 0; au.play(); };
 document.getElementById('stop').onclick = () => au.pause();
 
-/* مقياس بسيط جانبًا للمعاينة */
 const AC = window.AudioContext || window.webkitAudioContext;
 let ctx, an, buf, raf;
 function meterStart(){
