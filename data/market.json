@@ -242,6 +242,406 @@
       "grammar": "the rest = الباقي.",
       "usage": "طريقة ودّية لإنهاء البيع.",
       "level": "A2"
+    },
+    {
+      "id": "market-025",
+      "en": "The mint looks fresh today.",
+      "ar": "النعناع شكله طازة النهاردة.",
+      "ipa": "/ðə mɪnt lʊks frɛʃ təˈdeɪ/",
+      "pron": "mint /mɪnt/ فيها /ɪ/ قصيرة وآخرها /nt/.",
+      "grammar": "looks + صفة = شكله إيه؛ today ظرف وقت في الآخر.",
+      "usage": "وانت بتشتري خضرة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-026",
+      "en": "Give me a bunch of parsley, please.",
+      "ar": "هات باقة بقدونس، لو سمحت.",
+      "ipa": "/ɡɪv mi ə bʌntʃ əv ˈpɑrsli pliz/",
+      "pron": "bunch /bʌntʃ/ فيها /ʌ/ و/tʃ/؛ parsley /ˈpɑrsli/ الضغط على PARS.",
+      "grammar": "a bunch of + اسم = باقة من.",
+      "usage": "عند الخضري.",
+      "level": "A2"
+    },
+    {
+      "id": "market-027",
+      "en": "Do you have smaller lemons?",
+      "ar": "عندك ليمون أصغر؟",
+      "ipa": "/du ju hæv ˈsmɔlɚ ˈlɛmənz/",
+      "pron": "smaller /ˈsmɔlɚ/ فيها /ɔ/ مدوّرة وآخرها /ɚ/.",
+      "grammar": "smaller = أصغر، صيغة مقارنة من small.",
+      "usage": "لما الليمون يبقى كبير على اللي عايزه.",
+      "level": "A2"
+    },
+    {
+      "id": "market-028",
+      "en": "These mangoes are sweet and cheap.",
+      "ar": "المانجا دي حلوة ورخيصة.",
+      "ipa": "/ðiz ˈmæŋɡoʊz ɑr swit ən tʃip/",
+      "pron": "mangoes /ˈmæŋɡoʊz/ فيها /ŋ/ و/oʊ/؛ cheap /tʃip/ فيها /tʃ/.",
+      "grammar": "صفة + and + صفة؛ جمع mango بيتكتب mangoes.",
+      "usage": "وانت بتفاصل في الفاكهة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-029",
+      "en": "How much is that watermelon?",
+      "ar": "البطيخة دي بكام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ðæt ˈwɔtɚmɛlən/",
+      "pron": "watermelon /ˈwɔtɚmɛlən/ الضغط على WA، والـt في النص خفيفة.",
+      "grammar": "How much للسعر مع الاسم المفرد.",
+      "usage": "في سوق الفاكهة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-030",
+      "en": "I want a kilo of onions and half a kilo of garlic.",
+      "ar": "عايز كيلو بصل ونص كيلو توم.",
+      "ipa": "/aɪ wɑnt ə ˈkiloʊ əv ˈʌnjənz ən hæf ə ˈkiloʊ əv ˈɡɑrlɪk/",
+      "pron": "onions /ˈʌnjənz/ فيها /ʌ/؛ garlic /ˈɡɑrlɪk/ الضغط على GAR.",
+      "grammar": "a kilo of + اسم = كيلو من.",
+      "usage": "قايمة مشتريات البيت.",
+      "level": "A2"
+    },
+    {
+      "id": "market-031",
+      "en": "Are the potatoes local or imported?",
+      "ar": "البطاطس دي بلدي ولا مستوردة؟",
+      "ipa": "/ɑr ðə pəˈteɪtoʊz ˈloʊkəl ɔr ɪmˈpɔrtɪd/",
+      "pron": "potatoes /pəˈteɪtoʊz/ الضغط على TA؛ imported /ɪmˈpɔrtɪd/ الضغط على POR.",
+      "grammar": "or في السؤال = ولا، للاختيار بين اتنين.",
+      "usage": "وانت بتسأل عن المصدر.",
+      "level": "A2"
+    },
+    {
+      "id": "market-032",
+      "en": "Can you clean the fish for me?",
+      "ar": "ممكن تنضّف لي السمك؟",
+      "ipa": "/kən ju klin ðə fɪʃ fɚ mi/",
+      "pron": "fish /fɪʃ/ فيها /ɪ/ قصيرة و/ʃ/ في الآخر.",
+      "grammar": "for me = عشاني، بتيجي في آخر الطلب.",
+      "usage": "عند بياع السمك.",
+      "level": "A2"
+    },
+    {
+      "id": "market-033",
+      "en": "I need a kilo of beef for the grill.",
+      "ar": "محتاج كيلو لحمة للشوي.",
+      "ipa": "/aɪ nid ə ˈkiloʊ əv bif fɚ ðə ɡrɪl/",
+      "pron": "beef /bif/ فيها /i/ طويلة، عكس /bɪf/.",
+      "grammar": "for + الغرض = عشان.",
+      "usage": "عند الجزار.",
+      "level": "A2"
+    },
+    {
+      "id": "market-034",
+      "en": "Is the chicken fresh or frozen?",
+      "ar": "الفراخ دي طازة ولا مجمّدة؟",
+      "ipa": "/ɪz ðə ˈtʃɪkɪn frɛʃ ɔr ˈfroʊzən/",
+      "pron": "chicken /ˈtʃɪkɪn/ فيها /tʃ/؛ frozen /ˈfroʊzən/ الضغط على FRO.",
+      "grammar": "is + صفتين = سؤال اختيار.",
+      "usage": "وانت بتشتري فراخ.",
+      "level": "A2"
+    },
+    {
+      "id": "market-035",
+      "en": "Cut it into small pieces, please.",
+      "ar": "قطّعها قطع صغيرة، لو سمحت.",
+      "ipa": "/kʌt ɪt ˈɪntu smɔl ˈpisɪz pliz/",
+      "pron": "pieces /ˈpisɪz/ فيها /i/ طويلة وآخرها /ɪz/.",
+      "grammar": "cut + into + حاجة = يقطعها لإيه.",
+      "usage": "مع الجزار أو السمّاك.",
+      "level": "A2"
+    },
+    {
+      "id": "market-036",
+      "en": "Weigh it again, please.",
+      "ar": "زِنها تاني، لو سمحت.",
+      "ipa": "/weɪ ɪt əˈɡɛn pliz/",
+      "pron": "weigh /weɪ/ الـgh ساكنة خالص.",
+      "grammar": "فعل + again = تاني.",
+      "usage": "لما تشك في الوزن.",
+      "level": "A2"
+    },
+    {
+      "id": "market-037",
+      "en": "The scale shows more than a kilo.",
+      "ar": "الميزان بيقول أكتر من كيلو.",
+      "ipa": "/ðə skeɪl ʃoʊz mɔr ðən ə ˈkiloʊ/",
+      "pron": "scale /skeɪl/ فيها /eɪ/؛ shows /ʃoʊz/ فيها /ʃ/.",
+      "grammar": "more than = أكتر من، للمقارنة.",
+      "usage": "وانت بتتكلم مع البياع.",
+      "level": "A2"
+    },
+    {
+      "id": "market-038",
+      "en": "Do you have fresh bread?",
+      "ar": "عندك عيش طازة؟",
+      "ipa": "/du ju hæv frɛʃ brɛd/",
+      "pron": "bread /brɛd/ فيها /ɛ/، ومش /brid/.",
+      "grammar": "fresh صفة قبل الاسم.",
+      "usage": "في المخبز.",
+      "level": "A2"
+    },
+    {
+      "id": "market-039",
+      "en": "How much is a tray of eggs?",
+      "ar": "طبق البيض بكام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ə treɪ əv ɛɡz/",
+      "pron": "tray /treɪ/ فيها /eɪ/؛ eggs /ɛɡz/ آخرها /ɡz/.",
+      "grammar": "a tray of + جمع = طبق من.",
+      "usage": "في البقالة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-040",
+      "en": "I'll take a quarter kilo of cheese.",
+      "ar": "هاخد ربع كيلو جبنة.",
+      "ipa": "/aɪl teɪk ə ˈkwɔrtɚ ˈkiloʊ əv tʃiz/",
+      "pron": "quarter /ˈkwɔrtɚ/ الضغط على QUAR؛ cheese /tʃiz/ فيها /tʃ/.",
+      "grammar": "I'll take = هاخد، قرار في نفس اللحظة.",
+      "usage": "في البقالة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-041",
+      "en": "Is the milk full fat or light?",
+      "ar": "اللبن كامل الدسم ولا خفيف؟",
+      "ipa": "/ɪz ðə mɪlk fʊl fæt ɔr laɪt/",
+      "pron": "full /fʊl/ فيها /ʊ/ قصيرة؛ light /laɪt/ فيها /aɪ/.",
+      "grammar": "الاسم + صفتين للاختيار.",
+      "usage": "وانت بتشتري لبن.",
+      "level": "A2"
+    },
+    {
+      "id": "market-042",
+      "en": "Do you sell olive oil by the liter?",
+      "ar": "بتبيعوا زيت زيتون باللتر؟",
+      "ipa": "/du ju sɛl ˈɑlɪv ɔɪl baɪ ðə ˈlitɚ/",
+      "pron": "olive /ˈɑlɪv/ الضغط على OL؛ liter /ˈlitɚ/ الضغط على LI.",
+      "grammar": "by the + وحدة = بالوحدة.",
+      "usage": "في البقالة أو عند العطار.",
+      "level": "A2"
+    },
+    {
+      "id": "market-043",
+      "en": "Give me a bottle of water, please.",
+      "ar": "هات إزازة مية، لو سمحت.",
+      "ipa": "/ɡɪv mi ə ˈbɑtəl əv ˈwɔtɚ pliz/",
+      "pron": "bottle /ˈbɑtəl/ الـt في النص خفيفة؛ water /ˈwɔtɚ/.",
+      "grammar": "a bottle of + اسم = إزازة من.",
+      "usage": "في أي كشك.",
+      "level": "A2"
+    },
+    {
+      "id": "market-044",
+      "en": "I need rice, pasta and sugar.",
+      "ar": "محتاج رز ومكرونة وسكر.",
+      "ipa": "/aɪ nid raɪs ˈpɑstə ən ˈʃʊɡɚ/",
+      "pron": "sugar /ˈʃʊɡɚ/ فيها /ʃ/ ومش /s/.",
+      "grammar": "قايمة أسماء مفصولة بفاصلة وand.",
+      "usage": "قايمة مشتريات البيت.",
+      "level": "A2"
+    },
+    {
+      "id": "market-045",
+      "en": "Where is the butcher?",
+      "ar": "الجزار فين؟",
+      "ipa": "/wɛr ɪz ðə ˈbʊtʃɚ/",
+      "pron": "butcher /ˈbʊtʃɚ/ فيها /ʊ/ و/tʃ/.",
+      "grammar": "Where is = فين، للسؤال عن المكان.",
+      "usage": "في السوق.",
+      "level": "A2"
+    },
+    {
+      "id": "market-046",
+      "en": "The fruit here is cheaper than the shop.",
+      "ar": "الفاكهة هنا أرخص من المحل.",
+      "ipa": "/ðə frut hɪr ɪz ˈtʃipɚ ðən ðə ʃɑp/",
+      "pron": "fruit /frut/ فيها /u/ طويلة؛ cheaper /ˈtʃipɚ/.",
+      "grammar": "cheaper than = أرخص من.",
+      "usage": "وانت بتقارن الأسعار.",
+      "level": "A2"
+    },
+    {
+      "id": "market-047",
+      "en": "Can I taste one before I buy?",
+      "ar": "ممكن أدوق واحدة قبل ما أشتري؟",
+      "ipa": "/kən aɪ teɪst wʌn bɪˈfɔr aɪ baɪ/",
+      "pron": "taste /teɪst/ فيها /eɪ/؛ before /bɪˈfɔr/.",
+      "grammar": "before + جملة = قبل ما.",
+      "usage": "مع الفاكهة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-048",
+      "en": "That bag of oranges is too heavy.",
+      "ar": "كيس البرتقان ده تقيل أوي.",
+      "ipa": "/ðæt bæɡ əv ˈɔrɪndʒɪz ɪz tu ˈhɛvi/",
+      "pron": "oranges /ˈɔrɪndʒɪz/ فيها /ɔ/ و/dʒ/؛ heavy /ˈhɛvi/.",
+      "grammar": "too + صفة = أكتر من اللازم.",
+      "usage": "لما تحتاج حد يساعدك.",
+      "level": "A2"
+    },
+    {
+      "id": "market-049",
+      "en": "How much for the whole box?",
+      "ar": "الصندوق كله بكام؟",
+      "ipa": "/haʊ mʌtʃ fɚ ðə hoʊl bɑks/",
+      "pron": "whole /hoʊl/ الـw ساكنة؛ box /bɑks/.",
+      "grammar": "whole = كله، بتيجي قبل الاسم.",
+      "usage": "لما تشتري بالجملة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-050",
+      "en": "I will take three kilos then.",
+      "ar": "يبقى هاخد تلاتة كيلو.",
+      "ipa": "/aɪ wɪl teɪk θri ˈkiloʊz ðɛn/",
+      "pron": "three /θri/ فيها /θ/؛ kilos /ˈkiloʊz/.",
+      "grammar": "then في الآخر = يبقى/في الحالة دي.",
+      "usage": "بعد ما تسمع السعر.",
+      "level": "A2"
+    },
+    {
+      "id": "market-051",
+      "en": "Do you have a smaller bag?",
+      "ar": "عندك كيس أصغر؟",
+      "ipa": "/du ju hæv ə ˈsmɔlɚ bæɡ/",
+      "pron": "smaller /ˈsmɔlɚ/؛ bag /bæɡ/ بـa مفتوحة.",
+      "grammar": "صفة المقارنة بتيجي قبل الاسم.",
+      "usage": "لما الكيس يبقى كبير.",
+      "level": "A2"
+    },
+    {
+      "id": "market-052",
+      "en": "The market is busy on Friday morning.",
+      "ar": "السوق زحمة صباح الجمعة.",
+      "ipa": "/ðə ˈmɑrkɪt ɪz ˈbɪzi ɑn ˈfraɪdeɪ ˈmɔrnɪŋ/",
+      "pron": "market /ˈmɑrkɪt/ الضغط على MAR؛ busy /ˈbɪzi/.",
+      "grammar": "on + يوم = في اليوم ده.",
+      "usage": "لما تخطط للنزول.",
+      "level": "A2"
+    },
+    {
+      "id": "market-053",
+      "en": "Which stall sells good strawberries?",
+      "ar": "أنه كشك بيبيع فراولة حلوة؟",
+      "ipa": "/wɪtʃ stɔl sɛlz ɡʊd ˈstrɔbɛriz/",
+      "pron": "stall /stɔl/ فيها /ɔ/؛ strawberries /ˈstrɔbɛriz/.",
+      "grammar": "Which + اسم = أنه واحد.",
+      "usage": "وانت بتسأل حد في السوق.",
+      "level": "A2"
+    },
+    {
+      "id": "market-054",
+      "en": "I am looking for fresh dates.",
+      "ar": "بدوّر على بلح طازة.",
+      "ipa": "/aɪm ˈlʊkɪŋ fɚ frɛʃ deɪts/",
+      "pron": "dates /deɪts/ فيها /eɪ/؛ looking /ˈlʊkɪŋ/.",
+      "grammar": "look for = يدوّر على.",
+      "usage": "في موسم البلح.",
+      "level": "A2"
+    },
+    {
+      "id": "market-055",
+      "en": "Please put the meat in a separate bag.",
+      "ar": "حطّ اللحمة في كيس منفصل، لو سمحت.",
+      "ipa": "/pliz pʊt ðə mit ɪn ə ˈsɛpərət bæɡ/",
+      "pron": "separate (صفة) /ˈsɛpərət/ آخرها /ət/ مش /eɪt/.",
+      "grammar": "in a separate bag = في كيس لوحده.",
+      "usage": "عشان ميسيحش على الخضار.",
+      "level": "A2"
+    },
+    {
+      "id": "market-056",
+      "en": "Can you keep my bag behind the counter?",
+      "ar": "ممكن تسيب شنطتي ورا الكاونتر؟",
+      "ipa": "/kən ju kip maɪ bæɡ bɪˈhaɪnd ðə ˈkaʊntɚ/",
+      "pron": "behind /bɪˈhaɪnd/؛ counter /ˈkaʊntɚ/ فيها /aʊ/.",
+      "grammar": "keep + حاجة + مكان = تسيبها فين.",
+      "usage": "لما تحتاج إيدك فاضية.",
+      "level": "A2"
+    },
+    {
+      "id": "market-057",
+      "en": "I forgot my wallet at home.",
+      "ar": "نسيت محفظتي في البيت.",
+      "ipa": "/aɪ fɚˈɡɑt maɪ ˈwɑlɪt æt hoʊm/",
+      "pron": "forgot /fɚˈɡɑt/ الضغط على GOT؛ wallet /ˈwɑlɪt/.",
+      "grammar": "forget + حاجة + at + مكان.",
+      "usage": "لما تحتاج تدفع ومفيش فلوس.",
+      "level": "A2"
+    },
+    {
+      "id": "market-058",
+      "en": "Write the price on the bag, please.",
+      "ar": "اكتب السعر على الكيس، لو سمحت.",
+      "ipa": "/raɪt ðə praɪs ɑn ðə bæɡ pliz/",
+      "pron": "write /raɪt/ الـw ساكنة؛ price /praɪs/.",
+      "grammar": "write + حاجة + on + مكان.",
+      "usage": "لما تشتري حاجات كتير.",
+      "level": "A2"
+    },
+    {
+      "id": "market-059",
+      "en": "That is a fair price.",
+      "ar": "ده سعر معقول.",
+      "ipa": "/ðæt ɪz ə fɛr praɪs/",
+      "pron": "fair /fɛr/ فيها /ɛ/؛ price /praɪs/.",
+      "grammar": "a + صفة + اسم = وصف للسعر.",
+      "usage": "لما توافق على السعر.",
+      "level": "A2"
+    },
+    {
+      "id": "market-060",
+      "en": "I will buy more next time.",
+      "ar": "هشتري أكتر المرة الجاية.",
+      "ipa": "/aɪ wɪl baɪ mɔr nɛkst taɪm/",
+      "pron": "buy /baɪ/ فيها /aɪ/؛ next /nɛkst/ آخرها /kst/.",
+      "grammar": "more = أكتر، مع الأسماء.",
+      "usage": "لما تعجبك البضاعة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-061",
+      "en": "The vegetables are cheaper at the end of the day.",
+      "ar": "الخضار بتبقى أرخص آخر اليوم.",
+      "ipa": "/ðə ˈvɛdʒtəbəlz ɑr ˈtʃipɚ æt ði ɛnd əv ðə deɪ/",
+      "pron": "vegetables /ˈvɛdʒtəbəlz/ الضغط على VEG.",
+      "grammar": "at the end of = في آخر.",
+      "usage": "نصيحة شراء.",
+      "level": "A2"
+    },
+    {
+      "id": "market-062",
+      "en": "Do you have any discount today?",
+      "ar": "فيه خصم النهاردة؟",
+      "ipa": "/du ju hæv ˈɛni ˈdɪskaʊnt təˈdeɪ/",
+      "pron": "discount /ˈdɪskaʊnt/ الضغط على DIS.",
+      "grammar": "any في السؤال = أي.",
+      "usage": "لما تشتري حاجات كتير.",
+      "level": "A2"
+    },
+    {
+      "id": "market-063",
+      "en": "I need everything for a salad.",
+      "ar": "محتاج كل حاجة للسلطة.",
+      "ipa": "/aɪ nid ˈɛvriθɪŋ fɚ ə ˈsæləd/",
+      "pron": "everything /ˈɛvriθɪŋ/ فيها /θ/؛ salad /ˈsæləd/.",
+      "grammar": "everything = كل حاجة، كلمة واحدة.",
+      "usage": "في الخضري.",
+      "level": "A2"
+    },
+    {
+      "id": "market-064",
+      "en": "Can I pay with my phone?",
+      "ar": "ممكن أدفع بالموبايل؟",
+      "ipa": "/kən aɪ peɪ wɪð maɪ foʊn/",
+      "pron": "pay /peɪ/ فيها /eɪ/؛ phone /foʊn/ فيها /oʊ/.",
+      "grammar": "pay with = يدفع بـ.",
+      "usage": "لما الكاش يخلص.",
+      "level": "A2"
     }
   ]
 }
