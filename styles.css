@@ -647,3 +647,29 @@ input[type=range]{accent-color:var(--accent)}
 .qr-score{display:flex;direction:ltr;align-items:center;justify-content:center;gap:2px}
 .qr-score .oc-check{width:26px;height:26px;margin-inline-end:6px}
 .qr-of{font-size:20px;opacity:.75;font-weight:700}
+
+.mascot-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.mascot{width:74px;height:74px;flex:0 0 74px;overflow:visible}
+.mascot.small{width:34px;height:34px;flex:0 0 34px}
+.mascot-line{margin:0;font-size:12.5px;color:var(--muted);line-height:1.7}
+.m-head{fill:var(--accent);fill-opacity:.16;stroke:var(--accent);stroke-width:3}
+.m-wing{fill:none;stroke:var(--accent);stroke-width:3;stroke-linecap:round;stroke-opacity:.8}
+.m-eye{fill:#0a1016;stroke:var(--accent);stroke-width:2;transform-origin:center;animation:mBlink 5s ease-in-out infinite}
+.m-pupil{fill:var(--accent)}
+.m-beak{fill:var(--accent);fill-opacity:.75}
+.m-shadow{fill:#000;opacity:.22;transform-origin:60px 110px;animation:mShadow 3.6s ease-in-out infinite}
+.m-body{animation:mFloat 3.6s ease-in-out infinite;transform-origin:60px 74px}
+@keyframes mFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes mShadow{0%,100%{transform:scale(1);opacity:.22}50%{transform:scale(.86);opacity:.13}}
+@keyframes mBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
+.mascot.happy .m-body{animation:mHop .6s ease}
+@keyframes mHop{0%,100%{transform:translateY(0)}30%{transform:translateY(-14px)}55%{transform:translateY(2px)}}
+.mascot.sad .m-body{animation:mSway .7s ease}
+@keyframes mSway{0%,100%{transform:rotate(0)}25%{transform:rotate(-7deg)}60%{transform:rotate(7deg)}}
+.mascot.sad .m-beak{fill-opacity:.4}
+.oc-fix{display:flex;align-items:center;gap:6px;text-align:start}
+.mouth.live .jaw{animation:jawMove 2.2s ease-in-out infinite}
+@keyframes jawMove{0%,100%{transform:translateY(0)}45%,60%{transform:translateY(var(--dy,8px))}}
+@media (prefers-reduced-motion: reduce){
+  .m-body,.m-shadow,.m-eye,.mascot.happy .m-body,.mascot.sad .m-body,.mouth.live .jaw{animation:none}
+}

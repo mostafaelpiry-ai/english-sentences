@@ -543,6 +543,7 @@ function renderHome() {
   const pct = total ? Math.round((learned / total) * 100) : 0;
   main.innerHTML = `
     <div class="progress-card">
+      <div class="mascot-row">${mascotSVG('')}<p class="mascot-line">${mascotLine()}</p></div>
       <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
       <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
       <p class="today-line">النهارده: <b id="dueN">${dueToday()}</b> مراجعة · <b id="newN">${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة</p>
@@ -2183,7 +2184,7 @@ function mouthSVG(kind) {
   if (P.lips === 'round') {
     lipLow += `<path d="M272,72 C256,60 232,58 220,66 C236,76 254,78 270,80 Z" fill="${A}" fill-opacity=".34" stroke="${A}" stroke-width="2.8" stroke-linejoin="round"/>`;
   }
-  const jaw = `<g transform="translate(0,${P.dy})">`
+  const jaw = `<g class="jaw" style="--dy:${P.dy}px" transform="translate(0,${P.dy})">`
     + `<path d="${TONGUE[P.tongue]}" fill="${A}" fill-opacity=".55" stroke="${A}" stroke-width="3" stroke-linejoin="round"/>`
     + teeth(96) + lipLow
     + `<circle cx="${P.tip[0]}" cy="${P.tip[1]}" r="5.5" fill="${A}"/>`
@@ -2254,7 +2255,7 @@ async function renderPronDrill(id) {
   };
   main.innerHTML = `
     <div class="pron-tip"><b>الفرق:</b> ${esc(pair.tip)}</div>
-    ${(()=>{const mi = MOUTH_INFO[pair.id] || ['neutral', ''];return `<div class="mouth-card">${mouthSVG(mi[0])}<p class="mouth-cap"><b>شكل الفم:</b> ${esc(mi[1])}</p></div>`;})()}
+    ${(()=>{const mi = MOUTH_INFO[pair.id] || ['neutral', ''];return `<div class="mouth-card">${mouthSVG(mi[0]).replace('class="mouth"', 'class="mouth live"')}<p class="mouth-cap"><b>شكل الفم:</b> ${esc(mi[1])}</p></div>`;})()}
     <div class="bar gram-bar"><i style="width:${Math.round((st.i / total) * 100)}%"></i></div>
     <div class="pron-card">
       <button class="pron-play" id="pronPlay" aria-label="اسمع الكلمة">🔊</button>
@@ -3463,6 +3464,26 @@ function renderQuiz(l) {
 }
 
 
+
+/* ---------- شخصية متحركة (SVG + CSS، من غير مكتبات) ---------- */
+function mascotSVG(cls) {
+  return `<svg class="mascot${cls ? ' ' + cls : ''}" viewBox="0 0 120 120" aria-hidden="true">
+    <ellipse class="m-shadow" cx="60" cy="110" rx="24" ry="4.5"/>
+    <g class="m-body">
+      <path class="m-head" d="M60 12c23 0 39 16 39 38 0 25-17 42-39 42S21 75 21 50c0-22 16-38 39-38z"/>
+      <path class="m-wing" d="M23 62c-7 3-10 9-8 14"/><path class="m-wing" d="M97 62c7 3 10 9 8 14"/>
+      <circle class="m-eye" cx="47" cy="47" r="7.5"/><circle class="m-eye" cx="73" cy="47" r="7.5"/>
+      <circle class="m-pupil" cx="49" cy="48" r="3.2"/><circle class="m-pupil" cx="75" cy="48" r="3.2"/>
+      <path class="m-beak" d="M60 58c6.5 0 11 3.4 11 7.6s-4.5 7.4-11 7.4-11-3.2-11-7.4S53.5 58 60 58z"/>
+    </g>
+  </svg>`;
+}
+function mascotLine() {
+  const t = state.streak.todayCount || 0, g = state.streak.goal || 10;
+  if (t >= g) return 'خلصت هدف النهارده. كمل بكرة وأنا معاك.';
+  if (t > 0) return `فاضل ${g - t} جملة وتبقى خلصت النهارده.`;
+  return 'يلا نبدأ بجملة واحدة، وأنا هوفّه عليك.';
+}
 /* ---------- نتيجة التمرين: عدّاد + علامة بتترسم ---------- */
 function qrScoreHTML(score, total) {
   const perfect = score === total;
@@ -3516,8 +3537,8 @@ function renderLessonOrder(l) {
         ? it.chosen.map((w, j) => `<button class="word oc-chip" data-ci="${j}">${esc(w)}</button>`).join('')
         : '<span class="ph">اسحب الكلمات هنا بالترتيب، أو دوس عليها.</span>'}</div>
       <div class="word-bank oc-bank" data-bank="${i}">${it.bank.map((w, j) => `<button class="word oc-bankchip" data-bi="${j}">${esc(w)}</button>`).join('')}</div>
-      ${it.done === true ? `<p class="oc-done">${ocCheckSVG()} <bdi dir="ltr">${esc(it.en)}</bdi></p>`
-        : it.done === false ? `<p class="oc-fix">الترتيب الصح: <bdi dir="ltr">${esc(it.en)}</bdi></p>`
+      ${it.done === true ? `<p class="oc-done">${ocCheckSVG()}${mascotSVG('happy small')} <bdi dir="ltr">${esc(it.en)}</bdi></p>`
+        : it.done === false ? `<p class="oc-fix">${mascotSVG('sad small')}<span>الترتيب الصح: <bdi dir="ltr">${esc(it.en)}</bdi></span></p>`
         : ''}
       ${it.done !== null ? `<button class="btn ghost oc-reset" data-reset="${i}">جرّب تاني</button>` : ''}
     </div>`).join('');
