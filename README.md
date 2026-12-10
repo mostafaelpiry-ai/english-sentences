@@ -147,3 +147,30 @@ Service worker بيخزّن التطبيق والبيانات للاستخدام
 - `data/index.json` الأول، وبعده المواضيع بتتحمّل عند فتحها وفي الخلفية وقت ما المتصفح فاضي (`requestIdleCallback`).
 - البحث من `search.json` من غير تحميل كل المواضيع، وتفاصيل الجملة بتتحمّل لما تظهر في النتائج.
 - أي قائمة أطول من 40 جملة بتترسم 40 الأول وبعدين بتكمّل مع السكرول (`IntersectionObserver`).
+
+## قسم المقابلات
+
+قسم لوحده جنب المواضيع العادية، مش موضوع جوه `data/`. المحتوى في `data/interview/`:
+
+| القسم | الملف | الحقول |
+| --- | --- | --- |
+| أسئلة (7 أقسام) | `about-you`, `strengths-weaknesses`, `behavioral`, `motivation`, `salary`, `situational`, `questions-to-ask` | `q, ar, ipa, why, answerBasic, answerStrong, answerAr, keyPhrases[], mistakes, followUps[], star, tracks[]` |
+| عبارات | `phrases.json` | `en, ar, ipa, usage` |
+
+- `tracks`: `general · accounting · developer · sales · customer-service`.
+- `star: true` يعني الإجابة تتبني بنظام الموقف/المهمة/الإجراء/النتيجة.
+
+### الأدوات
+1. **فحص**: `node tools/validate-interview.mjs` — كل الحقول موجودة، الأرقام مش مكررة، النص مش مكرر، المسارات صح، والنطق أمريكي. `validate.mjs` بينادى عليه كمان، فالفحص الكبير بيغطيه.
+2. **مسودة**: نفس فورم `tools/generate.mjs` أو أي مسودة بالشكل ده:
+   ```json
+   { "kind": "interview", "category": "about-you", "source": "agent",
+     "questions": [ { "q": "...", "ar": "...", "ipa": "/.../", "why": "...",
+       "answerBasic": "...", "answerStrong": "...", "answerAr": "...",
+       "keyPhrases": ["...", "..."], "mistakes": "...", "followUps": [],
+       "star": false, "tracks": ["general"] } ] }
+   ```
+3. **فحص المسودة**: `node tools/check-draft.mjs data/_drafts/<file>.json` — بيرفض الناقص وبيعلّم على المشتبه في تكراره مع الموجود.
+4. **المراجعة**: `tools/review.html` بيفتح مسودات المقابلات كمان (بيقرا `kind: "interview"`)، وبيصدّر `<category>-accepted.json` بنفس الشكل.
+5. **الدمج**: `node tools/merge.mjs <file>` — بيدّي أرقام `iv-<category>-001` مكمّلة، وبيتجاهل المكرر، ولو الفحص فشل بيرجّع الملف زي ما كان.
+6. `data/interview/index.json` بيتولّد من `build-index.mjs`: عدد كل قسم وعدد كل مسار.

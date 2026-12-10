@@ -48,17 +48,57 @@
 let draft = null;
 let items = [];
 
-const FIELDS = [
-  ['en', 'الإنجليزي', 'en'],
-  ['ar', 'العربي', ''],
-  ['ipa', 'النطق (IPA)', 'en'],
-  ['pron', 'كلمات صعبة', ''],
-  ['grammar', 'القاعدة', ''],
-  ['usage', 'امتى تقولها', ''],
+const SENT_FIELDS = [
+  ['en', 'الإنجليزي', 'en', 'input'],
+  ['ar', 'العربي', '', 'input'],
+  ['ipa', 'النطق (IPA)', 'en', 'input'],
+  ['pron', 'كلمات صعبة', '', 'textarea'],
+  ['grammar', 'القاعدة', '', 'textarea'],
+  ['usage', 'امتى تقولها', '', 'textarea'],
 ];
+
+// أسئلة المقابلات
+const IV_QUESTION_FIELDS = [
+  ['q', 'السؤال بالإنجليزي', 'en', 'input'],
+  ['ar', 'السؤال بالعربي', '', 'input'],
+  ['ipa', 'النطق (IPA)', 'en', 'input'],
+  ['why', 'ليه بيسألوه', '', 'textarea'],
+  ['answerBasic', 'إجابة بسيطة', 'en', 'textarea'],
+  ['answerStrong', 'إجابة قوية', 'en', 'textarea'],
+  ['answerAr', 'شرح الإجابة بالعربي', '', 'textarea'],
+  ['keyPhrases', 'عبارات مفتاحية (بفاصلة)', 'en', 'textarea'],
+  ['mistakes', 'أخطاء شائعة', '', 'textarea'],
+  ['followUps', 'أسئلة متابعة (بفاصلة)', 'en', 'textarea'],
+];
+
+const IV_PHRASE_FIELDS = [
+  ['en', 'العبارة', 'en', 'input'],
+  ['ar', 'المعنى بالعربي', '', 'input'],
+  ['ipa', 'النطق (IPA)', 'en', 'input'],
+  ['usage', 'امتى تقولها', '', 'textarea'],
+];
+
+const TRACKS = [['general', 'عام'], ['accounting', 'محاسبة'], ['developer', 'مبرمج'], ['sales', 'مبيعات'], ['customer-service', 'خدمة عملاء']];
+
+let mode = 'sentence';      // sentence | interview-question | interview-phrase
+let fields = SENT_FIELDS;
 
 function $(s) { return document.querySelector(s); }
 function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+
+function fieldHtml(it, i) {
+  const out = fields.map(([k, label, dir, kind]) => {
+    const raw = it.s[k];
+    const val = Array.isArray(raw) ? raw.join(', ') : (raw == null ? '' : raw);
+    return kind === 'textarea'
+      ? `<label><span>${label}</span><textarea dir="${dir}" data-field="${k}" data-i="${i}">${esc(val)}</textarea></label>`
+      : `<label><span>${label}</span><input dir="${dir}" data-field="${k}" data-i="${i}" value="${esc(val)}"></label>`;
+  }).join('');
+  if (mode !== 'interview-question') return out;
+  const tracks = TRACKS.map(([id, name]) => `<label style="display:inline-flex;gap:6px;align-items:center;margin-inline-end:12px"><input type="checkbox" style="width:auto" data-track="${id}" data-i="${i}"${(it.s.tracks || []).includes(id) ? ' checked' : ''}><span style="margin:0">${name}</span></label>`).join('');
+  return out + `<label><span>المسارات</span><div>${tracks}</div></label>
+    <label style="display:flex;gap:8px;align-items:center"><input type="checkbox" style="width:auto" data-star data-i="${i}"${it.s.star ? ' checked' : ''}><span style="margin:0">ينفع إجابة STAR</span></label>`;
+}
 
 function counts() {
   const ok = items.filter(i => i.status === 'accepted').length;
@@ -80,14 +120,12 @@ function render() {
           <button data-act="reset" data-i="${i}">إرجاع</button>
         </span>
       </div>
-      ${FIELDS.map(([k, label, dir]) => `<label><span>${label}</span>${(k === 'pron' || k === 'grammar' || k === 'usage')
-        ? `<textarea dir="${dir}" data-field="${k}" data-i="${i}">${esc(it.s[k])}</textarea>`
-        : `<input dir="${dir}" data-field="${k}" data-i="${i}" value="${esc(it.s[k])}">`}</label>`).join('')}
-      <label><span>المستوى</span>
+      ${fieldHtml(it, i)}
+      ${mode === 'sentence' ? `<label><span>المستوى</span>
         <select data-field="level" data-i="${i}">
           ${['A1', 'A2', 'B1', 'B2'].map(l => `<option${it.s.level === l ? ' selected' : ''}>${l}</option>`).join('')}
         </select>
-      </label>
+      </label>` : ''}
     </div>`).join('');
   counts();
 }
@@ -95,11 +133,25 @@ function render() {
 function load(text, name) {
   let data;
   try { data = JSON.parse(text); } catch (e) { alert('الملف مش JSON سليم.'); return; }
-  const list = Array.isArray(data) ? data : (data.sentences || []);
-  if (!list.length) { alert('مفيش جمل في الملف.'); return; }
-  draft = { topic: data.topic || '', level: data.level || '', model: data.model || '' };
-  items = list.map(s => ({ s: { ...s }, status: null }));
-  $('#drop').textContent = `مفتوح: ${name} · الموضوع: ${draft.topic || '—'} · ${list.length} جملة`;
+  const isInterview = data.kind === 'interview' || (!!data.category && !data.topic);
+  let list;
+  if (isInterview) {
+    const isPhrases = data.category === 'phrases';
+    mode = isPhrases ? 'interview-phrase' : 'interview-question';
+    fields = isPhrases ? IV_PHRASE_FIELDS : IV_QUESTION_FIELDS;
+    list = (isPhrases ? data.phrases : data.questions) || [];
+    draft = { kind: 'interview', category: data.category, model: data.model || '' };
+  } else {
+    mode = 'sentence';
+    fields = SENT_FIELDS;
+    list = Array.isArray(data) ? data : (data.sentences || []);
+    draft = { topic: data.topic || '', level: data.level || '', model: data.model || '' };
+  }
+  if (!list.length) { alert('مفيش عناصر في الملف.'); return; }
+  items = list.map(s => ({ s: { ...s, tracks: Array.isArray(s.tracks) ? [...s.tracks] : [] }, status: null }));
+  const what = mode === 'sentence' ? 'جملة' : mode === 'interview-phrase' ? 'عبارة' : 'سؤال';
+  const where = draft.kind === 'interview' ? `قسم: ${draft.category}` : `الموضوع: ${draft.topic || '—'}`;
+  $('#drop').textContent = `مفتوح: ${name} · ${where} · ${list.length} ${what}`;
   render();
 }
 
@@ -130,7 +182,26 @@ $('#cards').addEventListener('click', (e) => {
 $('#cards').addEventListener('input', (e) => {
   const t = e.target.closest('[data-field]');
   if (!t) return;
-  items[Number(t.dataset.i)].s[t.dataset.field] = t.value;
+  const it = items[Number(t.dataset.i)];
+  const k = t.dataset.field;
+  if (k === 'keyPhrases' || k === 'followUps') {
+    it.s[k] = t.value.split(',').map(s => s.trim()).filter(Boolean);
+  } else {
+    it.s[k] = t.value;
+  }
+});
+$('#cards').addEventListener('change', (e) => {
+  const tr = e.target.closest('[data-track]');
+  if (tr) {
+    const it = items[Number(tr.dataset.i)];
+    const id = tr.dataset.track;
+    it.s.tracks = it.s.tracks || [];
+    if (tr.checked) { if (!it.s.tracks.includes(id)) it.s.tracks.push(id); }
+    else it.s.tracks = it.s.tracks.filter(x => x !== id);
+    return;
+  }
+  const st = e.target.closest('[data-star]');
+  if (st) { items[Number(st.dataset.i)].s.star = st.checked; }
 });
 $('#cards').addEventListener('change', (e) => {
   const t = e.target.closest('select[data-field]');
@@ -139,16 +210,34 @@ $('#cards').addEventListener('change', (e) => {
 });
 $('#exportBtn').onclick = () => {
   if (!draft) { alert('افتح مسودة الأول.'); return; }
-  const accepted = items.filter(i => i.status === 'accepted').map(i => {
-    const { id, en, ar, ipa, pron, grammar, usage, level } = i.s;
-    return { id: id || null, en, ar, ipa, pron, grammar, usage, level };
-  });
-  if (!accepted.length) { alert('مفيش جمل مقبولة.'); return; }
-  const out = { topic: draft.topic, level: draft.level, model: draft.model, reviewedAt: new Date().toISOString(), sentences: accepted };
+  const ok = items.filter(i => i.status === 'accepted');
+  if (!ok.length) { alert('مفيش عناصر مقبولة.'); return; }
+  let out, fname;
+  if (draft.kind === 'interview') {
+    const isPhrases = mode === 'interview-phrase';
+    const rows = ok.map(i => {
+      if (isPhrases) {
+        const { id, en, ar, ipa, usage } = i.s;
+        return { id: id || null, en, ar, ipa, usage };
+      }
+      const { id, q, ar, ipa, why, answerBasic, answerStrong, answerAr, keyPhrases, mistakes, followUps, star, tracks } = i.s;
+      return { id: id || null, q, ar, ipa, why, answerBasic, answerStrong, answerAr, keyPhrases, mistakes, followUps, star: !!star, tracks };
+    });
+    out = { kind: 'interview', category: draft.category, model: draft.model, reviewedAt: new Date().toISOString() };
+    out[isPhrases ? 'phrases' : 'questions'] = rows;
+    fname = `interview-${draft.category}-accepted.json`;
+  } else {
+    const accepted = ok.map(i => {
+      const { id, en, ar, ipa, pron, grammar, usage, level } = i.s;
+      return { id: id || null, en, ar, ipa, pron, grammar, usage, level };
+    });
+    out = { topic: draft.topic, level: draft.level, model: draft.model, reviewedAt: new Date().toISOString(), sentences: accepted };
+    fname = `${draft.topic || 'draft'}-accepted.json`;
+  }
   const blob = new Blob([JSON.stringify(out, null, 2)], { type: 'application/json' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = `${draft.topic || 'draft'}-accepted.json`;
+  a.download = fname;
   document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
 };

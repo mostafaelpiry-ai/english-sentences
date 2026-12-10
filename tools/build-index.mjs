@@ -55,3 +55,28 @@ for (const topic of topics) {
 }
 writeFileSync(join(dataDir, 'search.json'), JSON.stringify(searchRows));
 console.log(`search.json: ${searchRows.length} rows`);
+
+// فهرس المقابلات: عدد كل قسم وعدد كل مسار
+const ivDir = join(dataDir, 'interview');
+const ivFiles = readdirSync(ivDir).filter(f => f.endsWith('.json') && f !== 'index.json').sort();
+const TRACKS = [
+  ['general', 'عام'], ['accounting', 'محاسبة'], ['developer', 'مبرمج'],
+  ['sales', 'مبيعات'], ['customer-service', 'خدمة عملاء'],
+];
+const ivCats = [];
+const trackCounts = Object.fromEntries(TRACKS.map(([id]) => [id, 0]));
+for (const file of ivFiles) {
+  const c = JSON.parse(readFileSync(join(ivDir, file), 'utf8'));
+  const isPhrases = c.id === 'phrases';
+  const items = (isPhrases ? c.phrases : c.questions) || [];
+  if (!isPhrases) for (const q of items) for (const t of (q.tracks || [])) if (t in trackCounts) trackCounts[t]++;
+  ivCats.push({ id: c.id, title: c.title, titleEn: c.titleEn || '', count: items.length, kind: isPhrases ? 'phrases' : 'questions', file: `data/interview/${file}` });
+}
+const ivTotal = ivCats.reduce((n, c) => n + c.count, 0);
+writeFileSync(join(ivDir, 'index.json'), JSON.stringify({
+  version: 1,
+  total: ivTotal,
+  tracks: TRACKS.map(([id, title]) => ({ id, title, count: trackCounts[id] })),
+  categories: ivCats,
+}, null, 2) + '\n');
+console.log(`interview/index.json: ${ivCats.length} categories, ${ivTotal} items`);

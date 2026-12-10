@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "total": 0,
+  "tracks": [
+    {
+      "id": "general",
+      "title": "عام",
+      "count": 0
+    },
+    {
+      "id": "accounting",
+      "title": "محاسبة",
+      "count": 0
+    },
+    {
+      "id": "developer",
+      "title": "مبرمج",
+      "count": 0
+    },
+    {
+      "id": "sales",
+      "title": "مبيعات",
+      "count": 0
+    },
+    {
+      "id": "customer-service",
+      "title": "خدمة عملاء",
+      "count": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": "about-you",
+      "title": "أسئلة عنك",
+      "titleEn": "About you",
+      "count": 0,
+      "kind": "questions",
+      "file": "data/interview/about-you.json"
+    },
+    {
+      "id": "behavioral",
+      "title": "مواقف وسلوك",
+      "titleEn": "Behavioral",
+      "count": 0,
+      "kind": "questions",
+      "file": "data/interview/behavioral.json"
+    },
+    {
+      "id": "motivation",
+      "title": "الدافع والوظيفة",
+      "titleEn": "Motivation",
+      "count": 0,
+      "kind": "questions",
+      "file": "data/interview/motivation.json"
+    },
+    {
+      "id": "phrases",
+      "title": "عبارات المقابلة",
+      "titleEn": "Interview phrases",
+      "count": 0,
+      "kind": "phrases",
+      "file": "data/interview/phrases.json"
+    },
+    {
+      "id": "questions-to-ask",
+      "title": "أسئلة تسألها",
+      "titleEn": "Questions to ask",
+      "count": 0,
+      "kind": "questions",
+      "file": "data/interview/questions-to-ask.json"
+    },
+    {
+      "id": "salary",
+      "title": "الراتب والتفاوض",
+      "titleEn": "Salary",
+      "count": 0,
+      "kind": "questions",
+      "file": "data/interview/salary.json"
+    },
+    {
+      "id": "situational",
+      "title": "مواقف افتراضية",
+      "titleEn": "Situational",
+      "count": 0,
+      "kind": "questions",
+      "file": "data/interview/situational.json"
+    },
+    {
+      "id": "strengths-weaknesses",
+      "title": "قوتك وضعفك",
+      "titleEn": "Strengths and weaknesses",
+      "count": 0,
+      "kind": "questions",
+      "file": "data/interview/strengths-weaknesses.json"
+    }
+  ]
+}

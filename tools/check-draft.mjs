@@ -5,6 +5,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { checkSentence, jaccard, norm } from './lib/checks.mjs';
+import { checkQuestion, checkPhrase } from './lib/interview-checks.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const NEAR_DUP = 0.8;
@@ -20,6 +21,60 @@ if (!existsSync(draftPath)) {
 }
 
 const draft = JSON.parse(readFileSync(draftPath, 'utf8'));
+
+/* ---------- مسودات المقابلات ---------- */
+if (draft.kind === 'interview') {
+  const catId = draft.category;
+  if (!catId) { console.error('✗ مسودة المقابلات مفيهاش "category".'); process.exit(1); }
+  const file = join(root, 'data/interview', `${catId}.json`);
+  if (!existsSync(file)) { console.error(`✗ مفيش قسم بالاسم ده: data/interview/${catId}.json`); process.exit(1); }
+  const cat = JSON.parse(readFileSync(file, 'utf8'));
+  const isPhrases = catId === 'phrases';
+  const existing = (isPhrases ? cat.phrases : cat.questions) || [];
+  const items = (isPhrases ? draft.phrases : draft.questions) || [];
+  const valid = [], rejected = [], suspicious = [], seen = new Map();
+
+  for (const it of items) {
+    const res = isPhrases ? checkPhrase(it, { categoryId: catId, requireId: false }) : checkQuestion(it, { categoryId: catId, requireId: false });
+    const problems = [...res.errors];
+    const key = norm(it.q || it.en);
+    if (key && seen.has(key)) problems.push(`مكرر جوه المسودة نفسها (زي ${seen.get(key)})`);
+    if (key) seen.set(key, it.id || key);
+    let worst = { score: 0, with: null };
+    for (const e of [...existing, ...valid]) {
+      const sc = jaccard(it.q || it.en, e.q || e.en);
+      if (sc > worst.score) worst = { score: sc, with: e.q || e.en };
+    }
+    if (problems.length) rejected.push({ it, problems });
+    else if (worst.score >= 0.8) suspicious.push({ it, score: worst.score, with: worst.with });
+    else valid.push(it);
+  }
+
+  const pct = (n) => (n * 100).toFixed(0) + '%';
+  console.log(`مسودة مقابلات: ${draftPath}`);
+  console.log(`القسم: ${catId} · المصدر: ${draft.source || '—'} · الإجمالي: ${items.length}`);
+  console.log(`سليم: ${valid.length} · مرفوض: ${rejected.length} · مشتبه في تكراره: ${suspicious.length}\n`);
+  if (rejected.length) {
+    console.log('✗ مرفوض:');
+    for (const r of rejected) {
+      console.log(`  ${r.it.id || '?'} — ${String(r.it.q || r.it.en || '').slice(0, 70)}`);
+      r.problems.forEach(p => console.log(`      · ${p}`));
+    }
+    console.log('');
+  }
+  if (suspicious.length) {
+    console.log('⚠ مشتبه في تكراره:');
+    for (const s of suspicious) console.log(`  ${s.it.id || '?'} — ${String(s.it.q || s.it.en).slice(0, 70)} [${pct(s.score)}] زي: ${String(s.with || '').slice(0, 60)}`);
+    console.log('');
+  }
+  if (valid.length) {
+    console.log('✓ سليم:');
+    valid.slice(0, 60).forEach(v => console.log(`  ${v.id || '?'} ${String(v.q || v.en || '').slice(0, 80)}`));
+    console.log('');
+  }
+  process.exit(rejected.length ? 2 : 0);
+}
+
 const topicId = draft.topic;
 const topicFile = join(root, 'data', `${topicId}.json`);
 if (!existsSync(topicFile)) {

@@ -5,6 +5,7 @@ import { readFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { checkSentence, norm } from './lib/checks.mjs';
+import { runInterviewValidation } from './validate-interview.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const index = JSON.parse(readFileSync(join(root, 'data/index.json'), 'utf8'));
@@ -37,7 +38,14 @@ for (const topic of index.topics) {
 const sum = index.topics.reduce((n, t) => n + t.count, 0);
 if (sum !== total) errors.push(`index total ${sum} != actual ${total}`);
 
+// قسم المقابلات
+const iv = runInterviewValidation(root);
+iv.errors.forEach(e => errors.push(`interview: ${e}`));
+iv.warnings.forEach(w => warnings.push(`interview: ${w}`));
+iv.lines.forEach(l => console.log(l));
+
 console.log(`\n${total} sentences in ${index.topics.length} topics, ${seenIds.size} unique ids`);
+console.log(`interview: ${iv.totalQ} questions + ${iv.totalP} phrases in ${iv.files} categories`);
 if (warnings.length) {
   console.log(`\n${warnings.length} warnings:`);
   warnings.slice(0, 40).forEach(w => console.log('  ⚠ ' + w));
