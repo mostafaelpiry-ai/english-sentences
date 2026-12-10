@@ -1,0 +1,81 @@
+{
+ "id": "S06",
+ "level": "A2",
+ "minutes": 7,
+ "title": "العربية اللي مش عايزة تتباع",
+ "titleEn": "The car that would not sell",
+ "topic": "transport",
+ "paras": [
+  {
+   "en": "Fady put his old car online for 90,000 pounds. The first buyer came with a list: tyres, paint, and a strange noise in the back.",
+   "ar": "فادي حطّ عربيته القديمة على النت بـ90 ألف جنيه. أول مشتري جه بقايمة: كاوتش، دهان، وصوت غريب في الورا."
+  },
+  {
+   "en": "Fady fixed the tyres. The second buyer found a problem with the windows. He fixed that too, and changed the battery.",
+   "ar": "فادي غيّر الكاوتش. تاني مشتري لقى مشكلة في الشبابيك. صلّحها كمان، وغيّر البطارية."
+  },
+  {
+   "en": "By the fourth buyer he had spent 9,000 pounds on the car. That buyer said: \"It drives well. But I need something newer.\"",
+   "ar": "لحد رابع مشتري كان صرف 9000 جنيه على العربية. المشتري ده قال: «سايفة كويس. بس أنا عايز حاجة أحدث.»"
+  },
+  {
+   "en": "Fady sat in the car after the man left. Everything worked: the tyres, the windows, the battery, the noise was gone.",
+   "ar": "فادي قعد في العربية بعد ما الراجل مشي. كل حاجة كانت شغالة: الكاوتش، الشبابيك، البطارية، والصوت راح."
+  },
+  {
+   "en": "He took the advert down that night. He still drives the car, and he says it is the best 9,000 pounds he ever spent on himself.",
+   "ar": "شال الإعلان نفس الليلة. لسه بيسوقها، وبيقول إنهم أحسن 9000 جنيه صرفهم على نفسه."
+  }
+ ],
+ "words": [
+  {
+   "en": "tyres",
+   "ar": "كاوتش"
+  },
+  {
+   "en": "battery",
+   "ar": "بطارية"
+  },
+  {
+   "en": "drives well",
+   "ar": "سايفة كويس"
+  },
+  {
+   "en": "took down",
+   "ar": "شال"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How much did Fady want for the car?",
+   "options": [
+    "9,000 pounds.",
+    "90,000 pounds.",
+    "900,000 pounds."
+   ],
+   "a": 1,
+   "why": "حطها بـ90 ألف جنيه."
+  },
+  {
+   "q": "How much did he spend on repairs?",
+   "options": [
+    "9,000 pounds.",
+    "90,000 pounds.",
+    "Nothing."
+   ],
+   "a": 0,
+   "why": "صرف 9000 جنيه."
+  },
+  {
+   "q": "What did he do with the advert?",
+   "options": [
+    "He raised the price.",
+    "He took it down.",
+    "He sold the car."
+   ],
+   "a": 1,
+   "why": "شال الإعلان نفس الليلة وقرر يسيبها."
+  }
+ ],
+ "tip": "\"Take down\" معناها يشيل (إعلان أو صورة). و\"by the fourth buyer\" معناها لحد رابع مشتري — تركيبة مفيدة في الحكي."
+}

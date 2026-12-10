@@ -1,0 +1,81 @@
+{
+ "id": "S05",
+ "level": "A2",
+ "minutes": 6,
+ "title": "الإيميل اللي راح لغريب",
+ "titleEn": "The email that went to a stranger",
+ "topic": "work",
+ "paras": [
+  {
+   "en": "Sami sent his CV to a company on a Sunday night. He typed the address from memory and forgot one letter.",
+   "ar": "سامي بعت الـCV لشركة ليلة الأحد. كتب العنوان من دماغه ونسي حرف واحد."
+  },
+  {
+   "en": "The email arrived at the desk of a man with the same family name. He read it, liked the writing, and sent it to a friend who was hiring.",
+   "ar": "الإيميل وصل لمكتب راجل عنده نفس اسم العيلة. قراه، عجبه الأسلوب، وبعته لصاحبه اللي كان بيوظّف."
+  },
+  {
+   "en": "On Tuesday Sami got two replies: one from the company saying \"wrong address\", and one asking for a call.",
+   "ar": "يوم التلات وصله ردين: واحد من الشركة بيقول «العنوان غلط»، وواحد بيطلب مكالمة."
+  },
+  {
+   "en": "He called, and the friend asked one question: \"Why did you send this to me?\" Sami told the truth about the missing letter. The man laughed and said: \"That is the best mistake I have seen this year.\"",
+   "ar": "اتصل، والصاحب سأله سؤال واحد: «ليه بعتّه ليّ؟» سامي قال الحقيقة عن الحرف الناقص. الراجل ضحك وقال: «ده أحسن غلطة شفتها السنة دي.»"
+  },
+  {
+   "en": "Sami started the job three weeks later. He now copies the address from the advert, and he checks it twice before he presses send.",
+   "ar": "سامي بدأ الشغل بعد تلات أسابيع. بقى ينسخ العنوان من الإعلان، ويراجعه مرتين قبل ما يدوس إرسال."
+  }
+ ],
+ "words": [
+  {
+   "en": "from memory",
+   "ar": "من دماغه"
+  },
+  {
+   "en": "hiring",
+   "ar": "بيوظّف"
+  },
+  {
+   "en": "reply",
+   "ar": "رد"
+  },
+  {
+   "en": "press send",
+   "ar": "يدوس إرسال"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was Sami's mistake?",
+   "options": [
+    "He forgot to attach the CV.",
+    "He wrote one letter of the address wrong.",
+    "He sent it too late."
+   ],
+   "a": 1,
+   "why": "نسي حرف واحد في العنوان."
+  },
+  {
+   "q": "Who read the email first?",
+   "options": [
+    "The company.",
+    "A man with the same family name.",
+    "His old manager."
+   ],
+   "a": 1,
+   "why": "وصل لراجل عنده نفس اسم العيلة."
+  },
+  {
+   "q": "What does Sami do now before sending?",
+   "options": [
+    "He calls the company.",
+    "He copies the address and checks it twice.",
+    "He sends two emails."
+   ],
+   "a": 1,
+   "why": "بقى ينسخ العنوان ويراجعه مرتين."
+  }
+ ],
+ "tip": "\"From memory\" معناها من دماغه من غير ما يبص. و\"hiring\" معناها بيوظّف — كلمة تسمعها كتير في الشغل."
+}

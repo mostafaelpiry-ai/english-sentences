@@ -1,0 +1,81 @@
+{
+ "id": "S04",
+ "level": "A2",
+ "minutes": 7,
+ "title": "عزومة من فيديو",
+ "titleEn": "Dinner from a video",
+ "topic": "restaurant",
+ "paras": [
+  {
+   "en": "Dina invited six people for dinner on Saturday. On Thursday she found a video of a chicken dish that looked easy: twenty minutes, five ingredients.",
+   "ar": "دينا عزمت ست أشخاص على العشا يوم السبت. يوم الخميس لقيت فيديو لطبق فراخ شكله سهل: عشرين دقيقة وخمس مكوّنات."
+  },
+  {
+   "en": "On Saturday the chicken took an hour, and the sauce was too salty. She added potatoes to save it, then more water, then a spoon of sugar.",
+   "ar": "يوم السبت الفراخ خدت ساعة، والصوص كان مالح زيادة. حطّت بطاطس عشان تنقذه، وبعدها مياه، وبعدها معلقة سكر."
+  },
+  {
+   "en": "The guests arrived at eight. The dish was not the one in the video. It was brown, thick and strange, and Dina put it on the table without a word.",
+   "ar": "الضيوف وصلوا تمانية. الطبق ماكانش اللي في الفيديو. كان بني وتقيل وغريب، ودينا حطّته على السفرة من غير كلام."
+  },
+  {
+   "en": "Her uncle took one bite, then another, then asked for the recipe. Everybody laughed, and the dish was finished before the rice.",
+   "ar": "عمها خد لقمة، وبعدها لقمة، وبعدها طلب الوصفة. كله ضحك، والطبق خلص قبل الرز."
+  },
+  {
+   "en": "Dina still cannot repeat it. She says the recipe was: an hour, two mistakes and six hungry people who did not mind.",
+   "ar": "دينا لحد دلوقتي مش قادرة تعيدها. بتقول الوصفة كانت: ساعة، غلطتين، وست أشخاص جعانين ومش فارقة معاهم."
+  }
+ ],
+ "words": [
+  {
+   "en": "ingredients",
+   "ar": "مكوّنات"
+  },
+  {
+   "en": "salty",
+   "ar": "مالح"
+  },
+  {
+   "en": "recipe",
+   "ar": "وصفة"
+  },
+  {
+   "en": "did not mind",
+   "ar": "مش فارقة معاهم"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many people did Dina invite?",
+   "options": [
+    "Four.",
+    "Six.",
+    "Eight."
+   ],
+   "a": 1,
+   "why": "عزمت ست أشخاص."
+  },
+  {
+   "q": "What went wrong with the food?",
+   "options": [
+    "It was too salty and took too long.",
+    "It was cold.",
+    "There was no chicken."
+   ],
+   "a": 0,
+   "why": "خدت ساعة والصوص كان مالح زيادة."
+  },
+  {
+   "q": "What did the uncle ask for?",
+   "options": [
+    "Water.",
+    "The recipe.",
+    "A new dish."
+   ],
+   "a": 1,
+   "why": "طلب الوصفة بعد لقمتين."
+  }
+ ],
+ "tip": "\"I do not mind\" معناها مش فارقة معايا. مفيدة لما حد يعتذر على حاجة بسيطة."
+}

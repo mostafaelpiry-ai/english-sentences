@@ -1,0 +1,81 @@
+{
+ "id": "S03",
+ "level": "A2",
+ "minutes": 6,
+ "title": "الببغاء اللي بيعرف كل حاجة",
+ "titleEn": "The parrot who knew everything",
+ "topic": "housing",
+ "paras": [
+  {
+   "en": "Tarek moved into a small flat on the third floor. On his first night he heard a voice through the wall: \"Did you pay the electricity?\"",
+   "ar": "طارق سكن في شقة صغيرة في الدور التالت. أول ليلة سمع صوت من ورا الحيطة: «دفعت الكهربا؟»"
+  },
+  {
+   "en": "He thought it was the neighbour on the phone. The next night the same voice said: \"The keys are on the table.\" Then it laughed like a person.",
+   "ar": "افتكر إنه الجار بيتكلم في التليفون. تاني ليلة نفس الصوت قال: «المفاتيح على الترابيزة.» وبعدها ضحك زي إنسان."
+  },
+  {
+   "en": "On Friday he met the neighbour in the stairs with a green parrot on his shoulder. The parrot looked at Tarek and said: \"You are late again.\"",
+   "ar": "يوم الجمعة قابله في السلم وعندها بغبغان أخضر على كتفه. البغبغان بص لطارق وقال: «اتأخرت تاني.»"
+  },
+  {
+   "en": "The neighbour laughed and said the bird only repeats what he hears at home. Tarek asked what it says most. The answer was: \"One more cup of tea.\"",
+   "ar": "الجار ضحك وقال إن الطير بيردد بس اللي بيسمعه في البيت. طارق سأله أكتر حاجة بيقولها إيه. الرد كان: «كوباية شاي كمان.»"
+  },
+  {
+   "en": "Now Tarek says good morning to the parrot before he says it to the neighbour. The parrot answers, and the whole building knows he is awake.",
+   "ar": "دلوقتي طارق بيسلّم على البغبغان قبل الجار. البغبغان بيرد، والعمارة كلها بتعرف إنه صحّى."
+  }
+ ],
+ "words": [
+  {
+   "en": "through the wall",
+   "ar": "من ورا الحيطة"
+  },
+  {
+   "en": "shoulder",
+   "ar": "كتف"
+  },
+  {
+   "en": "repeats",
+   "ar": "بيردد"
+  },
+  {
+   "en": "awake",
+   "ar": "صحّي / صاحي"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What did Tarek hear on his first night?",
+   "options": [
+    "A voice through the wall.",
+    "A car outside.",
+    "Music."
+   ],
+   "a": 0,
+   "why": "سمع صوت من ورا الحيطة."
+  },
+  {
+   "q": "Who was speaking?",
+   "options": [
+    "The neighbour on the phone.",
+    "A parrot.",
+    "A child."
+   ],
+   "a": 1,
+   "why": "كان بغبغان على كتف الجار."
+  },
+  {
+   "q": "What does the parrot say most?",
+   "options": [
+    "\"You are late again.\"",
+    "\"One more cup of tea.\"",
+    "\"Did you pay the electricity?\""
+   ],
+   "a": 1,
+   "why": "الجار قال إن أكتر حاجة بيقولها «كوباية شاي كمان»."
+  }
+ ],
+ "tip": "\"Through the wall\" معناها من ورا الحيطة. ولاحظ \"he thought it was...\" معناها افتكر إنه..."
+}

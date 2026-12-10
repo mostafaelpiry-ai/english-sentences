@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 2,
+ "total": 6,
  "stories": [
   {
    "id": "S01",
@@ -19,6 +19,42 @@
    "minutes": 6,
    "qs": 3,
    "file": "data/stories/S02.json"
+  },
+  {
+   "id": "S03",
+   "title": "الببغاء اللي بيعرف كل حاجة",
+   "titleEn": "The parrot who knew everything",
+   "level": "A2",
+   "minutes": 6,
+   "qs": 3,
+   "file": "data/stories/S03.json"
+  },
+  {
+   "id": "S04",
+   "title": "عزومة من فيديو",
+   "titleEn": "Dinner from a video",
+   "level": "A2",
+   "minutes": 7,
+   "qs": 3,
+   "file": "data/stories/S04.json"
+  },
+  {
+   "id": "S05",
+   "title": "الإيميل اللي راح لغريب",
+   "titleEn": "The email that went to a stranger",
+   "level": "A2",
+   "minutes": 6,
+   "qs": 3,
+   "file": "data/stories/S05.json"
+  },
+  {
+   "id": "S06",
+   "title": "العربية اللي مش عايزة تتباع",
+   "titleEn": "The car that would not sell",
+   "level": "A2",
+   "minutes": 7,
+   "qs": 3,
+   "file": "data/stories/S06.json"
   }
  ]
 }
