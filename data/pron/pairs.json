@@ -1,0 +1,425 @@
+{
+ "version": 1,
+ "pairs": [
+  {
+   "id": "p-b",
+   "label": "p / b",
+   "ar": "ب ولا p؟",
+   "tip": "الـ p فيها نفس هواء والشفايف بتقفل: pen. الـ b من غير نفس: Ben. حط إيدك قدام بقك، لو حسّيت هواء يبقى p.",
+   "words": [
+    [
+     "pen",
+     "Ben"
+    ],
+    [
+     "pack",
+     "back"
+    ],
+    [
+     "pin",
+     "bin"
+    ],
+    [
+     "pear",
+     "bear"
+    ],
+    [
+     "cap",
+     "cab"
+    ],
+    [
+     "rope",
+     "robe"
+    ],
+    [
+     "pull",
+     "bull"
+    ],
+    [
+     "pig",
+     "big"
+    ],
+    [
+     "pray",
+     "bray"
+    ],
+    [
+     "lap",
+     "lab"
+    ]
+   ]
+  },
+  {
+   "id": "f-v",
+   "label": "f / v",
+   "ar": "f ولا v؟",
+   "tip": "الـ v الشفة تحت بتلمس السنان العليا والصوت بيطلع من الزور. الـ f نفس المكان من غير صوت: very / ferry.",
+   "words": [
+    [
+     "very",
+     "ferry"
+    ],
+    [
+     "vine",
+     "fine"
+    ],
+    [
+     "veil",
+     "fail"
+    ],
+    [
+     "van",
+     "fan"
+    ],
+    [
+     "leave",
+     "leaf"
+    ],
+    [
+     "save",
+     "safe"
+    ],
+    [
+     "vast",
+     "fast"
+    ],
+    [
+     "live",
+     "life"
+    ],
+    [
+     "halve",
+     "half"
+    ],
+    [
+     "prove",
+     "proof"
+    ]
+   ]
+  },
+  {
+   "id": "th-s",
+   "label": "th / s",
+   "ar": "ث ولا s؟",
+   "tip": "الـ th طرف اللسان بين السنان: think. الـ s اللسان جوّه: sink. العربي مفيهوش الصوت ده بالظبط، عشان كده بنخلطه بالـ s.",
+   "words": [
+    [
+     "think",
+     "sink"
+    ],
+    [
+     "thick",
+     "sick"
+    ],
+    [
+     "thin",
+     "sin"
+    ],
+    [
+     "mouth",
+     "mouse"
+    ],
+    [
+     "path",
+     "pass"
+    ],
+    [
+     "bath",
+     "bass"
+    ],
+    [
+     "thank",
+     "sank"
+    ],
+    [
+     "thought",
+     "sought"
+    ],
+    [
+     "math",
+     "mass"
+    ],
+    [
+     "worth",
+     "worse"
+    ]
+   ]
+  },
+  {
+   "id": "th-z",
+   "label": "th / z",
+   "ar": "ذ ولا z؟",
+   "tip": "الـ th في then طرف اللسان بين السنان مع صوت. الـ z صوت نحلة جوّه البق من غير لسان.",
+   "words": [
+    [
+     "then",
+     "zen"
+    ],
+    [
+     "breathe",
+     "breeze"
+    ],
+    [
+     "bathe",
+     "bays"
+    ],
+    [
+     "soothe",
+     "sues"
+    ],
+    [
+     "loathe",
+     "lows"
+    ],
+    [
+     "teethe",
+     "tease"
+    ]
+   ]
+  },
+  {
+   "id": "ng-n",
+   "label": "ng / n",
+   "ar": "ng ولا n؟",
+   "tip": "الـ ng من غير g خالص: sing نهايتها صوت من الأنف. الـ n اللسان على السنان: sin.",
+   "words": [
+    [
+     "sing",
+     "sin"
+    ],
+    [
+     "thing",
+     "thin"
+    ],
+    [
+     "wing",
+     "win"
+    ],
+    [
+     "rang",
+     "ran"
+    ],
+    [
+     "bang",
+     "ban"
+    ],
+    [
+     "tongue",
+     "tun"
+    ],
+    [
+     "sung",
+     "sun"
+    ],
+    [
+     "king",
+     "kin"
+    ],
+    [
+     "clang",
+     "clan"
+    ]
+   ]
+  },
+  {
+   "id": "ship-sheep",
+   "label": "i / ee",
+   "ar": "ship ولا sheep؟",
+   "tip": "ship قصيرة وسريعة، sheep طويلة اسحب الصوت فيها. الفرق بيغيّر الكلمة كلها.",
+   "words": [
+    [
+     "ship",
+     "sheep"
+    ],
+    [
+     "fit",
+     "feet"
+    ],
+    [
+     "sit",
+     "seat"
+    ],
+    [
+     "chip",
+     "cheap"
+    ],
+    [
+     "live",
+     "leave"
+    ],
+    [
+     "bin",
+     "bean"
+    ],
+    [
+     "it",
+     "eat"
+    ],
+    [
+     "fill",
+     "feel"
+    ],
+    [
+     "hill",
+     "heel"
+    ],
+    [
+     "slip",
+     "sleep"
+    ]
+   ]
+  },
+  {
+   "id": "bed-bad",
+   "label": "e / a",
+   "ar": "bed ولا bad؟",
+   "tip": "bed الفم نص فتحة، bad الفك بينزل أكتر والفم أوسع. العربي فيه فتحة واحدة، عشان كده بنخلط بينهم.",
+   "words": [
+    [
+     "bed",
+     "bad"
+    ],
+    [
+     "men",
+     "man"
+    ],
+    [
+     "pen",
+     "pan"
+    ],
+    [
+     "said",
+     "sad"
+    ],
+    [
+     "bat",
+     "bet"
+    ],
+    [
+     "mat",
+     "met"
+    ],
+    [
+     "send",
+     "sand"
+    ],
+    [
+     "guess",
+     "gas"
+    ],
+    [
+     "pet",
+     "pat"
+    ],
+    [
+     "ten",
+     "tan"
+    ]
+   ]
+  },
+  {
+   "id": "zh-sh",
+   "label": "zh / sh",
+   "ar": "vision ولا vicious؟",
+   "tip": "الصوت اللي في vision زي الجيم المصري بس من غير قفل. الـ sh من غير صوت.",
+   "words": [
+    [
+     "vision",
+     "vicious"
+    ],
+    [
+     "leisure",
+     "ledger"
+    ],
+    [
+     "beige",
+     "base"
+    ],
+    [
+     "version",
+     "virgin"
+    ]
+   ]
+  },
+  {
+   "id": "clusters",
+   "label": "-s / -ed",
+   "ar": "آخر الكلمة فيه سواكن ورا بعض",
+   "tip": "texts و asked آخرهم أكتر من ساكن ورا بعض. العربي مش بيجمع سواكن كده، فبنشيل واحد. الكلمة بتتقري كاملة.",
+   "words": [
+    [
+     "texts",
+     "text"
+    ],
+    [
+     "asks",
+     "ask"
+    ],
+    [
+     "months",
+     "month"
+    ],
+    [
+     "ends",
+     "end"
+    ],
+    [
+     "holds",
+     "hold"
+    ],
+    [
+     "finds",
+     "find"
+    ],
+    [
+     "desks",
+     "desk"
+    ],
+    [
+     "facts",
+     "fact"
+    ]
+   ]
+  },
+  {
+   "id": "ed-endings",
+   "label": "/t/ /d/ /ɪd/",
+   "ar": "الـ ed مش «إد» دايمًا",
+   "tip": "الـ ed ليها 3 نطقات: /t/ في worked، /d/ في played، /ɪd/ في wanted.",
+   "words": [
+    [
+     "worked",
+     "work"
+    ],
+    [
+     "wanted",
+     "want"
+    ],
+    [
+     "played",
+     "play"
+    ],
+    [
+     "needed",
+     "need"
+    ],
+    [
+     "stopped",
+     "stop"
+    ],
+    [
+     "called",
+     "call"
+    ],
+    [
+     "asked",
+     "ask"
+    ],
+    [
+     "started",
+     "start"
+    ]
+   ]
+  }
+ ]
+}
