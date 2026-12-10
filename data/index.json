@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1473,
+  "total": 1513,
   "topics": [
     {
       "id": "greetings",
@@ -260,6 +260,17 @@
         "B1": 18,
         "B2": 6,
         "A2": 10
+      }
+    },
+    {
+      "id": "cooking",
+      "title": "طبخ",
+      "titleEn": "Cooking",
+      "icon": "🍳",
+      "file": "data/cooking.json",
+      "count": 40,
+      "levels": {
+        "A2": 40
       }
     },
     {

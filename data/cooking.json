@@ -2,5 +2,406 @@
   "id": "cooking",
   "title": "طبخ",
   "titleEn": "Cooking",
-  "sentences": []
+  "sentences": [
+    {
+      "id": "cooking-001",
+      "en": "I'm going to cook dinner tonight.",
+      "ar": "هطبخ العشا النهارده.",
+      "ipa": "/aɪm ˈɡoʊɪŋ tə kʊk ˈdɪnɚ təˈnaɪt/",
+      "pron": "going to بتتقال جويْنا /ˈɡoʊɪŋ tə/ بسرعة، وdinner /ˈdɪnɚ/ الضغط على DIN.",
+      "grammar": "going to + فعل = نية في المستقبل القريب.",
+      "usage": "بتقولها لأهل البيت لما تنوي تطبخ.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-002",
+      "en": "Can you pass me the salt?",
+      "ar": "ممكن تنطّني الملح؟",
+      "ipa": "/kən ju pæs mi ðə sɔlt/",
+      "pron": "pass /pæs/ بـa مفتوحة زي «فات»، وsalt /sɔlt/ بـo مدوّرة.",
+      "grammar": "pass me = نطّني، وبنجيب المفعولين: me + the salt.",
+      "usage": "على السفرة لما تكون بعيد عن الملح.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-003",
+      "en": "Cut the onions into small pieces.",
+      "ar": "اقطع البصل قطع صغيرة.",
+      "ipa": "/kʌt ði ˈʌnjənz ˈɪntu smɔl ˈpisɪz/",
+      "pron": "onion /ˈʌnjən/ الضغط على أول مقطع، والجمع onions /ˈʌnjənz/.",
+      "grammar": "cut into = اقطع لـ، بنستخدم into مع التقطيع لأجزاء.",
+      "usage": "في الوصفة أو لما تساعد حد في المطبخ.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-004",
+      "en": "Boil the water first.",
+      "ar": "اسلق المية الأول.",
+      "ipa": "/bɔɪl ðə ˈwɔtɚ fɝst/",
+      "pron": "water /ˈwɔtɚ/ الراء آخرها خفيفة زي /ɚ/، مش «واتر» بفتحة.",
+      "grammar": "first هنا = الأول، ظرف ترتيب في آخر الجملة.",
+      "usage": "قبل ما تحط المكرونة أو الرز.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-005",
+      "en": "How long does it take to cook?",
+      "ar": "بياخد قد إيه في الطبخ؟",
+      "ipa": "/haʊ lɔŋ dʌz ɪt teɪk tə kʊk/",
+      "pron": "take /teɪk/ فيها /eɪ/ ممدودة، وlong /lɔŋ/ بـŋ في الآخر.",
+      "grammar": "How long does it take = بياخد وقت قد إيه، سؤال ثابت الشكل.",
+      "usage": "لما تسأل عن وقت أي أكلة.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-006",
+      "en": "The rice is still hard.",
+      "ar": "الرز لسه ناشف.",
+      "ipa": "/ðə raɪs ɪz stɪl hɑrd/",
+      "pron": "rice /raɪs/ فيها /aɪ/، وhard /hɑrd/ بـa مفتوحة طويلة.",
+      "grammar": "still = لسه، بتحطها قبل الصفة.",
+      "usage": "لما تدوق الرز وتلاقيه مش مستوي.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-007",
+      "en": "Add a little oil to the pan.",
+      "ar": "حط شويّة زيت في الطاسة.",
+      "ipa": "/æd ə ˈlɪtl ɔɪl tə ðə pæn/",
+      "pron": "little /ˈlɪtl/ الضغط على LIT، والـt الوسطى خفيفة.",
+      "grammar": "a little = شويّة (غير معدود)، مش a few.",
+      "usage": "في أي وصفة بتقلي.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-008",
+      "en": "Stir it every few minutes.",
+      "ar": "حرّكه كل كام دقيقة.",
+      "ipa": "/stɝ ɪt ˈɛvri fju ˈmɪnəts/",
+      "pron": "stir /stɝ/ الراء هي الحرف المتحرك كله، مفيش /r/ واضحة.",
+      "grammar": "every few minutes = كل كام دقيقة، few من غير a معناها «كام».",
+      "usage": "لما حاجة على النار محتاجة تحريك.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-009",
+      "en": "The soup needs more salt.",
+      "ar": "الشوربة محتاجة ملح أكتر.",
+      "ipa": "/ðə sup nidz mɔr sɔlt/",
+      "pron": "soup /sup/ فيها /u/ طويلة، وmore /mɔr/ بـo مدوّرة.",
+      "grammar": "need + اسم = محتاج حاجة؛ بنستخدم more للمقارنة.",
+      "usage": "لما تدوق الأكل وتلاقيه مسخّس.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-010",
+      "en": "I forgot to buy tomatoes.",
+      "ar": "نسيت أشتري طماطم.",
+      "ipa": "/aɪ fɚˈɡɑt tə baɪ təˈmeɪtoʊz/",
+      "pron": "forgot /fɚˈɡɑt/ الضغط على GOT، وtomatoes /təˈmeɪtoʊz/ الضغط على MAY.",
+      "grammar": "forget to + فعل = ينسى يعمل حاجة.",
+      "usage": "لما ترجع من السوق ناقص حاجة.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-011",
+      "en": "Put the chicken in the oven for an hour.",
+      "ar": "حط الفرخة في الفرن ساعة.",
+      "ipa": "/pʊt ðə ˈtʃɪkɪn ɪn ði ˈʌvən fɚ ən ˈaʊɚ/",
+      "pron": "oven /ˈʌvən/ الضغط على أول مقطع، والـe الأخيرة ساكنة تقريبًا.",
+      "grammar": "for + مدة = لمدة، بنستخدمها مع الزمن.",
+      "usage": "في تعليمات الطبخ بالفرن.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-012",
+      "en": "Let it cool down before you serve it.",
+      "ar": "سيبه يبرد قبل ما تقدّمه.",
+      "ipa": "/lɛt ɪt kul daʊn bɪˈfɔr ju sɝv ɪt/",
+      "pron": "cool /kul/ فيها /u/، وserve /sɝv/ مفيش /e/ في الآخر.",
+      "grammar": "let it + فعل = سيبه يعمل كذا؛ before + جملة كاملة.",
+      "usage": "لما تعمل حاجة سخنة ومحتاجة تبرد.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-013",
+      "en": "This recipe is easy to follow.",
+      "ar": "الوصفة دي سهلة تتبعها.",
+      "ipa": "/ðɪs ˈrɛsəpi ɪz ˈizi tə ˈfɑloʊ/",
+      "pron": "recipe /ˈrɛsəpi/ الضغط على RES، والـe الأخيرة بتتقال /i/.",
+      "grammar": "easy to + فعل = سهل تعمله؛ الصفة + to + مصدر.",
+      "usage": "لما تشرح وصفة حد تاني.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-014",
+      "en": "I burned the garlic a little.",
+      "ar": "حرقت التوم شويّة.",
+      "ipa": "/aɪ bɝnd ðə ˈɡɑrlɪk ə ˈlɪtl/",
+      "pron": "burned /bɝnd/ الراء هي الصوت كله، وgarlic /ˈɡɑrlɪk/ الضغط على GAR.",
+      "grammar": "burn = يحرق؛ a little بعد الفعل = شويّة بس.",
+      "usage": "لما تحرق حاجة وانت بتطبخ.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-015",
+      "en": "Mix the flour with the milk.",
+      "ar": "اخلط الدقيق باللبن.",
+      "ipa": "/mɪks ðə flaʊɚ wɪð ðə mɪlk/",
+      "pron": "flour /flaʊɚ/ بتتقال زي flower بالظبط، والـour مش /ur/.",
+      "grammar": "mix A with B = اخلط أ مع ب.",
+      "usage": "في العجين أو أي خلطة.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-016",
+      "en": "Peel the potatoes, please.",
+      "ar": "قشّر البطاطس لو سمحت.",
+      "ipa": "/pil ðə pəˈteɪtoʊz pliz/",
+      "pron": "peel /pil/ فيها /i/ طويلة، وpotatoes /pəˈteɪtoʊz/ الضغط على TAY.",
+      "grammar": "peel = يقشّر، فعل أمر مباشر.",
+      "usage": "لما تطلب من حد يساعدك في التحضير.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-017",
+      "en": "The pan is too hot.",
+      "ar": "الطاسة سخنة أوي.",
+      "ipa": "/ðə pæn ɪz tu hɑt/",
+      "pron": "pan /pæn/ بـa مفتوحة، وhot /hɑt/ بـa مفتوحة زي «هات».",
+      "grammar": "too + صفة = أكتر من اللازم (مش very).",
+      "usage": "لما الزيت يبدأ يعرّق.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-018",
+      "en": "Cover the pot and lower the heat.",
+      "ar": "غطّي الحلّة ووطّي النار.",
+      "ipa": "/ˈkʌvɚ ðə pɑt ən ˈloʊɚ ðə hit/",
+      "pron": "cover /ˈkʌvɚ/ الضغط على CUV، وlower /ˈloʊɚ/ فيها /oʊ/.",
+      "grammar": "الأمر هنا بفعلين متتابعين مع and.",
+      "usage": "في الطبخ اللي محتاج يستوي على نار هادية.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-019",
+      "en": "How much sugar do we need?",
+      "ar": "محتاجين سكر قد إيه؟",
+      "ipa": "/haʊ mʌtʃ ˈʃʊɡɚ du wi nid/",
+      "pron": "sugar /ˈʃʊɡɚ/ الضغط على SHU، والـar في الآخر /ɚ/.",
+      "grammar": "how much مع غير المعدود (سكر، ملح، مية).",
+      "usage": "في أي وصفة حلويات.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-020",
+      "en": "I don't eat too much salt.",
+      "ar": "أنا مش باكل ملح كتير.",
+      "ipa": "/aɪ doʊnt it tu mʌtʃ sɔlt/",
+      "pron": "don't eat بتتلزق في الكلام: /doʊnt it/، مش «دونت إيت» منفصلين.",
+      "grammar": "too much + غير معدود = أكتر من اللازم.",
+      "usage": "لما حد يسألك عن أكلك أو صحتك.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-021",
+      "en": "Taste it and tell me if it's okay.",
+      "ar": "دوقه وقولّي لو مظبوط.",
+      "ipa": "/teɪst ɪt ən tɛl mi ɪf ɪts oʊˈkeɪ/",
+      "pron": "taste /teɪst/ فيها /eɪ/، وokay /oʊˈkeɪ/ الضغط على KAY.",
+      "grammar": "if هنا معناها «لو» في سؤال غير مباشر.",
+      "usage": "لما تحضّر أكل وتحتاج رأي حد.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-022",
+      "en": "We have leftovers from yesterday.",
+      "ar": "عندنا بواقي من امبارح.",
+      "ipa": "/wi hæv ˈlɛftoʊvɚz frəm ˈjɛstɚdeɪ/",
+      "pron": "leftovers /ˈlɛftoʊvɚz/ كلمة واحدة، الضغط على LEFT.",
+      "grammar": "have = عندنا (ملكية)، مش بنستخدم with.",
+      "usage": "لما تسخّن أكل اليوم اللي فات.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-023",
+      "en": "Wash the vegetables well.",
+      "ar": "اغسل الخضار كويس.",
+      "ipa": "/wɑʃ ðə ˈvɛdʒtəbəlz wɛl/",
+      "pron": "vegetables /ˈvɛdʒtəbəlz/ بتتقال ڤيدجتابلز، الضغط على VEDGE.",
+      "grammar": "well = كويس، ظرف بيوصف الفعل.",
+      "usage": "قبل التقطيع أو الطبخ.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-024",
+      "en": "The bread is stale; throw it away.",
+      "ar": "العيش ناشف؛ ارميه.",
+      "ipa": "/ðə brɛd ɪz steɪl θroʊ ɪt əˈweɪ/",
+      "pron": "stale /steɪl/ فيها /eɪ/، وthrow /θroʊ/ بـth المهموسة زي «ث».",
+      "grammar": "throw away = يرمي حاجة في الزبالة.",
+      "usage": "لما العيش يقدم.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-025",
+      "en": "I need a bigger pot for the pasta.",
+      "ar": "محتاج حلّة أكبر للمكرونة.",
+      "ipa": "/aɪ nid ə ˈbɪɡɚ pɑt fɚ ðə ˈpɑstə/",
+      "pron": "bigger /ˈbɪɡɚ/ الراء /ɚ/، وpasta /ˈpɑstə/ بـa مفتوحة.",
+      "grammar": "bigger = أكبر، صفة مقارنة قصيرة بتاخد er.",
+      "usage": "لما الكمية تبقى كبيرة على الحلّة.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-026",
+      "en": "Fry the fish in hot oil.",
+      "ar": "اقلي السمك في زيت سخن.",
+      "ipa": "/fraɪ ðə fɪʃ ɪn hɑt ɔɪl/",
+      "pron": "fry /fraɪ/ فيها /aɪ/، وoil /ɔɪl/ صوت واحد مش «أويل».",
+      "grammar": "fry = يقلي؛ in + وسط (زيت/سمنة).",
+      "usage": "في تحضير السمك والبطاطس.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-027",
+      "en": "Keep the food in the fridge.",
+      "ar": "سيب الأكل في التلاجة.",
+      "ipa": "/kip ðə fud ɪn ðə frɪdʒ/",
+      "pron": "fridge /frɪdʒ/ آخرها /dʒ/ زي «ج» في «جميل».",
+      "grammar": "keep + حاجة + في مكان = سيبها/خليها.",
+      "usage": "لما تلمّ الأكل بعد الأكل.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-028",
+      "en": "Don't let the milk spoil.",
+      "ar": "ما تسيبش اللبن يبوظ.",
+      "ipa": "/doʊnt lɛt ðə mɪlk spɔɪl/",
+      "pron": "spoil /spɔɪl/ فيها /ɔɪ/، والـl الأخيرة خفيفة.",
+      "grammar": "don't let + حاجة + فعل = ما تسيبش حاجة تعمل كذا.",
+      "usage": "لما اللبن قرب يبوظ في التلاجة.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-029",
+      "en": "She's a very good cook.",
+      "ar": "هي بتطبخ حلو أوي.",
+      "ipa": "/ʃiz ə ˈvɛri ɡʊd kʊk/",
+      "pron": "cook /kʊk/ فيها /ʊ/ قصيرة، مش /u/ طويلة.",
+      "grammar": "cook (اسم) = طبّاخ، نفس الكلمة فعل كمان.",
+      "usage": "مدح لحد بيعرف يطبخ.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-030",
+      "en": "It smells delicious!",
+      "ar": "ريحته تحفة!",
+      "ipa": "/ɪt smɛlz dɪˈlɪʃəs/",
+      "pron": "delicious /dɪˈlɪʃəs/ الضغط على LISH، والـci بتتقال /ʃ/.",
+      "grammar": "smell + صفة = ريحته كذا، من غير is.",
+      "usage": "لما تدخل المطبخ والأكل على النار.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-031",
+      "en": "I'm on a diet, so no sugar.",
+      "ar": "أنا عامل دايت، فمفيش سكر.",
+      "ipa": "/aɪm ɑn ə ˈdaɪət soʊ noʊ ˈʃʊɡɚ/",
+      "pron": "diet /ˈdaɪət/ مقطعين: DYE-ət، والـt واضحة.",
+      "grammar": "on a diet = عامل دايت (تعبير ثابت بـon).",
+      "usage": "لما ترفض حاجة حلوة قدام الناس.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-032",
+      "en": "Chop the parsley finely.",
+      "ar": "افرم البقدونس ناعم.",
+      "ipa": "/tʃɑp ðə ˈpɑrsli ˈfaɪnli/",
+      "pron": "chop /tʃɑp/ بـch زي «تش»، وparsley /ˈpɑrsli/ الضغط على PARS.",
+      "grammar": "finely = ناعم، ظرف من fine + ly.",
+      "usage": "في التتبيلة والسلطة.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-033",
+      "en": "Turn on the oven at two hundred degrees.",
+      "ar": "شغّل الفرن على ميتين درجة.",
+      "ipa": "/tɝn ɑn ði ˈʌvən æt tu ˈhʌndrəd dɪˈɡriz/",
+      "pron": "turn /tɝn/ الراء هي الحرف المتحرك، وdegrees /dɪˈɡriz/ الضغط على GREEZ.",
+      "grammar": "turn on = يشغّل؛ at + درجة الحرارة.",
+      "usage": "قبل ما تحط حاجة تخبز.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-034",
+      "en": "The tea is too strong for me.",
+      "ar": "الشاي تقيل عليّ.",
+      "ipa": "/ðə ti ɪz tu strɔŋ fɚ mi/",
+      "pron": "strong /strɔŋ/ فيها /ɔ/ مدوّرة، مفيش /o/ في الأول.",
+      "grammar": "too + صفة + for me = أكتر من طاقتي.",
+      "usage": "لما حد يعمل شاي تقيل.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-035",
+      "en": "Add some lemon juice on top.",
+      "ar": "حطّ شويّة ليمون فوق.",
+      "ipa": "/æd sʌm ˈlɛmən dʒus ɑn tɑp/",
+      "pron": "juice /dʒus/ فيها /dʒ/ و/u/، مش «چويس».",
+      "grammar": "some مع غير المعدود = شويّة؛ on top = فوق.",
+      "usage": "في السلطة أو السمك.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-036",
+      "en": "I'll make a salad with dinner.",
+      "ar": "هعمل سلطة مع العشا.",
+      "ipa": "/aɪl meɪk ə ˈsæləd wɪð ˈdɪnɚ/",
+      "pron": "I'll بتتلزق /aɪl/، وsalad /ˈsæləd/ الضغط على SAL.",
+      "grammar": "will للمستقبل القريب والقرار اللحظي.",
+      "usage": "لما تقرر تضيف حاجة على السفرة.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-037",
+      "en": "The kitchen smells amazing.",
+      "ar": "المطبخ ريحته حلوة أوي.",
+      "ipa": "/ðə ˈkɪtʃɪn smɛlz əˈmeɪzɪŋ/",
+      "pron": "kitchen /ˈkɪtʃɪn/ فيها /tʃ/، وamazing /əˈmeɪzɪŋ/ الضغط على MAY.",
+      "grammar": "smell + صفة؛ amazing صفة قوية من غير very.",
+      "usage": "لما الأكل يستوي والريحة تملّ البيت.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-038",
+      "en": "My mother taught me this recipe.",
+      "ar": "أمي علمتني الوصفة دي.",
+      "ipa": "/maɪ ˈmʌðɚ tɔt mi ðɪs ˈrɛsəpi/",
+      "pron": "taught /tɔt/ ماضي teach، بتتقال زي «توت» بـo مدوّرة.",
+      "grammar": "teach + شخص + حاجة: taught me this recipe.",
+      "usage": "لما تحكي مصدر وصفة بتعملها.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-039",
+      "en": "Let's eat outside tonight.",
+      "ar": "يلا ناكل برّه النهارده.",
+      "ipa": "/lɛts it aʊtˈsaɪd təˈnaɪt/",
+      "pron": "outside /aʊtˈsaɪd/ الضغط على SIDE، وtonight /təˈnaɪt/ الضغط على NIGHT.",
+      "grammar": "let's + فعل = يلا نعمل كذا.",
+      "usage": "لما تقترح تاكلوا في البلكونة أو بره.",
+      "level": "A2"
+    },
+    {
+      "id": "cooking-040",
+      "en": "Clean the table after you finish.",
+      "ar": "نضّف الطرابيزة بعد ما تخلص.",
+      "ipa": "/klɛn ðə ˈteɪbəl ˈæftɚ ju ˈfɪnɪʃ/",
+      "pron": "clean /klɛn/ فيها /i/ طويلة، وafter /ˈæftɚ/ الراء /ɚ/.",
+      "grammar": "after + جملة كاملة = بعد ما.",
+      "usage": "لما تخلص أكل وتلمّ السفرة.",
+      "level": "A2"
+    }
+  ]
 }
