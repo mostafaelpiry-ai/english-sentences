@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1373,
+  "total": 1397,
   "topics": [
     {
       "id": "greetings",
@@ -260,6 +260,17 @@
         "B1": 18,
         "B2": 6,
         "A2": 10
+      }
+    },
+    {
+      "id": "banking",
+      "title": "البنك والصرافة",
+      "titleEn": "Bank and exchange",
+      "icon": "💬",
+      "file": "data/banking.json",
+      "count": 24,
+      "levels": {
+        "A2": 24
       }
     },
     {

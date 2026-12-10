@@ -1,0 +1,226 @@
+{
+ "topic": "banking",
+ "id": "banking-new-001",
+ "title": "البنك والصرافة",
+ "titleEn": "Bank and exchange",
+ "level": "A2",
+ "source": "agent",
+ "sentences": [
+  {
+   "en": "I want to open a savings account, not a current one.",
+   "ar": "عايز أفتح حساب توفير مش حساب جاري.",
+   "ipa": "/aɪ wɑnt tu ˈoʊpən ə ˈseɪvɪŋz əˈkaʊnt nɑt ə ˈkɜrənt wʌn/",
+   "pron": "savings /ˈseɪvɪŋz/ بحرف z في الآخر، وcurrent /ˈkɜrənt/.",
+   "grammar": "not + البديل: بننفي الاختيار التاني بـ not في آخر الجملة.",
+   "usage": "لما تفرّق بين نوعين من الحسابات في أول كلام.",
+   "level": "A2"
+  },
+  {
+   "en": "Which papers should I bring for a new account?",
+   "ar": "أجيب أنهي ورق لحساب جديد؟",
+   "ipa": "/wɪtʃ ˈpeɪpərz ʃʊd aɪ brɪŋ fər ə nu əˈkaʊnt/",
+   "pron": "papers /ˈpeɪpərz/ الضغط على PA، وbring /brɪŋ/.",
+   "grammar": "Which + اسم: سؤال عن الاختيار من مجموعة. should I bring = أجيب إيه.",
+   "usage": "قبل زيارة البنك عشان تجهّز الورق مرة واحدة.",
+   "level": "A2"
+  },
+  {
+   "en": "Is there a monthly fee on this account?",
+   "ar": "في مصاريف شهرية على الحساب ده؟",
+   "ipa": "/ɪz ðɛr ə ˈmʌnθli fi ɑn ðɪs əˈkaʊnt/",
+   "pron": "fee /fi/ بحرف i طويل.",
+   "grammar": "Is there + اسم: سؤال عن وجود حاجة.",
+   "usage": "سؤال مهم قبل ما توقّع.",
+   "level": "A2"
+  },
+  {
+   "en": "I want to deposit this cheque.",
+   "ar": "عايز أودّع الشيك ده.",
+   "ipa": "/aɪ wɑnt tə dɪˈpɑzɪt ðɪs tʃɛk/",
+   "pron": "cheque /tʃɛk/ بنفس نطق check.",
+   "grammar": "want to + فعل، وdeposit هنا فعل.",
+   "usage": "في الشباك وانت بتدّي الشيك.",
+   "level": "A2"
+  },
+  {
+   "en": "Can I take out two thousand pounds in cash?",
+   "ar": "أقدر أسحب ألفين جنيه كاش؟",
+   "ipa": "/kæn aɪ teɪk aʊt tu ˈθaʊzənd paʊndz ɪn kæʃ/",
+   "pron": "take out /teɪk aʊt/ بتتقال موصولة، وcash /kæʃ/.",
+   "grammar": "take out = يسحب فلوس. phrasal verb شائع في البنوك.",
+   "usage": "في الشباك لما تكون عايز كاش مش تحويل.",
+   "level": "A2"
+  },
+  {
+   "en": "The ATM did not give me the money.",
+   "ar": "الماكينة مدّتنيش الفلوس.",
+   "ipa": "/ði ˌeɪ ti ˈɛm dɪd nɑt ɡɪv mi ðə ˈmʌni/",
+   "pron": "ATM بتتقال حرف حرف: إي تي إم.",
+   "grammar": "did not + المصدر في الماضي للنفي.",
+   "usage": "مشكلة شائعة، قولها للموظف بهدوء.",
+   "level": "A2"
+  },
+  {
+   "en": "My card was blocked yesterday.",
+   "ar": "كاردي اتوقف أمس.",
+   "ipa": "/maɪ kɑrd wəz blɑkt ˈjɛstərdeɪ/",
+   "pron": "blocked /blɑkt/ بحرف o مفتوح.",
+   "grammar": "was + التصريف التالت = المبني للمجهول في الماضي.",
+   "usage": "لما تحاول تدفع والكارت مايشتغلش.",
+   "level": "A2"
+  },
+  {
+   "en": "Can you check my balance, please?",
+   "ar": "تقدر تشوفلي الرصيد لو سمحت؟",
+   "ipa": "/kæn ju tʃɛk maɪ ˈbæləns pliz/",
+   "pron": "balance /ˈbæləns/ الضغط على BA.",
+   "grammar": "Can you + فعل: طلب مؤدب من الموظف.",
+   "usage": "أي وقت في الشباك أو التليفون.",
+   "level": "A2"
+  },
+  {
+   "en": "I need to transfer money to another account.",
+   "ar": "محتاج أحوّل فلوس لحساب تاني.",
+   "ipa": "/aɪ nid tə ˈtrænsfər ˈmʌni tu əˈnʌðər əˈkaʊnt/",
+   "pron": "transfer /ˈtrænsfər/ الضغط على TRANS.",
+   "grammar": "need to + فعل للضرورة.",
+   "usage": "قبل التحويل وانت بتسأل عن البيانات.",
+   "level": "A2"
+  },
+  {
+   "en": "What is the exchange rate for the dollar today?",
+   "ar": "سعر الدولار النهارده كام؟",
+   "ipa": "/wʌt ɪz ði ɪksˈtʃeɪndʒ reɪt fər ðə ˈdɑlər təˈdeɪ/",
+   "pron": "exchange /ɪksˈtʃeɪndʒ/ الضغط على CHANGE.",
+   "grammar": "What is + اسم: سؤال عن قيمة.",
+   "usage": "في شباك الصرافة أو قبل السفر.",
+   "level": "A2"
+  },
+  {
+   "en": "I would like to change five hundred dollars.",
+   "ar": "عايز أحوّل خمسمية دولار.",
+   "ipa": "/aɪ wʊd laɪk tə tʃeɪndʒ faɪv ˈhʌndrəd ˈdɑlərz/",
+   "pron": "dollars /ˈdɑlərz/ بحرف o مفتوح.",
+   "grammar": "change هنا معناها صرف عملة مش تغيير.",
+   "usage": "في شباك الصرافة.",
+   "level": "A2"
+  },
+  {
+   "en": "Could you write the rate on the receipt?",
+   "ar": "تقدر تكتب السعر على الإيصال؟",
+   "ipa": "/kʊd ju raɪt ðə reɪt ɑn ðə rɪˈsit/",
+   "pron": "receipt /rɪˈsit/ حرف الـp ساكت.",
+   "grammar": "Could you + فعل: ألطف من Can you.",
+   "usage": "عشان يبقى معاك دليل لو حصل خلاف.",
+   "level": "A2"
+  },
+  {
+   "en": "My salary has not arrived yet.",
+   "ar": "راتبي لسه مجاش.",
+   "ipa": "/maɪ ˈsæləri həz nɑt əˈraɪvd jɛt/",
+   "pron": "salary /ˈsæləri/ الضغط على SAL.",
+   "grammar": "has not + التصريف التالت، وyet في الآخر.",
+   "usage": "آخر الشهر لما التحويل يتأخر.",
+   "level": "A2"
+  },
+  {
+   "en": "I want to close this account.",
+   "ar": "عايز أقفل الحساب ده.",
+   "ipa": "/aɪ wɑnt tə kloʊz ðɪs əˈkaʊnt/",
+   "pron": "close /kloʊz/ بحرف z هنا مش s.",
+   "grammar": "want to + فعل للرغبة المباشرة.",
+   "usage": "قرار نهائي، اسأل عن الالتزامات الأول.",
+   "level": "A2"
+  },
+  {
+   "en": "Is there any penalty if I close it early?",
+   "ar": "في غرامة لو قفلته بدري؟",
+   "ipa": "/ɪz ðɛr ˈɛni ˈpɛnəlti ɪf aɪ kloʊz ɪt ˈɜrli/",
+   "pron": "penalty /ˈpɛnəlti/ الضغط على PEN.",
+   "grammar": "if + مضارع في الشرط والنتيجة بعدها.",
+   "usage": "في شهادات الادخار والقروض.",
+   "level": "A2"
+  },
+  {
+   "en": "I applied for a loan last week.",
+   "ar": "قدّمت على قرض الأسبوع اللي فات.",
+   "ipa": "/aɪ əˈplaɪd fər ə loʊn læst wik/",
+   "pron": "applied /əˈplaɪd/ الضغط على PLIED.",
+   "grammar": "applied for + حاجة = قدّم على.",
+   "usage": "لما تتابع طلب لسه ماردّوش.",
+   "level": "A2"
+  },
+  {
+   "en": "How much interest will I pay on this loan?",
+   "ar": "هدفع فايدة قد إيه على القرض ده؟",
+   "ipa": "/haʊ mʌtʃ ˈɪntrəst wɪl aɪ peɪ ɑn ðɪs loʊn/",
+   "pron": "interest /ˈɪntrəst/ الضغط على IN، والحرف الوسط ساكت تقريباً.",
+   "grammar": "How much + اسم = قد إيه من الحاجة. will للمستقبل.",
+   "usage": "قبل توقيع القرض، عشان تعرف التكلفة الكاملة.",
+   "level": "A2"
+  },
+  {
+   "en": "How much is the monthly installment?",
+   "ar": "القسط الشهري كام؟",
+   "ipa": "/haʊ mʌtʃ ɪz ðə ˈmʌnθli ɪnˈstɔlmənt/",
+   "pron": "installment /ɪnˈstɔlmənt/ الضغط على STALL.",
+   "grammar": "How much is + اسم = بكام.",
+   "usage": "أهم سؤال قبل ما تاخد قرض.",
+   "level": "A2"
+  },
+  {
+   "en": "I do not understand this charge on my statement.",
+   "ar": "مش فاهم المصاريف دي في كشف حسابي.",
+   "ipa": "/aɪ du nɑt ˌʌndərˈstænd ðɪs tʃɑrdʒ ɑn maɪ ˈsteɪtmənt/",
+   "pron": "charge /tʃɑrdʒ/ بحرف tʃ.",
+   "grammar": "do not + فعل للنفي. charge = مبلغ متخصم.",
+   "usage": "لما تلاقي مبلغ مش فاهمه.",
+   "level": "A2"
+  },
+  {
+   "en": "Could you print a statement for the last three months?",
+   "ar": "تقدر تطبع كشف حساب آخر تلات شهور؟",
+   "ipa": "/kʊd ju prɪnt ə ˈsteɪtmənt fər ðə læst θri mʌnθs/",
+   "pron": "print /prɪnt/ بحرف i قصير.",
+   "grammar": "for + مدة زمنية = لمدة كذا.",
+   "usage": "مطلوب في السفارة والقروض.",
+   "level": "A2"
+  },
+  {
+   "en": "I forgot my PIN. What should I do?",
+   "ar": "نسيت الرقم السري. أعمل إيه؟",
+   "ipa": "/aɪ fərˈɡɑt maɪ pɪn wʌt ʃʊd aɪ du/",
+   "pron": "PIN /pɪn/ بتتقال كلمة واحدة.",
+   "grammar": "What should I do؟ سؤال عن نصيحة.",
+   "usage": "في البنك أو على التليفون.",
+   "level": "A2"
+  },
+  {
+   "en": "The ATM took my card and did not return it.",
+   "ar": "الماكينة خدت الكارت ومارجّعتوش.",
+   "ipa": "/ði ˌeɪ ti ˈɛm tʊk maɪ kɑrd ænd dɪd nɑt rɪˈtɜrn ɪt/",
+   "pron": "took /tʊk/ ماضي take، وreturn /rɪˈtɜrn/ الضغط على TURN.",
+   "grammar": "and بتربط فعلين في الماضي، والنفي بـ did not + المصدر.",
+   "usage": "لما الكارت يتاكل جوه الماكينة، قولها كده بالظبط.",
+   "level": "A2"
+  },
+  {
+   "en": "Can I use my card abroad without telling you first?",
+   "ar": "أقدر أستخدم الكارت بره من غير ما أبلغكم؟",
+   "ipa": "/kæn aɪ juz maɪ kɑrd əˈbrɔd wɪˈðaʊt ˈtɛlɪŋ ju fɜrst/",
+   "pron": "abroad /əˈbrɔd/ الضغط على BROAD.",
+   "grammar": "without + فعل + ing = من غير ما تعمل حاجة.",
+   "usage": "قبل السفر عشان ما يتوقفش.",
+   "level": "A2"
+  },
+  {
+   "en": "I need a letter from the bank for the embassy.",
+   "ar": "محتاج خطاب من البنك للسفارة.",
+   "ipa": "/aɪ nid ə ˈlɛtər frəm ðə bæŋk fər ði ˈɛmbəsi/",
+   "pron": "embassy /ˈɛmbəsi/ الضغط على EM.",
+   "grammar": "a letter from + جهة = خطاب من.",
+   "usage": "للتأشيرات والسفر.",
+   "level": "A2"
+  }
+ ]
+}

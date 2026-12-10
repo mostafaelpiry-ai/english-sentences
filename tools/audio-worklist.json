@@ -160,6 +160,126 @@
   "text": "Is there a shuttle to the city center?"
  },
  {
+  "id": "banking-001",
+  "topic": "banking",
+  "text": "I want to open a savings account, not a current one."
+ },
+ {
+  "id": "banking-002",
+  "topic": "banking",
+  "text": "Which papers should I bring for a new account?"
+ },
+ {
+  "id": "banking-003",
+  "topic": "banking",
+  "text": "Is there a monthly fee on this account?"
+ },
+ {
+  "id": "banking-004",
+  "topic": "banking",
+  "text": "I want to deposit this cheque."
+ },
+ {
+  "id": "banking-005",
+  "topic": "banking",
+  "text": "Can I take out two thousand pounds in cash?"
+ },
+ {
+  "id": "banking-006",
+  "topic": "banking",
+  "text": "The ATM did not give me the money."
+ },
+ {
+  "id": "banking-007",
+  "topic": "banking",
+  "text": "My card was blocked yesterday."
+ },
+ {
+  "id": "banking-008",
+  "topic": "banking",
+  "text": "Can you check my balance, please?"
+ },
+ {
+  "id": "banking-009",
+  "topic": "banking",
+  "text": "I need to transfer money to another account."
+ },
+ {
+  "id": "banking-010",
+  "topic": "banking",
+  "text": "What is the exchange rate for the dollar today?"
+ },
+ {
+  "id": "banking-011",
+  "topic": "banking",
+  "text": "I would like to change five hundred dollars."
+ },
+ {
+  "id": "banking-012",
+  "topic": "banking",
+  "text": "Could you write the rate on the receipt?"
+ },
+ {
+  "id": "banking-013",
+  "topic": "banking",
+  "text": "My salary has not arrived yet."
+ },
+ {
+  "id": "banking-014",
+  "topic": "banking",
+  "text": "I want to close this account."
+ },
+ {
+  "id": "banking-015",
+  "topic": "banking",
+  "text": "Is there any penalty if I close it early?"
+ },
+ {
+  "id": "banking-016",
+  "topic": "banking",
+  "text": "I applied for a loan last week."
+ },
+ {
+  "id": "banking-017",
+  "topic": "banking",
+  "text": "How much interest will I pay on this loan?"
+ },
+ {
+  "id": "banking-018",
+  "topic": "banking",
+  "text": "How much is the monthly installment?"
+ },
+ {
+  "id": "banking-019",
+  "topic": "banking",
+  "text": "I do not understand this charge on my statement."
+ },
+ {
+  "id": "banking-020",
+  "topic": "banking",
+  "text": "Could you print a statement for the last three months?"
+ },
+ {
+  "id": "banking-021",
+  "topic": "banking",
+  "text": "I forgot my PIN. What should I do?"
+ },
+ {
+  "id": "banking-022",
+  "topic": "banking",
+  "text": "The ATM took my card and did not return it."
+ },
+ {
+  "id": "banking-023",
+  "topic": "banking",
+  "text": "Can I use my card abroad without telling you first?"
+ },
+ {
+  "id": "banking-024",
+  "topic": "banking",
+  "text": "I need a letter from the bank for the embassy."
+ },
+ {
   "id": "complaints-001",
   "topic": "complaints",
   "text": "I would like to make a complaint."
@@ -2943,6 +3063,126 @@
   "id": "housing-036",
   "topic": "housing",
   "text": "Who do I call if there is an emergency in the building?"
+ },
+ {
+  "id": "market-001",
+  "topic": "market",
+  "text": "How much is a kilo of tomatoes?"
+ },
+ {
+  "id": "market-002",
+  "topic": "market",
+  "text": "That is too expensive. Can you make it cheaper?"
+ },
+ {
+  "id": "market-003",
+  "topic": "market",
+  "text": "I will take two kilos, but give me a better price."
+ },
+ {
+  "id": "market-004",
+  "topic": "market",
+  "text": "Is this fresh today?"
+ },
+ {
+  "id": "market-005",
+  "topic": "market",
+  "text": "Do you have change for a hundred?"
+ },
+ {
+  "id": "market-006",
+  "topic": "market",
+  "text": "Give me half a kilo, please."
+ },
+ {
+  "id": "market-007",
+  "topic": "market",
+  "text": "Is the price per kilo or per piece?"
+ },
+ {
+  "id": "market-008",
+  "topic": "market",
+  "text": "I do not need a bag, thank you."
+ },
+ {
+  "id": "market-009",
+  "topic": "market",
+  "text": "Do you take cards, or is it cash only?"
+ },
+ {
+  "id": "market-010",
+  "topic": "market",
+  "text": "Keep what is left, it is fine."
+ },
+ {
+  "id": "market-011",
+  "topic": "market",
+  "text": "Where can I find the spices?"
+ },
+ {
+  "id": "market-012",
+  "topic": "market",
+  "text": "This one looks better than that one."
+ },
+ {
+  "id": "market-013",
+  "topic": "market",
+  "text": "How much for all of this?"
+ },
+ {
+  "id": "market-014",
+  "topic": "market",
+  "text": "Can you give me a receipt?"
+ },
+ {
+  "id": "market-015",
+  "topic": "market",
+  "text": "I want a bag that can carry these."
+ },
+ {
+  "id": "market-016",
+  "topic": "market",
+  "text": "Is there a cheaper option?"
+ },
+ {
+  "id": "market-017",
+  "topic": "market",
+  "text": "These are not ripe yet."
+ },
+ {
+  "id": "market-018",
+  "topic": "market",
+  "text": "Give me a little more, I am a regular customer."
+ },
+ {
+  "id": "market-019",
+  "topic": "market",
+  "text": "Do you deliver to my area?"
+ },
+ {
+  "id": "market-020",
+  "topic": "market",
+  "text": "I will come back tomorrow morning."
+ },
+ {
+  "id": "market-021",
+  "topic": "market",
+  "text": "Is this the best price you can do?"
+ },
+ {
+  "id": "market-022",
+  "topic": "market",
+  "text": "Put the vegetables in two bags, please."
+ },
+ {
+  "id": "market-023",
+  "topic": "market",
+  "text": "I only have a hundred-pound note."
+ },
+ {
+  "id": "market-024",
+  "topic": "market",
+  "text": "Thank you, keep the rest."
  },
  {
   "id": "money-001",
@@ -6743,125 +6983,5 @@
   "id": "work-075",
   "topic": "work",
   "text": "Thanks everyone, good session today."
- },
- {
-  "id": "market-001",
-  "topic": "market",
-  "text": "How much is a kilo of tomatoes?"
- },
- {
-  "id": "market-002",
-  "topic": "market",
-  "text": "That is too expensive. Can you make it cheaper?"
- },
- {
-  "id": "market-003",
-  "topic": "market",
-  "text": "I will take two kilos, but give me a better price."
- },
- {
-  "id": "market-004",
-  "topic": "market",
-  "text": "Is this fresh today?"
- },
- {
-  "id": "market-005",
-  "topic": "market",
-  "text": "Do you have change for a hundred?"
- },
- {
-  "id": "market-006",
-  "topic": "market",
-  "text": "Give me half a kilo, please."
- },
- {
-  "id": "market-007",
-  "topic": "market",
-  "text": "Is the price per kilo or per piece?"
- },
- {
-  "id": "market-008",
-  "topic": "market",
-  "text": "I do not need a bag, thank you."
- },
- {
-  "id": "market-009",
-  "topic": "market",
-  "text": "Do you take cards, or is it cash only?"
- },
- {
-  "id": "market-010",
-  "topic": "market",
-  "text": "Keep what is left, it is fine."
- },
- {
-  "id": "market-011",
-  "topic": "market",
-  "text": "Where can I find the spices?"
- },
- {
-  "id": "market-012",
-  "topic": "market",
-  "text": "This one looks better than that one."
- },
- {
-  "id": "market-013",
-  "topic": "market",
-  "text": "How much for all of this?"
- },
- {
-  "id": "market-014",
-  "topic": "market",
-  "text": "Can you give me a receipt?"
- },
- {
-  "id": "market-015",
-  "topic": "market",
-  "text": "I want a bag that can carry these."
- },
- {
-  "id": "market-016",
-  "topic": "market",
-  "text": "Is there a cheaper option?"
- },
- {
-  "id": "market-017",
-  "topic": "market",
-  "text": "These are not ripe yet."
- },
- {
-  "id": "market-018",
-  "topic": "market",
-  "text": "Give me a little more, I am a regular customer."
- },
- {
-  "id": "market-019",
-  "topic": "market",
-  "text": "Do you deliver to my area?"
- },
- {
-  "id": "market-020",
-  "topic": "market",
-  "text": "I will come back tomorrow morning."
- },
- {
-  "id": "market-021",
-  "topic": "market",
-  "text": "Is this the best price you can do?"
- },
- {
-  "id": "market-022",
-  "topic": "market",
-  "text": "Put the vegetables in two bags, please."
- },
- {
-  "id": "market-023",
-  "topic": "market",
-  "text": "I only have a hundred-pound note."
- },
- {
-  "id": "market-024",
-  "topic": "market",
-  "text": "Thank you, keep the rest."
  }
 ]
