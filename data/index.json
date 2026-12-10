@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2502,
+  "total": 2582,
   "topics": [
     {
       "id": "greetings",
@@ -328,10 +328,11 @@
       "titleEn": "Bank and exchange",
       "icon": "💬",
       "file": "data/banking.json",
-      "count": 100,
+      "count": 140,
       "levels": {
         "A2": 48,
-        "B1": 52
+        "B1": 52,
+        "A1": 40
       }
     },
     {
@@ -340,10 +341,11 @@
       "titleEn": "At the market",
       "icon": "💬",
       "file": "data/market.json",
-      "count": 104,
+      "count": 144,
       "levels": {
         "A2": 64,
-        "B1": 40
+        "B1": 40,
+        "A1": 40
       }
     }
   ]

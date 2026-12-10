@@ -11990,6 +11990,206 @@
   "text": "I'm saving up for a car."
  },
  {
+  "id": "banking-101",
+  "topic": "banking",
+  "text": "I need money today."
+ },
+ {
+  "id": "banking-102",
+  "topic": "banking",
+  "text": "Where is the bank?"
+ },
+ {
+  "id": "banking-103",
+  "topic": "banking",
+  "text": "The bank is near my house."
+ },
+ {
+  "id": "banking-104",
+  "topic": "banking",
+  "text": "I go to the bank."
+ },
+ {
+  "id": "banking-105",
+  "topic": "banking",
+  "text": "I have a card."
+ },
+ {
+  "id": "banking-106",
+  "topic": "banking",
+  "text": "I want to take money."
+ },
+ {
+  "id": "banking-107",
+  "topic": "banking",
+  "text": "The machine gives me money."
+ },
+ {
+  "id": "banking-108",
+  "topic": "banking",
+  "text": "I put my card here."
+ },
+ {
+  "id": "banking-109",
+  "topic": "banking",
+  "text": "I need my password."
+ },
+ {
+  "id": "banking-110",
+  "topic": "banking",
+  "text": "I forgot my password."
+ },
+ {
+  "id": "banking-111",
+  "topic": "banking",
+  "text": "The machine is not working."
+ },
+ {
+  "id": "banking-112",
+  "topic": "banking",
+  "text": "I wait in the line."
+ },
+ {
+  "id": "banking-113",
+  "topic": "banking",
+  "text": "How much money do I have?"
+ },
+ {
+  "id": "banking-114",
+  "topic": "banking",
+  "text": "I have little money."
+ },
+ {
+  "id": "banking-115",
+  "topic": "banking",
+  "text": "My money is in the bank."
+ },
+ {
+  "id": "banking-116",
+  "topic": "banking",
+  "text": "I work and get money."
+ },
+ {
+  "id": "banking-117",
+  "topic": "banking",
+  "text": "I save money every month."
+ },
+ {
+  "id": "banking-118",
+  "topic": "banking",
+  "text": "I do not have a card."
+ },
+ {
+  "id": "banking-119",
+  "topic": "banking",
+  "text": "I want a new card."
+ },
+ {
+  "id": "banking-120",
+  "topic": "banking",
+  "text": "The man helps me."
+ },
+ {
+  "id": "banking-121",
+  "topic": "banking",
+  "text": "I show my ID."
+ },
+ {
+  "id": "banking-122",
+  "topic": "banking",
+  "text": "I write my name."
+ },
+ {
+  "id": "banking-123",
+  "topic": "banking",
+  "text": "I sign here."
+ },
+ {
+  "id": "banking-124",
+  "topic": "banking",
+  "text": "The bank is closed."
+ },
+ {
+  "id": "banking-125",
+  "topic": "banking",
+  "text": "The bank opens at nine."
+ },
+ {
+  "id": "banking-126",
+  "topic": "banking",
+  "text": "I want small money."
+ },
+ {
+  "id": "banking-127",
+  "topic": "banking",
+  "text": "I pay with my card."
+ },
+ {
+  "id": "banking-128",
+  "topic": "banking",
+  "text": "This shop takes cards."
+ },
+ {
+  "id": "banking-129",
+  "topic": "banking",
+  "text": "I count my money."
+ },
+ {
+  "id": "banking-130",
+  "topic": "banking",
+  "text": "My money is not enough."
+ },
+ {
+  "id": "banking-131",
+  "topic": "banking",
+  "text": "I need a little money."
+ },
+ {
+  "id": "banking-132",
+  "topic": "banking",
+  "text": "The money is in my bag."
+ },
+ {
+  "id": "banking-133",
+  "topic": "banking",
+  "text": "I am happy with my money."
+ },
+ {
+  "id": "banking-134",
+  "topic": "banking",
+  "text": "I go home with the money."
+ },
+ {
+  "id": "banking-135",
+  "topic": "banking",
+  "text": "The card is small."
+ },
+ {
+  "id": "banking-136",
+  "topic": "banking",
+  "text": "I keep my money at home."
+ },
+ {
+  "id": "banking-137",
+  "topic": "banking",
+  "text": "I give him the money."
+ },
+ {
+  "id": "banking-138",
+  "topic": "banking",
+  "text": "He gives me the money."
+ },
+ {
+  "id": "banking-139",
+  "topic": "banking",
+  "text": "I want to send money."
+ },
+ {
+  "id": "banking-140",
+  "topic": "banking",
+  "text": "Money is important for me."
+ },
+ {
   "id": "market-001",
   "topic": "market",
   "text": "How much is a kilo of tomatoes?"
@@ -12508,5 +12708,205 @@
   "id": "market-104",
   "topic": "market",
   "text": "I'll compare prices before I buy."
+ },
+ {
+  "id": "market-105",
+  "topic": "market",
+  "text": "I go to the market."
+ },
+ {
+  "id": "market-106",
+  "topic": "market",
+  "text": "The market is big."
+ },
+ {
+  "id": "market-107",
+  "topic": "market",
+  "text": "The market is near my house."
+ },
+ {
+  "id": "market-108",
+  "topic": "market",
+  "text": "I buy vegetables."
+ },
+ {
+  "id": "market-109",
+  "topic": "market",
+  "text": "I buy fruit."
+ },
+ {
+  "id": "market-110",
+  "topic": "market",
+  "text": "The tomatoes are red."
+ },
+ {
+  "id": "market-111",
+  "topic": "market",
+  "text": "This is fresh."
+ },
+ {
+  "id": "market-112",
+  "topic": "market",
+  "text": "How much is this bag?"
+ },
+ {
+  "id": "market-113",
+  "topic": "market",
+  "text": "That is cheap."
+ },
+ {
+  "id": "market-114",
+  "topic": "market",
+  "text": "That is too much."
+ },
+ {
+  "id": "market-115",
+  "topic": "market",
+  "text": "I want one kilo."
+ },
+ {
+  "id": "market-116",
+  "topic": "market",
+  "text": "I want half a kilo."
+ },
+ {
+  "id": "market-117",
+  "topic": "market",
+  "text": "Give me a bag, please."
+ },
+ {
+  "id": "market-118",
+  "topic": "market",
+  "text": "I have no change."
+ },
+ {
+  "id": "market-119",
+  "topic": "market",
+  "text": "The man sells fruit."
+ },
+ {
+  "id": "market-120",
+  "topic": "market",
+  "text": "The woman sells eggs."
+ },
+ {
+  "id": "market-121",
+  "topic": "market",
+  "text": "I buy eggs and bread."
+ },
+ {
+  "id": "market-122",
+  "topic": "market",
+  "text": "The bread is hot."
+ },
+ {
+  "id": "market-123",
+  "topic": "market",
+  "text": "I like this market."
+ },
+ {
+  "id": "market-124",
+  "topic": "market",
+  "text": "The price is good."
+ },
+ {
+  "id": "market-125",
+  "topic": "market",
+  "text": "I pay the man."
+ },
+ {
+  "id": "market-126",
+  "topic": "market",
+  "text": "I take the bag."
+ },
+ {
+  "id": "market-127",
+  "topic": "market",
+  "text": "The bag is heavy."
+ },
+ {
+  "id": "market-128",
+  "topic": "market",
+  "text": "I walk home from the market."
+ },
+ {
+  "id": "market-129",
+  "topic": "market",
+  "text": "The market is full of people."
+ },
+ {
+  "id": "market-130",
+  "topic": "market",
+  "text": "It is hot today."
+ },
+ {
+  "id": "market-131",
+  "topic": "market",
+  "text": "I want cold water."
+ },
+ {
+  "id": "market-132",
+  "topic": "market",
+  "text": "The fruit is sweet."
+ },
+ {
+  "id": "market-133",
+  "topic": "market",
+  "text": "The lemon is sour."
+ },
+ {
+  "id": "market-134",
+  "topic": "market",
+  "text": "I buy two kilos of rice."
+ },
+ {
+  "id": "market-135",
+  "topic": "market",
+  "text": "The shop is closed today."
+ },
+ {
+  "id": "market-136",
+  "topic": "market",
+  "text": "The seller is kind."
+ },
+ {
+  "id": "market-137",
+  "topic": "market",
+  "text": "I need tomatoes for lunch."
+ },
+ {
+  "id": "market-138",
+  "topic": "market",
+  "text": "My mother cooks with vegetables."
+ },
+ {
+  "id": "market-139",
+  "topic": "market",
+  "text": "I buy a little fish."
+ },
+ {
+  "id": "market-140",
+  "topic": "market",
+  "text": "The fish is fresh today."
+ },
+ {
+  "id": "market-141",
+  "topic": "market",
+  "text": "I put the food in my bag."
+ },
+ {
+  "id": "market-142",
+  "topic": "market",
+  "text": "I meet my friend at the market."
+ },
+ {
+  "id": "market-143",
+  "topic": "market",
+  "text": "We drink tea after the market."
+ },
+ {
+  "id": "market-144",
+  "topic": "market",
+  "text": "I go home with a full bag."
  }
 ]
