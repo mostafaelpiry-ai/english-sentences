@@ -1,0 +1,408 @@
+{
+ "topic": "polite",
+ "level": "A1",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Please open the door.",
+   "ar": "لو سمحت افتح الباب.",
+   "ipa": "/pliz ˈoʊpən ðə dɔr/",
+   "pron": "open الضغط على o؛ door فيها /ɔr/.",
+   "grammar": "please + أمر = طلب مؤدب.",
+   "usage": "لما تطلب من حد حاجة بسيطة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Please close the window.",
+   "ar": "لو سمحت اقفل الشباك.",
+   "ipa": "/pliz kloʊz ðə ˈwɪndoʊ/",
+   "pron": "close فيها /oʊ/؛ window الضغط على win.",
+   "grammar": "please في الأول بتلطّف الأمر.",
+   "usage": "في البيت أو المكتب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Thank you for the gift.",
+   "ar": "شكرًا على الهدية.",
+   "ipa": "/θæŋk ju fər ðə ɡɪft/",
+   "pron": "thank فيها /θ/؛ gift فيها /ɡ/.",
+   "grammar": "thank you for + اسم = شكرًا على.",
+   "usage": "بعد ما تستلم هدية.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Thanks for your help.",
+   "ar": "شكرًا على مساعدتك.",
+   "ipa": "/θæŋks fər jʊr hɛlp/",
+   "pron": "thanks آخره /ks/؛ help فيها /ɛ/.",
+   "grammar": "thanks for + اسم = شكرًا على.",
+   "usage": "في الشغل أو مع أصحابك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Excuse me, where is the toilet?",
+   "ar": "لو سمحت، فين الحمام؟",
+   "ipa": "/ɪkˈskjuz mi wɛr ɪz ðə ˈtɔɪlɪt/",
+   "pron": "excuse الضغط على scuse؛ toilet الضغط على toi.",
+   "grammar": "Excuse me قبل سؤال غريب.",
+   "usage": "في مطعم أو مكان عام.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Sorry, I am late.",
+   "ar": "آسف، أنا اتأخرت.",
+   "ipa": "/ˈsɑri aɪ æm leɪt/",
+   "pron": "sorry الضغط على sor؛ late فيها /eɪ/.",
+   "grammar": "sorry + وصف = اعتذار قصير.",
+   "usage": "لما توصل بعد الميعاد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Please sit down.",
+   "ar": "اتفضل اقعد.",
+   "ipa": "/pliz sɪt daʊn/",
+   "pron": "sit فيها /ɪ/؛ down فيها /aʊ/.",
+   "grammar": "please + فعل = طلب مهذب.",
+   "usage": "في المقابلة أو في البيت.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Can I help you?",
+   "ar": "أقدر أساعدك؟",
+   "ipa": "/kæn aɪ hɛlp ju/",
+   "pron": "can فيها /æ/؛ help فيها /ɛ/.",
+   "grammar": "Can I + فعل = أقدر أساعد؟.",
+   "usage": "لما تشوف حد محتاج حاجة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Yes, of course.",
+   "ar": "أيوه، طبعًا.",
+   "ipa": "/jɛs əv kɔrs/",
+   "pron": "course فيها /ɔr/؛ of فيها /əv/.",
+   "grammar": "of course = طبعًا بكل تأكيد.",
+   "usage": "رد سريع على طلب.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "No, thanks, I am fine.",
+   "ar": "لأ شكرًا، أنا تمام.",
+   "ipa": "/noʊ θæŋks aɪ æm faɪn/",
+   "pron": "no فيها /oʊ/؛ fine فيها /aɪ/.",
+   "grammar": "No, thanks = رفض مؤدب.",
+   "usage": "لما حد يعرض عليك حاجة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Here you are.",
+   "ar": "اتفضل، خد.",
+   "ipa": "/hɪr ju ɑr/",
+   "pron": "here فيها /ɪr/؛ are فيها /ɑr/.",
+   "grammar": "here you are وقت التسليم.",
+   "usage": "لما تدّي حد حاجة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Have a good evening.",
+   "ar": "مسا الخير، يوم سعيد.",
+   "ipa": "/hæv ə ɡʊd ˈivnɪŋ/",
+   "pron": "good فيها /ʊ/؛ evening الضغط على eve.",
+   "grammar": "have a + صفة + وقت = تمني.",
+   "usage": "وإنت ماشي بالليل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "It is nice to see you.",
+   "ar": "حلو أشوفك.",
+   "ipa": "/ɪt ɪz naɪs tə si ju/",
+   "pron": "nice فيها /aɪ/؛ see فيها /i/.",
+   "grammar": "it is nice to + فعل = حلو إن.",
+   "usage": "لما تقابل حد تعرفه.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Please wait here.",
+   "ar": "لو سمحت استنى هنا.",
+   "ipa": "/pliz weɪt hɪr/",
+   "pron": "wait فيها /eɪ/؛ here فيها /ɪr/.",
+   "grammar": "wait + مكان = يستنى في مكان.",
+   "usage": "في الاستقبال أو العيادة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "May I use your phone?",
+   "ar": "ممكن أستخدم تليفونك؟",
+   "ipa": "/meɪ aɪ juz jʊr foʊn/",
+   "pron": "may فيها /eɪ/؛ phone فيها /oʊ/.",
+   "grammar": "May I + فعل = طلب رسمي مؤدب.",
+   "usage": "لما تحتاج تتصل في حالة طارئة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Can you repeat that?",
+   "ar": "ممكن تعيد الكلام ده؟",
+   "ipa": "/kæn ju rɪˈpit ðæt/",
+   "pron": "repeat الضغط على peat؛ that فيها /æ/.",
+   "grammar": "repeat = يعيد الكلام.",
+   "usage": "لما متسمعش حد كويس.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Please speak a little louder.",
+   "ar": "لو سمحت اتكلم بصوت أعلى شوية.",
+   "ipa": "/pliz spik ə ˈlɪtəl ˈlaʊdər/",
+   "pron": "louder فيها /aʊ/؛ little الضغط على lit.",
+   "grammar": "صفة + er = أعلى شوية.",
+   "usage": "لما صوت حد واطي.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Sorry, I do not understand.",
+   "ar": "آسف، أنا مش فاهم.",
+   "ipa": "/ˈsɑri aɪ du nɑt ˌʌndərˈstænd/",
+   "pron": "understand الضغط على stand؛ not فيها /ɑ/.",
+   "grammar": "do not + فعل = نفي المضارع.",
+   "usage": "في أول محادثة بالإنجليزي.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Thanks, that is everything.",
+   "ar": "شكرًا، كده كل حاجة.",
+   "ipa": "/θæŋks ðæt ɪz ˈɛvriˌθɪŋ/",
+   "pron": "everything الضغط على ev؛ thanks آخره /ks/.",
+   "grammar": "that is everything = ده كل المطلوب.",
+   "usage": "بعد ما تخلص طلبك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Please come in.",
+   "ar": "اتفضل ادخل.",
+   "ipa": "/pliz kʌm ɪn/",
+   "pron": "come فيها /ʌ/؛ in فيها /ɪ/.",
+   "grammar": "come in = يدخل.",
+   "usage": "لما تفتح الباب لحد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Could I get a cup of tea, please?",
+   "ar": "ممكن كوباية شاي، لو سمحت؟",
+   "ipa": "/kʊd aɪ ɡɛt ə kʌp əv ti pliz/",
+   "pron": "cup فيها /ʌ/؛ tea فيها /i/.",
+   "grammar": "Could I get + حاجة = ممكن حاجة.",
+   "usage": "في كافيه أو عند حد في البيت.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Excuse me, sir.",
+   "ar": "لو سمحت يا فندم.",
+   "ipa": "/ɪkˈskjuz mi sɜr/",
+   "pron": "sir فيها /ɜr/؛ excuse الضغط على scuse.",
+   "grammar": "sir نداء مؤدب لراجل.",
+   "usage": "لما تكلم حد ما تعرفوش.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Sorry for the noise.",
+   "ar": "آسف على الصوت العالي.",
+   "ipa": "/ˈsɑri fər ðə nɔɪz/",
+   "pron": "noise فيها /ɔɪ/؛ sorry فيها /ɑ/.",
+   "grammar": "sorry for + اسم = آسف على.",
+   "usage": "لما تزعج الجيران أو زمايلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Thank you very much.",
+   "ar": "شكرًا جزيلًا.",
+   "ipa": "/θæŋk ju ˈvɛri mʌtʃ/",
+   "pron": "very فيها /ɛ/؛ much فيها /ʌ/.",
+   "grammar": "very much بتقوّي الشكر.",
+   "usage": "بعد مساعدة كبيرة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Please call me later.",
+   "ar": "لو سمحت كلمني بعدين.",
+   "ipa": "/pliz kɔl mi ˈleɪtər/",
+   "pron": "call فيها /ɔ/؛ later فيها /eɪ/.",
+   "grammar": "later = بعدين، مش دلوقتي.",
+   "usage": "في مكالمة أو رسالة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Can I ask a question?",
+   "ar": "ممكن أسأل سؤال؟",
+   "ipa": "/kæn aɪ æsk ə ˈkwɛstʃən/",
+   "pron": "ask فيها /æ/؛ question فيها /kw/.",
+   "grammar": "ask a question = يسأل سؤال.",
+   "usage": "في محاضرة أو اجتماع.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Please be careful.",
+   "ar": "لو سمحت خد بالك.",
+   "ipa": "/pliz bi ˈkɛrfəl/",
+   "pron": "careful الضغط على care؛ be فيها /i/.",
+   "grammar": "be + صفة = خليك كذا.",
+   "usage": "لما حد بيعمل حاجة فيها خطر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "You are very kind.",
+   "ar": "إنت لطيف جدًا.",
+   "ipa": "/ju ɑr ˈvɛri kaɪnd/",
+   "pron": "kind فيها /aɪ/؛ very فيها /ɛ/.",
+   "grammar": "you are + صفة = مجاملة.",
+   "usage": "لما حد يساعدك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I am sorry about that.",
+   "ar": "أنا آسف على اللي حصل ده.",
+   "ipa": "/aɪ æm ˈsɑri əˈbaʊt ðæt/",
+   "pron": "about فيها /aʊ/؛ sorry فيها /ɑ/.",
+   "grammar": "sorry about + حاجة = آسف على.",
+   "usage": "اعتذار عن موقف حصل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Please help me.",
+   "ar": "لو سمحت ساعدني.",
+   "ipa": "/pliz hɛlp mi/",
+   "pron": "help فيها /ɛ/؛ me فيها /i/.",
+   "grammar": "please + فعل + مفعول.",
+   "usage": "لما تحتاج مساعدة بسرعة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Thanks, I understand now.",
+   "ar": "شكرًا، أنا فهمت دلوقتي.",
+   "ipa": "/θæŋks aɪ ˌʌndərˈstænd naʊ/",
+   "pron": "now فيها /aʊ/؛ understand الضغط على stand.",
+   "grammar": "now = دلوقتي.",
+   "usage": "بعد ما حد يشرحلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Excuse me, is this seat free?",
+   "ar": "لو سمحت، الكرسي ده فاضي؟",
+   "ipa": "/ɪkˈskjuz mi ɪz ðɪs sit fri/",
+   "pron": "seat فيها /i/؛ free فيها /i/.",
+   "grammar": "is this + اسم + صفة = سؤال.",
+   "usage": "في القطر أو الأتوبيس.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Please don't worry.",
+   "ar": "لو سمحت متقلقش.",
+   "ipa": "/pliz doʊnt ˈwɜri/",
+   "pron": "worry الضغط على wor؛ don't فيها /oʊ/.",
+   "grammar": "don't + فعل = طلب بالنفي.",
+   "usage": "لما تطمن حد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "May I go now?",
+   "ar": "ممكن أمشي دلوقتي؟",
+   "ipa": "/meɪ aɪ ɡoʊ naʊ/",
+   "pron": "go فيها /oʊ/؛ now فيها /aʊ/.",
+   "grammar": "May I = أستأذن.",
+   "usage": "في الفصل أو الاجتماع.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "Thank you for the food.",
+   "ar": "شكرًا على الأكل.",
+   "ipa": "/θæŋk ju fər ðə fud/",
+   "pron": "food فيها /u/؛ thank فيها /θ/.",
+   "grammar": "thank you for + اسم.",
+   "usage": "بعد عزومة أو أكل في البيت.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Sorry, my English is not good.",
+   "ar": "آسف، إنجليزيتي مش كويسة.",
+   "ipa": "/ˈsɑri maɪ ˈɪŋɡlɪʃ ɪz nɑt ɡʊd/",
+   "pron": "English الضغط على ing؛ good فيها /ʊ/.",
+   "grammar": "my + اسم = بتاعي.",
+   "usage": "جملة تنقذك في أول الكلام.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Please tell me again.",
+   "ar": "لو سمحت قوللي تاني.",
+   "ipa": "/pliz tɛl mi əˈɡɛn/",
+   "pron": "tell فيها /ɛ/؛ again الضغط على gain.",
+   "grammar": "tell + شخص = يقول لحد.",
+   "usage": "لما معلومة تفوتك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "Can I come tomorrow?",
+   "ar": "ممكن أجي بكرة؟",
+   "ipa": "/kæn aɪ kʌm təˈmɑroʊ/",
+   "pron": "come فيها /ʌ/؛ tomorrow الضغط على mor.",
+   "grammar": "Can I + فعل + وقت.",
+   "usage": "بتأكد ميعاد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Please take one.",
+   "ar": "لو سمحت خد واحدة.",
+   "ipa": "/pliz teɪk wʌn/",
+   "pron": "take فيها /eɪ/؛ one فيها /ʌ/.",
+   "grammar": "take + عدد = ياخد عدد.",
+   "usage": "لما تعرض حاجة على حد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Good morning, everyone.",
+   "ar": "صباح الخير للجميع.",
+   "ipa": "/ɡʊd ˈmɔrnɪŋ ˈɛvriwʌn/",
+   "pron": "morning الضغط على mor؛ everyone الضغط على ev.",
+   "grammar": "everyone = كل الناس.",
+   "usage": "في الشغل أو الفصل.",
+   "level": "A1"
+  }
+ ]
+}

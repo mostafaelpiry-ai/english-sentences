@@ -1,707 +1,1107 @@
 {
- "id": "polite",
- "title": "طلبات وشكر",
- "titleEn": "Polite requests and thanks",
- "sentences": [
-  {
-   "id": "polite-001",
-   "en": "Could you help me, please?",
-   "ar": "ممكن تساعدني، لو سمحت؟",
-   "ipa": "/kʊd ju help mi pliz/",
-   "pron": "could الـ l ساكتة، والـ h في help مسموعة، ومفيش /kʊld/.",
-   "grammar": "Could you + مصدر: طلب مؤدب، ألطف من Can you.",
-   "usage": "مع أي حد، غريب أو زميل. please بتفرق كتير.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-002",
-   "en": "Can I ask you something?",
-   "ar": "ممكن أسألك حاجة؟",
-   "ipa": "/kæn aɪ ɑsk ju ˈsʌmθɪŋ/",
-   "pron": "ask الـ a /ɑ/ في الأمريكي، و something الـ th /θ/.",
-   "grammar": "Can I + مصدر: طلب إذن.",
-   "usage": "قبل سؤال شخصي أو طلب، بيهيّئ الطرف التاني.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-003",
-   "en": "Would you mind opening the window?",
-   "ar": "تمانع تفتح الشباك؟",
-   "ipa": "/wʊd ju maɪnd ˈoʊpənɪŋ ðə ˈwɪndoʊ/",
-   "pron": "would الـ l ساكتة، و window الضغط على win.",
-   "grammar": "Would you mind + فعل بـ ing، والرد بـ Not at all أو Of course not.",
-   "usage": "طلب مؤدب جداً، في مكان فيه ناس تانية.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-004",
-   "en": "Do you mind if I sit here?",
-   "ar": "تمانع لو أقعد هنا؟",
-   "ipa": "/du ju maɪnd ɪf aɪ sɪt hɪr/",
-   "pron": "sit /sɪt/ قصيرة، و here /hɪr/.",
-   "grammar": "Do you mind if + جملة كاملة؛ الرد المنفي معناه «اتفضل».",
-   "usage": "في قطر أو كافيه فيه مكان فاضي جنب حد.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-005",
-   "en": "May I come in?",
-   "ar": "ممكن أدخل؟",
-   "ipa": "/meɪ aɪ kʌm ɪn/",
-   "pron": "may /meɪ/، و come in بتتوصل /ˈkʌmɪn/.",
-   "grammar": "May I + مصدر: إذن رسمي، أعلى من Can I.",
-   "usage": "قبل ما تدخل مكتب أو أوضة اجتماع رسمية.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-006",
-   "en": "Is it okay if I leave early today?",
-   "ar": "ينفع أمشي بدري النهاردة؟",
-   "ipa": "/ɪz ɪt oʊˈkeɪ ɪf aɪ liv ˈɝli təˈdeɪ/",
-   "pron": "early فيها /ɝ/ و/l/، ومفيش /ˈɪrli/.",
-   "grammar": "Is it okay if + جملة: طلب إذن بصيغة سؤال.",
-   "usage": "مع مديرك أو المسؤول، بيسيب له مساحة يقول لأ.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-007",
-   "en": "I would like a glass of water, please.",
-   "ar": "عايز كوباية مياه، لو سمحت.",
-   "ipa": "/aɪ wʊd laɪk ə ɡlɑs əv ˈwɔtər pliz/",
-   "pron": "water الـ a /ɔ/، والـ t خفيفة شبه d في الأمريكي.",
-   "grammar": "would like + اسم: ألطف من want، وبيسيب مجال للرفض.",
-   "usage": "في مطعم أو عند حد. want لوحدها بتبان أوامر.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-008",
-   "en": "Could I have a receipt, please?",
-   "ar": "ممكن إيصال، لو سمحت؟",
-   "ipa": "/kʊd aɪ hæv ə rɪˈsit pliz/",
-   "pron": "receipt الـ p ساكتة خالص، فبتتقال /rɪˈsit/.",
-   "grammar": "Could I have + اسم: طلب مؤدب في مكان خدمي.",
-   "usage": "في محل أو بنك أو أي مكان بيدفع.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-009",
-   "en": "Thank you so much.",
-   "ar": "شكراً جزيلاً.",
-   "ipa": "/θæŋk ju soʊ mʌtʃ/",
-   "pron": "thank /θ/ بين الأسنان، و much /mʌtʃ/.",
-   "grammar": "so much بتقوّي الشكر، ومكانها آخر الجملة.",
-   "usage": "لما حد عمل لك حاجة كبيرة أو ساعدك فعلاً.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-010",
-   "en": "Thanks a lot.",
-   "ar": "شكراً كتير.",
-   "ipa": "/θæŋks ə lɑt/",
-   "pron": "thanks الـ ks /ks/، و lot /lɑt/ قصيرة.",
-   "grammar": "a lot كمحدد للكمية، من غير of.",
-   "usage": "ودّي وسريع، مع الأصحاب والزمايل.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-011",
-   "en": "I really appreciate it.",
-   "ar": "أنا ممتن جداً.",
-   "ipa": "/aɪ ˈrɪəli əˈpriʃieɪt ɪt/",
-   "pron": "appreciate الضغط على pre، والـ ci /ʃi/.",
-   "grammar": "appreciate + مفعول مباشر، من غير it لو الكلام واضح.",
-   "usage": "شكر رسمي في الشغل أو بعد خدمة كبيرة.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-012",
-   "en": "You are welcome.",
-   "ar": "العفو.",
-   "ipa": "/jɔr ˈwelkəm/",
-   "pron": "welcome الضغط على wel، والـ o في الآخر /ə/.",
-   "grammar": "رد ثابت على الشكر، مفيش قاعدة خلفه.",
-   "usage": "رد عادي مع أي حد. مع الأصحاب: No problem.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-013",
-   "en": "Do not mention it.",
-   "ar": "متذكرش، حاجة بسيطة.",
-   "ipa": "/du nɑt ˈmenʃən ɪt/",
-   "pron": "mention الـ tion /ʃən/، والـ t في النص ساكتة.",
-   "grammar": "فعل أمر منفي + مفعول: تعبير ثابت للتواضع.",
-   "usage": "رد على شكر كبير، بيبان إنك مش شايفها حاجة.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-014",
-   "en": "It is the least I could do.",
-   "ar": "ده أقل حاجة أقدر أعملها.",
-   "ipa": "/ɪts ðə list aɪ kʊd du/",
-   "pron": "least /list/ فيها /st/ في الآخر، و could الـ l ساكتة.",
-   "grammar": "the least + جملة موصولة محذوفة، صيغة تفضيل.",
-   "usage": "لما حد بيشكرك على مساعدة، تواضع في الشغل.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-015",
-   "en": "That is very kind of you.",
-   "ar": "ده لطف كبير منك.",
-   "ipa": "/ðæts ˈveri kaɪnd əv ju/",
-   "pron": "kind /kaɪnd/، والـ of /əv/ خفيفة.",
-   "grammar": "kind of you: صفة + of + شخص لتقييم التصرف.",
-   "usage": "رد على عرض مساعدة أو هدية.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-016",
-   "en": "I am afraid I cannot.",
-   "ar": "للأسف مش هقدر.",
-   "ipa": "/aɪm əˈfreɪd aɪ ˈkænɑt/",
-   "pron": "afraid الضغط على fraid، و cannot الضغط على can.",
-   "grammar": "I am afraid هنا معناها «للأسف»، مش خوف حقيقي.",
-   "usage": "رفض مؤدب لطلب أو دعوة.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-017",
-   "en": "I would rather not.",
-   "ar": "أفضّل ما أعملش.",
-   "ipa": "/aɪ wʊd ˈrɑðər nɑt/",
-   "pron": "rather فيها /ð/ مجهورة، والـ t في النص ساكتة غالباً.",
-   "grammar": "would rather + مصدر منفي بـ not: تفضيل.",
-   "usage": "رفض هادي من غير تفسير كتير.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-018",
-   "en": "Maybe another time.",
-   "ar": "مرة تانية إن شاء الله.",
-   "ipa": "/ˈmeɪbi əˈnʌðər taɪm/",
-   "pron": "maybe الضغط على may، و another الضغط على nʌ.",
-   "grammar": "اسم مركب كظرف زمن، من غير حرف جر.",
-   "usage": "رفض دعوة مع سيب الباب مفتوح.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-019",
-   "en": "Would you like some tea?",
-   "ar": "تحب تشرب شاي؟",
-   "ipa": "/wʊd ju laɪk sʌm ti/",
-   "pron": "tea /ti/ طويلة، ومفيش /teɪ/.",
-   "grammar": "Would you like + اسم: عرض مؤدب، والرد بـ Yes, please.",
-   "usage": "لضيف في بيتك أو زميل في الشغل.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-020",
-   "en": "Yes, please.",
-   "ar": "أيوه، لو سمحت.",
-   "ipa": "/jes pliz/",
-   "pron": "yes /jes/، و please /pliz/ بـ /z/ في الآخر.",
-   "grammar": "الرد المهذب على العرض، please أساسية هنا.",
-   "usage": "لما تقبل عرض أكل أو مساعدة.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-021",
-   "en": "No, thank you.",
-   "ar": "لأ، شكراً.",
-   "ipa": "/noʊ θæŋk ju/",
-   "pron": "thank /θ/ بين الأسنان، ومفيش /t/ في الأول.",
-   "grammar": "الرفض المهذب؛ thank you بتخفف الرفض.",
-   "usage": "لما ترفض عرض أكل أو مساعدة.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-022",
-   "en": "Help yourself.",
-   "ar": "اتفضل، خود براحتك.",
-   "ipa": "/help jɔˈself/",
-   "pron": "yourself الضغط على self، والـ our /ɔ/.",
-   "grammar": "فعل أمر + ضمير انعكاسي: تعبير ثابت للضيافة.",
-   "usage": "لضيف على سفرة أو بوفيه.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-023",
-   "en": "After you.",
-   "ar": "بعدك، اتفضل انت الأول.",
-   "ipa": "/ˈɑftər ju/",
-   "pron": "after الضغط على af، والـ r في الآخر خفيفة.",
-   "grammar": "After + ضمير مفعول، جملة ناقصة مقصود بيها الأدب.",
-   "usage": "عند باب أو مصعد، بيسيب الطرف التاني يعدّي.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-024",
-   "en": "Excuse me for interrupting.",
-   "ar": "عن إذنك أقاطعك.",
-   "ipa": "/ɪkˈskjuz mi fər ˌɪntəˈrʌptɪŋ/",
-   "pron": "interrupting الضغط على rupt، والـ ng /ŋ/ من غير g.",
-   "grammar": "Excuse me for + فعل بـ ing: اعتذار عن فعل بيحصل دلوقتي.",
-   "usage": "لما تقطع حد في اجتماع أو كلام مهم.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-025",
-   "en": "Sorry to bother you.",
-   "ar": "آسف إني بزعجك.",
-   "ipa": "/ˈsɑri tu ˈbɑðər ju/",
-   "pron": "bother الـ th /ð/ مجهورة والـ o /ɑ/.",
-   "grammar": "Sorry + to + مصدر: اعتذار عن فعل جاي.",
-   "usage": "قبل طلب من حد مشغول.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-026",
-   "en": "Sorry, I did not mean that.",
-   "ar": "آسف، مقصدتش كده.",
-   "ipa": "/ˈsɑri aɪ dɪd nɑt min ðæt/",
-   "pron": "mean /min/ مش /men/، والـ th في that /ð/.",
-   "grammar": "did not mean: نفي الماضي بفعل mean بمعنى «يقصد».",
-   "usage": "لما كلمة طلعت وحشة أو فهمت غلط.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-027",
-   "en": "It was my mistake.",
-   "ar": "الغلط غلطي.",
-   "ipa": "/ɪt wɑz maɪ mɪˈsteɪk/",
-   "pron": "mistake الضغط على stake، والـ a /eɪ/.",
-   "grammar": "It was + ملكية: نسبة الغلط لنفسك بجملة قصيرة.",
-   "usage": "في الشغل لما تغلط، أحسن من تبرير طويل.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-028",
-   "en": "I apologize for the delay.",
-   "ar": "أعتذر عن التأخير.",
-   "ipa": "/aɪ əˈpɑlədʒaɪz fər ðə dɪˈleɪ/",
-   "pron": "apologize الضغط على pol، والـ g /dʒ/.",
-   "grammar": "apologize for + اسم: اعتذار رسمي، أقوى من Sorry.",
-   "usage": "إيميل شغل أو رد على عميل.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-029",
-   "en": "No worries at all.",
-   "ar": "ولا يهمك خالص.",
-   "ipa": "/noʊ ˈwʌriz ət ɔl/",
-   "pron": "worries الـ o /ʌ/ والـ ie /i/، و all /ɔl/.",
-   "grammar": "No + اسم جمع: نفي قوي، تعبير عامي للطمأنة.",
-   "usage": "رد على اعتذار، ودّي جداً.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-030",
-   "en": "That is all right.",
-   "ar": "مفيش مشكلة، عادي.",
-   "ipa": "/ðæts ɔl raɪt/",
-   "pron": "all right فيها /ɔl/ بعدها /r/، فبتتوصل /ɔlraɪt/.",
-   "grammar": "all right صفة مركبة، بتتكتب كلمتين.",
-   "usage": "رد محايد ومهذب على اعتذار.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-031",
-   "en": "Please go ahead.",
-   "ar": "اتفضل كمّل.",
-   "ipa": "/pliz ɡoʊ əˈhed/",
-   "pron": "ahead الضغط على head، والـ ea /e/ قصيرة.",
-   "grammar": "go ahead فعل مركب معناه «يبدأ أو يكمل».",
-   "usage": "لما حد يستأذنك في الكلام أو يبدأ شغل.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-032",
-   "en": "Please take your time.",
-   "ar": "خد وقتك.",
-   "ipa": "/pliz teɪk jɔr taɪm/",
-   "pron": "take /teɪk/ و time /taɪm/، الاتنين فيهم /eɪ/ و/aɪ/.",
-   "grammar": "take your time تعبير ثابت، مش فعل بمعنى «خد ساعة».",
-   "usage": "لما حد بيستعجل في حاجة، بترخّي عليه.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-033",
-   "en": "Could you say that again more slowly?",
-   "ar": "ممكن تقولها تاني أبطأ؟",
-   "ipa": "/kʊd ju seɪ ðæt əˈɡen mɔr ˈsloʊli/",
-   "pron": "again /əˈɡen/، و slowly الضغط على slow.",
-   "grammar": "فعل + مفعول + ظرف مقارنة more slowly.",
-   "usage": "لما حد بيتكلم بسرعة أو بصوت واطي.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-034",
-   "en": "Would you mind speaking English?",
-   "ar": "تمانع تتكلم إنجليزي؟",
-   "ipa": "/wʊd ju maɪnd ˈspikɪŋ ˈɪŋɡlɪʃ/",
-   "pron": "English فيها /ŋɡ/ ورا بعض، والـ sh /ʃ/.",
-   "grammar": "mind + فعل بـ ing: القاعدة بعد mind دايمًا ing.",
-   "usage": "في مكان فيه أجانب أو اجتماع شغل.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-035",
-   "en": "I would be grateful if you could send it today.",
-   "ar": "هكون شاكر لو تبعتّه النهاردة.",
-   "ipa": "/aɪ wʊd bi ˈɡreɪtfl ɪf ju kʊd send ɪt təˈdeɪ/",
-   "pron": "grateful بتتقال مقطعين /ˈɡreɪtfl/، والـ e في النص ساكتة.",
-   "grammar": "would be + صفة + if + could: طلب رسمي مش مباشر.",
-   "usage": "إيميل شغل، بيبان محترم ومش أمر.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-036",
-   "en": "Could you do me a favour?",
-   "ar": "ممكن تعملي خدمة؟",
-   "ipa": "/kʊd ju du mi ə ˈfeɪvər/",
-   "pron": "favour الـ ou /eɪ/، ومفيش /fævɔr/.",
-   "grammar": "do somebody a favour تعبير ثابت، مفيش حرف جر.",
-   "usage": "قبل ما تطلب حاجة أكبر من عادي.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-037",
-   "en": "Of course, no problem.",
-   "ar": "طبعاً، مفيش مشكلة.",
-   "ipa": "/əv kɔs noʊ ˈprɑbləm/",
-   "pron": "of /əv/، و course الـ our /ɔ/ والـ s /s/.",
-   "grammar": "Of course = بالتأكيد، رد إيجابي قوي.",
-   "usage": "رد على طلب بسيط من صاحب أو زميل.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-038",
-   "en": "I owe you one.",
-   "ar": "أنا مدين لك بخدمة.",
-   "ipa": "/aɪ oʊ ju wʌn/",
-   "pron": "owe الـ w ساكتة، فبتتقال /oʊ/ زي oh.",
-   "grammar": "owe + شخص + one: تعبير عامي معناه «هردّها لك».",
-   "usage": "مع الأصحاب والزمايل القريبين.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-039",
-   "en": "Please let me know.",
-   "ar": "قولي، لو سمحت.",
-   "ipa": "/pliz let mi noʊ/",
-   "pron": "know الـ k ساكتة، و let me بتتوصل /ˈlemi/.",
-   "grammar": "let me know = بلّغني، فعل + مفعول + مصدر من غير to.",
-   "usage": "في إيميل أو رسالة شغل، طلب متابعة.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-040",
-   "en": "Thank you for your time.",
-   "ar": "شكراً على وقتك.",
-   "ipa": "/θæŋk ju fər jɔr taɪm/",
-   "pron": "thank /θ/، و time /taɪm/ بـ /aɪ/.",
-   "grammar": "Thank you for + اسم: شكر على حاجة محددة.",
-   "usage": "آخر مقابلة أو مكالمة رسمية.",
-   "level": "A1"
-  },
-  {
-   "id": "polite-041",
-   "en": "Could I ask you a quick question?",
-   "ar": "ممكن أسألك سؤال سريع؟",
-   "ipa": "/kʊd aɪ æsk ju ə kwɪk ˈkwɛstʃən/",
-   "pron": "quick فيها /kw/، والـ question الضغط على ques.",
-   "grammar": "Could I + مصدر: طلب إذن مؤدب.",
-   "usage": "مع مدير أو زميل مشغول، أو في أي مكان رسمي.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-042",
-   "en": "Would you mind speaking a little louder?",
-   "ar": "تزعل تتكلم بصوت أعلى شوية؟",
-   "ipa": "/wʊd ju maɪnd ˈspikɪŋ ə ˈlɪtəl ˈlaʊdər/",
-   "pron": "louder فيها /aʊ/، والـ little فيها /ɪ/.",
-   "grammar": "Would you mind + ing: طلب مؤدب جداً.",
-   "usage": "في مكالمة أو اجتماع لما الصوت واطي.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-043",
-   "en": "I'm sorry to bother you, but I need some help.",
-   "ar": "آسف على الإزعاج، بس محتاج مساعدة.",
-   "ipa": "/aɪm ˈsɑri tə ˈbɑðər ju bʌt aɪ nid sʌm hɛlp/",
-   "pron": "bother فيها /ð/، والـ help فيها /h/ واضحة.",
-   "grammar": "sorry to bother you: مقدمة اعتذار قبل طلب.",
-   "usage": "لما تقاطع حد مشغول ومحتاج حاجة ضرورية.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-044",
-   "en": "Thank you for waiting for me.",
-   "ar": "شكراً إنك استنيتني.",
-   "ipa": "/θæŋk ju fɔr ˈweɪtɪŋ fɔr mi/",
-   "pron": "waiting فيها /eɪ/، والـ th في thank /θ/.",
-   "grammar": "Thank you for + ing: شكر على فعل معين.",
-   "usage": "لما توصل متأخر شوية وحد كان مستنيك.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-045",
-   "en": "That's very kind of you.",
-   "ar": "ده لطف كبير منك.",
-   "ipa": "/ðæts ˈvɛri kaɪnd əv ju/",
-   "pron": "kind فيها /aɪ/، والـ of خفيفة /əv/.",
-   "grammar": "That's + صفة + of you: تعليق على طيبة حد.",
-   "usage": "لما حد يعرض عليك مساعدة أو خدمة.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-046",
-   "en": "I really appreciate your help.",
-   "ar": "أنا ممتن جداً لمساعدتك.",
-   "ipa": "/aɪ ˈrɪli əˈpriʃieɪt jɔːr hɛlp/",
-   "pron": "appreciate الضغط على pre، والـ really فيها /i/ طويلة.",
-   "grammar": "appreciate + اسم: شكر أرقى من thank you.",
-   "usage": "بعد مساعدة حقيقية، في الشغل أو في مقابلة.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-047",
-   "en": "Excuse me, could I get past, please?",
-   "ar": "عن إذنك، ممكن أعدي لو سمحت؟",
-   "ipa": "/ɪkˈskjuz mi kʊd aɪ ɡɛt pæst pliz/",
-   "pron": "excuse فيها /z/، والـ past فيها /æ/.",
-   "grammar": "Could I get past: طلب إذن للحركة بأدب.",
-   "usage": "في مترو أو مكان مزدحم وانت عايز تعدي.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-048",
-   "en": "Could you give me a moment, please?",
-   "ar": "ممكن تديني لحظة لو سمحت؟",
-   "ipa": "/kʊd ju ɡɪv mi ə ˈmoʊmənt pliz/",
-   "pron": "moment الضغط على mo، والـ t في الآخر خفيفة.",
-   "grammar": "give me a moment: اطلب وقت قصير بأدب.",
-   "usage": "لما تحتاج تفكر أو ترد على مكالمة.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-049",
-   "en": "I'm afraid I can't make it tomorrow.",
-   "ar": "للأسف مش هقدر أجي بكرة.",
-   "ipa": "/aɪm əˈfreɪd aɪ kænt meɪk ɪt təˈmɑroʊ/",
-   "pron": "can't فيها /æ/، والـ make فيها /eɪ/.",
-   "grammar": "make it: توصل أو تحضر، تعبير ثابت.",
-   "usage": "لما تعتذر عن موعد أو عزومة.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-050",
-   "en": "Would it be alright if I left a bit early today?",
-   "ar": "ينفع أمشي بدري شوية النهاردة؟",
-   "ipa": "/wʊd ɪt bi ɔlˈraɪt ɪf aɪ lɛft ə bɪt ˈɜrli təˈdeɪ/",
-   "pron": "alright فيها /ɔl/، والـ early فيها /ɜr/.",
-   "grammar": "Would it be alright if + ماضي: طلب إذن بأدب.",
-   "usage": "في الشغل لما تحتاج تستأذن قبل معادك.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-051",
-   "en": "I'd be grateful if you could send it again.",
-   "ar": "أكون شاكر لو تبعتّه تاني.",
-   "ipa": "/aɪd bi ˈɡreɪtfəl ɪf ju kʊd sɛnd ɪt əˈɡɛn/",
-   "pron": "grateful فيها /eɪ/، والـ again الضغط على gain.",
-   "grammar": "I'd be grateful if: طلب رسمي جداً.",
-   "usage": "في إيميل أو مكالمة شغل رسمية.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-052",
-   "en": "Please accept my apologies for the delay.",
-   "ar": "من فضلك اقبل اعتذاري على التأخير.",
-   "ipa": "/pliz əkˈsɛpt maɪ əˈpɑlədʒiz fɔr ðə dɪˈleɪ/",
-   "pron": "accept فيها /ks/، والـ apologies الضغط على pol.",
-   "grammar": "accept my apologies: صيغة رسمية للاعتذار.",
-   "usage": "في إيميل رسمي لما تتأخر في رد أو تسليم.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-053",
-   "en": "No problem at all, don't worry about it.",
-   "ar": "مفيش مشكلة خالص، متقلقش.",
-   "ipa": "/noʊ ˈprɑbləm æt ɔl doʊnt ˈwɜri əˈbaʊt ɪt/",
-   "pron": "problem الضغط على prob، والـ worry فيها /ɜr/.",
-   "grammar": "at all: للتأكيد في النفي، و don't worry طمأنة.",
-   "usage": "لما حد يعتذرلك على حاجة صغيرة.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-054",
-   "en": "Thanks a lot for your patience.",
-   "ar": "شكراً جداً على صبرك.",
-   "ipa": "/θæŋks ə lɑt fɔr jɔːr ˈpeɪʃəns/",
-   "pron": "patience فيها /ʃ/، والضغط على pa.",
-   "grammar": "Thanks for + اسم: شكر على حاجة معنوية.",
-   "usage": "بعد انتظار أو بعد موقف اتأخر فيه الرد.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-055",
-   "en": "Could you possibly help me with this bag?",
-   "ar": "ممكن لو ينفع تساعدني في الشنطة دي؟",
-   "ipa": "/kʊd ju ˈpɑsəbli hɛlp mi wɪð ðɪs bæɡ/",
-   "pron": "possibly الضغط على pos، والـ bag فيها /æ/.",
-   "grammar": "Could you possibly: أقصى درجات الأدب في الطلب.",
-   "usage": "لما تحتاج مساعدة من غريب أو موظف.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-056",
-   "en": "I hope you don't mind me asking.",
-   "ar": "أتمنى متزعلش من سؤالي.",
-   "ipa": "/aɪ hoʊp ju doʊnt maɪnd mi ˈæskɪŋ/",
-   "pron": "hope فيها /oʊ/، والـ asking فيها /æ/.",
-   "grammar": "I hope you don't mind: بتهيّئ للسؤال الشخصي.",
-   "usage": "قبل سؤال شخصي أو حساس.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-057",
-   "en": "Sorry to interrupt, but the meeting has started.",
-   "ar": "آسف على المقاطعة، بس الاجتماع بدأ.",
-   "ipa": "/ˈsɑri tə ˌɪntəˈrʌpt bʌt ðə ˈmitɪŋ həz ˈstɑrtɪd/",
-   "pron": "interrupt الضغط على rupt، والـ started فيها /ɑr/.",
-   "grammar": "Sorry to interrupt: اعتذار قبل قطع الكلام.",
-   "usage": "لما تقاطع حد في اجتماع أو مكالمة.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-058",
-   "en": "Would you like me to call you back later?",
-   "ar": "تحب أكلمك تاني بعدين؟",
-   "ipa": "/wʊd ju laɪk mi tə kɔl ju bæk ˈleɪtər/",
-   "pron": "call فيها /ɔ/، والـ later فيها /eɪ/.",
-   "grammar": "Would you like me to: عرض مساعدة بأدب.",
-   "usage": "في مكالمة لما حد مش قادر يتكلم دلوقتي.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-059",
-   "en": "Let me know if that works for you.",
-   "ar": "قولي لو ده مناسب لك.",
-   "ipa": "/lɛt mi noʊ ɪf ðæt wɜrks fɔr ju/",
-   "pron": "works فيها /ɜr/، والـ that فيها /ð/.",
-   "grammar": "Let me know: بلّغني، تعبير مهني قصير.",
-   "usage": "في إيميل أو رسالة بعد اقتراح موعد أو حل.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-060",
-   "en": "I'd rather not say, if you don't mind.",
-   "ar": "أفضل مقولش، لو مش مشكلة.",
-   "ipa": "/aɪd ˈræðər nɑt seɪ ɪf ju doʊnt maɪnd/",
-   "pron": "rather فيها /ð/، والـ mind فيها /aɪ/.",
-   "grammar": "I'd rather not: رفض مهذب من غير سبب.",
-   "usage": "لما حد يسألك سؤال شخصي مش عايز تجاوب عليه.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-061",
-   "en": "That's not a problem, take your time.",
-   "ar": "مفيش مشكلة، خد وقتك.",
-   "ipa": "/ðæts nɑt ə ˈprɑbləm teɪk jɔːr taɪm/",
-   "pron": "time فيها /aɪ/، والـ take فيها /eɪ/.",
-   "grammar": "take your time: متستعجلش، تعبير مطمّن.",
-   "usage": "لما حد يتأخر أو محتاج وقت أطول.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-062",
-   "en": "Could I have a word with you when you're free?",
-   "ar": "ممكن أتكلم معاك لما تبقى فاضي؟",
-   "ipa": "/kʊd aɪ hæv ə wɜrd wɪð ju wɛn jɔːr fri/",
-   "pron": "word فيها /ɜr/، والـ free فيها /i/ طويلة.",
-   "grammar": "have a word with: أتكلم مع حد، بأسلوب مهني.",
-   "usage": "في الشغل لما محتاج كلام خاص قصير.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-063",
-   "en": "Thanks for letting me know.",
-   "ar": "شكراً إنك عرّفتني.",
-   "ipa": "/θæŋks fɔr ˈlɛtɪŋ mi noʊ/",
-   "pron": "letting فيها /ɛ/، والـ know فيها k ساكتة.",
-   "grammar": "Thanks for + ing: شكر على إجراء.",
-   "usage": "لما حد يبلغك بمعلومة أو تغيير.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-064",
-   "en": "I'm really sorry about that, it was my mistake.",
-   "ar": "أنا آسف جداً على ده، ده كان غلطي.",
-   "ipa": "/aɪm ˈrɪli ˈsɑri əˈbaʊt ðæt ɪt wəz maɪ mɪˈsteɪk/",
-   "pron": "mistake الضغط على stake، والـ really فيها /i/.",
-   "grammar": "was my mistake: اعتراف مباشر بالغلط.",
-   "usage": "لما تغلط فعلاً وتحتاج تعتذر بسرعة.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-065",
-   "en": "Would you mind closing the door?",
-   "ar": "تزعل تقفل الباب؟",
-   "ipa": "/wʊd ju maɪnd ˈkloʊzɪŋ ðə dɔr/",
-   "pron": "closing فيها /oʊ/، والـ door فيها /ɔr/.",
-   "grammar": "Would you mind + ing: طلب مهذب، الرد بـ No معناه موافق.",
-   "usage": "في مكتب أو أوضة فيها دوشة.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-066",
-   "en": "Please don't hesitate to ask.",
-   "ar": "متترددش تسأل.",
-   "ipa": "/pliz doʊnt ˈhɛzɪteɪt tə æsk/",
-   "pron": "hesitate الضغط على hes، والـ ask فيها /æ/.",
-   "grammar": "don't hesitate to: شجّع حد على الطلب.",
-   "usage": "في آخر إيميل أو بعد ما تشرح حاجة لحد.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-067",
-   "en": "It was nice meeting you.",
-   "ar": "كان يوم جميل إني قابلتك.",
-   "ipa": "/ɪt wəz naɪs ˈmitɪŋ ju/",
-   "pron": "nice فيها /aɪ/، والـ meeting فيها /i/ طويلة.",
-   "grammar": "It was nice + ing: تعبير بعد أول لقاء.",
-   "usage": "في آخر أول مقابلة أو أول اجتماع.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-068",
-   "en": "Thank you for having me.",
-   "ar": "شكراً على استضافتك.",
-   "ipa": "/θæŋk ju fɔr ˈhævɪŋ mi/",
-   "pron": "having فيها /æ/، والـ thank فيها /θ/.",
-   "grammar": "Thank you for having me: شكر للمضيف.",
-   "usage": "بعد زيارة أو بعد مقابلة في مكانهم.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-069",
-   "en": "I appreciate you making the time.",
-   "ar": "شكراً إنك خصصت وقت.",
-   "ipa": "/aɪ əˈpriʃieɪt ju ˈmeɪkɪŋ ðə taɪm/",
-   "pron": "making فيها /eɪ/، والـ appreciate الضغط على pre.",
-   "grammar": "appreciate + ing: شكر على مجهود حد.",
-   "usage": "في آخر اجتماع مع مدير مشغول.",
-   "level": "A2"
-  },
-  {
-   "id": "polite-070",
-   "en": "If you don't mind, I'll join the call from home.",
-   "ar": "لو مش مشكلة، هحضر المكالمة من البيت.",
-   "ipa": "/ɪf ju doʊnt maɪnd aɪl dʒɔɪn ðə kɔl frɑm hoʊm/",
-   "pron": "join فيها /ɔɪ/، والـ home فيها /oʊ/.",
-   "grammar": "If you don't mind: بتهيّئ لقرار شخصي.",
-   "usage": "في الشغل لما تحتاج تغيّر مكانك.",
-   "level": "A2"
-  }
- ]
+  "id": "polite",
+  "title": "طلبات وشكر",
+  "titleEn": "Polite requests and thanks",
+  "sentences": [
+    {
+      "id": "polite-001",
+      "en": "Could you help me, please?",
+      "ar": "ممكن تساعدني، لو سمحت؟",
+      "ipa": "/kʊd ju help mi pliz/",
+      "pron": "could الـ l ساكتة، والـ h في help مسموعة، ومفيش /kʊld/.",
+      "grammar": "Could you + مصدر: طلب مؤدب، ألطف من Can you.",
+      "usage": "مع أي حد، غريب أو زميل. please بتفرق كتير.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-002",
+      "en": "Can I ask you something?",
+      "ar": "ممكن أسألك حاجة؟",
+      "ipa": "/kæn aɪ ɑsk ju ˈsʌmθɪŋ/",
+      "pron": "ask الـ a /ɑ/ في الأمريكي، و something الـ th /θ/.",
+      "grammar": "Can I + مصدر: طلب إذن.",
+      "usage": "قبل سؤال شخصي أو طلب، بيهيّئ الطرف التاني.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-003",
+      "en": "Would you mind opening the window?",
+      "ar": "تمانع تفتح الشباك؟",
+      "ipa": "/wʊd ju maɪnd ˈoʊpənɪŋ ðə ˈwɪndoʊ/",
+      "pron": "would الـ l ساكتة، و window الضغط على win.",
+      "grammar": "Would you mind + فعل بـ ing، والرد بـ Not at all أو Of course not.",
+      "usage": "طلب مؤدب جداً، في مكان فيه ناس تانية.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-004",
+      "en": "Do you mind if I sit here?",
+      "ar": "تمانع لو أقعد هنا؟",
+      "ipa": "/du ju maɪnd ɪf aɪ sɪt hɪr/",
+      "pron": "sit /sɪt/ قصيرة، و here /hɪr/.",
+      "grammar": "Do you mind if + جملة كاملة؛ الرد المنفي معناه «اتفضل».",
+      "usage": "في قطر أو كافيه فيه مكان فاضي جنب حد.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-005",
+      "en": "May I come in?",
+      "ar": "ممكن أدخل؟",
+      "ipa": "/meɪ aɪ kʌm ɪn/",
+      "pron": "may /meɪ/، و come in بتتوصل /ˈkʌmɪn/.",
+      "grammar": "May I + مصدر: إذن رسمي، أعلى من Can I.",
+      "usage": "قبل ما تدخل مكتب أو أوضة اجتماع رسمية.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-006",
+      "en": "Is it okay if I leave early today?",
+      "ar": "ينفع أمشي بدري النهاردة؟",
+      "ipa": "/ɪz ɪt oʊˈkeɪ ɪf aɪ liv ˈɝli təˈdeɪ/",
+      "pron": "early فيها /ɝ/ و/l/، ومفيش /ˈɪrli/.",
+      "grammar": "Is it okay if + جملة: طلب إذن بصيغة سؤال.",
+      "usage": "مع مديرك أو المسؤول، بيسيب له مساحة يقول لأ.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-007",
+      "en": "I would like a glass of water, please.",
+      "ar": "عايز كوباية مياه، لو سمحت.",
+      "ipa": "/aɪ wʊd laɪk ə ɡlɑs əv ˈwɔtər pliz/",
+      "pron": "water الـ a /ɔ/، والـ t خفيفة شبه d في الأمريكي.",
+      "grammar": "would like + اسم: ألطف من want، وبيسيب مجال للرفض.",
+      "usage": "في مطعم أو عند حد. want لوحدها بتبان أوامر.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-008",
+      "en": "Could I have a receipt, please?",
+      "ar": "ممكن إيصال، لو سمحت؟",
+      "ipa": "/kʊd aɪ hæv ə rɪˈsit pliz/",
+      "pron": "receipt الـ p ساكتة خالص، فبتتقال /rɪˈsit/.",
+      "grammar": "Could I have + اسم: طلب مؤدب في مكان خدمي.",
+      "usage": "في محل أو بنك أو أي مكان بيدفع.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-009",
+      "en": "Thank you so much.",
+      "ar": "شكراً جزيلاً.",
+      "ipa": "/θæŋk ju soʊ mʌtʃ/",
+      "pron": "thank /θ/ بين الأسنان، و much /mʌtʃ/.",
+      "grammar": "so much بتقوّي الشكر، ومكانها آخر الجملة.",
+      "usage": "لما حد عمل لك حاجة كبيرة أو ساعدك فعلاً.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-010",
+      "en": "Thanks a lot.",
+      "ar": "شكراً كتير.",
+      "ipa": "/θæŋks ə lɑt/",
+      "pron": "thanks الـ ks /ks/، و lot /lɑt/ قصيرة.",
+      "grammar": "a lot كمحدد للكمية، من غير of.",
+      "usage": "ودّي وسريع، مع الأصحاب والزمايل.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-011",
+      "en": "I really appreciate it.",
+      "ar": "أنا ممتن جداً.",
+      "ipa": "/aɪ ˈrɪəli əˈpriʃieɪt ɪt/",
+      "pron": "appreciate الضغط على pre، والـ ci /ʃi/.",
+      "grammar": "appreciate + مفعول مباشر، من غير it لو الكلام واضح.",
+      "usage": "شكر رسمي في الشغل أو بعد خدمة كبيرة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-012",
+      "en": "You are welcome.",
+      "ar": "العفو.",
+      "ipa": "/jɔr ˈwelkəm/",
+      "pron": "welcome الضغط على wel، والـ o في الآخر /ə/.",
+      "grammar": "رد ثابت على الشكر، مفيش قاعدة خلفه.",
+      "usage": "رد عادي مع أي حد. مع الأصحاب: No problem.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-013",
+      "en": "Do not mention it.",
+      "ar": "متذكرش، حاجة بسيطة.",
+      "ipa": "/du nɑt ˈmenʃən ɪt/",
+      "pron": "mention الـ tion /ʃən/، والـ t في النص ساكتة.",
+      "grammar": "فعل أمر منفي + مفعول: تعبير ثابت للتواضع.",
+      "usage": "رد على شكر كبير، بيبان إنك مش شايفها حاجة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-014",
+      "en": "It is the least I could do.",
+      "ar": "ده أقل حاجة أقدر أعملها.",
+      "ipa": "/ɪts ðə list aɪ kʊd du/",
+      "pron": "least /list/ فيها /st/ في الآخر، و could الـ l ساكتة.",
+      "grammar": "the least + جملة موصولة محذوفة، صيغة تفضيل.",
+      "usage": "لما حد بيشكرك على مساعدة، تواضع في الشغل.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-015",
+      "en": "That is very kind of you.",
+      "ar": "ده لطف كبير منك.",
+      "ipa": "/ðæts ˈveri kaɪnd əv ju/",
+      "pron": "kind /kaɪnd/، والـ of /əv/ خفيفة.",
+      "grammar": "kind of you: صفة + of + شخص لتقييم التصرف.",
+      "usage": "رد على عرض مساعدة أو هدية.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-016",
+      "en": "I am afraid I cannot.",
+      "ar": "للأسف مش هقدر.",
+      "ipa": "/aɪm əˈfreɪd aɪ ˈkænɑt/",
+      "pron": "afraid الضغط على fraid، و cannot الضغط على can.",
+      "grammar": "I am afraid هنا معناها «للأسف»، مش خوف حقيقي.",
+      "usage": "رفض مؤدب لطلب أو دعوة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-017",
+      "en": "I would rather not.",
+      "ar": "أفضّل ما أعملش.",
+      "ipa": "/aɪ wʊd ˈrɑðər nɑt/",
+      "pron": "rather فيها /ð/ مجهورة، والـ t في النص ساكتة غالباً.",
+      "grammar": "would rather + مصدر منفي بـ not: تفضيل.",
+      "usage": "رفض هادي من غير تفسير كتير.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-018",
+      "en": "Maybe another time.",
+      "ar": "مرة تانية إن شاء الله.",
+      "ipa": "/ˈmeɪbi əˈnʌðər taɪm/",
+      "pron": "maybe الضغط على may، و another الضغط على nʌ.",
+      "grammar": "اسم مركب كظرف زمن، من غير حرف جر.",
+      "usage": "رفض دعوة مع سيب الباب مفتوح.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-019",
+      "en": "Would you like some tea?",
+      "ar": "تحب تشرب شاي؟",
+      "ipa": "/wʊd ju laɪk sʌm ti/",
+      "pron": "tea /ti/ طويلة، ومفيش /teɪ/.",
+      "grammar": "Would you like + اسم: عرض مؤدب، والرد بـ Yes, please.",
+      "usage": "لضيف في بيتك أو زميل في الشغل.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-020",
+      "en": "Yes, please.",
+      "ar": "أيوه، لو سمحت.",
+      "ipa": "/jes pliz/",
+      "pron": "yes /jes/، و please /pliz/ بـ /z/ في الآخر.",
+      "grammar": "الرد المهذب على العرض، please أساسية هنا.",
+      "usage": "لما تقبل عرض أكل أو مساعدة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-021",
+      "en": "No, thank you.",
+      "ar": "لأ، شكراً.",
+      "ipa": "/noʊ θæŋk ju/",
+      "pron": "thank /θ/ بين الأسنان، ومفيش /t/ في الأول.",
+      "grammar": "الرفض المهذب؛ thank you بتخفف الرفض.",
+      "usage": "لما ترفض عرض أكل أو مساعدة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-022",
+      "en": "Help yourself.",
+      "ar": "اتفضل، خود براحتك.",
+      "ipa": "/help jɔˈself/",
+      "pron": "yourself الضغط على self، والـ our /ɔ/.",
+      "grammar": "فعل أمر + ضمير انعكاسي: تعبير ثابت للضيافة.",
+      "usage": "لضيف على سفرة أو بوفيه.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-023",
+      "en": "After you.",
+      "ar": "بعدك، اتفضل انت الأول.",
+      "ipa": "/ˈɑftər ju/",
+      "pron": "after الضغط على af، والـ r في الآخر خفيفة.",
+      "grammar": "After + ضمير مفعول، جملة ناقصة مقصود بيها الأدب.",
+      "usage": "عند باب أو مصعد، بيسيب الطرف التاني يعدّي.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-024",
+      "en": "Excuse me for interrupting.",
+      "ar": "عن إذنك أقاطعك.",
+      "ipa": "/ɪkˈskjuz mi fər ˌɪntəˈrʌptɪŋ/",
+      "pron": "interrupting الضغط على rupt، والـ ng /ŋ/ من غير g.",
+      "grammar": "Excuse me for + فعل بـ ing: اعتذار عن فعل بيحصل دلوقتي.",
+      "usage": "لما تقطع حد في اجتماع أو كلام مهم.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-025",
+      "en": "Sorry to bother you.",
+      "ar": "آسف إني بزعجك.",
+      "ipa": "/ˈsɑri tu ˈbɑðər ju/",
+      "pron": "bother الـ th /ð/ مجهورة والـ o /ɑ/.",
+      "grammar": "Sorry + to + مصدر: اعتذار عن فعل جاي.",
+      "usage": "قبل طلب من حد مشغول.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-026",
+      "en": "Sorry, I did not mean that.",
+      "ar": "آسف، مقصدتش كده.",
+      "ipa": "/ˈsɑri aɪ dɪd nɑt min ðæt/",
+      "pron": "mean /min/ مش /men/، والـ th في that /ð/.",
+      "grammar": "did not mean: نفي الماضي بفعل mean بمعنى «يقصد».",
+      "usage": "لما كلمة طلعت وحشة أو فهمت غلط.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-027",
+      "en": "It was my mistake.",
+      "ar": "الغلط غلطي.",
+      "ipa": "/ɪt wɑz maɪ mɪˈsteɪk/",
+      "pron": "mistake الضغط على stake، والـ a /eɪ/.",
+      "grammar": "It was + ملكية: نسبة الغلط لنفسك بجملة قصيرة.",
+      "usage": "في الشغل لما تغلط، أحسن من تبرير طويل.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-028",
+      "en": "I apologize for the delay.",
+      "ar": "أعتذر عن التأخير.",
+      "ipa": "/aɪ əˈpɑlədʒaɪz fər ðə dɪˈleɪ/",
+      "pron": "apologize الضغط على pol، والـ g /dʒ/.",
+      "grammar": "apologize for + اسم: اعتذار رسمي، أقوى من Sorry.",
+      "usage": "إيميل شغل أو رد على عميل.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-029",
+      "en": "No worries at all.",
+      "ar": "ولا يهمك خالص.",
+      "ipa": "/noʊ ˈwʌriz ət ɔl/",
+      "pron": "worries الـ o /ʌ/ والـ ie /i/، و all /ɔl/.",
+      "grammar": "No + اسم جمع: نفي قوي، تعبير عامي للطمأنة.",
+      "usage": "رد على اعتذار، ودّي جداً.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-030",
+      "en": "That is all right.",
+      "ar": "مفيش مشكلة، عادي.",
+      "ipa": "/ðæts ɔl raɪt/",
+      "pron": "all right فيها /ɔl/ بعدها /r/، فبتتوصل /ɔlraɪt/.",
+      "grammar": "all right صفة مركبة، بتتكتب كلمتين.",
+      "usage": "رد محايد ومهذب على اعتذار.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-031",
+      "en": "Please go ahead.",
+      "ar": "اتفضل كمّل.",
+      "ipa": "/pliz ɡoʊ əˈhed/",
+      "pron": "ahead الضغط على head، والـ ea /e/ قصيرة.",
+      "grammar": "go ahead فعل مركب معناه «يبدأ أو يكمل».",
+      "usage": "لما حد يستأذنك في الكلام أو يبدأ شغل.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-032",
+      "en": "Please take your time.",
+      "ar": "خد وقتك.",
+      "ipa": "/pliz teɪk jɔr taɪm/",
+      "pron": "take /teɪk/ و time /taɪm/، الاتنين فيهم /eɪ/ و/aɪ/.",
+      "grammar": "take your time تعبير ثابت، مش فعل بمعنى «خد ساعة».",
+      "usage": "لما حد بيستعجل في حاجة، بترخّي عليه.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-033",
+      "en": "Could you say that again more slowly?",
+      "ar": "ممكن تقولها تاني أبطأ؟",
+      "ipa": "/kʊd ju seɪ ðæt əˈɡen mɔr ˈsloʊli/",
+      "pron": "again /əˈɡen/، و slowly الضغط على slow.",
+      "grammar": "فعل + مفعول + ظرف مقارنة more slowly.",
+      "usage": "لما حد بيتكلم بسرعة أو بصوت واطي.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-034",
+      "en": "Would you mind speaking English?",
+      "ar": "تمانع تتكلم إنجليزي؟",
+      "ipa": "/wʊd ju maɪnd ˈspikɪŋ ˈɪŋɡlɪʃ/",
+      "pron": "English فيها /ŋɡ/ ورا بعض، والـ sh /ʃ/.",
+      "grammar": "mind + فعل بـ ing: القاعدة بعد mind دايمًا ing.",
+      "usage": "في مكان فيه أجانب أو اجتماع شغل.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-035",
+      "en": "I would be grateful if you could send it today.",
+      "ar": "هكون شاكر لو تبعتّه النهاردة.",
+      "ipa": "/aɪ wʊd bi ˈɡreɪtfl ɪf ju kʊd send ɪt təˈdeɪ/",
+      "pron": "grateful بتتقال مقطعين /ˈɡreɪtfl/، والـ e في النص ساكتة.",
+      "grammar": "would be + صفة + if + could: طلب رسمي مش مباشر.",
+      "usage": "إيميل شغل، بيبان محترم ومش أمر.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-036",
+      "en": "Could you do me a favour?",
+      "ar": "ممكن تعملي خدمة؟",
+      "ipa": "/kʊd ju du mi ə ˈfeɪvər/",
+      "pron": "favour الـ ou /eɪ/، ومفيش /fævɔr/.",
+      "grammar": "do somebody a favour تعبير ثابت، مفيش حرف جر.",
+      "usage": "قبل ما تطلب حاجة أكبر من عادي.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-037",
+      "en": "Of course, no problem.",
+      "ar": "طبعاً، مفيش مشكلة.",
+      "ipa": "/əv kɔs noʊ ˈprɑbləm/",
+      "pron": "of /əv/، و course الـ our /ɔ/ والـ s /s/.",
+      "grammar": "Of course = بالتأكيد، رد إيجابي قوي.",
+      "usage": "رد على طلب بسيط من صاحب أو زميل.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-038",
+      "en": "I owe you one.",
+      "ar": "أنا مدين لك بخدمة.",
+      "ipa": "/aɪ oʊ ju wʌn/",
+      "pron": "owe الـ w ساكتة، فبتتقال /oʊ/ زي oh.",
+      "grammar": "owe + شخص + one: تعبير عامي معناه «هردّها لك».",
+      "usage": "مع الأصحاب والزمايل القريبين.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-039",
+      "en": "Please let me know.",
+      "ar": "قولي، لو سمحت.",
+      "ipa": "/pliz let mi noʊ/",
+      "pron": "know الـ k ساكتة، و let me بتتوصل /ˈlemi/.",
+      "grammar": "let me know = بلّغني، فعل + مفعول + مصدر من غير to.",
+      "usage": "في إيميل أو رسالة شغل، طلب متابعة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-040",
+      "en": "Thank you for your time.",
+      "ar": "شكراً على وقتك.",
+      "ipa": "/θæŋk ju fər jɔr taɪm/",
+      "pron": "thank /θ/، و time /taɪm/ بـ /aɪ/.",
+      "grammar": "Thank you for + اسم: شكر على حاجة محددة.",
+      "usage": "آخر مقابلة أو مكالمة رسمية.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-041",
+      "en": "Could I ask you a quick question?",
+      "ar": "ممكن أسألك سؤال سريع؟",
+      "ipa": "/kʊd aɪ æsk ju ə kwɪk ˈkwɛstʃən/",
+      "pron": "quick فيها /kw/، والـ question الضغط على ques.",
+      "grammar": "Could I + مصدر: طلب إذن مؤدب.",
+      "usage": "مع مدير أو زميل مشغول، أو في أي مكان رسمي.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-042",
+      "en": "Would you mind speaking a little louder?",
+      "ar": "تزعل تتكلم بصوت أعلى شوية؟",
+      "ipa": "/wʊd ju maɪnd ˈspikɪŋ ə ˈlɪtəl ˈlaʊdər/",
+      "pron": "louder فيها /aʊ/، والـ little فيها /ɪ/.",
+      "grammar": "Would you mind + ing: طلب مؤدب جداً.",
+      "usage": "في مكالمة أو اجتماع لما الصوت واطي.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-043",
+      "en": "I'm sorry to bother you, but I need some help.",
+      "ar": "آسف على الإزعاج، بس محتاج مساعدة.",
+      "ipa": "/aɪm ˈsɑri tə ˈbɑðər ju bʌt aɪ nid sʌm hɛlp/",
+      "pron": "bother فيها /ð/، والـ help فيها /h/ واضحة.",
+      "grammar": "sorry to bother you: مقدمة اعتذار قبل طلب.",
+      "usage": "لما تقاطع حد مشغول ومحتاج حاجة ضرورية.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-044",
+      "en": "Thank you for waiting for me.",
+      "ar": "شكراً إنك استنيتني.",
+      "ipa": "/θæŋk ju fɔr ˈweɪtɪŋ fɔr mi/",
+      "pron": "waiting فيها /eɪ/، والـ th في thank /θ/.",
+      "grammar": "Thank you for + ing: شكر على فعل معين.",
+      "usage": "لما توصل متأخر شوية وحد كان مستنيك.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-045",
+      "en": "That's very kind of you.",
+      "ar": "ده لطف كبير منك.",
+      "ipa": "/ðæts ˈvɛri kaɪnd əv ju/",
+      "pron": "kind فيها /aɪ/، والـ of خفيفة /əv/.",
+      "grammar": "That's + صفة + of you: تعليق على طيبة حد.",
+      "usage": "لما حد يعرض عليك مساعدة أو خدمة.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-046",
+      "en": "I really appreciate your help.",
+      "ar": "أنا ممتن جداً لمساعدتك.",
+      "ipa": "/aɪ ˈrɪli əˈpriʃieɪt jɔːr hɛlp/",
+      "pron": "appreciate الضغط على pre، والـ really فيها /i/ طويلة.",
+      "grammar": "appreciate + اسم: شكر أرقى من thank you.",
+      "usage": "بعد مساعدة حقيقية، في الشغل أو في مقابلة.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-047",
+      "en": "Excuse me, could I get past, please?",
+      "ar": "عن إذنك، ممكن أعدي لو سمحت؟",
+      "ipa": "/ɪkˈskjuz mi kʊd aɪ ɡɛt pæst pliz/",
+      "pron": "excuse فيها /z/، والـ past فيها /æ/.",
+      "grammar": "Could I get past: طلب إذن للحركة بأدب.",
+      "usage": "في مترو أو مكان مزدحم وانت عايز تعدي.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-048",
+      "en": "Could you give me a moment, please?",
+      "ar": "ممكن تديني لحظة لو سمحت؟",
+      "ipa": "/kʊd ju ɡɪv mi ə ˈmoʊmənt pliz/",
+      "pron": "moment الضغط على mo، والـ t في الآخر خفيفة.",
+      "grammar": "give me a moment: اطلب وقت قصير بأدب.",
+      "usage": "لما تحتاج تفكر أو ترد على مكالمة.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-049",
+      "en": "I'm afraid I can't make it tomorrow.",
+      "ar": "للأسف مش هقدر أجي بكرة.",
+      "ipa": "/aɪm əˈfreɪd aɪ kænt meɪk ɪt təˈmɑroʊ/",
+      "pron": "can't فيها /æ/، والـ make فيها /eɪ/.",
+      "grammar": "make it: توصل أو تحضر، تعبير ثابت.",
+      "usage": "لما تعتذر عن موعد أو عزومة.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-050",
+      "en": "Would it be alright if I left a bit early today?",
+      "ar": "ينفع أمشي بدري شوية النهاردة؟",
+      "ipa": "/wʊd ɪt bi ɔlˈraɪt ɪf aɪ lɛft ə bɪt ˈɜrli təˈdeɪ/",
+      "pron": "alright فيها /ɔl/، والـ early فيها /ɜr/.",
+      "grammar": "Would it be alright if + ماضي: طلب إذن بأدب.",
+      "usage": "في الشغل لما تحتاج تستأذن قبل معادك.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-051",
+      "en": "I'd be grateful if you could send it again.",
+      "ar": "أكون شاكر لو تبعتّه تاني.",
+      "ipa": "/aɪd bi ˈɡreɪtfəl ɪf ju kʊd sɛnd ɪt əˈɡɛn/",
+      "pron": "grateful فيها /eɪ/، والـ again الضغط على gain.",
+      "grammar": "I'd be grateful if: طلب رسمي جداً.",
+      "usage": "في إيميل أو مكالمة شغل رسمية.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-052",
+      "en": "Please accept my apologies for the delay.",
+      "ar": "من فضلك اقبل اعتذاري على التأخير.",
+      "ipa": "/pliz əkˈsɛpt maɪ əˈpɑlədʒiz fɔr ðə dɪˈleɪ/",
+      "pron": "accept فيها /ks/، والـ apologies الضغط على pol.",
+      "grammar": "accept my apologies: صيغة رسمية للاعتذار.",
+      "usage": "في إيميل رسمي لما تتأخر في رد أو تسليم.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-053",
+      "en": "No problem at all, don't worry about it.",
+      "ar": "مفيش مشكلة خالص، متقلقش.",
+      "ipa": "/noʊ ˈprɑbləm æt ɔl doʊnt ˈwɜri əˈbaʊt ɪt/",
+      "pron": "problem الضغط على prob، والـ worry فيها /ɜr/.",
+      "grammar": "at all: للتأكيد في النفي، و don't worry طمأنة.",
+      "usage": "لما حد يعتذرلك على حاجة صغيرة.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-054",
+      "en": "Thanks a lot for your patience.",
+      "ar": "شكراً جداً على صبرك.",
+      "ipa": "/θæŋks ə lɑt fɔr jɔːr ˈpeɪʃəns/",
+      "pron": "patience فيها /ʃ/، والضغط على pa.",
+      "grammar": "Thanks for + اسم: شكر على حاجة معنوية.",
+      "usage": "بعد انتظار أو بعد موقف اتأخر فيه الرد.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-055",
+      "en": "Could you possibly help me with this bag?",
+      "ar": "ممكن لو ينفع تساعدني في الشنطة دي؟",
+      "ipa": "/kʊd ju ˈpɑsəbli hɛlp mi wɪð ðɪs bæɡ/",
+      "pron": "possibly الضغط على pos، والـ bag فيها /æ/.",
+      "grammar": "Could you possibly: أقصى درجات الأدب في الطلب.",
+      "usage": "لما تحتاج مساعدة من غريب أو موظف.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-056",
+      "en": "I hope you don't mind me asking.",
+      "ar": "أتمنى متزعلش من سؤالي.",
+      "ipa": "/aɪ hoʊp ju doʊnt maɪnd mi ˈæskɪŋ/",
+      "pron": "hope فيها /oʊ/، والـ asking فيها /æ/.",
+      "grammar": "I hope you don't mind: بتهيّئ للسؤال الشخصي.",
+      "usage": "قبل سؤال شخصي أو حساس.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-057",
+      "en": "Sorry to interrupt, but the meeting has started.",
+      "ar": "آسف على المقاطعة، بس الاجتماع بدأ.",
+      "ipa": "/ˈsɑri tə ˌɪntəˈrʌpt bʌt ðə ˈmitɪŋ həz ˈstɑrtɪd/",
+      "pron": "interrupt الضغط على rupt، والـ started فيها /ɑr/.",
+      "grammar": "Sorry to interrupt: اعتذار قبل قطع الكلام.",
+      "usage": "لما تقاطع حد في اجتماع أو مكالمة.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-058",
+      "en": "Would you like me to call you back later?",
+      "ar": "تحب أكلمك تاني بعدين؟",
+      "ipa": "/wʊd ju laɪk mi tə kɔl ju bæk ˈleɪtər/",
+      "pron": "call فيها /ɔ/، والـ later فيها /eɪ/.",
+      "grammar": "Would you like me to: عرض مساعدة بأدب.",
+      "usage": "في مكالمة لما حد مش قادر يتكلم دلوقتي.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-059",
+      "en": "Let me know if that works for you.",
+      "ar": "قولي لو ده مناسب لك.",
+      "ipa": "/lɛt mi noʊ ɪf ðæt wɜrks fɔr ju/",
+      "pron": "works فيها /ɜr/، والـ that فيها /ð/.",
+      "grammar": "Let me know: بلّغني، تعبير مهني قصير.",
+      "usage": "في إيميل أو رسالة بعد اقتراح موعد أو حل.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-060",
+      "en": "I'd rather not say, if you don't mind.",
+      "ar": "أفضل مقولش، لو مش مشكلة.",
+      "ipa": "/aɪd ˈræðər nɑt seɪ ɪf ju doʊnt maɪnd/",
+      "pron": "rather فيها /ð/، والـ mind فيها /aɪ/.",
+      "grammar": "I'd rather not: رفض مهذب من غير سبب.",
+      "usage": "لما حد يسألك سؤال شخصي مش عايز تجاوب عليه.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-061",
+      "en": "That's not a problem, take your time.",
+      "ar": "مفيش مشكلة، خد وقتك.",
+      "ipa": "/ðæts nɑt ə ˈprɑbləm teɪk jɔːr taɪm/",
+      "pron": "time فيها /aɪ/، والـ take فيها /eɪ/.",
+      "grammar": "take your time: متستعجلش، تعبير مطمّن.",
+      "usage": "لما حد يتأخر أو محتاج وقت أطول.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-062",
+      "en": "Could I have a word with you when you're free?",
+      "ar": "ممكن أتكلم معاك لما تبقى فاضي؟",
+      "ipa": "/kʊd aɪ hæv ə wɜrd wɪð ju wɛn jɔːr fri/",
+      "pron": "word فيها /ɜr/، والـ free فيها /i/ طويلة.",
+      "grammar": "have a word with: أتكلم مع حد، بأسلوب مهني.",
+      "usage": "في الشغل لما محتاج كلام خاص قصير.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-063",
+      "en": "Thanks for letting me know.",
+      "ar": "شكراً إنك عرّفتني.",
+      "ipa": "/θæŋks fɔr ˈlɛtɪŋ mi noʊ/",
+      "pron": "letting فيها /ɛ/، والـ know فيها k ساكتة.",
+      "grammar": "Thanks for + ing: شكر على إجراء.",
+      "usage": "لما حد يبلغك بمعلومة أو تغيير.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-064",
+      "en": "I'm really sorry about that, it was my mistake.",
+      "ar": "أنا آسف جداً على ده، ده كان غلطي.",
+      "ipa": "/aɪm ˈrɪli ˈsɑri əˈbaʊt ðæt ɪt wəz maɪ mɪˈsteɪk/",
+      "pron": "mistake الضغط على stake، والـ really فيها /i/.",
+      "grammar": "was my mistake: اعتراف مباشر بالغلط.",
+      "usage": "لما تغلط فعلاً وتحتاج تعتذر بسرعة.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-065",
+      "en": "Would you mind closing the door?",
+      "ar": "تزعل تقفل الباب؟",
+      "ipa": "/wʊd ju maɪnd ˈkloʊzɪŋ ðə dɔr/",
+      "pron": "closing فيها /oʊ/، والـ door فيها /ɔr/.",
+      "grammar": "Would you mind + ing: طلب مهذب، الرد بـ No معناه موافق.",
+      "usage": "في مكتب أو أوضة فيها دوشة.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-066",
+      "en": "Please don't hesitate to ask.",
+      "ar": "متترددش تسأل.",
+      "ipa": "/pliz doʊnt ˈhɛzɪteɪt tə æsk/",
+      "pron": "hesitate الضغط على hes، والـ ask فيها /æ/.",
+      "grammar": "don't hesitate to: شجّع حد على الطلب.",
+      "usage": "في آخر إيميل أو بعد ما تشرح حاجة لحد.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-067",
+      "en": "It was nice meeting you.",
+      "ar": "كان يوم جميل إني قابلتك.",
+      "ipa": "/ɪt wəz naɪs ˈmitɪŋ ju/",
+      "pron": "nice فيها /aɪ/، والـ meeting فيها /i/ طويلة.",
+      "grammar": "It was nice + ing: تعبير بعد أول لقاء.",
+      "usage": "في آخر أول مقابلة أو أول اجتماع.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-068",
+      "en": "Thank you for having me.",
+      "ar": "شكراً على استضافتك.",
+      "ipa": "/θæŋk ju fɔr ˈhævɪŋ mi/",
+      "pron": "having فيها /æ/، والـ thank فيها /θ/.",
+      "grammar": "Thank you for having me: شكر للمضيف.",
+      "usage": "بعد زيارة أو بعد مقابلة في مكانهم.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-069",
+      "en": "I appreciate you making the time.",
+      "ar": "شكراً إنك خصصت وقت.",
+      "ipa": "/aɪ əˈpriʃieɪt ju ˈmeɪkɪŋ ðə taɪm/",
+      "pron": "making فيها /eɪ/، والـ appreciate الضغط على pre.",
+      "grammar": "appreciate + ing: شكر على مجهود حد.",
+      "usage": "في آخر اجتماع مع مدير مشغول.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-070",
+      "en": "If you don't mind, I'll join the call from home.",
+      "ar": "لو مش مشكلة، هحضر المكالمة من البيت.",
+      "ipa": "/ɪf ju doʊnt maɪnd aɪl dʒɔɪn ðə kɔl frɑm hoʊm/",
+      "pron": "join فيها /ɔɪ/، والـ home فيها /oʊ/.",
+      "grammar": "If you don't mind: بتهيّئ لقرار شخصي.",
+      "usage": "في الشغل لما تحتاج تغيّر مكانك.",
+      "level": "A2"
+    },
+    {
+      "id": "polite-071",
+      "en": "Please open the door.",
+      "ar": "لو سمحت افتح الباب.",
+      "ipa": "/pliz ˈoʊpən ðə dɔr/",
+      "pron": "open الضغط على o؛ door فيها /ɔr/.",
+      "grammar": "please + أمر = طلب مؤدب.",
+      "usage": "لما تطلب من حد حاجة بسيطة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-072",
+      "en": "Please close the window.",
+      "ar": "لو سمحت اقفل الشباك.",
+      "ipa": "/pliz kloʊz ðə ˈwɪndoʊ/",
+      "pron": "close فيها /oʊ/؛ window الضغط على win.",
+      "grammar": "please في الأول بتلطّف الأمر.",
+      "usage": "في البيت أو المكتب.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-073",
+      "en": "Thank you for the gift.",
+      "ar": "شكرًا على الهدية.",
+      "ipa": "/θæŋk ju fər ðə ɡɪft/",
+      "pron": "thank فيها /θ/؛ gift فيها /ɡ/.",
+      "grammar": "thank you for + اسم = شكرًا على.",
+      "usage": "بعد ما تستلم هدية.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-074",
+      "en": "Thanks for your help.",
+      "ar": "شكرًا على مساعدتك.",
+      "ipa": "/θæŋks fər jʊr hɛlp/",
+      "pron": "thanks آخره /ks/؛ help فيها /ɛ/.",
+      "grammar": "thanks for + اسم = شكرًا على.",
+      "usage": "في الشغل أو مع أصحابك.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-075",
+      "en": "Excuse me, where is the toilet?",
+      "ar": "لو سمحت، فين الحمام؟",
+      "ipa": "/ɪkˈskjuz mi wɛr ɪz ðə ˈtɔɪlɪt/",
+      "pron": "excuse الضغط على scuse؛ toilet الضغط على toi.",
+      "grammar": "Excuse me قبل سؤال غريب.",
+      "usage": "في مطعم أو مكان عام.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-076",
+      "en": "Sorry, I am late.",
+      "ar": "آسف، أنا اتأخرت.",
+      "ipa": "/ˈsɑri aɪ æm leɪt/",
+      "pron": "sorry الضغط على sor؛ late فيها /eɪ/.",
+      "grammar": "sorry + وصف = اعتذار قصير.",
+      "usage": "لما توصل بعد الميعاد.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-077",
+      "en": "Please sit down.",
+      "ar": "اتفضل اقعد.",
+      "ipa": "/pliz sɪt daʊn/",
+      "pron": "sit فيها /ɪ/؛ down فيها /aʊ/.",
+      "grammar": "please + فعل = طلب مهذب.",
+      "usage": "في المقابلة أو في البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-078",
+      "en": "Can I help you?",
+      "ar": "أقدر أساعدك؟",
+      "ipa": "/kæn aɪ hɛlp ju/",
+      "pron": "can فيها /æ/؛ help فيها /ɛ/.",
+      "grammar": "Can I + فعل = أقدر أساعد؟.",
+      "usage": "لما تشوف حد محتاج حاجة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-079",
+      "en": "Yes, of course.",
+      "ar": "أيوه، طبعًا.",
+      "ipa": "/jɛs əv kɔrs/",
+      "pron": "course فيها /ɔr/؛ of فيها /əv/.",
+      "grammar": "of course = طبعًا بكل تأكيد.",
+      "usage": "رد سريع على طلب.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-080",
+      "en": "No, thanks, I am fine.",
+      "ar": "لأ شكرًا، أنا تمام.",
+      "ipa": "/noʊ θæŋks aɪ æm faɪn/",
+      "pron": "no فيها /oʊ/؛ fine فيها /aɪ/.",
+      "grammar": "No, thanks = رفض مؤدب.",
+      "usage": "لما حد يعرض عليك حاجة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-081",
+      "en": "Here you are.",
+      "ar": "اتفضل، خد.",
+      "ipa": "/hɪr ju ɑr/",
+      "pron": "here فيها /ɪr/؛ are فيها /ɑr/.",
+      "grammar": "here you are وقت التسليم.",
+      "usage": "لما تدّي حد حاجة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-082",
+      "en": "Have a good evening.",
+      "ar": "مسا الخير، يوم سعيد.",
+      "ipa": "/hæv ə ɡʊd ˈivnɪŋ/",
+      "pron": "good فيها /ʊ/؛ evening الضغط على eve.",
+      "grammar": "have a + صفة + وقت = تمني.",
+      "usage": "وإنت ماشي بالليل.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-083",
+      "en": "It is nice to see you.",
+      "ar": "حلو أشوفك.",
+      "ipa": "/ɪt ɪz naɪs tə si ju/",
+      "pron": "nice فيها /aɪ/؛ see فيها /i/.",
+      "grammar": "it is nice to + فعل = حلو إن.",
+      "usage": "لما تقابل حد تعرفه.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-084",
+      "en": "Please wait here.",
+      "ar": "لو سمحت استنى هنا.",
+      "ipa": "/pliz weɪt hɪr/",
+      "pron": "wait فيها /eɪ/؛ here فيها /ɪr/.",
+      "grammar": "wait + مكان = يستنى في مكان.",
+      "usage": "في الاستقبال أو العيادة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-085",
+      "en": "May I use your phone?",
+      "ar": "ممكن أستخدم تليفونك؟",
+      "ipa": "/meɪ aɪ juz jʊr foʊn/",
+      "pron": "may فيها /eɪ/؛ phone فيها /oʊ/.",
+      "grammar": "May I + فعل = طلب رسمي مؤدب.",
+      "usage": "لما تحتاج تتصل في حالة طارئة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-086",
+      "en": "Can you repeat that?",
+      "ar": "ممكن تعيد الكلام ده؟",
+      "ipa": "/kæn ju rɪˈpit ðæt/",
+      "pron": "repeat الضغط على peat؛ that فيها /æ/.",
+      "grammar": "repeat = يعيد الكلام.",
+      "usage": "لما متسمعش حد كويس.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-087",
+      "en": "Please speak a little louder.",
+      "ar": "لو سمحت اتكلم بصوت أعلى شوية.",
+      "ipa": "/pliz spik ə ˈlɪtəl ˈlaʊdər/",
+      "pron": "louder فيها /aʊ/؛ little الضغط على lit.",
+      "grammar": "صفة + er = أعلى شوية.",
+      "usage": "لما صوت حد واطي.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-088",
+      "en": "Sorry, I do not understand.",
+      "ar": "آسف، أنا مش فاهم.",
+      "ipa": "/ˈsɑri aɪ du nɑt ˌʌndərˈstænd/",
+      "pron": "understand الضغط على stand؛ not فيها /ɑ/.",
+      "grammar": "do not + فعل = نفي المضارع.",
+      "usage": "في أول محادثة بالإنجليزي.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-089",
+      "en": "Thanks, that is everything.",
+      "ar": "شكرًا، كده كل حاجة.",
+      "ipa": "/θæŋks ðæt ɪz ˈɛvriˌθɪŋ/",
+      "pron": "everything الضغط على ev؛ thanks آخره /ks/.",
+      "grammar": "that is everything = ده كل المطلوب.",
+      "usage": "بعد ما تخلص طلبك.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-090",
+      "en": "Please come in.",
+      "ar": "اتفضل ادخل.",
+      "ipa": "/pliz kʌm ɪn/",
+      "pron": "come فيها /ʌ/؛ in فيها /ɪ/.",
+      "grammar": "come in = يدخل.",
+      "usage": "لما تفتح الباب لحد.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-091",
+      "en": "Could I get a cup of tea, please?",
+      "ar": "ممكن كوباية شاي، لو سمحت؟",
+      "ipa": "/kʊd aɪ ɡɛt ə kʌp əv ti pliz/",
+      "pron": "cup فيها /ʌ/؛ tea فيها /i/.",
+      "grammar": "Could I get + حاجة = ممكن حاجة.",
+      "usage": "في كافيه أو عند حد في البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-092",
+      "en": "Excuse me, sir.",
+      "ar": "لو سمحت يا فندم.",
+      "ipa": "/ɪkˈskjuz mi sɜr/",
+      "pron": "sir فيها /ɜr/؛ excuse الضغط على scuse.",
+      "grammar": "sir نداء مؤدب لراجل.",
+      "usage": "لما تكلم حد ما تعرفوش.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-093",
+      "en": "Sorry for the noise.",
+      "ar": "آسف على الصوت العالي.",
+      "ipa": "/ˈsɑri fər ðə nɔɪz/",
+      "pron": "noise فيها /ɔɪ/؛ sorry فيها /ɑ/.",
+      "grammar": "sorry for + اسم = آسف على.",
+      "usage": "لما تزعج الجيران أو زمايلك.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-094",
+      "en": "Thank you very much.",
+      "ar": "شكرًا جزيلًا.",
+      "ipa": "/θæŋk ju ˈvɛri mʌtʃ/",
+      "pron": "very فيها /ɛ/؛ much فيها /ʌ/.",
+      "grammar": "very much بتقوّي الشكر.",
+      "usage": "بعد مساعدة كبيرة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-095",
+      "en": "Please call me later.",
+      "ar": "لو سمحت كلمني بعدين.",
+      "ipa": "/pliz kɔl mi ˈleɪtər/",
+      "pron": "call فيها /ɔ/؛ later فيها /eɪ/.",
+      "grammar": "later = بعدين، مش دلوقتي.",
+      "usage": "في مكالمة أو رسالة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-096",
+      "en": "Can I ask a question?",
+      "ar": "ممكن أسأل سؤال؟",
+      "ipa": "/kæn aɪ æsk ə ˈkwɛstʃən/",
+      "pron": "ask فيها /æ/؛ question فيها /kw/.",
+      "grammar": "ask a question = يسأل سؤال.",
+      "usage": "في محاضرة أو اجتماع.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-097",
+      "en": "Please be careful.",
+      "ar": "لو سمحت خد بالك.",
+      "ipa": "/pliz bi ˈkɛrfəl/",
+      "pron": "careful الضغط على care؛ be فيها /i/.",
+      "grammar": "be + صفة = خليك كذا.",
+      "usage": "لما حد بيعمل حاجة فيها خطر.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-098",
+      "en": "You are very kind.",
+      "ar": "إنت لطيف جدًا.",
+      "ipa": "/ju ɑr ˈvɛri kaɪnd/",
+      "pron": "kind فيها /aɪ/؛ very فيها /ɛ/.",
+      "grammar": "you are + صفة = مجاملة.",
+      "usage": "لما حد يساعدك.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-099",
+      "en": "I am sorry about that.",
+      "ar": "أنا آسف على اللي حصل ده.",
+      "ipa": "/aɪ æm ˈsɑri əˈbaʊt ðæt/",
+      "pron": "about فيها /aʊ/؛ sorry فيها /ɑ/.",
+      "grammar": "sorry about + حاجة = آسف على.",
+      "usage": "اعتذار عن موقف حصل.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-100",
+      "en": "Please help me.",
+      "ar": "لو سمحت ساعدني.",
+      "ipa": "/pliz hɛlp mi/",
+      "pron": "help فيها /ɛ/؛ me فيها /i/.",
+      "grammar": "please + فعل + مفعول.",
+      "usage": "لما تحتاج مساعدة بسرعة.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-101",
+      "en": "Thanks, I understand now.",
+      "ar": "شكرًا، أنا فهمت دلوقتي.",
+      "ipa": "/θæŋks aɪ ˌʌndərˈstænd naʊ/",
+      "pron": "now فيها /aʊ/؛ understand الضغط على stand.",
+      "grammar": "now = دلوقتي.",
+      "usage": "بعد ما حد يشرحلك.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-102",
+      "en": "Excuse me, is this seat free?",
+      "ar": "لو سمحت، الكرسي ده فاضي؟",
+      "ipa": "/ɪkˈskjuz mi ɪz ðɪs sit fri/",
+      "pron": "seat فيها /i/؛ free فيها /i/.",
+      "grammar": "is this + اسم + صفة = سؤال.",
+      "usage": "في القطر أو الأتوبيس.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-103",
+      "en": "Please don't worry.",
+      "ar": "لو سمحت متقلقش.",
+      "ipa": "/pliz doʊnt ˈwɜri/",
+      "pron": "worry الضغط على wor؛ don't فيها /oʊ/.",
+      "grammar": "don't + فعل = طلب بالنفي.",
+      "usage": "لما تطمن حد.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-104",
+      "en": "May I go now?",
+      "ar": "ممكن أمشي دلوقتي؟",
+      "ipa": "/meɪ aɪ ɡoʊ naʊ/",
+      "pron": "go فيها /oʊ/؛ now فيها /aʊ/.",
+      "grammar": "May I = أستأذن.",
+      "usage": "في الفصل أو الاجتماع.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-105",
+      "en": "Thank you for the food.",
+      "ar": "شكرًا على الأكل.",
+      "ipa": "/θæŋk ju fər ðə fud/",
+      "pron": "food فيها /u/؛ thank فيها /θ/.",
+      "grammar": "thank you for + اسم.",
+      "usage": "بعد عزومة أو أكل في البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-106",
+      "en": "Sorry, my English is not good.",
+      "ar": "آسف، إنجليزيتي مش كويسة.",
+      "ipa": "/ˈsɑri maɪ ˈɪŋɡlɪʃ ɪz nɑt ɡʊd/",
+      "pron": "English الضغط على ing؛ good فيها /ʊ/.",
+      "grammar": "my + اسم = بتاعي.",
+      "usage": "جملة تنقذك في أول الكلام.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-107",
+      "en": "Please tell me again.",
+      "ar": "لو سمحت قوللي تاني.",
+      "ipa": "/pliz tɛl mi əˈɡɛn/",
+      "pron": "tell فيها /ɛ/؛ again الضغط على gain.",
+      "grammar": "tell + شخص = يقول لحد.",
+      "usage": "لما معلومة تفوتك.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-108",
+      "en": "Can I come tomorrow?",
+      "ar": "ممكن أجي بكرة؟",
+      "ipa": "/kæn aɪ kʌm təˈmɑroʊ/",
+      "pron": "come فيها /ʌ/؛ tomorrow الضغط على mor.",
+      "grammar": "Can I + فعل + وقت.",
+      "usage": "بتأكد ميعاد.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-109",
+      "en": "Please take one.",
+      "ar": "لو سمحت خد واحدة.",
+      "ipa": "/pliz teɪk wʌn/",
+      "pron": "take فيها /eɪ/؛ one فيها /ʌ/.",
+      "grammar": "take + عدد = ياخد عدد.",
+      "usage": "لما تعرض حاجة على حد.",
+      "level": "A1"
+    },
+    {
+      "id": "polite-110",
+      "en": "Good morning, everyone.",
+      "ar": "صباح الخير للجميع.",
+      "ipa": "/ɡʊd ˈmɔrnɪŋ ˈɛvriwʌn/",
+      "pron": "morning الضغط على mor؛ everyone الضغط على ev.",
+      "grammar": "everyone = كل الناس.",
+      "usage": "في الشغل أو الفصل.",
+      "level": "A1"
+    }
+  ]
 }

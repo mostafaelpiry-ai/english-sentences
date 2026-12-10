@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2349,
+  "total": 2389,
   "topics": [
     {
       "id": "greetings",
@@ -34,9 +34,9 @@
       "titleEn": "Polite requests and thanks",
       "icon": "🙏",
       "file": "data/polite.json",
-      "count": 70,
+      "count": 110,
       "levels": {
-        "A1": 26,
+        "A1": 66,
         "A2": 44
       }
     },

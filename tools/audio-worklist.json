@@ -1130,6 +1130,206 @@
   "text": "If you don't mind, I'll join the call from home."
  },
  {
+  "id": "polite-071",
+  "topic": "polite",
+  "text": "Please open the door."
+ },
+ {
+  "id": "polite-072",
+  "topic": "polite",
+  "text": "Please close the window."
+ },
+ {
+  "id": "polite-073",
+  "topic": "polite",
+  "text": "Thank you for the gift."
+ },
+ {
+  "id": "polite-074",
+  "topic": "polite",
+  "text": "Thanks for your help."
+ },
+ {
+  "id": "polite-075",
+  "topic": "polite",
+  "text": "Excuse me, where is the toilet?"
+ },
+ {
+  "id": "polite-076",
+  "topic": "polite",
+  "text": "Sorry, I am late."
+ },
+ {
+  "id": "polite-077",
+  "topic": "polite",
+  "text": "Please sit down."
+ },
+ {
+  "id": "polite-078",
+  "topic": "polite",
+  "text": "Can I help you?"
+ },
+ {
+  "id": "polite-079",
+  "topic": "polite",
+  "text": "Yes, of course."
+ },
+ {
+  "id": "polite-080",
+  "topic": "polite",
+  "text": "No, thanks, I am fine."
+ },
+ {
+  "id": "polite-081",
+  "topic": "polite",
+  "text": "Here you are."
+ },
+ {
+  "id": "polite-082",
+  "topic": "polite",
+  "text": "Have a good evening."
+ },
+ {
+  "id": "polite-083",
+  "topic": "polite",
+  "text": "It is nice to see you."
+ },
+ {
+  "id": "polite-084",
+  "topic": "polite",
+  "text": "Please wait here."
+ },
+ {
+  "id": "polite-085",
+  "topic": "polite",
+  "text": "May I use your phone?"
+ },
+ {
+  "id": "polite-086",
+  "topic": "polite",
+  "text": "Can you repeat that?"
+ },
+ {
+  "id": "polite-087",
+  "topic": "polite",
+  "text": "Please speak a little louder."
+ },
+ {
+  "id": "polite-088",
+  "topic": "polite",
+  "text": "Sorry, I do not understand."
+ },
+ {
+  "id": "polite-089",
+  "topic": "polite",
+  "text": "Thanks, that is everything."
+ },
+ {
+  "id": "polite-090",
+  "topic": "polite",
+  "text": "Please come in."
+ },
+ {
+  "id": "polite-091",
+  "topic": "polite",
+  "text": "Could I get a cup of tea, please?"
+ },
+ {
+  "id": "polite-092",
+  "topic": "polite",
+  "text": "Excuse me, sir."
+ },
+ {
+  "id": "polite-093",
+  "topic": "polite",
+  "text": "Sorry for the noise."
+ },
+ {
+  "id": "polite-094",
+  "topic": "polite",
+  "text": "Thank you very much."
+ },
+ {
+  "id": "polite-095",
+  "topic": "polite",
+  "text": "Please call me later."
+ },
+ {
+  "id": "polite-096",
+  "topic": "polite",
+  "text": "Can I ask a question?"
+ },
+ {
+  "id": "polite-097",
+  "topic": "polite",
+  "text": "Please be careful."
+ },
+ {
+  "id": "polite-098",
+  "topic": "polite",
+  "text": "You are very kind."
+ },
+ {
+  "id": "polite-099",
+  "topic": "polite",
+  "text": "I am sorry about that."
+ },
+ {
+  "id": "polite-100",
+  "topic": "polite",
+  "text": "Please help me."
+ },
+ {
+  "id": "polite-101",
+  "topic": "polite",
+  "text": "Thanks, I understand now."
+ },
+ {
+  "id": "polite-102",
+  "topic": "polite",
+  "text": "Excuse me, is this seat free?"
+ },
+ {
+  "id": "polite-103",
+  "topic": "polite",
+  "text": "Please don't worry."
+ },
+ {
+  "id": "polite-104",
+  "topic": "polite",
+  "text": "May I go now?"
+ },
+ {
+  "id": "polite-105",
+  "topic": "polite",
+  "text": "Thank you for the food."
+ },
+ {
+  "id": "polite-106",
+  "topic": "polite",
+  "text": "Sorry, my English is not good."
+ },
+ {
+  "id": "polite-107",
+  "topic": "polite",
+  "text": "Please tell me again."
+ },
+ {
+  "id": "polite-108",
+  "topic": "polite",
+  "text": "Can I come tomorrow?"
+ },
+ {
+  "id": "polite-109",
+  "topic": "polite",
+  "text": "Please take one."
+ },
+ {
+  "id": "polite-110",
+  "topic": "polite",
+  "text": "Good morning, everyone."
+ },
+ {
   "id": "travel-001",
   "topic": "travel",
   "text": "Where is the check-in counter for EgyptAir?"
