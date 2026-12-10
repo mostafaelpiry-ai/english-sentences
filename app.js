@@ -330,12 +330,12 @@ function updateVoiceWarn(flash) {
   const el = $('#voiceWarn');
   if (!state.speechOK) {
     el.hidden = false;
-    el.textContent = 'المتصفح ده مش بيدعم النطق، فزرار الصوت مش هيشتغل. جرّب تفتح التطبيق من كروم أو سفاري.';
+    el.textContent = 'المتصفح ده مش بيدعم النطق الآلي، بس الصوت هيشتغل عادي من ملفات التطبيق الجاهزة.';
     return;
   }
   if (!state.englishVoice) {
     el.hidden = false;
-    el.textContent = 'مفيش صوت إنجليزي متثبّت على الجهاز ده، فمش هنطق الجمل. ' + voiceInstallSteps();
+    el.textContent = 'صوت الجهاز مش متاح على المتصفح ده، بس التطبيق بيشغّل الصوت من ملفاته الجاهزة — كل جملة عندها ملف صوت. (لو عايز تسمع بصوت الجهاز كمان: ' + voiceInstallSteps() + ')';
     return;
   }
   el.hidden = true;
