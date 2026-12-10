@@ -6750,6 +6750,206 @@
   "text": "My favorite sport is swimming."
  },
  {
+  "id": "technology-001",
+  "topic": "technology",
+  "text": "My phone battery dies very fast."
+ },
+ {
+  "id": "technology-002",
+  "topic": "technology",
+  "text": "Can you help me set up the Wi-Fi?"
+ },
+ {
+  "id": "technology-003",
+  "topic": "technology",
+  "text": "The internet is very slow today."
+ },
+ {
+  "id": "technology-004",
+  "topic": "technology",
+  "text": "I forgot my password again."
+ },
+ {
+  "id": "technology-005",
+  "topic": "technology",
+  "text": "How do I take a screenshot?"
+ },
+ {
+  "id": "technology-006",
+  "topic": "technology",
+  "text": "My laptop is not charging."
+ },
+ {
+  "id": "technology-007",
+  "topic": "technology",
+  "text": "Can you send me the file by email?"
+ },
+ {
+  "id": "technology-008",
+  "topic": "technology",
+  "text": "I need to update the app."
+ },
+ {
+  "id": "technology-009",
+  "topic": "technology",
+  "text": "The screen is frozen."
+ },
+ {
+  "id": "technology-010",
+  "topic": "technology",
+  "text": "Try turning it off and on again."
+ },
+ {
+  "id": "technology-011",
+  "topic": "technology",
+  "text": "Is there a socket near the table?"
+ },
+ {
+  "id": "technology-012",
+  "topic": "technology",
+  "text": "Is there free Wi-Fi here?"
+ },
+ {
+  "id": "technology-013",
+  "topic": "technology",
+  "text": "My phone storage is full."
+ },
+ {
+  "id": "technology-014",
+  "topic": "technology",
+  "text": "How much data do you have left?"
+ },
+ {
+  "id": "technology-015",
+  "topic": "technology",
+  "text": "I bought a new charger yesterday."
+ },
+ {
+  "id": "technology-016",
+  "topic": "technology",
+  "text": "Do you know how to fix this?"
+ },
+ {
+  "id": "technology-017",
+  "topic": "technology",
+  "text": "The printer is not working."
+ },
+ {
+  "id": "technology-018",
+  "topic": "technology",
+  "text": "Can I borrow your cable for a minute?"
+ },
+ {
+  "id": "technology-019",
+  "topic": "technology",
+  "text": "Please back up your photos."
+ },
+ {
+  "id": "technology-020",
+  "topic": "technology",
+  "text": "I turned off the notifications."
+ },
+ {
+  "id": "technology-021",
+  "topic": "technology",
+  "text": "The call keeps cutting out."
+ },
+ {
+  "id": "technology-022",
+  "topic": "technology",
+  "text": "Sorry, you are breaking up."
+ },
+ {
+  "id": "technology-023",
+  "topic": "technology",
+  "text": "I will share the location with you."
+ },
+ {
+  "id": "technology-024",
+  "topic": "technology",
+  "text": "Type your name in this box."
+ },
+ {
+  "id": "technology-025",
+  "topic": "technology",
+  "text": "Download the app from the store."
+ },
+ {
+  "id": "technology-026",
+  "topic": "technology",
+  "text": "Someone logged into my account."
+ },
+ {
+  "id": "technology-027",
+  "topic": "technology",
+  "text": "You need to accept the terms first."
+ },
+ {
+  "id": "technology-028",
+  "topic": "technology",
+  "text": "It asks for a code on my phone."
+ },
+ {
+  "id": "technology-029",
+  "topic": "technology",
+  "text": "Make sure the sound is on."
+ },
+ {
+  "id": "technology-030",
+  "topic": "technology",
+  "text": "The video is not loading."
+ },
+ {
+  "id": "technology-031",
+  "topic": "technology",
+  "text": "I set an alarm for six."
+ },
+ {
+  "id": "technology-032",
+  "topic": "technology",
+  "text": "How do I change the language?"
+ },
+ {
+  "id": "technology-033",
+  "topic": "technology",
+  "text": "My headphones are not connecting."
+ },
+ {
+  "id": "technology-034",
+  "topic": "technology",
+  "text": "Send me the link, please."
+ },
+ {
+  "id": "technology-035",
+  "topic": "technology",
+  "text": "Do not click on strange links."
+ },
+ {
+  "id": "technology-036",
+  "topic": "technology",
+  "text": "The camera is not clear at night."
+ },
+ {
+  "id": "technology-037",
+  "topic": "technology",
+  "text": "I need a new phone soon."
+ },
+ {
+  "id": "technology-038",
+  "topic": "technology",
+  "text": "Charge it before we leave."
+ },
+ {
+  "id": "technology-039",
+  "topic": "technology",
+  "text": "The update takes a long time."
+ },
+ {
+  "id": "technology-040",
+  "topic": "technology",
+  "text": "Can you show me how it works?"
+ },
+ {
   "id": "time-001",
   "topic": "time",
   "text": "What time is it?"

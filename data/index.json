@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1710,
+  "total": 1750,
   "topics": [
     {
       "id": "greetings",
@@ -268,6 +268,17 @@
       "titleEn": "Sports",
       "icon": "⚽",
       "file": "data/sports.json",
+      "count": 40,
+      "levels": {
+        "A2": 40
+      }
+    },
+    {
+      "id": "technology",
+      "title": "تكنولوجيا",
+      "titleEn": "Technology",
+      "icon": "💻",
+      "file": "data/technology.json",
       "count": 40,
       "levels": {
         "A2": 40

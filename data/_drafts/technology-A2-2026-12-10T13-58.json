@@ -1,0 +1,409 @@
+{
+ "id": "technology",
+ "topic": "technology",
+ "title": "تكنولوجيا",
+ "source": "agent",
+ "level": "A2",
+ "sentences": [
+  {
+   "id": "tc-1",
+   "en": "My phone battery dies very fast.",
+   "ar": "بطارية تليفوني بتخلص بسرعة جدًا.",
+   "ipa": "/maɪ foʊn ˈbætɚi daɪz ˈvɛri fæst/",
+   "pron": "battery /ˈbætɚi/ فيها /æ/، والـt في النص خفيفة؛ dies /daɪz/ فيها /aɪ/.",
+   "grammar": "المضارع مع it بياخد s؛ very fast = بسرعة جدًا.",
+   "usage": "لما تشتكي من الموبايل.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-2",
+   "en": "Can you help me set up the Wi-Fi?",
+   "ar": "ممكن تساعدني أظبّط الواي فاي؟",
+   "ipa": "/kən ju hɛlp mi sɛt ʌp ðə ˈwaɪfaɪ/",
+   "pron": "Wi-Fi /ˈwaɪfaɪ/ الضغط على WA.",
+   "grammar": "help + شخص + مصدر من غير to.",
+   "usage": "لما توصل مكان جديد.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-3",
+   "en": "The internet is very slow today.",
+   "ar": "النت بطيء جدًا النهاردة.",
+   "ipa": "/ði ˈɪntɚnɛt ɪz ˈvɛri sloʊ təˈdeɪ/",
+   "pron": "internet /ˈɪntɚnɛt/ الضغط على IN.",
+   "grammar": "is + صفة = وصف الحالة دلوقتي.",
+   "usage": "وانت بتشتكي من النت.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-4",
+   "en": "I forgot my password again.",
+   "ar": "نسيت الباسورد تاني.",
+   "ipa": "/aɪ fɚˈɡɑt maɪ ˈpæswɝd əˈɡɛn/",
+   "pron": "forgot /fɚˈɡɑt/ الضغط على GOT؛ password /ˈpæswɝd/.",
+   "grammar": "forget + حاجة = ينسى حاجة، وماضيها forgot.",
+   "usage": "لما مش عارف تدخل حسابك.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-5",
+   "en": "How do I take a screenshot?",
+   "ar": "أعمل سكرين شوت إزاي؟",
+   "ipa": "/haʊ du aɪ teɪk ə ˈskrinʃɑt/",
+   "pron": "screenshot /ˈskrinʃɑt/ الضغط على SCREEN.",
+   "grammar": "How do I + مصدر = أعمل كذا إزاي؟",
+   "usage": "لما تحتاج تصوّر الشاشة.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-6",
+   "en": "My laptop is not charging.",
+   "ar": "اللابتوب مش بيشحن.",
+   "ipa": "/maɪ ˈlæptɑp ɪz nɑt ˈtʃɑrdʒɪŋ/",
+   "pron": "laptop /ˈlæptɑp/ الضغط على LAP؛ charging /ˈtʃɑrdʒɪŋ/ فيها /tʃ/.",
+   "grammar": "is not + ing = مش بيحصل دلوقتي.",
+   "usage": "لما الشاحن مبيشتغلش.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-7",
+   "en": "Can you send me the file by email?",
+   "ar": "ممكن تبعتلي الملف بالإيميل؟",
+   "ipa": "/kən ju sɛnd mi ðə faɪl baɪ iˈmeɪl/",
+   "pron": "file /faɪl/ فيها /aɪ/؛ email /iˈmeɪl/ الضغط على MAIL.",
+   "grammar": "send + شخص + حاجة = يبعت لحد حاجة.",
+   "usage": "في الشغل.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-8",
+   "en": "I need to update the app.",
+   "ar": "محتاج أحدّث التطبيق.",
+   "ipa": "/aɪ nid tə ˈʌpdeɪt ði æp/",
+   "pron": "update (فعل) /ʌpˈdeɪt/ الضغط على DATE، والاسم /ˈʌpdeɪt/.",
+   "grammar": "need to + مصدر = محتاج يعمل.",
+   "usage": "لما التطبيق يطلب تحديث.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-9",
+   "en": "The screen is frozen.",
+   "ar": "الشاشة واقفة.",
+   "ipa": "/ðə skrin ɪz ˈfroʊzən/",
+   "pron": "frozen /ˈfroʊzən/ الضغط على FRO.",
+   "grammar": "is + صفة = الحالة دلوقتي؛ frozen من freeze.",
+   "usage": "لما الموبايل يعلّق.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-10",
+   "en": "Try turning it off and on again.",
+   "ar": "جرّب تقفله وتفتحه تاني.",
+   "ipa": "/traɪ ˈtɝnɪŋ ɪt ɔf ən ɑn əˈɡɛn/",
+   "pron": "turning /ˈtɝnɪŋ/ فيها /ɝ/؛ off /ɔf/.",
+   "grammar": "try + ing = جرّب تعمل حاجة.",
+   "usage": "أشهر حل لأي مشكلة تقنية.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-11",
+   "en": "Is there a socket near the table?",
+   "ar": "فيه فيشة قريبة من الترابيزة؟",
+   "ipa": "/ɪz ðɛr ə ˈsɑkɪt nɪr ðə ˈteɪbəl/",
+   "pron": "socket /ˈsɑkɪt/ الضغط على SOCK؛ near /nɪr/ فيها /ɪr/.",
+   "grammar": "Is there = فيه؟ للسؤال عن وجود حاجة.",
+   "usage": "في كافيه أو مطار.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-12",
+   "en": "Is there free Wi-Fi here?",
+   "ar": "فيه واي فاي مجاني هنا؟",
+   "ipa": "/ɪz ðɛr fri ˈwaɪfaɪ hɪr/",
+   "pron": "free /fri/ فيها /i/ طويلة؛ here /hɪr/.",
+   "grammar": "Is there = فيه؟ للسؤال عن وجود حاجة.",
+   "usage": "أول ما تدخل مكان.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-13",
+   "en": "My phone storage is full.",
+   "ar": "ذاكرة تليفوني اتملّت.",
+   "ipa": "/maɪ foʊn ˈstɔrɪdʒ ɪz fʊl/",
+   "pron": "storage /ˈstɔrɪdʒ/ الضغط على STO، وآخرها /dʒ/.",
+   "grammar": "is full = اتملى (حالة).",
+   "usage": "لما ميقدرش ينزّل حاجة.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-14",
+   "en": "How much data do you have left?",
+   "ar": "فاضل معاك قد إيه نت؟",
+   "ipa": "/haʊ mʌtʃ ˈdeɪtə du ju hæv lɛft/",
+   "pron": "data /ˈdeɪtə/ فيها /eɪ/؛ left /lɛft/.",
+   "grammar": "have left = فاضل معاك.",
+   "usage": "قبل ما تسافر.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-15",
+   "en": "I bought a new charger yesterday.",
+   "ar": "اشتريت شاحن جديد امبارح.",
+   "ipa": "/aɪ bɔt ə nu ˈtʃɑrdʒɚ ˈjɛstɚdeɪ/",
+   "pron": "bought /bɔt/ فيها /ɔ/؛ charger /ˈtʃɑrdʒɚ/.",
+   "grammar": "الماضي bought من buy، وyesterday في الآخر.",
+   "usage": "وانت بتحكي عن مشترواتك.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-16",
+   "en": "Do you know how to fix this?",
+   "ar": "تعرف تصلّح ده إزاي؟",
+   "ipa": "/du ju noʊ haʊ tə fɪks ðɪs/",
+   "pron": "know /noʊ/ الـk ساكنة.",
+   "grammar": "know how to + مصدر = يعرف يعمل إيه.",
+   "usage": "لما تحتاج مساعدة.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-17",
+   "en": "The printer is not working.",
+   "ar": "الطابعة مش شغالة.",
+   "ipa": "/ðə ˈprɪntɚ ɪz nɑt ˈwɝkɪŋ/",
+   "pron": "printer /ˈprɪntɚ/ الضغط على PRIN؛ working /ˈwɝkɪŋ/.",
+   "grammar": "not working = مش شغال.",
+   "usage": "في المكتب.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-18",
+   "en": "Can I borrow your cable for a minute?",
+   "ar": "ممكن أستلف الكابل دقيقة؟",
+   "ipa": "/kən aɪ ˈbɑroʊ jɔr ˈkeɪbəl fɚ ə ˈmɪnɪt/",
+   "pron": "borrow /ˈbɑroʊ/ فيها /ɑ/ و/oʊ/؛ cable /ˈkeɪbəl/.",
+   "grammar": "borrow + حاجة = يستلف حاجة (من غير من).",
+   "usage": "لما شاحنك مش معاك.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-19",
+   "en": "Please back up your photos.",
+   "ar": "اعمل نسخة احتياطية من صورك.",
+   "ipa": "/pliz bæk ʌp jɔr ˈfoʊtoʊz/",
+   "pron": "back up تعبير بمعنى يعمل نسخة، الضغط على back.",
+   "grammar": "back up + حاجة = يعمل نسخة منها.",
+   "usage": "نصيحة قبل ما تمسح.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-20",
+   "en": "I turned off the notifications.",
+   "ar": "قفلت الإشعارات.",
+   "ipa": "/aɪ tɝnd ɔf ðə ˌnoʊtəfəˈkeɪʃənz/",
+   "pron": "notifications /ˌnoʊtəfəˈkeɪʃənz/ الضغط على CA.",
+   "grammar": "turn off = يقفل؛ الماضي turned off.",
+   "usage": "لما الإشعارات تزعجك.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-21",
+   "en": "The call keeps cutting out.",
+   "ar": "المكالمة بتقطع كل شوية.",
+   "ipa": "/ðə kɔl kips ˈkʌtɪŋ aʊt/",
+   "pron": "keeps /kips/ فيها /i/؛ cutting /ˈkʌtɪŋ/ فيها /ʌ/.",
+   "grammar": "keep + ing = بيعمل كذا باستمرار.",
+   "usage": "في مكالمة وحشة.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-22",
+   "en": "Sorry, you are breaking up.",
+   "ar": "معلش، صوتك بيقطع.",
+   "ipa": "/ˈsɑri ju ɑr ˈbreɪkɪŋ ʌp/",
+   "pron": "breaking up تعبير بمعنى الصوت بيقطع، الضغط على BREAK.",
+   "grammar": "are + ing = بيحصل دلوقتي.",
+   "usage": "في مكالمة وحشة.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-23",
+   "en": "I will share the location with you.",
+   "ar": "هبعتلك اللوكيشن.",
+   "ipa": "/aɪ wɪl ʃɛr ðə loʊˈkeɪʃən wɪð ju/",
+   "pron": "share /ʃɛr/ فيها /ʃ/؛ location /loʊˈkeɪʃən/ الضغط على CA.",
+   "grammar": "share + حاجة + with = يشارك حاجة مع.",
+   "usage": "لما حد تايه.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-24",
+   "en": "Type your name in this box.",
+   "ar": "اكتب اسمك في الخانة دي.",
+   "ipa": "/taɪp jɔr neɪm ɪn ðɪs bɑks/",
+   "pron": "type /taɪp/ فيها /aɪ/؛ box /bɑks/.",
+   "grammar": "Type + حاجة + in = يكتب حاجة في.",
+   "usage": "وانت بتعمل حساب.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-25",
+   "en": "Download the app from the store.",
+   "ar": "نزّل التطبيق من المتجر.",
+   "ipa": "/ˈdaʊnloʊd ði æp frəm ðə stɔr/",
+   "pron": "download /ˈdaʊnloʊd/ الضغط على DOWN.",
+   "grammar": "from + المصدر = من فين.",
+   "usage": "لما حد يقولك على تطبيق.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-26",
+   "en": "Someone logged into my account.",
+   "ar": "حد دخل على حسابي.",
+   "ipa": "/ˈsʌmwʌn lɔɡd ˈɪntu maɪ əˈkaʊnt/",
+   "pron": "logged /lɔɡd/ آخرها /ɡd/؛ account /əˈkaʊnt/ الضغط على COUNT.",
+   "grammar": "log into = يدخل على حساب.",
+   "usage": "لما تلاقي حاجة غريبة.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-27",
+   "en": "You need to accept the terms first.",
+   "ar": "لازم توافق على الشروط الأول.",
+   "ipa": "/ju nid tə əkˈsɛpt ðə tɝmz fɝst/",
+   "pron": "accept /əkˈsɛpt/ الضغط على CEPT؛ terms /tɝmz/.",
+   "grammar": "need to + مصدر = لازم.",
+   "usage": "وانت بتعمل حساب جديد.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-28",
+   "en": "It asks for a code on my phone.",
+   "ar": "بيطلب كود على تليفوني.",
+   "ipa": "/ɪt æsks fɚ ə koʊd ɑn maɪ foʊn/",
+   "pron": "asks /æsks/ آخرها /sks/؛ code /koʊd/.",
+   "grammar": "ask for = يطلب حاجة.",
+   "usage": "في تسجيل الدخول.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-29",
+   "en": "Make sure the sound is on.",
+   "ar": "اتأكد إن الصوت شغال.",
+   "ipa": "/meɪk ʃʊr ðə saʊnd ɪz ɑn/",
+   "pron": "sure /ʃʊr/ فيها /ʃ/؛ sound /saʊnd/.",
+   "grammar": "make sure + جملة = اتأكد إن.",
+   "usage": "قبل ما تفتح فيديو.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-30",
+   "en": "The video is not loading.",
+   "ar": "الفيديو مش بيفتح.",
+   "ipa": "/ðə ˈvɪdioʊ ɪz nɑt ˈloʊdɪŋ/",
+   "pron": "video /ˈvɪdioʊ/ الضغط على VI؛ loading /ˈloʊdɪŋ/.",
+   "grammar": "not + ing = مش بيحصل.",
+   "usage": "لما النت يبقى ضعيف.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-31",
+   "en": "I set an alarm for six.",
+   "ar": "ظبّطت منبه على ستة.",
+   "ipa": "/aɪ sɛt ən əˈlɑrm fɚ sɪks/",
+   "pron": "alarm /əˈlɑrm/ الضغط على LARM.",
+   "grammar": "set an alarm for + وقت = يظبط منبه على.",
+   "usage": "قبل ما تنام.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-32",
+   "en": "How do I change the language?",
+   "ar": "أغيّر اللغة إزاي؟",
+   "ipa": "/haʊ du aɪ tʃeɪndʒ ðə ˈlæŋɡwɪdʒ/",
+   "pron": "change /tʃeɪndʒ/ فيها /tʃ/ و/dʒ/؛ language /ˈlæŋɡwɪdʒ/.",
+   "grammar": "How do I + مصدر = إزاي أعمل.",
+   "usage": "في إعدادات أي تطبيق.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-33",
+   "en": "My headphones are not connecting.",
+   "ar": "الهيدفون مش بيتوصل.",
+   "ipa": "/maɪ ˈhɛdfoʊnz ɑr nɑt kəˈnɛktɪŋ/",
+   "pron": "headphones /ˈhɛdfoʊnz/ الضغط على HEAD؛ connecting /kəˈnɛktɪŋ/.",
+   "grammar": "are not + ing للجمع.",
+   "usage": "لما البلوتوث يعلق.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-34",
+   "en": "Send me the link, please.",
+   "ar": "ابعتلي اللينك، لو سمحت.",
+   "ipa": "/sɛnd mi ðə lɪŋk pliz/",
+   "pron": "link /lɪŋk/ فيها /ɪ/ و/ŋk/.",
+   "grammar": "send + شخص + حاجة = يبعت لحد حاجة.",
+   "usage": "في الشغل أو مع أصحابك.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-35",
+   "en": "Do not click on strange links.",
+   "ar": "متدوس على لينكات غريبة.",
+   "ipa": "/du nɑt klɪk ɑn streɪndʒ lɪŋks/",
+   "pron": "click /klɪk/ فيها /kl/؛ strange /streɪndʒ/ فيها /eɪ/ و/dʒ/.",
+   "grammar": "Do not + مصدر = أمر بالنفي.",
+   "usage": "نصيحة أمان.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-36",
+   "en": "The camera is not clear at night.",
+   "ar": "الكاميرا مش واضحة بالليل.",
+   "ipa": "/ðə ˈkæmɚə ɪz nɑt klɪr æt naɪt/",
+   "pron": "camera /ˈkæmɚə/ الضغط على CAM؛ clear /klɪr/.",
+   "grammar": "at night = بالليل، من غير the.",
+   "usage": "وانت بتشتكي من الموبايل.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-37",
+   "en": "I need a new phone soon.",
+   "ar": "محتاج تليفون جديد قريب.",
+   "ipa": "/aɪ nid ə nu foʊn sun/",
+   "pron": "soon /sun/ فيها /u/ طويلة.",
+   "grammar": "need + اسم = محتاج حاجة.",
+   "usage": "وانت بتخطط للشرا.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-38",
+   "en": "Charge it before we leave.",
+   "ar": "اشحنه قبل ما نمشي.",
+   "ipa": "/tʃɑrdʒ ɪt bɪˈfɔr wi liv/",
+   "pron": "charge /tʃɑrdʒ/؛ leave /liv/ فيها /i/ طويلة.",
+   "grammar": "before + جملة = قبل ما.",
+   "usage": "قبل ما تنزل من البيت.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-39",
+   "en": "The update takes a long time.",
+   "ar": "التحديث بياخد وقت طويل.",
+   "ipa": "/ði ˈʌpdeɪt teɪks ə lɔŋ taɪm/",
+   "pron": "update (اسم) /ˈʌpdeɪt/ الضغط على UP.",
+   "grammar": "take + وقت = ياخد وقت.",
+   "usage": "لما التحديث يطول.",
+   "level": "A2"
+  },
+  {
+   "id": "tc-40",
+   "en": "Can you show me how it works?",
+   "ar": "ممكن توريني بيشتغل إزاي؟",
+   "ipa": "/kən ju ʃoʊ mi haʊ ɪt wɝks/",
+   "pron": "show /ʃoʊ/ فيها /ʃ/؛ works /wɝks/.",
+   "grammar": "show + شخص + how = يوريه إزاي.",
+   "usage": "لما تحتاج حد يشرحلك.",
+   "level": "A2"
+  }
+ ]
+}
