@@ -1,0 +1,408 @@
+{
+ "topic": "transport",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Two tickets to the city center, please.",
+   "ar": "تذكرتين لوسط البلد لو سمحت.",
+   "ipa": "/tu ˈtɪkɪts tə ðə ˈsɪti ˈsɛntɚ pliz/",
+   "pron": "tickets /ˈtɪkɪts/ الضغط على TICK، وcenter /ˈsɛntɚ/ الراء /ɚ/.",
+   "grammar": "بنقول الكمية الأول وبعدها please في آخر الطلب.",
+   "usage": "في شباك التذاكر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Where does the train leave from?",
+   "ar": "القطر بيقوم من فين؟",
+   "ipa": "/wɛr dʌz ðə treɪn liv frəm/",
+   "pron": "leave /liv/ فيها /i/ طويلة، والـfrom آخر الجملة بتتقال خفيفة /frəm/.",
+   "grammar": "Where + does + فاعل + مصدر = سؤال عن المكان.",
+   "usage": "في المحطة قبل ما القطر يقوم.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "The next bus is in ten minutes.",
+   "ar": "الأتوبيس الجاي بعد عشر دقايق.",
+   "ipa": "/ðə nɛkst bʌs ɪz ɪn tɛn ˈmɪnəts/",
+   "pron": "bus /bʌs/ فيها /ʌ/ قصيرة زي «بَس»، ومش /buːs/.",
+   "grammar": "in + مدة = بعد المدة دي.",
+   "usage": "لما تسأل أو تطمّن حد في المحطة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Excuse me, is anyone sitting here?",
+   "ar": "لو سمحت، حد قاعد هنا؟",
+   "ipa": "/ɪkˈskjuz mi ɪz ˈɛniwʌn ˈsɪtɪŋ hɪr/",
+   "pron": "excuse me /ɪkˈskjuz mi/ الضغط على SKYOOZ، وanyone /ˈɛniwʌn/ الضغط على EN.",
+   "grammar": "is anyone + فعل+ing = فيه حد بيعمل كذا؟",
+   "usage": "قبل ما تقعد جنب حد في الأتوبيس أو القطر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I missed my stop.",
+   "ar": "فاتتني المحطة.",
+   "ipa": "/aɪ mɪst maɪ stɑp/",
+   "pron": "missed /mɪst/ آخرها /st/، وstop /stɑp/ بـa مفتوحة.",
+   "grammar": "miss = يفوّت (قطر أو محطة أو فرصة).",
+   "usage": "لما تنزل بعد محطتك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Can you tell me when to get off?",
+   "ar": "ممكن تقوللي أنزل فين؟",
+   "ipa": "/kən ju tɛl mi wɛn tə ɡɛt ɔf/",
+   "pron": "when to بتتلزق /wɛntə/، وoff /ɔf/ مدوّرة.",
+   "grammar": "when to + مصدر = امتى تعمل الحاجة.",
+   "usage": "لما تكون مش عارف المحطة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "The metro station is closed today.",
+   "ar": "محطة المترو مقفولة النهارده.",
+   "ipa": "/ðə ˈmɛtroʊ ˈsteɪʃən ɪz kloʊzd təˈdeɪ/",
+   "pron": "metro /ˈmɛtroʊ/ الضغط على ME، وstation /ˈsteɪʃən/ الضغط على STA.",
+   "grammar": "closed صفة من close، وtoday في الآخر.",
+   "usage": "لما تلاقي المحطة مقفولة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "How much is a ticket to Alexandria?",
+   "ar": "التذكرة للإسكندرية بكام؟",
+   "ipa": "/haʊ mʌtʃ ɪz ə ˈtɪkɪt tə ˌælɪɡˈzændriə/",
+   "pron": "Alexandria /ˌælɪɡˈzændriə/ الضغط على ZAN.",
+   "grammar": "How much للسعر مع غير المعدود والاسم المفرد.",
+   "usage": "في شباك التذاكر لرحلة خارج البلد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I'd like a window seat.",
+   "ar": "عايز كرسي جنب الشباك.",
+   "ipa": "/aɪd laɪk ə ˈwɪndoʊ sit/",
+   "pron": "window /ˈwɪndoʊ/ الضغط على WIN، والـow بتتقال /oʊ/.",
+   "grammar": "I'd like = عايز (أدب أكتر من I want).",
+   "usage": "لما تحجز كرسي في قطر أو أتوبيس.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Does this train go to Giza?",
+   "ar": "القطر ده رايح الجيزة؟",
+   "ipa": "/dʌz ðɪs treɪn ɡoʊ tə ˈɡizə/",
+   "pron": "Giza /ˈɡizə/ الضغط على GI، والـz بتتقال زي «ز».",
+   "grammar": "Does في الأول للسؤال في المضارع البسيط.",
+   "usage": "قبل ما تطلع القطر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Please stop at the corner.",
+   "ar": "قف على الناصية لو سمحت.",
+   "ipa": "/pliz stɑp æt ðə ˈkɔrnɚ/",
+   "pron": "corner /ˈkɔrnɚ/ الضغط على COR، والـer /ɚ/.",
+   "grammar": "at + مكان محدد = عند النقطة دي.",
+   "usage": "في التاكسي أو الأتوبيس.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The taxi is waiting outside.",
+   "ar": "التاكسي مستني بره.",
+   "ipa": "/ðə ˈtæksi ɪz ˈweɪtɪŋ aʊtˈsaɪd/",
+   "pron": "waiting /ˈweɪtɪŋ/ فيها /eɪ/، وoutside /aʊtˈsaɪd/ الضغط على SIDE.",
+   "grammar": "is + فعل+ing = بيحصل دلوقتي.",
+   "usage": "لما تكلّم حد في التليفون.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I'm waiting at the bus stop.",
+   "ar": "أنا مستني في محطة الأتوبيس.",
+   "ipa": "/aɪm ˈweɪtɪŋ æt ðə bʌs stɑp/",
+   "pron": "waiting at بتتلزق في الكلام.",
+   "grammar": "at + محطة/مكان صغير؛ in + مدينة.",
+   "usage": "لما حد يسألك إنت فين.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "How many stops until the market?",
+   "ar": "كام محطة لحد السوق؟",
+   "ipa": "/haʊ ˈmɛni stɑps ənˈtɪl ðə ˈmɑrkɪt/",
+   "pron": "stops /stɑps/ مجموعة /sts/ في الآخر، وuntil /ənˈtɪl/ الضغط على TIL.",
+   "grammar": "How many + جمع معدود = كام واحدة.",
+   "usage": "في المترو أو الأتوبيس.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "The road is closed for repairs.",
+   "ar": "الطريق مقفول للإصلاحات.",
+   "ipa": "/ðə roʊd ɪz kloʊzd fɚ rɪˈpɛrz/",
+   "pron": "road /roʊd/ فيها /oʊ/، وrepairs /rɪˈpɛrz/ الضغط على PAIRS.",
+   "grammar": "closed for + سبب = مقفول عشان.",
+   "usage": "لما تلاقي الطريق مقفول.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Can I bring my bike on the train?",
+   "ar": "ممكن أطلع العجلة معايا في القطر؟",
+   "ipa": "/kən aɪ brɪŋ maɪ baɪk ɑn ðə treɪn/",
+   "pron": "bike /baɪk/ فيها /aɪ/، وon the train مش in.",
+   "grammar": "bring = يجيب معاه؛ on للمواصلات الكبيرة.",
+   "usage": "قبل ما تطلع القطر بعجلة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I need a ticket for tomorrow morning.",
+   "ar": "عايز تذكرة لبكرة الصبح.",
+   "ipa": "/aɪ nid ə ˈtɪkɪt fɚ təˈmɑroʊ ˈmɔrnɪŋ/",
+   "pron": "tomorrow /təˈmɑroʊ/ الضغط على MOR، وmorning /ˈmɔrnɪŋ/.",
+   "grammar": "for + وقت = للتوقيت ده.",
+   "usage": "في شباك التذاكر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "The driver asked me to pay in cash.",
+   "ar": "السواق طلب مني أدفع كاش.",
+   "ipa": "/ðə ˈdraɪvɚ æskt mi tə peɪ ɪn kæʃ/",
+   "pron": "asked /æskt/ مجموعة /skt/ في الآخر.",
+   "grammar": "ask someone to + مصدر = يطلب من حد يعمل حاجة.",
+   "usage": "في التاكسي أو الميكروباص.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Is there an express train?",
+   "ar": "فيه قطر سريع؟",
+   "ipa": "/ɪz ðɛr ən ɪkˈsprɛs treɪn/",
+   "pron": "express /ɪkˈsprɛs/ الضغط على SPRESS.",
+   "grammar": "there is / is there = فيه؟ سؤال ثابت.",
+   "usage": "لما تكون مستعجل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "We arrived twenty minutes early.",
+   "ar": "وصلنا بدري عشرين دقيقة.",
+   "ipa": "/wi əˈraɪvd ˈtwɛnti ˈmɪnəts ˈɝli/",
+   "pron": "arrived /əˈraɪvd/ الضغط على RIVED، وearly /ˈɝli/.",
+   "grammar": "early = بدري، عكس late.",
+   "usage": "لما توصل قبل الميعاد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Please keep the change.",
+   "ar": "خلّي الباقي.",
+   "ipa": "/pliz kip ðə tʃeɪndʒd/",
+   "pron": "change /tʃeɪndʒ/ فيها /tʃ/ و/dʒ/، ومفيش /tʃeɪnʒ/.",
+   "grammar": "keep the change = الباقي ليك، تعبير ثابت.",
+   "usage": "بعد ما تدفع للتاكسي أو الجرسون.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Is there a socket near the seats?",
+   "ar": "فيه فيشة قريبة من الكراسي؟",
+   "ipa": "/ɪz ðɛr ə ˈsɑkɪt nɪr ðə sits/",
+   "pron": "socket /ˈsɑkɪt/ الضغط على SOCK، والـet خفيفة.",
+   "grammar": "Is there = فيه؟ للسؤال عن وجود حاجة.",
+   "usage": "في المحطة أو القطر لما تليفونك فصل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "The bus is full; let's wait for the next one.",
+   "ar": "الأتوبيس مليان؛ خلينا نستنى اللي بعده.",
+   "ipa": "/ðə bʌs ɪz fʊl lɛts weɪt fɚ ðə nɛkst wʌn/",
+   "pron": "full /fʊl/ فيها /ʊ/ قصيرة، مش /fuːl/.",
+   "grammar": "let's = يلا نعمل؛ next one بدل تكرار الكلمة.",
+   "usage": "لما الأتوبيس يبقى مليان.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Can you help me with my suitcase?",
+   "ar": "ممكن تساعدني في الشنطة؟",
+   "ipa": "/kən ju hɛlp mi wɪð maɪ ˈsutkeɪs/",
+   "pron": "suitcase /ˈsutkeɪs/ الضغط على SUIT، والـu بتتقال /u/.",
+   "grammar": "help someone with = يساعد حد في حاجة.",
+   "usage": "في المحطة لما تكون شايل شنط.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I can't find my ticket.",
+   "ar": "مش لاقي تذكرتي.",
+   "ipa": "/aɪ kænt faɪnd maɪ ˈtɪkɪt/",
+   "pron": "can't /kænt/ بـa مفتوحة، والـt الأخيرة بتتقال في الأمريكي.",
+   "grammar": "can't + مصدر = مش قادر أو مش ممكن.",
+   "usage": "عند بوابة المترو أو الكشاف.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Is the airport shuttle running now?",
+   "ar": "أتوبيس المطار شغال دلوقتي؟",
+   "ipa": "/ɪz ði ˈɛrpɔrt ˈʃʌtəl ˈrʌnɪŋ naʊ/",
+   "pron": "shuttle /ˈʃʌtəl/ الضغط على SHUT، والـttle /təl/.",
+   "grammar": "running = شغال/بيتحرك دلوقتي.",
+   "usage": "في المطار أو الفندق.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Will we have to wait long?",
+   "ar": "هنستنى كتير؟",
+   "ipa": "/wɪl wi hæv tə weɪt lɔŋ/",
+   "pron": "have to بتتقال /hæftə/ بسرعة، وlong /lɔŋ/ بـŋ في الآخر.",
+   "grammar": "have to = لازم؛ will في الأول للسؤال عن المستقبل.",
+   "usage": "لما الطابور طويل في محطة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "The fare went up last month.",
+   "ar": "الأجرة غليت الشهر اللي فات.",
+   "ipa": "/ðə fɛr wɛnt ʌp læst mʌnθ/",
+   "pron": "fare /fɛr/ فيها /ɛ/، مش /feə/.",
+   "grammar": "go up = يزيد؛ went up ماضي.",
+   "usage": "لما تتكلم عن أسعار المواصلات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Let's take a taxi; it's faster.",
+   "ar": "خلينا ناخد تاكسي؛ أسرع.",
+   "ipa": "/lɛts teɪk ə ˈtæksi ɪts ˈfæstɚ/",
+   "pron": "faster /ˈfæstɚ/ فيها /æ/ والراء /ɚ/.",
+   "grammar": "take a taxi = ياخد تاكسي؛ أداة مقارنة er.",
+   "usage": "لما تختاروا وسيلة مواصلات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Can you drive a bit slower?",
+   "ar": "ممكن تسوق أهدى شويّة؟",
+   "ipa": "/kən ju draɪv ə bɪt ˈsloʊɚ/",
+   "pron": "slower /ˈsloʊɚ/ الضغط على SLO، والـer /ɚ/.",
+   "grammar": "a bit + مقارنة = شويّة أكتر.",
+   "usage": "في التاكسي لما السواق يجري.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I'll get off here.",
+   "ar": "هنزل هنا.",
+   "ipa": "/aɪl ɡɛt ɔf hɪr/",
+   "pron": "get off بتتلزق /ɡɛˈtɔf/، وhere /hɪr/ مش /hiːr/.",
+   "grammar": "get off = ينزل من مواصلة؛ get on = يطلع.",
+   "usage": "في الأتوبيس أو المترو.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "The last metro leaves at midnight.",
+   "ar": "آخر مترو بيقوم نص الليل.",
+   "ipa": "/ðə læst ˈmɛtroʊ livz æt ˈmɪdnaɪt/",
+   "pron": "leaves /livz/ فيها /vz/، وmidnight /ˈmɪdnaɪt/.",
+   "grammar": "at + ساعة محددة = في الساعة دي.",
+   "usage": "لما تخطط ترجع بالليل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Do I need to switch lines?",
+   "ar": "محتاج أغيّر الخط؟",
+   "ipa": "/du aɪ nid tə swɪtʃ laɪnz/",
+   "pron": "switch /swɪtʃ/ فيها /tʃ/ زي «تش»، وlines /laɪnz/ فيها /aɪ/.",
+   "grammar": "need to + مصدر = محتاج تعمل حاجة.",
+   "usage": "في المترو لما الخطوط كتير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "There's a delay because of the rain.",
+   "ar": "فيه تأخير بسبب المطر.",
+   "ipa": "/ðɛrz ə dɪˈleɪ bɪˈkɔz əv ðə reɪn/",
+   "pron": "delay /dɪˈleɪ/ الضغط على LAY، وbecause /bɪˈkɔz/.",
+   "grammar": "because of + اسم = بسبب (مش because + جملة).",
+   "usage": "لما القطر يتأخر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "Please take the highway; we're in a hurry.",
+   "ar": "خد الطريق السريع؛ إحنا مستعجلين.",
+   "ipa": "/pliz teɪk ðə ˈhaɪweɪ wɪr ɪn ə ˈhɝi/",
+   "pron": "highway /ˈhaɪweɪ/ فيها /aɪ/، وhurry /ˈhɝi/.",
+   "grammar": "in a hurry = مستعجل، تعبير ثابت.",
+   "usage": "في التاكسي لما تكون متأخر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Where is the luggage storage?",
+   "ar": "مكان أمانة الشنط فين؟",
+   "ipa": "/wɛr ɪz ðə ˈlʌɡɪdʒ ˈstɔrɪdʒ/",
+   "pron": "luggage /ˈlʌɡɪdʒ/ الضغط على LUG، وآخرها /dʒ/.",
+   "grammar": "luggage غير معدود، مفيش luggauges.",
+   "usage": "في المحطة أو المطار.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Can I book a seat in advance?",
+   "ar": "ممكن أحجز كرسي مقدمًا؟",
+   "ipa": "/kən aɪ bʊk ə sit ɪn ədˈvæns/",
+   "pron": "advance /ədˈvæns/ الضغط على VANCE.",
+   "grammar": "in advance = مقدمًا، قبل الميعاد.",
+   "usage": "لما تحجز لرحلة مزدحمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "This taxi doesn't have a meter.",
+   "ar": "التاكسي ده مفيهوش عدّاد.",
+   "ipa": "/ðɪs ˈtæksi ˈdʌznt hæv ə ˈmitɚ/",
+   "pron": "doesn't /ˈdʌznt/ الـo بتتقال /ʌ/، وmeter /ˈmitɚ/.",
+   "grammar": "doesn't have = مش عنده (نفي المضارع).",
+   "usage": "قبل ما تركب تاكسي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "I'm not sure which line to take.",
+   "ar": "مش متأكد آخد أنهي خط.",
+   "ipa": "/aɪm nɑt ʃʊr wɪtʃ laɪn tə teɪk/",
+   "pron": "sure /ʃʊr/ فيها /ʃ/، وwhich /wɪtʃ/.",
+   "grammar": "which + اسم + to + مصدر = أنهي واحد تاخده.",
+   "usage": "في المترو لما الخطوط كتير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thanks for the ride.",
+   "ar": "شكرًا على التوصيلة.",
+   "ipa": "/θæŋks fɚ ðə raɪd/",
+   "pron": "ride /raɪd/ فيها /aɪ/، والـd الأخيرة واضحة.",
+   "grammar": "thanks for + اسم = شكرًا على.",
+   "usage": "وانت نازل من التاكسي أو مع حد وصّلك.",
+   "level": "A2"
+  }
+ ]
+}

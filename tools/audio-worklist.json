@@ -6685,6 +6685,206 @@
   "text": "The announcement said the platform has changed."
  },
  {
+  "id": "transport-036",
+  "topic": "transport",
+  "text": "Two tickets to the city center, please."
+ },
+ {
+  "id": "transport-037",
+  "topic": "transport",
+  "text": "Where does the train leave from?"
+ },
+ {
+  "id": "transport-038",
+  "topic": "transport",
+  "text": "The next bus is in ten minutes."
+ },
+ {
+  "id": "transport-039",
+  "topic": "transport",
+  "text": "Excuse me, is anyone sitting here?"
+ },
+ {
+  "id": "transport-040",
+  "topic": "transport",
+  "text": "I missed my stop."
+ },
+ {
+  "id": "transport-041",
+  "topic": "transport",
+  "text": "Can you tell me when to get off?"
+ },
+ {
+  "id": "transport-042",
+  "topic": "transport",
+  "text": "The metro station is closed today."
+ },
+ {
+  "id": "transport-043",
+  "topic": "transport",
+  "text": "How much is a ticket to Alexandria?"
+ },
+ {
+  "id": "transport-044",
+  "topic": "transport",
+  "text": "I'd like a window seat."
+ },
+ {
+  "id": "transport-045",
+  "topic": "transport",
+  "text": "Does this train go to Giza?"
+ },
+ {
+  "id": "transport-046",
+  "topic": "transport",
+  "text": "Please stop at the corner."
+ },
+ {
+  "id": "transport-047",
+  "topic": "transport",
+  "text": "The taxi is waiting outside."
+ },
+ {
+  "id": "transport-048",
+  "topic": "transport",
+  "text": "I'm waiting at the bus stop."
+ },
+ {
+  "id": "transport-049",
+  "topic": "transport",
+  "text": "How many stops until the market?"
+ },
+ {
+  "id": "transport-050",
+  "topic": "transport",
+  "text": "The road is closed for repairs."
+ },
+ {
+  "id": "transport-051",
+  "topic": "transport",
+  "text": "Can I bring my bike on the train?"
+ },
+ {
+  "id": "transport-052",
+  "topic": "transport",
+  "text": "I need a ticket for tomorrow morning."
+ },
+ {
+  "id": "transport-053",
+  "topic": "transport",
+  "text": "The driver asked me to pay in cash."
+ },
+ {
+  "id": "transport-054",
+  "topic": "transport",
+  "text": "Is there an express train?"
+ },
+ {
+  "id": "transport-055",
+  "topic": "transport",
+  "text": "We arrived twenty minutes early."
+ },
+ {
+  "id": "transport-056",
+  "topic": "transport",
+  "text": "Please keep the change."
+ },
+ {
+  "id": "transport-057",
+  "topic": "transport",
+  "text": "Is there a socket near the seats?"
+ },
+ {
+  "id": "transport-058",
+  "topic": "transport",
+  "text": "The bus is full; let's wait for the next one."
+ },
+ {
+  "id": "transport-059",
+  "topic": "transport",
+  "text": "Can you help me with my suitcase?"
+ },
+ {
+  "id": "transport-060",
+  "topic": "transport",
+  "text": "I can't find my ticket."
+ },
+ {
+  "id": "transport-061",
+  "topic": "transport",
+  "text": "Is the airport shuttle running now?"
+ },
+ {
+  "id": "transport-062",
+  "topic": "transport",
+  "text": "Will we have to wait long?"
+ },
+ {
+  "id": "transport-063",
+  "topic": "transport",
+  "text": "The fare went up last month."
+ },
+ {
+  "id": "transport-064",
+  "topic": "transport",
+  "text": "Let's take a taxi; it's faster."
+ },
+ {
+  "id": "transport-065",
+  "topic": "transport",
+  "text": "Can you drive a bit slower?"
+ },
+ {
+  "id": "transport-066",
+  "topic": "transport",
+  "text": "I'll get off here."
+ },
+ {
+  "id": "transport-067",
+  "topic": "transport",
+  "text": "The last metro leaves at midnight."
+ },
+ {
+  "id": "transport-068",
+  "topic": "transport",
+  "text": "Do I need to switch lines?"
+ },
+ {
+  "id": "transport-069",
+  "topic": "transport",
+  "text": "There's a delay because of the rain."
+ },
+ {
+  "id": "transport-070",
+  "topic": "transport",
+  "text": "Please take the highway; we're in a hurry."
+ },
+ {
+  "id": "transport-071",
+  "topic": "transport",
+  "text": "Where is the luggage storage?"
+ },
+ {
+  "id": "transport-072",
+  "topic": "transport",
+  "text": "Can I book a seat in advance?"
+ },
+ {
+  "id": "transport-073",
+  "topic": "transport",
+  "text": "This taxi doesn't have a meter."
+ },
+ {
+  "id": "transport-074",
+  "topic": "transport",
+  "text": "I'm not sure which line to take."
+ },
+ {
+  "id": "transport-075",
+  "topic": "transport",
+  "text": "Thanks for the ride."
+ },
+ {
   "id": "travel-001",
   "topic": "travel",
   "text": "Where is the check-in counter for EgyptAir?"
