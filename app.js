@@ -4021,6 +4021,8 @@ async function renderLessonRoute(id) {
     <p class="hint">${bidiText(les.tip)}</p>
     <h2 class="sec">٤ · اختبار الدرس</h2>
     <div id="lessonTest"></div>
+    <h2 class="sec">٥ · انطق</h2>
+    <div id="lessonPron"></div>
     <button class="btn" id="lessonFinish">${isDone ? 'خلصته قبل كده — رجّعني للمسار' : 'خلصت الدرس ✓'}</button>
     <p class="sticky-note">الجمل دي موجودة كمان في مواضيعها، فبترجع في المراجعة عادي.</p>`;
   const list = $('#lessonSents');
@@ -4036,6 +4038,16 @@ async function renderLessonRoute(id) {
     };
   });
   renderLessonTest(les, sents);
+  const pronBox = $('#lessonPron');
+  if (pronBox) {
+    const picks = sents.slice(0, 3);
+    pronBox.innerHTML = (SR
+        ? picks.map(x => pronScoreHTML(x.en)).join('') + '<h2 class="sec">سجّل واسمع نفسك</h2>'
+        : '<p class="hint">المتصفح ده مش بيدعم التعرّف على الكلام (زي سفاري على iPhone)، فالتقييم الآلي مش هيشتغل هنا. سجّل صوتك واسمع نفسك، وبعدها اسمع النطق الأصلي — ده بيشتغل على كل الأجهزة.</p>')
+      + shadowHTML((picks[0] || {}).en || '');
+    wirePronScore(pronBox);
+    wireShadow(pronBox);
+  }
   const fin = $('#lessonFinish');
   if (fin) fin.onclick = () => {
     const st = lessonsState();
