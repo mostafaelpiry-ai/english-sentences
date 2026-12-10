@@ -20,6 +20,7 @@ const state = {
   englishVoice: false,
   loadingTopics: 0,
   searchQuery: '',
+  searchIdx: [],     // [id, topic, enN, arN] من data/search.json
   review: { queue: [], i: 0, revealed: false },
   practice: { mode: 'listen', source: 'review', item: null },
   expanded: new Set(),
@@ -203,6 +204,11 @@ async function boot() {
     const data = await res.json();
     state.index = data.topics || [];
     state.order = state.index.map(t => t.id);
+    try {
+      const sres = await fetch('data/search.json', { cache: 'no-cache' });
+      state.searchIdx = await sres.json();
+      if (!Array.isArray(state.searchIdx)) state.searchIdx = [];
+    } catch (e) { state.searchIdx = []; }
   } catch (e) {
     main.innerHTML = '<div class="empty"><span class="big">⚠️</span>مش قادر أحمّل البيانات. اتأكد إن النت شغال وافتح التطبيق تاني.</div>';
     return;
@@ -499,18 +505,35 @@ function renderSearch() {
   if (pendingSearch) { input.value = pendingSearch; state.searchQuery = pendingSearch; pendingSearch = ''; }
   runSearch();
 }
-function runSearch() {
+async function runSearch() {
   const raw = state.searchQuery.trim();
   const res = $('#qres'), info = $('#qinfo');
   if (!raw) { res.innerHTML = ''; info.textContent = 'اكتب كلمة إنجليزي أو عربي وهتلاقي كل الجمل اللي فيها.'; return; }
   const qEn = raw.toLowerCase();
   const qAr = normAr(raw);
-  const hits = allSentences().filter(s =>
-    (s._enN || String(s.en).toLowerCase()).includes(qEn) ||
-    (s._arN || normAr(s.ar)).includes(qAr));
-  info.textContent = `${hits.length} نتيجة${loadedCount() < totalCount() ? ' (لسه بحمّل باقي المواضيع…)' : ''}`;
-  res.innerHTML = hits.slice(0, 200).map(s => sentenceCard(s, s.topic)).join('') ||
-    '<div class="empty"><span class="big">🤷</span>مفيش جملة فيها الكلمة دي. جرّب كلمة تانية.</div>';
+  let hits;
+  if (state.searchIdx.length) {
+    // البحث بيشتغل من فهرس جاهز، من غير ما نحمّل كل المواضيع
+    hits = state.searchIdx
+      .filter(r => String(r[2] || '').includes(qEn) || String(r[3] || '').includes(qAr))
+      .map(r => ({ id: r[0], topic: r[1] }));
+  } else {
+    hits = allSentences()
+      .filter(s => (s._enN || String(s.en).toLowerCase()).includes(qEn) || (s._arN || normAr(s.ar)).includes(qAr))
+      .map(s => ({ id: s.id, topic: s.topic }));
+  }
+  if (!hits.length) {
+    info.textContent = '0 نتيجة';
+    res.innerHTML = '<div class="empty"><span class="big">🤷</span>مفيش جملة فيها الكلمة دي. جرّب كلمة تانية.</div>';
+    return;
+  }
+  const shown = hits.slice(0, 40);
+  await ensureTopicsFor(shown.map(h => h.topic));
+  info.textContent = `${hits.length} نتيجة`;
+  res.innerHTML = shown.map(h => {
+    const s = findSentence(h.id);
+    return s ? sentenceCard(s, h.topic) : '';
+  }).join('');
   wireSentenceCards(res);
 }
 

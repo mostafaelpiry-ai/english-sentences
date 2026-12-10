@@ -41,3 +41,17 @@ topics.sort((a, b) => rank(a.id) - rank(b.id) || a.id.localeCompare(b.id));
 const total = topics.reduce((n, t) => n + t.count, 0);
 writeFileSync(join(dataDir, 'index.json'), JSON.stringify({ version: 1, total, topics }, null, 2) + '\n');
 console.log(`index.json: ${topics.length} topics, ${total} sentences`);
+
+// فهرس بحث جاهز: [id, topic, enN, arN] — مصفوفات مش كائنات، أصغر وأسرع
+const normArNode = (s) => String(s)
+  .replace(/[\u064B-\u0652\u0670\u0640]/g, '')
+  .replace(/[أإآٱ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي');
+const searchRows = [];
+for (const topic of topics) {
+  const t = JSON.parse(readFileSync(join(dataDir, topic.file.replace(/^data\//, '')), 'utf8'));
+  for (const s of (t.sentences || [])) {
+    searchRows.push([s.id, topic.id, String(s.en || '').toLowerCase(), normArNode(s.ar || '')]);
+  }
+}
+writeFileSync(join(dataDir, 'search.json'), JSON.stringify(searchRows));
+console.log(`search.json: ${searchRows.length} rows`);
