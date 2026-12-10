@@ -590,3 +590,13 @@ input[type=range]{accent-color:var(--accent)}
 .q-why{margin:8px 0 0;font-size:13px;line-height:1.7;color:var(--muted,#8b93a7)}
 
 .q-why bdi, .hint bdi, .sticky-note bdi{unicode-bidi:isolate}
+
+/* اختبار الدرس */
+.lt-q{margin:0 0 8px;font-size:15px;line-height:1.7}
+.lt-ar{margin:0 0 8px;font-size:13px;color:var(--muted,#8b93a7)}
+.blank{color:var(--green,#3ddc97)}
+.lt-input{width:100%;box-sizing:border-box;background:#20262f;border:1px solid #2a3040;border-radius:12px;padding:11px 12px;color:inherit;font-size:15px;font-family:inherit;margin:6px 0}
+.lt-built{min-height:44px;display:flex;flex-wrap:wrap;gap:6px;padding:8px;border:1px dashed #2a3040;border-radius:12px;margin-bottom:8px}
+.lt-pool{display:flex;flex-wrap:wrap;gap:6px}
+.lt-chip{border:1px solid #2a3040;background:#20262f;color:inherit;border-radius:10px;padding:7px 11px;font-size:14px;font-family:inherit}
+.lt-built .lt-chip{border-color:var(--green,#3ddc97)}

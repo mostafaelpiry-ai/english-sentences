@@ -4019,6 +4019,8 @@ async function renderLessonRoute(id) {
         </div>`).join('')}
     </div>
     <p class="hint">${bidiText(les.tip)}</p>
+    <h2 class="sec">٤ · اختبار الدرس</h2>
+    <div id="lessonTest"></div>
     <button class="btn" id="lessonFinish">${isDone ? 'خلصته قبل كده — رجّعني للمسار' : 'خلصت الدرس ✓'}</button>
     <p class="sticky-note">الجمل دي موجودة كمان في مواضيعها، فبترجع في المراجعة عادي.</p>`;
   const list = $('#lessonSents');
@@ -4033,6 +4035,7 @@ async function renderLessonRoute(id) {
       else speak(ln.en, b);
     };
   });
+  renderLessonTest(les, sents);
   const fin = $('#lessonFinish');
   if (fin) fin.onclick = () => {
     const st = lessonsState();
@@ -4206,6 +4209,111 @@ function renderReadingQuiz(t) {
   });
   const nx = $('#qNext');
   if (nx) nx.onclick = () => { cur.i++; cur.answered = false; cur.pick = -1; renderReadingQuiz(t); };
+}
+
+/* ---------- اختبار الدرس: فراغات وترتيب وكتابة ---------- */
+function hashStr(t) { let h = 7; const s = String(t || ''); for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) >>> 0; return h; }
+function lessonTestPlan(les, sents) {
+  const seed = hashStr(les.id);
+  const types = ['cloze', 'order', 'type'];
+  const items = [];
+  sents.slice(0, 6).forEach((s, i) => {
+    const type = types[(i + seed) % 3];
+    const words = String(s.en).replace(/\s+/g, ' ').trim().split(' ');
+    if (type === 'cloze') {
+      const idx = 1 + ((seed + i * 3) % Math.max(1, words.length - 1));
+      items.push({ type, s, words, idx, answer: words[idx] });
+    } else if (type === 'order') {
+      items.push({ type, s, words, answer: words.join(' ') });
+    } else {
+      items.push({ type, s, words, answer: String(s.en).trim() });
+    }
+  });
+  return items;
+}
+function shuffled(arr, seed) {
+  const a = arr.slice();
+  let x = seed || 1;
+  for (let i = a.length - 1; i > 0; i--) {
+    x = (x * 1103515245 + 12345) >>> 0;
+    const j = x % (i + 1);
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+function lessonTestState(les, sents) {
+  if (!state.lessonTest || state.lessonTest.id !== les.id) {
+    state.lessonTest = { id: les.id, items: lessonTestPlan(les, sents), i: 0, correct: 0, answered: false, ok: false, picked: [], typed: '' };
+  }
+  return state.lessonTest;
+}
+function renderLessonTest(les, sents) {
+  const box = $('#lessonTest');
+  if (!box || !sents.length) return;
+  const st = lessonTestState(les, sents);
+  const items = st.items;
+  if (st.i >= items.length) {
+    const pct = Math.round((st.correct / items.length) * 100);
+    box.innerHTML = `<div class="rule-box"><b>${st.correct} من ${items.length} صح (${pct}%)</b>
+      <p>${pct >= 80 ? 'تمام كده. الدرس ده قعد في دماغك.' : 'مش وحش. راجع الجمل تاني وبعدها جرّب الاختبار مرة كمان.'}</p>
+      <button class="mini" id="ltAgain">جرّب تاني</button></div>`;
+    const again = $('#ltAgain');
+    if (again) again.onclick = () => { state.lessonTest = null; renderLessonTest(les, sents); };
+    return;
+  }
+  const it = items[st.i];
+  let body = '';
+  if (it.type === 'cloze') {
+    const shown = it.words.map((w, k) => k === it.idx ? '<b class="blank">____</b>' : esc(w)).join(' ');
+    body = `<p class="lt-q" dir="ltr">${shown}</p>
+      <p class="hint">اكتب الكلمة الناقصة</p>
+      <input class="lt-input" id="ltInput" dir="ltr" autocapitalize="off" autocomplete="off" spellcheck="false" value="${esc(st.typed)}">`;
+  } else if (it.type === 'order') {
+    body = `<p class="lt-q">رتّب الكلمات: <span class="lt-ar">${esc(it.s.ar)}</span></p>
+      <div class="lt-built" dir="ltr">${st.picked.map((w, k) => `<button class="lt-chip" data-un="${k}">${esc(w)}</button>`).join('') || '<span class="hint">دوس الكلمات بالترتيب</span>'}</div>
+      <div class="lt-pool" dir="ltr">${shuffled(it.words, hashStr(it.s.id)).map((w, k) => `<button class="lt-chip" data-add="${k}">${esc(w)}</button>`).join('')}</div>`;
+  } else {
+    body = `<p class="lt-q">اكتب الجملة بالإنجليزي:</p>
+      <p class="lt-ar">${esc(it.s.ar)}</p>
+      <input class="lt-input" id="ltInput" dir="ltr" autocapitalize="off" autocomplete="off" spellcheck="false" value="${esc(st.typed)}">`;
+  }
+  box.innerHTML = `<div class="rule-box">
+      ${body}
+      ${st.answered ? `<p class="q-why">${st.ok ? '✓ صح' : '✗ الصح: <bdi>' + esc(it.answer) + '</bdi>'}</p>
+        <button class="mini" id="ltNext">${st.i + 1 === items.length ? 'شوف النتيجة' : 'اللي بعده ›'}</button>` : '<button class="mini" id="ltCheck">تحقّق</button>'}
+      <p class="hint">سؤال ${st.i + 1} من ${items.length} · صح ${st.correct}</p>
+    </div>`;
+  const inp = $('#ltInput');
+  if (inp) inp.oninput = () => { st.typed = inp.value; };
+  const addChip = (w) => { st.picked.push(w); renderLessonTest(les, sents); };
+  box.querySelectorAll('[data-add]').forEach(b => {
+    b.onclick = () => {
+      if (st.answered) return;
+      const pool = shuffled(it.words, hashStr(it.s.id));
+      addChip(pool[Number(b.getAttribute('data-add'))]);
+    };
+  });
+  box.querySelectorAll('[data-un]').forEach(b => {
+    b.onclick = () => {
+      if (st.answered) return;
+      st.picked.splice(Number(b.getAttribute('data-un')), 1);
+      renderLessonTest(les, sents);
+    };
+  });
+  const chk = $('#ltCheck');
+  if (chk) chk.onclick = () => {
+    let given = '';
+    if (it.type === 'order') given = st.picked.join(' ');
+    else given = (($('#ltInput') || {}).value || st.typed || '');
+    const ok = normEn(given) === normEn(it.answer);
+    st.ok = ok;
+    st.answered = true;
+    if (ok) st.correct++;
+    else logError({ id: it.s.id, mode: it.type === 'order' ? 'order' : it.type === 'cloze' ? 'cloze' : 'write', given, correct: it.answer });
+    renderLessonTest(les, sents);
+  };
+  const nx = $('#ltNext');
+  if (nx) nx.onclick = () => { st.i++; st.answered = false; st.ok = false; st.picked = []; st.typed = ''; renderLessonTest(les, sents); };
 }
 
 function renderAppVoices() {
