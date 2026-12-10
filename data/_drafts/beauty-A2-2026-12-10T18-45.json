@@ -1,0 +1,398 @@
+{
+ "topic": "beauty",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I want to book a haircut for tomorrow.",
+   "ar": "عايز أحجز قصّة شعر لبكرة.",
+   "ipa": "/aɪ wɑnt tə bʊk ə ˈhɛrkʌt fər təˈmɑroʊ/",
+   "pron": "haircut الضغط على hair؛ tomorrow الضغط على mo.",
+   "grammar": "want to + فعل = عايز أعمل حاجة.",
+   "usage": "مكالمة قصيرة مع الصالون.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "My hair is too long at the back.",
+   "ar": "شعري طويل أوي من ورا.",
+   "ipa": "/maɪ hɛr ɪz tu lɔŋ æt ðə bæk/",
+   "pron": "back فيها /æ/ مفتوحة؛ long فيها /ɔ/.",
+   "grammar": "too + صفة = أكتر من اللازم.",
+   "usage": "بتشرح للكوافير إيه اللي مزعّلك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Please leave the sides short.",
+   "ar": "سيب الجوانب قصيرة، لو سمحت.",
+   "ipa": "/pliz liv ðə saɪdz ʃɔrt/",
+   "pron": "sides فيها /aɪ/؛ short الضغط على الحرف الأول.",
+   "grammar": "leave + صفة = سيبها بالشكل ده.",
+   "usage": "تحديد الشكل قبل ما يبدأ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Could you dry it straight, not curly?",
+   "ar": "ممكن تنشفه مفرود مش مجعّد؟",
+   "ipa": "/kʊd ju draɪ ɪt streɪt nɑt ˈkɜrli/",
+   "pron": "straight فيها /eɪ/؛ curly الضغط على cur.",
+   "grammar": "could you + فعل = طلب مؤدب.",
+   "usage": "بعد الغسيل وقبل التسريح.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "The colour came out darker than I wanted.",
+   "ar": "اللون طلع أغمق من اللي كنت عايزه.",
+   "ipa": "/ðə ˈkʌlər keɪm aʊt ˈdɑrkər ðæn aɪ ˈwɑntɪd/",
+   "pron": "colour الضغط على co؛ darker فيها /ɑr/.",
+   "grammar": "came out = طلع بالنتيجة دي.",
+   "usage": "لو اللون مش عاجبك بعد الصبغة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Do you have this lipstick in a softer shade?",
+   "ar": "عندك الروج ده بدرجة أهدى؟",
+   "ipa": "/du ju hæv ðɪs ˈlɪpstɪk ɪn ə ˈsɔftər ʃeɪd/",
+   "pron": "lipstick الضغط على lip؛ shade فيها /eɪ/.",
+   "grammar": "in + لون أو درجة = بدرجة كذا.",
+   "usage": "واقف عند ستاند المكياج.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I'm looking for a face wash for dry skin.",
+   "ar": "بدوّر على غسول للوش للبشرة الناشفة.",
+   "ipa": "/aɪm ˈlʊkɪŋ fər ə feɪs wɑʃ fər draɪ skɪn/",
+   "pron": "wash فيها /ɑ/؛ dry فيها /aɪ/.",
+   "grammar": "looking for = بدوّر على حاجة.",
+   "usage": "في الصيدلية أو محل مستحضرات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "How long does the gel take to dry?",
+   "ar": "الجل بياخد قد إيه عشان ينشف؟",
+   "ipa": "/haʊ lɔŋ dʌz ðə dʒɛl teɪk tə draɪ/",
+   "pron": "gel فيها /dʒ/؛ dry فيها /aɪ/.",
+   "grammar": "take + وقت = بياخد وقت قد إيه.",
+   "usage": "سؤال عملي وقت الشراء.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "My nails keep breaking when I wash dishes.",
+   "ar": "ضافري بيتكسر على طول لما أغسل المواعين.",
+   "ipa": "/maɪ neɪlz kip ˈbreɪkɪŋ wɛn aɪ wɑʃ ˈdɪʃɪz/",
+   "pron": "nails فيها /eɪ/؛ breaking الضغط على break.",
+   "grammar": "keep + ing = بيعمل الحاجة دي باستمرار.",
+   "usage": "بتشرح المشكلة للكوافير أو الصيدلي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Can you shape them square, not round?",
+   "ar": "ممكن تعملهم مربعين مش مدوّرين؟",
+   "ipa": "/kæn ju ʃeɪp ðɛm skwɛr nɑt raʊnd/",
+   "pron": "square فيها /ɛr/؛ round فيها /aʊ/.",
+   "grammar": "shape + مفعول = يعطي شكل للحاجة.",
+   "usage": "في جلسة المانيكير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I need a comb and a small mirror.",
+   "ar": "محتاج مشط ومراية صغيرة.",
+   "ipa": "/aɪ nid ə koʊm ænd ə smɔl ˈmɪrər/",
+   "pron": "comb فيها /oʊ/ والحرف b صامت.",
+   "grammar": "need + اسم = محتاج حاجة.",
+   "usage": "في محل أدوات العناية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The hairdryer at home stopped working.",
+   "ar": "السيشوار بتاع البيت باظ.",
+   "ipa": "/ðə ˈhɛrˌdraɪər æt hoʊm stɑpt ˈwɜrkɪŋ/",
+   "pron": "hairdryer الضغط على hair؛ stopped آخره /t/.",
+   "grammar": "stop + ing = وقف يعمل حاجة.",
+   "usage": "بتشرح عطل لموظف الصيانة أو البائع.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "She put too much oil on my hair.",
+   "ar": "هي حطت زيت كتير على شعري.",
+   "ipa": "/ʃi pʊt tu mʌtʃ ɔɪl ɑn maɪ hɛr/",
+   "pron": "oil فيها /ɔɪ/؛ much آخره /tʃ/.",
+   "grammar": "put + كمية + on = حطّ كمية على.",
+   "usage": "لو الجلسة طلعت تقيلة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Does this cream work on the body too?",
+   "ar": "الكريم ده ينفع للجسم كمان؟",
+   "ipa": "/dʌz ðɪs krim wɜrk ɑn ðə ˈbɑdi tu/",
+   "pron": "cream فيها /i/ طويلة؛ body الضغط على bo.",
+   "grammar": "work on = ينفع على حاجة.",
+   "usage": "قبل ما تشتري علبة كبيرة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I use sunscreen every morning before work.",
+   "ar": "بحط واقي شمس كل صباح قبل الشغل.",
+   "ipa": "/aɪ juz ˈsʌnˌskrin ˈɛvri ˈmɔrnɪŋ bɪˈfɔr wɜrk/",
+   "pron": "sunscreen الضغط على sun؛ before الضغط على fore.",
+   "grammar": "المضارع البسيط للعادة اليومية.",
+   "usage": "بتتكلم عن روتينك مع الصيدلي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "My skin burns easily in the sun.",
+   "ar": "بشرتي بتتحرق بسرعة في الشمس.",
+   "ipa": "/maɪ skɪn bɜrnz ˈizəli ɪn ðə sʌn/",
+   "pron": "burns فيها /ɜr/؛ easily الضغط على eas.",
+   "grammar": "easily بعد الفعل = بسهولة.",
+   "usage": "سبب إنك بتدور على واقي قوي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Is this mask safe for children?",
+   "ar": "الماسك ده آمن للأطفال؟",
+   "ipa": "/ɪz ðɪs mæsk seɪf fər ˈtʃɪldrən/",
+   "pron": "mask فيها /æ/؛ children الضغط على chil.",
+   "grammar": "safe for + شخص = آمن على.",
+   "usage": "سؤال مهم قبل الاستخدام العائلي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Can I get a quick trim before the party?",
+   "ar": "ممكن قصّة سريعة قبل الحفلة؟",
+   "ipa": "/kæn aɪ ɡɛt ə kwɪk trɪm bɪˈfɔr ðə ˈpɑrti/",
+   "pron": "quick فيها /kw/؛ trim فيها /ɪ/.",
+   "grammar": "get + اسم = أخد حاجة بسرعة.",
+   "usage": "لما يكون معاك وقت قصير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Please use a mild shampoo on my hair.",
+   "ar": "لو سمحت استخدم شامبو لطيف على شعري.",
+   "ipa": "/pliz juz ə maɪld ʃæmˈpu ɑn maɪ hɛr/",
+   "pron": "mild فيها /aɪ/؛ shampoo الضغط على poo.",
+   "grammar": "mild = لطيف على الشعر أو البشرة.",
+   "usage": "لو فروة راسك حساسة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "My eyebrows need tidying up a bit.",
+   "ar": "حواجبي محتاجة ترتيب شوية.",
+   "ipa": "/maɪ ˈaɪˌbraʊz nid ˈtaɪdiɪŋ ʌp ə bɪt/",
+   "pron": "eyebrows الضغط على eye؛ tidying الضغط على ti.",
+   "grammar": "need + ing = محتاج يتعمل فيه حاجة.",
+   "usage": "في الصالون قبل المناسبة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "The razor is a little blunt.",
+   "ar": "الموس حلّته بقت ضعيفة شوية.",
+   "ipa": "/ðə ˈreɪzər ɪz ə ˈlɪtəl blʌnt/",
+   "pron": "razor الضغط على ra؛ blunt فيها /ʌ/.",
+   "grammar": "a little + صفة = شوية صفة.",
+   "usage": "لما الحلاقة تبقى مش نضيفة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I'd like to try the tester on my wrist.",
+   "ar": "عايز أجرّب العيّنة على رسغي.",
+   "ipa": "/aɪd laɪk tə traɪ ðə ˈtɛstər ɑn maɪ rɪst/",
+   "pron": "tester الضغط على tes؛ wrist الحرف w صامت.",
+   "grammar": "try + اسم + on = يجرّب حاجة على مكان.",
+   "usage": "قبل ما تشتري عطر أو كريم.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "How much is the small bottle of serum?",
+   "ar": "الأزازة الصغيرة بتاعة السيروم بكام؟",
+   "ipa": "/haʊ mʌtʃ ɪz ðə smɔl ˈbɑtəl əv ˈsɪrəm/",
+   "pron": "bottle الضغط على bot؛ serum الضغط على se.",
+   "grammar": "How much is + حاجة = بكام.",
+   "usage": "سؤال سعر مباشر في المحل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "That perfume is too strong for the office.",
+   "ar": "العطر ده تقيل أوي على المكتب.",
+   "ipa": "/ðæt ˈpɜrfjum ɪz tu strɔŋ fər ðə ˈɔfɪs/",
+   "pron": "perfume الضغط على per؛ strong فيها /ɔ/.",
+   "grammar": "too + صفة + for + مكان = تقيل على.",
+   "usage": "بتنصح حد بعطر أخف.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I only need a clean-up, not a full facial.",
+   "ar": "محتاج تنضيف بسيط بس، مش فيشل كامل.",
+   "ipa": "/aɪ ˈoʊnli nid ə ˈklinˌʌp nɑt ə fʊl ˈfeɪʃəl/",
+   "pron": "only الضغط على on؛ facial الضغط على fa.",
+   "grammar": "not + اسم = مش الحاجة الكبيرة.",
+   "usage": "تحديد الخدمة في الصالون.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Do I have to book an appointment for a manicure?",
+   "ar": "لازم أحجز ميعاد للمانيكير؟",
+   "ipa": "/du aɪ hæv tə bʊk ən əˈpɔɪntmənt fər ə ˈmænɪkjʊr/",
+   "pron": "appointment الضغط على poin؛ manicure الضغط على man.",
+   "grammar": "have to + فعل = لازم.",
+   "usage": "قبل ما تروح الصالون.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "The salon is busy on Friday evenings.",
+   "ar": "الصالون زحمة يوم الجمعة بالليل.",
+   "ipa": "/ðə səˈlɑn ɪz ˈbɪzi ɑn ˈfraɪdeɪ ˈivnɪŋz/",
+   "pron": "salon الضغط على lon؛ busy فيها /ɪ/.",
+   "grammar": "on + يوم = في اليوم ده.",
+   "usage": "بتشرح ليه بتختار وقت تاني.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "My friend recommended this place to me.",
+   "ar": "صاحبي رشّحلي المكان ده.",
+   "ipa": "/maɪ frɛnd ˌrɛkəˈmɛndɪd ðɪs pleɪs tə mi/",
+   "pron": "recommended الضغط على mend؛ place فيها /eɪ/.",
+   "grammar": "recommend + حاجة + to = يرشّح لحد.",
+   "usage": "بتقول لمين جيت منين.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Please don't use hot wax on my face.",
+   "ar": "لو سمحت متستخدمش شمع سخن على وشي.",
+   "ipa": "/pliz doʊnt juz hɑt wæks ɑn maɪ feɪs/",
+   "pron": "wax فيها /æ/؛ hot فيها /ɑ/.",
+   "grammar": "don't + فعل = طلب بالنفي.",
+   "usage": "لو بشرتك حساسة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "It hurts when you press there.",
+   "ar": "بيوجعني لما تضغط هناك.",
+   "ipa": "/ɪt hɜrts wɛn ju prɛs ðɛr/",
+   "pron": "hurts فيها /ɜr/؛ there فيها /ɛr/.",
+   "grammar": "when + جملة = وقت ما يحصل كذا.",
+   "usage": "بتقول للكوافير يخفف إيده.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I'll take two of these soaps, please.",
+   "ar": "هاخد اتنين من الصابون ده، لو سمحت.",
+   "ipa": "/aɪl teɪk tu əv ðiz soʊps pliz/",
+   "pron": "soaps فيها /oʊ/؛ take فيها /eɪ/.",
+   "grammar": "I'll take = هاخد، وقت الشراء.",
+   "usage": "في الكاشير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Does the price include a head massage?",
+   "ar": "السعر شامل مساج للراس؟",
+   "ipa": "/dʌz ðə praɪs ɪnˈklud ə hɛd məˈsɑʒ/",
+   "pron": "price فيها /aɪ/؛ massage الضغط على sage.",
+   "grammar": "include = بيشمل، للسعر.",
+   "usage": "قبل ما تحجز الخدمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "My hair falls out more in the summer.",
+   "ar": "شعري بيقع أكتر في الصيف.",
+   "ipa": "/maɪ hɛr fɔlz aʊt mɔr ɪn ðə ˈsʌmər/",
+   "pron": "falls فيها /ɔ/؛ summer الضغط على sum.",
+   "grammar": "fall out = يقع، للشعر.",
+   "usage": "بتشرح مشكلة للدكتور أو الصيدلي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "This conditioner makes my hair soft.",
+   "ar": "البلسم ده بيخلّي شعري ناعم.",
+   "ipa": "/ðɪs kənˈdɪʃənər meɪks maɪ hɛr sɔft/",
+   "pron": "conditioner الضغط على di؛ soft فيها /ɔ/.",
+   "grammar": "make + حاجة + صفة = يخلّيها كذا.",
+   "usage": "بتقيّم منتج استخدمته.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "Can I leave the mask on longer?",
+   "ar": "ممكن أسيب الماسك أطول؟",
+   "ipa": "/kæn aɪ liv ðə mæsk ɑn ˈlɔŋɡər/",
+   "pron": "leave فيها /i/؛ longer فيها /ɔ/.",
+   "grammar": "leave + حاجة + on = سايبها على الجسم.",
+   "usage": "لو حاسس إن بشرتك محتاجة وقت أكتر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I wash my face twice a day.",
+   "ar": "بغسل وشي مرتين في اليوم.",
+   "ipa": "/aɪ wɑʃ maɪ feɪs twaɪs ə deɪ/",
+   "pron": "wash فيها /ɑ/؛ twice فيها /aɪ/.",
+   "grammar": "twice a day = مرتين في اليوم.",
+   "usage": "روتين بسيط تشرحه للصيدلي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "She painted my nails a bright red.",
+   "ar": "هي دهنت ضافري بأحمر فاتح.",
+   "ipa": "/ʃi ˈpeɪntɪd maɪ neɪlz ə braɪt rɛd/",
+   "pron": "painted الضغط على pain؛ bright فيها /aɪ/.",
+   "grammar": "paint + حاجة + لون = تدهنها بلون.",
+   "usage": "بعد ما تخلص المانيكير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I'd like something simple for the wedding.",
+   "ar": "عايزة حاجة بسيطة للأفراح.",
+   "ipa": "/aɪd laɪk ˈsʌmθɪŋ ˈsɪmpəl fər ðə ˈwɛdɪŋ/",
+   "pron": "something فيها /ʌ/؛ wedding الضغط على wed.",
+   "grammar": "something + صفة = حاجة موصوفة.",
+   "usage": "لما تسيب الاختيار للصالون.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Thank you, the trim looks neat.",
+   "ar": "شكرًا، القصّة طالعة نضيفة.",
+   "ipa": "/θæŋk ju ðə trɪm lʊks nit/",
+   "pron": "thank فيها /θ/؛ neat فيها /i/ طويلة.",
+   "grammar": "looks + صفة = باين عليه كذا.",
+   "usage": "في آخر الجلسة قبل ما تمشي.",
+   "level": "A2"
+  }
+ ]
+}

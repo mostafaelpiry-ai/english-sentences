@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2270,
+  "total": 2309,
   "topics": [
     {
       "id": "greetings",
@@ -316,9 +316,10 @@
       "titleEn": "Beauty and care",
       "icon": "💅",
       "file": "data/beauty.json",
-      "count": 40,
+      "count": 79,
       "levels": {
-        "B1": 40
+        "B1": 40,
+        "A2": 39
       }
     },
     {
