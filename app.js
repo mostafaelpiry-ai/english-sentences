@@ -23,6 +23,8 @@ const state = {
   searchIdx: [],     // [id, topic, enN, arN] من data/search.json
   topicMap: new Map(),
   iv: { index: null, cats: {}, loading: false },
+  ivMock: null,          // جلسة المقابلة التجريبية الجارية (في الذاكرة بس)
+  ivSetup: { count: 5, seconds: 90 },
   interview: { track: 'general', answers: {}, ready: [], fav: [], sessions: [] },
   review: { queue: [], i: 0, revealed: false },
   practice: { mode: 'listen', source: 'review', item: null },
@@ -380,6 +382,7 @@ function setTab(tab) {
 }
 function render() {
   const hash = location.hash || '#/';
+  if (state.ivMock && !hash.startsWith('#/interview/mock')) ivMockLeave();
   const parts = hash.replace(/^#\/?/, '').split('/');
   const view = parts[0] || '';
   window.scrollTo(0, 0);
@@ -853,6 +856,7 @@ function renderInterview(sub) {
   const rest = sub.split('/');
   if (rest[0] === 'c' && rest[1]) return renderInterviewCategory(decodeURIComponent(rest[1]));
   if (rest[0] === 'q' && rest[1]) return renderInterviewQuestion(decodeURIComponent(rest[1]));
+  if (rest[0] === 'mock') return renderIvMock();
   renderInterviewHome();
 }
 
@@ -1133,6 +1137,396 @@ function renderIvAnswerBox(id, item) {
     $('#ivSavedNote').textContent = 'اتحفظت ✓';
     renderInterviewQuestion(id);
   };
+}
+
+/* ---------- المقابلة التجريبية ---------- */
+function ivAllQuestions(track) {
+  const out = [];
+  for (const c of (state.iv.index ? state.iv.index.categories : [])) {
+    if (c.id === 'phrases') continue;
+    for (const q of ivItemsForTrack(c.id, track)) out.push({ ...q, _cat: c.id, _catTitle: c.title });
+  }
+  return out;
+}
+function ivBuildQueue(track, count) {
+  const ready = new Set(state.interview.ready);
+  const byCat = new Map();
+  for (const q of ivAllQuestions(track)) {
+    if (!byCat.has(q._cat)) byCat.set(q._cat, { fresh: [], known: [] });
+    byCat.get(q._cat)[ready.has(q.id) ? 'known' : 'fresh'].push(q);
+  }
+  const cats = shuffle([...byCat.keys()]);
+  for (const c of cats) {
+    const g = byCat.get(c);
+    g.fresh = shuffle(g.fresh);
+    g.known = shuffle(g.known);
+  }
+  // الأول الأسئلة اللي لسه مش جاهزة، وبعدها الجاهزة، وبنلف على الأقسام بالتبادل
+  const picked = [];
+  let guard = 0;
+  while (picked.length < count && guard < 500) {
+    guard++;
+    let added = false;
+    for (const c of cats) {
+      const g = byCat.get(c);
+      const next = g.fresh.shift() || g.known.shift();
+      if (next) { picked.push(next.id); added = true; if (picked.length >= count) break; }
+    }
+    if (!added) break;
+  }
+  return picked;
+}
+function ivWeakIds() {
+  const out = [];
+  for (const s of state.interview.sessions) {
+    for (const q of (s.questions || [])) if (q && q.weak && !out.includes(q.id)) out.push(q.id);
+  }
+  return out;
+}
+function ivMockStopMedia() {
+  const m = state.ivMock;
+  if (!m) return;
+  if (m.timer) { clearInterval(m.timer); m.timer = null; }
+  if (m.rec) { try { m.rec.stop(); } catch (e) { /* ignore */ } m.rec = null; }
+  if (m.sr) { try { m.sr.stop(); } catch (e) { /* ignore */ } m.sr = null; }
+  if (m.stream) { try { m.stream.getTracks().forEach(t => t.stop()); } catch (e) { /* ignore */ } m.stream = null; }
+}
+function ivMockLeave() {
+  const m = state.ivMock;
+  if (m && m.audioUrl) { try { URL.revokeObjectURL(m.audioUrl); } catch (e) { /* ignore */ } }
+  ivMockStopMedia();
+  state.ivMock = null;
+}
+
+function renderIvMock() {
+  if (!state.iv.index) {
+    setHeader('مقابلة تجريبية', 'اختار المسار وعدد الأسئلة والوقت', true);
+    main.innerHTML = '<div class="empty"><span class="big">💼</span>بنجهّز…</div>';
+    loadInterview().then(() => { if (location.hash.startsWith('#/interview/mock')) renderIvMock(); });
+    return;
+  }
+  const m = state.ivMock;
+  if (!m || m.phase === 'setup') return renderIvMockSetup();
+  if (m.phase === 'summary') return renderIvMockSummary();
+  return renderIvMockQuestion();
+}
+
+function renderIvMockSetup() {
+  setHeader('مقابلة تجريبية', 'اختار المسار وعدد الأسئلة والوقت', true);
+  setTab('interview');
+  const track = state.interview.track;
+  const total = ivTotalForTrack(track);
+  const weak = ivWeakIds();
+  const past = (state.interview.sessions || []).slice(-4).reverse();
+  main.innerHTML = `
+    <h2 class="sec">المسار</h2>
+    <div class="chips" id="ivmTrack">
+      ${IV_TRACKS.map(t => `<button class="chip${t.id === track ? ' on' : ''}" data-ivm-track="${t.id}">${esc(t.title)}</button>`).join('')}
+    </div>
+    <h2 class="sec">عدد الأسئلة</h2>
+    <div class="chips" id="ivmCount">
+      ${[5, 10].map(n => `<button class="chip${state.ivSetup.count === n ? ' on' : ''}" data-ivm-count="${n}">${n} أسئلة</button>`).join('')}
+    </div>
+    <h2 class="sec">وقت الإجابة للسؤال</h2>
+    <div class="chips" id="ivmTime">
+      ${[60, 90, 120].map(n => `<button class="chip${state.ivSetup.seconds === n ? ' on' : ''}" data-ivm-time="${n}">${n} ثانية</button>`).join('')}
+    </div>
+    <button class="btn iv-start" id="ivmStart"${total ? '' : ' disabled'}>🎬 ابدأ المقابلة (${Math.min(state.ivSetup.count, total)} أسئلة)</button>
+    ${total ? '' : '<p class="hint" style="text-align:center">أسئلة المسار ده لسه بتتجهز. جرّب مسار تاني.</p>'}
+    ${weak.length ? `<button class="btn ghost iv-start" id="ivmWeak">🎯 راجع الأسئلة الضعيفة (${weak.length})</button>` : ''}
+    <p class="hint">الأسئلة بتتختار من أقسام مختلفة، والأولوية للأسئلة اللي لسه معلمتهاش «جاهز».</p>
+    ${past.length ? `<h2 class="sec">آخر مقابلات</h2><div class="iv-sessions">${past.map(s => `
+      <div class="iv-session">
+        <span>${new Date(s.date).toLocaleDateString('ar-EG')}</span>
+        <span>${esc(ivTrackTitle(s.track))} · ${s.count} أسئلة</span>
+        <b>${s.pct}%</b>
+      </div>`).join('')}</div>` : ''}`;
+
+  $('#ivmTrack').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-ivm-track]');
+    if (!b) return;
+    state.interview.track = b.dataset.ivmTrack;
+    saveInterview();
+    renderIvMockSetup();
+  });
+  $('#ivmCount').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-ivm-count]');
+    if (!b) return;
+    state.ivSetup.count = Number(b.dataset.ivmCount);
+    renderIvMockSetup();
+  });
+  $('#ivmTime').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-ivm-time]');
+    if (!b) return;
+    state.ivSetup.seconds = Number(b.dataset.ivmTime);
+    renderIvMockSetup();
+  });
+  const startBtn = $('#ivmStart');
+  if (startBtn) startBtn.onclick = () => {
+    const queue = ivBuildQueue(state.interview.track, state.ivSetup.count);
+    if (!queue.length) return;
+    startIvMock(queue);
+  };
+  const weakBtn = $('#ivmWeak');
+  if (weakBtn) weakBtn.onclick = () => {
+    const ids = shuffle(ivWeakIds()).slice(0, state.ivSetup.count);
+    if (ids.length) startIvMock(ids);
+  };
+}
+
+function startIvMock(queue) {
+  ivMockLeave();
+  state.ivMock = {
+    track: state.interview.track,
+    seconds: state.ivSetup.seconds,
+    queue,
+    i: 0,
+    phase: 'ask',
+    results: [],
+    text: '',
+    left: state.ivSetup.seconds,
+    timer: null,
+    startedAt: Date.now(),
+    audioUrl: null,
+    recording: false,
+  };
+  renderIvMockQuestion();
+}
+
+function ivMockCurrent() {
+  const m = state.ivMock;
+  if (!m) return null;
+  return findIvItem(m.queue[m.i]);
+}
+
+function renderIvMockQuestion() {
+  const m = state.ivMock;
+  const found = ivMockCurrent();
+  if (!m || !found) { renderIvMockSummary(); return; }
+  const { item, cat } = found;
+  const n = m.i + 1;
+  setHeader(`سؤال ${n} من ${m.queue.length}`, cat.title, true);
+  setTab('interview');
+  const mm = String(Math.floor(m.left / 60)).padStart(1, '0');
+  const ss = String(m.left % 60).padStart(2, '0');
+
+  if (m.phase === 'feedback') {
+    const words = ivWords(m.text);
+    const hits = ivPhraseHits(m.text, item.keyPhrases || []);
+    const said = hits.filter(h => h.said).length;
+    const pct = hits.length ? Math.round((hits.reduce((s, h) => s + h.cover, 0) / hits.length) * 100) : 0;
+    const last = m.i === m.queue.length - 1;
+    main.innerHTML = `
+      <div class="iv-qhead">
+        <p class="iv-qbig en">${esc(item.q)}</p>
+        <p class="iv-qar">${esc(item.ar)}</p>
+      </div>
+      <div class="iv-fb">
+        <div class="iv-fb-row"><span>العبارات المهمة</span><b>${said}/${hits.length} · ${pct}%</b></div>
+        <div class="iv-phrases">${hits.map(h => `<span class="iv-phrase${h.said ? '' : ' iv-missed'}">${esc(h.p)}</span>`).join('')}</div>
+        <div class="iv-fb-row"><span>كلامك</span><b>${words} كلمة · ${m.used || 0} ثانية</b></div>
+        <p class="iv-answer en">${esc(m.text || '—')}</p>
+        ${m.audioUrl ? `<audio controls src="${m.audioUrl}" class="iv-audio"></audio>` : ''}
+        <details class="iv-sec" open>
+          <summary>الإجابة القوية للمقارنة</summary>
+          <p class="iv-answer en">${ivHighlight(item.answerStrong, item.keyPhrases)}</p>
+          <p class="iv-answer-ar">${esc(item.answerAr)}</p>
+        </details>
+        <p class="hint">${pct >= 50 ? 'كمّل كده: استخدمت أغلب العبارات المهمة.' : 'جرّب تستخدم العبارات الرمادية في الإجابة الجاية.'}</p>
+        <div class="iv-qacts">
+          <button class="btn ghost" id="ivmHear">🔊 اسمع السؤال تاني</button>
+          <button class="btn" id="ivmNext">${last ? 'خلص المقابلة ✓' : 'السؤال اللي بعده ›'}</button>
+        </div>
+      </div>`;
+    $('#ivmHear').onclick = () => speak(item.q, $('#ivmHear'));
+    $('#ivmNext').onclick = () => {
+      if (m.audioUrl) { try { URL.revokeObjectURL(m.audioUrl); } catch (e) { /* ignore */ } m.audioUrl = null; }
+      if (last) { m.phase = 'summary'; renderIvMockSummary(); return; }
+      m.i++;
+      m.phase = 'ask';
+      m.text = '';
+      m.left = m.seconds;
+      m.used = 0;
+      renderIvMockQuestion();
+    };
+    return;
+  }
+
+  // مرحلة السؤال
+  main.innerHTML = `
+    <div class="iv-qhead">
+      <div class="iv-fb-row"><span>⏱ <b id="ivmClock">${mm}:${ss}</b></span><span class="iv-progress">${n} / ${m.queue.length}</span></div>
+      <p class="iv-qbig en">${esc(item.q)}</p>
+      <p class="iv-qar">${esc(item.ar)}</p>
+      <div class="iv-qacts">
+        <button class="btn ghost" id="ivmSay">🔊 اسمع السؤال</button>
+      </div>
+    </div>
+    <div class="iv-answer-edit">
+      ${SR ? `<p class="hint">المتصفح هو اللي بيسمع إجابتك، والتعرّف على الكلام ممكن يحتاج نت.</p>
+      <button class="btn ghost" id="ivmMic">🎤 اتكلم</button>` : ''}
+      <textarea id="ivmText" rows="5" dir="ltr" placeholder="اكتب إجابتك أو اتكلم…">${esc(m.text)}</textarea>
+      <div class="iv-meter"><span id="ivmWords">${ivWords(m.text)} كلمة</span><span>الوقت: <b id="ivmUsed">0</b> ثانية</span></div>
+      <div class="iv-qacts">
+        <button class="btn" id="ivmDone">خلصت الإجابة ✓</button>
+      </div>
+      <p class="hint" id="ivmMicNote"></p>
+    </div>`;
+
+  const ta = $('#ivmText');
+  ta.addEventListener('input', () => {
+    m.text = ta.value;
+    $('#ivmWords').textContent = `${ivWords(ta.value)} كلمة`;
+  });
+  $('#ivmSay').onclick = () => speak(item.q, $('#ivmSay'));
+
+  // المؤقت
+  ivMockStopMedia();
+  m.left = m.seconds;
+  m.used = 0;
+  m.timer = setInterval(() => {
+    m.left--;
+    m.used = m.seconds - m.left;
+    const c = $('#ivmClock');
+    if (c) c.textContent = `${Math.floor(Math.max(0, m.left) / 60)}:${String(Math.max(0, m.left) % 60).padStart(2, '0')}`;
+    const u = $('#ivmUsed');
+    if (u) u.textContent = m.used;
+    if (m.left <= 0) { clearInterval(m.timer); m.timer = null; finishAnswer(); }
+  }, 1000);
+
+  const finishAnswer = () => {
+    ivMockStopMedia();
+    m.text = (ta.value || '').trim();
+    m.phase = 'feedback';
+    m.results.push({ id: item.id, pct: ivPhrasePct(m.text, item.keyPhrases || []) });
+    renderIvMockQuestion();
+  };
+  $('#ivmDone').onclick = finishAnswer;
+
+  // الميكروفون: نص بيظهر وهو بيتكلم
+  if (SR) {
+    const micBtn = $('#ivmMic');
+    const note = $('#ivmMicNote');
+    micBtn.onclick = () => {
+      if (m.sr) { try { m.sr.stop(); } catch (e) { /* ignore */ } return; }
+      let rec;
+      try {
+        rec = new SR();
+        rec.lang = 'en-US';
+        rec.interimResults = true;
+        rec.continuous = true;
+      } catch (e) { note.textContent = 'المتصفح مش قادر يفتح الميكروفون.'; return; }
+      m.sr = rec;
+      let finalText = ta.value ? ta.value.trim() + ' ' : '';
+      micBtn.classList.add('on');
+      micBtn.textContent = '⏹ وقّف';
+      note.textContent = 'بسمعك… اتكلم عادي.';
+      rec.onresult = (ev) => {
+        let interim = '';
+        for (let i = ev.resultIndex; i < ev.results.length; i++) {
+          const r = ev.results[i];
+          if (r.isFinal) finalText += r[0].transcript + ' ';
+          else interim += r[0].transcript;
+        }
+        ta.value = (finalText + interim).trim();
+        m.text = ta.value;
+        $('#ivmWords').textContent = `${ivWords(ta.value)} كلمة`;
+      };
+      rec.onerror = (ev) => {
+        const err = ev && ev.error;
+        note.textContent = err === 'network'
+          ? 'مفيش نت أو خدمة التعرّف مش متاحة. اكتب إجابتك بدل الكلام.'
+          : err === 'not-allowed' || err === 'service-not-allowed'
+            ? 'التطبيق محتاج إذن الميكروفون من إعدادات المتصفح.'
+            : 'المتصفح مش سامعك دلوقتي. تقدر تكتب إجابتك.';
+      };
+      rec.onend = () => {
+        micBtn.classList.remove('on');
+        micBtn.textContent = '🎤 اتكلم';
+        m.sr = null;
+      };
+      try { rec.start(); } catch (e) { micBtn.classList.remove('on'); micBtn.textContent = '🎤 اتكلم'; m.sr = null; }
+    };
+  }
+
+  // تسجيل الصوت للسماع بعدين (في الذاكرة بس، مش بيتخزن)
+  if (navigator.mediaDevices && window.MediaRecorder) {
+    navigator.mediaDevices.getUserMedia({ audio: true }).then(stream => {
+      if (!state.ivMock || state.ivMock !== m || m.phase !== 'ask') { stream.getTracks().forEach(t => t.stop()); return; }
+      m.stream = stream;
+      const chunks = [];
+      let rec;
+      try { rec = new MediaRecorder(stream); } catch (e) { stream.getTracks().forEach(t => t.stop()); return; }
+      rec.ondataavailable = (e) => { if (e.data && e.data.size) chunks.push(e.data); };
+      rec.onstop = () => {
+        try { stream.getTracks().forEach(t => t.stop()); } catch (e) { /* ignore */ }
+        if (chunks.length) m.audioUrl = URL.createObjectURL(new Blob(chunks, { type: chunks[0].type || 'audio/webm' }));
+      };
+      try { rec.start(); m.rec = rec; } catch (e) { stream.getTracks().forEach(t => t.stop()); }
+    }).catch(() => { /* المستخدم رفض الميكروفون، عادي */ });
+  }
+  speak(item.q);
+}
+
+function ivPhraseHits(text, phrases) {
+  const words = new Set(wordsOf(text).map(normWord).filter(Boolean));
+  return (phrases || []).map(p => {
+    const pw = wordsOf(p).map(normWord).filter(Boolean);
+    const got = pw.filter(w => words.has(w)).length;
+    const cover = pw.length ? got / pw.length : 0;
+    return { p, said: cover >= 0.99, cover };
+  });
+}
+function ivPhrasePct(text, phrases) {
+  const hits = ivPhraseHits(text, phrases);
+  if (!hits.length) return 0;
+  return Math.round((hits.reduce((s, h) => s + h.cover, 0) / hits.length) * 100);
+}
+
+function renderIvMockSummary() {
+  const m = state.ivMock;
+  if (!m) { location.hash = '#/interview/mock'; return; }
+  const results = m.results;
+  const pct = results.length ? Math.round(results.reduce((s, r) => s + r.pct, 0) / results.length) : 0;
+  const weak = results.filter(r => r.pct < 50);
+  if (!m.saved) {
+    m.saved = true;
+    state.interview.sessions.push({
+      date: new Date().toISOString(),
+      track: m.track,
+      count: results.length,
+      seconds: m.seconds,
+      pct,
+      questions: results.map(r => ({ id: r.id, pct: r.pct, weak: r.pct < 50 })),
+    });
+    if (state.interview.sessions.length > 50) state.interview.sessions = state.interview.sessions.slice(-50);
+    saveInterview();
+  }
+  setHeader('خلصت المقابلة', `${results.length} أسئلة · ${pct}%`, true);
+  setTab('interview');
+  main.innerHTML = `
+    <div class="progress-card">
+      <div class="row"><span>متوسط العبارات المهمة</span><b>${pct}%</b></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <p class="batch-note">${pct >= 70 ? 'مستوى كويس. جرّب مسار تاني أو أسئلة أصعب.' : pct >= 40 ? 'محتاج تشد شوية على العبارات المهمة. راجع الضعيف وبعدين عيد.' : 'ابدأ بالأقسام واقرا الإجابات القوية، وبعدين عيد المقابلة.'}</p>
+    </div>
+    <div class="iv-list">
+      ${results.map(r => {
+        const f = findIvItem(r.id);
+        const q = f ? f.item : null;
+        return `<a class="iv-item" href="#/interview/q/${encodeURIComponent(r.id)}">
+          <span class="iv-q">${esc(q ? q.q : r.id)}</span>
+          <span class="iv-ar">${r.pct}% من العبارات${r.weak ? ' · محتاج مراجعة' : ''}</span>
+        </a>`;
+      }).join('')}
+    </div>
+    ${weak.length ? `<p class="hint">الأسئلة اللي تحت 50% اتسجلت كضعيفة، وهتلاقيها في «راجع الأسئلة الضعيفة».</p>` : ''}
+    <div class="iv-qacts">
+      <button class="btn ghost" id="ivmAgain">مقابلة تانية</button>
+      <button class="btn" id="ivmHome">رجوع للمقابلات</button>
+    </div>`;
+  $('#ivmAgain').onclick = () => { ivMockLeave(); location.hash = '#/interview/mock'; };
+  $('#ivmHome').onclick = () => { ivMockLeave(); location.hash = '#/interview'; };
 }
 
 /* ---------- install tab ---------- */
