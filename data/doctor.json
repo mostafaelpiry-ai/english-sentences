@@ -1,677 +1,717 @@
 {
-  "id": "doctor",
-  "title": "دكتور وصيدلية",
-  "titleEn": "Doctor and pharmacy",
-  "sentences": [
-    {
-      "id": "doctor-001",
-      "en": "I need to see a doctor.",
-      "ar": "محتاج أشوف دكتور.",
-      "ipa": "/aɪ nid tu si ə ˈdɑktər/",
-      "pron": "doctor الضغط على doc، والـ or في الآخر /ər/ خفيفة.",
-      "grammar": "need to + مصدر: ضرورة.",
-      "usage": "في الاستقبال أو لأي حد في المستشفى."
-    },
-    {
-      "id": "doctor-002",
-      "en": "Could I book an appointment?",
-      "ar": "ممكن أحجز ميعاد؟",
-      "ipa": "/kʊd aɪ bʊk ən əˈpɔɪntmənt/",
-      "pron": "appointment الـ oi /ɔɪ/ والضغط على point، والـ t في النص ساكتة غالباً.",
-      "grammar": "Could I + مصدر: طلب مؤدب.",
-      "usage": "على التليفون أو في الاستقبال."
-    },
-    {
-      "id": "doctor-003",
-      "en": "Is there a doctor available today?",
-      "ar": "فيه دكتور متاح النهاردة؟",
-      "ipa": "/ɪz ðer ə ˈdɑktər əˈveɪləbl təˈdeɪ/",
-      "pron": "available الضغط على vail، وأربع مقاطع مش تلاتة.",
-      "grammar": "Is there + اسم + صفة: سؤال وجود.",
-      "usage": "لما تحتاج دكتور بسرعة، في عيادة أو مستشفى."
-    },
-    {
-      "id": "doctor-004",
-      "en": "I have a headache.",
-      "ar": "عندي صداع.",
-      "ipa": "/aɪ hæv ə ˈhedeɪk/",
-      "pron": "headache الـ ache بتتقال /eɪk/ مش /ætʃ/، فالجملة فيها /eɪ/ مرتين.",
-      "grammar": "have + a + اسم: وصف عرض صحي.",
-      "usage": "أول جملة للدكتور، وبتكمل بمدة الوجع."
-    },
-    {
-      "id": "doctor-005",
-      "en": "I have a sore throat.",
-      "ar": "زوري بيوجعني.",
-      "ipa": "/aɪ hæv ə sɔr θroʊt/",
-      "pron": "sore /sɔr/ مش /sɑr/، و throat الـ th /θ/ والـ oa /oʊ/.",
-      "grammar": "sore صفة قبل الاسم، بتوصف الالتهاب.",
-      "usage": "للدكتور، وبيوصف العرض بدقة."
-    },
-    {
-      "id": "doctor-006",
-      "en": "I have a fever.",
-      "ar": "عندي حرارة.",
-      "ipa": "/aɪ hæv ə ˈfivər/",
-      "pron": "fever الضغط على fe، والـ v صوت مجهور مش /f/.",
-      "grammar": "have + a + اسم: نفس صيغة وصف العرض.",
-      "usage": "للدكتور أو للصيدلي."
-    },
-    {
-      "id": "doctor-007",
-      "en": "I have a stomach ache.",
-      "ar": "عندي مغص في بطني.",
-      "ipa": "/aɪ hæv ə ˈstʌmək eɪk/",
-      "pron": "stomach الـ ch بتتقال /k/ مش /tʃ/، والـ ach في ache /eɪk/.",
-      "grammar": "اسم مركب: stomach + ache، من غير حرف جر.",
-      "usage": "للدكتور، وبتحدد المكان بإيدك."
-    },
-    {
-      "id": "doctor-008",
-      "en": "It hurts here.",
-      "ar": "هنا بيوجعني.",
-      "ipa": "/ɪt hɝts hɪr/",
-      "pron": "hurts الـ ur /ɝ/ والـ ts بتتقال، مش /harts/.",
-      "grammar": "hurt فعل، والـ s للفاعل it في الحاضر.",
-      "usage": "وانت بتشاور على المكان للدكتور."
-    },
-    {
-      "id": "doctor-009",
-      "en": "I have been coughing for three days.",
-      "ar": "بسعل من تلات أيام.",
-      "ipa": "/aɪ hæv bin ˈkɑfɪŋ fər θri deɪz/",
-      "pron": "coughing الـ ough بتتقال /ɑf/ مش /u/، فالفعل /kɑf/.",
-      "grammar": "Present perfect continuous: have been + ing + for + مدة.",
-      "usage": "للدكتور، المدة مهمة للتشخيص."
-    },
-    {
-      "id": "doctor-010",
-      "en": "I feel dizzy.",
-      "ar": "حاسس بدوخة.",
-      "ipa": "/aɪ fil ˈdɪzi/",
-      "pron": "dizzy الـ z مضاعفة /z/، والـ y في الآخر /i/.",
-      "grammar": "feel + صفة: فعل إحساس مش بياخد to be.",
-      "usage": "للدكتور، ممكن يكون عرض مهم."
-    },
-    {
-      "id": "doctor-011",
-      "en": "I am allergic to penicillin.",
-      "ar": "عندي حساسية من البنسلين.",
-      "ipa": "/aɪ æm əˈlɝdʒɪk tu ˌpenɪˈsɪlɪn/",
-      "pron": "allergic الـ g /dʒ/ والضغط على ler، و penicillin الضغط على sil.",
-      "grammar": "allergic to: حرف الجر to ثابت.",
-      "usage": "لازم تقولها قبل أي دوا، دي مسألة حياة."
-    },
-    {
-      "id": "doctor-012",
-      "en": "I take medicine for blood pressure.",
-      "ar": "باخد دوا للضغط.",
-      "ipa": "/aɪ teɪk ˈmedsɪn fər blʌd ˈpreʃər/",
-      "pron": "medicine بتتقال /ˈmedsɪn/ تلات مقاطع مش أربعة، والـ i في النص ساكتة.",
-      "grammar": "take medicine for + مرض: تعبير ثابت.",
-      "usage": "للدكتور أو الصيدلي قبل أي روشتة جديدة."
-    },
-    {
-      "id": "doctor-013",
-      "en": "I have had this pain for a week.",
-      "ar": "الوجع ده عندي من أسبوع.",
-      "ipa": "/aɪ hæv hæd ðɪs peɪn fər ə wik/",
-      "pron": "pain /eɪ/ زي rain، والـ have had بيتقالوا ورا بعض بسرعة.",
-      "grammar": "Present perfect: have had + for + مدة، لأن الوجع مستمر.",
-      "usage": "للدكتور، المدة بتساعده يحدد السبب."
-    },
-    {
-      "id": "doctor-014",
-      "en": "Is it serious?",
-      "ar": "خطير؟",
-      "ipa": "/ɪz ɪt ˈsɪriəs/",
-      "pron": "serious الضغط على se، وفيه /ɪə/ صوتين ورا بعض.",
-      "grammar": "Is it + صفة: سؤال مباشر عن الحالة.",
-      "usage": "للدكتور بعد التشخيص، سؤال طبيعي جداً."
-    },
-    {
-      "id": "doctor-015",
-      "en": "Do I need any tests?",
-      "ar": "محتاج تحاليل؟",
-      "ipa": "/du aɪ nid ˈeni tests/",
-      "pron": "tests فيها /ts/ في الآخر، ومفيش /ɪ/ بينهم.",
-      "grammar": "Do I need + اسم: سؤال عن ضرورة.",
-      "usage": "للدكتور، بيساعده يوضح الخطة."
-    },
-    {
-      "id": "doctor-016",
-      "en": "Where is the nearest pharmacy?",
-      "ar": "أقرب صيدلية فين؟",
-      "ipa": "/wer ɪz ðə ˈnɪrɪst ˈfɑməsi/",
-      "pron": "pharmacy الـ ph /f/، والضغط على phar.",
-      "grammar": "Where is + اسم: سؤال مكان.",
-      "usage": "في الشارع أو من الاستقبال."
-    },
-    {
-      "id": "doctor-017",
-      "en": "Do I need a prescription for this?",
-      "ar": "ده محتاج روشتة؟",
-      "ipa": "/du aɪ nid ə prɪˈskrɪpʃən fər ðɪs/",
-      "pron": "prescription الـ pre /prɪ/ والـ tion /ʃən/، والـ p في النص ساكتة.",
-      "grammar": "need + اسم + for + شيء: تحديد الغرض.",
-      "usage": "في الصيدلية، مهم جداً في مصر."
-    },
-    {
-      "id": "doctor-018",
-      "en": "How many times a day should I take it?",
-      "ar": "آخده كام مرة في اليوم؟",
-      "ipa": "/haʊ ˈmeni taɪmz ə deɪ ʃʊd aɪ teɪk ɪt/",
-      "pron": "should الـ l ساكتة، فبتتقال /ʃʊd/.",
-      "grammar": "How many times + should I: سؤال عن التكرار.",
-      "usage": "للدكتور أو الصيدلي، قبل ما تسيب المكان."
-    },
-    {
-      "id": "doctor-019",
-      "en": "Should I take it before or after food?",
-      "ar": "آخده قبل الأكل ولا بعده؟",
-      "ipa": "/ʃʊd aɪ teɪk ɪt bɪˈfɔr ɔr ˈɑftər fud/",
-      "pron": "before الضغط على fore، و after الـ a /ɑ/ في الأمريكي.",
-      "grammar": "before/after + اسم: حروف جر للزمن.",
-      "usage": "سؤال أساسي مع أي دوا."
-    },
-    {
-      "id": "doctor-020",
-      "en": "Are there any side effects?",
-      "ar": "فيه أعراض جانبية؟",
-      "ipa": "/ɑr ðer ˈeni saɪd ɪˈfekts/",
-      "pron": "side /aɪ/ زي ride، و effects الضغط على fects.",
-      "grammar": "Are there + اسم جمع: سؤال وجود.",
-      "usage": "قبل ما تبدأ الدوا، وخصوصاً مع أدوية مزمنة."
-    },
-    {
-      "id": "doctor-021",
-      "en": "I need something for a cough.",
-      "ar": "عايز حاجة للكحة.",
-      "ipa": "/aɪ nid ˈsʌmθɪŋ fər ə kɑf/",
-      "pron": "something الـ th /θ/، والـ ng /ŋ/ من غير g.",
-      "grammar": "something for + عرض: تعبير ثابت في الصيدلية.",
-      "usage": "في الصيدلية، بدل وصف الدوا بالاسم."
-    },
-    {
-      "id": "doctor-022",
-      "en": "Do you have this medicine?",
-      "ar": "عندكم الدوا ده؟",
-      "ipa": "/du ju hæv ðɪs ˈmedsɪn/",
-      "pron": "medicine تلات مقاطع /ˈmedsɪn/، والـ c /s/.",
-      "grammar": "Do you have + اسم: سؤال وجود.",
-      "usage": "في الصيدلية، وانت ماسك الروشتة."
-    },
-    {
-      "id": "doctor-023",
-      "en": "Is there a generic version?",
-      "ar": "فيه بديل أرخص؟",
-      "ipa": "/ɪz ðer ə dʒəˈnerɪk ˈvɝʃən/",
-      "pron": "generic الـ g /dʒ/ والضغط على ner، والـ version الـ sion /ʃən/.",
-      "grammar": "generic صفة قبل الاسم، بمعنى «بديل غير مسجّل».",
-      "usage": "في الصيدلية، بيوفر فلوس كتير."
-    },
-    {
-      "id": "doctor-024",
-      "en": "Could you recommend something for a cold?",
-      "ar": "ممكن ترشّحلي حاجة للبرد؟",
-      "ipa": "/kʊd ju ˌrekəˈmend ˈsʌmθɪŋ fər ə koʊld/",
-      "pron": "recommend الـ cc /k/ واحدة والضغط على mend.",
-      "grammar": "recommend + مفعول مباشر، من غير حرف جر.",
-      "usage": "في الصيدلية، للصيدلي نفسه."
-    },
-    {
-      "id": "doctor-025",
-      "en": "My child has a rash.",
-      "ar": "ابني عنده طفح جلدي.",
-      "ipa": "/maɪ tʃaɪld hæz ə ræʃ/",
-      "pron": "child الـ ch /tʃ/ والـ i /aɪ/، و rash /ʃ/ في الآخر.",
-      "grammar": "has مع الفاعل المفرد الغائب.",
-      "usage": "للدكتور، وبتحدد مكان الطفح."
-    },
-    {
-      "id": "doctor-026",
-      "en": "I think I broke my arm.",
-      "ar": "أظن ذراعي اتكسر.",
-      "ipa": "/aɪ θɪŋk aɪ broʊk maɪ ɑm/",
-      "pron": "broke الـ o /oʊ/، والـ arm فيها /ɑr/ بـ r واضحة.",
-      "grammar": "think + جملة من غير that، والماضي للحدث.",
-      "usage": "في الطوارئ أو أي عيادة قريبة."
-    },
-    {
-      "id": "doctor-027",
-      "en": "Could you call a doctor?",
-      "ar": "ممكن تنادي دكتور؟",
-      "ipa": "/kʊd ju kɔl ə ˈdɑktər/",
-      "pron": "call الـ all /ɔl/، والـ l في الآخر بتتقال.",
-      "grammar": "call + مفعول: فعل مباشر.",
-      "usage": "في فندق أو مكان عام، للريسبشن."
-    },
-    {
-      "id": "doctor-028",
-      "en": "I am in pain.",
-      "ar": "أنا بتوجع.",
-      "ipa": "/aɪ æm ɪn peɪn/",
-      "pron": "pain /eɪ/، والجملة كلها قصيرة وواضحة عمداً.",
-      "grammar": "be in pain تعبير ثابت معناه «متوجّع».",
-      "usage": "لما مش قادر تشرح، دي أسرع جملة."
-    },
-    {
-      "id": "doctor-029",
-      "en": "I feel much better now.",
-      "ar": "بقيت أحسن بكتير.",
-      "ipa": "/aɪ fil mʌtʃ ˈbetər naʊ/",
-      "pron": "better الـ tt خفيفة، ومuch /mʌtʃ/ بـ /tʃ/.",
-      "grammar": "much + صفة مقارنة: تقوية المقارنة.",
-      "usage": "في المتابعة مع الدكتور."
-    },
-    {
-      "id": "doctor-030",
-      "en": "I have a toothache.",
-      "ar": "عندي وجع في سني.",
-      "ipa": "/aɪ hæv ə ˈtuθeɪk/",
-      "pron": "tooth الـ th /θ/ مش /t/، والـ ache /eɪk/، فالكلمة فيها صوتين غريبين.",
-      "grammar": "اسم مركب: tooth + ache.",
-      "usage": "للدكتور أو في عيادة أسنان."
-    },
-    {
-      "id": "doctor-031",
-      "en": "I would like to make a follow-up appointment.",
-      "ar": "عايز أعمل ميعاد متابعة.",
-      "ipa": "/aɪ wʊd laɪk tu meɪk ə ˈfɑloʊ ʌp əˈpɔɪntmənt/",
-      "pron": "follow-up الضغط على fol، والـ appointment الضغط على point.",
-      "grammar": "اسم مركب follow-up بصفة قبل الاسم.",
-      "usage": "لما الدكتور يطلب منك ترجع."
-    },
-    {
-      "id": "doctor-032",
-      "en": "Can I get a sick note for work?",
-      "ar": "ممكن شهادة مرضية للشغل؟",
-      "ipa": "/kæn aɪ ɡet ə sɪk noʊt fər wɝk/",
-      "pron": "sick الـ ck /k/، و note /oʊ/، و work الـ or /ɝ/.",
-      "grammar": "sick note اسم مركب، و for + الغرض.",
-      "usage": "من الدكتور، محتاجها لصاحب العمل."
-    },
-    {
-      "id": "doctor-033",
-      "en": "What is the dosage for an adult?",
-      "ar": "الجرعة للكبار قد إيه؟",
-      "ipa": "/wɑt ɪz ðə ˈdoʊsɪdʒ fər ən ˈædʌlt/",
-      "pron": "dosage الـ s /s/ والـ age /ɪdʒ/، والضغط على do.",
-      "grammar": "What is + اسم: سؤال عن كمية.",
-      "usage": "في الصيدلية أو مع الدكتور."
-    },
-    {
-      "id": "doctor-034",
-      "en": "Is this covered by insurance?",
-      "ar": "ده داخل التأمين؟",
-      "ipa": "/ɪz ðɪs ˈkʌvəd baɪ ɪnˈʃʊrəns/",
-      "pron": "insurance الضغط على sur، والـ s في الأول /ɪn/ مش /ɪm/.",
-      "grammar": "مبني للمجهول: is + التصريف التالت + by.",
-      "usage": "في المستشفى أو الصيدلية قبل الدفع."
-    },
-    {
-      "id": "doctor-035",
-      "en": "I have health insurance.",
-      "ar": "عندي تأمين صحي.",
-      "ipa": "/aɪ hæv helθ ɪnˈʃʊrəns/",
-      "pron": "health الـ th /θ/، و insurance الضغط على sur.",
-      "grammar": "have + اسم غير معدود، من غير a.",
-      "usage": "في الاستقبال، ومعاك الكارت."
-    },
-    {
-      "id": "doctor-036",
-      "en": "Could you write that down for me?",
-      "ar": "ممكن تكتبها لي؟",
-      "ipa": "/kʊd ju raɪt ðæt daʊn fər mi/",
-      "pron": "write الـ w ساكتة فبتتقال /raɪt/ زي right.",
-      "grammar": "write + شيء + down: down معناها «على ورق».",
-      "usage": "لما الدكتور يقول اسم دوا صعب."
-    },
-    {
-      "id": "doctor-037",
-      "en": "I have been feeling tired lately.",
-      "ar": "حاسس بتعب الفترة الأخيرة.",
-      "ipa": "/aɪ hæv bin ˈfilɪŋ ˈtaɪəd ˈleɪtli/",
-      "pron": "tired بتتقال مقطع واحد تقريباً /taɪəd/، والـ e في النص خفيفة.",
-      "grammar": "Present perfect continuous: حالة مستمرة من فترة.",
-      "usage": "للدكتور، عرض عام محتاج تفسير."
-    },
-    {
-      "id": "doctor-038",
-      "en": "I cannot sleep well.",
-      "ar": "مش بقدر أنام كويس.",
-      "ipa": "/aɪ ˈkænɑt slip wel/",
-      "pron": "cannot بتتقال كلمة واحدة بالضغط على can، ومفيش وقفة.",
-      "grammar": "cannot + مصدر: نفي القدرة.",
-      "usage": "للدكتور، مشكلة شائعة ومهمة."
-    },
-    {
-      "id": "doctor-039",
-      "en": "Is this medicine safe with my other medication?",
-      "ar": "الدوا ده آمن مع الأدوية التانية بتاعتي؟",
-      "ipa": "/ɪz ðɪs ˈmedsɪn seɪf wɪð maɪ ˈʌðər ˌmedɪˈkeɪʃən/",
-      "pron": "medication أربع مقاطع والضغط على ca، و safe /eɪ/.",
-      "grammar": "safe with + اسم: حرف الجر with للتعايش.",
-      "usage": "في الصيدلية، مهم جداً لو بتاخد أكتر من دوا."
-    },
-    {
-      "id": "doctor-040",
-      "en": "Thank you, doctor.",
-      "ar": "شكراً يا دكتور.",
-      "ipa": "/θæŋk ju ˈdɑktər/",
-      "pron": "thank /θ/ بين الأسنان، و doctor الضغط على doc.",
-      "grammar": "جملة شكر مباشرة، الاسم في الآخر كنداء.",
-      "usage": "وانت ماشي من العيادة."
-    },
-    {
-      "id": "doctor-041",
-      "en": "I'd like to book an appointment with the doctor.",
-      "ar": "عايز أحجز ميعاد مع الدكتور.",
-      "ipa": "/aɪd laɪk tu bʊk ən əˈpɔɪntmənt wɪð ðə ˈdɑktər/",
-      "pron": "appointment /əˈpɔɪntmənt/ الضغط على poynt.",
-      "grammar": "I'd like to + مصدر: طلب مؤدب أكتر من I want.",
-      "usage": "لما تتصل بعيادة أو مستشفى.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-042",
-      "en": "I have an appointment at four.",
-      "ar": "عندي ميعاد الساعة أربعة.",
-      "ipa": "/aɪ hæv ən əˈpɔɪntmənt ət fɔr/",
-      "pron": "at four بتتقال /ət fɔr/، الضغط على four.",
-      "grammar": "have + appointment: بنقول عندي ميعاد بـ have.",
-      "usage": "لما تسألك الاستقبال.",
-      "level": "A1"
-    },
-    {
-      "id": "doctor-043",
-      "en": "I'd like to cancel my appointment.",
-      "ar": "عايز ألغي الميعاد.",
-      "ipa": "/aɪd laɪk tu ˈkænsəl maɪ əˈpɔɪntmənt/",
-      "pron": "cancel /ˈkænsəl/ الضغط على can.",
-      "grammar": "cancel + مفعول مباشر من غير حرف جر.",
-      "usage": "لما تكون مش هتقدر تروح.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-044",
-      "en": "Can I move my appointment to Thursday?",
-      "ar": "ينفع أأجل الميعاد للخميس؟",
-      "ipa": "/kæn aɪ muv maɪ əˈpɔɪntmənt tu ˈθɜrzdeɪ/",
-      "pron": "move /muv/ بـ u الطويلة.",
-      "grammar": "move + شيء + to + وقت: تأجيل حاجة لميعاد تاني.",
-      "usage": "لما تحتاج تغيّر الميعاد مش تلغيه.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-045",
-      "en": "What are the visiting hours?",
-      "ar": "مواعيد الزيارة إمتى؟",
-      "ipa": "/wʌt ɑr ðə ˈvɪzɪtɪŋ aʊərz/",
-      "pron": "hours /aʊərz/ بـ aʊ.",
-      "grammar": "What are + جمع: سؤال عن مواعيد أو أرقام.",
-      "usage": "لما تزور حد في المستشفى.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-046",
-      "en": "I've had a headache for three days.",
-      "ar": "عندي صداع من تلات أيام.",
-      "ipa": "/aɪv hæd ə ˈhɛdeɪk fər θri deɪz/",
-      "pron": "headache /ˈhɛdeɪk/ الضغط على head.",
-      "grammar": "المضارع التام + for + مدة: حاجة بدأت ولسه مستمرة.",
-      "usage": "لما الدكتور يسألك بقالك قد إيه.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-047",
-      "en": "It hurts here when I press.",
-      "ar": "بيوجعني هنا لما أضغط.",
-      "ipa": "/ɪt hɜrts hɪr wɛn aɪ prɛs/",
-      "pron": "hurts /hɜrts/ بـ r مسموعة.",
-      "grammar": "when + مضارع: بيحدد الوقت أو الشرط.",
-      "usage": "وانت بتشرح للدكتور مكان الألم.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-048",
-      "en": "I have a sore throat and a mild fever.",
-      "ar": "عندي التهاب في الزور وحرارة خفيفة.",
-      "ipa": "/aɪ hæv ə sɔr θroʊt ænd ə maɪld ˈfivər/",
-      "pron": "throat /θroʊt/ بـ θ، و fever /ˈfivər/.",
-      "grammar": "have + مرض: بنقول عندي مرض بـ have مش I am.",
-      "usage": "لما تشرح الأعراض في أول الكلام.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-049",
-      "en": "I'm allergic to penicillin.",
-      "ar": "عندي حساسية من البنسلين.",
-      "ipa": "/aɪm əˈlɜrdʒɪk tu ˌpɛnɪˈsɪlɪn/",
-      "pron": "allergic /əˈlɜrdʒɪk/ الضغط على ler.",
-      "grammar": "allergic to + شيء: دايمًا بـ to مش from.",
-      "usage": "لازم تقولها قبل أي روشتة.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-050",
-      "en": "I've been feeling dizzy since yesterday.",
-      "ar": "حاسس بدوخة من امبارح.",
-      "ipa": "/aɪv bɪn ˈfilɪŋ ˈdɪzi sɪns ˈjɛstərdeɪ/",
-      "pron": "dizzy /ˈdɪzi/ بـ i قصيرة.",
-      "grammar": "since + نقطة زمن: من امبارح، مش for.",
-      "usage": "لما تبدأ تشتكي للدكتور.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-051",
-      "en": "My back pain is getting worse.",
-      "ar": "وجع ضهري بيزيد.",
-      "ipa": "/maɪ bæk peɪn ɪz ˈɡɛtɪŋ wɜrs/",
-      "pron": "worse /wɜrs/ مش wors، والـ r مسموعة.",
-      "grammar": "get + مقارنة: بقى أسوأ، و worse صفة شاذة.",
-      "usage": "لما تتابع حالة مع الدكتور.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-052",
-      "en": "I need a sick leave certificate.",
-      "ar": "محتاج شهادة مرضية.",
-      "ipa": "/aɪ nid ə sɪk liv ˈsɜrtəfɪkət/",
-      "pron": "certificate /sərˈtɪfɪkət/ الضغط على tif.",
-      "grammar": "need + اسم مباشرة: محتاج حاجة.",
-      "usage": "لما تحتاج تبرر الغياب في الشغل.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-053",
-      "en": "My son has a rash on his arm.",
-      "ar": "ابني عنده حساسية في دراعه.",
-      "ipa": "/maɪ sʌn hæz ə ræʃ ɑn hɪz ɑrm/",
-      "pron": "rash /ræʃ/ بـ æ، و arm /ɑrm/ بـ ɑ.",
-      "grammar": "has مع he/she/it، والـ s في has بتتقال z.",
-      "usage": "لما تجيب طفلك للدكتور.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-054",
-      "en": "He's had a cough for a week.",
-      "ar": "عنده كحة من أسبوع.",
-      "ipa": "/hiz hæd ə kɔf fər ə wik/",
-      "pron": "cough /kɔf/ بـ f مش gh.",
-      "grammar": "المضارع التام + for: مدة مستمرة مع he. في الحالة دي بنقول has had.",
-      "usage": "لما الدكتور يسأل عن مدة المرض.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-055",
-      "en": "Does it hurt when I press here?",
-      "ar": "بيوجعك لما أضغط هنا؟",
-      "ipa": "/dʌz ɪt hɜrt wɛn aɪ prɛs hɪr/",
-      "pron": "Does it الضغط على does.",
-      "grammar": "Does في السؤال مع it، والفعل بعدها مصدر من غير s.",
-      "usage": "كلام الدكتور وانت بتفحص.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-056",
-      "en": "Take one tablet twice a day after meals.",
-      "ar": "خد قرص مرتين في اليوم بعد الأكل.",
-      "ipa": "/teɪk wʌn ˈtæblət twaɪs ə deɪ ˈæftər milz/",
-      "pron": "tablet /ˈtæblət/ الضغط على tab.",
-      "grammar": "أمر + كمية + تكرار: صيغة التعليمات الطبية.",
-      "usage": "تعليمات الدكتور أو الصيدلي.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-057",
-      "en": "You should rest for two days.",
-      "ar": "لازم ترتاح يومين.",
-      "ipa": "/ju ʃʊd rɛst fər tu deɪz/",
-      "pron": "rest /rɛst/، و two /tu/ طويلة.",
-      "grammar": "should + مصدر: نصيحة طبية من غير to.",
-      "usage": "لما الدكتور ينصحك.",
-      "level": "A1"
-    },
-    {
-      "id": "doctor-058",
-      "en": "Come back if it doesn't get better.",
-      "ar": "ارجع تاني لو مجابش نتيجة.",
-      "ipa": "/kʌm bæk ɪf ɪt ˈdʌzənt ɡɛt ˈbɛtər/",
-      "pron": "get better الضغط على bet.",
-      "grammar": "if + مضارع في الشرط، والنتيجة أمر.",
-      "usage": "آخر زيارة للعيادة.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-059",
-      "en": "I'd like a second opinion.",
-      "ar": "عايز رأي دكتور تاني.",
-      "ipa": "/aɪd laɪk ə ˈsɛkənd əˈpɪnjən/",
-      "pron": "second /ˈsɛkənd/ الضغط على sec.",
-      "grammar": "a second + اسم: معناها واحد تاني مش الترتيب.",
-      "usage": "لما تحتاج تطمن على تشخيص.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-060",
-      "en": "Where do I pay the bill?",
-      "ar": "أدفع الفاتورة فين؟",
-      "ipa": "/wɛr du aɪ peɪ ðə bɪl/",
-      "pron": "pay /peɪ/ بـ eɪ، والضغط على pay.",
-      "grammar": "Where do I + فعل: سؤال عن مكان الفعل.",
-      "usage": "في المستشفى أو العيادة.",
-      "level": "A1"
-    },
-    {
-      "id": "doctor-061",
-      "en": "I feel much better now, thank you.",
-      "ar": "حاسس إني أحسن كتير دلوقتي، شكراً.",
-      "ipa": "/aɪ fil mʌtʃ ˈbɛtər naʊ θæŋk ju/",
-      "pron": "much /mʌtʃ/ بـ ʌ، والـ ch بتتقال /tʃ/.",
-      "grammar": "much + مقارنة: بيفرق كتير في الدرجة.",
-      "usage": "في نهاية الزيارة أو المتابعة.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-062",
-      "en": "I can't sleep at night.",
-      "ar": "مش قادر أنام بالليل.",
-      "ipa": "/aɪ kænt slip ət naɪt/",
-      "pron": "can't /kænt/ بـ æ واضحة في الأمريكي.",
-      "grammar": "can't + مصدر: مش قادر، والفعل بعدها من غير to.",
-      "usage": "من الأعراض اللي بتتقال للدكتور.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-063",
-      "en": "I've lost my appetite.",
-      "ar": "نفسي مسدودة عن الأكل.",
-      "ipa": "/aɪv lɔst maɪ ˈæpətaɪt/",
-      "pron": "appetite /ˈæpətaɪt/ الضغط على ap.",
-      "grammar": "المضارع التام لحدث لسه أثره موجود.",
-      "usage": "من الأعراض الشائعة.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-064",
-      "en": "How long will the results take?",
-      "ar": "النتايج بتاخد قد إيه؟",
-      "ipa": "/haʊ lɔŋ wɪl ðə rɪˈzʌlts teɪk/",
-      "pron": "results /rɪˈzʌlts/ الضغط على sults.",
-      "grammar": "How long + will + فعل: سؤال عن المدة المستقبلية.",
-      "usage": "بعد التحاليل أو الأشعة.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-065",
-      "en": "I'm here for a follow-up.",
-      "ar": "أنا جاي للمتابعة.",
-      "ipa": "/aɪm hɪr fər ə ˈfɑloʊ ʌp/",
-      "pron": "follow-up /ˈfɑloʊ ʌp/ الضغط على fol.",
-      "grammar": "follow-up اسم مركب معناه زيارة متابعة.",
-      "usage": "لما تسألك الاستقبال جاي ليه.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-066",
-      "en": "My blood pressure was high last time.",
-      "ar": "الضغط بتاعي كان عالي المرة اللي فاتت.",
-      "ipa": "/maɪ blʌd ˈprɛʃər wʌz haɪ læst taɪm/",
-      "pron": "blood /blʌd/ بـ ʌ زي «بلاد».",
-      "grammar": "الماضي مع last time: وقت محدد خلص.",
-      "usage": "لما تدّي الدكتور تاريخك الصحي.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-067",
-      "en": "I take these pills every morning.",
-      "ar": "باخد الحبوب دي كل صباح.",
-      "ipa": "/aɪ teɪk ðiz pɪlz ˈɛvri ˈmɔrnɪŋ/",
-      "pron": "pills /pɪlz/ بـ ɪ قصيرة.",
-      "grammar": "every + فترة: بيعبّر عن عادة، مش a day واحد.",
-      "usage": "لما تشرح أدويتك الحالية.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-068",
-      "en": "Is it serious, doctor?",
-      "ar": "حالتي خطيرة يا دكتور؟",
-      "ipa": "/ɪz ɪt ˈsɪriəs ˈdɑktər/",
-      "pron": "serious /ˈsɪriəs/ ثلاث مقاطع، الضغط على se.",
-      "grammar": "Is it + صفة: سؤال عن حالة شيء.",
-      "usage": "سؤال مباشر في وسط الكشف.",
-      "level": "A2"
-    },
-    {
-      "id": "doctor-069",
-      "en": "I feel short of breath when I climb stairs.",
-      "ar": "بتنهّد لما أطلع سلم.",
-      "ipa": "/aɪ fil ʃɔrt əv brɛθ wɛn aɪ klaɪm stɛrz/",
-      "pron": "breath /brɛθ/ بـ θ في الآخر.",
-      "grammar": "short of breath: تعبير ثابت لضيق النفس.",
-      "usage": "وصف عرض مهم للدكتور.",
-      "level": "B2"
-    },
-    {
-      "id": "doctor-070",
-      "en": "I had this pain two years ago as well.",
-      "ar": "الوجع ده جالي من سنتين كمان.",
-      "ipa": "/aɪ hæd ðɪs peɪn tu jɪrz əˈɡoʊ æz wɛl/",
-      "pron": "years ago /jɪrz əˈɡoʊ/ الضغط على go.",
-      "grammar": "ago بتيجي بعد المدة، و as well في الآخر معناها كمان.",
-      "usage": "لما الدكتور يسأل هل حصلك قبل كده.",
-      "level": "B1"
-    },
-    {
-      "id": "doctor-071",
-      "en": "Can you recommend a good clinic near here?",
-      "ar": "تعرف عيادة كويسة قريبة من هنا؟",
-      "ipa": "/kæn ju ˌrɛkəˈmɛnd ə ɡʊd ˈklɪnɪk nɪr hɪr/",
-      "pron": "recommend /ˌrɛkəˈmɛnd/ الضغط على mend.",
-      "grammar": "recommend + مفعول مباشر من غير to.",
-      "usage": "لما تكون في مكان جديد ومحتاج دكتور.",
-      "level": "B1"
-    }
-  ]
+ "id": "doctor",
+ "title": "دكتور وصيدلية",
+ "titleEn": "Doctor and pharmacy",
+ "sentences": [
+  {
+   "id": "doctor-001",
+   "en": "I need to see a doctor.",
+   "ar": "محتاج أشوف دكتور.",
+   "ipa": "/aɪ nid tu si ə ˈdɑktər/",
+   "pron": "doctor الضغط على doc، والـ or في الآخر /ər/ خفيفة.",
+   "grammar": "need to + مصدر: ضرورة.",
+   "usage": "في الاستقبال أو لأي حد في المستشفى.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-002",
+   "en": "Could I book an appointment?",
+   "ar": "ممكن أحجز ميعاد؟",
+   "ipa": "/kʊd aɪ bʊk ən əˈpɔɪntmənt/",
+   "pron": "appointment الـ oi /ɔɪ/ والضغط على point، والـ t في النص ساكتة غالباً.",
+   "grammar": "Could I + مصدر: طلب مؤدب.",
+   "usage": "على التليفون أو في الاستقبال.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-003",
+   "en": "Is there a doctor available today?",
+   "ar": "فيه دكتور متاح النهاردة؟",
+   "ipa": "/ɪz ðer ə ˈdɑktər əˈveɪləbl təˈdeɪ/",
+   "pron": "available الضغط على vail، وأربع مقاطع مش تلاتة.",
+   "grammar": "Is there + اسم + صفة: سؤال وجود.",
+   "usage": "لما تحتاج دكتور بسرعة، في عيادة أو مستشفى.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-004",
+   "en": "I have a headache.",
+   "ar": "عندي صداع.",
+   "ipa": "/aɪ hæv ə ˈhedeɪk/",
+   "pron": "headache الـ ache بتتقال /eɪk/ مش /ætʃ/، فالجملة فيها /eɪ/ مرتين.",
+   "grammar": "have + a + اسم: وصف عرض صحي.",
+   "usage": "أول جملة للدكتور، وبتكمل بمدة الوجع.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-005",
+   "en": "I have a sore throat.",
+   "ar": "زوري بيوجعني.",
+   "ipa": "/aɪ hæv ə sɔr θroʊt/",
+   "pron": "sore /sɔr/ مش /sɑr/، و throat الـ th /θ/ والـ oa /oʊ/.",
+   "grammar": "sore صفة قبل الاسم، بتوصف الالتهاب.",
+   "usage": "للدكتور، وبيوصف العرض بدقة.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-006",
+   "en": "I have a fever.",
+   "ar": "عندي حرارة.",
+   "ipa": "/aɪ hæv ə ˈfivər/",
+   "pron": "fever الضغط على fe، والـ v صوت مجهور مش /f/.",
+   "grammar": "have + a + اسم: نفس صيغة وصف العرض.",
+   "usage": "للدكتور أو للصيدلي.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-007",
+   "en": "I have a stomach ache.",
+   "ar": "عندي مغص في بطني.",
+   "ipa": "/aɪ hæv ə ˈstʌmək eɪk/",
+   "pron": "stomach الـ ch بتتقال /k/ مش /tʃ/، والـ ach في ache /eɪk/.",
+   "grammar": "اسم مركب: stomach + ache، من غير حرف جر.",
+   "usage": "للدكتور، وبتحدد المكان بإيدك.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-008",
+   "en": "It hurts here.",
+   "ar": "هنا بيوجعني.",
+   "ipa": "/ɪt hɝts hɪr/",
+   "pron": "hurts الـ ur /ɝ/ والـ ts بتتقال، مش /harts/.",
+   "grammar": "hurt فعل، والـ s للفاعل it في الحاضر.",
+   "usage": "وانت بتشاور على المكان للدكتور.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-009",
+   "en": "I have been coughing for three days.",
+   "ar": "بسعل من تلات أيام.",
+   "ipa": "/aɪ hæv bin ˈkɑfɪŋ fər θri deɪz/",
+   "pron": "coughing الـ ough بتتقال /ɑf/ مش /u/، فالفعل /kɑf/.",
+   "grammar": "Present perfect continuous: have been + ing + for + مدة.",
+   "usage": "للدكتور، المدة مهمة للتشخيص.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-010",
+   "en": "I feel dizzy.",
+   "ar": "حاسس بدوخة.",
+   "ipa": "/aɪ fil ˈdɪzi/",
+   "pron": "dizzy الـ z مضاعفة /z/، والـ y في الآخر /i/.",
+   "grammar": "feel + صفة: فعل إحساس مش بياخد to be.",
+   "usage": "للدكتور، ممكن يكون عرض مهم.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-011",
+   "en": "I am allergic to penicillin.",
+   "ar": "عندي حساسية من البنسلين.",
+   "ipa": "/aɪ æm əˈlɝdʒɪk tu ˌpenɪˈsɪlɪn/",
+   "pron": "allergic الـ g /dʒ/ والضغط على ler، و penicillin الضغط على sil.",
+   "grammar": "allergic to: حرف الجر to ثابت.",
+   "usage": "لازم تقولها قبل أي دوا، دي مسألة حياة.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-012",
+   "en": "I take medicine for blood pressure.",
+   "ar": "باخد دوا للضغط.",
+   "ipa": "/aɪ teɪk ˈmedsɪn fər blʌd ˈpreʃər/",
+   "pron": "medicine بتتقال /ˈmedsɪn/ تلات مقاطع مش أربعة، والـ i في النص ساكتة.",
+   "grammar": "take medicine for + مرض: تعبير ثابت.",
+   "usage": "للدكتور أو الصيدلي قبل أي روشتة جديدة.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-013",
+   "en": "I have had this pain for a week.",
+   "ar": "الوجع ده عندي من أسبوع.",
+   "ipa": "/aɪ hæv hæd ðɪs peɪn fər ə wik/",
+   "pron": "pain /eɪ/ زي rain، والـ have had بيتقالوا ورا بعض بسرعة.",
+   "grammar": "Present perfect: have had + for + مدة، لأن الوجع مستمر.",
+   "usage": "للدكتور، المدة بتساعده يحدد السبب.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-014",
+   "en": "Is it serious?",
+   "ar": "خطير؟",
+   "ipa": "/ɪz ɪt ˈsɪriəs/",
+   "pron": "serious الضغط على se، وفيه /ɪə/ صوتين ورا بعض.",
+   "grammar": "Is it + صفة: سؤال مباشر عن الحالة.",
+   "usage": "للدكتور بعد التشخيص، سؤال طبيعي جداً.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-015",
+   "en": "Do I need any tests?",
+   "ar": "محتاج تحاليل؟",
+   "ipa": "/du aɪ nid ˈeni tests/",
+   "pron": "tests فيها /ts/ في الآخر، ومفيش /ɪ/ بينهم.",
+   "grammar": "Do I need + اسم: سؤال عن ضرورة.",
+   "usage": "للدكتور، بيساعده يوضح الخطة.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-016",
+   "en": "Where is the nearest pharmacy?",
+   "ar": "أقرب صيدلية فين؟",
+   "ipa": "/wer ɪz ðə ˈnɪrɪst ˈfɑməsi/",
+   "pron": "pharmacy الـ ph /f/، والضغط على phar.",
+   "grammar": "Where is + اسم: سؤال مكان.",
+   "usage": "في الشارع أو من الاستقبال.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-017",
+   "en": "Do I need a prescription for this?",
+   "ar": "ده محتاج روشتة؟",
+   "ipa": "/du aɪ nid ə prɪˈskrɪpʃən fər ðɪs/",
+   "pron": "prescription الـ pre /prɪ/ والـ tion /ʃən/، والـ p في النص ساكتة.",
+   "grammar": "need + اسم + for + شيء: تحديد الغرض.",
+   "usage": "في الصيدلية، مهم جداً في مصر.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-018",
+   "en": "How many times a day should I take it?",
+   "ar": "آخده كام مرة في اليوم؟",
+   "ipa": "/haʊ ˈmeni taɪmz ə deɪ ʃʊd aɪ teɪk ɪt/",
+   "pron": "should الـ l ساكتة، فبتتقال /ʃʊd/.",
+   "grammar": "How many times + should I: سؤال عن التكرار.",
+   "usage": "للدكتور أو الصيدلي، قبل ما تسيب المكان.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-019",
+   "en": "Should I take it before or after food?",
+   "ar": "آخده قبل الأكل ولا بعده؟",
+   "ipa": "/ʃʊd aɪ teɪk ɪt bɪˈfɔr ɔr ˈɑftər fud/",
+   "pron": "before الضغط على fore، و after الـ a /ɑ/ في الأمريكي.",
+   "grammar": "before/after + اسم: حروف جر للزمن.",
+   "usage": "سؤال أساسي مع أي دوا.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-020",
+   "en": "Are there any side effects?",
+   "ar": "فيه أعراض جانبية؟",
+   "ipa": "/ɑr ðer ˈeni saɪd ɪˈfekts/",
+   "pron": "side /aɪ/ زي ride، و effects الضغط على fects.",
+   "grammar": "Are there + اسم جمع: سؤال وجود.",
+   "usage": "قبل ما تبدأ الدوا، وخصوصاً مع أدوية مزمنة.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-021",
+   "en": "I need something for a cough.",
+   "ar": "عايز حاجة للكحة.",
+   "ipa": "/aɪ nid ˈsʌmθɪŋ fər ə kɑf/",
+   "pron": "something الـ th /θ/، والـ ng /ŋ/ من غير g.",
+   "grammar": "something for + عرض: تعبير ثابت في الصيدلية.",
+   "usage": "في الصيدلية، بدل وصف الدوا بالاسم.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-022",
+   "en": "Do you have this medicine?",
+   "ar": "عندكم الدوا ده؟",
+   "ipa": "/du ju hæv ðɪs ˈmedsɪn/",
+   "pron": "medicine تلات مقاطع /ˈmedsɪn/، والـ c /s/.",
+   "grammar": "Do you have + اسم: سؤال وجود.",
+   "usage": "في الصيدلية، وانت ماسك الروشتة.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-023",
+   "en": "Is there a generic version?",
+   "ar": "فيه بديل أرخص؟",
+   "ipa": "/ɪz ðer ə dʒəˈnerɪk ˈvɝʃən/",
+   "pron": "generic الـ g /dʒ/ والضغط على ner، والـ version الـ sion /ʃən/.",
+   "grammar": "generic صفة قبل الاسم، بمعنى «بديل غير مسجّل».",
+   "usage": "في الصيدلية، بيوفر فلوس كتير.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-024",
+   "en": "Could you recommend something for a cold?",
+   "ar": "ممكن ترشّحلي حاجة للبرد؟",
+   "ipa": "/kʊd ju ˌrekəˈmend ˈsʌmθɪŋ fər ə koʊld/",
+   "pron": "recommend الـ cc /k/ واحدة والضغط على mend.",
+   "grammar": "recommend + مفعول مباشر، من غير حرف جر.",
+   "usage": "في الصيدلية، للصيدلي نفسه.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-025",
+   "en": "My child has a rash.",
+   "ar": "ابني عنده طفح جلدي.",
+   "ipa": "/maɪ tʃaɪld hæz ə ræʃ/",
+   "pron": "child الـ ch /tʃ/ والـ i /aɪ/، و rash /ʃ/ في الآخر.",
+   "grammar": "has مع الفاعل المفرد الغائب.",
+   "usage": "للدكتور، وبتحدد مكان الطفح.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-026",
+   "en": "I think I broke my arm.",
+   "ar": "أظن ذراعي اتكسر.",
+   "ipa": "/aɪ θɪŋk aɪ broʊk maɪ ɑm/",
+   "pron": "broke الـ o /oʊ/، والـ arm فيها /ɑr/ بـ r واضحة.",
+   "grammar": "think + جملة من غير that، والماضي للحدث.",
+   "usage": "في الطوارئ أو أي عيادة قريبة.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-027",
+   "en": "Could you call a doctor?",
+   "ar": "ممكن تنادي دكتور؟",
+   "ipa": "/kʊd ju kɔl ə ˈdɑktər/",
+   "pron": "call الـ all /ɔl/، والـ l في الآخر بتتقال.",
+   "grammar": "call + مفعول: فعل مباشر.",
+   "usage": "في فندق أو مكان عام، للريسبشن.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-028",
+   "en": "I am in pain.",
+   "ar": "أنا بتوجع.",
+   "ipa": "/aɪ æm ɪn peɪn/",
+   "pron": "pain /eɪ/، والجملة كلها قصيرة وواضحة عمداً.",
+   "grammar": "be in pain تعبير ثابت معناه «متوجّع».",
+   "usage": "لما مش قادر تشرح، دي أسرع جملة.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-029",
+   "en": "I feel much better now.",
+   "ar": "بقيت أحسن بكتير.",
+   "ipa": "/aɪ fil mʌtʃ ˈbetər naʊ/",
+   "pron": "better الـ tt خفيفة، ومuch /mʌtʃ/ بـ /tʃ/.",
+   "grammar": "much + صفة مقارنة: تقوية المقارنة.",
+   "usage": "في المتابعة مع الدكتور.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-030",
+   "en": "I have a toothache.",
+   "ar": "عندي وجع في سني.",
+   "ipa": "/aɪ hæv ə ˈtuθeɪk/",
+   "pron": "tooth الـ th /θ/ مش /t/، والـ ache /eɪk/، فالكلمة فيها صوتين غريبين.",
+   "grammar": "اسم مركب: tooth + ache.",
+   "usage": "للدكتور أو في عيادة أسنان.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-031",
+   "en": "I would like to make a follow-up appointment.",
+   "ar": "عايز أعمل ميعاد متابعة.",
+   "ipa": "/aɪ wʊd laɪk tu meɪk ə ˈfɑloʊ ʌp əˈpɔɪntmənt/",
+   "pron": "follow-up الضغط على fol، والـ appointment الضغط على point.",
+   "grammar": "اسم مركب follow-up بصفة قبل الاسم.",
+   "usage": "لما الدكتور يطلب منك ترجع.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-032",
+   "en": "Can I get a sick note for work?",
+   "ar": "ممكن شهادة مرضية للشغل؟",
+   "ipa": "/kæn aɪ ɡet ə sɪk noʊt fər wɝk/",
+   "pron": "sick الـ ck /k/، و note /oʊ/، و work الـ or /ɝ/.",
+   "grammar": "sick note اسم مركب، و for + الغرض.",
+   "usage": "من الدكتور، محتاجها لصاحب العمل.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-033",
+   "en": "What is the dosage for an adult?",
+   "ar": "الجرعة للكبار قد إيه؟",
+   "ipa": "/wɑt ɪz ðə ˈdoʊsɪdʒ fər ən ˈædʌlt/",
+   "pron": "dosage الـ s /s/ والـ age /ɪdʒ/، والضغط على do.",
+   "grammar": "What is + اسم: سؤال عن كمية.",
+   "usage": "في الصيدلية أو مع الدكتور.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-034",
+   "en": "Is this covered by insurance?",
+   "ar": "ده داخل التأمين؟",
+   "ipa": "/ɪz ðɪs ˈkʌvəd baɪ ɪnˈʃʊrəns/",
+   "pron": "insurance الضغط على sur، والـ s في الأول /ɪn/ مش /ɪm/.",
+   "grammar": "مبني للمجهول: is + التصريف التالت + by.",
+   "usage": "في المستشفى أو الصيدلية قبل الدفع.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-035",
+   "en": "I have health insurance.",
+   "ar": "عندي تأمين صحي.",
+   "ipa": "/aɪ hæv helθ ɪnˈʃʊrəns/",
+   "pron": "health الـ th /θ/، و insurance الضغط على sur.",
+   "grammar": "have + اسم غير معدود، من غير a.",
+   "usage": "في الاستقبال، ومعاك الكارت.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-036",
+   "en": "Could you write that down for me?",
+   "ar": "ممكن تكتبها لي؟",
+   "ipa": "/kʊd ju raɪt ðæt daʊn fər mi/",
+   "pron": "write الـ w ساكتة فبتتقال /raɪt/ زي right.",
+   "grammar": "write + شيء + down: down معناها «على ورق».",
+   "usage": "لما الدكتور يقول اسم دوا صعب.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-037",
+   "en": "I have been feeling tired lately.",
+   "ar": "حاسس بتعب الفترة الأخيرة.",
+   "ipa": "/aɪ hæv bin ˈfilɪŋ ˈtaɪəd ˈleɪtli/",
+   "pron": "tired بتتقال مقطع واحد تقريباً /taɪəd/، والـ e في النص خفيفة.",
+   "grammar": "Present perfect continuous: حالة مستمرة من فترة.",
+   "usage": "للدكتور، عرض عام محتاج تفسير.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-038",
+   "en": "I cannot sleep well.",
+   "ar": "مش بقدر أنام كويس.",
+   "ipa": "/aɪ ˈkænɑt slip wel/",
+   "pron": "cannot بتتقال كلمة واحدة بالضغط على can، ومفيش وقفة.",
+   "grammar": "cannot + مصدر: نفي القدرة.",
+   "usage": "للدكتور، مشكلة شائعة ومهمة.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-039",
+   "en": "Is this medicine safe with my other medication?",
+   "ar": "الدوا ده آمن مع الأدوية التانية بتاعتي؟",
+   "ipa": "/ɪz ðɪs ˈmedsɪn seɪf wɪð maɪ ˈʌðər ˌmedɪˈkeɪʃən/",
+   "pron": "medication أربع مقاطع والضغط على ca، و safe /eɪ/.",
+   "grammar": "safe with + اسم: حرف الجر with للتعايش.",
+   "usage": "في الصيدلية، مهم جداً لو بتاخد أكتر من دوا.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-040",
+   "en": "Thank you, doctor.",
+   "ar": "شكراً يا دكتور.",
+   "ipa": "/θæŋk ju ˈdɑktər/",
+   "pron": "thank /θ/ بين الأسنان، و doctor الضغط على doc.",
+   "grammar": "جملة شكر مباشرة، الاسم في الآخر كنداء.",
+   "usage": "وانت ماشي من العيادة.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-041",
+   "en": "I'd like to book an appointment with the doctor.",
+   "ar": "عايز أحجز ميعاد مع الدكتور.",
+   "ipa": "/aɪd laɪk tu bʊk ən əˈpɔɪntmənt wɪð ðə ˈdɑktər/",
+   "pron": "appointment /əˈpɔɪntmənt/ الضغط على poynt.",
+   "grammar": "I'd like to + مصدر: طلب مؤدب أكتر من I want.",
+   "usage": "لما تتصل بعيادة أو مستشفى.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-042",
+   "en": "I have an appointment at four.",
+   "ar": "عندي ميعاد الساعة أربعة.",
+   "ipa": "/aɪ hæv ən əˈpɔɪntmənt ət fɔr/",
+   "pron": "at four بتتقال /ət fɔr/، الضغط على four.",
+   "grammar": "have + appointment: بنقول عندي ميعاد بـ have.",
+   "usage": "لما تسألك الاستقبال.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-043",
+   "en": "I'd like to cancel my appointment.",
+   "ar": "عايز ألغي الميعاد.",
+   "ipa": "/aɪd laɪk tu ˈkænsəl maɪ əˈpɔɪntmənt/",
+   "pron": "cancel /ˈkænsəl/ الضغط على can.",
+   "grammar": "cancel + مفعول مباشر من غير حرف جر.",
+   "usage": "لما تكون مش هتقدر تروح.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-044",
+   "en": "Can I move my appointment to Thursday?",
+   "ar": "ينفع أأجل الميعاد للخميس؟",
+   "ipa": "/kæn aɪ muv maɪ əˈpɔɪntmənt tu ˈθɜrzdeɪ/",
+   "pron": "move /muv/ بـ u الطويلة.",
+   "grammar": "move + شيء + to + وقت: تأجيل حاجة لميعاد تاني.",
+   "usage": "لما تحتاج تغيّر الميعاد مش تلغيه.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-045",
+   "en": "What are the visiting hours?",
+   "ar": "مواعيد الزيارة إمتى؟",
+   "ipa": "/wʌt ɑr ðə ˈvɪzɪtɪŋ aʊərz/",
+   "pron": "hours /aʊərz/ بـ aʊ.",
+   "grammar": "What are + جمع: سؤال عن مواعيد أو أرقام.",
+   "usage": "لما تزور حد في المستشفى.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-046",
+   "en": "I've had a headache for three days.",
+   "ar": "عندي صداع من تلات أيام.",
+   "ipa": "/aɪv hæd ə ˈhɛdeɪk fər θri deɪz/",
+   "pron": "headache /ˈhɛdeɪk/ الضغط على head.",
+   "grammar": "المضارع التام + for + مدة: حاجة بدأت ولسه مستمرة.",
+   "usage": "لما الدكتور يسألك بقالك قد إيه.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-047",
+   "en": "It hurts here when I press.",
+   "ar": "بيوجعني هنا لما أضغط.",
+   "ipa": "/ɪt hɜrts hɪr wɛn aɪ prɛs/",
+   "pron": "hurts /hɜrts/ بـ r مسموعة.",
+   "grammar": "when + مضارع: بيحدد الوقت أو الشرط.",
+   "usage": "وانت بتشرح للدكتور مكان الألم.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-048",
+   "en": "I have a sore throat and a mild fever.",
+   "ar": "عندي التهاب في الزور وحرارة خفيفة.",
+   "ipa": "/aɪ hæv ə sɔr θroʊt ænd ə maɪld ˈfivər/",
+   "pron": "throat /θroʊt/ بـ θ، و fever /ˈfivər/.",
+   "grammar": "have + مرض: بنقول عندي مرض بـ have مش I am.",
+   "usage": "لما تشرح الأعراض في أول الكلام.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-049",
+   "en": "I'm allergic to penicillin.",
+   "ar": "عندي حساسية من البنسلين.",
+   "ipa": "/aɪm əˈlɜrdʒɪk tu ˌpɛnɪˈsɪlɪn/",
+   "pron": "allergic /əˈlɜrdʒɪk/ الضغط على ler.",
+   "grammar": "allergic to + شيء: دايمًا بـ to مش from.",
+   "usage": "لازم تقولها قبل أي روشتة.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-050",
+   "en": "I've been feeling dizzy since yesterday.",
+   "ar": "حاسس بدوخة من امبارح.",
+   "ipa": "/aɪv bɪn ˈfilɪŋ ˈdɪzi sɪns ˈjɛstərdeɪ/",
+   "pron": "dizzy /ˈdɪzi/ بـ i قصيرة.",
+   "grammar": "since + نقطة زمن: من امبارح، مش for.",
+   "usage": "لما تبدأ تشتكي للدكتور.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-051",
+   "en": "My back pain is getting worse.",
+   "ar": "وجع ضهري بيزيد.",
+   "ipa": "/maɪ bæk peɪn ɪz ˈɡɛtɪŋ wɜrs/",
+   "pron": "worse /wɜrs/ مش wors، والـ r مسموعة.",
+   "grammar": "get + مقارنة: بقى أسوأ، و worse صفة شاذة.",
+   "usage": "لما تتابع حالة مع الدكتور.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-052",
+   "en": "I need a sick leave certificate.",
+   "ar": "محتاج شهادة مرضية.",
+   "ipa": "/aɪ nid ə sɪk liv ˈsɜrtəfɪkət/",
+   "pron": "certificate /sərˈtɪfɪkət/ الضغط على tif.",
+   "grammar": "need + اسم مباشرة: محتاج حاجة.",
+   "usage": "لما تحتاج تبرر الغياب في الشغل.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-053",
+   "en": "My son has a rash on his arm.",
+   "ar": "ابني عنده حساسية في دراعه.",
+   "ipa": "/maɪ sʌn hæz ə ræʃ ɑn hɪz ɑrm/",
+   "pron": "rash /ræʃ/ بـ æ، و arm /ɑrm/ بـ ɑ.",
+   "grammar": "has مع he/she/it، والـ s في has بتتقال z.",
+   "usage": "لما تجيب طفلك للدكتور.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-054",
+   "en": "He's had a cough for a week.",
+   "ar": "عنده كحة من أسبوع.",
+   "ipa": "/hiz hæd ə kɔf fər ə wik/",
+   "pron": "cough /kɔf/ بـ f مش gh.",
+   "grammar": "المضارع التام + for: مدة مستمرة مع he. في الحالة دي بنقول has had.",
+   "usage": "لما الدكتور يسأل عن مدة المرض.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-055",
+   "en": "Does it hurt when I press here?",
+   "ar": "بيوجعك لما أضغط هنا؟",
+   "ipa": "/dʌz ɪt hɜrt wɛn aɪ prɛs hɪr/",
+   "pron": "Does it الضغط على does.",
+   "grammar": "Does في السؤال مع it، والفعل بعدها مصدر من غير s.",
+   "usage": "كلام الدكتور وانت بتفحص.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-056",
+   "en": "Take one tablet twice a day after meals.",
+   "ar": "خد قرص مرتين في اليوم بعد الأكل.",
+   "ipa": "/teɪk wʌn ˈtæblət twaɪs ə deɪ ˈæftər milz/",
+   "pron": "tablet /ˈtæblət/ الضغط على tab.",
+   "grammar": "أمر + كمية + تكرار: صيغة التعليمات الطبية.",
+   "usage": "تعليمات الدكتور أو الصيدلي.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-057",
+   "en": "You should rest for two days.",
+   "ar": "لازم ترتاح يومين.",
+   "ipa": "/ju ʃʊd rɛst fər tu deɪz/",
+   "pron": "rest /rɛst/، و two /tu/ طويلة.",
+   "grammar": "should + مصدر: نصيحة طبية من غير to.",
+   "usage": "لما الدكتور ينصحك.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-058",
+   "en": "Come back if it doesn't get better.",
+   "ar": "ارجع تاني لو مجابش نتيجة.",
+   "ipa": "/kʌm bæk ɪf ɪt ˈdʌzənt ɡɛt ˈbɛtər/",
+   "pron": "get better الضغط على bet.",
+   "grammar": "if + مضارع في الشرط، والنتيجة أمر.",
+   "usage": "آخر زيارة للعيادة.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-059",
+   "en": "I'd like a second opinion.",
+   "ar": "عايز رأي دكتور تاني.",
+   "ipa": "/aɪd laɪk ə ˈsɛkənd əˈpɪnjən/",
+   "pron": "second /ˈsɛkənd/ الضغط على sec.",
+   "grammar": "a second + اسم: معناها واحد تاني مش الترتيب.",
+   "usage": "لما تحتاج تطمن على تشخيص.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-060",
+   "en": "Where do I pay the bill?",
+   "ar": "أدفع الفاتورة فين؟",
+   "ipa": "/wɛr du aɪ peɪ ðə bɪl/",
+   "pron": "pay /peɪ/ بـ eɪ، والضغط على pay.",
+   "grammar": "Where do I + فعل: سؤال عن مكان الفعل.",
+   "usage": "في المستشفى أو العيادة.",
+   "level": "A1"
+  },
+  {
+   "id": "doctor-061",
+   "en": "I feel much better now, thank you.",
+   "ar": "حاسس إني أحسن كتير دلوقتي، شكراً.",
+   "ipa": "/aɪ fil mʌtʃ ˈbɛtər naʊ θæŋk ju/",
+   "pron": "much /mʌtʃ/ بـ ʌ، والـ ch بتتقال /tʃ/.",
+   "grammar": "much + مقارنة: بيفرق كتير في الدرجة.",
+   "usage": "في نهاية الزيارة أو المتابعة.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-062",
+   "en": "I can't sleep at night.",
+   "ar": "مش قادر أنام بالليل.",
+   "ipa": "/aɪ kænt slip ət naɪt/",
+   "pron": "can't /kænt/ بـ æ واضحة في الأمريكي.",
+   "grammar": "can't + مصدر: مش قادر، والفعل بعدها من غير to.",
+   "usage": "من الأعراض اللي بتتقال للدكتور.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-063",
+   "en": "I've lost my appetite.",
+   "ar": "نفسي مسدودة عن الأكل.",
+   "ipa": "/aɪv lɔst maɪ ˈæpətaɪt/",
+   "pron": "appetite /ˈæpətaɪt/ الضغط على ap.",
+   "grammar": "المضارع التام لحدث لسه أثره موجود.",
+   "usage": "من الأعراض الشائعة.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-064",
+   "en": "How long will the results take?",
+   "ar": "النتايج بتاخد قد إيه؟",
+   "ipa": "/haʊ lɔŋ wɪl ðə rɪˈzʌlts teɪk/",
+   "pron": "results /rɪˈzʌlts/ الضغط على sults.",
+   "grammar": "How long + will + فعل: سؤال عن المدة المستقبلية.",
+   "usage": "بعد التحاليل أو الأشعة.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-065",
+   "en": "I'm here for a follow-up.",
+   "ar": "أنا جاي للمتابعة.",
+   "ipa": "/aɪm hɪr fər ə ˈfɑloʊ ʌp/",
+   "pron": "follow-up /ˈfɑloʊ ʌp/ الضغط على fol.",
+   "grammar": "follow-up اسم مركب معناه زيارة متابعة.",
+   "usage": "لما تسألك الاستقبال جاي ليه.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-066",
+   "en": "My blood pressure was high last time.",
+   "ar": "الضغط بتاعي كان عالي المرة اللي فاتت.",
+   "ipa": "/maɪ blʌd ˈprɛʃər wʌz haɪ læst taɪm/",
+   "pron": "blood /blʌd/ بـ ʌ زي «بلاد».",
+   "grammar": "الماضي مع last time: وقت محدد خلص.",
+   "usage": "لما تدّي الدكتور تاريخك الصحي.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-067",
+   "en": "I take these pills every morning.",
+   "ar": "باخد الحبوب دي كل صباح.",
+   "ipa": "/aɪ teɪk ðiz pɪlz ˈɛvri ˈmɔrnɪŋ/",
+   "pron": "pills /pɪlz/ بـ ɪ قصيرة.",
+   "grammar": "every + فترة: بيعبّر عن عادة، مش a day واحد.",
+   "usage": "لما تشرح أدويتك الحالية.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-068",
+   "en": "Is it serious, doctor?",
+   "ar": "حالتي خطيرة يا دكتور؟",
+   "ipa": "/ɪz ɪt ˈsɪriəs ˈdɑktər/",
+   "pron": "serious /ˈsɪriəs/ ثلاث مقاطع، الضغط على se.",
+   "grammar": "Is it + صفة: سؤال عن حالة شيء.",
+   "usage": "سؤال مباشر في وسط الكشف.",
+   "level": "A2"
+  },
+  {
+   "id": "doctor-069",
+   "en": "I feel short of breath when I climb stairs.",
+   "ar": "بتنهّد لما أطلع سلم.",
+   "ipa": "/aɪ fil ʃɔrt əv brɛθ wɛn aɪ klaɪm stɛrz/",
+   "pron": "breath /brɛθ/ بـ θ في الآخر.",
+   "grammar": "short of breath: تعبير ثابت لضيق النفس.",
+   "usage": "وصف عرض مهم للدكتور.",
+   "level": "B2"
+  },
+  {
+   "id": "doctor-070",
+   "en": "I had this pain two years ago as well.",
+   "ar": "الوجع ده جالي من سنتين كمان.",
+   "ipa": "/aɪ hæd ðɪs peɪn tu jɪrz əˈɡoʊ æz wɛl/",
+   "pron": "years ago /jɪrz əˈɡoʊ/ الضغط على go.",
+   "grammar": "ago بتيجي بعد المدة، و as well في الآخر معناها كمان.",
+   "usage": "لما الدكتور يسأل هل حصلك قبل كده.",
+   "level": "B1"
+  },
+  {
+   "id": "doctor-071",
+   "en": "Can you recommend a good clinic near here?",
+   "ar": "تعرف عيادة كويسة قريبة من هنا؟",
+   "ipa": "/kæn ju ˌrɛkəˈmɛnd ə ɡʊd ˈklɪnɪk nɪr hɪr/",
+   "pron": "recommend /ˌrɛkəˈmɛnd/ الضغط على mend.",
+   "grammar": "recommend + مفعول مباشر من غير to.",
+   "usage": "لما تكون في مكان جديد ومحتاج دكتور.",
+   "level": "B1"
+  }
+ ]
 }

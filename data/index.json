@@ -10,9 +10,9 @@
       "file": "data/greetings.json",
       "count": 77,
       "levels": {
-        "A1": 7,
+        "A1": 43,
+        "A2": 24,
         "B1": 9,
-        "A2": 15,
         "B2": 1
       }
     },
@@ -24,7 +24,8 @@
       "file": "data/smalltalk.json",
       "count": 79,
       "levels": {
-        "A2": 39
+        "A1": 30,
+        "A2": 49
       }
     },
     {
@@ -35,7 +36,8 @@
       "file": "data/polite.json",
       "count": 70,
       "levels": {
-        "A2": 30
+        "A1": 26,
+        "A2": 44
       }
     },
     {
@@ -46,8 +48,8 @@
       "file": "data/travel.json",
       "count": 141,
       "levels": {
-        "A2": 19,
-        "A1": 39,
+        "A2": 46,
+        "A1": 57,
         "B1": 38
       }
     },
@@ -59,8 +61,8 @@
       "file": "data/hotel.json",
       "count": 71,
       "levels": {
-        "A2": 23,
-        "A1": 8,
+        "A2": 45,
+        "A1": 16,
         "B1": 10
       }
     },
@@ -72,7 +74,8 @@
       "file": "data/restaurant.json",
       "count": 74,
       "levels": {
-        "A2": 29
+        "A1": 23,
+        "A2": 51
       }
     },
     {
@@ -83,7 +86,8 @@
       "file": "data/shopping.json",
       "count": 75,
       "levels": {
-        "A2": 30
+        "A1": 26,
+        "A2": 49
       }
     },
     {
@@ -94,9 +98,9 @@
       "file": "data/money.json",
       "count": 75,
       "levels": {
-        "A2": 20,
-        "B1": 18,
-        "A1": 2
+        "A1": 16,
+        "A2": 40,
+        "B1": 19
       }
     },
     {
@@ -107,9 +111,9 @@
       "file": "data/doctor.json",
       "count": 71,
       "levels": {
-        "A2": 15,
-        "A1": 3,
-        "B1": 12,
+        "A2": 31,
+        "A1": 26,
+        "B1": 13,
         "B2": 1
       }
     },
@@ -121,8 +125,8 @@
       "file": "data/phone.json",
       "count": 67,
       "levels": {
-        "A2": 19,
-        "A1": 3,
+        "A2": 34,
+        "A1": 23,
         "B1": 10
       }
     },
@@ -134,7 +138,9 @@
       "file": "data/work.json",
       "count": 75,
       "levels": {
-        "B1": 30
+        "A1": 18,
+        "A2": 25,
+        "B1": 32
       }
     },
     {
@@ -145,8 +151,8 @@
       "file": "data/directions.json",
       "count": 67,
       "levels": {
-        "A2": 23,
-        "A1": 3,
+        "A2": 46,
+        "A1": 15,
         "B1": 6
       }
     },
@@ -158,9 +164,9 @@
       "file": "data/emergency.json",
       "count": 69,
       "levels": {
-        "A2": 17,
-        "B1": 19,
-        "A1": 3
+        "A1": 25,
+        "A2": 22,
+        "B1": 22
       }
     },
     {
@@ -171,9 +177,9 @@
       "file": "data/feelings.json",
       "count": 67,
       "levels": {
-        "A2": 7,
+        "A1": 25,
+        "A2": 18,
         "B1": 16,
-        "A1": 1,
         "B2": 8
       }
     },
@@ -185,8 +191,9 @@
       "file": "data/complaints.json",
       "count": 65,
       "levels": {
-        "A2": 9,
-        "B1": 16,
+        "A2": 27,
+        "A1": 15,
+        "B1": 18,
         "B2": 5
       }
     },
@@ -198,8 +205,8 @@
       "file": "data/time.json",
       "count": 69,
       "levels": {
-        "A2": 24,
-        "A1": 3,
+        "A1": 22,
+        "A2": 35,
         "B1": 12
       }
     },

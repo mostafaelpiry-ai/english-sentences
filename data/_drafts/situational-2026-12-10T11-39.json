@@ -1,0 +1,104 @@
+{
+ "kind": "interview",
+ "category": "situational",
+ "source": "agent",
+ "questions": [
+  {
+   "q": "What do you know about our products?",
+   "ar": "تعرف إيه عن منتجاتنا؟",
+   "ipa": "/wʌt du ju noʊ əˈbaʊt aʊər ˈprɑdəkts/",
+   "why": "بيسألوا لو قريت عن المنتجات فعلاً ولا داخل تجرّب حظك.",
+   "answerBasic": "I know you have current accounts, savings, credit cards, personal loans and small business loans, and a digital account for young customers.",
+   "answerStrong": "I looked at the main products on your site: the current account, savings certificates, credit cards, personal and car loans, and the digital account for young customers. The one I understand best is the credit card, because in my last job I explained installment plans to customers every day. The one I want to learn first is the small business loan, because the questions there are different and I would need training.",
+   "answerAr": "بصيت على المنتجات الأساسية على موقعكم: الحساب الجاري، شهادات الادخار، كروت الائتمان، القروض الشخصية وقروض العربيات، والحساب الرقمي للشباب. اللي أفهمه أكتر الكارت الائتماني. واللي عايز أتعلمه الأول قرض المشروعات الصغيرة.",
+   "keyPhrases": [
+    "the main products on your site",
+    "installment plans",
+    "I want to learn first",
+    "I would need training"
+   ],
+   "mistakes": "متخترعش منتج مش موجود. ومتقولش إنك عارف كل حاجة.",
+   "followUps": [
+    "Which product is easiest to sell now?",
+    "What would you change in one of them?"
+   ],
+   "star": false,
+   "tracks": [
+    "sales"
+   ]
+  },
+  {
+   "q": "How do you handle a customer who speaks only English?",
+   "ar": "بتتعامل مع عميل بيتكلم إنجليزي بس إزاي؟",
+   "ipa": "/haʊ du ju ˈhændəl ə ˈkʌstəmər hu spiks ˈoʊnli ˈɪŋɡlɪʃ/",
+   "why": "فروع البنوك فيها عملاء أجانب: بيدوروا على حد مرتاح في الإنجليزي تحت ضغط.",
+   "answerBasic": "I would slow down, use short sentences, and write the numbers and dates on paper so nothing is misunderstood.",
+   "answerStrong": "I would switch to English without making it a big thing, and speak slower than I think I need to. I write the important parts on paper: the amount, the date, the fee, the reference number. If the customer does not understand a product condition, I would rather say \"let me check and call you back in ten minutes\" than guess. And if there is a word I do not know, I describe it in simple words instead of stopping.",
+   "answerAr": "أحوّل للإنجليزي بهدوء وأتكلم أبطأ. وأكتب المهم على ورق: المبلغ، التاريخ، المصاريف، الرقم المرجعي. ولو مش فاهم شرط، أقول هتأكد وأكلمك بعد عشر دقايق، مش أخمّن.",
+   "keyPhrases": [
+    "speak slower",
+    "write the important parts on paper",
+    "let me check and call you back",
+    "describe it in simple words"
+   ],
+   "mistakes": "متدّعيش إنك فهمت كل حاجة. ومتستخدمش كلام معقد عشان تبين إنك شاطر.",
+   "followUps": [
+    "What if the customer asks about a product you do not know?",
+    "How good is your English writing?"
+   ],
+   "star": false,
+   "tracks": [
+    "customer-service",
+    "sales"
+   ]
+  },
+  {
+   "q": "A customer asks for your personal phone number. What do you do?",
+   "ar": "عميل بيطلب رقمك الشخصي. بتعمل إيه؟",
+   "ipa": "/ə ˈkʌstəmər æsks fər jər ˈpɜrsənəl foʊn ˈnʌmbər/",
+   "why": "بيدوروا على حدود مهنية واضحة من غير ما تخسر العميل.",
+   "answerBasic": "I would give him the branch number and my name, and tell him the branch line reaches me during work hours.",
+   "answerStrong": "I would not give my personal number, and I would not make him feel refused. I say: \"The branch line reaches me, and this is my name and the extension; if I am with a customer, I call back the same day.\" If he is worried about a specific file, I write the reference number on the receipt and tell him the exact day I will call him. Most customers ask for the number because they are afraid of being forgotten, not because they want me personally.",
+   "answerAr": "مش هدّي رقمي الشخصي، ومش هخلّيه يحسّ إنه مرفوض. أقول: خط الفرع بيوصلني، وده اسمي والتحويلة، ولو مشغول أكلمك نفس اليوم. وأكتبله الرقم المرجعي واليوم اللي هتصل فيه.",
+   "keyPhrases": [
+    "The branch line reaches me",
+    "this is my name and the extension",
+    "I call back the same day",
+    "afraid of being forgotten"
+   ],
+   "mistakes": "متدّيش رقمك الشخصي ولا رقم زميل. ومتقولش \"مش مسموح\" من غير بديل.",
+   "followUps": [
+    "What if he insists?",
+    "How do you make sure you do call back?"
+   ],
+   "star": false,
+   "tracks": [
+    "customer-service"
+   ]
+  },
+  {
+   "q": "How would you explain a fee to a customer who cannot read well?",
+   "ar": "هتشرح مصاريف لعميل مش قوي في القراية إزاي؟",
+   "ipa": "/haʊ wʊd ju ɪkˈspleɪn ə fi tu ə ˈkʌstəmər hu ˈkænɑt rid wɛl/",
+   "why": "بيدوروا على حد بيشرح بمثال ملموس، مش بيقرا ورقة بصوت عالي.",
+   "answerBasic": "I would use a small example with real numbers, and I would show him on his own statement where the fee appears.",
+   "answerStrong": "I would not read the paper to him; that sounds like a warning. I say: \"If you keep two thousand pounds in the account, this fee does not come. If the balance goes under, it comes once a month.\" Then I show him the line on his own statement and circle it. I ask him to repeat it back in his words, and if he says it wrong, I explain again with another example, not louder.",
+   "answerAr": "مش هقرا الورقة عليه. أقول: لو سبت ألفين جنيه في الحساب، المصاريف دي مش بتيجي. ولو الرصيد نزل، بتيجي مرة في الشهر. وأوريه السطر في كشفه وأحوّطه. وأطلب منه يعيدها بكلامه.",
+   "keyPhrases": [
+    "with real numbers",
+    "show him the line on his own statement",
+    "repeat it back in his words",
+    "not louder"
+   ],
+   "mistakes": "متقراش الورقة بصوت عالي ولا تستخدم كلام قانوني. ومتكسفوش.",
+   "followUps": [
+    "What if he still does not understand?",
+    "How do you check he understood?"
+   ],
+   "star": false,
+   "tracks": [
+    "customer-service"
+   ]
+  }
+ ]
+}

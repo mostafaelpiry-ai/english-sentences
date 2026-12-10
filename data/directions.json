@@ -1,642 +1,677 @@
 {
-  "id": "directions",
-  "title": "اتجاهات ومواصلات",
-  "titleEn": "Directions and transport",
-  "sentences": [
-    {
-      "id": "directions-001",
-      "en": "Excuse me, how do I get to the station?",
-      "ar": "عن إذنك، أوصل للمحطة إزاي؟",
-      "ipa": "/ɪkˈskjuz mi haʊ du aɪ ɡet tu ðə ˈsteɪʃən/",
-      "pron": "excuse الـ x /ks/ والـ s /z/، والضغط على scuse؛ get to بتتوصل /ˈɡetə/.",
-      "grammar": "How do I get to + مكان: صيغة ثابتة للسؤال عن الطريق.",
-      "usage": "أفضل جملة تبدأ بيها مع أي حد في الشارع."
-    },
-    {
-      "id": "directions-002",
-      "en": "How far is it from here?",
-      "ar": "بعيدة قد إيه من هنا؟",
-      "ipa": "/haʊ fɑr ɪz ɪt frəm hɪr/",
-      "pron": "far /fɑr/ مش /fær/، و from here بتتوصل في الكلام السريع.",
-      "grammar": "How far + be + it: سؤال عن المسافة.",
-      "usage": "قبل ما تقرر تمشي ولا تركب."
-    },
-    {
-      "id": "directions-003",
-      "en": "Go straight ahead.",
-      "ar": "امشي على طول.",
-      "ipa": "/ɡoʊ streɪt əˈhed/",
-      "pron": "straight فيها /str/ ورا بعض و/gh/ ساكتة، فبتتقال /streɪt/.",
-      "grammar": "فعل أمر + ظرف: تعليمات الطريق.",
-      "usage": "رد على سؤال الطريق، جملة قصيرة."
-    },
-    {
-      "id": "directions-004",
-      "en": "Turn right at the traffic lights.",
-      "ar": "خد يمين عند الإشارة.",
-      "ipa": "/tɝn raɪt ət ðə ˈtræfɪk laɪts/",
-      "pron": "right الـ gh ساكتة، و traffic الضغط على tra.",
-      "grammar": "turn + اتجاه + at + مكان: حرف الجر at للنقطة.",
-      "usage": "في الشارع، مع أي حد بيسأل."
-    },
-    {
-      "id": "directions-005",
-      "en": "Turn left after the bridge.",
-      "ar": "خد شمال بعد الكوبري.",
-      "ipa": "/tɝn left ˈɑftər ðə brɪdʒ/",
-      "pron": "bridge الـ dg /dʒ/، والـ e في الآخر ساكتة.",
-      "grammar": "after + اسم: ترتيب زمني/مكاني.",
-      "usage": "تعليمات طريق، أو مع سواق تاكسي."
-    },
-    {
-      "id": "directions-006",
-      "en": "It is on your right.",
-      "ar": "على يمينك.",
-      "ipa": "/ɪt ɪz ɑn jɔr raɪt/",
-      "pron": "on /ɑn/ قصيرة، و right /raɪt/ بـ /aɪ/.",
-      "grammar": "on + جهة: حرف الجر الثابت مع الاتجاهات.",
-      "usage": "آخر تعليمة في الطريق عادة."
-    },
-    {
-      "id": "directions-007",
-      "en": "It is next to the pharmacy.",
-      "ar": "جنب الصيدلية.",
-      "ipa": "/ɪt ɪz nekst tu ðə ˈfɑməsi/",
-      "pron": "next to بتتوصل /ˈnekstə/ في الكلام السريع.",
-      "grammar": "next to = جنب، حرف جر مركب.",
-      "usage": "لما تعطي علامة مميزة قريبة."
-    },
-    {
-      "id": "directions-008",
-      "en": "It is opposite the bank.",
-      "ar": "قصاد البنك.",
-      "ipa": "/ɪt ɪz ˈɑpəzɪt ðə bæŋk/",
-      "pron": "opposite الضغط على op، والـ site /zɪt/ مش /saɪt/.",
-      "grammar": "opposite + اسم: حرف جر معناه «في المقابل».",
-      "usage": "علامة مكان واضحة في الشارع."
-    },
-    {
-      "id": "directions-009",
-      "en": "It is between the mosque and the school.",
-      "ar": "بين الجامع والمدرسة.",
-      "ipa": "/ɪt ɪz bɪˈtwin ðə mɑsk ənd ðə skul/",
-      "pron": "mosque الـ que /k/، والـ s /sk/، فبتتقال /mɑsk/.",
-      "grammar": "between A and B: حرف جر مركب.",
-      "usage": "لما المكان في النص بين علامتين."
-    },
-    {
-      "id": "directions-010",
-      "en": "Follow this street for about five minutes.",
-      "ar": "امشي في الشارع ده حوالي خمس دقايق.",
-      "ipa": "/ˈfɑloʊ ðɪs strit fər əˈbaʊt faɪv ˈmɪnɪts/",
-      "pron": "street فيها /str/، و minutes الـ u /ɪ/ مش /ju/.",
-      "grammar": "for + مدة: بتحدد المسافة الزمنية.",
-      "usage": "تعليمات طريق مع تقدير الوقت."
-    },
-    {
-      "id": "directions-011",
-      "en": "Take the second exit.",
-      "ar": "خد المخرج التاني.",
-      "ipa": "/teɪk ðə ˈsekənd ˈeksɪt/",
-      "pron": "exit الضغط على ex، والـ s /z/ في الأمريكي.",
-      "grammar": "take + the + ترتيب + اسم: تعليمة طريق.",
-      "usage": "في الدائري أو الطريق السريع."
-    },
-    {
-      "id": "directions-012",
-      "en": "Is there a bus stop nearby?",
-      "ar": "فيه موقف باصات قريب؟",
-      "ipa": "/ɪz ðer ə bʌs stɑp ˈnɪəbaɪ/",
-      "pron": "bus /bʌs/، و nearby الضغط على near.",
-      "grammar": "Is there + اسم + ظرف: سؤال وجود.",
-      "usage": "في أي شارع، لأي حد بيمشي."
-    },
-    {
-      "id": "directions-013",
-      "en": "Which bus goes to the airport?",
-      "ar": "أنهي باص رايح المطار؟",
-      "ipa": "/wɪtʃ bʌs ɡoʊz tu ði ˈeəpɔt/",
-      "pron": "goes الـ es /z/، و airport الضغط على air.",
-      "grammar": "Which + اسم + فعل: سؤال عن الاختيار.",
-      "usage": "في موقف أو محطة باصات."
-    },
-    {
-      "id": "directions-014",
-      "en": "Where can I buy a ticket?",
-      "ar": "أشتري تذكرة منين؟",
-      "ipa": "/wer kæn aɪ baɪ ə ˈtɪkɪt/",
-      "pron": "buy /baɪ/ زي by، و ticket الضغط على ti.",
-      "grammar": "Where can I + مصدر: سؤال عن المكان مع إمكانية.",
-      "usage": "في محطة أو موقف."
-    },
-    {
-      "id": "directions-015",
-      "en": "Does this train stop at Giza?",
-      "ar": "القطر ده بيقف في الجيزة؟",
-      "ipa": "/dʌz ðɪs treɪn stɑp ət ˈɡizə/",
-      "pron": "train /treɪn/ بـ /eɪ/، و Giza /ˈɡizə/ بـ /g/ صريحة.",
-      "grammar": "Does + فاعل + مصدر: سؤال Present simple.",
-      "usage": "قبل ما تركب القطر، مهم جداً."
-    },
-    {
-      "id": "directions-016",
-      "en": "How much is the fare?",
-      "ar": "الأجرة بكام؟",
-      "ipa": "/haʊ mʌtʃ ɪz ðə fer/",
-      "pron": "fare /fer/ مش /fɑr/، والـ f في الأول.",
-      "grammar": "How much is + اسم: سؤال عن السعر.",
-      "usage": "مع السواق أو في المواصلات العامة."
-    },
-    {
-      "id": "directions-017",
-      "en": "Could you tell me when to get off?",
-      "ar": "ممكن تقولي أنزل إمتى؟",
-      "ipa": "/kʊd ju tel mi wen tu ɡet ɑf/",
-      "pron": "get off فعل مركب، والضمير في النص لو في مفعول.",
-      "grammar": "when + to + مصدر: سؤال غير مباشر.",
-      "usage": "في باص أو قطر في بلد مش عارفها."
-    },
-    {
-      "id": "directions-018",
-      "en": "I think I am lost.",
-      "ar": "أظن أنا تايه.",
-      "ipa": "/aɪ θɪŋk aɪ æm lɑst/",
-      "pron": "lost الـ o /ɑ/ قصيرة، ومفيش /ɔ/.",
-      "grammar": "I think + جملة: تلطيف الاعتراف.",
-      "usage": "أول جملة لما تحتاج مساعدة في الطريق."
-    },
-    {
-      "id": "directions-019",
-      "en": "Could you show me on the map?",
-      "ar": "ممكن توريني على الخريطة؟",
-      "ipa": "/kʊd ju ʃoʊ mi ɑn ðə mæp/",
-      "pron": "show /ʃoʊ/ مش /soʊ/، و map /æ/.",
-      "grammar": "show + شخص + شيء: الفعل بياخد مفعولين.",
-      "usage": "مع أي حد في الشارع، وافتح الخريطة."
-    },
-    {
-      "id": "directions-020",
-      "en": "Is it walking distance?",
-      "ar": "ينفع أروح مشي؟",
-      "ipa": "/ɪz ɪt ˈwɔkɪŋ ˈdɪstəns/",
-      "pron": "walking الـ al /ɔ/ والـ l ساكتة، فبتتقال /ˈwɔkɪŋ/.",
-      "grammar": "اسم مركب: walking + distance بيدّي معنى «قريب».",
-      "usage": "قبل ما تقرر تركب تاكسي ولا لأ."
-    },
-    {
-      "id": "directions-021",
-      "en": "How long does it take on foot?",
-      "ar": "بتاخد قد إيه مشي؟",
-      "ipa": "/haʊ lɑŋ dʌz ɪt teɪk ɑn fʊt/",
-      "pron": "foot الـ oo /ʊ/ قصيرة، ومفيش /u/.",
-      "grammar": "on foot = مشي، حرف الجر on ثابت.",
-      "usage": "سؤال عملي في أي مدينة جديدة."
-    },
-    {
-      "id": "directions-022",
-      "en": "Take me to the airport, please.",
-      "ar": "وديني المطار، لو سمحت.",
-      "ipa": "/teɪk mi tu ði ˈeəpɔt pliz/",
-      "pron": "airport الضغط على air، والـ p في النص بتتقال.",
-      "grammar": "فعل أمر + to + مكان: تعليمة توصيل.",
-      "usage": "أول جملة لسواق التاكسي، والأفضل توري العنوان."
-    },
-    {
-      "id": "directions-023",
-      "en": "Could you stop here, please?",
-      "ar": "ممكن تقف هنا، لو سمحت؟",
-      "ipa": "/kʊd ju stɑp hɪr pliz/",
-      "pron": "stop /stɑp/، والـ p في الآخر بتتقال.",
-      "grammar": "stop فعل لازم هنا، من غير مفعول.",
-      "usage": "في تاكسي أو باص."
-    },
-    {
-      "id": "directions-024",
-      "en": "How do I get to the metro?",
-      "ar": "أوصل للمترو إزاي؟",
-      "ipa": "/haʊ du aɪ ɡet tu ðə ˈmetroʊ/",
-      "pron": "metro الضغط على me، والـ o في الآخر /oʊ/.",
-      "grammar": "نفس صيغة get to للسؤال عن الطريق.",
-      "usage": "في القاهرة، سؤال يومي."
-    },
-    {
-      "id": "directions-025",
-      "en": "Is this the right way to the museum?",
-      "ar": "ده الطريق الصح للمتحف؟",
-      "ipa": "/ɪz ðɪs ðə raɪt weɪ tu ðə mjuˈziəm/",
-      "pron": "museum الضغط على ze، والـ s /z/ مش /s/.",
-      "grammar": "the right way to + مكان: تعبير ثابت.",
-      "usage": "لما تكون ماشي وبتتأكد من الاتجاه."
-    },
-    {
-      "id": "directions-026",
-      "en": "The road is closed.",
-      "ar": "الطريق مقفول.",
-      "ipa": "/ðə roʊd ɪz kloʊzd/",
-      "pron": "closed الـ ed /d/ بعد /z/، والـ o /oʊ/ في road.",
-      "grammar": "مبني للمجهول: is + التصريف التالت.",
-      "usage": "لما تلاقي الشارع مقفول، اسأل عن بديل."
-    },
-    {
-      "id": "directions-027",
-      "en": "There is a lot of traffic today.",
-      "ar": "فيه زحمة كتير النهاردة.",
-      "ipa": "/ðer ɪz ə lɑt əv ˈtræfɪk təˈdeɪ/",
-      "pron": "lot of بتتوصل /ˈlɑtə/، و traffic الضغط على tra.",
-      "grammar": "a lot of + اسم غير معدود: كمية كبيرة.",
-      "usage": "كلام يومي، أو تعتذر عن التأخير."
-    },
-    {
-      "id": "directions-028",
-      "en": "Which direction is the sea?",
-      "ar": "البحر في أنهي اتجاه؟",
-      "ipa": "/wɪtʃ dɪˈrekʃən ɪz ðə si/",
-      "pron": "direction الضغط على rec، والـ tion /ʃən/؛ sea /si/.",
-      "grammar": "Which + اسم: سؤال عن الاختيار.",
-      "usage": "في مدينة ساحلية، أو على الشاطئ."
-    },
-    {
-      "id": "directions-029",
-      "en": "Could you speak more slowly?",
-      "ar": "ممكن تتكلم أبطأ؟",
-      "ipa": "/kʊd ju spik mɔr ˈsloʊli/",
-      "pron": "slowly الضغط على slow، والـ ly /li/ خفيفة.",
-      "grammar": "more + ظرف: صيغة المقارنة للظروف الطويلة.",
-      "usage": "لما حد بيتكلم بسرعة، جملة ضرورية."
-    },
-    {
-      "id": "directions-030",
-      "en": "I am looking for this address.",
-      "ar": "بدوّر على العنوان ده.",
-      "ipa": "/aɪ æm ˈlʊkɪŋ fər ðɪs əˈdres/",
-      "pron": "address كاسم الضغط على ddress، والـ a /ə/.",
-      "grammar": "look for = يبحث عن، فعل مركب.",
-      "usage": "وانت بتوري العنوان مكتوب على الموبايل."
-    },
-    {
-      "id": "directions-031",
-      "en": "Is it near the main square?",
-      "ar": "قريب من الميدان الرئيسي؟",
-      "ipa": "/ɪz ɪt nɪr ðə meɪn skwer/",
-      "pron": "square فيها /skw/ ورا بعض، والـ are /er/.",
-      "grammar": "near + اسم: حرف جر للمكان.",
-      "usage": "لما بتحدد علامة قريبة معروفة."
-    },
-    {
-      "id": "directions-032",
-      "en": "Where is the nearest taxi stand?",
-      "ar": "أقرب موقف تاكسي فين؟",
-      "ipa": "/wer ɪz ðə ˈnɪrɪst ˈtæksi stænd/",
-      "pron": "taxi الـ x /ks/، و nearest الضغط على near.",
-      "grammar": "nearest + اسم: صيغة تفضيل.",
-      "usage": "في أي مدينة، أو بره المطار."
-    },
-    {
-      "id": "directions-033",
-      "en": "Can you drop me at the corner?",
-      "ar": "ممكن تنزلني عند الناصية؟",
-      "ipa": "/kæn ju drɑp mi ət ðə ˈkɔnər/",
-      "pron": "drop الـ o /ɑ/، و corner الضغط على cor.",
-      "grammar": "drop + شخص + at + مكان: تعبير التوصيل.",
-      "usage": "في تاكسي، بدل ما السواق يلف."
-    },
-    {
-      "id": "directions-034",
-      "en": "Thanks, I can find it now.",
-      "ar": "شكراً، هعرف أوصل دلوقتي.",
-      "ipa": "/θæŋks aɪ kæn faɪnd ɪt naʊ/",
-      "pron": "thanks /θ/ بين الأسنان، ومفيش /t/ في الأول.",
-      "grammar": "can + مصدر: قدرة.",
-      "usage": "قفل الكلام مع اللي ساعدك في الطريق."
-    },
-    {
-      "id": "directions-035",
-      "en": "Which way is the exit?",
-      "ar": "المخرج من ناحية فين؟",
-      "ipa": "/wɪtʃ weɪ ɪz ði ˈeksɪt/",
-      "pron": "exit الضغط على ex، والـ s /z/ في الأمريكي.",
-      "grammar": "Which way is + اسم: سؤال عن الاتجاه.",
-      "usage": "في محطة أو مول كبير."
-    },
-    {
-      "id": "directions-036",
-      "en": "How do I get to the ring road from here?",
-      "ar": "أوصل للدائري من هنا إزاي؟",
-      "ipa": "/haʊ du aɪ ɡɛt tu ðə rɪŋ roʊd frʌm hɪr/",
-      "pron": "ring /rɪŋ/ بـ ŋ، و road /roʊd/ بـ oʊ.",
-      "grammar": "How do I get to + مكان: السؤال الأساسي عن الطريق.",
-      "usage": "وانت في مكان جديد ومحتاج تطلع طريق سريع.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-037",
-      "en": "Walk past the supermarket and turn left.",
-      "ar": "عدّي السوبر ماركت ولف شمال.",
-      "ipa": "/wɔk pæst ðə ˈsupərˌmɑrkət ænd tɜrn lɛft/",
-      "pron": "past /pæst/ بـ æ، والـ t في last بتختفي قبل الساكن.",
-      "grammar": "walk past: فعل مركب معناه تعدّي حاجة وتسيبها وراك.",
-      "usage": "لما حد يسألك على الطريق.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-038",
-      "en": "It is the second street on the left.",
-      "ar": "ده تاني شارع على الشمال.",
-      "ipa": "/ɪt ɪz ðə ˈsɛkənd strit ɑn ðə lɛft/",
-      "pron": "street /strit/ بـ cluster في الأول.",
-      "grammar": "the second + اسم: الترتيب بتيجي قبله the.",
-      "usage": "لما الطريق فيه شوارع كتير متشابهة.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-039",
-      "en": "Go under the bridge and keep going.",
-      "ar": "عدّي من تحت الكوبري وكمّل.",
-      "ipa": "/ɡoʊ ˈʌndər ðə brɪdʒ ænd kip ˈɡoʊɪŋ/",
-      "pron": "under /ˈʌndər/ بـ ʌ، و bridge /brɪdʒ/.",
-      "grammar": "under + مكان: تحتها، و keep going أمر للاستمرار.",
-      "usage": "توجيه على الطريق.",
-      "level": "A1"
-    },
-    {
-      "id": "directions-040",
-      "en": "Is there a shortcut?",
-      "ar": "فيه طريق أقصر؟",
-      "ipa": "/ɪz ðer ə ˈʃɔrtkʌt/",
-      "pron": "shortcut /ˈʃɔrtkʌt/ الضغط على short.",
-      "grammar": "Is there + اسم: سؤال عن وجود حاجة.",
-      "usage": "لما تكون مستعجل.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-041",
-      "en": "Am I going the right way for the museum?",
-      "ar": "أنا ماشي صح ناحية المتحف؟",
-      "ipa": "/æm aɪ ˈɡoʊɪŋ ðə raɪt weɪ fər ðə mjuˈziəm/",
-      "pron": "museum /mjuˈziəm/ ثلاث مقاطع، الضغط على ze.",
-      "grammar": "going the right way for: صيغة ثابتة للتأكد من الاتجاه.",
-      "usage": "وانت ماشي وعايز تتطمن.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-042",
-      "en": "It is just around the corner.",
-      "ar": "قريب خالص، على أول ناصية.",
-      "ipa": "/ɪt ɪz dʒʌst əˈraʊnd ðə ˈkɔrnər/",
-      "pron": "corner /ˈkɔrnər/ بـ ɔ و r مسموعة.",
-      "grammar": "around the corner: تعبير ثابت معناه قريب جداً.",
-      "usage": "لما المكان على بعد دقيقة مشي.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-043",
-      "en": "You can't miss it.",
-      "ar": "مش هتغلط فيه.",
-      "ipa": "/ju kænt mɪs ɪt/",
-      "pron": "can't /kænt/ بـ æ، و miss /mɪs/ بـ ɪ.",
-      "grammar": "can't + مصدر: مش هتقدر تغلط، تعبير للتطمين.",
-      "usage": "آخر توجيه لما المكان واضح.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-044",
-      "en": "Take the metro two stops and change at Sadat.",
-      "ar": "خد المترو محطتين وغيّر في السادات.",
-      "ipa": "/teɪk ðə ˈmɛtroʊ tu stɑps ænd tʃeɪndʒ ət səˈdɑt/",
-      "pron": "change /tʃeɪndʒ/ بـ tʃ، و stops /stɑps/.",
-      "grammar": "take + وسيلة: تركب، و change at + محطة: تغيّر.",
-      "usage": "لما تشرح طريق بالمترو.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-045",
-      "en": "Do I need to change trains?",
-      "ar": "محتاج أغيّر قطار؟",
-      "ipa": "/du aɪ nid tu tʃeɪndʒ treɪnz/",
-      "pron": "trains /treɪnz/ بـ eɪ، والـ s بتتقال z.",
-      "grammar": "need to + مصدر: محتاج تعمل حاجة.",
-      "usage": "قبل ما تركب القطر.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-046",
-      "en": "How often does this bus come?",
-      "ar": "الباص ده بيجي كل قد إيه؟",
-      "ipa": "/haʊ ˈɔfən dʌz ðɪs bʌs kʌm/",
-      "pron": "often /ˈɔfən/ الـ t ساكتة.",
-      "grammar": "How often: سؤال عن التكرار.",
-      "usage": "وانت مستني في الموقف.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-047",
-      "en": "The last bus leaves at midnight.",
-      "ar": "آخر باص بيقوم نص الليل.",
-      "ipa": "/ðə læst bʌs livz ət ˈmɪdnaɪt/",
-      "pron": "leaves /livz/ بـ v و z، و midnight الضغط على mid.",
-      "grammar": "leaves بـ s لأن الفاعل مفرد، وآخر فعل في الجملة.",
-      "usage": "لما تحدد رجوعك.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-048",
-      "en": "Does this bus go downtown?",
-      "ar": "الباص ده رايح وسط البلد؟",
-      "ipa": "/dʌz ðɪs bʌs ɡoʊ ˈdaʊntaʊn/",
-      "pron": "downtown الضغط على town.",
-      "grammar": "Does في السؤال، والفعل بعدها مصدر.",
-      "usage": "وانت بتركب.",
-      "level": "A1"
-    },
-    {
-      "id": "directions-049",
-      "en": "Where do I change for the airport line?",
-      "ar": "أغيّر فين لخط المطار؟",
-      "ipa": "/wɛr du aɪ tʃeɪndʒ fər ði ˈɛrpɔrt laɪn/",
-      "pron": "airport /ˈɛrpɔrt/ الضغط على air.",
-      "grammar": "change for + وجهة: التغيير عشان توصل حاجة.",
-      "usage": "في مترو أو قطر.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-050",
-      "en": "It is a ten-minute walk from here.",
-      "ar": "على بعد عشر دقايق مشي من هنا.",
-      "ipa": "/ɪt ɪz ə tɛn ˈmɪnɪt wɔk frʌm hɪr/",
-      "pron": "ten-minute بتتقال صفة مركبة من غير s.",
-      "grammar": "اسم مركب كصفة: ten-minute walk، والـ minute من غير s.",
-      "usage": "لما تقول المسافة بالوقت.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-051",
-      "en": "Follow the signs to the departure hall.",
-      "ar": "امشي ورا اللافتات لصالة المغادرة.",
-      "ipa": "/ˈfɑloʊ ðə saɪnz tu ðə dɪˈpɑrtʃər hɔl/",
-      "pron": "signs /saɪnz/ الـ g ساكتة، والضغط على depar.",
-      "grammar": "Follow + شيء: امشي وراه، و to + الوجهة.",
-      "usage": "في المطار.",
-      "level": "B1"
-    },
-    {
-      "id": "directions-052",
-      "en": "The entrance is on the other side of the building.",
-      "ar": "المدخل في الناحية التانية من المبنى.",
-      "ipa": "/ði ˈɛntrəns ɪz ɑn ði ˈʌðər saɪd əv ðə ˈbɪldɪŋ/",
-      "pron": "entrance /ˈɛntrəns/ الضغط على en.",
-      "grammar": "on the other side of: تعبير عن المكان النسبي.",
-      "usage": "لما تدور على مدخل.",
-      "level": "B1"
-    },
-    {
-      "id": "directions-053",
-      "en": "Is there an elevator to the parking garage?",
-      "ar": "فيه أسانسير للجراج؟",
-      "ipa": "/ɪz ðer ən ˈɛləveɪtər tu ðə ˈpɑrkɪŋ ɡəˈrɑʒ/",
-      "pron": "elevator /ˈɛləveɪtər/ أربع مقاطع، الضغط على el.",
-      "grammar": "elevator في الأمريكي، lift في البريطاني.",
-      "usage": "في مول أو مستشفى.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-054",
-      "en": "Go back to the roundabout and take the third exit.",
-      "ar": "ارجع للدوار وخد المخرج التالت.",
-      "ipa": "/ɡoʊ bæk tu ðə ˈraʊndəˌbaʊt ænd teɪk ðə θɜrd ˈɛɡzɪt/",
-      "pron": "roundabout الضغط على round، و third /θɜrd/.",
-      "grammar": "take + الترتيب + exit: اختيار مخرج في دوار.",
-      "usage": "في الطرق السريعة.",
-      "level": "B1"
-    },
-    {
-      "id": "directions-055",
-      "en": "Can you show me on the map where I am?",
-      "ar": "ممكن توريني على الخريطة أنا فين؟",
-      "ipa": "/kæn ju ʃoʊ mi ɑn ðə mæp wɛr aɪ æm/",
-      "pron": "map /mæp/ بـ æ قصيرة.",
-      "grammar": "show me + مكان: الفعل بيااخد مفعولين.",
-      "usage": "وانت تايه ومعاك خريطة.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-056",
-      "en": "I think I took the wrong turn.",
-      "ar": "أظنني لفيت غلط.",
-      "ipa": "/aɪ θɪŋk aɪ tʊk ðə rɔŋ tɜrn/",
-      "pron": "took /tʊk/ بـ ʊ قصيرة، و wrong الـ w ساكتة.",
-      "grammar": "take a turn في الماضي = took، و wrong turn تعبير ثابت.",
-      "usage": "لما تكتشف إنك مشيت غلط.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-057",
-      "en": "Which gate is the flight leaving from?",
-      "ar": "الطيارة بتقوم من بوابة كام؟",
-      "ipa": "/wɪtʃ ɡeɪt ɪz ðə flaɪt ˈlivɪŋ frʌm/",
-      "pron": "gate /ɡeɪt/ بـ eɪ.",
-      "grammar": "Which gate + leaving from: سؤال عن البوابة.",
-      "usage": "في المطار.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-058",
-      "en": "How far is the beach from the hotel?",
-      "ar": "البحر بعيد عن الفندق قد إيه؟",
-      "ipa": "/haʊ fɑr ɪz ðə bitʃ frʌm ðə hoʊˈtɛl/",
-      "pron": "beach /bitʃ/ بـ i طويلة، مش /bɪtʃ/.",
-      "grammar": "How far: سؤال عن المسافة مش الوقت.",
-      "usage": "وانت بتحجز أو بترتب يومك.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-059",
-      "en": "Is the museum within walking distance?",
-      "ar": "المتحف قريب مشي؟",
-      "ipa": "/ɪz ðə mjuˈziəm wɪˈðɪn ˈwɔkɪŋ ˈdɪstəns/",
-      "pron": "within /wɪˈðɪn/ الضغط على thin.",
-      "grammar": "within walking distance: تعبير ثابت معناه قريب مشي.",
-      "usage": "لما تختار فندق.",
-      "level": "B1"
-    },
-    {
-      "id": "directions-060",
-      "en": "Turn around, you are going the wrong way.",
-      "ar": "لف وارجع، انت ماشي في الاتجاه الغلط.",
-      "ipa": "/tɜrn əˈraʊnd ju ɑr ˈɡoʊɪŋ ðə rɔŋ weɪ/",
-      "pron": "around الضغط على round، و way /weɪ/.",
-      "grammar": "turn around: فعل مركب معناه يلف 180 درجة.",
-      "usage": "لما تصحح لحد اتجاهه.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-061",
-      "en": "Keep left and follow the river.",
-      "ar": "خليك شمال وامشي جنب النهر.",
-      "ipa": "/kip lɛft ænd ˈfɑloʊ ðə ˈrɪvər/",
-      "pron": "river /ˈrɪvər/ بـ ɪ قصيرة.",
-      "grammar": "Keep + جهة: أمر بالاستمرار في نفس الاتجاه.",
-      "usage": "توجيه على الكورنيش.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-062",
-      "en": "The taxi rank is outside the arrivals hall.",
-      "ar": "موقف التاكسي برة صالة الوصول.",
-      "ipa": "/ðə ˈtæksi ræŋk ɪz aʊtˈsaɪd ði əˈraɪvəlz hɔl/",
-      "pron": "arrivals /əˈraɪvəlz/ الضغط على ri.",
-      "grammar": "outside + مكان: برة، عكس inside.",
-      "usage": "في المطار.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-063",
-      "en": "Could you drop me at the corner?",
-      "ar": "ممكن تنزّلني عند الناصية؟",
-      "ipa": "/kʊd ju drɑp mi ət ðə ˈkɔrnər/",
-      "pron": "drop /drɑp/ بـ ɑ أمريكي.",
-      "grammar": "drop someone at: تنزّل حد في مكان.",
-      "usage": "مع تاكسي أو أوبر.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-064",
-      "en": "I will walk you to the station.",
-      "ar": "هوصلّك للمحطة مشي.",
-      "ipa": "/aɪ wɪl wɔk ju tu ðə ˈsteɪʃən/",
-      "pron": "station /ˈsteɪʃən/ الضغط على sta.",
-      "grammar": "walk someone to: ترافق حد مشي لمكان.",
-      "usage": "لما تكون عارف الطريق ومرافق حد.",
-      "level": "B1"
-    },
-    {
-      "id": "directions-065",
-      "en": "Where is the nearest ATM around here?",
-      "ar": "أقرب ATM هنا فين؟",
-      "ipa": "/wɛr ɪz ðə ˈnɪrəst ˌeɪ ti ˈɛm əˈraʊnd hɪr/",
-      "pron": "nearest /ˈnɪrəst/ مقطع واحد تقريباً.",
-      "grammar": "nearest: صفة تفضيل من near، بتيجي قبل الاسم.",
-      "usage": "وانت تايه ومحتاج فلوس.",
-      "level": "A2"
-    },
-    {
-      "id": "directions-066",
-      "en": "Take the stairs down one floor.",
-      "ar": "انزل دور واحد بالسلم.",
-      "ipa": "/teɪk ðə stɛrz daʊn wʌn flɔr/",
-      "pron": "stairs /stɛrz/ بـ eɪ و r.",
-      "grammar": "take + the stairs: تستخدم السلم، و down للمكان.",
-      "usage": "جوه مبنى أو مول.",
-      "level": "A1"
-    },
-    {
-      "id": "directions-067",
-      "en": "This street is one way, you have to go around.",
-      "ar": "الشارع ده اتجاه واحد، لازم تلف.",
-      "ipa": "/ðɪs strit ɪz wʌn weɪ ju hæv tu ɡoʊ əˈraʊnd/",
-      "pron": "one way الضغط على way.",
-      "grammar": "have to + مصدر: لازم، وهي أقوى من should.",
-      "usage": "لما حد يقولك تمشي عكس الاتجاه.",
-      "level": "B1"
-    }
-  ]
+ "id": "directions",
+ "title": "اتجاهات ومواصلات",
+ "titleEn": "Directions and transport",
+ "sentences": [
+  {
+   "id": "directions-001",
+   "en": "Excuse me, how do I get to the station?",
+   "ar": "عن إذنك، أوصل للمحطة إزاي؟",
+   "ipa": "/ɪkˈskjuz mi haʊ du aɪ ɡet tu ðə ˈsteɪʃən/",
+   "pron": "excuse الـ x /ks/ والـ s /z/، والضغط على scuse؛ get to بتتوصل /ˈɡetə/.",
+   "grammar": "How do I get to + مكان: صيغة ثابتة للسؤال عن الطريق.",
+   "usage": "أفضل جملة تبدأ بيها مع أي حد في الشارع.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-002",
+   "en": "How far is it from here?",
+   "ar": "بعيدة قد إيه من هنا؟",
+   "ipa": "/haʊ fɑr ɪz ɪt frəm hɪr/",
+   "pron": "far /fɑr/ مش /fær/، و from here بتتوصل في الكلام السريع.",
+   "grammar": "How far + be + it: سؤال عن المسافة.",
+   "usage": "قبل ما تقرر تمشي ولا تركب.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-003",
+   "en": "Go straight ahead.",
+   "ar": "امشي على طول.",
+   "ipa": "/ɡoʊ streɪt əˈhed/",
+   "pron": "straight فيها /str/ ورا بعض و/gh/ ساكتة، فبتتقال /streɪt/.",
+   "grammar": "فعل أمر + ظرف: تعليمات الطريق.",
+   "usage": "رد على سؤال الطريق، جملة قصيرة.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-004",
+   "en": "Turn right at the traffic lights.",
+   "ar": "خد يمين عند الإشارة.",
+   "ipa": "/tɝn raɪt ət ðə ˈtræfɪk laɪts/",
+   "pron": "right الـ gh ساكتة، و traffic الضغط على tra.",
+   "grammar": "turn + اتجاه + at + مكان: حرف الجر at للنقطة.",
+   "usage": "في الشارع، مع أي حد بيسأل.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-005",
+   "en": "Turn left after the bridge.",
+   "ar": "خد شمال بعد الكوبري.",
+   "ipa": "/tɝn left ˈɑftər ðə brɪdʒ/",
+   "pron": "bridge الـ dg /dʒ/، والـ e في الآخر ساكتة.",
+   "grammar": "after + اسم: ترتيب زمني/مكاني.",
+   "usage": "تعليمات طريق، أو مع سواق تاكسي.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-006",
+   "en": "It is on your right.",
+   "ar": "على يمينك.",
+   "ipa": "/ɪt ɪz ɑn jɔr raɪt/",
+   "pron": "on /ɑn/ قصيرة، و right /raɪt/ بـ /aɪ/.",
+   "grammar": "on + جهة: حرف الجر الثابت مع الاتجاهات.",
+   "usage": "آخر تعليمة في الطريق عادة.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-007",
+   "en": "It is next to the pharmacy.",
+   "ar": "جنب الصيدلية.",
+   "ipa": "/ɪt ɪz nekst tu ðə ˈfɑməsi/",
+   "pron": "next to بتتوصل /ˈnekstə/ في الكلام السريع.",
+   "grammar": "next to = جنب، حرف جر مركب.",
+   "usage": "لما تعطي علامة مميزة قريبة.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-008",
+   "en": "It is opposite the bank.",
+   "ar": "قصاد البنك.",
+   "ipa": "/ɪt ɪz ˈɑpəzɪt ðə bæŋk/",
+   "pron": "opposite الضغط على op، والـ site /zɪt/ مش /saɪt/.",
+   "grammar": "opposite + اسم: حرف جر معناه «في المقابل».",
+   "usage": "علامة مكان واضحة في الشارع.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-009",
+   "en": "It is between the mosque and the school.",
+   "ar": "بين الجامع والمدرسة.",
+   "ipa": "/ɪt ɪz bɪˈtwin ðə mɑsk ənd ðə skul/",
+   "pron": "mosque الـ que /k/، والـ s /sk/، فبتتقال /mɑsk/.",
+   "grammar": "between A and B: حرف جر مركب.",
+   "usage": "لما المكان في النص بين علامتين.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-010",
+   "en": "Follow this street for about five minutes.",
+   "ar": "امشي في الشارع ده حوالي خمس دقايق.",
+   "ipa": "/ˈfɑloʊ ðɪs strit fər əˈbaʊt faɪv ˈmɪnɪts/",
+   "pron": "street فيها /str/، و minutes الـ u /ɪ/ مش /ju/.",
+   "grammar": "for + مدة: بتحدد المسافة الزمنية.",
+   "usage": "تعليمات طريق مع تقدير الوقت.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-011",
+   "en": "Take the second exit.",
+   "ar": "خد المخرج التاني.",
+   "ipa": "/teɪk ðə ˈsekənd ˈeksɪt/",
+   "pron": "exit الضغط على ex، والـ s /z/ في الأمريكي.",
+   "grammar": "take + the + ترتيب + اسم: تعليمة طريق.",
+   "usage": "في الدائري أو الطريق السريع.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-012",
+   "en": "Is there a bus stop nearby?",
+   "ar": "فيه موقف باصات قريب؟",
+   "ipa": "/ɪz ðer ə bʌs stɑp ˈnɪəbaɪ/",
+   "pron": "bus /bʌs/، و nearby الضغط على near.",
+   "grammar": "Is there + اسم + ظرف: سؤال وجود.",
+   "usage": "في أي شارع، لأي حد بيمشي.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-013",
+   "en": "Which bus goes to the airport?",
+   "ar": "أنهي باص رايح المطار؟",
+   "ipa": "/wɪtʃ bʌs ɡoʊz tu ði ˈeəpɔt/",
+   "pron": "goes الـ es /z/، و airport الضغط على air.",
+   "grammar": "Which + اسم + فعل: سؤال عن الاختيار.",
+   "usage": "في موقف أو محطة باصات.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-014",
+   "en": "Where can I buy a ticket?",
+   "ar": "أشتري تذكرة منين؟",
+   "ipa": "/wer kæn aɪ baɪ ə ˈtɪkɪt/",
+   "pron": "buy /baɪ/ زي by، و ticket الضغط على ti.",
+   "grammar": "Where can I + مصدر: سؤال عن المكان مع إمكانية.",
+   "usage": "في محطة أو موقف.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-015",
+   "en": "Does this train stop at Giza?",
+   "ar": "القطر ده بيقف في الجيزة؟",
+   "ipa": "/dʌz ðɪs treɪn stɑp ət ˈɡizə/",
+   "pron": "train /treɪn/ بـ /eɪ/، و Giza /ˈɡizə/ بـ /g/ صريحة.",
+   "grammar": "Does + فاعل + مصدر: سؤال Present simple.",
+   "usage": "قبل ما تركب القطر، مهم جداً.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-016",
+   "en": "How much is the fare?",
+   "ar": "الأجرة بكام؟",
+   "ipa": "/haʊ mʌtʃ ɪz ðə fer/",
+   "pron": "fare /fer/ مش /fɑr/، والـ f في الأول.",
+   "grammar": "How much is + اسم: سؤال عن السعر.",
+   "usage": "مع السواق أو في المواصلات العامة.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-017",
+   "en": "Could you tell me when to get off?",
+   "ar": "ممكن تقولي أنزل إمتى؟",
+   "ipa": "/kʊd ju tel mi wen tu ɡet ɑf/",
+   "pron": "get off فعل مركب، والضمير في النص لو في مفعول.",
+   "grammar": "when + to + مصدر: سؤال غير مباشر.",
+   "usage": "في باص أو قطر في بلد مش عارفها.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-018",
+   "en": "I think I am lost.",
+   "ar": "أظن أنا تايه.",
+   "ipa": "/aɪ θɪŋk aɪ æm lɑst/",
+   "pron": "lost الـ o /ɑ/ قصيرة، ومفيش /ɔ/.",
+   "grammar": "I think + جملة: تلطيف الاعتراف.",
+   "usage": "أول جملة لما تحتاج مساعدة في الطريق.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-019",
+   "en": "Could you show me on the map?",
+   "ar": "ممكن توريني على الخريطة؟",
+   "ipa": "/kʊd ju ʃoʊ mi ɑn ðə mæp/",
+   "pron": "show /ʃoʊ/ مش /soʊ/، و map /æ/.",
+   "grammar": "show + شخص + شيء: الفعل بياخد مفعولين.",
+   "usage": "مع أي حد في الشارع، وافتح الخريطة.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-020",
+   "en": "Is it walking distance?",
+   "ar": "ينفع أروح مشي؟",
+   "ipa": "/ɪz ɪt ˈwɔkɪŋ ˈdɪstəns/",
+   "pron": "walking الـ al /ɔ/ والـ l ساكتة، فبتتقال /ˈwɔkɪŋ/.",
+   "grammar": "اسم مركب: walking + distance بيدّي معنى «قريب».",
+   "usage": "قبل ما تقرر تركب تاكسي ولا لأ.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-021",
+   "en": "How long does it take on foot?",
+   "ar": "بتاخد قد إيه مشي؟",
+   "ipa": "/haʊ lɑŋ dʌz ɪt teɪk ɑn fʊt/",
+   "pron": "foot الـ oo /ʊ/ قصيرة، ومفيش /u/.",
+   "grammar": "on foot = مشي، حرف الجر on ثابت.",
+   "usage": "سؤال عملي في أي مدينة جديدة.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-022",
+   "en": "Take me to the airport, please.",
+   "ar": "وديني المطار، لو سمحت.",
+   "ipa": "/teɪk mi tu ði ˈeəpɔt pliz/",
+   "pron": "airport الضغط على air، والـ p في النص بتتقال.",
+   "grammar": "فعل أمر + to + مكان: تعليمة توصيل.",
+   "usage": "أول جملة لسواق التاكسي، والأفضل توري العنوان.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-023",
+   "en": "Could you stop here, please?",
+   "ar": "ممكن تقف هنا، لو سمحت؟",
+   "ipa": "/kʊd ju stɑp hɪr pliz/",
+   "pron": "stop /stɑp/، والـ p في الآخر بتتقال.",
+   "grammar": "stop فعل لازم هنا، من غير مفعول.",
+   "usage": "في تاكسي أو باص.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-024",
+   "en": "How do I get to the metro?",
+   "ar": "أوصل للمترو إزاي؟",
+   "ipa": "/haʊ du aɪ ɡet tu ðə ˈmetroʊ/",
+   "pron": "metro الضغط على me، والـ o في الآخر /oʊ/.",
+   "grammar": "نفس صيغة get to للسؤال عن الطريق.",
+   "usage": "في القاهرة، سؤال يومي.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-025",
+   "en": "Is this the right way to the museum?",
+   "ar": "ده الطريق الصح للمتحف؟",
+   "ipa": "/ɪz ðɪs ðə raɪt weɪ tu ðə mjuˈziəm/",
+   "pron": "museum الضغط على ze، والـ s /z/ مش /s/.",
+   "grammar": "the right way to + مكان: تعبير ثابت.",
+   "usage": "لما تكون ماشي وبتتأكد من الاتجاه.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-026",
+   "en": "The road is closed.",
+   "ar": "الطريق مقفول.",
+   "ipa": "/ðə roʊd ɪz kloʊzd/",
+   "pron": "closed الـ ed /d/ بعد /z/، والـ o /oʊ/ في road.",
+   "grammar": "مبني للمجهول: is + التصريف التالت.",
+   "usage": "لما تلاقي الشارع مقفول، اسأل عن بديل.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-027",
+   "en": "There is a lot of traffic today.",
+   "ar": "فيه زحمة كتير النهاردة.",
+   "ipa": "/ðer ɪz ə lɑt əv ˈtræfɪk təˈdeɪ/",
+   "pron": "lot of بتتوصل /ˈlɑtə/، و traffic الضغط على tra.",
+   "grammar": "a lot of + اسم غير معدود: كمية كبيرة.",
+   "usage": "كلام يومي، أو تعتذر عن التأخير.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-028",
+   "en": "Which direction is the sea?",
+   "ar": "البحر في أنهي اتجاه؟",
+   "ipa": "/wɪtʃ dɪˈrekʃən ɪz ðə si/",
+   "pron": "direction الضغط على rec، والـ tion /ʃən/؛ sea /si/.",
+   "grammar": "Which + اسم: سؤال عن الاختيار.",
+   "usage": "في مدينة ساحلية، أو على الشاطئ.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-029",
+   "en": "Could you speak more slowly?",
+   "ar": "ممكن تتكلم أبطأ؟",
+   "ipa": "/kʊd ju spik mɔr ˈsloʊli/",
+   "pron": "slowly الضغط على slow، والـ ly /li/ خفيفة.",
+   "grammar": "more + ظرف: صيغة المقارنة للظروف الطويلة.",
+   "usage": "لما حد بيتكلم بسرعة، جملة ضرورية.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-030",
+   "en": "I am looking for this address.",
+   "ar": "بدوّر على العنوان ده.",
+   "ipa": "/aɪ æm ˈlʊkɪŋ fər ðɪs əˈdres/",
+   "pron": "address كاسم الضغط على ddress، والـ a /ə/.",
+   "grammar": "look for = يبحث عن، فعل مركب.",
+   "usage": "وانت بتوري العنوان مكتوب على الموبايل.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-031",
+   "en": "Is it near the main square?",
+   "ar": "قريب من الميدان الرئيسي؟",
+   "ipa": "/ɪz ɪt nɪr ðə meɪn skwer/",
+   "pron": "square فيها /skw/ ورا بعض، والـ are /er/.",
+   "grammar": "near + اسم: حرف جر للمكان.",
+   "usage": "لما بتحدد علامة قريبة معروفة.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-032",
+   "en": "Where is the nearest taxi stand?",
+   "ar": "أقرب موقف تاكسي فين؟",
+   "ipa": "/wer ɪz ðə ˈnɪrɪst ˈtæksi stænd/",
+   "pron": "taxi الـ x /ks/، و nearest الضغط على near.",
+   "grammar": "nearest + اسم: صيغة تفضيل.",
+   "usage": "في أي مدينة، أو بره المطار.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-033",
+   "en": "Can you drop me at the corner?",
+   "ar": "ممكن تنزلني عند الناصية؟",
+   "ipa": "/kæn ju drɑp mi ət ðə ˈkɔnər/",
+   "pron": "drop الـ o /ɑ/، و corner الضغط على cor.",
+   "grammar": "drop + شخص + at + مكان: تعبير التوصيل.",
+   "usage": "في تاكسي، بدل ما السواق يلف.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-034",
+   "en": "Thanks, I can find it now.",
+   "ar": "شكراً، هعرف أوصل دلوقتي.",
+   "ipa": "/θæŋks aɪ kæn faɪnd ɪt naʊ/",
+   "pron": "thanks /θ/ بين الأسنان، ومفيش /t/ في الأول.",
+   "grammar": "can + مصدر: قدرة.",
+   "usage": "قفل الكلام مع اللي ساعدك في الطريق.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-035",
+   "en": "Which way is the exit?",
+   "ar": "المخرج من ناحية فين؟",
+   "ipa": "/wɪtʃ weɪ ɪz ði ˈeksɪt/",
+   "pron": "exit الضغط على ex، والـ s /z/ في الأمريكي.",
+   "grammar": "Which way is + اسم: سؤال عن الاتجاه.",
+   "usage": "في محطة أو مول كبير.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-036",
+   "en": "How do I get to the ring road from here?",
+   "ar": "أوصل للدائري من هنا إزاي؟",
+   "ipa": "/haʊ du aɪ ɡɛt tu ðə rɪŋ roʊd frʌm hɪr/",
+   "pron": "ring /rɪŋ/ بـ ŋ، و road /roʊd/ بـ oʊ.",
+   "grammar": "How do I get to + مكان: السؤال الأساسي عن الطريق.",
+   "usage": "وانت في مكان جديد ومحتاج تطلع طريق سريع.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-037",
+   "en": "Walk past the supermarket and turn left.",
+   "ar": "عدّي السوبر ماركت ولف شمال.",
+   "ipa": "/wɔk pæst ðə ˈsupərˌmɑrkət ænd tɜrn lɛft/",
+   "pron": "past /pæst/ بـ æ، والـ t في last بتختفي قبل الساكن.",
+   "grammar": "walk past: فعل مركب معناه تعدّي حاجة وتسيبها وراك.",
+   "usage": "لما حد يسألك على الطريق.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-038",
+   "en": "It is the second street on the left.",
+   "ar": "ده تاني شارع على الشمال.",
+   "ipa": "/ɪt ɪz ðə ˈsɛkənd strit ɑn ðə lɛft/",
+   "pron": "street /strit/ بـ cluster في الأول.",
+   "grammar": "the second + اسم: الترتيب بتيجي قبله the.",
+   "usage": "لما الطريق فيه شوارع كتير متشابهة.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-039",
+   "en": "Go under the bridge and keep going.",
+   "ar": "عدّي من تحت الكوبري وكمّل.",
+   "ipa": "/ɡoʊ ˈʌndər ðə brɪdʒ ænd kip ˈɡoʊɪŋ/",
+   "pron": "under /ˈʌndər/ بـ ʌ، و bridge /brɪdʒ/.",
+   "grammar": "under + مكان: تحتها، و keep going أمر للاستمرار.",
+   "usage": "توجيه على الطريق.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-040",
+   "en": "Is there a shortcut?",
+   "ar": "فيه طريق أقصر؟",
+   "ipa": "/ɪz ðer ə ˈʃɔrtkʌt/",
+   "pron": "shortcut /ˈʃɔrtkʌt/ الضغط على short.",
+   "grammar": "Is there + اسم: سؤال عن وجود حاجة.",
+   "usage": "لما تكون مستعجل.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-041",
+   "en": "Am I going the right way for the museum?",
+   "ar": "أنا ماشي صح ناحية المتحف؟",
+   "ipa": "/æm aɪ ˈɡoʊɪŋ ðə raɪt weɪ fər ðə mjuˈziəm/",
+   "pron": "museum /mjuˈziəm/ ثلاث مقاطع، الضغط على ze.",
+   "grammar": "going the right way for: صيغة ثابتة للتأكد من الاتجاه.",
+   "usage": "وانت ماشي وعايز تتطمن.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-042",
+   "en": "It is just around the corner.",
+   "ar": "قريب خالص، على أول ناصية.",
+   "ipa": "/ɪt ɪz dʒʌst əˈraʊnd ðə ˈkɔrnər/",
+   "pron": "corner /ˈkɔrnər/ بـ ɔ و r مسموعة.",
+   "grammar": "around the corner: تعبير ثابت معناه قريب جداً.",
+   "usage": "لما المكان على بعد دقيقة مشي.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-043",
+   "en": "You can't miss it.",
+   "ar": "مش هتغلط فيه.",
+   "ipa": "/ju kænt mɪs ɪt/",
+   "pron": "can't /kænt/ بـ æ، و miss /mɪs/ بـ ɪ.",
+   "grammar": "can't + مصدر: مش هتقدر تغلط، تعبير للتطمين.",
+   "usage": "آخر توجيه لما المكان واضح.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-044",
+   "en": "Take the metro two stops and change at Sadat.",
+   "ar": "خد المترو محطتين وغيّر في السادات.",
+   "ipa": "/teɪk ðə ˈmɛtroʊ tu stɑps ænd tʃeɪndʒ ət səˈdɑt/",
+   "pron": "change /tʃeɪndʒ/ بـ tʃ، و stops /stɑps/.",
+   "grammar": "take + وسيلة: تركب، و change at + محطة: تغيّر.",
+   "usage": "لما تشرح طريق بالمترو.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-045",
+   "en": "Do I need to change trains?",
+   "ar": "محتاج أغيّر قطار؟",
+   "ipa": "/du aɪ nid tu tʃeɪndʒ treɪnz/",
+   "pron": "trains /treɪnz/ بـ eɪ، والـ s بتتقال z.",
+   "grammar": "need to + مصدر: محتاج تعمل حاجة.",
+   "usage": "قبل ما تركب القطر.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-046",
+   "en": "How often does this bus come?",
+   "ar": "الباص ده بيجي كل قد إيه؟",
+   "ipa": "/haʊ ˈɔfən dʌz ðɪs bʌs kʌm/",
+   "pron": "often /ˈɔfən/ الـ t ساكتة.",
+   "grammar": "How often: سؤال عن التكرار.",
+   "usage": "وانت مستني في الموقف.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-047",
+   "en": "The last bus leaves at midnight.",
+   "ar": "آخر باص بيقوم نص الليل.",
+   "ipa": "/ðə læst bʌs livz ət ˈmɪdnaɪt/",
+   "pron": "leaves /livz/ بـ v و z، و midnight الضغط على mid.",
+   "grammar": "leaves بـ s لأن الفاعل مفرد، وآخر فعل في الجملة.",
+   "usage": "لما تحدد رجوعك.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-048",
+   "en": "Does this bus go downtown?",
+   "ar": "الباص ده رايح وسط البلد؟",
+   "ipa": "/dʌz ðɪs bʌs ɡoʊ ˈdaʊntaʊn/",
+   "pron": "downtown الضغط على town.",
+   "grammar": "Does في السؤال، والفعل بعدها مصدر.",
+   "usage": "وانت بتركب.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-049",
+   "en": "Where do I change for the airport line?",
+   "ar": "أغيّر فين لخط المطار؟",
+   "ipa": "/wɛr du aɪ tʃeɪndʒ fər ði ˈɛrpɔrt laɪn/",
+   "pron": "airport /ˈɛrpɔrt/ الضغط على air.",
+   "grammar": "change for + وجهة: التغيير عشان توصل حاجة.",
+   "usage": "في مترو أو قطر.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-050",
+   "en": "It is a ten-minute walk from here.",
+   "ar": "على بعد عشر دقايق مشي من هنا.",
+   "ipa": "/ɪt ɪz ə tɛn ˈmɪnɪt wɔk frʌm hɪr/",
+   "pron": "ten-minute بتتقال صفة مركبة من غير s.",
+   "grammar": "اسم مركب كصفة: ten-minute walk، والـ minute من غير s.",
+   "usage": "لما تقول المسافة بالوقت.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-051",
+   "en": "Follow the signs to the departure hall.",
+   "ar": "امشي ورا اللافتات لصالة المغادرة.",
+   "ipa": "/ˈfɑloʊ ðə saɪnz tu ðə dɪˈpɑrtʃər hɔl/",
+   "pron": "signs /saɪnz/ الـ g ساكتة، والضغط على depar.",
+   "grammar": "Follow + شيء: امشي وراه، و to + الوجهة.",
+   "usage": "في المطار.",
+   "level": "B1"
+  },
+  {
+   "id": "directions-052",
+   "en": "The entrance is on the other side of the building.",
+   "ar": "المدخل في الناحية التانية من المبنى.",
+   "ipa": "/ði ˈɛntrəns ɪz ɑn ði ˈʌðər saɪd əv ðə ˈbɪldɪŋ/",
+   "pron": "entrance /ˈɛntrəns/ الضغط على en.",
+   "grammar": "on the other side of: تعبير عن المكان النسبي.",
+   "usage": "لما تدور على مدخل.",
+   "level": "B1"
+  },
+  {
+   "id": "directions-053",
+   "en": "Is there an elevator to the parking garage?",
+   "ar": "فيه أسانسير للجراج؟",
+   "ipa": "/ɪz ðer ən ˈɛləveɪtər tu ðə ˈpɑrkɪŋ ɡəˈrɑʒ/",
+   "pron": "elevator /ˈɛləveɪtər/ أربع مقاطع، الضغط على el.",
+   "grammar": "elevator في الأمريكي، lift في البريطاني.",
+   "usage": "في مول أو مستشفى.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-054",
+   "en": "Go back to the roundabout and take the third exit.",
+   "ar": "ارجع للدوار وخد المخرج التالت.",
+   "ipa": "/ɡoʊ bæk tu ðə ˈraʊndəˌbaʊt ænd teɪk ðə θɜrd ˈɛɡzɪt/",
+   "pron": "roundabout الضغط على round، و third /θɜrd/.",
+   "grammar": "take + الترتيب + exit: اختيار مخرج في دوار.",
+   "usage": "في الطرق السريعة.",
+   "level": "B1"
+  },
+  {
+   "id": "directions-055",
+   "en": "Can you show me on the map where I am?",
+   "ar": "ممكن توريني على الخريطة أنا فين؟",
+   "ipa": "/kæn ju ʃoʊ mi ɑn ðə mæp wɛr aɪ æm/",
+   "pron": "map /mæp/ بـ æ قصيرة.",
+   "grammar": "show me + مكان: الفعل بيااخد مفعولين.",
+   "usage": "وانت تايه ومعاك خريطة.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-056",
+   "en": "I think I took the wrong turn.",
+   "ar": "أظنني لفيت غلط.",
+   "ipa": "/aɪ θɪŋk aɪ tʊk ðə rɔŋ tɜrn/",
+   "pron": "took /tʊk/ بـ ʊ قصيرة، و wrong الـ w ساكتة.",
+   "grammar": "take a turn في الماضي = took، و wrong turn تعبير ثابت.",
+   "usage": "لما تكتشف إنك مشيت غلط.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-057",
+   "en": "Which gate is the flight leaving from?",
+   "ar": "الطيارة بتقوم من بوابة كام؟",
+   "ipa": "/wɪtʃ ɡeɪt ɪz ðə flaɪt ˈlivɪŋ frʌm/",
+   "pron": "gate /ɡeɪt/ بـ eɪ.",
+   "grammar": "Which gate + leaving from: سؤال عن البوابة.",
+   "usage": "في المطار.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-058",
+   "en": "How far is the beach from the hotel?",
+   "ar": "البحر بعيد عن الفندق قد إيه؟",
+   "ipa": "/haʊ fɑr ɪz ðə bitʃ frʌm ðə hoʊˈtɛl/",
+   "pron": "beach /bitʃ/ بـ i طويلة، مش /bɪtʃ/.",
+   "grammar": "How far: سؤال عن المسافة مش الوقت.",
+   "usage": "وانت بتحجز أو بترتب يومك.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-059",
+   "en": "Is the museum within walking distance?",
+   "ar": "المتحف قريب مشي؟",
+   "ipa": "/ɪz ðə mjuˈziəm wɪˈðɪn ˈwɔkɪŋ ˈdɪstəns/",
+   "pron": "within /wɪˈðɪn/ الضغط على thin.",
+   "grammar": "within walking distance: تعبير ثابت معناه قريب مشي.",
+   "usage": "لما تختار فندق.",
+   "level": "B1"
+  },
+  {
+   "id": "directions-060",
+   "en": "Turn around, you are going the wrong way.",
+   "ar": "لف وارجع، انت ماشي في الاتجاه الغلط.",
+   "ipa": "/tɜrn əˈraʊnd ju ɑr ˈɡoʊɪŋ ðə rɔŋ weɪ/",
+   "pron": "around الضغط على round، و way /weɪ/.",
+   "grammar": "turn around: فعل مركب معناه يلف 180 درجة.",
+   "usage": "لما تصحح لحد اتجاهه.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-061",
+   "en": "Keep left and follow the river.",
+   "ar": "خليك شمال وامشي جنب النهر.",
+   "ipa": "/kip lɛft ænd ˈfɑloʊ ðə ˈrɪvər/",
+   "pron": "river /ˈrɪvər/ بـ ɪ قصيرة.",
+   "grammar": "Keep + جهة: أمر بالاستمرار في نفس الاتجاه.",
+   "usage": "توجيه على الكورنيش.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-062",
+   "en": "The taxi rank is outside the arrivals hall.",
+   "ar": "موقف التاكسي برة صالة الوصول.",
+   "ipa": "/ðə ˈtæksi ræŋk ɪz aʊtˈsaɪd ði əˈraɪvəlz hɔl/",
+   "pron": "arrivals /əˈraɪvəlz/ الضغط على ri.",
+   "grammar": "outside + مكان: برة، عكس inside.",
+   "usage": "في المطار.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-063",
+   "en": "Could you drop me at the corner?",
+   "ar": "ممكن تنزّلني عند الناصية؟",
+   "ipa": "/kʊd ju drɑp mi ət ðə ˈkɔrnər/",
+   "pron": "drop /drɑp/ بـ ɑ أمريكي.",
+   "grammar": "drop someone at: تنزّل حد في مكان.",
+   "usage": "مع تاكسي أو أوبر.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-064",
+   "en": "I will walk you to the station.",
+   "ar": "هوصلّك للمحطة مشي.",
+   "ipa": "/aɪ wɪl wɔk ju tu ðə ˈsteɪʃən/",
+   "pron": "station /ˈsteɪʃən/ الضغط على sta.",
+   "grammar": "walk someone to: ترافق حد مشي لمكان.",
+   "usage": "لما تكون عارف الطريق ومرافق حد.",
+   "level": "B1"
+  },
+  {
+   "id": "directions-065",
+   "en": "Where is the nearest ATM around here?",
+   "ar": "أقرب ATM هنا فين؟",
+   "ipa": "/wɛr ɪz ðə ˈnɪrəst ˌeɪ ti ˈɛm əˈraʊnd hɪr/",
+   "pron": "nearest /ˈnɪrəst/ مقطع واحد تقريباً.",
+   "grammar": "nearest: صفة تفضيل من near، بتيجي قبل الاسم.",
+   "usage": "وانت تايه ومحتاج فلوس.",
+   "level": "A2"
+  },
+  {
+   "id": "directions-066",
+   "en": "Take the stairs down one floor.",
+   "ar": "انزل دور واحد بالسلم.",
+   "ipa": "/teɪk ðə stɛrz daʊn wʌn flɔr/",
+   "pron": "stairs /stɛrz/ بـ eɪ و r.",
+   "grammar": "take + the stairs: تستخدم السلم، و down للمكان.",
+   "usage": "جوه مبنى أو مول.",
+   "level": "A1"
+  },
+  {
+   "id": "directions-067",
+   "en": "This street is one way, you have to go around.",
+   "ar": "الشارع ده اتجاه واحد، لازم تلف.",
+   "ipa": "/ðɪs strit ɪz wʌn weɪ ju hæv tu ɡoʊ əˈraʊnd/",
+   "pron": "one way الضغط على way.",
+   "grammar": "have to + مصدر: لازم، وهي أقوى من should.",
+   "usage": "لما حد يقولك تمشي عكس الاتجاه.",
+   "level": "B1"
+  }
+ ]
 }

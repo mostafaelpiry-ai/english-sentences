@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 130,
+  "total": 134,
   "tracks": [
     {
       "id": "general",
@@ -20,12 +20,12 @@
     {
       "id": "sales",
       "title": "مبيعات",
-      "count": 25
+      "count": 27
     },
     {
       "id": "customer-service",
       "title": "خدمة عملاء",
-      "count": 17
+      "count": 20
     }
   ],
   "categories": [
@@ -81,7 +81,7 @@
       "id": "situational",
       "title": "مواقف افتراضية",
       "titleEn": "Situational",
-      "count": 32,
+      "count": 36,
       "kind": "questions",
       "file": "data/interview/situational.json"
     },
