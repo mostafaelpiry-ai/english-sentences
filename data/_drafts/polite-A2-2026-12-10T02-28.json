@@ -1,0 +1,308 @@
+{
+ "topic": "polite",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Could I ask you a quick question?",
+   "ar": "ممكن أسألك سؤال سريع؟",
+   "ipa": "/kʊd aɪ æsk ju ə kwɪk ˈkwɛstʃən/",
+   "pron": "quick فيها /kw/، والـ question الضغط على ques.",
+   "grammar": "Could I + مصدر: طلب إذن مؤدب.",
+   "usage": "مع مدير أو زميل مشغول، أو في أي مكان رسمي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Would you mind speaking a little louder?",
+   "ar": "تزعل تتكلم بصوت أعلى شوية؟",
+   "ipa": "/wʊd ju maɪnd ˈspikɪŋ ə ˈlɪtəl ˈlaʊdər/",
+   "pron": "louder فيها /aʊ/، والـ little فيها /ɪ/.",
+   "grammar": "Would you mind + ing: طلب مؤدب جداً.",
+   "usage": "في مكالمة أو اجتماع لما الصوت واطي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I'm sorry to bother you, but I need some help.",
+   "ar": "آسف على الإزعاج، بس محتاج مساعدة.",
+   "ipa": "/aɪm ˈsɑri tə ˈbɑðər ju bʌt aɪ nid sʌm hɛlp/",
+   "pron": "bother فيها /ð/، والـ help فيها /h/ واضحة.",
+   "grammar": "sorry to bother you: مقدمة اعتذار قبل طلب.",
+   "usage": "لما تقاطع حد مشغول ومحتاج حاجة ضرورية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Thank you for waiting for me.",
+   "ar": "شكراً إنك استنيتني.",
+   "ipa": "/θæŋk ju fɔr ˈweɪtɪŋ fɔr mi/",
+   "pron": "waiting فيها /eɪ/، والـ th في thank /θ/.",
+   "grammar": "Thank you for + ing: شكر على فعل معين.",
+   "usage": "لما توصل متأخر شوية وحد كان مستنيك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "That's very kind of you.",
+   "ar": "ده لطف كبير منك.",
+   "ipa": "/ðæts ˈvɛri kaɪnd əv ju/",
+   "pron": "kind فيها /aɪ/، والـ of خفيفة /əv/.",
+   "grammar": "That's + صفة + of you: تعليق على طيبة حد.",
+   "usage": "لما حد يعرض عليك مساعدة أو خدمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I really appreciate your help.",
+   "ar": "أنا ممتن جداً لمساعدتك.",
+   "ipa": "/aɪ ˈrɪli əˈpriʃieɪt jɔːr hɛlp/",
+   "pron": "appreciate الضغط على pre، والـ really فيها /i/ طويلة.",
+   "grammar": "appreciate + اسم: شكر أرقى من thank you.",
+   "usage": "بعد مساعدة حقيقية، في الشغل أو في مقابلة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Excuse me, could I get past, please?",
+   "ar": "عن إذنك، ممكن أعدي لو سمحت؟",
+   "ipa": "/ɪkˈskjuz mi kʊd aɪ ɡɛt pæst pliz/",
+   "pron": "excuse فيها /z/، والـ past فيها /æ/.",
+   "grammar": "Could I get past: طلب إذن للحركة بأدب.",
+   "usage": "في مترو أو مكان مزدحم وانت عايز تعدي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Could you give me a moment, please?",
+   "ar": "ممكن تديني لحظة لو سمحت؟",
+   "ipa": "/kʊd ju ɡɪv mi ə ˈmoʊmənt pliz/",
+   "pron": "moment الضغط على mo، والـ t في الآخر خفيفة.",
+   "grammar": "give me a moment: اطلب وقت قصير بأدب.",
+   "usage": "لما تحتاج تفكر أو ترد على مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I'm afraid I can't make it tomorrow.",
+   "ar": "للأسف مش هقدر أجي بكرة.",
+   "ipa": "/aɪm əˈfreɪd aɪ kænt meɪk ɪt təˈmɑroʊ/",
+   "pron": "can't فيها /æ/، والـ make فيها /eɪ/.",
+   "grammar": "make it: توصل أو تحضر، تعبير ثابت.",
+   "usage": "لما تعتذر عن موعد أو عزومة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Would it be alright if I left a bit early today?",
+   "ar": "ينفع أمشي بدري شوية النهاردة؟",
+   "ipa": "/wʊd ɪt bi ɔlˈraɪt ɪf aɪ lɛft ə bɪt ˈɜrli təˈdeɪ/",
+   "pron": "alright فيها /ɔl/، والـ early فيها /ɜr/.",
+   "grammar": "Would it be alright if + ماضي: طلب إذن بأدب.",
+   "usage": "في الشغل لما تحتاج تستأذن قبل معادك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I'd be grateful if you could send it again.",
+   "ar": "أكون شاكر لو تبعتّه تاني.",
+   "ipa": "/aɪd bi ˈɡreɪtfəl ɪf ju kʊd sɛnd ɪt əˈɡɛn/",
+   "pron": "grateful فيها /eɪ/، والـ again الضغط على gain.",
+   "grammar": "I'd be grateful if: طلب رسمي جداً.",
+   "usage": "في إيميل أو مكالمة شغل رسمية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Please accept my apologies for the delay.",
+   "ar": "من فضلك اقبل اعتذاري على التأخير.",
+   "ipa": "/pliz əkˈsɛpt maɪ əˈpɑlədʒiz fɔr ðə dɪˈleɪ/",
+   "pron": "accept فيها /ks/، والـ apologies الضغط على pol.",
+   "grammar": "accept my apologies: صيغة رسمية للاعتذار.",
+   "usage": "في إيميل رسمي لما تتأخر في رد أو تسليم.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "No problem at all, don't worry about it.",
+   "ar": "مفيش مشكلة خالص، متقلقش.",
+   "ipa": "/noʊ ˈprɑbləm æt ɔl doʊnt ˈwɜri əˈbaʊt ɪt/",
+   "pron": "problem الضغط على prob، والـ worry فيها /ɜr/.",
+   "grammar": "at all: للتأكيد في النفي، و don't worry طمأنة.",
+   "usage": "لما حد يعتذرلك على حاجة صغيرة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Thanks a lot for your patience.",
+   "ar": "شكراً جداً على صبرك.",
+   "ipa": "/θæŋks ə lɑt fɔr jɔːr ˈpeɪʃəns/",
+   "pron": "patience فيها /ʃ/، والضغط على pa.",
+   "grammar": "Thanks for + اسم: شكر على حاجة معنوية.",
+   "usage": "بعد انتظار أو بعد موقف اتأخر فيه الرد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Could you possibly help me with this bag?",
+   "ar": "ممكن لو ينفع تساعدني في الشنطة دي؟",
+   "ipa": "/kʊd ju ˈpɑsəbli hɛlp mi wɪð ðɪs bæɡ/",
+   "pron": "possibly الضغط على pos، والـ bag فيها /æ/.",
+   "grammar": "Could you possibly: أقصى درجات الأدب في الطلب.",
+   "usage": "لما تحتاج مساعدة من غريب أو موظف.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I hope you don't mind me asking.",
+   "ar": "أتمنى متزعلش من سؤالي.",
+   "ipa": "/aɪ hoʊp ju doʊnt maɪnd mi ˈæskɪŋ/",
+   "pron": "hope فيها /oʊ/، والـ asking فيها /æ/.",
+   "grammar": "I hope you don't mind: بتهيّئ للسؤال الشخصي.",
+   "usage": "قبل سؤال شخصي أو حساس.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Sorry to interrupt, but the meeting has started.",
+   "ar": "آسف على المقاطعة، بس الاجتماع بدأ.",
+   "ipa": "/ˈsɑri tə ˌɪntəˈrʌpt bʌt ðə ˈmitɪŋ həz ˈstɑrtɪd/",
+   "pron": "interrupt الضغط على rupt، والـ started فيها /ɑr/.",
+   "grammar": "Sorry to interrupt: اعتذار قبل قطع الكلام.",
+   "usage": "لما تقاطع حد في اجتماع أو مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Would you like me to call you back later?",
+   "ar": "تحب أكلمك تاني بعدين؟",
+   "ipa": "/wʊd ju laɪk mi tə kɔl ju bæk ˈleɪtər/",
+   "pron": "call فيها /ɔ/، والـ later فيها /eɪ/.",
+   "grammar": "Would you like me to: عرض مساعدة بأدب.",
+   "usage": "في مكالمة لما حد مش قادر يتكلم دلوقتي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Let me know if that works for you.",
+   "ar": "قولي لو ده مناسب لك.",
+   "ipa": "/lɛt mi noʊ ɪf ðæt wɜrks fɔr ju/",
+   "pron": "works فيها /ɜr/، والـ that فيها /ð/.",
+   "grammar": "Let me know: بلّغني، تعبير مهني قصير.",
+   "usage": "في إيميل أو رسالة بعد اقتراح موعد أو حل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I'd rather not say, if you don't mind.",
+   "ar": "أفضل مقولش، لو مش مشكلة.",
+   "ipa": "/aɪd ˈræðər nɑt seɪ ɪf ju doʊnt maɪnd/",
+   "pron": "rather فيها /ð/، والـ mind فيها /aɪ/.",
+   "grammar": "I'd rather not: رفض مهذب من غير سبب.",
+   "usage": "لما حد يسألك سؤال شخصي مش عايز تجاوب عليه.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "That's not a problem, take your time.",
+   "ar": "مفيش مشكلة، خد وقتك.",
+   "ipa": "/ðæts nɑt ə ˈprɑbləm teɪk jɔːr taɪm/",
+   "pron": "time فيها /aɪ/، والـ take فيها /eɪ/.",
+   "grammar": "take your time: متستعجلش، تعبير مطمّن.",
+   "usage": "لما حد يتأخر أو محتاج وقت أطول.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Could I have a word with you when you're free?",
+   "ar": "ممكن أتكلم معاك لما تبقى فاضي؟",
+   "ipa": "/kʊd aɪ hæv ə wɜrd wɪð ju wɛn jɔːr fri/",
+   "pron": "word فيها /ɜr/، والـ free فيها /i/ طويلة.",
+   "grammar": "have a word with: أتكلم مع حد، بأسلوب مهني.",
+   "usage": "في الشغل لما محتاج كلام خاص قصير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Thanks for letting me know.",
+   "ar": "شكراً إنك عرّفتني.",
+   "ipa": "/θæŋks fɔr ˈlɛtɪŋ mi noʊ/",
+   "pron": "letting فيها /ɛ/، والـ know فيها k ساكتة.",
+   "grammar": "Thanks for + ing: شكر على إجراء.",
+   "usage": "لما حد يبلغك بمعلومة أو تغيير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I'm really sorry about that, it was my mistake.",
+   "ar": "أنا آسف جداً على ده، ده كان غلطي.",
+   "ipa": "/aɪm ˈrɪli ˈsɑri əˈbaʊt ðæt ɪt wəz maɪ mɪˈsteɪk/",
+   "pron": "mistake الضغط على stake، والـ really فيها /i/.",
+   "grammar": "was my mistake: اعتراف مباشر بالغلط.",
+   "usage": "لما تغلط فعلاً وتحتاج تعتذر بسرعة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Would you mind closing the door?",
+   "ar": "تزعل تقفل الباب؟",
+   "ipa": "/wʊd ju maɪnd ˈkloʊzɪŋ ðə dɔr/",
+   "pron": "closing فيها /oʊ/، والـ door فيها /ɔr/.",
+   "grammar": "Would you mind + ing: طلب مهذب، الرد بـ No معناه موافق.",
+   "usage": "في مكتب أو أوضة فيها دوشة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Please don't hesitate to ask.",
+   "ar": "متترددش تسأل.",
+   "ipa": "/pliz doʊnt ˈhɛzɪteɪt tə æsk/",
+   "pron": "hesitate الضغط على hes، والـ ask فيها /æ/.",
+   "grammar": "don't hesitate to: شجّع حد على الطلب.",
+   "usage": "في آخر إيميل أو بعد ما تشرح حاجة لحد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "It was nice meeting you.",
+   "ar": "كان يوم جميل إني قابلتك.",
+   "ipa": "/ɪt wəz naɪs ˈmitɪŋ ju/",
+   "pron": "nice فيها /aɪ/، والـ meeting فيها /i/ طويلة.",
+   "grammar": "It was nice + ing: تعبير بعد أول لقاء.",
+   "usage": "في آخر أول مقابلة أو أول اجتماع.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Thank you for having me.",
+   "ar": "شكراً على استضافتك.",
+   "ipa": "/θæŋk ju fɔr ˈhævɪŋ mi/",
+   "pron": "having فيها /æ/، والـ thank فيها /θ/.",
+   "grammar": "Thank you for having me: شكر للمضيف.",
+   "usage": "بعد زيارة أو بعد مقابلة في مكانهم.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I appreciate you making the time.",
+   "ar": "شكراً إنك خصصت وقت.",
+   "ipa": "/aɪ əˈpriʃieɪt ju ˈmeɪkɪŋ ðə taɪm/",
+   "pron": "making فيها /eɪ/، والـ appreciate الضغط على pre.",
+   "grammar": "appreciate + ing: شكر على مجهود حد.",
+   "usage": "في آخر اجتماع مع مدير مشغول.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "If you don't mind, I'll join the call from home.",
+   "ar": "لو مش مشكلة، هحضر المكالمة من البيت.",
+   "ipa": "/ɪf ju doʊnt maɪnd aɪl dʒɔɪn ðə kɔl frɑm hoʊm/",
+   "pron": "join فيها /ɔɪ/، والـ home فيها /oʊ/.",
+   "grammar": "If you don't mind: بتهيّئ لقرار شخصي.",
+   "usage": "في الشغل لما تحتاج تغيّر مكانك.",
+   "level": "A2"
+  }
+ ]
+}

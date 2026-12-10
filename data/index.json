@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 745,
+  "total": 804,
   "topics": [
     {
       "id": "greetings",
@@ -28,8 +28,10 @@
       "titleEn": "Polite requests and thanks",
       "icon": "🙏",
       "file": "data/polite.json",
-      "count": 40,
-      "levels": {}
+      "count": 70,
+      "levels": {
+        "A2": 30
+      }
     },
     {
       "id": "travel",
@@ -59,8 +61,10 @@
       "titleEn": "Restaurant and cafe",
       "icon": "🍽️",
       "file": "data/restaurant.json",
-      "count": 45,
-      "levels": {}
+      "count": 74,
+      "levels": {
+        "A2": 29
+      }
     },
     {
       "id": "shopping",
