@@ -455,3 +455,26 @@ input[type=range]{accent-color:var(--accent)}
 .mist-flag{color:#ff9a9a;font-weight:700;background:rgba(255,90,90,.12);border-radius:8px;padding:2px 7px}
 .toast{position:fixed;left:50%;bottom:78px;transform:translate(-50%,14px);background:#1b2734;border:1px solid var(--line);color:var(--txt);font-size:13px;padding:10px 16px;border-radius:12px;opacity:0;pointer-events:none;transition:.18s;z-index:99;font-family:inherit}
 .toast.show{opacity:1;transform:translate(-50%,0)}
+/* ---------- طبقة الكلمات ---------- */
+.wd{cursor:pointer;border-radius:5px;padding:0 1px}
+.wd:active{background:rgba(70,220,160,.18)}
+.ws-back{position:fixed;inset:0;background:rgba(3,7,12,.66);display:flex;align-items:flex-end;justify-content:center;z-index:120;opacity:0;transition:.18s}
+.ws-back.show{opacity:1}
+.ws{width:100%;max-width:560px;max-height:82vh;overflow-y:auto;background:var(--card);border:1px solid var(--line);border-top-left-radius:20px;border-top-right-radius:20px;padding:18px 16px 26px;position:relative;transform:translateY(14px);transition:.2s}
+.ws-back.show .ws{transform:translateY(0)}
+.ws-close{position:absolute;top:12px;left:12px;background:transparent;border:0;color:var(--muted);font-size:18px;padding:6px;cursor:pointer}
+.ws-loading{margin:22px 0;text-align:center;color:var(--muted);font-size:13px}
+.ws-head{display:flex;align-items:center;gap:10px;justify-content:flex-start}
+.ws-word{font-size:26px;font-weight:800;color:var(--txt);text-align:left}
+.ws-ipa{margin:6px 0 2px;font-size:14px;color:var(--accent);direction:ltr;text-align:left}
+.ws-ar{margin:6px 0 10px;font-size:15.5px;line-height:1.7;color:var(--txt)}
+.ws-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.ws-h{margin:14px 0 7px;font-size:13px;color:var(--accent)}
+.ws-ex{display:flex;flex-direction:column;gap:9px}
+.ws-ex-row{background:#0d151d;border:1px solid var(--line);border-radius:12px;padding:10px 11px}
+.ws-ex-en{font-size:14px;color:var(--txt);text-align:left}
+.ws-ex-en b{color:var(--accent)}
+.ws-ex-ar{font-size:12.5px;color:#cbd8e5;margin-top:3px}
+.ws-ex-foot{display:flex;align-items:center;gap:9px;margin-top:7px}
+.ws-go{font-size:11.5px;color:var(--muted);text-decoration:none}
+.ws-hint{margin:14px 0 0;font-size:11.5px;color:var(--muted);line-height:1.7}

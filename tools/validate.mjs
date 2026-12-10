@@ -9,6 +9,7 @@ import { runInterviewValidation } from './validate-interview.mjs';
 import { runGrammarValidation } from './validate-grammar.mjs';
 import { runPronValidation } from './validate-pron.mjs';
 import { runReductionsValidation } from './validate-reductions.mjs';
+import { runWordsValidation } from './validate-words.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const index = JSON.parse(readFileSync(join(root, 'data/index.json'), 'utf8'));
@@ -63,9 +64,14 @@ const rd = runReductionsValidation(root);
 rd.errors.forEach(e => errors.push(e));
 rd.warnings.forEach(w => warnings.push(w));
 
+const wv = runWordsValidation(root);
+wv.errors.forEach(e => errors.push(e));
+wv.warnings.forEach(w => warnings.push(w));
+
 console.log(`\n${total} sentences in ${index.topics.length} topics, ${seenIds.size} unique ids`);
 console.log(`interview: ${iv.totalQ} questions + ${iv.totalP} phrases in ${iv.files} categories`);
 console.log(`grammar: ${gr.totalLessons} lessons, ${gr.totalExamples} examples, ${gr.totalQuiz} quiz questions`);
+console.log(`words: ${wv.defined} كلمة بمعنى من ${wv.total} كلمة في الجمل`);
 console.log(`pron: ${pr.pairs} sound pairs, ${pr.items} word pairs`);
 console.log(`reductions: ${rd.items} entries`);
 if (warnings.length) {

@@ -455,7 +455,7 @@ function renderHome() {
       </span>
       <span class="gc-arrow">›</span>
     </a>
-    <p class="sticky-note">اضغط على أي موضوع تشوف جمله. علامة ✓ معناها اتعلمتها، والنجمة تحفظها في المفضلة.</p>
+    <p class="sticky-note">اضغط على أي موضوع تشوف جمله. علامة ✓ معناها اتعلمتها، والنجمة تحفظها في المفضلة. وفي أي جملة، دوس على الكلمة الإنجليزية اللي مش عارفها يطلعلك معناها ونطقها.</p>
   `;
   const s = $('#homeSearch');
   s.addEventListener('input', () => {
@@ -519,7 +519,7 @@ function sentenceCard(s, topicId) {
   return `<article class="sent${learned ? ' learned' : ''}" data-id="${esc(s.id)}">
     <div class="sent-head">
       <div class="sent-txt" data-act="toggle">
-        <div class="en" dir="ltr">${esc(s.en)}</div>
+        <div class="en" dir="ltr">${wordify(s.en)}</div>
         <div class="ar">${esc(s.ar)}</div>
       </div>
       <div class="sent-actions">
@@ -574,6 +574,7 @@ function wireSentenceCards(root = document) {
         if (location.hash.startsWith('#/mine')) render();
         return;
       }
+      if (act === 'word') { openWordSheet(btn.dataset.w); return; }
       if (act === 'suspend') { suspendSentence(id); toast('شلناها من المراجعة'); render(); return; }
       if (act === 'unsuspend') { unsuspendSentence(id); toast('رجّعناها للمراجعة'); render(); return; }
       if (act === 'restart') { resetSentenceProgress(id); toast('هتبدأ من الأول'); render(); return; }
@@ -2457,6 +2458,78 @@ function renderMistakes() {
     state.review.fromMistakes = true;
     location.hash = '#/review';
   };
+}
+/* ---------- طبقة الكلمات ---------- */
+const POS_AR = { n: 'اسم', v: 'فعل', adj: 'صفة', adv: 'ظرف', pron: 'ضمير', prep: 'حرف جر', det: 'أداة', conj: 'رابط', aux: 'فعل مساعد', num: 'رقم', int: 'تعبير' };
+let wordsCache = null;
+function wordify(en) {
+  return esc(en).replace(/[A-Za-z]+(?:['’][A-Za-z]+)?/g, m =>
+    `<span class="wd" data-act="word" data-w="${esc(m.toLowerCase())}">${m}</span>`);
+}
+async function loadWords() {
+  if (wordsCache) return wordsCache;
+  try {
+    const res = await fetch('data/words.json', { cache: 'force-cache' });
+    wordsCache = await res.json();
+  } catch (e) { wordsCache = { words: {} }; }
+  return wordsCache;
+}
+function boldWord(text, w) {
+  return esc(text).replace(new RegExp(`\\b(${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\b`, 'gi'), '<b>$1</b>');
+}
+async function openWordSheet(raw) {
+  const w = String(raw || '').toLowerCase();
+  if (!w) return;
+  let sheet = document.getElementById('wordSheet');
+  if (!sheet) {
+    sheet = document.createElement('div');
+    sheet.id = 'wordSheet';
+    sheet.className = 'ws-back';
+    document.body.appendChild(sheet);
+  }
+  sheet.innerHTML = '<div class="ws"><p class="ws-loading">بيدوّر على الكلمة…</p></div>';
+  sheet.classList.add('show');
+  sheet.onclick = (e) => { if (e.target === sheet) closeWordSheet(); };
+  const data = await loadWords();
+  const e = (data.words || {})[w];
+  const defined = !!(e && e.ar);
+  const ex = (e && e.ex ? e.ex : []).map(id => findSentence(id)).filter(Boolean).slice(0, 3);
+  sheet.innerHTML = `<div class="ws" role="dialog" aria-label="معنى الكلمة">
+    <button class="ws-close" aria-label="اقفل">✕</button>
+    <div class="ws-head">
+      <span class="ws-word" dir="ltr">${esc(w)}</span>
+      <button class="mini play" id="wsPlay" aria-label="اسمع الكلمة" ${state.englishVoice ? '' : 'disabled'}>🔊</button>
+    </div>
+    ${defined ? `
+      <p class="ws-ipa" dir="ltr">${esc(e.ipa || '')}</p>
+      <p class="ws-ar">${esc(e.ar)}</p>
+      <div class="ws-tags">
+        ${e.pos ? `<span class="tag">${esc(POS_AR[e.pos] || e.pos)}</span>` : ''}
+        <span class="tag">اتكررت ${e.n} مرة في ${data.sentences || totalCount()} جملة</span>
+        ${e.base ? `<span class="tag mine">أصلها: ${esc(e.base)}</span>` : ''}
+      </div>` : `
+      <p class="ws-ar">الكلمة دي لسه مش في القاموس.${e ? ` اتكررت ${e.n} مرة.` : ''} بس دي أمثلتها من الجمل:</p>`}
+    ${ex.length ? `<h4 class="ws-h">أمثلة من التطبيق</h4>
+      <div class="ws-ex">${ex.map(s => `<div class="ws-ex-row">
+        <div class="ws-ex-en" dir="ltr">${boldWord(s.en, w)}</div>
+        <div class="ws-ex-ar">${esc(s.ar)}</div>
+        <div class="ws-ex-foot"><button class="mini play" data-wsay="${esc(s.id)}" aria-label="اسمع الجملة" ${state.englishVoice ? '' : 'disabled'}>🔊</button><a href="#/topic/${encodeURIComponent(s.topic)}" class="ws-go">الموضوع: ${esc(topicTitle(s.topic) || s.topic)} ›</a></div>
+      </div>`).join('')}</div>` : ''}
+    <p class="ws-hint">دوس على أي كلمة إنجليزية في أي جملة تشوف معناها ونطقها.${defined ? '' : ' القاموس بيزيد كل ما نضيف جمل.'}</p>
+  </div>`;
+  const close = sheet.querySelector('.ws-close');
+  if (close) close.onclick = closeWordSheet;
+  const play = sheet.querySelector('#wsPlay');
+  if (play) play.onclick = () => speak(w, play);
+  sheet.querySelectorAll('[data-wsay]').forEach(b => {
+    b.onclick = () => { const s = findSentence(b.dataset.wsay); if (s) speak(s.en, b); };
+  });
+}
+function closeWordSheet() {
+  const sheet = document.getElementById('wordSheet');
+  if (!sheet) return;
+  sheet.classList.remove('show');
+  setTimeout(() => { if (!sheet.classList.contains('show')) sheet.remove(); }, 220);
 }
 /* ---------- دروس النحو ---------- */
 async function loadGrammarIndex() {
