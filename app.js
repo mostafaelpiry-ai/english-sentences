@@ -263,6 +263,7 @@ function audioEl() {
   return state.audio.el;
 }
 async function loadAudioIndex() {
+  loadAudioManifest().catch(() => {});
   try {
     const res = await fetch('audio/index.json', { cache: 'no-cache' });
     const data = await res.json();
@@ -3763,6 +3764,120 @@ async function renderPractice() {
   };
 }
 
+/* ---------- تنزيل الصوت كامل أوفلاين ---------- */
+const AUDIO_DL_CACHE = 'eng6k-audio';
+async function loadAudioManifest() {
+  if (state.audio.manifest) return state.audio.manifest;
+  try {
+    const r = await fetch('audio/manifest.json', { cache: 'no-cache' });
+    const d = await r.json();
+    state.audio.manifest = Array.isArray(d.clips) ? d.clips : [];
+    state.audio.manifestBytes = d.bytesPerVoice || {};
+  } catch (e) { state.audio.manifest = []; }
+  return state.audio.manifest;
+}
+function fmtMB(bytes) {
+  const mb = (bytes || 0) / 1048576;
+  return (mb >= 100 ? Math.round(mb) : Math.round(mb * 10) / 10) + ' ميجا';
+}
+async function countVoiceCached(v) {
+  try {
+    const c = await caches.open(AUDIO_DL_CACHE);
+    const ks = await c.keys();
+    return ks.filter(r => r.url.includes('/audio/' + v + '/')).length;
+  } catch (e) { return 0; }
+}
+async function renderVoiceOffline() {
+  const box = $('#voiceOffline');
+  if (!box) return;
+  const v = state.settings.appVoice;
+  const vs = (state.audio.voices || []).find(x => x.id === v);
+  if (!v || !vs) {
+    box.innerHTML = '<p class="hint">اختر صوت من التطبيق الأول، وبعدها تقدر تنزّله كله يشتغل من غير نت.</p>';
+    return;
+  }
+  const dl = state.audio.dl;
+  if (dl && dl.voice === v && dl.running) {
+    const pct = Math.round((dl.done / dl.total) * 100);
+    box.innerHTML = `<div class="off-row"><b>بننزّل صوت ${esc(vs.name)}…</b><span>${dl.done} من ${dl.total}</span></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <p class="hint">${fmtMB(dl.bytes)} نزلوا لحد دلوقتي. سيب التطبيق مفتوح لحد ما يخلص.</p>
+      <button class="btn ghost" id="voiceOfflinePause">وقّف مؤقت</button>`;
+    const pz = $('#voiceOfflinePause');
+    if (pz) pz.onclick = () => { state.audio.dl.running = false; };
+    return;
+  }
+  const clips = await loadAudioManifest();
+  const total = clips.length || vs.count || 0;
+  const have = await countVoiceCached(v);
+  if (total && have >= total) {
+    box.innerHTML = `<div class="off-row"><b>✓ صوت ${esc(vs.name)} كامل على الجهاز</b><span>${have} مقطع</span></div>
+      <p class="hint">كل الجمل بتشتغل من غير نت بالصوت ده.</p>
+      <button class="btn ghost" id="voiceOfflineClear">امسح الصوت المنزّل</button>`;
+    const clr = $('#voiceOfflineClear');
+    if (clr) clr.onclick = () => clearVoiceOffline(v);
+    return;
+  }
+  const size = fmtMB((state.audio.manifestBytes || {})[v] || vs.bytes || 0);
+  box.innerHTML = `<p class="hint">الجمل اللي سمعتها بتتخزن لوحدها وبتشتغل من غير نت. لو عايز <b>كل</b> الجمل تشتغل من غير نت، نزّل الصوت كله مرة واحدة.</p>
+    <button class="btn" id="voiceOfflineStart">${have ? 'كمّل تنزيل صوت ' + esc(vs.name) + ' (' + size + ')' : 'نزّل صوت ' + esc(vs.name) + ' كامل (' + size + ')'}</button>
+    ${have && total ? '<p class="hint">نزّلت ' + have + ' من ' + total + ' مقطع لحد دلوقتي.</p>' : ''}`;
+  const st = $('#voiceOfflineStart');
+  if (st) st.onclick = () => downloadVoiceOffline(v);
+}
+async function downloadVoiceOffline(v) {
+  const clips = await loadAudioManifest();
+  if (!clips.length) { alert('مش قادر أحمّل قائمة المقاطع. اتأكد إنك على النت وافتح التطبيق تاني.'); return; }
+  try { if (navigator.storage && navigator.storage.persist) await navigator.storage.persist(); } catch (e) {}
+  const ext = state.audio.ext || 'm4a';
+  const urls = clips.map(c => 'audio/' + v + '/' + c.replace(/\.m4a$/, '.' + ext));
+  state.audio.dl = { voice: v, done: 0, total: urls.length, bytes: 0, fail: 0, running: true };
+  renderVoiceOffline();
+  let i = 0;
+  const cache = await caches.open(AUDIO_DL_CACHE);
+  const one = async () => {
+    while (i < urls.length && state.audio.dl.running) {
+      const u = urls[i++];
+      try {
+        const hit = await cache.match(u);
+        if (hit) {
+          state.audio.dl.bytes += Number(hit.headers.get('content-length') || 0);
+        } else {
+          const res = await fetch(u, { cache: 'reload', headers: { 'x-offline-dl': '1' } });
+          if (res && res.status === 200) {
+            state.audio.dl.bytes += Number(res.headers.get('content-length') || 0);
+            await cache.put(u, res.clone());
+          } else { state.audio.dl.fail++; }
+        }
+      } catch (e) { state.audio.dl.fail++; }
+      state.audio.dl.done++;
+      if (state.audio.dl.done % 8 === 0 || state.audio.dl.done === urls.length) renderVoiceOffline();
+    }
+  };
+  await Promise.all([one(), one(), one(), one()]);
+  const dl = state.audio.dl;
+  dl.running = false;
+  if (dl.fail === 0 && dl.done >= dl.total) {
+    state.settings.offlineVoice = state.settings.offlineVoice || {};
+    state.settings.offlineVoice[v] = true;
+    saveSettings();
+  }
+  renderVoiceOffline();
+  if (dl.fail) alert('نزل ' + (dl.total - dl.fail) + ' مقطع، و' + dl.fail + ' فشلوا. جرّب تاني والناقص هيكمّل.');
+}
+async function clearVoiceOffline(v) {
+  if (!confirm('نمسح الصوت المنزّل لصوت ' + v + '؟ هيرجع يتنزّل تاني لو عايز.')) return;
+  try {
+    const c = await caches.open(AUDIO_DL_CACHE);
+    const ks = await c.keys();
+    for (const r of ks) if (r.url.includes('/audio/' + v + '/')) await c.delete(r);
+  } catch (e) {}
+  state.settings.offlineVoice = state.settings.offlineVoice || {};
+  delete state.settings.offlineVoice[v];
+  saveSettings();
+  renderVoiceOffline();
+}
+
 function renderAppVoices() {
   const box = $('#appVoiceList');
   if (!box) return;
@@ -3791,6 +3906,7 @@ function renderAppVoices() {
       state.settings.appVoice = b.getAttribute('data-pick') || '';
       saveSettings();
       renderAppVoices();
+      renderVoiceOffline();
     };
   });
   box.querySelectorAll('[data-play]').forEach(b => {
@@ -3799,6 +3915,7 @@ function renderAppVoices() {
       playClip(`audio/${v}/greetings/greetings-001.${state.audio.ext || 'm4a'}`, '', b, 1);
     };
   });
+  renderVoiceOffline();
 }
 
 /* ---------- settings ---------- */
@@ -3814,7 +3931,7 @@ function wireSettings() {
     $('#levelSelect').value = state.settings.level || 'all';
     $('#rateVal').textContent = state.settings.rate.toFixed(1) + '×';
     $('#voiceHint').textContent = state.settings.appVoice
-      ? 'بتسمع أصوات التطبيق الجاهزة. صوت الجهاز بيشتغل تلقائي لو ملف الصوت مش موجود (مثلاً أول مرة بدون نت).'
+      ? 'بتسمع أصوات التطبيق الجاهزة. الجملة بتتخزن أول مرة تتشغّل وبتشتغل بعدها من غير نت؛ لو عايز كل الجمل أوفلاين نزّل الصوت من تحت. صوت الجهاز بيشتغل بديل لو الملف مش موجود.'
       : (state.englishVoice
         ? 'اخترت صوت الجهاز، فالنطق بييجي منه ومش طبيعي زي أصوات التطبيق.'
         : 'مفيش صوت إنجليزي متثبّت على الجهاز، فزرار الصوت مقفول. ' + voiceInstallSteps());

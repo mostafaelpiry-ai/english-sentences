@@ -1,5 +1,5 @@
-const CACHE = 'eng6k-v44';
-const SHELL = ['./', './index.html', './styles.css?v=20261210ap', './app.js?v=20261210ap', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './data/words.json',
+const CACHE = 'eng6k-v47';
+const SHELL = ['./', './index.html', './styles.css?v=20261210as', './app.js?v=20261210as', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './audio/manifest.json', './data/words.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
@@ -56,17 +56,25 @@ self.addEventListener('fetch', (e) => {
     return;
   }
 
-  // مقاطع الصوت: من الكاش أول مرة تتشغّل، وبعد كده بتشتغل أوفلاين
+  // مقاطع الصوت: كاش التنزيل الكامل الأول، بعدين كاش أول تشغيل، بعدين النت
   if (url.pathname.includes('/audio/')) {
-    e.respondWith(
-      caches.open(CACHE).then(async (cache) => {
-        const hit = await cache.match(req);
-        if (hit) return hit;
-        const res = await fetch(req);
-        if (res && res.ok) cache.put(req, res.clone());
-        return res;
-      }).catch(() => Response.error())
-    );
+    e.respondWith((async () => {
+      // طلب تنزيل كامل من الإعدادات: متخزّنوش هنا، التطبيق بيحفظه في كاش منفصل
+      if (req.headers.get('x-offline-dl')) return fetch(req);
+      const key = new Request(url.origin + url.pathname);
+      const dl = await caches.open('eng6k-audio');
+      const hitDl = await dl.match(key);
+      if (hitDl) return hitDl;
+      const cache = await caches.open(CACHE);
+      const hit = await cache.match(key);
+      if (hit) return hit;
+      const res = await fetch(key);
+      if (res && res.status === 200) {
+        const copy = res.clone();
+        cache.put(key, copy).catch(() => {});
+      }
+      return res;
+    })().catch(() => Response.error()));
     return;
   }
 

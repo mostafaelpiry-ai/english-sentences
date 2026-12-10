@@ -534,3 +534,10 @@ input[type=range]{accent-color:var(--accent)}
 .voice-pick .vdesc{font-size:12px;color:var(--muted,#8b93a7)}
 .voice-play{flex:0 0 44px;box-sizing:border-box;border-radius:12px;border:1px solid #2a3040;background:#20262f;color:inherit;font-size:16px}
 .voice-play.on{border-color:var(--green,#3ddc97);color:var(--green,#3ddc97)}
+
+/* صندوق تنزيل الصوت أوفلاين */
+.offline-box{margin-top:10px;display:flex;flex-direction:column;gap:8px}
+.offline-box .off-row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--muted,#8b93a7)}
+.offline-box .off-row b{color:var(--txt);font-size:14px}
+.offline-box .btn{width:100%}
+.offline-box .hint{margin:0;font-size:12px;line-height:1.6;color:var(--muted,#8b93a7)}
