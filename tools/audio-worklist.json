@@ -11465,6 +11465,206 @@
   "text": "I'd love to, but I already have plans."
  },
  {
+  "id": "social-081",
+  "topic": "social",
+  "text": "Meet my friend Ahmed."
+ },
+ {
+  "id": "social-082",
+  "topic": "social",
+  "text": "I am happy to see you."
+ },
+ {
+  "id": "social-083",
+  "topic": "social",
+  "text": "Come inside, it is cold."
+ },
+ {
+  "id": "social-084",
+  "topic": "social",
+  "text": "Please take a seat."
+ },
+ {
+  "id": "social-085",
+  "topic": "social",
+  "text": "We are friends."
+ },
+ {
+  "id": "social-086",
+  "topic": "social",
+  "text": "He is my brother."
+ },
+ {
+  "id": "social-087",
+  "topic": "social",
+  "text": "She is my sister."
+ },
+ {
+  "id": "social-088",
+  "topic": "social",
+  "text": "I have two children."
+ },
+ {
+  "id": "social-089",
+  "topic": "social",
+  "text": "My father is old."
+ },
+ {
+  "id": "social-090",
+  "topic": "social",
+  "text": "My mother is a teacher."
+ },
+ {
+  "id": "social-091",
+  "topic": "social",
+  "text": "I love my family."
+ },
+ {
+  "id": "social-092",
+  "topic": "social",
+  "text": "Happy birthday!"
+ },
+ {
+  "id": "social-093",
+  "topic": "social",
+  "text": "Congratulations!"
+ },
+ {
+  "id": "social-094",
+  "topic": "social",
+  "text": "I am sorry."
+ },
+ {
+  "id": "social-095",
+  "topic": "social",
+  "text": "It is not a problem."
+ },
+ {
+  "id": "social-096",
+  "topic": "social",
+  "text": "It was nice to meet you."
+ },
+ {
+  "id": "social-097",
+  "topic": "social",
+  "text": "Welcome to our home."
+ },
+ {
+  "id": "social-098",
+  "topic": "social",
+  "text": "This is my house."
+ },
+ {
+  "id": "social-099",
+  "topic": "social",
+  "text": "The food is ready."
+ },
+ {
+  "id": "social-100",
+  "topic": "social",
+  "text": "Please eat with us."
+ },
+ {
+  "id": "social-101",
+  "topic": "social",
+  "text": "I like your dress."
+ },
+ {
+  "id": "social-102",
+  "topic": "social",
+  "text": "You look nice."
+ },
+ {
+  "id": "social-103",
+  "topic": "social",
+  "text": "We are very happy."
+ },
+ {
+  "id": "social-104",
+  "topic": "social",
+  "text": "I think about my family."
+ },
+ {
+  "id": "social-105",
+  "topic": "social",
+  "text": "Call me tonight."
+ },
+ {
+  "id": "social-106",
+  "topic": "social",
+  "text": "I will come at seven."
+ },
+ {
+  "id": "social-107",
+  "topic": "social",
+  "text": "The party is at my house."
+ },
+ {
+  "id": "social-108",
+  "topic": "social",
+  "text": "My friend is getting married."
+ },
+ {
+  "id": "social-109",
+  "topic": "social",
+  "text": "I have a gift for you."
+ },
+ {
+  "id": "social-110",
+  "topic": "social",
+  "text": "Thank you for coming."
+ },
+ {
+  "id": "social-111",
+  "topic": "social",
+  "text": "Let us go together."
+ },
+ {
+  "id": "social-112",
+  "topic": "social",
+  "text": "He is a good man."
+ },
+ {
+  "id": "social-113",
+  "topic": "social",
+  "text": "She is my best friend."
+ },
+ {
+  "id": "social-114",
+  "topic": "social",
+  "text": "We eat and talk."
+ },
+ {
+  "id": "social-115",
+  "topic": "social",
+  "text": "My cousin lives near me."
+ },
+ {
+  "id": "social-116",
+  "topic": "social",
+  "text": "I am busy this evening."
+ },
+ {
+  "id": "social-117",
+  "topic": "social",
+  "text": "Goodbye, see you soon."
+ },
+ {
+  "id": "social-118",
+  "topic": "social",
+  "text": "Come and visit us."
+ },
+ {
+  "id": "social-119",
+  "topic": "social",
+  "text": "I am glad you came."
+ },
+ {
+  "id": "social-120",
+  "topic": "social",
+  "text": "We are neighbours."
+ },
+ {
   "id": "sports-001",
   "topic": "sports",
   "text": "Do you play football on Fridays?"
@@ -11863,6 +12063,206 @@
   "id": "sports-080",
   "topic": "sports",
   "text": "Sports help me clear my head."
+ },
+ {
+  "id": "sports-081",
+  "topic": "sports",
+  "text": "I play football."
+ },
+ {
+  "id": "sports-082",
+  "topic": "sports",
+  "text": "I like swimming."
+ },
+ {
+  "id": "sports-083",
+  "topic": "sports",
+  "text": "He runs every day."
+ },
+ {
+  "id": "sports-084",
+  "topic": "sports",
+  "text": "The ball is big."
+ },
+ {
+  "id": "sports-085",
+  "topic": "sports",
+  "text": "We play on Friday."
+ },
+ {
+  "id": "sports-086",
+  "topic": "sports",
+  "text": "My team is good."
+ },
+ {
+  "id": "sports-087",
+  "topic": "sports",
+  "text": "He is very fast."
+ },
+ {
+  "id": "sports-088",
+  "topic": "sports",
+  "text": "I am tired now."
+ },
+ {
+  "id": "sports-089",
+  "topic": "sports",
+  "text": "The game is over."
+ },
+ {
+  "id": "sports-090",
+  "topic": "sports",
+  "text": "I watch football on TV."
+ },
+ {
+  "id": "sports-091",
+  "topic": "sports",
+  "text": "We won today."
+ },
+ {
+  "id": "sports-092",
+  "topic": "sports",
+  "text": "She plays tennis."
+ },
+ {
+  "id": "sports-093",
+  "topic": "sports",
+  "text": "My shoes are old."
+ },
+ {
+  "id": "sports-094",
+  "topic": "sports",
+  "text": "I swim in the sea."
+ },
+ {
+  "id": "sports-095",
+  "topic": "sports",
+  "text": "He kicks the ball."
+ },
+ {
+  "id": "sports-096",
+  "topic": "sports",
+  "text": "I walk to the gym."
+ },
+ {
+  "id": "sports-097",
+  "topic": "sports",
+  "text": "Let us play."
+ },
+ {
+  "id": "sports-098",
+  "topic": "sports",
+  "text": "I am the winner."
+ },
+ {
+  "id": "sports-099",
+  "topic": "sports",
+  "text": "My leg hurts."
+ },
+ {
+  "id": "sports-100",
+  "topic": "sports",
+  "text": "The match starts now."
+ },
+ {
+  "id": "sports-101",
+  "topic": "sports",
+  "text": "He plays well."
+ },
+ {
+  "id": "sports-102",
+  "topic": "sports",
+  "text": "I like this game."
+ },
+ {
+  "id": "sports-103",
+  "topic": "sports",
+  "text": "We are a good team."
+ },
+ {
+  "id": "sports-104",
+  "topic": "sports",
+  "text": "I walk every evening."
+ },
+ {
+  "id": "sports-105",
+  "topic": "sports",
+  "text": "The gym is near."
+ },
+ {
+  "id": "sports-106",
+  "topic": "sports",
+  "text": "I drink water after the game."
+ },
+ {
+  "id": "sports-107",
+  "topic": "sports",
+  "text": "My friend plays basketball."
+ },
+ {
+  "id": "sports-108",
+  "topic": "sports",
+  "text": "I am not good at running."
+ },
+ {
+  "id": "sports-109",
+  "topic": "sports",
+  "text": "The coach is here."
+ },
+ {
+  "id": "sports-110",
+  "topic": "sports",
+  "text": "I rest on Sunday."
+ },
+ {
+  "id": "sports-111",
+  "topic": "sports",
+  "text": "He scores a goal."
+ },
+ {
+  "id": "sports-112",
+  "topic": "sports",
+  "text": "We sit and watch."
+ },
+ {
+  "id": "sports-113",
+  "topic": "sports",
+  "text": "I want to play tennis."
+ },
+ {
+  "id": "sports-114",
+  "topic": "sports",
+  "text": "The ticket is cheap."
+ },
+ {
+  "id": "sports-115",
+  "topic": "sports",
+  "text": "My son likes football."
+ },
+ {
+  "id": "sports-116",
+  "topic": "sports",
+  "text": "I go home after the match."
+ },
+ {
+  "id": "sports-117",
+  "topic": "sports",
+  "text": "He is a strong player."
+ },
+ {
+  "id": "sports-118",
+  "topic": "sports",
+  "text": "I sleep well after sports."
+ },
+ {
+  "id": "sports-119",
+  "topic": "sports",
+  "text": "Sports are fun."
+ },
+ {
+  "id": "sports-120",
+  "topic": "sports",
+  "text": "The team is ready."
  },
  {
   "id": "technology-001",

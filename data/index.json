@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2947,
+  "total": 3027,
   "topics": [
     {
       "id": "greetings",
@@ -269,10 +269,11 @@
       "titleEn": "Social situations",
       "icon": "🎉",
       "file": "data/social.json",
-      "count": 80,
+      "count": 120,
       "levels": {
         "A2": 40,
-        "B1": 40
+        "B1": 40,
+        "A1": 40
       }
     },
     {
@@ -281,10 +282,11 @@
       "titleEn": "Sports",
       "icon": "⚽",
       "file": "data/sports.json",
-      "count": 80,
+      "count": 120,
       "levels": {
         "A2": 40,
-        "B1": 40
+        "B1": 40,
+        "A1": 40
       }
     },
     {

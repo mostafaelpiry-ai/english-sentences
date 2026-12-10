@@ -802,6 +802,406 @@
       "grammar": "help + مفعول + فعل.",
       "usage": "ليه بتحب الرياضة.",
       "level": "B1"
+    },
+    {
+      "id": "sports-081",
+      "en": "I play football.",
+      "ar": "بلعب كورة.",
+      "ipa": "/aɪ pleɪ ˈfʊtbɔl/",
+      "pron": "football فيها /fʊt/.",
+      "grammar": "play + رياضة = بلعب.",
+      "usage": "في الكلام عن نفسك.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-082",
+      "en": "I like swimming.",
+      "ar": "بحب العوم.",
+      "ipa": "/aɪ laɪk ˈswɪmɪŋ/",
+      "pron": "swimming فيها /sw/.",
+      "grammar": "like + فعل + ing = بحب حاجة.",
+      "usage": "في الكلام عن هوايتك.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-083",
+      "en": "He runs every day.",
+      "ar": "هو بيجري كل يوم.",
+      "ipa": "/hi rʌnz ˈɛvri deɪ/",
+      "pron": "runs آخرها /nz/.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "في الكلام عن روتينه.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-084",
+      "en": "The ball is big.",
+      "ar": "الكورة كبيرة.",
+      "ipa": "/ðə bɔl ɪz bɪɡ/",
+      "pron": "ball فيها /ɔ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتلعب.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-085",
+      "en": "We play on Friday.",
+      "ar": "بنلعب يوم الجمعة.",
+      "ipa": "/wi pleɪ ɑn ˈfraɪdeɪ/",
+      "pron": "on + اليوم = يوم كذا.",
+      "grammar": "on + اليوم = يوم كذا.",
+      "usage": "وانت بتحدد ميعاد.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-086",
+      "en": "My team is good.",
+      "ar": "فريقي كويس.",
+      "ipa": "/maɪ tim ɪz ɡʊd/",
+      "pron": "team فيها /i/ ممدودة.",
+      "grammar": "my + اسم + is + صفة.",
+      "usage": "في الكلام عن فريقك.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-087",
+      "en": "He is very fast.",
+      "ar": "هو سريع أوي.",
+      "ipa": "/hi ɪz ˈvɛri fæst/",
+      "pron": "fast فيها /æ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتشجع.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-088",
+      "en": "I am tired now.",
+      "ar": "أنا تعبان دلوقتي.",
+      "ipa": "/aɪ æm ˈtaɪərd naʊ/",
+      "pron": "tired فيها /aɪər/.",
+      "grammar": "I am + صفة = أنا كذا.",
+      "usage": "بعد التمرين.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-089",
+      "en": "The game is over.",
+      "ar": "الماتش خلص.",
+      "ipa": "/ðə ɡeɪm ɪz ˈoʊvər/",
+      "pron": "over فيها /oʊ/.",
+      "grammar": "is over = خلص.",
+      "usage": "بعد الماتش.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-090",
+      "en": "I watch football on TV.",
+      "ar": "بتفرج على الكورة في التليفزيون.",
+      "ipa": "/aɪ wɑtʃ ˈfʊtbɔl ɑn ˌtiˈvi/",
+      "pron": "TV بتنطق تي ڤي.",
+      "grammar": "watch + حاجة + on TV.",
+      "usage": "في البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-091",
+      "en": "We won today.",
+      "ar": "كسبنا النهاردة.",
+      "ipa": "/wi wʌn təˈdeɪ/",
+      "pron": "won بتنطق زي one.",
+      "grammar": "won = كسب (ماضي).",
+      "usage": "بعد الماتش.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-092",
+      "en": "She plays tennis.",
+      "ar": "هي بتلعب تنس.",
+      "ipa": "/ʃi pleɪz ˈtɛnɪs/",
+      "pron": "tennis فيها /tɛn/.",
+      "grammar": "she + فعل + s = هي بتعمل.",
+      "usage": "في الكلام عن حد.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-093",
+      "en": "My shoes are old.",
+      "ar": "جزمة اللعب بتاعتي قديمة.",
+      "ipa": "/maɪ ʃuz ɑr oʊld/",
+      "pron": "shoes فيها /ʃuz/.",
+      "grammar": "my + جمع + are + صفة.",
+      "usage": "قبل ما تلعب.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-094",
+      "en": "I swim in the sea.",
+      "ar": "بعوم في البحر.",
+      "ipa": "/aɪ swɪm ɪn ðə si/",
+      "pron": "sea فيها /si/ ممدودة.",
+      "grammar": "in the + مكان = في المكان.",
+      "usage": "في الصيف.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-095",
+      "en": "He kicks the ball.",
+      "ar": "هو بيرفس الكورة.",
+      "ipa": "/hi kɪks ðə bɔl/",
+      "pron": "kicks آخرها /ks/.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "وانت بتشجع.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-096",
+      "en": "I walk to the gym.",
+      "ar": "بروح الجيم مشي.",
+      "ipa": "/aɪ wɔk tu ðə dʒɪm/",
+      "pron": "walk فيها /wɔk/.",
+      "grammar": "walk to + مكان = بروح مشي.",
+      "usage": "قبل التمرين.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-097",
+      "en": "Let us play.",
+      "ar": "خلينا نلعب.",
+      "ipa": "/lɛt ʌs pleɪ/",
+      "pron": "Let us = خلينا.",
+      "grammar": "Let us + فعل = خلينا.",
+      "usage": "لما تجمعوا فريق.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-098",
+      "en": "I am the winner.",
+      "ar": "أنا اللي كسبت.",
+      "ipa": "/aɪ æm ðə ˈwɪnər/",
+      "pron": "winner الضغط على wɪn.",
+      "grammar": "the + اسم = الحاجة المحددة.",
+      "usage": "بعد اللعب.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-099",
+      "en": "My leg hurts.",
+      "ar": "رجلي بتوجعني.",
+      "ipa": "/maɪ lɛɡ hɜrts/",
+      "pron": "leg فيها /lɛɡ/.",
+      "grammar": "my + عضو + hurts = بيوجعني.",
+      "usage": "بعد التمرين.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-100",
+      "en": "The match starts now.",
+      "ar": "الماتش بيبدأ دلوقتي.",
+      "ipa": "/ðə mætʃ stɑrts naʊ/",
+      "pron": "starts آخرها /ts/.",
+      "grammar": "it + فعل + s = هو بيعمل.",
+      "usage": "قبل الماتش.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-101",
+      "en": "He plays well.",
+      "ar": "هو بيلعب حلو.",
+      "ipa": "/hi pleɪz wɛl/",
+      "pron": "well فيها /wɛl/.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "في الكلام عن لاعب.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-102",
+      "en": "I like this game.",
+      "ar": "بحب اللعبة دي.",
+      "ipa": "/aɪ laɪk ðɪs ɡeɪm/",
+      "pron": "game فيها /eɪ/.",
+      "grammar": "like this + اسم = بحب الحاجة دي.",
+      "usage": "وانت بتلعب.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-103",
+      "en": "We are a good team.",
+      "ar": "إحنا فريق كويس.",
+      "ipa": "/wi ɑr ə ɡʊd tim/",
+      "pron": "team فيها /tim/.",
+      "grammar": "we are a + صفة + اسم.",
+      "usage": "في الكلام عن فريقك.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-104",
+      "en": "I walk every evening.",
+      "ar": "بمشي كل ليلة.",
+      "ipa": "/aɪ wɔk ˈɛvri ˈivnɪŋ/",
+      "pron": "walk فيها /wɔk/.",
+      "grammar": "every + وقت = كل مدة.",
+      "usage": "في روتينك.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-105",
+      "en": "The gym is near.",
+      "ar": "الجيم قريب.",
+      "ipa": "/ðə dʒɪm ɪz nɪr/",
+      "pron": "gym فيها /dʒ/.",
+      "grammar": "is + صفة = المكان صفة.",
+      "usage": "وانت بتدور على جيم.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-106",
+      "en": "I drink water after the game.",
+      "ar": "بشرب مية بعد الماتش.",
+      "ipa": "/aɪ drɪŋk ˈwɔtər ˈæftər ðə ɡeɪm/",
+      "pron": "after فيها /æf/.",
+      "grammar": "after + حاجة = بعد الحاجة.",
+      "usage": "بعد المجهود.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-107",
+      "en": "My friend plays basketball.",
+      "ar": "صاحبي بيلعب باسكت.",
+      "ipa": "/maɪ frɛnd pleɪz ˈbæskɪtbɔl/",
+      "pron": "basketball الضغط على bæs.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "في الكلام عن حد.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-108",
+      "en": "I am not good at running.",
+      "ar": "أنا مش شاطر في الجري.",
+      "ipa": "/aɪ æm nɑt ɡʊd ət ˈrʌnɪŋ/",
+      "pron": "good at = شاطر في.",
+      "grammar": "good at + فعل + ing.",
+      "usage": "وانت بتتكلم عن نفسك.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-109",
+      "en": "The coach is here.",
+      "ar": "المدرب هنا.",
+      "ipa": "/ðə koʊtʃ ɪz hɪr/",
+      "pron": "coach فيها /tʃ/.",
+      "grammar": "is here = موجود هنا.",
+      "usage": "قبل التمرين.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-110",
+      "en": "I rest on Sunday.",
+      "ar": "بستريح يوم الحد.",
+      "ipa": "/aɪ rɛst ɑn ˈsʌndeɪ/",
+      "pron": "rest فيها /rɛst/.",
+      "grammar": "on + اليوم = يوم كذا.",
+      "usage": "في جدولك.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-111",
+      "en": "He scores a goal.",
+      "ar": "هو بيسجل جون.",
+      "ipa": "/hi skɔrz ə ɡoʊl/",
+      "pron": "scores فيها /sk/.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "في الماتش.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-112",
+      "en": "We sit and watch.",
+      "ar": "بنقعد نتفرج.",
+      "ipa": "/wi sɪt ænd wɑtʃ/",
+      "pron": "watch فيها /tʃ/.",
+      "grammar": "and = و.",
+      "usage": "وانتوا بتتفرجوا.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-113",
+      "en": "I want to play tennis.",
+      "ar": "عايز ألعب تنس.",
+      "ipa": "/aɪ wɑnt tu pleɪ ˈtɛnɪs/",
+      "pron": "tennis فيها /tɛn/.",
+      "grammar": "want to + فعل = عايز أعمل.",
+      "usage": "وانت بتختار رياضة.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-114",
+      "en": "The ticket is cheap.",
+      "ar": "التذكرة رخيصة.",
+      "ipa": "/ðə ˈtɪkɪt ɪz tʃip/",
+      "pron": "ticket فيها /tɪk/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "قبل الماتش.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-115",
+      "en": "My son likes football.",
+      "ar": "ابني بيحب الكورة.",
+      "ipa": "/maɪ sʌn laɪks ˈfʊtbɔl/",
+      "pron": "likes آخرها /ks/.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "في الكلام عن عيلتك.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-116",
+      "en": "I go home after the match.",
+      "ar": "بروح البيت بعد الماتش.",
+      "ipa": "/aɪ ɡoʊ hoʊm ˈæftər ðə mætʃ/",
+      "pron": "match آخرها /tʃ/.",
+      "grammar": "after + حاجة = بعد الحاجة.",
+      "usage": "بعد الماتش.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-117",
+      "en": "He is a strong player.",
+      "ar": "هو لاعب قوي.",
+      "ipa": "/hi ɪz ə strɔŋ ˈpleɪər/",
+      "pron": "strong فيها /str/.",
+      "grammar": "he is a + صفة + اسم.",
+      "usage": "في الكلام عن لاعب.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-118",
+      "en": "I sleep well after sports.",
+      "ar": "بنام كويس بعد الرياضة.",
+      "ipa": "/aɪ slip wɛl ˈæftər spɔrts/",
+      "pron": "sports آخرها /ts/.",
+      "grammar": "after + حاجة = بعد الحاجة.",
+      "usage": "بالليل.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-119",
+      "en": "Sports are fun.",
+      "ar": "الرياضة ممتعة.",
+      "ipa": "/spɔrts ɑr fʌn/",
+      "pron": "fun فيها /fʌn/.",
+      "grammar": "are + صفة = الجمع صفة.",
+      "usage": "في أي كلام عن الرياضة.",
+      "level": "A1"
+    },
+    {
+      "id": "sports-120",
+      "en": "The team is ready.",
+      "ar": "الفريق جاهز.",
+      "ipa": "/ðə tim ɪz ˈrɛdi/",
+      "pron": "ready فيها /rɛd/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "قبل الماتش.",
+      "level": "A1"
     }
   ]
 }

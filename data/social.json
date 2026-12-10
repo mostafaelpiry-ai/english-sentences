@@ -802,6 +802,406 @@
       "grammar": "I'd love to = نفسي.",
       "usage": "رفض مؤدب مع سبب.",
       "level": "B1"
+    },
+    {
+      "id": "social-081",
+      "en": "Meet my friend Ahmed.",
+      "ar": "اتعرف على صاحبي أحمد.",
+      "ipa": "/mit maɪ frɛnd ˈɑmɛd/",
+      "pron": "Meet فيها /mit/.",
+      "grammar": "Meet my + حد = اتعرف على.",
+      "usage": "وانت بتعرف حد على حد.",
+      "level": "A1"
+    },
+    {
+      "id": "social-082",
+      "en": "I am happy to see you.",
+      "ar": "أنا مبسوط إنك جيت.",
+      "ipa": "/aɪ æm ˈhæpi tu si ju/",
+      "pron": "happy فيها /hæp/.",
+      "grammar": "happy to + فعل = مبسوط إن.",
+      "usage": "لما تستقبل حد.",
+      "level": "A1"
+    },
+    {
+      "id": "social-083",
+      "en": "Come inside, it is cold.",
+      "ar": "اتفضل ادخل، الجو ساقع.",
+      "ipa": "/kʌm ɪnˈsaɪd ɪt ɪz koʊld/",
+      "pron": "inside فيها /aɪ/.",
+      "grammar": "it is + صفة = الجو كذا.",
+      "usage": "على باب البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "social-084",
+      "en": "Please take a seat.",
+      "ar": "اتفضل خد مكان.",
+      "ipa": "/pliz teɪk ə sit/",
+      "pron": "seat فيها /si/ ممدودة.",
+      "grammar": "Please + فعل = لو سمحت اعمل.",
+      "usage": "لما الضيف يدخل.",
+      "level": "A1"
+    },
+    {
+      "id": "social-085",
+      "en": "We are friends.",
+      "ar": "إحنا أصحاب.",
+      "ipa": "/wi ɑr frɛndz/",
+      "pron": "friends آخرها /dz/.",
+      "grammar": "we are + اسم = إحنا كذا.",
+      "usage": "في الكلام عن نفسك.",
+      "level": "A1"
+    },
+    {
+      "id": "social-086",
+      "en": "He is my brother.",
+      "ar": "ده أخويا.",
+      "ipa": "/hi ɪz maɪ ˈbrʌðər/",
+      "pron": "brother فيها /ʌ/.",
+      "grammar": "he is my + حد = ده أخويا.",
+      "usage": "لما تعرف حد على أهلك.",
+      "level": "A1"
+    },
+    {
+      "id": "social-087",
+      "en": "She is my sister.",
+      "ar": "دي أختي.",
+      "ipa": "/ʃi ɪz maɪ ˈsɪstər/",
+      "pron": "sister فيها /sɪs/.",
+      "grammar": "she is my + حد = دي أختي.",
+      "usage": "لما تعرف حد على أهلك.",
+      "level": "A1"
+    },
+    {
+      "id": "social-088",
+      "en": "I have two children.",
+      "ar": "عندي طفلين.",
+      "ipa": "/aɪ hæv tu ˈtʃɪldrən/",
+      "pron": "children جمع child.",
+      "grammar": "I have + رقم + اسم = عندي عدد.",
+      "usage": "في الكلام عن عيلتك.",
+      "level": "A1"
+    },
+    {
+      "id": "social-089",
+      "en": "My father is old.",
+      "ar": "أبويا كبير في السن.",
+      "ipa": "/maɪ ˈfɑðər ɪz oʊld/",
+      "pron": "father فيها /ɑ/.",
+      "grammar": "my + اسم + is + صفة.",
+      "usage": "في الكلام عن أهلك.",
+      "level": "A1"
+    },
+    {
+      "id": "social-090",
+      "en": "My mother is a teacher.",
+      "ar": "أمي مدرّسة.",
+      "ipa": "/maɪ ˈmʌðər ɪz ə ˈtitʃər/",
+      "pron": "teacher فيها /tʃ/.",
+      "grammar": "is a + وظيفة = بيشتغل إيه.",
+      "usage": "في التعريف بنفسك.",
+      "level": "A1"
+    },
+    {
+      "id": "social-091",
+      "en": "I love my family.",
+      "ar": "بحب عيلتي.",
+      "ipa": "/aɪ lʌv maɪ ˈfæməli/",
+      "pron": "love فيها /lʌv/.",
+      "grammar": "love my + حاجة = بحب حاجتي.",
+      "usage": "في أي وقت.",
+      "level": "A1"
+    },
+    {
+      "id": "social-092",
+      "en": "Happy birthday!",
+      "ar": "كل سنة وانت طيب!",
+      "ipa": "/ˈhæpi ˈbɜrθdeɪ/",
+      "pron": "birthday فيها /θ/.",
+      "grammar": "Happy + مناسبة = كل سنة وانت طيب.",
+      "usage": "في أعياد الميلاد.",
+      "level": "A1"
+    },
+    {
+      "id": "social-093",
+      "en": "Congratulations!",
+      "ar": "ألف مبروك!",
+      "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+      "pron": "Congratulations الضغط على leɪ.",
+      "grammar": "كلمة تهنئة لوحدها.",
+      "usage": "في الأفراح والنجاح.",
+      "level": "A1"
+    },
+    {
+      "id": "social-094",
+      "en": "I am sorry.",
+      "ar": "أنا آسف.",
+      "ipa": "/aɪ æm ˈsɑri/",
+      "pron": "sorry فيها /sɑ/.",
+      "grammar": "I am + صفة = أنا كذا.",
+      "usage": "لما تغلط.",
+      "level": "A1"
+    },
+    {
+      "id": "social-095",
+      "en": "It is not a problem.",
+      "ar": "ده مش مشكلة.",
+      "ipa": "/ɪt ɪz nɑt ə ˈprɑbləm/",
+      "pron": "not فيها /nɑt/.",
+      "grammar": "It is not a + اسم = ده مش.",
+      "usage": "لما حد يعتذرلك.",
+      "level": "A1"
+    },
+    {
+      "id": "social-096",
+      "en": "It was nice to meet you.",
+      "ar": "كان يوم حلو إني قابلتك.",
+      "ipa": "/ɪt wʌz naɪs tu mit ju/",
+      "pron": "was بتنطق /wʌz/.",
+      "grammar": "It was nice to + فعل = كان حلو.",
+      "usage": "آخر أي مقابلة.",
+      "level": "A1"
+    },
+    {
+      "id": "social-097",
+      "en": "Welcome to our home.",
+      "ar": "أهلاً بيك في بيتنا.",
+      "ipa": "/ˈwɛlkəm tu ˈaʊər hoʊm/",
+      "pron": "welcome فيها /wɛl/.",
+      "grammar": "Welcome to = أهلاً بيك في.",
+      "usage": "لما حد يزورك.",
+      "level": "A1"
+    },
+    {
+      "id": "social-098",
+      "en": "This is my house.",
+      "ar": "ده بيتي.",
+      "ipa": "/ðɪs ɪz maɪ haʊs/",
+      "pron": "house فيها /aʊ/.",
+      "grammar": "This is my + حاجة = ده بتاعي.",
+      "usage": "لما حد يسألك.",
+      "level": "A1"
+    },
+    {
+      "id": "social-099",
+      "en": "The food is ready.",
+      "ar": "الأكل جاهز.",
+      "ipa": "/ðə fud ɪz ˈrɛdi/",
+      "pron": "ready فيها /rɛd/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "قبل ما تقعدوا.",
+      "level": "A1"
+    },
+    {
+      "id": "social-100",
+      "en": "Please eat with us.",
+      "ar": "اتفضل كل معانا.",
+      "ipa": "/pliz it wɪð ʌs/",
+      "pron": "with us = معانا.",
+      "grammar": "Please + فعل = لو سمحت اعمل.",
+      "usage": "لما الضيف يجي.",
+      "level": "A1"
+    },
+    {
+      "id": "social-101",
+      "en": "I like your dress.",
+      "ar": "بحب الفستان بتاعك.",
+      "ipa": "/aɪ laɪk jʊr drɛs/",
+      "pron": "dress فيها /dr/.",
+      "grammar": "your + اسم = بتاعك.",
+      "usage": "في المناسبات.",
+      "level": "A1"
+    },
+    {
+      "id": "social-102",
+      "en": "You look nice.",
+      "ar": "شكلك حلو.",
+      "ipa": "/ju lʊk naɪs/",
+      "pron": "look فيها /ʊ/.",
+      "grammar": "You look + صفة = شكلك.",
+      "usage": "لما حد يتأنق.",
+      "level": "A1"
+    },
+    {
+      "id": "social-103",
+      "en": "We are very happy.",
+      "ar": "إحنا مبسوطين أوي.",
+      "ipa": "/wi ɑr ˈvɛri ˈhæpi/",
+      "pron": "very الضغط على فيه.",
+      "grammar": "we are + صفة = إحنا كذا.",
+      "usage": "في الفرح.",
+      "level": "A1"
+    },
+    {
+      "id": "social-104",
+      "en": "I think about my family.",
+      "ar": "بفكر في عيلتي.",
+      "ipa": "/aɪ θɪŋk əˈbaʊt maɪ ˈfæməli/",
+      "pron": "think فيها /θ/.",
+      "grammar": "think about = بفكر في.",
+      "usage": "لما تكون بعيد.",
+      "level": "A1"
+    },
+    {
+      "id": "social-105",
+      "en": "Call me tonight.",
+      "ar": "كلمني بالليل.",
+      "ipa": "/kɔl mi təˈnaɪt/",
+      "pron": "tonight فيها /aɪ/.",
+      "grammar": "tonight = بالليل.",
+      "usage": "في التليفون.",
+      "level": "A1"
+    },
+    {
+      "id": "social-106",
+      "en": "I will come at seven.",
+      "ar": "هاجي الساعة سبعة.",
+      "ipa": "/aɪ wɪl kʌm ət ˈsɛvən/",
+      "pron": "seven فيها /sɛv/.",
+      "grammar": "at + الساعة = الساعة كذا.",
+      "usage": "وانت بتحدد ميعاد.",
+      "level": "A1"
+    },
+    {
+      "id": "social-107",
+      "en": "The party is at my house.",
+      "ar": "الحفلة في بيتي.",
+      "ipa": "/ðə ˈpɑrti ɪz ət maɪ haʊs/",
+      "pron": "party فيها /pɑr/.",
+      "grammar": "at my house = في بيتي.",
+      "usage": "وانت بتعزم حد.",
+      "level": "A1"
+    },
+    {
+      "id": "social-108",
+      "en": "My friend is getting married.",
+      "ar": "صاحبي بيتجوز.",
+      "ipa": "/maɪ frɛnd ɪz ˈɡɛtɪŋ ˈmærid/",
+      "pron": "getting married = بيتجوز.",
+      "grammar": "is + فعل + ing = بيعمل دلوقتي.",
+      "usage": "في المناسبات.",
+      "level": "A1"
+    },
+    {
+      "id": "social-109",
+      "en": "I have a gift for you.",
+      "ar": "عندي هدية ليك.",
+      "ipa": "/aɪ hæv ə ɡɪft fər ju/",
+      "pron": "gift فيها /ɡɪft/.",
+      "grammar": "a gift for you = هدية ليك.",
+      "usage": "وانت رايح مناسبة.",
+      "level": "A1"
+    },
+    {
+      "id": "social-110",
+      "en": "Thank you for coming.",
+      "ar": "شكراً إنك جيت.",
+      "ipa": "/θæŋk ju fər ˈkʌmɪŋ/",
+      "pron": "coming الضغط على kʌm.",
+      "grammar": "Thank you for + فعل + ing = شكراً على.",
+      "usage": "آخر أي مناسبة.",
+      "level": "A1"
+    },
+    {
+      "id": "social-111",
+      "en": "Let us go together.",
+      "ar": "خلينا نروح مع بعض.",
+      "ipa": "/lɛt ʌs ɡoʊ təˈɡɛðər/",
+      "pron": "together فيها /ð/.",
+      "grammar": "Let us + فعل = خلينا.",
+      "usage": "وانت بتتفق مع حد.",
+      "level": "A1"
+    },
+    {
+      "id": "social-112",
+      "en": "He is a good man.",
+      "ar": "هو راجل طيب.",
+      "ipa": "/hi ɪz ə ɡʊd mæn/",
+      "pron": "man فيها /mæn/.",
+      "grammar": "he is a + صفة + اسم.",
+      "usage": "في الكلام عن حد.",
+      "level": "A1"
+    },
+    {
+      "id": "social-113",
+      "en": "She is my best friend.",
+      "ar": "دي أعز صاحبة عندي.",
+      "ipa": "/ʃi ɪz maɪ bɛst frɛnd/",
+      "pron": "best فيها /bɛst/.",
+      "grammar": "my best + اسم = أعز.",
+      "usage": "لما تعرف حد على حد.",
+      "level": "A1"
+    },
+    {
+      "id": "social-114",
+      "en": "We eat and talk.",
+      "ar": "بناكل ونتكلم.",
+      "ipa": "/wi it ænd tɔk/",
+      "pron": "and بتنطق /ænd/.",
+      "grammar": "and = و.",
+      "usage": "في أي عزومة.",
+      "level": "A1"
+    },
+    {
+      "id": "social-115",
+      "en": "My cousin lives near me.",
+      "ar": "ابن خالتي ساكن قريب مني.",
+      "ipa": "/maɪ ˈkʌzən lɪvz nɪr mi/",
+      "pron": "lives آخرها /vz/.",
+      "grammar": "he/she + فعل + s.",
+      "usage": "في الكلام عن عيلتك.",
+      "level": "A1"
+    },
+    {
+      "id": "social-116",
+      "en": "I am busy this evening.",
+      "ar": "أنا مشغول بالليل ده.",
+      "ipa": "/aɪ æm ˈbɪzi ðɪs ˈivnɪŋ/",
+      "pron": "evening الضغط على iv.",
+      "grammar": "this + وقت = الوقت ده.",
+      "usage": "لما ترفض عزومة.",
+      "level": "A1"
+    },
+    {
+      "id": "social-117",
+      "en": "Goodbye, see you soon.",
+      "ar": "سلام، أشوفك قريب.",
+      "ipa": "/ˌɡʊdˈbaɪ si ju sun/",
+      "pron": "Goodbye الضغط على baɪ.",
+      "grammar": "see you soon = أشوفك قريب.",
+      "usage": "وأنت ماشي.",
+      "level": "A1"
+    },
+    {
+      "id": "social-118",
+      "en": "Come and visit us.",
+      "ar": "تعالى زورنا.",
+      "ipa": "/kʌm ænd ˈvɪzɪt ʌs/",
+      "pron": "visit فيها /vɪz/.",
+      "grammar": "Come and + فعل = تعالى اعمل.",
+      "usage": "في التليفون.",
+      "level": "A1"
+    },
+    {
+      "id": "social-119",
+      "en": "I am glad you came.",
+      "ar": "أنا مبسوط إنك جيت.",
+      "ipa": "/aɪ æm ɡlæd ju keɪm/",
+      "pron": "glad فيها /ɡlæd/.",
+      "grammar": "glad + جملة = مبسوط إن.",
+      "usage": "آخر العزومة.",
+      "level": "A1"
+    },
+    {
+      "id": "social-120",
+      "en": "We are neighbours.",
+      "ar": "إحنا جيران.",
+      "ipa": "/wi ɑr ˈneɪbərz/",
+      "pron": "neighbours فيها /neɪ/.",
+      "grammar": "we are + اسم = إحنا كذا.",
+      "usage": "في الكلام عن الناس اللي حواليك.",
+      "level": "A1"
     }
   ]
 }
