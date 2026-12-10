@@ -49,7 +49,7 @@ h2.sec{font-size:14px;color:var(--muted);font-weight:600;margin:18px 4px 8px}
 .bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),#1590c9);width:0;transition:width .3s}
 .searchbox{display:flex;gap:8px;margin-bottom:14px}
 .searchbox input{
-  flex:1;background:var(--card);border:1px solid var(--line);border-radius:14px;
+  flex:1 1 0;min-width:0;max-width:100%;background:var(--card);border:1px solid var(--line);border-radius:14px;
   padding:12px 14px;color:var(--txt);font-size:15px;font-family:inherit;
 }
 .searchbox input::placeholder{color:#6b7f93}
@@ -102,12 +102,12 @@ h2.sec{font-size:14px;color:var(--muted);font-weight:600;margin:18px 4px 8px}
 }
 .tabbar a span{font-size:18px;line-height:1}
 .tabbar a.active{color:var(--accent)}
-.sheet{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;justify-content:center}
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.55);display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
 .sheet[hidden]{display:none}
 .sheet-card{
   width:100%;max-width:620px;background:var(--bg2);border:1px solid var(--line);
   border-radius:20px 20px 0 0;padding:18px 16px calc(18px + env(safe-area-inset-bottom));
-  max-height:92vh;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  max-height:92vh;overflow-y:auto;-webkit-overflow-scrolling:touch;min-width:0;
 }
 .sheet-card h2{margin:0 0 14px;font-size:16px}
 .field{display:block;margin-bottom:14px}
