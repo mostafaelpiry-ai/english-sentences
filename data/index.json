@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1118,
+  "total": 1212,
   "topics": [
     {
       "id": "greetings",
@@ -143,8 +143,12 @@
       "titleEn": "Directions and transport",
       "icon": "🧭",
       "file": "data/directions.json",
-      "count": 35,
-      "levels": {}
+      "count": 67,
+      "levels": {
+        "A2": 23,
+        "A1": 3,
+        "B1": 6
+      }
     },
     {
       "id": "emergency",
@@ -165,8 +169,13 @@
       "titleEn": "Feelings and opinions",
       "icon": "💬",
       "file": "data/feelings.json",
-      "count": 35,
-      "levels": {}
+      "count": 67,
+      "levels": {
+        "A2": 7,
+        "B1": 16,
+        "A1": 1,
+        "B2": 8
+      }
     },
     {
       "id": "complaints",
@@ -174,8 +183,12 @@
       "titleEn": "Complaints and problems",
       "icon": "😤",
       "file": "data/complaints.json",
-      "count": 35,
-      "levels": {}
+      "count": 65,
+      "levels": {
+        "A2": 9,
+        "B1": 16,
+        "B2": 5
+      }
     },
     {
       "id": "time",

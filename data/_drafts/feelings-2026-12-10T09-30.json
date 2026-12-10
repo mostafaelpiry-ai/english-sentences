@@ -1,0 +1,328 @@
+{
+ "topic": "feelings",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand",
+ "sentences": [
+  {
+   "id": "feelings-new-001",
+   "en": "I am exhausted.",
+   "ar": "أنا مرهق جداً.",
+   "ipa": "/aɪ æm ɪɡˈzɔstɪd/",
+   "pron": "exhausted الضغط على zos، والـ h ساكتة.",
+   "grammar": "exhausted صفة أقوى من tired بكتير.",
+   "usage": "بعد يوم شغل طويل.",
+   "level": "A2"
+  },
+  {
+   "id": "feelings-new-002",
+   "en": "I am stressed out about the deadline.",
+   "ar": "أنا متوتر من الموعد النهائي.",
+   "ipa": "/aɪ æm strɛst aʊt əˈbaʊt ðə ˈdɛdlaɪn/",
+   "pron": "stressed /strɛst/ بـ cluster في الأول.",
+   "grammar": "stressed out: تعبير ثابت معناه تحت ضغط.",
+   "usage": "لما تحس إن الوقت ضيق.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-003",
+   "en": "I feel much better today, thanks.",
+   "ar": "حاسس إني أحسن بكتير النهارده، شكراً.",
+   "ipa": "/aɪ fil mʌtʃ ˈbɛtər təˈdeɪ θæŋks/",
+   "pron": "much /mʌtʃ/، والضغط على bet.",
+   "grammar": "much + مقارنة: تفرق في الدرجة.",
+   "usage": "لما حد يطمن عليك.",
+   "level": "A1"
+  },
+  {
+   "id": "feelings-new-004",
+   "en": "That is a relief.",
+   "ar": "الحمد لله، ارتحت.",
+   "ipa": "/ðæt ɪz ə rɪˈlif/",
+   "pron": "relief /rɪˈlif/ الضغط على lief.",
+   "grammar": "a relief: تعبير ثابت معناه راحة من قلق.",
+   "usage": "لما خبر وحش يطلع سليم.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-005",
+   "en": "I am fed up with these delays.",
+   "ar": "زهقت من التأخير ده.",
+   "ipa": "/aɪ æm fɛd ʌp wɪð ðiz dɪˈleɪz/",
+   "pron": "fed /fɛd/ بـ ɛ، و delays الضغط على lays.",
+   "grammar": "fed up with: تعبير ثابت معناه زهق وضايق.",
+   "usage": "لما حاجة تتكرر وتضايقك.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-006",
+   "en": "I am looking forward to the trip.",
+   "ar": "مستني السفرة بفارغ الصبر.",
+   "ipa": "/aɪ æm ˈlʊkɪŋ ˈfɔrwərd tu ðə trɪp/",
+   "pron": "forward /ˈfɔrwərd/ الضغط على for.",
+   "grammar": "look forward to + اسم أو ing: مستني حاجة تحصل.",
+   "usage": "لما تتكلم عن حاجة جاية بتحبها.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-007",
+   "en": "I am worried sick about the results.",
+   "ar": "قلقان موت على النتايج.",
+   "ipa": "/aɪ æm ˈwɜrid sɪk əˈbaʊt ðə rɪˈzʌlts/",
+   "pron": "worried /ˈwɜrid/ الضغط على wor.",
+   "grammar": "worried sick: تعبير مبالغة معناه قلقان جداً.",
+   "usage": "قبل نتيجة مهمة.",
+   "level": "B2"
+  },
+  {
+   "id": "feelings-new-008",
+   "en": "I am in a good mood today.",
+   "ar": "أنا في مود حلو النهارده.",
+   "ipa": "/aɪ æm ɪn ə ɡʊd mud təˈdeɪ/",
+   "pron": "mood /mud/ بـ u طويلة.",
+   "grammar": "in a good mood: تعبير ثابت بـ in.",
+   "usage": "لما حد يسألك مالك.",
+   "level": "A2"
+  },
+  {
+   "id": "feelings-new-009",
+   "en": "I am having a rough day.",
+   "ar": "يومي وحش.",
+   "ipa": "/aɪ æm ˈhævɪŋ ə rʌf deɪ/",
+   "pron": "rough /rʌf/ بـ ʌ و f.",
+   "grammar": "having a rough day: المضارع المستمر لأنه حاصل النهارده.",
+   "usage": "لما تحب تفصح لحد قريب.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-010",
+   "en": "I cannot concentrate with all this noise.",
+   "ar": "مش قادر أركز من الدوشة دي.",
+   "ipa": "/aɪ ˈkænɑt ˈkɑnsənˌtreɪt wɪð ɔl ðɪs nɔɪz/",
+   "pron": "concentrate الضغط على cen.",
+   "grammar": "can't + مصدر: مش قادر، و with + سبب.",
+   "usage": "في مكتب أو مكان مزدحم.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-011",
+   "en": "I feel left out when they speak fast.",
+   "ar": "بحس إني برة الكلام لما يتكلموا بسرعة.",
+   "ipa": "/aɪ fil lɛft aʊt wɛn ðeɪ spik fæst/",
+   "pron": "left /lɛft/ بـ ɛ، و out /aʊt/.",
+   "grammar": "feel left out: تعبير ثابت معناه محسوس إنه مستبعد.",
+   "usage": "في شغل أو قعدة بالإنجليزي.",
+   "level": "B2"
+  },
+  {
+   "id": "feelings-new-012",
+   "en": "I am embarrassed about my mistake.",
+   "ar": "أنا محرج من غلطتي.",
+   "ipa": "/aɪ æm ɪmˈbærəst əˈbaʊt maɪ mɪˈsteɪk/",
+   "pron": "embarrassed الضغط على ba، والـ ss بتتقال s.",
+   "grammar": "embarrassed: محرج من موقف، مش ashamed اللي أقوى.",
+   "usage": "لما تغلط في شغل.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-013",
+   "en": "I am proud of what we achieved.",
+   "ar": "أنا فخور باللي عملناه.",
+   "ipa": "/aɪ æm praʊd əv wʌt wi əˈtʃivd/",
+   "pron": "proud /praʊd/ بـ aʊ، و achieved /əˈtʃivd/.",
+   "grammar": "proud of + اسم: الفخر بتيجي بـ of.",
+   "usage": "في اجتماع أو تقييم.",
+   "level": "A2"
+  },
+  {
+   "id": "feelings-new-014",
+   "en": "I am satisfied with the result.",
+   "ar": "راضي بالنتيجة.",
+   "ipa": "/aɪ æm ˈsætɪsˌfaɪd wɪð ðə rɪˈzʌlt/",
+   "pron": "satisfied الضغط على sat.",
+   "grammar": "satisfied with: الرضا بتيجي بـ with.",
+   "usage": "بعد تسليم شغل.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-015",
+   "en": "It drives me crazy when plans change last minute.",
+   "ar": "بيجنني لما الخطط تتغير في آخر لحظة.",
+   "ipa": "/ɪt draɪvz mi ˈkreɪzi wɛn plænz tʃeɪndʒ læst ˈmɪnɪt/",
+   "pron": "drives /draɪvz/ بـ aɪ، و crazy الضغط على cra.",
+   "grammar": "It drives me crazy: تعبير ثابت للانفعال من حاجة.",
+   "usage": "لما تتكلم عن حاجة بتضايقك.",
+   "level": "B2"
+  },
+  {
+   "id": "feelings-new-016",
+   "en": "I have mixed feelings about moving.",
+   "ar": "عندي إحساسين متضادين ناحية الانتقال.",
+   "ipa": "/aɪ hæv mɪkst ˈfilɪŋz əˈbaʊt ˈmuvɪŋ/",
+   "pron": "mixed /mɪkst/ بـ cluster في الآخر.",
+   "grammar": "mixed feelings: تعبير ثابت معناه مشاعرك متلخبطة.",
+   "usage": "قرار كبير زي سفر أو شغل جديد.",
+   "level": "B2"
+  },
+  {
+   "id": "feelings-new-017",
+   "en": "Cheer up, it will work out.",
+   "ar": "متزعلش، هتتحل.",
+   "ipa": "/tʃɪr ʌp ɪt wɪl wɜrk aʊt/",
+   "pron": "cheer /tʃɪr/ بـ tʃ، و work out موصولة.",
+   "grammar": "Cheer up: أمر للتشجيع، و work out معناه تتحل.",
+   "usage": "لما صاحبك زعلان.",
+   "level": "A2"
+  },
+  {
+   "id": "feelings-new-018",
+   "en": "Do not take it personally.",
+   "ar": "متاخدهاش على نفسك.",
+   "ipa": "/du nɑt teɪk ɪt ˈpɜrsənəli/",
+   "pron": "personally الضغط على per.",
+   "grammar": "take it personally: تعبير ثابت معناه يزعل من الكلام.",
+   "usage": "لما تنقد شغل حد.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-019",
+   "en": "I can relate to that.",
+   "ar": "أنا حاسس بالكلام ده.",
+   "ipa": "/aɪ kæn rɪˈleɪt tu ðæt/",
+   "pron": "relate /rɪˈleɪt/ الضغط على late.",
+   "grammar": "relate to: تعبير معناه يشارك نفس الإحساس.",
+   "usage": "في كلام ودّي.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-020",
+   "en": "That is a shame.",
+   "ar": "خسارة بجد.",
+   "ipa": "/ðæt ɪz ə ʃeɪm/",
+   "pron": "shame /ʃeɪm/ بـ ʃ زي «ش».",
+   "grammar": "a shame: تعبير معناه للأسف، مش عيب.",
+   "usage": "لما حد يقولك خبر وحش صغير.",
+   "level": "A2"
+  },
+  {
+   "id": "feelings-new-021",
+   "en": "I am torn between two options.",
+   "ar": "محتار بين اختيارين.",
+   "ipa": "/aɪ æm tɔrn bɪˈtwin tu ˈɑpʃənz/",
+   "pron": "torn /tɔrn/ بـ ɔ و r.",
+   "grammar": "torn between: تعبير ثابت معناه محتار.",
+   "usage": "قبل قرار.",
+   "level": "B2"
+  },
+  {
+   "id": "feelings-new-022",
+   "en": "I am keeping my fingers crossed.",
+   "ar": "أنا بدعي لك بالتوفيق.",
+   "ipa": "/aɪ æm ˈkipɪŋ maɪ ˈfɪŋɡərz krɔst/",
+   "pron": "fingers /ˈfɪŋɡərz/ بـ ŋɡ.",
+   "grammar": "keep your fingers crossed: تعبير ثابت معناه تتمنى التوفيق.",
+   "usage": "قبل مقابلة أو امتحان.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-023",
+   "en": "I feel under the weather today.",
+   "ar": "حاسس إني تعبان شوية النهارده.",
+   "ipa": "/aɪ fil ˈʌndər ðə ˈwɛðər/",
+   "pron": "weather /ˈwɛðər/ بـ ð زي «ذ».",
+   "grammar": "under the weather: تعبير ثابت معناه تعبان صحيًا.",
+   "usage": "لما تكون عيان ومش عايز تشرح.",
+   "level": "B2"
+  },
+  {
+   "id": "feelings-new-024",
+   "en": "I am a bit down today.",
+   "ar": "أنا مضايق شوية النهارده.",
+   "ipa": "/aɪ æm ə bɪt daʊn təˈdeɪ/",
+   "pron": "down /daʊn/ بـ aʊ.",
+   "grammar": "a bit + صفة: شوية، و down معناها مضايق.",
+   "usage": "لما حد يسألك عن حالك.",
+   "level": "A2"
+  },
+  {
+   "id": "feelings-new-025",
+   "en": "I am thrilled for you.",
+   "ar": "أنا مبسوط لك جداً.",
+   "ipa": "/aɪ æm θrɪld fər ju/",
+   "pron": "thrilled /θrɪld/ بـ θ و d.",
+   "grammar": "thrilled for someone: الفرح لشخص تاني بتيجي بـ for.",
+   "usage": "لما صاحبك ينجح.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-026",
+   "en": "Take it easy for a couple of days.",
+   "ar": "خدها هادية يومين.",
+   "ipa": "/teɪk ɪt ˈizi fər ə ˈkʌpəl əv deɪz/",
+   "pron": "easy /ˈizi/ بـ z، و couple of موصولة.",
+   "grammar": "Take it easy: أمر معناه ارتاح ومتشدش.",
+   "usage": "لما حد يكون تعبان أو متوتر.",
+   "level": "A2"
+  },
+  {
+   "id": "feelings-new-027",
+   "en": "I regret not applying earlier.",
+   "ar": "أنا نادم إني ما قدّمتش بدري.",
+   "ipa": "/aɪ rɪˈɡrɛt nɑt əˈplaɪɪŋ ˈɜrliər/",
+   "pron": "regret الضغط على gret.",
+   "grammar": "regret + ing: الندم على فعل حصل.",
+   "usage": "في كلام عن قرارات.",
+   "level": "B2"
+  },
+  {
+   "id": "feelings-new-028",
+   "en": "I am overwhelmed with work this week.",
+   "ar": "أنا مغمور بالشغل الأسبوع ده.",
+   "ipa": "/aɪ æm ˌoʊvərˈwɛlmd wɪð wɜrk ðɪs wik/",
+   "pron": "overwhelmed الضغط على whelmed.",
+   "grammar": "overwhelmed with: تعبير معناه فوق طاقته.",
+   "usage": "لما تعتذر عن ميعاد.",
+   "level": "B2"
+  },
+  {
+   "id": "feelings-new-029",
+   "en": "That made my day.",
+   "ar": "الكلام ده فرّحني جداً.",
+   "ipa": "/ðæt meɪd maɪ deɪ/",
+   "pron": "made /meɪd/ بـ eɪ.",
+   "grammar": "make my day: تعبير ثابت معناه فرّحني.",
+   "usage": "لما حد يقولك حاجة حلوة.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-030",
+   "en": "I am sick of hearing excuses.",
+   "ar": "زهقت من الأعذار.",
+   "ipa": "/aɪ æm sɪk əv ˈhɪrɪŋ ɪkˈskjuzɪz/",
+   "pron": "excuses /ɪkˈskjuzɪz/ الضغط على scu.",
+   "grammar": "sick of + ing: تعبير معناه زهق من تكرار حاجة.",
+   "usage": "في شغل مع فريق.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-031",
+   "en": "I did not mean to upset you.",
+   "ar": "مكانش قصدي أزعلك.",
+   "ipa": "/aɪ ˈdɪdənt min tu ʌpˈsɛt ju/",
+   "pron": "upset الضغط على set.",
+   "grammar": "mean to + مصدر: كان قصدي.",
+   "usage": "لما تحس إن كلامك زعّل حد.",
+   "level": "B1"
+  },
+  {
+   "id": "feelings-new-032",
+   "en": "I need some time to think it over.",
+   "ar": "محتاج وقت أفكر فيه.",
+   "ipa": "/aɪ nid sʌm taɪm tu θɪŋk ɪt ˈoʊvər/",
+   "pron": "think it over موصولة، الضغط على o.",
+   "grammar": "think over: فعل مركب معناه يفكر بعمق.",
+   "usage": "قبل قرار مهم.",
+   "level": "B1"
+  }
+ ]
+}
