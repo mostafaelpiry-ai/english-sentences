@@ -510,16 +510,16 @@ function sentenceCard(s, topicId) {
       </div>
     </div>
     <div class="detail" ${open ? '' : 'hidden'}>
-      <div class="note"><h4>النطق</h4><p class="ipa" dir="ltr">${esc(s.ipa)}</p></div>
-      <div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>
-      <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p>${lessonLinkHTML(s.en)}</div>
-      <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
+      ${s.ipa ? `<div class="note"><h4>النطق</h4><p class="ipa" dir="ltr">${esc(s.ipa)}</p></div>` : ''}
+      ${s.pron ? `<div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>` : ''}
+      ${(s.grammar || lessonLinkHTML(s.en)) ? `<div class="note"><h4>القاعدة</h4>${s.grammar ? `<p>${esc(s.grammar)}</p>` : ''}${lessonLinkHTML(s.en)}</div>` : ''}
+      ${s.usage ? `<div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>` : ''}
       ${SR ? `<div class="mic-row">
         <button class="mini mic" data-act="mic" aria-label="جرّب نطقك">🎤</button>
         <span class="mic-hint">جرّب تنطقها — المتصفح هو اللي بيسمع، وممكن يحتاج نت</span>
       </div>
       <div class="mic-result"></div>` : ''}
-      <span class="tag">${esc(topicTitle(topicId) || '')}</span>${s.level ? ` <span class="tag lvl">${esc(s.level)}</span>` : ''}${isMine(s) ? ' <span class="tag mine">من عندك</span>' : ''}
+      ${isMine(s) ? '' : `<span class="tag">${esc(topicTitle(topicId) || '')}</span>`}${s.level ? ` <span class="tag lvl">${esc(s.level)}</span>` : ''}${isMine(s) ? '<span class="tag mine">من عندك</span>' : ''}
       ${isMine(s) ? '' : `<a class="lesson-link copy-link" href="#/mine/new" data-act="copy">خدها من هنا وابدأ منها</a>`}
     </div>
   </article>`;
