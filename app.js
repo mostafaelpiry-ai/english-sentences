@@ -3678,11 +3678,15 @@ function castSpeak(on) {
       castLip = svg ? CK.mountLipSync(svg, playing) : null;
       if (castLip) castLip.el = playing;
     }
+    const bar = document.querySelector('.tabbar');
+    if (bar) document.documentElement.style.setProperty('--tabh', Math.round(bar.offsetHeight) + 'px');
     castCompanion.classList.add('on');
+    document.body.classList.add('casting');
     if (castLip) castLip.start();
   } else if (castCompanion) {
     if (castLip) castLip.stop();
     castCompanion.classList.remove('on');
+    document.body.classList.remove('casting');
   }
 }
 function mascotLine() {
