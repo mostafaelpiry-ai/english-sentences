@@ -10,7 +10,7 @@ const ICONS = {
   restaurant: '🍽️', shopping: '🛍️', money: '🏦', doctor: '🩺', phone: '📞',
   work: '💼', directions: '🧭', emergency: '🚨', feelings: '💬', complaints: '😤',
   time: '🕒', family: '👨‍👩‍👧', numbers: '🔢', weather: '🌤️', study: '📚',
-  airport: '🛫', transport: '🚌', housing: '🏠', interview: '🗣️', email: '📧',
+  airport: '🛫', transport: '🚌', housing: '🏠', email: '📧',
   social: '🎉', sports: '⚽', technology: '💻', cooking: '🍳', beauty: '💅',
 };
 
@@ -35,7 +35,7 @@ for (const file of files) {
   });
 }
 const ORDER = ['greetings','smalltalk','polite','travel','hotel','restaurant','shopping','money','doctor','phone','work','directions','emergency','feelings','complaints','time','family','numbers','weather','study',
-  'airport','transport','housing','interview','email','social','sports','technology','cooking','beauty'];
+  'airport','transport','housing','email','social','sports','technology','cooking','beauty'];
 const rank = id => { const i = ORDER.indexOf(id); return i === -1 ? 999 : i; };
 topics.sort((a, b) => rank(a.id) - rank(b.id) || a.id.localeCompare(b.id));
 const total = topics.reduce((n, t) => n + t.count, 0);
