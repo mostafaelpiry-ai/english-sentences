@@ -4018,7 +4018,7 @@ async function renderPath() {
             return `<a class="lesson-row${isDone ? ' done' : ''}" href="#/lesson/${encodeURIComponent(l.id)}">
               <span class="lstate">${isDone ? '✓' : '▶'}</span>
               <span class="lbody"><b>${esc(l.title)}</b>
-                <span class="lsub">${esc(l.titleEn || '')} · ${l.count} جملة · ${l.minutes} دقايق · ${esc(l.level)}</span></span>
+                <span class="lsub lrow"><span class="lt">${esc(l.titleEn || '')}</span><span class="lm">${l.count} جملة · ${l.minutes} دقايق · ${esc(l.level)}</span></span></span>
               <span class="larrow">›</span>
             </a>`;
           }).join('')}
@@ -4190,7 +4190,7 @@ async function renderStoriesRoute(sub) {
     return `<a class="lesson-row${sc ? ' done' : ''}" href="#/stories/${encodeURIComponent(t.id)}">
       <span class="lstate">${sc ? Math.round((sc.correct / sc.total) * 100) + '%' : '▶'}</span>
       <span class="lbody"><b>${esc(t.title)}</b>
-        <span class="lsub">${esc(t.titleEn)} · ${t.level} · ${t.minutes} دقايق · ${t.qs} أسئلة</span></span>
+        <span class="lsub lrow"><span class="lt">${esc(t.titleEn)}</span><span class="lm">${t.level} · ${t.minutes} دقايق · ${t.qs} أسئلة</span></span></span>
       <span class="larrow">›</span>
     </a>`;
   }).join('') + '<p class="sticky-note">القصة أسهل من النص العادي لأنها حكاية: اقرأ الفقرة، اسمعها، وبعدين جاوب.</p>';
@@ -4212,7 +4212,7 @@ async function renderReadingRoute(sub) {
     return `<a class="lesson-row${sc ? ' done' : ''}" href="#/reading/${encodeURIComponent(t.id)}">
       <span class="lstate">${sc ? Math.round((sc.correct / sc.total) * 100) + '%' : '▶'}</span>
       <span class="lbody"><b>${esc(t.title)}</b>
-        <span class="lsub">${esc(t.titleEn)} · ${t.level} · ${t.minutes} دقايق · ${t.qs} أسئلة</span></span>
+        <span class="lsub lrow"><span class="lt">${esc(t.titleEn)}</span><span class="lm">${t.level} · ${t.minutes} دقايق · ${t.qs} أسئلة</span></span></span>
       <span class="larrow">›</span>
     </a>`;
   }).join('') + '<p class="sticky-note">كل نص فيه ترجمة مصرية لكل فقرة، كلمات جديدة، وأسئلة بتصحح نفسها وتشرح ليه.</p>';
