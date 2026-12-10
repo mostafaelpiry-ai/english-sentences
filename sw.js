@@ -1,5 +1,5 @@
-const CACHE = 'eng6k-v37';
-const SHELL = ['./', './index.html', './styles.css?v=20261210ai', './app.js?v=20261210ai', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './data/words.json',
+const CACHE = 'eng6k-v42';
+const SHELL = ['./', './index.html', './styles.css?v=20261210an', './app.js?v=20261210an', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './data/words.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
@@ -52,6 +52,20 @@ self.addEventListener('fetch', (e) => {
         const net = fetch(req).then(res => { if (res && res.ok) cache.put(req, res.clone()); return res; }).catch(() => null);
         return hit || (await net) || new Response('{}', { headers: { 'Content-Type': 'application/json' } });
       })
+    );
+    return;
+  }
+
+  // مقاطع الصوت: من الكاش أول مرة تتشغّل، وبعد كده بتشتغل أوفلاين
+  if (url.pathname.includes('/audio/')) {
+    e.respondWith(
+      caches.open(CACHE).then(async (cache) => {
+        const hit = await cache.match(req);
+        if (hit) return hit;
+        const res = await fetch(req);
+        if (res && res.ok) cache.put(req, res.clone());
+        return res;
+      }).catch(() => Response.error())
     );
     return;
   }

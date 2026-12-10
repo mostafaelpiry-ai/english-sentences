@@ -26,7 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def out_path(voice, item):
-    return os.path.join(ROOT, "audio", voice, item["topic"], item["id"] + ".opus")
+    return os.path.join(ROOT, "audio", voice, item["topic"], item["id"] + ".m4a")
 
 
 def encode(wav_path, opus_path, bitrate="32k"):

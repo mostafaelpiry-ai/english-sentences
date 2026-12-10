@@ -13,7 +13,8 @@ const state = {
   order: [],         // topic ids in display order
   fav: new Set(),
   learned: new Set(),
-  settings: { voiceURI: '', rate: 1, newPerDay: 10, reverse: false, level: 'all' },
+  settings: { voiceURI: '', appVoice: '', rate: 1, newPerDay: 10, reverse: false, level: 'all' },
+  audio: { voices: [], byText: new Map(), el: null, ext: 'm4a' },
   srs: {},           // sentenceId -> {box, due, seen, lapses}
   streak: {},        // {current, best, lastDay, todayCount, goal}
   voices: [],
@@ -70,6 +71,7 @@ function loadStorage() {
     const s = JSON.parse(localStorage.getItem(LS.settings) || '{}');
     if (s && typeof s === 'object') {
       if (typeof s.voiceURI === 'string') state.settings.voiceURI = s.voiceURI;
+      if (typeof s.appVoice === 'string') state.settings.appVoice = s.appVoice;
       if (typeof s.rate === 'number') state.settings.rate = Math.min(1.3, Math.max(0.5, s.rate));
       if (typeof s.newPerDay === 'number') state.settings.newPerDay = Math.min(50, Math.max(1, Math.round(s.newPerDay)));
       if (typeof s.reverse === 'boolean') state.settings.reverse = s.reverse;
@@ -119,6 +121,8 @@ async function loadIvCategory(id) {
   if (!res.ok) throw new Error('interview ' + id);
   const data = await res.json();
   state.iv.cats[id] = data;
+  for (const q of (data.questions || [])) registerAudioText(q.q, q.id);
+  for (const p of (data.phrases || [])) registerAudioText(p.en, p.id);
   return data;
 }
 async function loadInterview() {
@@ -238,7 +242,63 @@ function currentVoice() {
   const want = state.settings.voiceURI;
   return state.voices.find(v => v.voiceURI === want) || state.voices.find(v => /en[-_]US/i.test(v.lang)) || state.voices[0];
 }
+/* ---------- صوت التطبيق: ملفات جاهزة، وصوت الجهاز بديل ---------- */
+function registerAudioText(text, id) {
+  const t = String(text || '').trim();
+  if (t && id) state.audio.byText.set(t, id);
+}
+function clipUrl(id) {
+  const v = state.settings.appVoice;
+  if (!v || !id) return null;
+  const topic = String(id).startsWith('iv-') ? 'interview' : topicOfId(id);
+  if (!topic) return null;
+  return `audio/${v}/${topic}/${id}.${state.audio.ext || 'm4a'}`;
+}
+function audioEl() {
+  if (!state.audio.el) {
+    const a = new Audio();
+    a.preload = 'none';
+    state.audio.el = a;
+  }
+  return state.audio.el;
+}
+async function loadAudioIndex() {
+  try {
+    const res = await fetch('audio/index.json', { cache: 'no-cache' });
+    const data = await res.json();
+    state.audio.voices = Array.isArray(data.voices) ? data.voices : [];
+    if (typeof data.ext === 'string') state.audio.ext = data.ext;
+    if (!state.settings.appVoice && data.default) state.settings.appVoice = data.default;
+  } catch (e) { state.audio.voices = []; }
+}
+function playClip(url, text, btn, rate) {
+  const a = audioEl();
+  try { a.pause(); } catch (e) {}
+  a.onended = a.onerror = null;
+  a.src = url;
+  a.playbackRate = Math.min(2, Math.max(0.5, rate || state.settings.rate || 1));
+  a.preservesPitch = true;
+  if (btn) btn.classList.add('on');
+  let failed = false;
+  const fail = () => {
+    if (failed) return;
+    failed = true;
+    if (btn) btn.classList.remove('on');
+    a.onerror = null;
+    if (text) speakDevice(text, btn, rate); // الملف مش موجود أو الشبكة قطعت
+  };
+  a.onended = () => { if (btn) btn.classList.remove('on'); };
+  a.onerror = fail;
+  const p = a.play();
+  if (p && p.catch) p.catch(fail);
+}
 function speak(text, btn, rate) {
+  const id = state.audio.byText.get(String(text || '').trim());
+  const url = clipUrl(id);
+  if (url) return playClip(url, text, btn, rate);
+  return speakDevice(text, btn, rate);
+}
+function speakDevice(text, btn, rate) {
   if (!state.speechOK) return;
   if (!state.englishVoice) { updateVoiceWarn(true); return; }
   try {
@@ -305,6 +365,7 @@ async function boot() {
     } catch (e) { state.searchIdx = []; }
     ensureMineTopic();
     await loadGrammarIndex();
+    await loadAudioIndex();
   } catch (e) {
     main.innerHTML = '<div class="empty"><span class="big">⚠️</span>مش قادر أحمّل البيانات. اتأكد إن النت شغال وافتح التطبيق تاني.</div>';
     return;
@@ -355,6 +416,7 @@ async function loadTopic(id) {
       meta,
       sentences: (data.sentences || []).map(s => ({ ...s, _arN: normAr(s.ar), _enN: String(s.en).toLowerCase() })),
     };
+    for (const s of state.topics[id].sentences) registerAudioText(s.en, s.id);
     return state.topics[id];
   } catch (e) {
     state.topics[id] = { meta, sentences: [], failed: true };
@@ -3309,6 +3371,7 @@ function applyImport(d, mode) {
     if (d.streak) state.streak = { ...state.streak, ...d.streak };
     if (d.settings) {
       if (typeof d.settings.voiceURI === 'string') state.settings.voiceURI = d.settings.voiceURI;
+      if (typeof d.settings.appVoice === 'string') state.settings.appVoice = d.settings.appVoice;
       if (typeof d.settings.rate === 'number') state.settings.rate = Math.min(1.3, Math.max(0.5, d.settings.rate));
       if (typeof d.settings.newPerDay === 'number') state.settings.newPerDay = d.settings.newPerDay;
       if (typeof d.settings.reverse === 'boolean') state.settings.reverse = d.settings.reverse;
@@ -3700,20 +3763,61 @@ async function renderPractice() {
   };
 }
 
+function renderAppVoices() {
+  const box = $('#appVoiceList');
+  if (!box) return;
+  const vs = state.audio.voices || [];
+  if (!vs.length) {
+    box.innerHTML = '<p class="hint">أصوات التطبيق لسه مش محمّلة. اتأكد إنك على النت وافتح التطبيق تاني.</p>';
+    return;
+  }
+  const cur = state.settings.appVoice;
+  box.innerHTML = vs.map(v => `
+    <div class="voice-row${v.id === cur ? ' on' : ''}">
+      <button class="voice-pick" data-pick="${esc(v.id)}">
+        <span class="vname">${esc(v.name)}</span>
+        <span class="vdesc">${esc(v.desc || '')}${v.count ? ' · ' + v.count + ' مقطع' : ''}</span>
+      </button>
+      <button class="voice-play" data-play="${esc(v.id)}" aria-label="اسمع ${esc(v.name)}">▶</button>
+    </div>`).join('') + `
+    <div class="voice-row${!cur ? ' on' : ''}">
+      <button class="voice-pick" data-pick="">
+        <span class="vname">صوت الجهاز</span>
+        <span class="vdesc">صوت الموبايل الافتراضي — مش طبيعي زي أصوات التطبيق</span>
+      </button>
+    </div>`;
+  box.querySelectorAll('[data-pick]').forEach(b => {
+    b.onclick = () => {
+      state.settings.appVoice = b.getAttribute('data-pick') || '';
+      saveSettings();
+      renderAppVoices();
+    };
+  });
+  box.querySelectorAll('[data-play]').forEach(b => {
+    b.onclick = () => {
+      const v = b.getAttribute('data-play');
+      playClip(`audio/${v}/greetings/greetings-001.${state.audio.ext || 'm4a'}`, '', b, 1);
+    };
+  });
+}
+
 /* ---------- settings ---------- */
 function wireSettings() {
   $('#settingsBtn').onclick = () => {
     $('#settingsSheet').hidden = false;
     renderVoiceSelect();
+    renderAppVoices();
     $('#rateRange').value = state.settings.rate;
     $('#newPerDay').value = state.settings.newPerDay;
     $('#reverseMode').checked = !!state.settings.reverse;
     $('#goalInput').value = state.streak.goal || 10;
     $('#levelSelect').value = state.settings.level || 'all';
     $('#rateVal').textContent = state.settings.rate.toFixed(1) + '×';
-    $('#voiceHint').textContent = state.englishVoice
-      ? 'النطق بيجي من صوت الجهاز نفسه، مفيش ملفات صوت. لو الصوت مش عاجبك جرّب صوت تاني.'
-      : 'مفيش صوت إنجليزي متثبّت على الجهاز، فزرار الصوت مقفول. ' + voiceInstallSteps();
+    $('#voiceHint').textContent = state.settings.appVoice
+      ? 'بتسمع أصوات التطبيق الجاهزة. صوت الجهاز بيشتغل تلقائي لو ملف الصوت مش موجود (مثلاً أول مرة بدون نت).'
+      : (state.englishVoice
+        ? 'اخترت صوت الجهاز، فالنطق بييجي منه ومش طبيعي زي أصوات التطبيق.'
+        : 'مفيش صوت إنجليزي متثبّت على الجهاز، فزرار الصوت مقفول. ' + voiceInstallSteps());
   };
   $('#closeSettings').onclick = () => { $('#settingsSheet').hidden = true; };
   $('#settingsSheet').addEventListener('click', (e) => { if (e.target.id === 'settingsSheet') $('#settingsSheet').hidden = true; });

@@ -22,7 +22,7 @@ for (const v of VOICES) {
   if (!existsSync(dir)) continue;
   let have = 0;
   for (const item of work) {
-    if (existsSync(join(dir, item.topic, item.id + '.opus'))) have++;
+    if (existsSync(join(dir, item.topic, item.id + '.m4a'))) have++;
   }
   if (have < work.length) {
     console.log(`- ${v.id}: ${have}/${work.length} — لسه مش كامل، مش هيظهر`);
@@ -41,6 +41,7 @@ for (const v of VOICES) {
 const def = voices.find(v => v.def) || voices[0];
 const out = {
   version: 1,
+  ext: 'm4a',
   default: def ? def.id : null,
   voices: voices.map(({ def: _d, ...v }) => v),
 };

@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="جمل إنجليزي">
-<link rel="stylesheet" href="styles.css?v=20261210ai">
+<link rel="stylesheet" href="styles.css?v=20261210an">
 </head>
 <body>
 <div id="app">
@@ -45,8 +45,12 @@
 <div id="settingsSheet" class="sheet" hidden>
   <div class="sheet-card">
     <h2>الصوت والسرعة</h2>
+    <div class="field">
+      <span>صوت التطبيق — طبيعي وبيشتغل أوفلاين</span>
+      <div id="appVoiceList" class="voice-list"></div>
+    </div>
     <label class="field">
-      <span>صوت النطق</span>
+      <span>صوت الجهاز (لو مفيش ملف صوت)</span>
       <select id="voiceSelect"></select>
     </label>
     <label class="field">
@@ -110,6 +114,6 @@
   </div>
 </div>
 
-<script src="app.js?v=20261210ai"></script>
+<script src="app.js?v=20261210an"></script>
 </body>
 </html>
