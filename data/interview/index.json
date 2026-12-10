@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 75,
+  "total": 87,
   "tracks": [
     {
       "id": "general",
@@ -10,7 +10,7 @@
     {
       "id": "accounting",
       "title": "محاسبة",
-      "count": 40
+      "count": 52
     },
     {
       "id": "developer",
@@ -41,7 +41,7 @@
       "id": "behavioral",
       "title": "مواقف وسلوك",
       "titleEn": "Behavioral",
-      "count": 10,
+      "count": 14,
       "kind": "questions",
       "file": "data/interview/behavioral.json"
     },
@@ -81,7 +81,7 @@
       "id": "situational",
       "title": "مواقف افتراضية",
       "titleEn": "Situational",
-      "count": 10,
+      "count": 18,
       "kind": "questions",
       "file": "data/interview/situational.json"
     },

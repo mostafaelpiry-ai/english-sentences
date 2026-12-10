@@ -1,0 +1,398 @@
+{
+ "topic": "time",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand",
+ "sentences": [
+  {
+   "id": "time-new-001",
+   "en": "Do you have the time, please?",
+   "ar": "ممكن تقولي الساعة كام؟",
+   "ipa": "/du ju hæv ðə taɪm pliz/",
+   "pron": "have the time هنا معناها «تعرف الساعة».",
+   "grammar": "Do you have the time: طريقة مهذبة للسؤال عن الوقت.",
+   "usage": "لما تكون من غير موبايل أو ساعة.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-002",
+   "en": "The meeting starts at half past nine.",
+   "ar": "الاجتماع بيبدأ التسعة والنص.",
+   "ipa": "/ðə ˈmitɪŋ stɑrts ət hæf pæst naɪn/",
+   "pron": "half /hæf/ في الأمريكي مش /hɑːf/.",
+   "grammar": "at + الساعة: لتحديد الوقت.",
+   "usage": "لما تأكد ميعاد مع حد.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-003",
+   "en": "I will be there in ten minutes.",
+   "ar": "هكون هناك في عشر دقايق.",
+   "ipa": "/aɪ wɪl bi ðer ɪn ten ˈmɪnɪts/",
+   "pron": "there /ðer/ مش /ðɪər/ الطويلة.",
+   "grammar": "in + مدة: بعد كام دقيقة من دلوقتي.",
+   "usage": "لما تتأخر وتطمن حد.",
+   "level": "A1"
+  },
+  {
+   "id": "time-new-004",
+   "en": "Are you free on Thursday afternoon?",
+   "ar": "فاضي الخميس بعد الضهر؟",
+   "ipa": "/ɑr ju fri ɑn ˈθɜrzdeɪ ˈæftərnun/",
+   "pron": "Thursday /ˈθɜrzdeɪ/ الضغط على Thurs.",
+   "grammar": "on + اليوم: مع أيام الأسبوع.",
+   "usage": "لما تحدد ميعاد مع حد.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-005",
+   "en": "Can we move the meeting to Sunday?",
+   "ar": "ممكن نأجل الاجتماع للحد؟",
+   "ipa": "/kæn wi muv ðə ˈmitɪŋ tu ˈsʌndeɪ/",
+   "pron": "move الضغط عليها هنا بمعنى «يأجل».",
+   "grammar": "move + شيء + to + وقت: ينقل الميعاد.",
+   "usage": "لما يحصل تعارض في المواعيد.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-006",
+   "en": "I am running a bit late. Sorry about that.",
+   "ar": "هتأخر شوية. آسف على كده.",
+   "ipa": "/aɪ æm ˈrʌnɪŋ ə bɪt leɪt ˈsɑri əˈbaʊt ðæt/",
+   "pron": "running late تعبير بمعنى «متأخر».",
+   "grammar": "I am running late: تعبير ثابت.",
+   "usage": "رسالة سريعة لو هتتأخر.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-007",
+   "en": "The shop closes at nine in the evening.",
+   "ar": "المحل بيقفل تسعة بالليل.",
+   "ipa": "/ðə ʃɑp ˈkloʊzɪz ət naɪn ɪn ði ˈivnɪŋ/",
+   "pron": "closes الـ es /ɪz/.",
+   "grammar": "closes at + وقت: بيقفل الساعة.",
+   "usage": "قبل ما تروح مكان متأخر.",
+   "level": "A1"
+  },
+  {
+   "id": "time-new-008",
+   "en": "What are your opening hours?",
+   "ar": "مواعيد العمل عندكم إيه؟",
+   "ipa": "/wʌt ɑr jɔr ˈoʊpənɪŋ aʊərz/",
+   "pron": "hours /aʊərz/ مش /hɔrz/.",
+   "grammar": "opening hours: مواعيد الفتح.",
+   "usage": "على التليفون قبل ما تروح.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-009",
+   "en": "The deadline has been moved to the twentieth.",
+   "ar": "آخر ميعاد اتنقل لعشرين الشهر.",
+   "ipa": "/ðə ˈdedlaɪn hæz bɪn muvd tu ðə ˈtwɛntiəθ/",
+   "pron": "twentieth /ˈtwɛntiəθ/ بالـ th.",
+   "grammar": "has been moved: اتنقل (مبني للمجهول).",
+   "usage": "لما يتغير ميعاد التسليم.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-010",
+   "en": "I need it by tomorrow morning.",
+   "ar": "محتاجه بكرة الصبح.",
+   "ipa": "/aɪ nid ɪt baɪ təˈmɑroʊ ˈmɔrnɪŋ/",
+   "pron": "by /baɪ/ هنا معناها «قبل أو لحد».",
+   "grammar": "by + وقت: أقصى ميعاد.",
+   "usage": "لما تطلب حاجة مستعجلة.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-011",
+   "en": "Let us meet at a quarter to eight.",
+   "ar": "نتقابل تمنية إلا ربع.",
+   "ipa": "/let ʌs mit ət ə ˈkwɔrtər tu eɪt/",
+   "pron": "quarter /ˈkwɔrtər/ الضغط على quar.",
+   "grammar": "a quarter to + الساعة: إلا ربع.",
+   "usage": "تحديد ميعاد دقيق.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-012",
+   "en": "I have an appointment at the dentist at four.",
+   "ar": "عندي ميعاد عند دكتور الأسنان الساعة أربعة.",
+   "ipa": "/aɪ hæv ən əˈpɔɪntmənt ət ðə ˈdɛntɪst ət fɔr/",
+   "pron": "appointment الضغط على point.",
+   "grammar": "have an appointment: عندي ميعاد.",
+   "usage": "لما حد يسألك فاضي ولا لأ.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-013",
+   "en": "How long does it take to get there?",
+   "ar": "الطريق هناك بياخد وقت قد إيه؟",
+   "ipa": "/haʊ lɔŋ dʌz ɪt teɪk tu ɡet ðer/",
+   "pron": "get there كلمتين والضغط على get.",
+   "grammar": "How long does it take: سؤال عن المدة.",
+   "usage": "قبل ما تحدد ميعاد.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-014",
+   "en": "The train leaves in a quarter of an hour.",
+   "ar": "القطر بيقوم بعد ربع ساعة.",
+   "ipa": "/ðə treɪn livz ɪn ə ˈkwɔrtər əv ən aʊər/",
+   "pron": "leaves /livz/ الـ s /z/.",
+   "grammar": "leaves in + مدة: بيقوم بعد.",
+   "usage": "في المحطة.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-015",
+   "en": "It is already past ten. We should go.",
+   "ar": "الساعة عدّت عشرة. لازم نمشي.",
+   "ipa": "/ɪt ɪz ɔlˈredi pæst ten wi ʃʊd ɡoʊ/",
+   "pron": "already الضغط على re.",
+   "grammar": "past + الساعة: بعد الساعة.",
+   "usage": "لما تبقى متأخر على حاجة.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-016",
+   "en": "Are you available next week?",
+   "ar": "متاح الأسبوع الجاي؟",
+   "ipa": "/ɑr ju əˈveɪləbl nekst wik/",
+   "pron": "available الضغط على vail.",
+   "grammar": "available: متاح/فاضي.",
+   "usage": "في الإيميل أو التليفون.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-017",
+   "en": "I will call you back in five minutes.",
+   "ar": "هكلمك تاني بعد خمس دقايق.",
+   "ipa": "/aɪ wɪl kɔl ju bæk ɪn faɪv ˈmɪnɪts/",
+   "pron": "call back كلمتين والضغط على back.",
+   "grammar": "call back: يكلم تاني.",
+   "usage": "لما تكون مشغول وقت المكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-018",
+   "en": "The doctor is running thirty minutes behind.",
+   "ar": "الدكتور متأخر تلاتين دقيقة عن المواعيد.",
+   "ipa": "/ðə ˈdɑktər ɪz ˈrʌnɪŋ ˈθɜrdi ˈmɪnɪts bɪˈhaɪnd/",
+   "pron": "behind /bɪˈhaɪnd/ الضغط على hind.",
+   "grammar": "running behind: متأخر عن الجدول.",
+   "usage": "في العيادة أو المستشفى.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-019",
+   "en": "Can we do it the day after tomorrow?",
+   "ar": "ممكن نعملها بعد بكرة؟",
+   "ipa": "/kæn wi du ɪt ðə deɪ ˈæftər təˈmɑroʊ/",
+   "pron": "the day after tomorrow تلات كلمات متوصلين.",
+   "grammar": "the day after tomorrow: بعد بكرة.",
+   "usage": "لما تحدد ميعاد.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-020",
+   "en": "I am busy until two o'clock.",
+   "ar": "مشغول لحد الساعة اتنين.",
+   "ipa": "/aɪ æm ˈbɪzi ənˈtɪl tu əˈklɑk/",
+   "pron": "busy /ˈbɪzi/ الـ u /ɪ/.",
+   "grammar": "busy until + وقت: مشغول لحد.",
+   "usage": "لما حد يسألك تقدر تتكلم دلوقتي.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-021",
+   "en": "It opens at eight and closes at midnight.",
+   "ar": "بيفتح تمنية وب يقفل نص الليل.",
+   "ipa": "/ɪt ˈoʊpənz ət eɪt ænd ˈkloʊzɪz ət ˈmɪdnaɪt/",
+   "pron": "midnight الضغط على mid.",
+   "grammar": "and: تربط جملتين بنفس الشكل.",
+   "usage": "لما تسأل عن مواعيد مكان.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-022",
+   "en": "I need a few more minutes, please.",
+   "ar": "محتاج كام دقيقة كمان لو سمحت.",
+   "ipa": "/aɪ nid ə fju mɔr ˈmɪnɪts pliz/",
+   "pron": "few /fju/ مش /fu/.",
+   "grammar": "a few more + جمع: شوية كمان.",
+   "usage": "في اجتماع أو مقابلة.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-023",
+   "en": "Should I write the date in numbers or letters?",
+   "ar": "أكتب التاريخ بأرقام ولا حروف؟",
+   "ipa": "/ʃʊd aɪ raɪt ðə deɪt ɪn ˈnʌmbərz ɔr ˈletərz/",
+   "pron": "letters هنا معناها «حروف».",
+   "grammar": "in + شكل: بأي شكل.",
+   "usage": "وانت بتعبّي فورم أو إيميل رسمي.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-024",
+   "en": "My flight is at six in the morning, so I will leave at four.",
+   "ar": "طيارتي الساعة ستة الصبح، فهخرج الساعة أربعة.",
+   "ipa": "/maɪ flaɪt ɪz ət sɪks ɪn ðə ˈmɔrnɪŋ soʊ aɪ wɪl liv ət fɔr/",
+   "pron": "so /soʊ/ تربط النتيجة.",
+   "grammar": "so + نتيجة: عشان كده.",
+   "usage": "لما ترتب يوم السفر.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-025",
+   "en": "The project is due on the fifteenth.",
+   "ar": "المشروع مستحق يوم خمستاشر.",
+   "ipa": "/ðə ˈprɑdʒekt ɪz du ɑn ðə ˈfɪftinθ/",
+   "pron": "fifteenth /ˈfɪftinθ/ بالـ th.",
+   "grammar": "is due on + تاريخ: مستحق في.",
+   "usage": "في الشغل أو الدراسة.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-026",
+   "en": "We are behind schedule.",
+   "ar": "إحنا متأخرين عن الجدول.",
+   "ipa": "/wi ɑr bɪˈhaɪnd ˈskedʒul/",
+   "pron": "schedule /ˈskedʒul/ في الأمريكي.",
+   "grammar": "behind schedule: متأخر عن الخطة.",
+   "usage": "في اجتماع شغل.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-027",
+   "en": "Let us set the time for eleven sharp.",
+   "ar": "نحدد الميعاد حداشر بالظبط.",
+   "ipa": "/let ʌs set ðə taɪm fər ɪˈlevən ʃɑrp/",
+   "pron": "sharp /ʃɑrp/ هنا معناها «بالظبط».",
+   "grammar": "at + الساعة + sharp: بالظبط.",
+   "usage": "لما تحدد ميعاد مهم.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-028",
+   "en": "Do you have time for a quick call?",
+   "ar": "عندك وقت لمكالمة سريعة؟",
+   "ipa": "/du ju hæv taɪm fər ə kwɪk kɔl/",
+   "pron": "quick /kwɪk/ الـ ck /k/.",
+   "grammar": "have time for: عندك وقت لـ.",
+   "usage": "قبل ما تتصل بحد.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-029",
+   "en": "I will be back in an hour.",
+   "ar": "هرجع بعد ساعة.",
+   "ipa": "/aɪ wɪl bi bæk ɪn ən aʊər/",
+   "pron": "hour الـ h ساكتة.",
+   "grammar": "be back in + مدة: هرجع بعد.",
+   "usage": "لما تسيب مكان وترجع.",
+   "level": "A1"
+  },
+  {
+   "id": "time-new-030",
+   "en": "The weekend starts on Friday for us.",
+   "ar": "الويك إند عندنا بيبدأ الجمعة.",
+   "ipa": "/ðə ˈwikend stɑrts ɑn ˈfraɪdeɪ fər ʌs/",
+   "pron": "weekend الضغط على week.",
+   "grammar": "starts on + يوم: بيبدأ يوم.",
+   "usage": "لما تشرح نظام شغلك.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-031",
+   "en": "Can we reschedule to a later time?",
+   "ar": "ممكن نأجل لوقت بعدين؟",
+   "ipa": "/kæn wi riˈskedʒul tu ə ˈleɪtər taɪm/",
+   "pron": "reschedule الضغط على sked.",
+   "grammar": "reschedule to + وقت: يعيد ترتيب الميعاد.",
+   "usage": "لما يحصل ظرف طارئ.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-032",
+   "en": "I will need at least two days for that.",
+   "ar": "محتاج على الأقل يومين للحاجة دي.",
+   "ipa": "/aɪ wɪl nid ət list tu deɪz fər ðæt/",
+   "pron": "least /list/ الـ ea /i/.",
+   "grammar": "at least: على الأقل.",
+   "usage": "لما تحدد وقت تسليم شغل.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-033",
+   "en": "Is it too late to change the appointment?",
+   "ar": "فات الوقت أغيّر الميعاد؟",
+   "ipa": "/ɪz ɪt tu leɪt tu tʃeɪndʒ ði əˈpɔɪntmənt/",
+   "pron": "too late كلمتين والضغط على late.",
+   "grammar": "too + صفة: أكتر من اللازم.",
+   "usage": "قبل ميعاد بيوم أو يومين.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-034",
+   "en": "The bank is closed on Fridays.",
+   "ar": "البنك مقفول يوم الجمعة.",
+   "ipa": "/ðə bæŋk ɪz kloʊzd ɑn ˈfraɪdeɪz/",
+   "pron": "closed /kloʊzd/ الـ ed /d/.",
+   "grammar": "is closed: مقفول (حالة).",
+   "usage": "قبل ما تروح البنك.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-035",
+   "en": "I will send it before noon.",
+   "ar": "هبعتها قبل الضهر.",
+   "ipa": "/aɪ wɪl send ɪt bɪˈfɔr nun/",
+   "pron": "noon /nun/ بحرف o طويل.",
+   "grammar": "before + وقت: قبل.",
+   "usage": "لما توعد حد بحاجة.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-036",
+   "en": "How often do you go there?",
+   "ar": "بتروح هناك كل قد إيه؟",
+   "ipa": "/haʊ ˈɔfən du ju ɡoʊ ðer/",
+   "pron": "often الـ t ساكتة في الأمريكي.",
+   "grammar": "How often: كل قد إيه (تكرار).",
+   "usage": "في الكلام اليومي.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-037",
+   "en": "It takes about forty minutes by car.",
+   "ar": "بياخد حوالي أربعين دقيقة بالعربية.",
+   "ipa": "/ɪt teɪks əˈbaʊt ˈfɔrti ˈmɪnɪts baɪ kɑr/",
+   "pron": "forty /ˈfɔrti/ من غير u.",
+   "grammar": "takes + مدة + by + وسيلة: المدة بالوسيلة.",
+   "usage": "لما تسأل عن الطريق.",
+   "level": "A2"
+  },
+  {
+   "id": "time-new-038",
+   "en": "I have been waiting for half an hour.",
+   "ar": "مستني من نص ساعة.",
+   "ipa": "/aɪ hæv bɪn ˈweɪtɪŋ fər hæf ən aʊər/",
+   "pron": "waiting الضغط على wai.",
+   "grammar": "have been + ing: مستمر من الماضي للحاضر.",
+   "usage": "لما تشتكي من الانتظار.",
+   "level": "B1"
+  },
+  {
+   "id": "time-new-039",
+   "en": "The next bus comes at ten past three.",
+   "ar": "الأتوبيس الجاي بييجي تلاتة وعشر دقايق.",
+   "ipa": "/ðə nekst bʌs kʌmz ət ten pæst θri/",
+   "pron": "past هنا معناها «وبعد».",
+   "grammar": "ten past + الساعة: وعشر دقايق.",
+   "usage": "في المحطة.",
+   "level": "A2"
+  }
+ ]
+}

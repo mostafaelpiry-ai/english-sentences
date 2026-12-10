@@ -1,0 +1,104 @@
+{
+ "kind": "interview",
+ "category": "behavioral",
+ "source": "agent",
+ "model": "hand",
+ "questions": [
+  {
+   "q": "Tell me about a time you found a mistake that everyone else had missed.",
+   "ar": "احكيلي عن مرة لقيت فيها غلطة كل الناس فاتت عليهم.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju faʊnd ə mɪˈsteɪk ðæt ˈɛvriwʌn ɛls hæd mɪst/",
+   "why": "بيشوفوا انتباهك للتفاصيل وطريقة تعاملك مع الغلطة، والأهم: هل عرفت تصلحها من غير ما تعمل مشكلة لحد.",
+   "answerBasic": "In my last job I found that a supplier invoice was posted twice, and I corrected it before the payment run. I told my manager the same day.",
+   "answerStrong": "Last year, during the close, the cost of sales looked lower than usual for one branch. Everyone had signed off because the total matched, so I went line by line and found that a stock transfer of about two hundred thousand had been recorded as a purchase in the receiving branch and not as a transfer out of the sending one. The total was right, but the two branches were both wrong. I fixed the entry, told my manager with the support attached, and then I added a check to the close checklist that compares the inter-branch balance between branches every month. It caught two smaller cases later.",
+   "answerAr": "استخدم STAR: الموقف، المهمة، اللي عملته، والنتيجة. وأكد إنك صلّحت السبب مش الغلطة بس (checklist/control).",
+   "keyPhrases": [
+    "during the close",
+    "line by line",
+    "the two branches were both wrong",
+    "I added a check"
+   ],
+   "mistakes": "متحكيش قصة من غير نتيجة، ومتقولش إنك صلحت الرقم وسكتت.",
+   "followUps": [
+    "How did your manager react?",
+    "Did it happen again?"
+   ],
+   "star": true,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "Tell me about a time you disagreed with your manager about an accounting treatment.",
+   "ar": "احكيلي عن مرة اختلفت فيها مع مديرك في معالجة محاسبية.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju ˌdɪsəˈɡrid wɪð jɔr ˈmænɪdʒər əˈbaʊt ən əˈkaʊntɪŋ ˈtritmənt/",
+   "why": "بيختبروا هل عندك رأي مبني على معيار ولا بتوافق على طول، وفي نفس الوقت هل بتعرف تشتغل تحت إدارة.",
+   "answerBasic": "We disagreed about how to recognise a provision. I showed him the standard and we agreed to take it to the finance director together.",
+   "answerStrong": "We had a customer claim that my manager wanted to leave out of the accounts until the case closed. I thought it met the definition of a provision, so I did not argue in the meeting. I prepared a one-page note with the standard, the facts of the claim, and the number it would move, and I asked for fifteen minutes with him. He agreed to record a provision and to disclose it. The lesson for me was that the argument works better on paper than in a meeting, and since then I always bring the standard and the numbers.",
+   "answerAr": "أكد إنك مختلفتش قدام الناس، وإنك جبت دليل مكتوب ومعيار وأرقام، وإنك قبلت القرار النهائي لما يبقى مبني على سبب.",
+   "keyPhrases": [
+    "met the definition",
+    "a one-page note",
+    "the facts of the claim",
+    "on paper rather than in a meeting"
+   ],
+   "mistakes": "متقولش إنك عملت اللي انت شايفه من غير موافقة. ده مش شجاعة، ده مشكلة.",
+   "followUps": [
+    "What if he had refused?",
+    "How do you handle it now?"
+   ],
+   "star": true,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "Tell me about a time you explained financial results to someone with no finance background.",
+   "ar": "احكيلي عن مرة شرحت فيها نتائج مالية لحد مش محاسب.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju ɪkˈspleɪnd faɪˈnænʃəl rɪˈzʌlts tu ˈsʌmwʌn wɪð noʊ ˈfaɪnæns ˈbækɡraʊnd/",
+   "why": "المحاسب اللي بيعرف يوصل المعلومة لغير المحاسبين بيترقى أسرع. ده أهم من إنه يعرف قيد.",
+   "answerBasic": "I explained the monthly report to the sales manager in simple words, and I showed him which numbers affected his team.",
+   "answerStrong": "The sales manager used to ignore the monthly pack because it was all numbers. I rebuilt the one page he actually got: revenue against target, gross margin by product, and the two or three customers who moved the number. I removed the accounting terms and used one line under each figure saying what it meant for him. In the meeting he started asking about the margin, not the format, and he asked for the same page every month. My manager started sending that page to the other departments too.",
+   "answerAr": "أكد إنك بسّطت، وشيلت المصطلحات، وربطت الرقم بأثره على اللي قدامك، وإن ده بقى تقرير ثابت.",
+   "keyPhrases": [
+    "the one page he actually got",
+    "gross margin by product",
+    "what it meant for him",
+    "the same page every month"
+   ],
+   "mistakes": "متقولش إنك شرحته بالإنجليزي أو بالعربي بس. المهم التبسيط مش اللغة.",
+   "followUps": [
+    "How do you decide what to leave out?",
+    "Did it change any decision?"
+   ],
+   "star": true,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "Tell me about a time you had to deliver a report under a very tight deadline.",
+   "ar": "احكيلي عن مرة سلّمت تقرير في وقت ضيق جدًا.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju hæd tu dɪˈlɪvər ə rɪˈpɔrt ˈʌndər ə ˈveri taɪt ˈdɛdlaɪn/",
+   "why": "بيشوفوا إدارتك للوقت والضغط، وهل بتسلّم رقم غلط بسرعة ولا رقم صح متأخر، وإزاي بتتصرف في النص.",
+   "answerBasic": "We had to send the board pack a day early. I focused on the numbers the board always asks about first, and I told my manager what I could finish and what I could not.",
+   "answerStrong": "The board meeting moved forward by one day, so we had about six hours for the pack. I listed every page and marked what was critical, the P and L, the cash position, and the top five variances, and what could wait, like the segment analysis. I told my manager what would be ready by six and what would not, so there were no surprises. I did the critical pages myself, gave the reconciliations to a colleague, and checked the final pack against the trial balance twice before sending. The board got the full picture, and the segment analysis went the next morning.",
+   "answerAr": "أكد إنك رتبت الأولويات، وقلت للمدير بصراحة إيه هيسلّم وإيه لأ، وضاعفت المراجعة قبل التسليم.",
+   "keyPhrases": [
+    "marked what was critical",
+    "no surprises",
+    "checked the final pack",
+    "went the next morning"
+   ],
+   "mistakes": "متقولش «سهرت لحد الصبح». ده مجهود مش نتيجة. ومتقولش إنك بعت أرقام مش متأكد منها.",
+   "followUps": [
+    "What did you leave out?",
+    "How do you decide priorities?"
+   ],
+   "star": true,
+   "tracks": [
+    "accounting"
+   ]
+  }
+ ]
+}

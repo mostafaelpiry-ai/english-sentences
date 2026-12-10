@@ -1,0 +1,203 @@
+{
+ "kind": "interview",
+ "category": "situational",
+ "source": "agent",
+ "model": "hand",
+ "questions": [
+  {
+   "q": "Walk me through your month-end close process.",
+   "ar": "امشي معايا خطوة بخطوة في إقفال آخر الشهر.",
+   "ipa": "/wɔk mi θru jɔr mʌnθ ɛnd kloʊz ˈprɑsɛs/",
+   "why": "السؤال ده بيوريك منظم ولا لأ، وبيعرفوا من الإجابة انت شغال بإيدك ولا بتستنى حد يجهزلك. أي محاسب بيفوت السؤال ده بيبان إنه نظري.",
+   "answerBasic": "I start with checking that all invoices are booked, then I reconcile the bank and the cash, then I review the accruals and prepayments, and finally I prepare the trial balance and the reports for the manager.",
+   "answerStrong": "I work on a close calendar: day one is cut-off, so I make sure all supplier and customer invoices are booked and no orders are left open. Day two is reconciliations, bank, cash, and the inter-branch accounts. Day three is accruals, prepayments, and the provision for staff leave. Day four I run the trial balance, check it against last month line by line, and investigate any move above ten percent. Day five I send the pack to the finance manager with a one-page explanation of the main variances. I keep a close checklist in Excel so nothing depends on my memory, and I flag problems on day one instead of day five.",
+   "answerAr": "اتكلم بالأيام أو بالخطوات وبالترتيب، وأكد على القطع (cut-off) والتسويات والمراجعة قبل ما تسلّم. وذكر إن عندك checklist.",
+   "keyPhrases": [
+    "a close calendar",
+    "cut-off",
+    "the trial balance",
+    "line by line",
+    "I flag problems on day one"
+   ],
+   "mistakes": "متقولش «بسجل القيود وبطلّع التقرير». ده مش process. ومتذكرش أدوات مش بتستخدمها.",
+   "followUps": [
+    "How long does your close take?",
+    "Which part takes the longest?",
+    "Who reviews your work?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "You find a difference of fifty thousand in the bank reconciliation. What do you do?",
+   "ar": "لقيت فرق خمسين ألف في تسوية البنك. هتعمل إيه؟",
+   "ipa": "/ju faɪnd ə ˈdɪfərəns əv ˈfɪfti ˈθaʊzənd ɪn ðə bæŋk ˌrekənsɪliˈeɪʃən/",
+   "why": "بيختبروا طريقة تفكيرك في مشكلة حقيقية. اللي بيقول «هعدّل الرصيد» على طول بيبقى خطر على الشركة.",
+   "answerBasic": "I do not change anything before I understand it. I check the bank statement against the cash book line by line, and I look for timing differences first, like cheques not cleared yet.",
+   "answerStrong": "First I make sure the difference is real and not a timing item, so I go through the statement line by line and match every movement. If it is still there, I check the most common causes in order: a payment posted twice, a bank charge I did not record, a transfer between branches recorded on one side, or a wrong amount keyed in. I document what I checked, and I escalate to my manager the same day with the balance, the items I ruled out, and what I think it is. I never plug the difference into a suspense account and leave it there.",
+   "answerAr": "أكد إنك بتبدأ بالبنود الزمنية، وبعدها الأخطاء الشائعة، وإنك مش بتعمل قيد تسوية من غير سبب، وإنك بتصعّد للمدير في نفس اليوم.",
+   "keyPhrases": [
+    "timing differences",
+    "posted twice",
+    "I never plug the difference",
+    "I escalate the same day"
+   ],
+   "mistakes": "متقولش إنك بتعدّل الرصيد عشان يطابق. ده غش محاسبي ومرفوض تمامًا.",
+   "followUps": [
+    "What if you cannot find it?",
+    "Have you used a suspense account before?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "How do you handle a supplier invoice that has no purchase order?",
+   "ar": "بتتعامل إزاي مع فاتورة مورد من غير أمر شراء؟",
+   "ipa": "/haʊ du ju ˈhændəl ə səˈplaɪər ˈɪnvɔɪs ðæt hæz noʊ ˈpɜrtʃəs ˈɔrdər/",
+   "why": "ده اختبار للانضباط. الشركات بتخاف من الفواتير اللي بتتدفع من غير دورة شراء معتمدة.",
+   "answerBasic": "I do not post it straight away. I ask the department to send the approval, and I keep the invoice on hold until it comes.",
+   "answerStrong": "I put it on hold and go back to the requester with the invoice attached, asking for a written approval and the reason there is no PO. If it is a one-off supplier, I get the manager to approve it in writing and I note it on the invoice. If the same supplier keeps doing it, I raise it in the monthly meeting because it is a control gap, not an accounting problem. Nothing gets paid without a paper trail, even when the supplier is pushing.",
+   "answerAr": "أكد على الإيقاف لحد الموافقة المكتوبة، وعلى إنك بترفع المشكلة لو بتتكرر، وإن مفيش دفع من غير أثر ورقي.",
+   "keyPhrases": [
+    "I put it on hold",
+    "a written approval",
+    "a control gap",
+    "a paper trail"
+   ],
+   "mistakes": "متقولش إنك بتدفعها وتظبط الورق بعدين. ده بيوقعك في مشكلة مع المراجع.",
+   "followUps": [
+    "What if the supplier stops supplying?",
+    "Who do you escalate to?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "The auditor raised a weakness in your internal controls. What is your next step?",
+   "ar": "المراجع طلّع ضعف في الرقابة الداخلية. خطوتك الجاية إيه؟",
+   "ipa": "/ði ˈɔdɪtər reɪzd ə ˈwiknəs ɪn jɔr ɪnˈtɜrnəl kənˈtroʊlz/",
+   "why": "بيشوفوا لو بتاخد الملاحظات بشكل مهني ولا بتدافع. المحاسب اللي بيقول «هعمله إيه» أحسن من اللي بيقول «ده مش غلطي».",
+   "answerBasic": "I ask for the exact finding in writing, I agree a fix with my manager, and I set a date to close it.",
+   "answerStrong": "First I make sure I understand the finding exactly, so I ask the auditor to show me the sample and the criteria. Then I write a short action plan: what changes, who owns it, and by when. If the fix needs a system change, I agree an interim control until the system is ready, for example a second review of the journal entries above a certain amount. I follow up monthly and I tell the auditor when it is closed, because the next audit starts from their last report.",
+   "answerAr": "أكد إنك بتفهم الملاحظة بالدليل، وبتكتب خطة إجراء بتاريخ ومسؤول، وبتعمل إجراء مؤقت لحد ما الحل النهائي يجهز.",
+   "keyPhrases": [
+    "the sample and the criteria",
+    "an action plan",
+    "an interim control",
+    "until it is closed"
+   ],
+   "mistakes": "متدافعش بـ«ده مش شغلي» أو «السيستم غلط». ده بيخلي الملاحظة تتكرر السنة الجاية.",
+   "followUps": [
+    "Give me an example of a control you improved.",
+    "How do you monitor it after the fix?"
+   ],
+   "star": true,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "How do you prepare for the year-end audit?",
+   "ar": "بتجهز نفسك إزاي لمراجعة آخر السنة؟",
+   "ipa": "/haʊ du ju prɪˈper fər ðə jɪr ɛnd ˈɔdɪt/",
+   "why": "بيشوفوا انت بتنظم قبل ولا بتتخبط وقت المراجعة. ده اللي بيفرق بين محاسب شاطر ومحاسب بيجري ورا الورق.",
+   "answerBasic": "I prepare the schedules they will ask for, like fixed assets, provisions, and the reconciliations, and I make sure the documents are filed.",
+   "answerStrong": "I start two weeks before the fieldwork with the list from last year's audit report, and I build a folder for every area: fixed assets, accruals, provisions, inter-company, and tax. I tie every balance to the trial balance so the number they ask for is already there. I also prepare a short list of the judgements we made during the year, like the provision rate on slow stock, with the support behind each one, because that is where most questions come from. During the audit I sit with them and answer the same day where I can.",
+   "answerAr": "أكد إنك بتبدأ من تقرير السنة اللي فاتت، وبتجهز ملف لكل بند، وإن كل رقم متطابق مع ميزان المراجعة، وإنك بتجهز الأحكام التقديرية بدليلها.",
+   "keyPhrases": [
+    "the fieldwork",
+    "I tie every balance",
+    "the judgements we made",
+    "with the support behind each one"
+   ],
+   "mistakes": "متقولش «بستنى المراجع يطلب وأنا بجيب». ده بيطوّل المراجعة وبيتعبه.",
+   "followUps": [
+    "What documents do you prepare first?",
+    "How do you handle a question you cannot answer?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "A branch sends its monthly reports three days late every month. What do you do?",
+   "ar": "فرع بيبعت تقاريره الشهرية متأخرة تلات أيام كل شهر. بتعمل إيه؟",
+   "ipa": "/ə bræntʃ sɛndz ɪts ˈmʌnθli rɪˈpɔrts θri deɪz leɪt ˈɛvri mʌnθ/",
+   "why": "ده سؤال إدارة مش محاسبة. بيشوفوا لو هتعرف تتعامل مع ناس من غير ما تخرب العلاقة.",
+   "answerBasic": "I call the branch accountant and ask why it is late, then I agree a date with them and follow up before the deadline.",
+   "answerStrong": "I start with the reason, not the blame, because usually it is one person doing three jobs or a report that takes too long to build. Then I agree a submission date two days before my close starts, so I have a buffer, and I send a reminder three days before. If it is the report itself, I simplify the template so it takes them an hour instead of a day. If it keeps happening after that, I raise it with my manager with the dates in writing, because it is now a control issue.",
+   "answerAr": "أكد إنك بتبدأ بسبب التأخير مش باللوم، وبتحدد ميعاد قبل الإقفال بيومين، وبتسهّل التقرير، ولو كمل بتصعّد بالتواريخ.",
+   "keyPhrases": [
+    "the reason, not the blame",
+    "a buffer",
+    "I simplify the template",
+    "with the dates in writing"
+   ],
+   "mistakes": "متقولش «هزعّقهم» أو «هبلغ عنهم» من أول مرة. ومتقولش إنك بتعمل شغلهم بنفسك.",
+   "followUps": [
+    "What if the branch manager refuses?",
+    "Have you ever had to escalate?"
+   ],
+   "star": true,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "How do you make sure the VAT return is filed correctly and on time?",
+   "ar": "بتتأكد إزاي إن إقرار الضريبة بيتقدم صح وفي ميعاده؟",
+   "ipa": "/haʊ du ju meɪk ʃʊr ðə vi eɪ ti rɪˈtɜrn ɪz faɪld kəˈrɛktli ænd ɑn taɪm/",
+   "why": "الضريبة غلطة فيها بتتكلف فلوس وغرامات. السؤال بيختبر انتباهك للتفاصيل والمواعيد.",
+   "answerBasic": "I prepare the return from the sales and purchase registers, I check it against the ledger, and I file it before the deadline.",
+   "answerStrong": "I work from the VAT registers, not from a summary, and I reconcile the output tax to the sales ledger and the input tax to the purchases. I check the exceptions first: credit notes, zero-rated items, and exports, because that is where the mistakes are. I review it with my manager before filing, and I file two days before the deadline so a system problem does not become a penalty. I keep a copy of the return and the working file for every month.",
+   "answerAr": "أكد إنك بتشتغل من السجلات مباشرة، وبتراجع الاستثناءات (إشعارات دائنة، صادرات)، وبتراجع مع المدير، وبتقدم قبل الميعاد بيومين.",
+   "keyPhrases": [
+    "the VAT registers",
+    "output tax",
+    "input tax",
+    "zero-rated",
+    "two days before the deadline"
+   ],
+   "mistakes": "متقولش إنك بتعتمد على البرنامج وبس. ولو مش متأكد من قاعدة ضريبية قول إنك بتراجع المستشار.",
+   "followUps": [
+    "What was the most difficult VAT case you handled?",
+    "How do you keep up with tax changes?"
+   ],
+   "star": false,
+   "tracks": [
+    "accounting"
+   ]
+  },
+  {
+   "q": "You suspect a colleague is manipulating expense claims. What do you do?",
+   "ar": "شاكك إن زميل بيلعب في مطالبات المصاريف. بتعمل إيه؟",
+   "ipa": "/ju səˈspɛkt ə ˈkɑliɡ ɪz məˈnɪpjəleɪtɪŋ ɪkˈspɛns kleɪmz/",
+   "why": "سؤال أخلاقي. بيشوفوا لو هتتصرف بهدوء وبالطريق الصح ولا هتتكلم قدام الناس.",
+   "answerBasic": "I check the documents first to be sure, and then I raise it with my manager privately. I do not talk about it with the team.",
+   "answerStrong": "I collect the facts before I say anything: the claims, the receipts, and the pattern. Then I take it to my manager in private with the documents, and I let them decide the next step, because it is their call and not mine. I keep it confidential, I do not accuse anyone in front of the team, and I do not change or delete anything. If the manager asks me to support an investigation, I do that quietly and in writing.",
+   "answerAr": "أكد على جمع الأدلة الأول، والتصعيد للمدير على انفراد، والسرية، وإن القرار مش قرارك.",
+   "keyPhrases": [
+    "I collect the facts",
+    "in private",
+    "it is their call",
+    "I keep it confidential"
+   ],
+   "mistakes": "متقولش إنك هتواجهه قدام الفريق أو هتتكلم مع زمايلك. ومتقولش إنك هتسكت.",
+   "followUps": [
+    "What if your manager is involved?",
+    "How do you protect the evidence?"
+   ],
+   "star": true,
+   "tracks": [
+    "accounting"
+   ]
+  }
+ ]
+}
