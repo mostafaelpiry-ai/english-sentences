@@ -31,6 +31,16 @@
       "desc": "أنثى، نبرة أخف",
       "count": 1450,
       "bytes": 10963501
+    },
+    {
+      "id": "omar",
+      "name": "عمر",
+      "en": "Omar",
+      "engine": "kokoro",
+      "model": "am_fenrir",
+      "desc": "ذكر، نبرة أعمق",
+      "count": 1450,
+      "bytes": 10392860
     }
   ]
 }
