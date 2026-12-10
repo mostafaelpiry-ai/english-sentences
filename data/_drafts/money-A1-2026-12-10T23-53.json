@@ -1,0 +1,247 @@
+{
+ "topic": "money",
+ "level": "A1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I need some money.",
+   "ar": "محتاج شوية فلوس.",
+   "ipa": "/aɪ nid sʌm ˈmʌni/",
+   "pron": "money فيها /mʌ/.",
+   "grammar": "need some + اسم = محتاج شوية.",
+   "usage": "لما تحتاج قروش.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "I have no cash.",
+   "ar": "مفيش معايا كاش.",
+   "ipa": "/aɪ hæv noʊ kæʃ/",
+   "pron": "cash آخرها /ʃ/.",
+   "grammar": "have no + اسم = معايا مفيش.",
+   "usage": "في المحل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I paid in cash yesterday.",
+   "ar": "دفعت كاش امبارح.",
+   "ipa": "/aɪ peɪd ɪn kæʃ ˈjɛstərdeɪ/",
+   "pron": "paid آخرها /d/.",
+   "grammar": "paid = دفعت (ماضي).",
+   "usage": "وانت بتحكي عن يوم فات.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "This is cheap.",
+   "ar": "ده رخيص.",
+   "ipa": "/ðɪs ɪz tʃip/",
+   "pron": "cheap فيها /tʃ/ و /i/ ممدودة.",
+   "grammar": "This is + صفة = ده صفة.",
+   "usage": "وانت بتقارن الأسعار.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "This is very expensive.",
+   "ar": "ده غالي أوي.",
+   "ipa": "/ðɪs ɪz ˈvɛri ɪkˈspɛnsɪv/",
+   "pron": "expensive الضغط على pen.",
+   "grammar": "very + صفة = صفة جداً.",
+   "usage": "وانت بتشوف السعر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I have twenty pounds.",
+   "ar": "معايا عشرين جنيه.",
+   "ipa": "/aɪ hæv ˈtwɛnti paʊndz/",
+   "pron": "pounds فيها /aʊ/.",
+   "grammar": "have + رقم = معايا مبلغ.",
+   "usage": "في المحل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I put the money in my pocket.",
+   "ar": "بحط الفلوس في جيبي.",
+   "ipa": "/aɪ pʊt ðə ˈmʌni ɪn maɪ ˈpɑkɪt/",
+   "pron": "pocket فيها /ɑ/.",
+   "grammar": "put + حاجة + in = بحطها جوه.",
+   "usage": "بعد ما تقبض.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I want to save some money.",
+   "ar": "عايز أوفر شوية فلوس.",
+   "ipa": "/aɪ wɑnt tu seɪv sʌm ˈmʌni/",
+   "pron": "save فيها /eɪ/.",
+   "grammar": "want to + فعل = عايز أعمل.",
+   "usage": "في الكلام عن خططك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "My salary is small.",
+   "ar": "مرتبي صغير.",
+   "ipa": "/maɪ ˈsæləri ɪz smɔl/",
+   "pron": "salary الضغط على سا.",
+   "grammar": "my + اسم + is + صفة.",
+   "usage": "وانت بتتكلم عن شغلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "He gives me the change.",
+   "ar": "هو بيديني الباقي.",
+   "ipa": "/hi ɡɪvz mi ðə tʃeɪndʒ/",
+   "pron": "change فيها /tʃ/ وآخرها /dʒ/.",
+   "grammar": "he + فعل + s = هو بيعمل.",
+   "usage": "بعد ما تدفع.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I count the money.",
+   "ar": "بعد الفلوس.",
+   "ipa": "/aɪ kaʊnt ðə ˈmʌni/",
+   "pron": "count فيها /aʊ/.",
+   "grammar": "count the + حاجة = بعد حاجة.",
+   "usage": "قبل ما تمشي.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The price is too high.",
+   "ar": "السعر عالي أوي.",
+   "ipa": "/ðə praɪs ɪz tu haɪ/",
+   "pron": "high فيها /aɪ/ والـgh ساكتة.",
+   "grammar": "too + صفة = صفة أوي.",
+   "usage": "وانت بتقارن.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I want a cheaper one.",
+   "ar": "عايز واحد أرخص.",
+   "ipa": "/aɪ wɑnt ə ˈtʃipər wʌn/",
+   "pron": "cheaper آخرها /ər/.",
+   "grammar": "صفة + er = أقرب للمقارنة.",
+   "usage": "في المحل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I lost my wallet.",
+   "ar": "ضيعت المحفظة.",
+   "ipa": "/aɪ lɔst maɪ ˈwɑlɪt/",
+   "pron": "lost فيها /ɔ/.",
+   "grammar": "lost = ضيعت.",
+   "usage": "لما تحس إنك ضيعتها.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "My wallet is empty.",
+   "ar": "المحفظة فاضية.",
+   "ipa": "/maɪ ˈwɑlɪt ɪz ˈɛmpti/",
+   "pron": "empty فيها /ɛm/.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "آخر الشهر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I borrow money from my brother.",
+   "ar": "بستلف فلوس من أخويا.",
+   "ipa": "/aɪ ˈbɑroʊ ˈmʌni frəm maɪ ˈbrʌðər/",
+   "pron": "borrow فيها /oʊ/.",
+   "grammar": "borrow from = أستلف من.",
+   "usage": "لما تحتاج مساعدة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I pay back tomorrow.",
+   "ar": "هسدد بكرة.",
+   "ipa": "/aɪ peɪ bæk təˈmɑroʊ/",
+   "pron": "pay back = يسدد.",
+   "grammar": "will + فعل = هعمل حاجة.",
+   "usage": "لما تحدد ميعاد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "The shop takes cash.",
+   "ar": "المحل بياخد كاش.",
+   "ipa": "/ðə ʃɑp teɪks kæʃ/",
+   "pron": "takes آخرها /ks/.",
+   "grammar": "he/it + فعل + s.",
+   "usage": "قبل ما تروح.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I work for my money.",
+   "ar": "بشتغل عشان الفلوس.",
+   "ipa": "/aɪ wɜrk fər maɪ ˈmʌni/",
+   "pron": "work فيها /ɜr/.",
+   "grammar": "for = عشان / من أجل.",
+   "usage": "في الكلام عن شغلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Ten pounds is enough.",
+   "ar": "عشرة جنيه يكفوا.",
+   "ipa": "/tɛn paʊndz ɪz ɪˈnʌf/",
+   "pron": "enough فيها /ʌf/ وآخرها /f/.",
+   "grammar": "is enough = يكفي.",
+   "usage": "وانت بتشتري.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I lend money to my friend.",
+   "ar": "بسلّف فلوس لصاحبي.",
+   "ipa": "/aɪ lɛnd ˈmʌni tu maɪ frɛnd/",
+   "pron": "lend فيها /lɛnd/.",
+   "grammar": "lend + حاجة + to = أسلّف حد.",
+   "usage": "لما حد يحتاج.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "She pays for the coffee.",
+   "ar": "هي بتدفع القهوة.",
+   "ipa": "/ʃi peɪz fər ðə ˈkɔfi/",
+   "pron": "pays آخرها /z/.",
+   "grammar": "she + فعل + s = هي بتعمل.",
+   "usage": "في الكافيه.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I keep my money in a safe place.",
+   "ar": "بحفظ فلوسي في مكان أمين.",
+   "ipa": "/aɪ kip maɪ ˈmʌni ɪn ə seɪf pleɪs/",
+   "pron": "safe فيها /eɪ/.",
+   "grammar": "in a + اسم = في حاجة.",
+   "usage": "في الكلام عن عاداتك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I want to change money.",
+   "ar": "عايز أغيّر فلوس.",
+   "ipa": "/aɪ wɑnt tu tʃeɪndʒ ˈmʌni/",
+   "pron": "change فيها /tʃ/ وآخرها /dʒ/.",
+   "grammar": "want to + فعل = عايز أعمل.",
+   "usage": "في الصرافة.",
+   "level": "A1"
+  }
+ ]
+}

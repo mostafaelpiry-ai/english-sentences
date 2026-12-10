@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2749,
+  "total": 2813,
   "topics": [
     {
       "id": "greetings",
@@ -96,9 +96,9 @@
       "titleEn": "Money and banking",
       "icon": "🏦",
       "file": "data/money.json",
-      "count": 75,
+      "count": 99,
       "levels": {
-        "A1": 16,
+        "A1": 40,
         "A2": 40,
         "B1": 19
       }
@@ -304,10 +304,11 @@
       "titleEn": "Cooking",
       "icon": "🍳",
       "file": "data/cooking.json",
-      "count": 80,
+      "count": 120,
       "levels": {
         "A2": 40,
-        "B1": 40
+        "B1": 40,
+        "A1": 40
       }
     },
     {

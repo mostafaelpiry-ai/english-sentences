@@ -802,6 +802,406 @@
       "grammar": "تقسيم المهام.",
       "usage": "طبخ مع حد.",
       "level": "B1"
+    },
+    {
+      "id": "cooking-081",
+      "en": "I cook dinner every day.",
+      "ar": "بطبيخ العشا كل يوم.",
+      "ipa": "/aɪ kʊk ˈdɪnər ˈɛvri deɪ/",
+      "pron": "cook فيها /ʊ/ قصيرة.",
+      "grammar": "I + فعل = بعمل حاجة كل يوم.",
+      "usage": "وانت بتحكي عن يومك.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-082",
+      "en": "I make tea in the morning.",
+      "ar": "بعمل شاي الصبح.",
+      "ipa": "/aɪ meɪk ti ɪn ðə ˈmɔrnɪŋ/",
+      "pron": "morning فيها /ɔr/.",
+      "grammar": "in the morning = الصبح.",
+      "usage": "في الفطار.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-083",
+      "en": "I boil the water.",
+      "ar": "بغلي المية.",
+      "ipa": "/aɪ bɔɪl ðə ˈwɔtər/",
+      "pron": "boil فيها /ɔɪ/.",
+      "grammar": "I + فعل = بعمل حاجة.",
+      "usage": "قبل ما تعمل شاي.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-084",
+      "en": "I need two eggs.",
+      "ar": "محتاج بيضتين.",
+      "ipa": "/aɪ nid tu ɛɡz/",
+      "pron": "eggs آخرها /ɡz/.",
+      "grammar": "need + رقم + اسم = محتاج كمية.",
+      "usage": "في المطبخ.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-085",
+      "en": "The rice is ready.",
+      "ar": "الرز جاهز.",
+      "ipa": "/ðə raɪs ɪz ˈrɛdi/",
+      "pron": "rice فيها /aɪ/ وآخرها /s/.",
+      "grammar": "is ready = جاهز.",
+      "usage": "لما الأكل يخلص.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-086",
+      "en": "This food is very good.",
+      "ar": "الأكل ده حلو أوي.",
+      "ipa": "/ðɪs fud ɪz ˈvɛri ɡʊd/",
+      "pron": "food فيها /u/ ممدودة.",
+      "grammar": "very + صفة = صفة جداً.",
+      "usage": "بعد أول لقمة.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-087",
+      "en": "I like chicken.",
+      "ar": "بحب الفراخ.",
+      "ipa": "/aɪ laɪk ˈtʃɪkən/",
+      "pron": "chicken فيها /tʃ/ زي تش.",
+      "grammar": "like + حاجة = بحب حاجة.",
+      "usage": "وانت بتطلب أكل.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-088",
+      "en": "I eat bread with cheese.",
+      "ar": "باكل عيش بالجبنة.",
+      "ipa": "/aɪ it brɛd wɪð tʃiz/",
+      "pron": "with آخرها /ð/.",
+      "grammar": "with = مع / بـ.",
+      "usage": "في الفطار.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-089",
+      "en": "My mother cooks very well.",
+      "ar": "أمي بتطبخ حلو أوي.",
+      "ipa": "/maɪ ˈmʌðər kʊks ˈvɛri wɛl/",
+      "pron": "cooks فيها /ks/ في الآخر.",
+      "grammar": "he/she + فعل + s في المضارع.",
+      "usage": "وانت بتتكلم عن أهلك.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-090",
+      "en": "I wash the dishes.",
+      "ar": "بغسل المواعين.",
+      "ipa": "/aɪ wɑʃ ðə ˈdɪʃɪz/",
+      "pron": "dishes فيها /ʃ/ وآخرها /ɪz/.",
+      "grammar": "wash the + حاجة = بغسل حاجة.",
+      "usage": "بعد الأكل.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-091",
+      "en": "The kitchen is clean.",
+      "ar": "المطبخ نضيف.",
+      "ipa": "/ðə ˈkɪtʃən ɪz klin/",
+      "pron": "kitchen فيها /tʃ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما تنضف.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-092",
+      "en": "I cut the bread.",
+      "ar": "بقطع العيش.",
+      "ipa": "/aɪ kʌt ðə brɛd/",
+      "pron": "cut فيها /ʌ/ قصيرة.",
+      "grammar": "cut the + حاجة = بقطع حاجة.",
+      "usage": "قبل الأكل.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-093",
+      "en": "Put the milk in the fridge.",
+      "ar": "حط اللبن في التلاجة.",
+      "ipa": "/pʊt ðə mɪlk ɪn ðə frɪdʒ/",
+      "pron": "fridge فيها /dʒ/.",
+      "grammar": "Put + حاجة + in = حطها جوه.",
+      "usage": "بعد ما تجيب اللبن.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-094",
+      "en": "The pot is very big.",
+      "ar": "الحلة كبيرة أوي.",
+      "ipa": "/ðə pɑt ɪz ˈvɛri bɪɡ/",
+      "pron": "pot فيها /ɑ/ مفتوحة.",
+      "grammar": "very + صفة = صفة جداً.",
+      "usage": "وانت بتطبخ.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-095",
+      "en": "I want some water.",
+      "ar": "عايز شوية مية.",
+      "ipa": "/aɪ wɑnt sʌm ˈwɔtər/",
+      "pron": "some بتنطق /sʌm/.",
+      "grammar": "want some + اسم = عايز شوية.",
+      "usage": "في أي وقت.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-096",
+      "en": "There is no salt.",
+      "ar": "مفيش ملح.",
+      "ipa": "/ðɛr ɪz noʊ sɔlt/",
+      "pron": "There is = فيه؛ no = مفيش.",
+      "grammar": "There is no + اسم = مفيش حاجة.",
+      "usage": "وانت بتطبخ.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-097",
+      "en": "I drink tea every morning.",
+      "ar": "بشرب شاي كل صباح.",
+      "ipa": "/aɪ drɪŋk ti ˈɛvri ˈmɔrnɪŋ/",
+      "pron": "drink فيها /dr/.",
+      "grammar": "every + وقت = كل مدة.",
+      "usage": "في الفطار.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-098",
+      "en": "I put sugar in my tea.",
+      "ar": "بحط سكر في الشاي.",
+      "ipa": "/aɪ pʊt ˈʃʊɡər ɪn maɪ ti/",
+      "pron": "sugar الضغط على شو.",
+      "grammar": "put + حاجة + in = بحط حاجة في.",
+      "usage": "في المطبخ.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-099",
+      "en": "The egg is on the table.",
+      "ar": "البيضة على الطربيزة.",
+      "ipa": "/ði ɛɡ ɪz ɑn ðə ˈteɪbəl/",
+      "pron": "the قبل حرف متحرك بتنطق /ði/.",
+      "grammar": "on the table = على الطربيزة.",
+      "usage": "وقت الفطار.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-100",
+      "en": "We eat fish on Friday.",
+      "ar": "بناكل سمك يوم الجمعة.",
+      "ipa": "/wi it fɪʃ ɑn ˈfraɪdeɪ/",
+      "pron": "Friday فيها /aɪ/.",
+      "grammar": "on + اليوم = يوم كذا.",
+      "usage": "في الكلام عن الروتين.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-101",
+      "en": "I open the fridge.",
+      "ar": "بفتح التلاجة.",
+      "ipa": "/aɪ ˈoʊpən ðə frɪdʒ/",
+      "pron": "open فيها /oʊ/ ممدودة.",
+      "grammar": "open the + حاجة = بفتح حاجة.",
+      "usage": "وانت بتدور على حاجة تاكلها.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-102",
+      "en": "Close the door, please.",
+      "ar": "اقفل الباب لو سمحت.",
+      "ipa": "/kloʊz ðə dɔr pliz/",
+      "pron": "close هنا فعل وآخرها /z/.",
+      "grammar": "Please في الآخر = لو سمحت.",
+      "usage": "لما حد يدخل المطبخ.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-103",
+      "en": "My father makes good coffee.",
+      "ar": "أبويا بيعمل قهوة حلوة.",
+      "ipa": "/maɪ ˈfɑðər meɪks ɡʊd ˈkɔfi/",
+      "pron": "father فيها /ɑ/.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "الصبح.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-104",
+      "en": "I wash the tomatoes.",
+      "ar": "بغسل الطماطم.",
+      "ipa": "/aɪ wɑʃ ðə təˈmeɪtoʊz/",
+      "pron": "tomatoes آخرها /oʊz/.",
+      "grammar": "wash the + حاجة = بغسل حاجة.",
+      "usage": "قبل السلطة.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-105",
+      "en": "The bread is fresh.",
+      "ar": "العيش طازة.",
+      "ipa": "/ðə brɛd ɪz frɛʃ/",
+      "pron": "fresh آخرها /ʃ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتشتري عيش.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-106",
+      "en": "I like fruit.",
+      "ar": "بحب الفاكهة.",
+      "ipa": "/aɪ laɪk frut/",
+      "pron": "fruit فيها /u/ ممدودة.",
+      "grammar": "like + حاجة = بحب حاجة.",
+      "usage": "في الكلام عن الأكل.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-107",
+      "en": "He drinks a lot of water.",
+      "ar": "هو بيشرب مية كتير.",
+      "ipa": "/hi drɪŋks ə lɑt əv ˈwɔtər/",
+      "pron": "drinks فيها /dr/ و /ks/.",
+      "grammar": "a lot of = كتير.",
+      "usage": "لما تتكلم عن حد.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-108",
+      "en": "The plate is dirty.",
+      "ar": "الطبق مش نضيف.",
+      "ipa": "/ðə pleɪt ɪz ˈdɜrti/",
+      "pron": "plate فيها /eɪ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "قبل الغسيل.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-109",
+      "en": "I need a spoon.",
+      "ar": "محتاج معلقة.",
+      "ipa": "/aɪ nid ə spun/",
+      "pron": "spoon فيها /sp/ و /u/.",
+      "grammar": "need a + اسم = محتاج حاجة.",
+      "usage": "وقت الأكل.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-110",
+      "en": "Where is the knife?",
+      "ar": "فين السكينة؟",
+      "ipa": "/wɛr ɪz ðə naɪf/",
+      "pron": "knife أولها /n/ والـk ساكتة.",
+      "grammar": "Where is = فين.",
+      "usage": "وانت بتقطع حاجة.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-111",
+      "en": "The pan is on the stove.",
+      "ar": "الطاسة على البوتاجاز.",
+      "ipa": "/ðə pæn ɪz ɑn ðə stoʊv/",
+      "pron": "stove فيها /oʊ/.",
+      "grammar": "on the + حاجة = على الحاجة.",
+      "usage": "وانت بتطبخ.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-112",
+      "en": "She makes a cake.",
+      "ar": "هي بتعمل تورتة.",
+      "ipa": "/ʃi meɪks ə keɪk/",
+      "pron": "cake فيها /eɪ/ وآخرها /k/.",
+      "grammar": "she + فعل + s = هي بتعمل.",
+      "usage": "في المناسبات.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-113",
+      "en": "We eat together.",
+      "ar": "بناكل مع بعض.",
+      "ipa": "/wi it təˈɡɛðər/",
+      "pron": "together فيها /ð/.",
+      "grammar": "together = مع بعض.",
+      "usage": "لما الأكل يجهز.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-114",
+      "en": "The milk is cold.",
+      "ar": "اللبن ساقع.",
+      "ipa": "/ðə mɪlk ɪz koʊld/",
+      "pron": "cold فيها /oʊ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتشرب.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-115",
+      "en": "I want to learn to cook.",
+      "ar": "عايز أتعلم أطبخ.",
+      "ipa": "/aɪ wɑnt tu lɜrn tu kʊk/",
+      "pron": "learn فيها /ɜr/.",
+      "grammar": "want to + فعل = عايز أعمل.",
+      "usage": "لما تبدأ تتعلم.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-116",
+      "en": "My sister makes good soup.",
+      "ar": "أختي بتعمل شوربة حلوة.",
+      "ipa": "/maɪ ˈsɪstər meɪks ɡʊd sup/",
+      "pron": "soup فيها /u/ ممدودة.",
+      "grammar": "she + فعل + s = هي بتعمل.",
+      "usage": "في الشتا.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-117",
+      "en": "I eat rice with chicken.",
+      "ar": "باكل رز بالفراخ.",
+      "ipa": "/aɪ it raɪs wɪð ˈtʃɪkən/",
+      "pron": "with آخرها /ð/.",
+      "grammar": "with = مع / بـ.",
+      "usage": "وقت الغدا.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-118",
+      "en": "My kitchen is small.",
+      "ar": "مطبخي صغير.",
+      "ipa": "/maɪ ˈkɪtʃən ɪz smɔl/",
+      "pron": "small فيها /sm/ ورا بعض.",
+      "grammar": "my + اسم + is + صفة.",
+      "usage": "وانت بتوصف بيتك.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-119",
+      "en": "Open the window, please.",
+      "ar": "افتح الشباك لو سمحت.",
+      "ipa": "/ˈoʊpən ðə ˈwɪndoʊ pliz/",
+      "pron": "window فيها /w/ في الأول.",
+      "grammar": "Please في الآخر = لو سمحت.",
+      "usage": "وانت بتطبخ والدخان عالي.",
+      "level": "A1"
+    },
+    {
+      "id": "cooking-120",
+      "en": "We eat at home.",
+      "ar": "بناكل في البيت.",
+      "ipa": "/wi it ət hoʊm/",
+      "pron": "at بتنطق /ət/ خفيفة.",
+      "grammar": "at home = في البيت.",
+      "usage": "في الكلام عن يومك.",
+      "level": "A1"
     }
   ]
 }
