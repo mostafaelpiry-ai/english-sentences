@@ -2,5 +2,266 @@
   "id": "questions-to-ask",
   "title": "أسئلة تسألها",
   "titleEn": "Questions to ask",
-  "questions": []
+  "questions": [
+    {
+      "id": "iv-questions-to-ask-001",
+      "q": "What does a typical day look like in this role?",
+      "ar": "اليوم العادي في الوظيفة دي شكله إيه؟",
+      "ipa": "/wʌt dʌz ə ˈtɪpɪkəl deɪ lʊk laɪk ɪn ðɪs roʊl/",
+      "why": "السؤال ده بيوريهم إنك بتفكر في الشغل الحقيقي مش في اللقب، وبيخليك تعرف انت داخل على إيه.",
+      "answerBasic": "I would like to understand what my day looks like, and which tasks take most of the time.",
+      "answerStrong": "Could you walk me through a normal day here, and which part takes most of the time? I ask because in my current job the closing takes the last week of the month, and I want to know if the rhythm here is similar or if there is a daily deadline I should plan around.",
+      "answerAr": "اسأل عن شكل اليوم وأكتر جزء بياخد وقت، واربطه بخبرتك عشان يبقى سؤال عملي مش فضول.",
+      "keyPhrases": [
+        "could you walk me through",
+        "which part takes most of the time",
+        "the rhythm here",
+        "I should plan around"
+      ],
+      "mistakes": "متسألش سؤال عام وتقف. اربطه بحاجة في شغلك السابق.",
+      "followUps": [
+        "Is the closing the busiest week?",
+        "Who else is involved daily?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-questions-to-ask-002",
+      "q": "Who would I report to, and how big is the team?",
+      "ar": "هكون تحت إشراف مين، والفريق كام واحد؟",
+      "ipa": "/hu wʊd aɪ rɪˈpɔrt tu ænd haʊ bɪɡ ɪz ðə tim/",
+      "why": "بيوضّح هيكل الشغل، وده أهم من الراتب في أول تلات شهور.",
+      "answerBasic": "I would like to know who I report to and how the team is organised.",
+      "answerStrong": "Who would I report to day to day, and who do I go to when he is not available? And how is the team split: is there someone for payables and someone for receivables, or does one person do everything? I ask because in my current job I do both, and I want to know what I would own here.",
+      "answerAr": "اسأل عن المدير المباشر، وبديله، وتقسيم الشغل. ده بيبين إنك بتفكر في المسؤولية.",
+      "keyPhrases": [
+        "who would I report to day to day",
+        "when he is not available",
+        "how is the team split",
+        "what I would own here"
+      ],
+      "mistakes": "متسألش عن المدير بطريقة توحي إنك خايف منه، ومتسألش عن الفريق كأنك بتقيس حجم الشغل بس.",
+      "followUps": [
+        "Is there a review process?",
+        "Who covers during holidays?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-questions-to-ask-003",
+      "q": "What are the biggest challenges in this role right now?",
+      "ar": "أكبر تحديات الوظيفة دلوقتي إيه؟",
+      "ipa": "/wʌt ɑr ðə ˈbɪɡəst ˈtʃælɪndʒɪz ɪn ðɪs roʊl raɪt naʊ/",
+      "why": "سؤال قوي: بيوريهم إنك مستعد للتحدي، وبيكشف لك المشاكل الحقيقية قبل ما تقبل.",
+      "answerBasic": "I would like to know what the hardest part is so I can prepare for it.",
+      "answerStrong": "What is the hardest part of this job at the moment: is it the volume, an old system, or the relationship with another department? I ask because I work better when I know where the pressure comes from, and I would rather hear it from you than find out in the first month.",
+      "answerAr": "اسأل عن مصدر الضغط الحقيقي، وقول إنك بتحب تعرف التحدي من الأول. ده بيبني ثقة.",
+      "keyPhrases": [
+        "the hardest part of this job",
+        "the volume, an old system",
+        "where the pressure comes from",
+        "than find out in the first month"
+      ],
+      "mistakes": "متحولش السؤال لشكوى عن الشركة، ومتسألش عن مشاكل أشخاص.",
+      "followUps": [
+        "How is it being handled now?",
+        "What would help most?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-questions-to-ask-004",
+      "q": "How do you measure success in the first six months?",
+      "ar": "بتقيسوا النجاح في أول ست شهور إزاي؟",
+      "ipa": "/haʊ du ju ˈmɛʒər səkˈsɛs ɪn ðə fɜrst sɪks mʌnθs/",
+      "why": "بيوريهم إنك عايز تنجح بمعيارهم، وبيحميك من تقييم مبني على إحساس.",
+      "answerBasic": "I would like to know what success looks like in the first six months.",
+      "answerStrong": "What would tell you, after six months, that you made the right choice? Is it closing on time, fewer errors, or taking work off someone else's desk? I would like to agree on two or three things now, so we are both measuring the same thing in the review.",
+      "answerAr": "اطلب معيارين أو تلاتة واضحة، وقول إنك عايز تتفق عليهم من الأول.",
+      "keyPhrases": [
+        "what would tell you",
+        "after six months",
+        "taking work off someone else's desk",
+        "we are both measuring the same thing"
+      ],
+      "mistakes": "متسألش السؤال وتقف؛ لازم تطلب معيار محدد.",
+      "followUps": [
+        "Is there a formal review?",
+        "Who decides the rating?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-questions-to-ask-005",
+      "q": "What happened to the person who had this role before?",
+      "ar": "اللي كان في الوظيفة دي قبلي حصل له إيه؟",
+      "ipa": "/wʌt ˈhæpənd tə ðə ˈpɜrsən hu hæd ðɪs roʊl bɪˈfɔr/",
+      "why": "سؤال مهم جداً: ممكن يكشف إن الوظيفة صعبة أو إن الفريق مش مستقر. اسأله بهدوء.",
+      "answerBasic": "I would like to know if the role is new or someone left it.",
+      "answerStrong": "Is this a new role, or did someone leave it? I ask because it changes what I would do in the first month. If someone left, I would like to know what he was responsible for that I might need to pick up, and if the role is new, then I would want to agree on what it should cover.",
+      "answerAr": "اسأل لو الوظيفة جديدة ولا حد سابها، ووضّح إن السؤال عشان تعرف تبدأ إزاي.",
+      "keyPhrases": [
+        "is this a new role",
+        "did someone leave it",
+        "what he was responsible for",
+        "what it should cover"
+      ],
+      "mistakes": "متسألش بطريقة تحقيق، ومتعلقش على الشخص اللي مشي.",
+      "followUps": [
+        "Is the team stable?",
+        "Who is covering the work now?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-questions-to-ask-006",
+      "q": "How does the company handle training for new systems?",
+      "ar": "الشركة بتدرب على الأنظمة الجديدة إزاي؟",
+      "ipa": "/haʊ dʌz ðə ˈkʌmpəni ˈhændəl ˈtreɪnɪŋ fɔr nu ˈsɪstəmz/",
+      "why": "بيوريهم إنك بتتعلم باستمرار، وبيكشف لو التدريب مجرد كلام.",
+      "answerBasic": "I would like to know if there is training on the systems you use here.",
+      "answerStrong": "Do new joiners get training on the system, or do they learn from the person next to them? And is there a budget for courses during the year? I ask because I learned our last system from a training file and a test company, and I would rather do it properly here from the first week.",
+      "answerAr": "اسأل عن التدريب الرسمي وميزانية الكورسات، واربطه بتجربتك في التعلم الذاتي.",
+      "keyPhrases": [
+        "do new joiners get training",
+        "or do they learn from the person next to them",
+        "is there a budget for courses",
+        "from the first week"
+      ],
+      "mistakes": "متسألش كأن التدريب حق مكتسب، ومتقللش من قيمة اللي بتعلمه لنفسك.",
+      "followUps": [
+        "Which system do you use?",
+        "Who trains the team?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-questions-to-ask-007",
+      "q": "What is the closing calendar like, and how busy is month-end?",
+      "ar": "جدول الإقفال عامل إزاي، وآخر الشهر بيكون مشغول قد إيه؟",
+      "ipa": "/wʌt ɪz ðə ˈkloʊzɪŋ ˈkæləndər laɪk ænd haʊ ˈbɪzi ɪz mʌnθ ɛnd/",
+      "why": "سؤال محاسبي محترم، وبيوضّح إنك بتخطط لوقتك.",
+      "answerBasic": "I would like to know when the closing starts and when it has to be finished.",
+      "answerStrong": "When does the closing start, and what is the deadline for the final file? And are the branches closed at different times, or all together? I ask because in my current job I plan the first three days for supplier statements, and I would like to know if the same rhythm works here.",
+      "answerAr": "اسأل عن بداية ونهاية الإقفال، وهل الفروع بتقفل مع بعض، واربطه بطريقة تنظيمك.",
+      "keyPhrases": [
+        "when does the closing start",
+        "the deadline for the final file",
+        "the first three days",
+        "if the same rhythm works here"
+      ],
+      "mistakes": "متسألش كأنك خايف من الشغل، ومتسألش عن الإجازات قبل ما تفهم الإقفال.",
+      "followUps": [
+        "Who signs off the closing?",
+        "Do you use a checklist?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-questions-to-ask-008",
+      "q": "Is there overtime during the closing, and how is it handled?",
+      "ar": "فيه أوفر تايم في الإقفال، وبتتعاملوا معاه إزاي؟",
+      "ipa": "/ɪz ðɛr ˈoʊvərtaɪm ˈdʊrɪŋ ðə ˈkloʊzɪŋ ænd haʊ ɪz ɪt ˈhændəld/",
+      "why": "سؤال مشروع ومهم، وبيسألوه بطريقة محترمة.",
+      "answerBasic": "I would like to know if people stay late during the closing and how that is handled.",
+      "answerStrong": "During the closing week, do people usually stay late? And is it paid, counted as days off, or just part of the job? I am fine with a busy week, but I plan my month around it, so I would like to know what to expect before I start.",
+      "answerAr": "اسأل عن الأسبوع المشغول بس، واسأل عن الطريقة (فلوس أو أيام)، وقول إنك بتخطط لشهرك.",
+      "keyPhrases": [
+        "do people usually stay late",
+        "is it paid, counted as days off",
+        "I plan my month around it",
+        "what to expect before I start"
+      ],
+      "mistakes": "متبدأش بالسؤال ده في أول المقابلة، ومتسألش بطريقة اتهام.",
+      "followUps": [
+        "How many days does the closing take?",
+        "Can it be done remotely?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-questions-to-ask-009",
+      "q": "What do you like most about working here?",
+      "ar": "أكتر حاجة بتحبها في الشغل هنا إيه؟",
+      "ipa": "/wʌt du ju laɪk moʊst əˈbaʊt ˈwɜrkɪŋ hɪr/",
+      "why": "سؤال إنساني بيكسر الرسمية، والإجابة بتقولك كتير عن المكان الحقيقي.",
+      "answerBasic": "I would like to know what you enjoy most about working here.",
+      "answerStrong": "What do you enjoy most about working here, and what would you change if you could? I ask because I am trying to understand how the team actually works day to day, not only what is written in the job description.",
+      "answerAr": "اسأله عن الحاجة الحلوة والحاجة اللي يغيّرها. الإجابة التانية هي اللي بتقول الحقيقة.",
+      "keyPhrases": [
+        "what do you enjoy most",
+        "what would you change",
+        "how the team actually works",
+        "not only what is written"
+      ],
+      "mistakes": "متسألش وتقاطع الإجابة، ومتعلقش على اللي يقوله بشكل سلبي.",
+      "followUps": [
+        "How long have you been here?",
+        "What surprised you most?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-questions-to-ask-010",
+      "q": "What are the next steps in the process?",
+      "ar": "الخطوات الجاية في المقابلات إيه؟",
+      "ipa": "/wʌt ɑr ðə nɛkst stɛps ɪn ðə ˈprɑsɛs/",
+      "why": "سؤال ختامي مهني، وبيوريهم إنك منظم وبتحترم وقتهم.",
+      "answerBasic": "I would like to know the next steps and when I should expect to hear from you.",
+      "answerStrong": "What are the next steps, and when should I expect to hear from you? If there is a technical interview or a test, I would like to know so I can prepare properly. And thank you for the time today; I enjoyed the conversation about the closing process.",
+      "answerAr": "اسأل عن الخطوات والميعاد، واعرض تستعد لأي اختبار، واقفل بشكر قصير.",
+      "keyPhrases": [
+        "what are the next steps",
+        "when should I expect to hear from you",
+        "so I can prepare properly",
+        "thank you for the time today"
+      ],
+      "mistakes": "متسألش عن الراتب في السؤال الأخير، ومتقولش «مستني ردك» من غير ميعاد.",
+      "followUps": [
+        "Is there a test?",
+        "Who else will I meet?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    }
+  ]
 }

@@ -1,0 +1,256 @@
+{
+ "kind": "interview",
+ "category": "situational",
+ "source": "agent",
+ "model": "hand-written",
+ "questions": [
+  {
+   "q": "What would you do if you found a serious error in a report after sending it?",
+   "ar": "هتعمل إيه لو لقيت غلطة كبيرة في تقرير بعد ما بعتّه؟",
+   "ipa": "/wʌt wʊd ju du ɪf ju faʊnd ə ˈsɪriəs ˈɛrər ɪn ə rɪˈpɔrt ˈæftər ˈsɛndɪŋ ɪt/",
+   "why": "بيدوروا على حد بيتصرف بسرعة وبأمانة، ومش بيستنى حد يكتشف الغلطة.",
+   "answerBasic": "I would tell my manager immediately and send a corrected version with a short explanation.",
+   "answerStrong": "First I would check how serious it is and who already used the number. Then I would call my manager before writing anything, because he needs to hear it from me and not from the client. I would send a corrected file with a two-line note saying what changed and why, and if a decision was already taken on the wrong number, I would say so clearly and suggest the fix.",
+   "answerAr": "الترتيب مهم: تحقق، بلّغ المدير الأول، ابعت تصحيح مكتوب، ووضّح أي قرار اتاخد بالأرقام الغلط.",
+   "keyPhrases": [
+    "first I would check",
+    "call my manager before writing anything",
+    "a corrected file",
+    "suggest the fix"
+   ],
+   "mistakes": "متقولش هبعت إيميل تصحيح على طول من غير ما تكلم حد. ومتخبّيش الغلطة لو حد أخد قرار بيها.",
+   "followUps": [
+    "What if the client had already seen it?",
+    "How do you prevent it next time?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "What would you do if your manager gave you a task with no clear deadline?",
+   "ar": "هتعمل إيه لو مديرك طلب منك حاجة من غير موعد واضح؟",
+   "ipa": "/wʌt wʊd ju du ɪf jɔːr ˈmænɪdʒər ɡeɪv ju ə tæsk wɪð noʊ klɪr ˈdɛdlaɪn/",
+   "why": "بيشوفوا لو انت بتسأل وتوضّح، ولا بتستنى وتتوه.",
+   "answerBasic": "I would ask him when he needs it and what the most important part is.",
+   "answerStrong": "I would ask two questions straight away: when do you need it, and is there a part you need first? Then I would write the answer in a message so we both have it, and I would start with the part he needs earliest. If he says he does not know yet, I would agree on a date to check again instead of leaving it open.",
+   "answerAr": "اسأل عن الموعد والأولوية، وثبّت الكلام في رسالة، ولو مفيش موعد اقترح موعد مراجعة.",
+   "keyPhrases": [
+    "I would ask two questions",
+    "write the answer in a message",
+    "start with the part he needs",
+    "agree on a date to check again"
+   ],
+   "mistakes": "متبدأش شغل من غير ما تعرف الأولوية، ومتسألش في آخر اليوم.",
+   "followUps": [
+    "What if he says it is urgent?",
+    "How do you keep track of tasks?"
+   ],
+   "star": false,
+   "tracks": [
+    "general"
+   ]
+  },
+  {
+   "q": "What would you do if a supplier asked you to change an invoice date?",
+   "ar": "هتعمل إيه لو مورّد طلب منك تغيّر تاريخ فاتورة؟",
+   "ipa": "/wʌt wʊd ju du ɪf ə səˈplaɪər æskt ju tə tʃeɪndʒ ən ˈɪnvɔɪs deɪt/",
+   "why": "سؤال أمانة ومهنية. عايزين يشوفوا إنك عارف إن ده ممنوع وبتتعامل معاه بهدوء.",
+   "answerBasic": "I would say no, because changing an invoice date is not allowed, and I would tell my manager.",
+   "answerStrong": "I would explain that I cannot change a date on a posted invoice, because it changes the period it belongs to and that is a compliance issue, not a favour. Then I would offer the two things that are allowed: a credit note and a new invoice in the correct period, or a written note from my manager if there is a real reason. And I would tell my manager the same day, because this usually means the supplier is trying to move numbers between months.",
+   "answerAr": "ارفض بهدوء ووضّح السبب المحاسبي، وادّي البديل المسموح، وبلّغ مديرك في نفس اليوم.",
+   "keyPhrases": [
+    "I cannot change a date",
+    "a compliance issue, not a favour",
+    "a credit note and a new invoice",
+    "tell my manager the same day"
+   ],
+   "mistakes": "متوافقش «مرة واحدة» عشان تخلص، ومتقولش للعميل إن ده عادي.",
+   "followUps": [
+    "What if your manager told you to do it?",
+    "Have you seen this before?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "What would you do if you were asked to do something against the rules?",
+   "ar": "هتعمل إيه لو طلبوا منك حاجة مخالفة للقواعد؟",
+   "ipa": "/wʌt wʊd ju du ɪf ju wɜr ɑskt tə du ˈsʌmθɪŋ əˈɡɛnst ðə rulz/",
+   "why": "بيدوروا على حد عنده خط واضح، وبيرفض من غير مسرحيات ولا مشاكل.",
+   "answerBasic": "I would say I cannot do it and explain the rule. If they insisted, I would speak to my manager.",
+   "answerStrong": "I would say clearly that I cannot do it and why, in one sentence, without judging the person. If it was a small misunderstanding, I would show the policy. If they insisted, I would ask for the request in writing, and then take it to my manager, because in finance a written trail protects everybody, including the person asking.",
+   "answerAr": "ارفض بوضوح وسبب مختصر، واطلب الطلب مكتوب، وارفع الموضوع لمديرك. الهدوء أهم من الجدال.",
+   "keyPhrases": [
+    "I would say clearly that I cannot",
+    "without judging the person",
+    "ask for the request in writing",
+    "protects everybody"
+   ],
+   "mistakes": "متوافقش بعدين تقول «مكنتش عارف»، ومتخانقش مع اللي طلب.",
+   "followUps": [
+    "What if it was your direct manager?",
+    "Have you faced this before?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "What would you do if two managers gave you urgent tasks at the same time?",
+   "ar": "هتعمل إيه لو مديرين ادوك مهمتين مستعجلين في نفس الوقت؟",
+   "ipa": "/wʌt wʊd ju du ɪf tu ˈmænɪdʒərz ɡeɪv ju ˈɜrdʒənt tæsks æt ðə seɪm taɪm/",
+   "why": "بيشوفوا لو انت بتدير التوقعات وبتتكلم، ولا بتوعد الاتنين وتتأخر في الاتنين.",
+   "answerBasic": "I would ask both of them which task is more urgent and do that one first.",
+   "answerStrong": "I would tell each of them about the other task in one line, and ask which one has the real deadline. If they disagreed, I would ask them to agree between themselves for five minutes, because I am not the right person to rank two managers' work. Then I would confirm in writing what I am doing first and when they get the second one.",
+   "answerAr": "وضّح لكل واحد إن فيه مهمة تانية، واسأل عن الموعد الحقيقي، وخلّي الاتفاق بينهم، وثبّت الكلام في رسالة.",
+   "keyPhrases": [
+    "I would tell each of them",
+    "ask which one has the real deadline",
+    "not the right person to rank",
+    "confirm in writing"
+   ],
+   "mistakes": "متوعدش الاتنين إنك هتخلص في نفس الوقت، ومتختارش انت لوحدك من غير ما تقول.",
+   "followUps": [
+    "What if one of them is your direct manager?",
+    "How do you record your tasks?"
+   ],
+   "star": false,
+   "tracks": [
+    "general"
+   ]
+  },
+  {
+   "q": "What would you do if you didn't know the answer to a client's question?",
+   "ar": "هتعمل إيه لو عميل سألك سؤال ومش عارف الإجابة؟",
+   "ipa": "/wʌt wʊd ju du ɪf ju ˈdɪdənt noʊ ði ˈænsər tə ə ˈklaɪənts ˈkwɛstʃən/",
+   "why": "الصدق مع وعد بميعاد أحسن من إجابة غلط بتكسفك بعدين.",
+   "answerBasic": "I would tell him I will check and come back to him with the answer.",
+   "answerStrong": "I would say honestly that I want to give him the right number, not a guess, and I would ask one clarifying question so I check the right thing. Then I would give him a time: I will come back to you before five today. If it took longer, I would send a short message saying it is still with me and when to expect it, because silence is what makes clients angry.",
+   "answerAr": "قول إنك هتتأكد بدل ما تخمّن، واسأل سؤال توضيحي، وحدد ميعاد واضح، وابعت تحديث لو اتأخرت.",
+   "keyPhrases": [
+    "the right number, not a guess",
+    "one clarifying question",
+    "I will come back to you before five",
+    "silence is what makes clients angry"
+   ],
+   "mistakes": "متخمنش رقم، ومتسيبش العميل من غير ميعاد.",
+   "followUps": [
+    "What if you never found the answer?",
+    "How do you follow up?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "accounting",
+    "customer-service"
+   ]
+  },
+  {
+   "q": "What would you do if a colleague kept missing deadlines?",
+   "ar": "هتعمل إيه لو زميل دايماً بيتأخر عن المواعيد؟",
+   "ipa": "/wʌt wʊd ju du ɪf ə ˈkɑliɡ kɛpt ˈmɪsɪŋ ˈdɛdlaɪnz/",
+   "why": "عايزين حد بيتكلم مع الزميل الأول قبل ما يرفع الموضوع، وبيحمي الشغل في نفس الوقت.",
+   "answerBasic": "I would talk to him first and ask if he needs help, and if it continued I would tell my manager.",
+   "answerStrong": "I would start with him, not with the manager: a short, private question about what is blocking him. Sometimes it is one file or one approval. If it kept happening, I would agree with him on a smaller deadline and a quick daily check, and I would tell him clearly that I need his part to finish mine. If it still did not change, I would tell my manager, because the deadline is not only his.",
+   "answerAr": "اتكلم معاه الأول بشكل خاص، واعرف إيه اللي معطّله، واتفقوا على مواعيد أصغر، وبعدين بلّغ مديرك لو مفيش تحسن.",
+   "keyPhrases": [
+    "I would start with him",
+    "what is blocking him",
+    "a quick daily check",
+    "the deadline is not only his"
+   ],
+   "mistakes": "مترفعش الموضوع للمدير من أول مرة، ومتساعدوش في شغله كله بدل ما تحل السبب.",
+   "followUps": [
+    "What if he is a friend?",
+    "Did you ever do this?"
+   ],
+   "star": false,
+   "tracks": [
+    "general"
+   ]
+  },
+  {
+   "q": "What would you do if you were behind on the monthly closing?",
+   "ar": "هتعمل إيه لو اتأخرت في الإقفال الشهري؟",
+   "ipa": "/wʌt wʊd ju du ɪf ju wɜr bɪˈhaɪnd ɑn ðə ˈmʌnθli ˈkloʊzɪŋ/",
+   "why": "سؤال محاسبي عملي. عايزين نشوف أولوياتك وإزاي بتتكلم بدري.",
+   "answerBasic": "I would tell my manager early and finish the most important parts first.",
+   "answerStrong": "I would first find out where exactly the delay is: missing invoices, unposted entries, or waiting for approvals. Then I would post everything I have, list what is missing with the name of who owes it, and tell my manager the same day which lines will be late and by how much. A closing that is one day late with a clear list is much better than a closing that is two days late and nobody knows why.",
+   "answerAr": "حدد سبب التأخير، سجّل اللي متاح، اعمل قايمة بالناقص ومين مسؤول عنه، وبلّغ مديرك في نفس اليوم.",
+   "keyPhrases": [
+    "find out where exactly the delay is",
+    "list what is missing",
+    "tell my manager the same day",
+    "with a clear list"
+   ],
+   "mistakes": "متستناش آخر يوم وتقول مش قادر، ومتسيبش أقسام ناقصة من غير ما حد يعرف.",
+   "followUps": [
+    "What do you close first?",
+    "Who do you tell?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "What would you do if the auditor asked for a document you couldn't find?",
+   "ar": "هتعمل إيه لو المدقق طلب مستند ومش لاقيه؟",
+   "ipa": "/wʌt wʊd ju du ɪf ði ˈɔdɪtər æskt fɔr ə ˈdɑkjəmənt ju ˈkʊdənt faɪnd/",
+   "why": "بيدوروا على حد بيتعامل مع التدقيق بمنهجية، مش بيألف ولا بيسيب الطلب معلق.",
+   "answerBasic": "I would search the file and the email first, and if it is really missing I would tell him honestly.",
+   "answerStrong": "I would not say it does not exist before I search properly. I would check the supplier file, the bank statement and the email for the period, and I would ask the person who handled it if it was not me. If it was really missing, I would tell the auditor that we do not have it, offer the equivalent evidence we do have, and write down what we will change so the same document is not lost again.",
+   "answerAr": "دوّر كويس الأول، اسأل اللي كان ماسك الملف، ولو مش موجود قول الحقيقة وادّي بديل، وسجّل اللي هيتصلح.",
+   "keyPhrases": [
+    "I would not say it does not exist",
+    "offer the equivalent evidence",
+    "tell the auditor",
+    "write down what we will change"
+   ],
+   "mistakes": "متألفش مستند، ومتقولش «مش موجود» قبل ما تدور في الإيميل.",
+   "followUps": [
+    "How do you keep documents now?",
+    "What if it was your mistake?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "What would you do in your first week in a new job?",
+   "ar": "هتعمل إيه في أول أسبوع في شغل جديد؟",
+   "ipa": "/wʌt wʊd ju du ɪn jɔːr fɜrst wik ɪn ə nu dʒɑb/",
+   "why": "بيشوفوا لو عندك خطة، ولا هتقعد مستني حد يقولك تعمل إيه.",
+   "answerBasic": "I would learn the system, read the old files, and ask what my manager expects from me.",
+   "answerStrong": "I would read the last closing file from start to finish, because it shows the accounts, the names and the way this company works. I would ask my manager what he expects from me in the first month, and I would write it down. Then I would meet the people I deal with daily, the warehouse, the sales team and the bank contact, and I would keep my questions in one list instead of asking the same person five times a day.",
+   "answerAr": "اقرا آخر إقفال، اسأل مديرك عن توقعاته للشهر الأول، قابل الناس اللي هتتعامل معاهم، وجمّع أسئلتك في قايمة.",
+   "keyPhrases": [
+    "read the last closing file",
+    "what he expects from me in the first month",
+    "meet the people I deal with",
+    "keep my questions in one list"
+   ],
+   "mistakes": "متقولش هقعد أتعلم الأول، ومتسألش نفس الشخص عشر مرات في اليوم.",
+   "followUps": [
+    "What would you do in the first month?",
+    "How do you take notes?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  }
+ ]
+}

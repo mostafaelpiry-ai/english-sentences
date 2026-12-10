@@ -1,0 +1,258 @@
+{
+ "kind": "interview",
+ "category": "behavioral",
+ "source": "agent",
+ "model": "hand-written",
+ "questions": [
+  {
+   "q": "Tell me about a time you disagreed with your manager.",
+   "ar": "احكيلي عن مرة اختلفت مع مديرك.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju ˌdɪsəˈɡrid wɪð jɔːr ˈmænɪdʒər/",
+   "why": "بيدوروا على حد يعرف يقول رأيه باحترام، مش حد بيوافق على كل حاجة ولا حد بيتخانق.",
+   "answerBasic": "We disagreed about the report format. I told him my idea and he explained his, and we used his way.",
+   "answerStrong": "Last year my manager wanted to send the closing file as a PDF, and I thought the Excel version was safer because the auditor could check the formulas. I asked for five minutes, showed him one example where a PDF hid a duplicated line, and suggested we send both. He agreed, and we have been sending both since. It was not a fight; it was one example that settled it.",
+   "answerAr": "اختار خلاف صغير وحقيقي، وقول إزاي عرضت رأيك بمثال مش بجدال، وإيه اللي حصل في الآخر. لو اقتنعت برأيه قولها عادي.",
+   "keyPhrases": [
+    "I asked for five minutes",
+    "showed him one example",
+    "he agreed",
+    "it was one example that settled it"
+   ],
+   "mistakes": "متقولش إنك بتختلف مع مديرك دايماً، ولا إنك سكتت وخلاص. ومتقولش إن المدير كان غلط بشكل شخصي.",
+   "followUps": [
+    "What if he had refused?",
+    "Do you find it easy to speak up?"
+   ],
+   "star": true,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "Tell me about a time you had to meet a tight deadline.",
+   "ar": "احكيلي عن مرة كان معاك وقت ضيق جداً.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju hæd tə mit ə taɪt ˈdɛdlaɪn/",
+   "why": "عايزين يشوفوا إزاي بتنظم وقتك وبتقصّر الشغل من غير ما تغلط.",
+   "answerBasic": "Once the closing was moved three days earlier. I worked late and finished it on time.",
+   "answerStrong": "Our closing was moved three days earlier because the auditor was travelling. I listed every step on paper, moved the supplier statements to day one, and asked a colleague to handle the bank reconciliations while I did the closing entries. We delivered one day before the new deadline, and the file passed the audit without a single note.",
+   "answerAr": "قول إيه اللي عملته بالترتيب: رتبت الأولويات، طلبت مساعدة، وسلّمت في الوقت. والنتيجة مهمة.",
+   "keyPhrases": [
+    "I listed every step",
+    "moved the supplier statements",
+    "asked a colleague to",
+    "we delivered"
+   ],
+   "mistakes": "متقولش «اشتغلت ليل ونهار» من غير تفاصيل، ومتقولش إنك سلمت متأخر.",
+   "followUps": [
+    "What did you drop to make it?",
+    "Did the quality stay the same?"
+   ],
+   "star": true,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "Tell me about a time you helped a colleague.",
+   "ar": "احكيلي عن مرة ساعدت فيها زميل.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju hɛlpt ə ˈkɑliɡ/",
+   "why": "بيدوروا على حد بيلاحظ الناس حواليه وبيساعد من غير ما يطلبوا منه.",
+   "answerBasic": "A new colleague did not know the system, so I showed him how to enter the invoices.",
+   "answerStrong": "A new colleague joined our team and was entering invoices into the wrong account. I noticed the totals did not match, sat with him for half an hour, and showed him the three accounts we use and when. He fixed his entries the same day, and after that he came to me before posting anything unusual, which saved us both a lot of correction work.",
+   "answerAr": "احكي مساعدة حقيقية وحصلت فعلاً، وقول إيه اللي اتغير بعدها. خلي المساعدة صغيرة ومحددة.",
+   "keyPhrases": [
+    "I noticed",
+    "sat with him",
+    "the same day",
+    "which saved us"
+   ],
+   "mistakes": "متبالغش وتقول إنك أنقذت الشركة. ومتتكلمش عن مساعدة حد عشان تبان أحسن منه.",
+   "followUps": [
+    "Does that take time from your own work?",
+    "Did he ask for help?"
+   ],
+   "star": true,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "Tell me about a time you had to learn something quickly.",
+   "ar": "احكيلي عن مرة كان لازم تتعلم حاجة بسرعة.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju hæd tə lɜrn ˈsʌmθɪŋ ˈkwɪkli/",
+   "why": "الوظائف بتتغير، وعايزين يعرفوا إنك بتتعلم لوحدك مش بتستنى تدريب.",
+   "answerBasic": "We moved to a new accounting program and I had to learn it in one week. I watched the videos and asked questions.",
+   "answerStrong": "We moved to a new accounting system with two weeks of notice. I took the training file home, built a small test company with ten fake invoices, and broke it on purpose to see what happens. By the end of the week I was the one answering my colleagues' questions, and when we went live we had only two small issues.",
+   "answerAr": "قول الحاجة اللي اتعلمتها، وإزاي اتعلمتها لوحدك، والنتيجة. المثال الصغير بيقنع أكتر من كلام عام.",
+   "keyPhrases": [
+    "with two weeks of notice",
+    "built a small test",
+    "by the end of the week",
+    "we had only two small issues"
+   ],
+   "mistakes": "متقولش «بتعلم بسرعة» من غير دليل. ومتقللش من قيمة إنك سألت حد.",
+   "followUps": [
+    "How do you usually learn something new?",
+    "What was hard about it?"
+   ],
+   "star": true,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "Tell me about a time you found a mistake in your own work.",
+   "ar": "احكيلي عن مرة لقيت غلطة في شغلك انت.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju faʊnd ə mɪˈsteɪk ɪn jɔːr oʊn wɜrk/",
+   "why": "الاعتراف بالغلط قبل ما حد يلاقيه علامة على أمانة ومهنية عالية.",
+   "answerBasic": "I sent a report with one wrong total. I found it, told my manager, and sent a corrected version.",
+   "answerStrong": "I was checking a payment run and found that I had posted the same invoice twice in the previous month. I told my manager the same hour, wrote a short note explaining what happened and how much it was, and reversed the entry before the bank file was sent. Then I added a simple duplicate check to my own routine.",
+   "answerAr": "قول الغلطة بصراحة، والخطوة اللي عملتها فوراً، والحاجة اللي منعتها بعدها. الغلطة تكون صغيرة ومصلحتها.",
+   "keyPhrases": [
+    "I told my manager the same hour",
+    "reversed the entry",
+    "before the bank file was sent",
+    "I added a simple duplicate check"
+   ],
+   "mistakes": "متستناش حد يلاقي الغلطة، ومتخبّيش أثرها المالي.",
+   "followUps": [
+    "How do you check your own work now?",
+    "Did anyone else notice?"
+   ],
+   "star": true,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "Tell me about a time you dealt with an angry customer.",
+   "ar": "احكيلي عن مرة تعاملت مع عميل غضبان.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju dɛlt wɪð ən ˈæŋɡri ˈkʌstəmər/",
+   "why": "كل شغل فيه تعامل مع الناس، وعايزين يشوفوا إنك بتسمع الأول وبعدين تحل.",
+   "answerBasic": "A customer called angry about a late payment. I listened, checked the account, and told him when it would arrive.",
+   "answerStrong": "A client called shouting because a payment was two weeks late. I let him finish without interrupting, then read the account with him line by line and found that one invoice was missing a purchase order number, which is why it was held. I sent him a short email with what we needed, he sent it the same day, and the payment went out on the next run. He called back to thank me.",
+   "answerAr": "ابدأ بالسماع، بعدين الفحص، بعدين حل واضح. وضح إنك مكتبتش غلط على حد.",
+   "keyPhrases": [
+    "I let him finish",
+    "read the account with him",
+    "which is why it was held",
+    "he called back to thank me"
+   ],
+   "mistakes": "متقولش إنك رديت عليه بزعقة، ومتعدش على الشركة قدامه.",
+   "followUps": [
+    "What if the delay had been your fault?",
+    "How do you stay calm?"
+   ],
+   "star": true,
+   "tracks": [
+    "general",
+    "accounting",
+    "customer-service"
+   ]
+  },
+  {
+   "q": "Tell me about a time you had to say no to a request.",
+   "ar": "احكيلي عن مرة كان لازم ترفض طلب.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju hæd tə seɪ noʊ tə ə rɪˈkwɛst/",
+   "why": "مش كل طلب ينفع، وعايزين يشوفوا إنك بترفض من غير ما تخسر الناس.",
+   "answerBasic": "A colleague asked me to pay an invoice without approval. I said no and explained the rule.",
+   "answerStrong": "A supplier asked me to pay before the goods arrived because he needed cash. I said I could not release a payment without a delivery note, but I offered to call the warehouse and ask them to receive the shipment the next morning. He agreed, the goods came, and the payment went out two days later with the correct paperwork.",
+   "answerAr": "الرفض يكون على الطلب مش على الشخص، ومعاه بديل. قول القاعدة باختصار.",
+   "keyPhrases": [
+    "I said I could not",
+    "but I offered to",
+    "he agreed",
+    "with the correct paperwork"
+   ],
+   "mistakes": "مترفضش من غير سبب، ومتوافقش على حاجة مخالفة عشان تبان متعاون.",
+   "followUps": [
+    "Was he upset?",
+    "What does your company rule say?"
+   ],
+   "star": true,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "Tell me about a time you improved a process.",
+   "ar": "احكيلي عن مرة حسّنت فيها طريقة شغل.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju ɪmˈpruvd ə ˈprɑsɛs/",
+   "why": "بيحبوا حد بيسأل «ليه بنعملها كده؟» وبيوفر وقت للفريق.",
+   "answerBasic": "I made a new Excel file for the supplier statements, so we stopped using three old files.",
+   "answerStrong": "We used to keep three separate supplier files, and every month someone spent two days matching them. I built one file with a fixed supplier list and a check column for the invoice number, tested it for a month next to the old way, and then we switched. The matching dropped from two days to half a day, and we stopped finding the same invoice twice.",
+   "answerAr": "قول المشكلة القديمة، اللي عملته، والنتيجة بالوقت أو الأرقام. والاختبار قبل التطبيق بيدّي مصداقية.",
+   "keyPhrases": [
+    "we used to",
+    "I built one file",
+    "tested it for a month",
+    "dropped from two days to half a day"
+   ],
+   "mistakes": "متقولش إنك غيرت النظام كله لوحدك. ومتقولش فكرة من غير نتيجة.",
+   "followUps": [
+    "Did anyone resist the change?",
+    "Who else uses the file now?"
+   ],
+   "star": true,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "Tell me about a time you worked with someone difficult.",
+   "ar": "احكيلي عن مرة اشتغلت مع حد صعب.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju wɜrkt wɪð ˈsʌmwʌn ˈdɪfɪkəlt/",
+   "why": "بيدوروا على حد بيتعامل مع الشخصيات الصعبة من غير شكوى ولا تصعيد سريع.",
+   "answerBasic": "One colleague never answered my emails. I started calling him instead of writing.",
+   "answerStrong": "One of the salesmen used to send me invoices with no dates and no purchase orders, and he never answered emails. I stopped writing and started calling him at a fixed time every Tuesday for five minutes. In two weeks we agreed on a simple form he fills before sending, and the number of returns dropped to almost nothing.",
+   "answerAr": "متقولش إنه كان شخص وحش. قول إيه اللي غيرته انت في طريقة تعاملك، والنتيجة.",
+   "keyPhrases": [
+    "I stopped writing and started calling",
+    "a fixed time every Tuesday",
+    "we agreed on a simple form",
+    "dropped to almost nothing"
+   ],
+   "mistakes": "متحكيش تفاصيل شخصية عن الزميل، ومتظهرش إنك اشتكيت للمدير على طول.",
+   "followUps": [
+    "Would you work with him again?",
+    "What did you learn from it?"
+   ],
+   "star": true,
+   "tracks": [
+    "general"
+   ]
+  },
+  {
+   "q": "Tell me about a time you had to choose between two priorities.",
+   "ar": "احكيلي عن مرة كان لازم تختار بين حاجتين مهمين.",
+   "ipa": "/tɛl mi əˈbaʊt ə taɪm ju hæd tə tʃuz bɪˈtwin tu praɪˈɔrətiz/",
+   "why": "الشغل دايماً أكتر من الوقت، وعايزين يشوفوا إزاي بتاخد قرار وبتقول لحد.",
+   "answerBasic": "I had the closing and a report for the manager. I asked him which one comes first and did that.",
+   "answerStrong": "On the same day I had the closing deadline and a report the sales manager wanted for a client meeting. I did not try to do both badly. I called the sales manager, asked what time the meeting was, and found out it was at four. I finished the closing entries in the morning, sent the report by two, and stayed one hour later to finish the review. Both were on time.",
+   "answerAr": "وضّح الأولويات وإزاي عرفت ترتيبها، ومين اتكلمت معاه. القرار يكون بمعلومة مش بمزاج.",
+   "keyPhrases": [
+    "I did not try to do both badly",
+    "I called the sales manager",
+    "by two",
+    "both were on time"
+   ],
+   "mistakes": "متقولش إنك عملت الاتنين في نفس الوقت من غير ما تشرح إزاي. ومتخبّيش إنك اتأخرت في حاجة.",
+   "followUps": [
+    "What if both had been due at the same time?",
+    "Who decides priorities in your team?"
+   ],
+   "star": true,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  }
+ ]
+}

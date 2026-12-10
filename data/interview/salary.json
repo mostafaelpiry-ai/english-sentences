@@ -2,5 +2,262 @@
   "id": "salary",
   "title": "الراتب والتفاوض",
   "titleEn": "Salary",
-  "questions": []
+  "questions": [
+    {
+      "id": "iv-salary-001",
+      "q": "What are your salary expectations?",
+      "ar": "توقعاتك في الراتب إيه؟",
+      "ipa": "/wʌt ɑr jɔːr ˈsæləri ˌɛkspɛkˈteɪʃənz/",
+      "why": "بيشوفوا لو انت عارف سوقك، ولو رقمك واقعي. الرقم اللي بتقوله أول مرة بيفضل في دماغهم.",
+      "answerBasic": "I am looking for something around my current salary plus a reasonable increase. I am open to discuss it.",
+      "answerStrong": "Based on what I have seen for a senior accountant in a company this size, my range is from X to Y. I am currently on X, and I am looking for a move that reflects the extra responsibilities here, especially the closing for more than one branch. If the whole package is right, I am flexible on how we split it between basic and allowances.",
+      "answerAr": "ادّي مدى مش رقم واحد، واربطه بالسوق وبمسؤوليات الوظيفة، وقول إنك مرن في شكل الباكدج مش في قيمته.",
+      "keyPhrases": [
+        "based on what I have seen",
+        "my range is from",
+        "I am looking for a move that reflects",
+        "I am flexible on how we split it"
+      ],
+      "mistakes": "متقولش رقم واحد من غير مدى، ومتقولش «أي حاجة» لأن ده بيقلل قيمتك. ومتبدأش بالرقم قبل ما تعرف مسؤوليات الوظيفة.",
+      "followUps": [
+        "Is that negotiable?",
+        "What is your current package?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-salary-002",
+      "q": "What is your current salary?",
+      "ar": "راتبك الحالي كام؟",
+      "ipa": "/wʌt ɪz jɔːr ˈkɜrənt ˈsæləri/",
+      "why": "سؤال حساس. عايزين يعرفوا يظبطوا العرض، بس انت مش مضطر تدّي تفاصيل كل حاجة.",
+      "answerBasic": "My current basic salary is X, and I would prefer to talk about the total package for this role.",
+      "answerStrong": "My current package is around X in total, including the allowances. But I would rather focus on the value of this role, because the responsibilities here are wider than my current job. If it helps, I can share the breakdown after we agree on the range.",
+      "answerAr": "ادّي الرقم الإجمالي، ولف الكلام بسرعة على قيمة الوظيفة الجديدة، واعرض التفاصيل بعد الاتفاق على المدى.",
+      "keyPhrases": [
+        "my current package is around",
+        "I would rather focus on",
+        "after we agree on the range"
+      ],
+      "mistakes": "متكدبش لأن التأمينات أو شهادة الخبرة هتكشف الرقم. ومتديش تفاصيل كل بدل من أول مكالمة.",
+      "followUps": [
+        "Would you share the breakdown?",
+        "What would you need to move?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-salary-003",
+      "q": "How did you arrive at that number?",
+      "ar": "وصلت للرقم ده إزاي؟",
+      "ipa": "/haʊ dɪd ju əˈraɪv æt ðæt ˈnʌmbər/",
+      "why": "بيشوفوا لو رقمك مبني على معلومة ولا على إحساس. الإجابة المنطقية بتقوّي موقفك.",
+      "answerBasic": "I looked at similar jobs and asked two people in the same field.",
+      "answerStrong": "I looked at three job ads for senior accountants in companies of this size, and I spoke to two people I trust in the same field. The range was between X and Y, and I put myself in the middle because I have three years of closing experience but not a team under me yet. That is how I got to my number.",
+      "answerAr": "قول المصادر: إعلانات وظائف مشابهة، وناس في المجال، ومستواك انت في المدى.",
+      "keyPhrases": [
+        "I looked at three job ads",
+        "I spoke to two people",
+        "I put myself in the middle",
+        "that is how I got to my number"
+      ],
+      "mistakes": "متقولش «حسيت إن ده حقي»، ومتستندش على راتب صاحبك بالاسم.",
+      "followUps": [
+        "What if our range is lower?",
+        "Would you take the lower end?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-salary-004",
+      "q": "Are you flexible on salary?",
+      "ar": "مرن في الراتب؟",
+      "ipa": "/ɑr ju ˈflɛksəbəl ɑn ˈsæləri/",
+      "why": "بيسألوا عشان يعرفوا لو انت هتسيب الشغل بسبب فلوس بعد شهرين.",
+      "answerBasic": "Yes, I am flexible if the rest of the package is good.",
+      "answerStrong": "I am flexible on the structure, yes. What matters to me is the total package and the chance to grow, so I can accept a higher allowance and a lower basic if that fits your scale. What I would not want is a number below the market for this role, because that usually means the role is not valued the same way.",
+      "answerAr": "وضّح إن المرونة في الشكل مش في القيمة، واربطها بالنمو. جملة «مرن» لوحدها مش كفاية.",
+      "keyPhrases": [
+        "I am flexible on the structure",
+        "what matters to me is the total package",
+        "a higher allowance and a lower basic"
+      ],
+      "mistakes": "متقولش «مرن» وتوافق على أي رقم، ومتخليش الفلوس سبب وحيد.",
+      "followUps": [
+        "What is more important than salary for you?",
+        "Would you accept a lower offer with a review in six months?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-salary-005",
+      "q": "What benefits matter to you besides salary?",
+      "ar": "إيه المميزات اللي تهمك غير الراتب؟",
+      "ipa": "/wʌt ˈbɛnɪfɪts ˈmætər tə ju bɪˈsaɪdz ˈsæləri/",
+      "why": "السؤال ده فرصة تقول احتياجاتك الحقيقية من غير ما تبان طمّاع.",
+      "answerBasic": "Medical insurance and a clear annual review matter to me most.",
+      "answerStrong": "Medical insurance for my family is the first one, because it is expensive outside. The second is a clear review date with written criteria, not a promise. And the third is transport or a nearby branch, because the commute eats two hours of my day and I would rather spend them on work.",
+      "answerAr": "اختار تلاتة بس، وكل واحدة ليها سبب عملي. وبلاش تطلب كل حاجة مرة واحدة.",
+      "keyPhrases": [
+        "the first one",
+        "the second is",
+        "the third is",
+        "because it is expensive outside"
+      ],
+      "mistakes": "متعددش عشرة مطالب، ومتقولش «مفيش حاجة مهمة» عشان تبان سهل.",
+      "followUps": [
+        "Which one would you give up?",
+        "Do you have family insurance now?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-salary-006",
+      "q": "When can you start?",
+      "ar": "تقدر تبدأ امتى؟",
+      "ipa": "/wɛn kæn ju stɑrt/",
+      "why": "بيسألوا عشان يعرفوا لو هتسيبلهم فترة طويلة. الإجابة الواضحة بتبني ثقة.",
+      "answerBasic": "I need one month notice at my current job, so I can start after that.",
+      "answerStrong": "My notice period is one month, and I would like to leave properly because my current manager depends on me for the closing. So I can start on the first of next month at the earliest, and if the closing week falls inside my notice, I can help with the handover from here in the evenings.",
+      "answerAr": "قول مدة الإشعار بالظبط، ووضّح إنك هتسلّم شغلك كويس، واعرض مساعدة في التسليم.",
+      "keyPhrases": [
+        "my notice period is one month",
+        "I would like to leave properly",
+        "at the earliest",
+        "help with the handover"
+      ],
+      "mistakes": "متقولش «بكرة» وانت لسه مرتبط بشغل، ومتقولش مدة مفتوحة.",
+      "followUps": [
+        "Would you start earlier if needed?",
+        "Who will take over your work?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-salary-007",
+      "q": "Do you have other offers?",
+      "ar": "عندك عروض تانية؟",
+      "ipa": "/du ju hæv ˈʌðər ˈɔfərz/",
+      "why": "سؤال عن جديتك. الصدق المختصر أحسن من المبالغة اللي بتتكشف.",
+      "answerBasic": "I am in the process with one other company, but your role is the one I want most.",
+      "answerStrong": "I am in the second round with one other company, and I expect to hear from them next week. I am telling you because I do not want to waste your time: your role is the closer one to what I do now, so if we agree on the package, I will not keep two offers open.",
+      "answerAr": "قول الحقيقة باختصار، واربطها إن الوظيفة دي هي الأقرب لشغلك، وادّي إحساس بالوقت.",
+      "keyPhrases": [
+        "I am in the second round",
+        "I do not want to waste your time",
+        "the closer one to what I do now",
+        "I will not keep two offers open"
+      ],
+      "mistakes": "متكدبش بعروض مش موجودة، ومتستعجلهم بجملة زي «عندي عرض لازم أرد عليه بكرة».",
+      "followUps": [
+        "What if the other offer is higher?",
+        "When do you need to decide?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-salary-008",
+      "q": "What would make you accept a lower offer?",
+      "ar": "إيه اللي يخليك توافق بعرض أقل؟",
+      "ipa": "/wʌt wʊd meɪk ju əkˈsɛpt ə ˈloʊər ˈɔfər/",
+      "why": "بيدوروا على حد بيرتب أولوياته، وممكن فعلاً يكون عندهم سقف أقل.",
+      "answerBasic": "A clear review after six months and a shorter commute.",
+      "answerStrong": "Two things: a written review after six months with clear criteria, and training on something I do not have yet, like consolidation or a real ERP system. I am at the stage where learning is worth money to me, but I would want the review in writing, because a verbal promise is easy to forget after six months.",
+      "answerAr": "ادّي حاجتين ملموسين: مراجعة مكتوبة بعد ست شهور، وتدريب على حاجة ناقصة عندك.",
+      "keyPhrases": [
+        "a written review after six months",
+        "training on something I do not have",
+        "a verbal promise is easy to forget"
+      ],
+      "mistakes": "متقولش «لو مفيش حد تاني»، ومتوافقش على وعد شفهي.",
+      "followUps": [
+        "Would you accept a lower title too?",
+        "What training do you want?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-salary-009",
+      "q": "What is your notice period?",
+      "ar": "مدة الإشعار عندك قد إيه؟",
+      "ipa": "/wʌt ɪz jɔːr ˈnoʊtɪs ˈpɪriəd/",
+      "why": "معلومة لوجستية بس، والرد الواضح بيوفر وقت الطرفين.",
+      "answerBasic": "One month, as written in my contract.",
+      "answerStrong": "One month, and it is written in my contract, so there is no negotiation needed. If you need me earlier for a handover or a specific week, I can arrange a few evenings after work, but I would not leave before my notice is finished because my team depends on the closing.",
+      "answerAr": "قول المدة واربطها بالعقد، ووضّح إنك مش هتسيب شغلك من غير تسليم.",
+      "keyPhrases": [
+        "one month",
+        "it is written in my contract",
+        "I can arrange a few evenings",
+        "my team depends on the closing"
+      ],
+      "mistakes": "متقولش مدة وأنت مش متأكد منها، ومتوعدش تبدأ قبل ما تسيب شغلك رسمياً.",
+      "followUps": [
+        "Can you start part-time before that?",
+        "Who covers your closing?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-salary-010",
+      "q": "Why is there a gap in your CV?",
+      "ar": "ليه فيه فترة فاضية في السي في؟",
+      "ipa": "/waɪ ɪz ðɛr ə ɡæp ɪn jɔːr ˌsiːˈviː/",
+      "why": "عايزين يعرفوا الحقيقة بهدوء. الفجوة نفسها مش مشكلة، الغموض هو المشكلة.",
+      "answerBasic": "I was looking for a job for four months after my last company closed.",
+      "answerStrong": "My last company closed its branch and the whole team left in the same month. I spent the next four months looking for the right role, and in that time I finished an Excel course and did some bookkeeping for a small shop for a friend. I did not want to take the first job and leave after three months.",
+      "answerAr": "قول السبب الحقيقي بجملة، ووضّح عملت إيه في الفترة دي، وإنك كنت بتدور على حاجة تستمر.",
+      "keyPhrases": [
+        "the whole team left in the same month",
+        "in that time I finished",
+        "I did not want to take the first job"
+      ],
+      "mistakes": "متقولش «مفيش سبب»، ومتكدبش لأن التأمينات بتوضّح التواريخ.",
+      "followUps": [
+        "What did you learn in that period?",
+        "Would you do it again?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    }
+  ]
 }

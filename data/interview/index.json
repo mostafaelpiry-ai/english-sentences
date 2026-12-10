@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "total": 35,
+  "total": 75,
   "tracks": [
     {
       "id": "general",
       "title": "عام",
-      "count": 15
+      "count": 55
     },
     {
       "id": "accounting",
       "title": "محاسبة",
-      "count": 4
+      "count": 40
     },
     {
       "id": "developer",
@@ -25,7 +25,7 @@
     {
       "id": "customer-service",
       "title": "خدمة عملاء",
-      "count": 0
+      "count": 2
     }
   ],
   "categories": [
@@ -41,7 +41,7 @@
       "id": "behavioral",
       "title": "مواقف وسلوك",
       "titleEn": "Behavioral",
-      "count": 0,
+      "count": 10,
       "kind": "questions",
       "file": "data/interview/behavioral.json"
     },
@@ -65,7 +65,7 @@
       "id": "questions-to-ask",
       "title": "أسئلة تسألها",
       "titleEn": "Questions to ask",
-      "count": 0,
+      "count": 10,
       "kind": "questions",
       "file": "data/interview/questions-to-ask.json"
     },
@@ -73,7 +73,7 @@
       "id": "salary",
       "title": "الراتب والتفاوض",
       "titleEn": "Salary",
-      "count": 0,
+      "count": 10,
       "kind": "questions",
       "file": "data/interview/salary.json"
     },
@@ -81,7 +81,7 @@
       "id": "situational",
       "title": "مواقف افتراضية",
       "titleEn": "Situational",
-      "count": 0,
+      "count": 10,
       "kind": "questions",
       "file": "data/interview/situational.json"
     },
