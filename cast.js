@@ -122,7 +122,7 @@ function faceSVG(c, state) {
 
   return `
     ${browSVG}
-    ${eyes}
+    <g class="cast-eyes">${eyes}</g>
     <ellipse cx="99" cy="98" rx="7" ry="4.4" fill="${c.blush}" opacity=".5"/>
     <ellipse cx="141" cy="98" rx="7" ry="4.4" fill="${c.blush}" opacity=".5"/>
     <path d="M120 91 q3 4.6 -1.4 5.6" fill="none" stroke="${c.skinDark}" stroke-width="2.1" stroke-linecap="round"/>
@@ -404,6 +404,10 @@ function charSVG(id, state = 'idle', cls = '') {
       @keyframes castBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
       @keyframes castHop{0%,100%{transform:translateY(0)}35%{transform:translateY(-7px)}}
       @keyframes castSway{0%,100%{transform:rotate(0)}50%{transform:rotate(2deg)}}
+      .cast .cast-eyes{transform-box:fill-box;transform-origin:50% 50%;animation:castBlink 5.4s ease-in-out infinite}
+      .cast.s-happy .cast-eyes,.cast.s-sad .cast-eyes{animation:none}
+      @keyframes castBlink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+      @media (prefers-reduced-motion: reduce){.cast .cast-eyes{animation:none}}
       @media (prefers-reduced-motion: reduce){.cast .bob,.cast .head{animation:none!important}}
     </style>
     <g class="bob">
