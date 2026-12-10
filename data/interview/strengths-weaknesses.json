@@ -204,6 +204,58 @@
       "tracks": [
         "accounting"
       ]
+    },
+    {
+      "id": "iv-strengths-weaknesses-009",
+      "q": "What is your greatest weakness?",
+      "ar": "إيه أكبر نقطة ضعف فيك؟",
+      "ipa": "/wʌt ɪz jər ˈɡreɪtəst ˈwiknəs/",
+      "why": "بيدوروا على صدق مع خطة تحسين، مش ضعف مستحيل ولا \"أنا باحب الشغل زيادة\".",
+      "answerBasic": "I used to talk too much when I was nervous. Now I write the three points I want to say before the meeting and I stop after them.",
+      "answerStrong": "I talk too much when I am nervous, especially with a customer who is quiet. In my last job a customer told me he felt pushed. Since then I write the three points I want to cover before the meeting, and when I finish them I ask a question and stop talking. My supervisor told me the difference in the last two months, so it is getting better, but it is still the first thing I watch in myself.",
+      "answerAr": "بتكلم كتير لما بتوتر، خصوصاً مع عميل ساكت. عميل قالي مرة إنه حسّ إنه مضغوط. من ساعتها بكتب التلات نقط قبل المقابلة، ولما أخلصهم بسأل سؤال وأسكت.",
+      "keyPhrases": [
+        "I talk too much when I am nervous",
+        "he felt pushed",
+        "ask a question and stop talking",
+        "the first thing I watch in myself"
+      ],
+      "mistakes": "متقولش ضعف مش حقيقي زي \"بحب الشغل بزيادة\". ومتقولش ضعف خطير في الوظيفة نفسها من غير خطة.",
+      "followUps": [
+        "How do you know it is getting better?",
+        "What would your colleague say about it?"
+      ],
+      "star": false,
+      "tracks": [
+        "sales",
+        "customer-service"
+      ]
+    },
+    {
+      "id": "iv-strengths-weaknesses-010",
+      "q": "What would your last manager say about you?",
+      "ar": "مديرك الأخير هيقول عنك إيه؟",
+      "ipa": "/wʌt wʊd jər læst ˈmænɪdʒər seɪ əˈbaʊt ju/",
+      "why": "بيشوفوا لو عندك صورة واقعية عن نفسك، ومش خايف من كلام المدير.",
+      "answerBasic": "He would say I am reliable and that I follow up until the file is closed. He would also say I ask too many questions in the first week.",
+      "answerStrong": "He would say two things. First, that I never leave a customer's file open: if I promise a call on Tuesday, he can check and the call happened. Second, that I ask a lot of questions when I start something new, which he found useful once I learned the job, but slow in the first week. I think that is fair. I would rather ask twice than send a customer the wrong paper.",
+      "answerAr": "هيقول حاجتين: إني مابسيبش ملف مفتوح، وإني بسأل كتير في أول أسبوع. وأنا شايف ده عدل: أسأل مرتين أحسن ما أبعث للعميل ورقة غلط.",
+      "keyPhrases": [
+        "never leave a customer's file open",
+        "ask a lot of questions",
+        "slow in the first week",
+        "ask twice"
+      ],
+      "mistakes": "متقولش كلام كله مدح. ومتختلقش كلام مدير مش هيقوله.",
+      "followUps": [
+        "Would he hire you again?",
+        "What did he criticise most?"
+      ],
+      "star": false,
+      "tracks": [
+        "sales",
+        "customer-service"
+      ]
     }
   ]
 }

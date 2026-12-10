@@ -1,0 +1,81 @@
+{
+ "kind": "interview",
+ "category": "about-you",
+ "source": "agent",
+ "questions": [
+  {
+   "q": "Tell me about yourself.",
+   "ar": "احكيلي عن نفسك.",
+   "ipa": "/tɛl mi əˈbaʊt jərˈsɛlf/",
+   "why": "سؤال البداية: بيدوروا على ملخص قصير يخص الوظيفة، مش سيرة كاملة من أول يوم في المدرسة.",
+   "answerBasic": "I studied business, I worked two years in customer service, and now I want to move to sales because I like dealing with people and numbers.",
+   "answerStrong": "I have two years in customer service at a retail company, where I handled complaints and followed up with the same customers every week. Before that I finished my degree in business. The part I was best at was keeping a customer after a problem, and I liked that more than the paperwork. That is why I am applying for bank sales: I want the customer relationship to be my main job, not something I do between other tasks.",
+   "answerAr": "سنتين خدمة عملاء في شركة تجزئة، وكنت شاطر في إني أحافظ على العميل بعد المشكلة. ده اللي خلاني أقدّم في مبيعات البنك: عايز علاقة العميل تبقى شغلي الأساسي.",
+   "keyPhrases": [
+    "two years in customer service",
+    "keeping a customer after a problem",
+    "my main job",
+    "not something I do between other tasks"
+   ],
+   "mistakes": "متحكيش سيرتك كلها ولا تبدأ من الثانوية. ومتقولش \"أنا شخص طموح\" من غير مثال.",
+   "followUps": [
+    "What made you leave your last job?",
+    "Which part of that job did you dislike?"
+   ],
+   "star": false,
+   "tracks": [
+    "sales",
+    "customer-service"
+   ]
+  },
+  {
+   "q": "What do you know about our bank?",
+   "ar": "تعرف إيه عن بنكنا؟",
+   "ipa": "/wʌt du ju noʊ əˈbaʊt aʊər bæŋk/",
+   "why": "بيدوروا على حد قرا عن البنك فعلاً، مش حد بيقول اسمه بس.",
+   "answerBasic": "I know you have many branches across Egypt, you work with small businesses, and you have digital accounts for young customers.",
+   "answerStrong": "I read about your small business loans and the digital account for young customers. I also noticed that you sponsor sports events, which puts your name in front of people who may not walk into a branch. The part that interests me most is the small business side, because those customers need a person who explains, and that is the work I want to do.",
+   "answerAr": "قريت عن قروض المشروعات الصغيرة والحساب الرقمي للشباب، ولاحظت رعايتكم لبطولات رياضية. أكتر حاجة شدتني المشروعات الصغيرة، لأن العميل محتاج حد يشرحله.",
+   "keyPhrases": [
+    "small business loans",
+    "the digital account",
+    "sponsor sports events",
+    "need a person who explains"
+   ],
+   "mistakes": "متقولش معلومات غلط عن البنك. لو مش متأكد من رقم أو منتج، قول اللي انت متأكد منه بس.",
+   "followUps": [
+    "Which of our products would you sell first?",
+    "What do you think we do badly?"
+   ],
+   "star": false,
+   "tracks": [
+    "sales"
+   ]
+  },
+  {
+   "q": "How do you handle rejection?",
+   "ar": "بتتعامل مع الرفض إزاي؟",
+   "ipa": "/haʊ du ju ˈhændəl rɪˈdʒɛkʃən/",
+   "why": "شغل المبيعات رفض كل يوم: بيدوروا على حد مش بيتكسر ولا بيبقى لزج.",
+   "answerBasic": "I do not take it personally. I ask why, I write it down, and I move to the next customer with the same energy.",
+   "answerStrong": "In sales most people will say no, so I treat a no as information, not as a judgement about me. After every no I ask one question: was it the price, the timing, or the product? I write the answer in a small notebook, and at the end of the week I look for the pattern. If ten people said the timing was wrong, I ask for a better time instead of a different product. And I keep my voice and my energy the same with the next person, because he did not hear the last conversation.",
+   "answerAr": "الرفض معلومة مش حكم عليّا. بعد كل «لأ» بسأل سؤال واحد: السعر ولا التوقيت ولا المنتج؟ وبكتب الإجابة، وفي آخر الأسبوع بدوّر على النمط. وطاقتي بتفضل زي ما هي مع اللي بعده.",
+   "keyPhrases": [
+    "a no as information",
+    "was it the price, the timing, or the product",
+    "look for the pattern",
+    "he did not hear the last conversation"
+   ],
+   "mistakes": "متقولش إنك مش بتتأثر خالص، ومتقولش إنك بتزعل وتقعد يوم. ومتقولش إنك بتضغط على العميل لحد ما يوافق.",
+   "followUps": [
+    "How many nos in a row before you feel it?",
+    "What do you do after ten nos in one day?"
+   ],
+   "star": false,
+   "tracks": [
+    "sales",
+    "customer-service"
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 122,
+  "total": 130,
   "tracks": [
     {
       "id": "general",
@@ -20,12 +20,12 @@
     {
       "id": "sales",
       "title": "مبيعات",
-      "count": 18
+      "count": 25
     },
     {
       "id": "customer-service",
       "title": "خدمة عملاء",
-      "count": 10
+      "count": 17
     }
   ],
   "categories": [
@@ -33,7 +33,7 @@
       "id": "about-you",
       "title": "أسئلة عنك",
       "titleEn": "About you",
-      "count": 8,
+      "count": 10,
       "kind": "questions",
       "file": "data/interview/about-you.json"
     },
@@ -81,7 +81,7 @@
       "id": "situational",
       "title": "مواقف افتراضية",
       "titleEn": "Situational",
-      "count": 28,
+      "count": 32,
       "kind": "questions",
       "file": "data/interview/situational.json"
     },
@@ -89,7 +89,7 @@
       "id": "strengths-weaknesses",
       "title": "قوتك وضعفك",
       "titleEn": "Strengths and weaknesses",
-      "count": 8,
+      "count": 10,
       "kind": "questions",
       "file": "data/interview/strengths-weaknesses.json"
     }

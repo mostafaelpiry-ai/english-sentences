@@ -726,6 +726,109 @@
         "customer-service",
         "sales"
       ]
+    },
+    {
+      "id": "iv-situational-029",
+      "q": "Are you comfortable working in shifts and on weekends?",
+      "ar": "مرتاح تشتغل شيفتات وفي الويك إند؟",
+      "ipa": "/ɑr ju ˈkʌmftəbəl ˈwɜrkɪŋ ɪn ʃɪfts ænd ɑn ˈwikɛndz/",
+      "why": "فروع البنوك بتشتغل شيفتات: بيسألوا لو ده مشكلة حقيقية عندك ولا لأ.",
+      "answerBasic": "Yes. I worked shifts in my last job, including weekends, and I can do the same here.",
+      "answerStrong": "Yes, and I did it for two years. In my last job we worked a rotating shift, and I was the one who covered for colleagues when someone was sick. What I do ask is that the schedule is known a week ahead, because I plan my week around it, but I have never missed a shift without a real reason.",
+      "answerAr": "آه، واشتغلت شيفتات سنتين وكنت بغطي زمايلي. اللي بطلبه بس إن الجدول يبان قبلها بأسبوع، وعمري ما غبت عن شيفت من غير سبب حقيقي.",
+      "keyPhrases": [
+        "I did it for two years",
+        "a rotating shift",
+        "covered for colleagues",
+        "known a week ahead"
+      ],
+      "mistakes": "متقولش \"آه عادي\" من غير دليل. ولو عندك مانع حقيقي (زي دراسة أو مواصلات بالليل) قوله بصراحة.",
+      "followUps": [
+        "Which shift do you prefer?",
+        "How do you get home after a late shift?"
+      ],
+      "star": false,
+      "tracks": [
+        "sales",
+        "customer-service"
+      ]
+    },
+    {
+      "id": "iv-situational-030",
+      "q": "A customer in the queue is shouting that the bank steals from people. What do you do?",
+      "ar": "عميل في الصف بيزعق ويقول البنك بياخد فلوس الناس. بتعمل إيه؟",
+      "ipa": "/ə ˈkʌstəmər ɪn ðə kju ɪz ˈʃaʊtɪŋ ðæt ðə bæŋk stivz frəm ˈpipəl/",
+      "why": "بيختبروا الهدوء: هل هتواجه العميل قدام الناس ولا هتسحب الموقف بعيد عن الصف؟",
+      "answerBasic": "I would walk to him, speak quietly, and ask him to come with me to a desk so we can check the account together.",
+      "answerStrong": "I would not answer from behind the counter in front of everyone, because then it becomes a show. I would come out, stand beside him, and say quietly: \"I want to check this with you now, come to the desk with me.\" Once we sit, I ask him to show me the statement and I read every line with him. Usually there is a charge he did not expect. I explain it, and if it was our mistake I fix it. If he refuses to move, I stay calm and tell him the queue is not the place for the details, and I will come to him in five minutes.",
+      "answerAr": "مش هرد من ورا الشباك قدام الكل. هخرج وأقف جنبه وأقول بهدوء: تعال نراجع ده مع بعض على المكتب. وبعدها نقرا كل سطر في الكشف. لو غلطتنا، صلّحها.",
+      "keyPhrases": [
+        "I would not answer from behind the counter",
+        "come to the desk with me",
+        "read every line with him",
+        "the queue is not the place"
+      ],
+      "mistakes": "متردّش عليه بنفس الصوت العالي ولا تطلب منه يسكت قدام الناس. ومتوعدش بإلغاء مصاريف من غير مراجعة.",
+      "followUps": [
+        "What if he refuses to move?",
+        "What if the charge was correct?"
+      ],
+      "star": false,
+      "tracks": [
+        "customer-service"
+      ]
+    },
+    {
+      "id": "iv-situational-031",
+      "q": "How do you work with the tellers and the branch manager?",
+      "ar": "بتشتغل مع الصرافين ومدير الفرع إزاي؟",
+      "ipa": "/haʊ du ju wɜrk wɪð ðə ˈtɛlərz ænd ðə bræntʃ ˈmænɪdʒər/",
+      "why": "المبيعات في البنك مش شغل فردي: بيدوروا على حد بيتعاون من غير ما يزنق حد.",
+      "answerBasic": "I keep them informed. If a customer needs a document from the teller, I tell the teller before the customer reaches the window.",
+      "answerStrong": "My rule is that nobody should hear about a customer from the customer. If someone I am serving needs a paper or a signature from the teller, I walk to the window first and say what is coming. With the branch manager I send the numbers weekly, not only when they are bad, so a bad week is a conversation and not a surprise. And when another salesperson closes a sale I helped with, I do not fight over the name; I tell the manager what happened and let him decide.",
+      "answerAr": "قاعدتي إن محدش يسمع عن العميل من العميل نفسه. لو محتاج ورقة من الصراف، أروحله الأول وأقوله جاي إيه. وللمدير أبعت الأرقام أسبوعي، مش بس لما تبقى وحشة.",
+      "keyPhrases": [
+        "nobody should hear about a customer from the customer",
+        "I walk to the window first",
+        "send the numbers weekly",
+        "let him decide"
+      ],
+      "mistakes": "متشتكيش من زميل في المقابلة. ومتقولش إنك بتشتغل لوحدك أحسن.",
+      "followUps": [
+        "What if a colleague takes credit for your sale?",
+        "How often do you update the manager?"
+      ],
+      "star": false,
+      "tracks": [
+        "sales",
+        "customer-service"
+      ]
+    },
+    {
+      "id": "iv-situational-032",
+      "q": "A customer only came to withdraw money. How do you start a conversation without pushing?",
+      "ar": "عميل جه يسحب فلوس بس. بتبدأ كلام من غير إلحاح إزاي؟",
+      "ipa": "/ə ˈkʌstəmər ˈoʊnli keɪm tə wɪðˈdrɔ ˈmʌni/",
+      "why": "ده قلب شغل المبيعات في الفرع: فرصة في كل عميل، من غير ما تحرجه.",
+      "answerBasic": "I would help him first, then ask one simple question about what he uses the account for.",
+      "answerStrong": "I do the withdrawal first, quickly, because he came for that. Then, while the machine prints, I ask one question, not three: \"Do you use the app for transfers, or do you come to the branch?\" His answer tells me if there is a real gap. If he says he comes every time, I show him the app in one minute. If he says he uses the app, I do not sell him anything and I thank him. One question per visit is enough; the same customer comes back every month.",
+      "answerAr": "بخلّص السحب الأول بسرعة لأنه جه عشانه. وبعدين أسأل سؤال واحد بس: بتستخدم التطبيق في التحويلات ولا بتيجي الفرع؟ إجابته بتقولي في فرق حقيقي ولا لأ.",
+      "keyPhrases": [
+        "I do the withdrawal first",
+        "ask one question, not three",
+        "if there is a real gap",
+        "One question per visit"
+      ],
+      "mistakes": "متبدأش بعرض منتج قبل ما تخلص اللي جه عشانه. ومتسألش خمس أسئلة ورا بعض.",
+      "followUps": [
+        "What if he says he does not trust apps?",
+        "How do you remember to ask the next time?"
+      ],
+      "star": false,
+      "tracks": [
+        "sales",
+        "customer-service"
+      ]
     }
   ]
 }
