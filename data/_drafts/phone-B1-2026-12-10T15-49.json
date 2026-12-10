@@ -1,0 +1,409 @@
+{
+ "id": "phone",
+ "topic": "phone",
+ "title": "مكالمات تليفون",
+ "source": "agent",
+ "level": "B1",
+ "sentences": [
+  {
+   "id": "ph-b1-1",
+   "en": "Sorry, your voice keeps cutting out.",
+   "ar": "آسف، صوتك بيقطع كل شوية.",
+   "ipa": "/ˈsɑri jɔr vɔɪs kips ˈkʌtɪŋ aʊt/",
+   "pron": "voice /vɔɪs/؛ cutting out بتتلزق.",
+   "grammar": "keep + ing = بيفضل.",
+   "usage": "مكالمة وحشة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-2",
+   "en": "I'm calling about my appointment tomorrow.",
+   "ar": "بكلم بخصوص ميعادي بكرة.",
+   "ipa": "/aɪm ˈkɔlɪŋ əˈbaʊt maɪ əˈpɔɪntmənt təˈmɑroʊ/",
+   "pron": "appointment الضغط على POINT.",
+   "grammar": "call about = يكلم بخصوص.",
+   "usage": "تأكيد ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-3",
+   "en": "Could you speak a little louder?",
+   "ar": "ممكن ترفع صوتك شوية؟",
+   "ipa": "/kʊd ju spik ə ˈlɪtəl ˈlaʊdɚ/",
+   "pron": "louder /ˈlaʊdɚ/؛ little /ˈlɪtəl/.",
+   "grammar": "could you + فعل للمجاملة.",
+   "usage": "صوت واطي.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-4",
+   "en": "Let me put you on speaker.",
+   "ar": "خليني أشغّلك على السماعة.",
+   "ipa": "/lɛt mi pʊt ju ɑn ˈspikɚ/",
+   "pron": "speaker /ˈspikɚ/؛ put /pʊt/.",
+   "grammar": "let me + فعل.",
+   "usage": "في البيت أو المكتب.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-5",
+   "en": "I think we got disconnected.",
+   "ar": "أظن الخط قطع.",
+   "ipa": "/aɪ θɪŋk wi ɡɑt ˌdɪskəˈnɛktɪd/",
+   "pron": "disconnected /ˌdɪskəˈnɛktɪd/ الضغط على NEK.",
+   "grammar": "get + صفة = حصل.",
+   "usage": "بعد ما الخط يقطع.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-6",
+   "en": "I'll call you right back.",
+   "ar": "هكلمك تاني حالاً.",
+   "ipa": "/aɪl kɔl ju raɪt bæk/",
+   "pron": "right back بتتلزق.",
+   "grammar": "will للمستقبل القريب.",
+   "usage": "لما الخط يقطع.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-7",
+   "en": "Can I leave a message for her?",
+   "ar": "ممكن أسيب لها رسالة؟",
+   "ipa": "/kæn aɪ liv ə ˈmɛsɪdʒ fɚ hɚ/",
+   "pron": "message /ˈmɛsɪdʒ/؛ leave /liv/.",
+   "grammar": "leave a message for + شخص.",
+   "usage": "سكرتارية.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-8",
+   "en": "What's the best number to reach you?",
+   "ar": "إيه أحسن رقم أكلمك عليه؟",
+   "ipa": "/wʌts ðə bɛst ˈnʌmbɚ tə ritʃ ju/",
+   "pron": "reach /ritʃ/ فيها /tʃ/.",
+   "grammar": "to + مصدر = عشان.",
+   "usage": "تأكيد رقم.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-9",
+   "en": "I've been trying to reach you all morning.",
+   "ar": "بحاول أوصلك من الصبح.",
+   "ipa": "/aɪv bɪn ˈtraɪɪŋ tə ritʃ ju ɔl ˈmɔrnɪŋ/",
+   "pron": "trying /ˈtraɪɪŋ/؛ morning /ˈmɔrnɪŋ/.",
+   "grammar": "have been + ing للمدة.",
+   "usage": "متابعة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-10",
+   "en": "Your phone is going straight to voicemail.",
+   "ar": "تليفونك بيروح على الفويس ميل على طول.",
+   "ipa": "/jɔr foʊn ɪz ˈɡoʊɪŋ streɪt tə ˈvɔɪsmeɪl/",
+   "pron": "straight /streɪt/؛ voicemail /ˈvɔɪsmeɪl/.",
+   "grammar": "go straight to = يروح على طول.",
+   "usage": "تليفون مقفول.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-11",
+   "en": "Hold on, I'm writing it down.",
+   "ar": "استنى، بكتب.",
+   "ipa": "/hoʊld ɑn aɪm ˈraɪtɪŋ ɪt daʊn/",
+   "pron": "hold on بتتلزق؛ writing /ˈraɪtɪŋ/.",
+   "grammar": "present continuous مع I'm.",
+   "usage": "بتاخد بيانات.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-12",
+   "en": "Could you say the last bit again?",
+   "ar": "ممكن تقول الجزء الأخير تاني؟",
+   "ipa": "/kʊd ju seɪ ðə læst bɪt əˈɡɛn/",
+   "pron": "bit /bɪt/؛ again /əˈɡɛn/.",
+   "grammar": "say + شيء + again.",
+   "usage": "مش سامع.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-13",
+   "en": "Sorry, this is not the number I wanted.",
+   "ar": "آسف، ده مش الرقم اللي كنت عايزه.",
+   "ipa": "/ˈsɑri ðɪs ɪz nɑt ðə ˈnʌmbɚ aɪ ˈwɑntɪd/",
+   "pron": "wanted /ˈwɑntɪd/؛ number /ˈnʌmbɚ/.",
+   "grammar": "the + اسم + I wanted.",
+   "usage": "رقم غلط.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-14",
+   "en": "Are you free to talk for a minute?",
+   "ar": "عندك دقيقة نتكلم؟",
+   "ipa": "/ɚ ju fri tə tɔk fɚ ə ˈmɪnɪt/",
+   "pron": "free /fri/؛ minute /ˈmɪnɪt/.",
+   "grammar": "are you + صفة.",
+   "usage": "قبل مكالمة طويلة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-15",
+   "en": "The battery died on my phone.",
+   "ar": "البطارية نامت في التليفون.",
+   "ipa": "/ðə ˈbætɚi daɪd ɑn maɪ foʊn/",
+   "pron": "battery /ˈbætɚi/؛ died /daɪd/.",
+   "grammar": "die = يقف/ينام.",
+   "usage": "مشكلة تليفون.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-16",
+   "en": "My signal is really weak here.",
+   "ar": "الشبكة ضعيفة أوي هنا.",
+   "ipa": "/maɪ ˈsɪɡnəl ɪz ˈrɪli wik hir/",
+   "pron": "signal /ˈsɪɡnəl/؛ weak /wik/.",
+   "grammar": "is + صفة + مكان.",
+   "usage": "مكان شبكته وحشة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-17",
+   "en": "Can you text me the address?",
+   "ar": "ممكن تبعتلي العنوان رسالة؟",
+   "ipa": "/kæn ju tɛkst mi ði ˈædrɛs/",
+   "pron": "text /tɛkst/؛ address /ˈædrɛs/.",
+   "grammar": "text + شخص + شيء.",
+   "usage": "بدل ما تكتب.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-18",
+   "en": "I missed a call from this number.",
+   "ar": "فاتني كول من الرقم ده.",
+   "ipa": "/aɪ mɪst ə kɔl frəm ðɪs ˈnʌmbɚ/",
+   "pron": "missed /mɪst/؛ call /kɔl/.",
+   "grammar": "miss a call = يفوته كول.",
+   "usage": "لما ترجع رقم.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-19",
+   "en": "Please don't hang up, I'm almost done.",
+   "ar": "متقفلش، خلصت حالاً.",
+   "ipa": "/pliz doʊnt hæŋ ʌp aɪm ˈɔlmoʊst dʌn/",
+   "pron": "hang up بتتلزق؛ almost /ˈɔlmoʊst/.",
+   "grammar": "don't + فعل = نهي.",
+   "usage": "قبل ما حد يقفل.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-20",
+   "en": "I'll transfer you to the right department.",
+   "ar": "هحوّلك للقسم المظبوط.",
+   "ipa": "/aɪl trænsˈfɝ ju tə ðə raɪt dɪˈpɑrtmənt/",
+   "pron": "transfer الضغط على FER.",
+   "grammar": "transfer + شخص + to.",
+   "usage": "خدمة عملاء.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-21",
+   "en": "The call dropped twice.",
+   "ar": "الكول قطع مرتين.",
+   "ipa": "/ðə kɔl drɑpt twaɪs/",
+   "pron": "dropped /drɑpt/؛ twice /twaɪs/.",
+   "grammar": "past simple + twice.",
+   "usage": "خط بيقطع.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-22",
+   "en": "I'd like to book a table over the phone.",
+   "ar": "عايز أحجز ترابيزة على التليفون.",
+   "ipa": "/aɪd laɪk tə bʊk ə ˈteɪbəl ˈoʊvɚ ðə foʊn/",
+   "pron": "book /bʊk/؛ over the phone بتتلزق.",
+   "grammar": "I'd like to + مصدر.",
+   "usage": "حجز بالتليفون.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-23",
+   "en": "May I ask who is calling?",
+   "ar": "ممكن أعرف مين اللي بيكلم؟",
+   "ipa": "/meɪ aɪ æsk hu ɪz ˈkɔlɪŋ/",
+   "pron": "calling /ˈkɔlɪŋ/؛ may /meɪ/.",
+   "grammar": "may I + مصدر للمجاملة.",
+   "usage": "أول المكالمة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-24",
+   "en": "I hope I did not wake you up.",
+   "ar": "أتمنى مكنتش صحيتك.",
+   "ipa": "/aɪ hoʊp aɪ ˈdɪdənt weɪk ju ʌp/",
+   "pron": "did not /ˈdɪdənt/؛ wake up بتتلزق.",
+   "grammar": "hope + جملة.",
+   "usage": "مكالمة بالليل.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-25",
+   "en": "I'll wait while you check.",
+   "ar": "هستنى لحد ما تبص.",
+   "ipa": "/aɪl weɪt waɪl ju tʃɛk/",
+   "pron": "while /waɪl/ فيها /aɪ/.",
+   "grammar": "while + جملة.",
+   "usage": "وإنت على الخط.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-26",
+   "en": "That line is busy right now.",
+   "ar": "الخط ده مشغول دلوقتي.",
+   "ipa": "/ðæt laɪn ɪz ˈbɪzi raɪt naʊ/",
+   "pron": "busy /ˈbɪzi/؛ right now بتتلزق.",
+   "grammar": "is + صفة + وقت.",
+   "usage": "الخط مشغول.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-27",
+   "en": "Can you put me through to the manager?",
+   "ar": "ممكن تحوّلني للمدير؟",
+   "ipa": "/kæn ju pʊt mi θru tə ðə ˈmænɪdʒɚ/",
+   "pron": "through /θru/ فيها /θ/.",
+   "grammar": "put someone through = يحوّل.",
+   "usage": "تصعيد.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-28",
+   "en": "I'm on my way, I'll call when I arrive.",
+   "ar": "أنا في السكة، هكلمك لما أوصل.",
+   "ipa": "/aɪm ɑn maɪ weɪ aɪl kɔl wɛn aɪ əˈraɪv/",
+   "pron": "arrive /əˈraɪv/؛ on my way بتتلزق.",
+   "grammar": "when + present simple للمستقبل.",
+   "usage": "تأخير.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-29",
+   "en": "There's a lot of background noise.",
+   "ar": "فيه دوشة كتير في الخلفية.",
+   "ipa": "/ðɛrz ə lɑt əv ˈbækɡraʊnd nɔɪz/",
+   "pron": "background /ˈbækɡraʊnd/؛ noise /nɔɪz/.",
+   "grammar": "there's + اسم.",
+   "usage": "مكالمة من مكان زحمة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-30",
+   "en": "Let me read that back to you.",
+   "ar": "خليني أقراه عليك تاني.",
+   "ipa": "/lɛt mi rid ðæt bæk tə ju/",
+   "pron": "read /rid/؛ back /bæk/.",
+   "grammar": "read back = يقرا للتأكيد.",
+   "usage": "تأكيد بيانات.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-31",
+   "en": "I will send it as a voice note.",
+   "ar": "هبعتهالك فويس نوت.",
+   "ipa": "/aɪl sɛnd ɪt æz ə vɔɪs noʊt/",
+   "pron": "voice /vɔɪs/؛ note /noʊt/.",
+   "grammar": "send + شيء + as.",
+   "usage": "بدل مكالمة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-32",
+   "en": "Your mailbox is full.",
+   "ar": "صندوق رسايلك مليان.",
+   "ipa": "/jɔr ˈmeɪlbɑks ɪz fʊl/",
+   "pron": "mailbox /ˈmeɪlbɑks/؛ full /fʊl/.",
+   "grammar": "is + صفة.",
+   "usage": "مش قادر تسيب رسالة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-33",
+   "en": "We kept getting cut off.",
+   "ar": "كل شوية الخط بيقطع.",
+   "ipa": "/wi kɛpt ˈɡɛtɪŋ kʌt ɔf/",
+   "pron": "kept /kɛpt/؛ cut off بتتلزق.",
+   "grammar": "keep + ing = بيفضل.",
+   "usage": "خط سيء.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-34",
+   "en": "How do you spell your last name?",
+   "ar": "بتتهجّى اسم عيلتك إزاي؟",
+   "ipa": "/haʊ du ju spɛl jɔr læst neɪm/",
+   "pron": "spell /spɛl/؛ name /neɪm/.",
+   "grammar": "how do you + فعل.",
+   "usage": "اسم صعب.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-35",
+   "en": "I'm calling from the bank.",
+   "ar": "بكلم من البنك.",
+   "ipa": "/aɪm ˈkɔlɪŋ frəm ðə bæŋk/",
+   "pron": "bank /bæŋk/ فيها /ŋ/.",
+   "grammar": "from + مكان/جهة.",
+   "usage": "تعريف بنفسك.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-36",
+   "en": "The line was busy for an hour.",
+   "ar": "الخط كان مشغول لمدة ساعة.",
+   "ipa": "/ðə laɪn wəz ˈbɪzi fɚ ən aʊɚ/",
+   "pron": "busy /ˈbɪzi/؛ hour /aʊɚ/.",
+   "grammar": "for + مدة.",
+   "usage": "متابعة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-37",
+   "en": "I'll try again in ten minutes.",
+   "ar": "هجرب تاني بعد عشر دقايق.",
+   "ipa": "/aɪl traɪ əˈɡɛn ɪn tɛn ˈmɪnɪts/",
+   "pron": "try /traɪ/؛ again /əˈɡɛn/.",
+   "grammar": "in + مدة = بعد.",
+   "usage": "إعادة محاولة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-38",
+   "en": "Thanks for picking up.",
+   "ar": "شكراً إنك رديت.",
+   "ipa": "/θæŋks fɚ ˈpɪkɪŋ ʌp/",
+   "pron": "picking up بتتلزق؛ thanks فيها /θ/.",
+   "grammar": "thanks for + ing.",
+   "usage": "أول المكالمة.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-39",
+   "en": "My phone was on silent.",
+   "ar": "التليفون كان صامت.",
+   "ipa": "/maɪ foʊn wəz ɑn ˈsaɪlənt/",
+   "pron": "silent الضغط على SI.",
+   "grammar": "on + وضع.",
+   "usage": "اعتذار عن عدم الرد.",
+   "level": "B1"
+  },
+  {
+   "id": "ph-b1-40",
+   "en": "Can I call you on video instead?",
+   "ar": "ممكن أكلمك فيديو بدالها؟",
+   "ipa": "/kæn aɪ kɔl ju ɑn ˈvɪdioʊ ɪnˈstɛd/",
+   "pron": "video /ˈvɪdioʊ/؛ instead /ɪnˈstɛd/.",
+   "grammar": "on video = بالفيديو.",
+   "usage": "اقتراح بديل.",
+   "level": "B1"
+  }
+ ]
+}

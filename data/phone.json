@@ -1,677 +1,1077 @@
 {
- "id": "phone",
- "title": "مكالمات تليفون",
- "titleEn": "Phone calls",
- "sentences": [
-  {
-   "id": "phone-001",
-   "en": "Hello, this is Ahmed speaking.",
-   "ar": "ألو، أنا أحمد.",
-   "ipa": "/həˈloʊ ðɪs ɪz ˈɑhmed ˈspikɪŋ/",
-   "pron": "this is speaking صيغة تليفون ثابتة؛ hello الضغط على lo مش على he.",
-   "grammar": "this is + اسم + speaking: صيغة التعريف في التليفون.",
-   "usage": "أول جملة في مكالمة رسمية أو شغل.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-002",
-   "en": "May I speak to Sara, please?",
-   "ar": "ممكن أتكلم مع سارة، لو سمحت؟",
-   "ipa": "/meɪ aɪ spik tu ˈsɑrə pliz/",
-   "pron": "speak الـ ea /i/، والـ k في الآخر بتتقال.",
-   "grammar": "May I + مصدر: طلب رسمي مؤدب.",
-   "usage": "مكالمة شغل أو مع حد كبير، مش مع صاحبك.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-003",
-   "en": "Who is calling, please?",
-   "ar": "مين المتكلم؟",
-   "ipa": "/hu ɪz ˈkɔlɪŋ pliz/",
-   "pron": "calling الـ all /ɔl/، والـ ng /ŋ/ من غير g.",
-   "grammar": "Present continuous للسؤال عن فعل بيحصل دلوقتي.",
-   "usage": "رد موظف استقبال أو سكرتير، رسمي.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-004",
-   "en": "Speaking.",
-   "ar": "أنا هو / أنا هي.",
-   "ipa": "/ˈspikɪŋ/",
-   "pron": "كلمة واحدة، الضغط على spEA، ومفيش /g/ في الآخر.",
-   "grammar": "اختصار لجملة This is he/she speaking.",
-   "usage": "رد على May I speak to…، في الشغل.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-005",
-   "en": "Hold on a moment, please.",
-   "ar": "استنى لحظة، لو سمحت.",
-   "ipa": "/hoʊld ɑn ə ˈmoʊmənt pliz/",
-   "pron": "hold الـ l بتتقال، و moment الضغط على mo.",
-   "grammar": "فعل مركب hold on، والاسم بعده بحرف جر.",
-   "usage": "لما تحتاج تسأل حد أو تدور على معلومة.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-006",
-   "en": "Could you hold, please?",
-   "ar": "ممكن تستنى على الخط؟",
-   "ipa": "/kʊd ju hoʊld pliz/",
-   "pron": "could الـ l ساكتة، فبتتقال /kʊd/.",
-   "grammar": "hold فعل لازم هنا، من غير مفعول.",
-   "usage": "في مكالمة شغل، بأدب قبل ما تسيب الخط.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-007",
-   "en": "Sorry, I have the wrong number.",
-   "ar": "آسف، الرقم غلط.",
-   "ipa": "/ˈsɑri aɪ hæv ðə rɑŋ ˈnʌmbər/",
-   "pron": "wrong الـ w ساكتة، و number الـ b ساكتة كمان، فبتتقال /rɑŋ ˈnʌmər/.",
-   "grammar": "have the wrong + اسم: تعبير ثابت.",
-   "usage": "لما تتصل بحد غلط، وقفل المكالمة بسرعة.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-008",
-   "en": "I think you have the wrong number.",
-   "ar": "أظن حضرتك غلطان في الرقم.",
-   "ipa": "/aɪ θɪŋk ju hæv ðə rɑŋ ˈnʌmbər/",
-   "pron": "think /θ/، و number الـ b ساكتة خالص.",
-   "grammar": "I think + جملة كاملة، بتلطّف التصحيح.",
-   "usage": "لما حد يتصل بيك بالغلط، بنبرة هادية.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-009",
-   "en": "The line is busy.",
-   "ar": "الخط مشغول.",
-   "ipa": "/ðə laɪn ɪz ˈbɪzi/",
-   "pron": "line /aɪ/، و busy الـ u بتتقال /ɪ/ مش /ju/.",
-   "grammar": "Present simple لوصف حالة الخط.",
-   "usage": "لما بتحاول تتصل ومحدش بيرد.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-010",
-   "en": "Could you speak up, please?",
-   "ar": "ممكن ترفع صوتك، لو سمحت؟",
-   "ipa": "/kʊd ju spik ʌp pliz/",
-   "pron": "speak up فعل مركب، الضغط على up في الآخر.",
-   "grammar": "speak up فعل مركب معناه «يرفع صوته».",
-   "usage": "لما الصوت واطي، في مكالمة أو مكان زحمة.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-011",
-   "en": "The connection is bad.",
-   "ar": "الشبكة وحشة.",
-   "ipa": "/ðə kəˈnekʃən ɪz bæd/",
-   "pron": "connection الضغط على nec، والـ tion /ʃən/.",
-   "grammar": "Present simple + صفة: وصف حالة.",
-   "usage": "في مكالمة بتقطع، بتوضح المشكلة.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-012",
-   "en": "Can you hear me now?",
-   "ar": "سامعني دلوقتي؟",
-   "ipa": "/kæn ju hɪr mi naʊ/",
-   "pron": "hear /hɪr/ مش /hɝ/، والـ now /aʊ/.",
-   "grammar": "Can you + مصدر: سؤال عن القدرة.",
-   "usage": "بعد ما الشبكة تتحسن أو تغيّر مكانك.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-013",
-   "en": "I will call you back.",
-   "ar": "هكلمك تاني.",
-   "ipa": "/aɪl kɔl ju bæk/",
-   "pron": "I will بتتقال /aɪl/ كلمة واحدة، و call /kɔl/.",
-   "grammar": "call back فعل مركب، والضمير في النص.",
-   "usage": "لما تحتاج معلومات أو الشبكة وحشة.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-014",
-   "en": "Could you call back later?",
-   "ar": "ممكن تكلم تاني بعدين؟",
-   "ipa": "/kʊd ju kɔl bæk ˈleɪtər/",
-   "pron": "later الضغط على la، والـ t خفيفة شبه d في الأمريكي.",
-   "grammar": "call back + ظرف زمن: ترتيب ثابت.",
-   "usage": "لما حد يتصل في وقت مش مناسب.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-015",
-   "en": "Can I leave a message?",
-   "ar": "ممكن أسيب رسالة؟",
-   "ipa": "/kæn aɪ liv ə ˈmesɪdʒ/",
-   "pron": "message الـ ss /s/ والـ age /ɪdʒ/، والضغط على mes.",
-   "grammar": "leave a message تعبير ثابت.",
-   "usage": "لما اللي عايزه مش موجود.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-016",
-   "en": "Could you take a message?",
-   "ar": "ممكن تاخد رسالة؟",
-   "ipa": "/kʊd ju teɪk ə ˈmesɪdʒ/",
-   "pron": "take /eɪk/، والـ a قبل message /ə/ خفيفة.",
-   "grammar": "take a message تعبير ثابت، عكس leave.",
-   "usage": "مع سكرتير أو زميل بيرد على تليفون حد تاني.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-017",
-   "en": "Please tell him I called.",
-   "ar": "قوله إني كلمته.",
-   "ipa": "/pliz tel hɪm aɪ kɔld/",
-   "pron": "tell الـ ll /l/ واحدة، و called الـ ed /d/.",
-   "grammar": "tell + شخص + جملة: الفعل بياخد مفعولين.",
-   "usage": "لما تسيب رسالة مع حد.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-018",
-   "en": "I am calling about the job advertisement.",
-   "ar": "بتصل بخصوص إعلان الوظيفة.",
-   "ipa": "/aɪ æm ˈkɔlɪŋ əˈbaʊt ðə dʒɑb ədˈvɝtɪsmənt/",
-   "pron": "advertisement الضغط على ver، والـ s في النص /tɪs/ سريعة.",
-   "grammar": "call about + موضوع: حرف الجر about.",
-   "usage": "أول جملة في مكالمة شغل رسمية.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-019",
-   "en": "I am calling to confirm my appointment.",
-   "ar": "بتصل أأكد الميعاد.",
-   "ipa": "/aɪ æm ˈkɔlɪŋ tu kənˈfɝm maɪ əˈpɔɪntmənt/",
-   "pron": "confirm الضغط على firm، والـ appointment الضغط على point.",
-   "grammar": "call to + مصدر: بيحدد سبب المكالمة.",
-   "usage": "مع عيادة أو شركة قبل الميعاد.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-020",
-   "en": "I am returning your call.",
-   "ar": "برد على مكالمتك.",
-   "ipa": "/aɪ æm rɪˈtɝnɪŋ jɔr kɔl/",
-   "pron": "returning الضغط على turn، والـ r في الأول واضحة.",
-   "grammar": "return + مفعول: فعل مباشر.",
-   "usage": "لما حد يتصل بيك ويسيب رسالة.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-021",
-   "en": "Could you transfer me to the manager?",
-   "ar": "ممكن تحولني للمدير؟",
-   "ipa": "/kʊd ju trænsˈfɝ mi tu ðə ˈmænɪdʒər/",
-   "pron": "transfer كفعل الضغط على fer، و manager الـ g /dʒ/.",
-   "grammar": "transfer + شخص + to + شخص: حرف الجر to.",
-   "usage": "في مكالمة خدمة عملاء.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-022",
-   "en": "I am sorry, he is not available right now.",
-   "ar": "آسف، مش موجود دلوقتي.",
-   "ipa": "/aɪ æm ˈsɑri hi ɪz nɑt əˈveɪləbl raɪt naʊ/",
-   "pron": "available الضغط على vail، و right الـ gh ساكتة.",
-   "grammar": "not available صفة منفية، ألطف من he is out.",
-   "usage": "رد سكرتير أو زميل، رسمي ومهذب.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-023",
-   "en": "When is a good time to call?",
-   "ar": "إمتى الوقت المناسب أكلم؟",
-   "ipa": "/wen ɪz ə ɡʊd taɪm tu kɔl/",
-   "pron": "good الـ oo /ʊ/ قصيرة مش /u/ طويلة.",
-   "grammar": "When is + اسم: سؤال عن وقت.",
-   "usage": "في مكالمة شغل، لما الطرف التاني مشغول.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-024",
-   "en": "My battery is almost dead.",
-   "ar": "البطارية هتفصل.",
-   "ipa": "/maɪ ˈbætəri ɪz ˈɔlmoʊst ded/",
-   "pron": "battery الضغط على bat، والـ tt خفيفة شبه d.",
-   "grammar": "almost ظرف بيعدّل الصفة dead.",
-   "usage": "قبل ما المكالمة تقطع، بتاعتذر مسبقاً.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-025",
-   "en": "We got cut off.",
-   "ar": "المكالمة اتقطعت.",
-   "ipa": "/wi ɡɑt kʌt ɑf/",
-   "pron": "cut off فعل مركب، والـ tt و off بيتوصلوا بسرعة.",
-   "grammar": "get cut off: تعبير ثابت في المكالمات.",
-   "usage": "لما تكلم حد تاني بعد ما الخط قطع.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-026",
-   "en": "Could you repeat the number, please?",
-   "ar": "ممكن تعيد الرقم، لو سمحت؟",
-   "ipa": "/kʊd ju rɪˈpit ðə ˈnʌmbər pliz/",
-   "pron": "repeat الضغط على peat، و number الـ b ساكتة.",
-   "grammar": "repeat + مفعول: فعل مباشر.",
-   "usage": "وانت بتكتب رقم على التليفون.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-027",
-   "en": "Let me check that for you.",
-   "ar": "خليني أتأكد لك.",
-   "ipa": "/let mi tʃek ðæt fər ju/",
-   "pron": "let me بتتقال /lemi/ بسرعة في الكلام الطبيعي.",
-   "grammar": "Let me + مصدر: عرض فعل في اللحظة.",
-   "usage": "في خدمة عملاء، بتبني ثقة.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-028",
-   "en": "I will put you on hold for a moment.",
-   "ar": "هستناك لحظة على الخط.",
-   "ipa": "/aɪl pʊt ju ɑn hoʊld fər ə ˈmoʊmənt/",
-   "pron": "put /pʊt/ مش /put/، و hold الـ l بتتقال.",
-   "grammar": "put + شخص + on hold: تعبير ثابت.",
-   "usage": "في مكالمة شغل، قبل ما تسيب الخط.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-029",
-   "en": "Thank you for calling.",
-   "ar": "شكراً على اتصالك.",
-   "ipa": "/θæŋk ju fər ˈkɔlɪŋ/",
-   "pron": "thank /θ/، و calling /ɔl/ مع /ŋ/.",
-   "grammar": "Thank you for + فعل بـ ing.",
-   "usage": "قفل مكالمة خدمة عملاء، رسمي.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-030",
-   "en": "Goodbye, thanks for your help.",
-   "ar": "سلام، شكراً على مساعدتك.",
-   "ipa": "/ˌɡʊdˈbaɪ θæŋks fər jɔr help/",
-   "pron": "goodbye الضغط على bye، والـ d في النص ساكتة غالباً.",
-   "grammar": "جملة وداع + شكر، كل واحدة لوحدها.",
-   "usage": "آخر مكالمة شغل، بتسيب انطباع كويس.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-031",
-   "en": "Sorry for calling so late.",
-   "ar": "آسف إني اتصلت متأخر.",
-   "ipa": "/ˈsɑri fər ˈkɔlɪŋ soʊ leɪt/",
-   "pron": "late /eɪ/، و so /soʊ/ مش /su/.",
-   "grammar": "Sorry for + فعل بـ ing: اعتذار عن فعل حصل.",
-   "usage": "مكالمة بعد وقت متأخر، أو في الويك إند.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-032",
-   "en": "Is this a good time to talk?",
-   "ar": "الوقت مناسب نتكلم؟",
-   "ipa": "/ɪz ðɪs ə ɡʊd taɪm tu tɔk/",
-   "pron": "talk الـ al /ɔ/ والـ l ساكتة، فبتتقال /tɔk/.",
-   "grammar": "Is this + اسم: سؤال تأكيد.",
-   "usage": "قبل ما تدخل في موضوع طويل.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-033",
-   "en": "I will send you the details by message.",
-   "ar": "هبعتلك التفاصيل في رسالة.",
-   "ipa": "/aɪl send ju ðə ˈditeɪlz baɪ ˈmesɪdʒ/",
-   "pron": "details الضغط على de، و by /baɪ/ مش /bi/.",
-   "grammar": "send + شخص + شيء: الفعل بياخد مفعولين.",
-   "usage": "بعد مكالمة شغل، بدل ما تطول على الخط.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-034",
-   "en": "Could you send me that on WhatsApp?",
-   "ar": "ممكن تبعتلي ده على واتساب؟",
-   "ipa": "/kʊd ju send mi ðæt ɑn ˈwɑtsæp/",
-   "pron": "WhatsApp الضغط على Whats، والـ pp في الآخر خفيفة.",
-   "grammar": "send + شخص + شيء + on + تطبيق.",
-   "usage": "في مصر، أنسب من الإيميل في أغلب الحالات.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-035",
-   "en": "Thanks, that is very helpful.",
-   "ar": "شكراً، ده مفيد جداً.",
-   "ipa": "/θæŋks ðæt ɪz ˈveri ˈhelpfl/",
-   "pron": "helpful بتتقال مقطعين /ˈhelpfl/، والـ u ساكتة.",
-   "grammar": "That is + صفة: تعليق على مساعدة.",
-   "usage": "في نهاية مكالمة، للشخص اللي ساعدك.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-036",
-   "en": "Hello, who am I speaking to?",
-   "ar": "أهلاً، مين معايا؟",
-   "ipa": "/həˈloʊ hu æm aɪ ˈspikɪŋ tu/",
-   "pron": "speaking /ˈspikɪŋ/ الضغط على speak.",
-   "grammar": "Who am I speaking to: صيغة رسمية في أول مكالمة.",
-   "usage": "لما ترد على تليفون مش عارف مين المتكلم.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-037",
-   "en": "May I speak to Mr. Hassan, please?",
-   "ar": "ممكن أكلم أ. حسن لو سمحت؟",
-   "ipa": "/meɪ aɪ spik tu ˈmɪstər ˈhæsən pliz/",
-   "pron": "Mr. بتتقال /ˈmɪstər/، والـ r مسموعة.",
-   "grammar": "May I + مصدر: طلب رسمي مهذب.",
-   "usage": "مكالمة شغل أو جهة رسمية.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-038",
-   "en": "This is Mostafa speaking.",
-   "ar": "أنا مصطفى.",
-   "ipa": "/ðɪs ɪz mʊˈstɑfə ˈspikɪŋ/",
-   "pron": "This is في التليفون معناها «أنا»، مش it is.",
-   "grammar": "Speaking جزء ثابت في تعريف نفسك بالتليفون.",
-   "usage": "لما حد يسأل عليك في التليفون.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-039",
-   "en": "Hold on a second, please.",
-   "ar": "استنى لحظة لو سمحت.",
-   "ipa": "/hoʊld ɑn ə ˈsɛkənd pliz/",
-   "pron": "hold /hoʊld/ بـ oʊ.",
-   "grammar": "Hold on: فعل مركب معناه استنى، والـ on ثابتة.",
-   "usage": "لما تحتاج تسأل حد جنبك قبل ما ترد.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-040",
-   "en": "The line is breaking up.",
-   "ar": "الخط بيقطع.",
-   "ipa": "/ðə laɪn ɪz ˈbreɪkɪŋ ʌp/",
-   "pron": "breaking up الضغط على break.",
-   "grammar": "Present continuous لوصف حاصل دلوقتي.",
-   "usage": "لما الصوت يقطع في المكالمة.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-041",
-   "en": "Could you speak up a little?",
-   "ar": "ممكن ترفع صوتك شوية؟",
-   "ipa": "/kʊd ju spik ʌp ə ˈlɪtəl/",
-   "pron": "up /ʌp/ بـ ʌ، والـ t في little بتتقال /d/.",
-   "grammar": "speak up: فعل مركب معناه ارفع صوتك.",
-   "usage": "لما الصوت واطي في المكالمة.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-042",
-   "en": "Can I leave a message for him?",
-   "ar": "ينفع أسيبله رسالة؟",
-   "ipa": "/kæn aɪ liv ə ˈmɛsɪdʒ fər hɪm/",
-   "pron": "leave /liv/ بـ ee طويلة.",
-   "grammar": "leave a message for + شخص: الصيغة الثابتة.",
-   "usage": "لما اللي عايز تكلمه مش موجود.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-043",
-   "en": "Could you ask him to call me back?",
-   "ar": "ممكن تقوله يكلمني تاني؟",
-   "ipa": "/kʊd ju æsk hɪm tu kɔl mi bæk/",
-   "pron": "call me back الضغط على back.",
-   "grammar": "ask + شخص + to + مصدر: الطلب بفعلين.",
-   "usage": "لما تسيب رسالة.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-044",
-   "en": "Sorry, I dialed the wrong number.",
-   "ar": "معلش، أنا اتصلت بالرقم الغلط.",
-   "ipa": "/ˈsɑri aɪ ˈdaɪəld ðə rɔŋ ˈnʌmbər/",
-   "pron": "dialed /ˈdaɪəld/ مقطع واحد تقريباً.",
-   "grammar": "الماضي البسيط لأنه حصل وخلص.",
-   "usage": "لما تكتشف إنك غلطت في الرقم.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-045",
-   "en": "What time is a good time to call?",
-   "ar": "إمتى الوقت المناسب أتصل فيه؟",
-   "ipa": "/wʌt taɪm ɪz ə ɡʊd taɪm tu kɔl/",
-   "pron": "good time الضغط على good.",
-   "grammar": "a good time to + مصدر: التوقيت المناسب لفعل.",
-   "usage": "لما تحدد مكالمة شغل مع حد.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-046",
-   "en": "I'm calling about the invoice we discussed.",
-   "ar": "أنا بتصل بخصوص الفاتورة اللي اتكلمنا فيها.",
-   "ipa": "/aɪm ˈkɔlɪŋ əˈbaʊt ði ˈɪnvɔɪs wi dɪˈskʌst/",
-   "pron": "invoice /ˈɪnvɔɪs/ الضغط على in.",
-   "grammar": "calling about + موضوع: سبب المكالمة في جملة.",
-   "usage": "أول جملة في مكالمة شغل.",
-   "level": "B1"
-  },
-  {
-   "id": "phone-047",
-   "en": "Let me repeat that to make sure.",
-   "ar": "خليني أكررها للتأكد.",
-   "ipa": "/lɛt mi rɪˈpit ðæt tu meɪk ʃʊr/",
-   "pron": "repeat /rɪˈpit/ الضغط على peat.",
-   "grammar": "Let me + مصدر: صيغة تأخذ الإذن لنفسك.",
-   "usage": "لما تاخد رقم أو عنوان على التليفون.",
-   "level": "B1"
-  },
-  {
-   "id": "phone-048",
-   "en": "Can you spell that for me?",
-   "ar": "ممكن تقولهالي حرف حرف؟",
-   "ipa": "/kæn ju spɛl ðæt fər mi/",
-   "pron": "spell /spɛl/ بـ ɛ قصيرة.",
-   "grammar": "spell: معناها تهجّى الحروف، والفعل بعده مفعول مباشر.",
-   "usage": "لما حد يقولك اسم أو إيميل غريب.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-049",
-   "en": "Let me write it down.",
-   "ar": "خليني أكتبه.",
-   "ipa": "/lɛt mi raɪt ɪt daʊn/",
-   "pron": "write it down بتتقال موصولة /raɪtɪtdaʊn/.",
-   "grammar": "write down: فعل مركب معناه يسجّل على ورق.",
-   "usage": "وانت بتسجل معلومة في مكالمة.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-050",
-   "en": "I'll send you an email with the details.",
-   "ar": "هبعتلك إيميل بالتفاصيل.",
-   "ipa": "/aɪl sɛnd ju ən ˈimeɪl wɪð ðə dɪˈteɪlz/",
-   "pron": "details /dɪˈteɪlz/ في الأمريكي الضغط على tails.",
-   "grammar": "send + شخص + شيء: ترتيب المفعولين.",
-   "usage": "لما تقفل مكالمة شغل.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-051",
-   "en": "Can we do this over the phone?",
-   "ar": "ينفع نعمل ده على التليفون؟",
-   "ipa": "/kæn wi du ðɪs ˈoʊvər ðə foʊn/",
-   "pron": "over /ˈoʊvər/ بـ oʊ.",
-   "grammar": "over the phone: تعبير ثابت معناه من غير مقابلة.",
-   "usage": "لما حد يطلب تقابلوه وانتَ عايز تختصر.",
-   "level": "B1"
-  },
-  {
-   "id": "phone-052",
-   "en": "I'll put you on hold for a moment.",
-   "ar": "هخليك على الانتظار لحظة.",
-   "ipa": "/aɪl pʊt ju ɑn hoʊld fər ə ˈmoʊmənt/",
-   "pron": "moment /ˈmoʊmənt/ الضغط على mo.",
-   "grammar": "put someone on hold: تعبير ثابت في التليفون.",
-   "usage": "في شغل خدمة العملاء.",
-   "level": "B1"
-  },
-  {
-   "id": "phone-053",
-   "en": "The call dropped.",
-   "ar": "المكالمة قطعت.",
-   "ipa": "/ðə kɔl drɑpt/",
-   "pron": "dropped /drɑpt/ بـ ɑ و p و t في الآخر.",
-   "grammar": "drop في التليفون معناها المكالمة تتقطع فجأة.",
-   "usage": "لما ترجع تكلم حد بعد قطع.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-054",
-   "en": "My battery died, sorry.",
-   "ar": "البطارية خلصت، آسف.",
-   "ipa": "/maɪ ˈbætəri daɪd ˈsɑri/",
-   "pron": "battery /ˈbætəri/ الضغط على bat.",
-   "grammar": "die عن البطارية: بتتقال died مش finished.",
-   "usage": "تفسير إنك قفلت المكالمة فجأة.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-055",
-   "en": "Can you send me that on WhatsApp?",
-   "ar": "ممكن تبعتلي ده على واتساب؟",
-   "ipa": "/kæn ju sɛnd mi ðæt ɑn ˈwʌtsæp/",
-   "pron": "WhatsApp الضغط على Whats.",
-   "grammar": "on + تطبيق: حرف الجر مع التطبيقات.",
-   "usage": "لما تحتاج صورة أو ملف بسرعة.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-056",
-   "en": "I'll text you the address.",
-   "ar": "هبعتلك العنوان رسالة.",
-   "ipa": "/aɪl tɛkst ju ði əˈdrɛs/",
-   "pron": "text /tɛkst/ بـ cluster في الآخر، والضغط على text.",
-   "grammar": "text كفعل معناها تبعت رسالة نصية.",
-   "usage": "لما حد محتاج عنوان وانت في الطريق.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-057",
-   "en": "Sorry, you're breaking up. Can I call you on a landline?",
-   "ar": "معلش الصوت بيقطع. ممكن أكلمك على الأرضي؟",
-   "ipa": "/ˈsɑri jʊr ˈbreɪkɪŋ ʌp kæn aɪ kɔl ju ɑn ə ˈlændlaɪn/",
-   "pron": "landline /ˈlændlaɪn/ الضغط على land.",
-   "grammar": "breaking up حاصل دلوقتي، فالمضارع المستمر.",
-   "usage": "لما مكالمة الموبايل تبقى سيئة.",
-   "level": "B1"
-  },
-  {
-   "id": "phone-058",
-   "en": "Who's calling, please?",
-   "ar": "مين المتكلم لو سمحت؟",
-   "ipa": "/huz ˈkɔlɪŋ pliz/",
-   "pron": "calling /ˈkɔlɪŋ/ الضغط على call.",
-   "grammar": "Who's calling: صيغة مختصرة للسؤال عن المتكلم.",
-   "usage": "لما ترد على تليفون شغل.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-059",
-   "en": "I'm returning your call.",
-   "ar": "أنا برد على مكالمتك.",
-   "ipa": "/aɪm rɪˈtɜrnɪŋ jʊr kɔl/",
-   "pron": "returning /rɪˈtɜrnɪŋ/ الضغط على turn.",
-   "grammar": "return a call: تعبير ثابت معناه تعاود الاتصال بحد كلمك.",
-   "usage": "أول جملة لما تكلم حد كلمك وانت مش موجود.",
-   "level": "B1"
-  },
-  {
-   "id": "phone-060",
-   "en": "Could you transfer me to accounting?",
-   "ar": "ممكن تحولني للمحاسبة؟",
-   "ipa": "/kʊd ju trænsˈfɜr mi tu əˈkaʊntɪŋ/",
-   "pron": "transfer /trænsˈfɜr/ الضغط على fer.",
-   "grammar": "transfer + شخص + to + قسم: تحويل المكالمة.",
-   "usage": "لما تتصل بشركة كبيرة.",
-   "level": "B1"
-  },
-  {
-   "id": "phone-061",
-   "en": "I'll wait on the line.",
-   "ar": "هستنى على الخط.",
-   "ipa": "/aɪl weɪt ɑn ðə laɪn/",
-   "pron": "wait /weɪt/، والضغط على line.",
-   "grammar": "on the line: تعبير ثابت معناه على المكالمة.",
-   "usage": "لما يقولك استنى لحظة.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-062",
-   "en": "Thanks for calling. Have a good day.",
-   "ar": "شكراً على اتصالك. يوم سعيد.",
-   "ipa": "/θæŋks fər ˈkɔlɪŋ hæv ə ɡʊd deɪ/",
-   "pron": "calling الضغط على call، و day /deɪ/.",
-   "grammar": "Thanks for + ing: الشكر على فعل حصل.",
-   "usage": "قفل مكالمة خدمة عملاء.",
-   "level": "A1"
-  },
-  {
-   "id": "phone-063",
-   "en": "The number you have dialed is busy.",
-   "ar": "الرقم اللي بتتصل بيه مشغول.",
-   "ipa": "/ðə ˈnʌmbər ju hæv ˈdaɪəld ɪz ˈbɪzi/",
-   "pron": "busy /ˈbɪzi/ بـ i قصيرة زي «بِزي».",
-   "grammar": "الرسالة دي بتيجي مسجلة من الشبكة، مبنية على المضارع التام.",
-   "usage": "لما تسمع الرسالة المسجلة.",
-   "level": "B1"
-  },
-  {
-   "id": "phone-064",
-   "en": "Can I call you later? I'm in a meeting.",
-   "ar": "أكلمك بعدين؟ أنا في اجتماع.",
-   "ipa": "/kæn aɪ kɔl ju ˈleɪtər aɪm ɪn ə ˈmitɪŋ/",
-   "pron": "meeting /ˈmitɪŋ/ الضغط على meet.",
-   "grammar": "in a meeting: تعبير ثابت مع in مش at.",
-   "usage": "لما حد يكلمك في وقت مش مناسب.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-065",
-   "en": "Let me check and get back to you.",
-   "ar": "خليني أراجع وأرد عليك.",
-   "ipa": "/lɛt mi tʃɛk ænd ɡɛt bæk tu ju/",
-   "pron": "check /tʃɛk/ بـ tʃ زي «تش».",
-   "grammar": "get back to someone: فعل مركب معناه يرد بعدين.",
-   "usage": "لما تحتاج معلومة مش عندك.",
-   "level": "B1"
-  },
-  {
-   "id": "phone-066",
-   "en": "Could you repeat the last part?",
-   "ar": "ممكن تعيد الجزء الأخير؟",
-   "ipa": "/kʊd ju rɪˈpit ðə læst pɑrt/",
-   "pron": "part /pɑrt/ بـ ɑ و r.",
-   "grammar": "the last + اسم: آخر جزء في تسلسل.",
-   "usage": "لما يفوتك جزء من الكلام.",
-   "level": "A2"
-  },
-  {
-   "id": "phone-067",
-   "en": "I'll send a voice note instead.",
-   "ar": "هبعتلك فويس نوت بدل كده.",
-   "ipa": "/aɪl sɛnd ə vɔɪs noʊt ɪnˈstɛd/",
-   "pron": "instead /ɪnˈstɛd/ الضغط على stead.",
-   "grammar": "instead في الآخر معناها بدل.",
-   "usage": "لما الكلام في التليفون يبقى صعب.",
-   "level": "B1"
-  }
- ]
+  "id": "phone",
+  "title": "مكالمات تليفون",
+  "titleEn": "Phone calls",
+  "sentences": [
+    {
+      "id": "phone-001",
+      "en": "Hello, this is Ahmed speaking.",
+      "ar": "ألو، أنا أحمد.",
+      "ipa": "/həˈloʊ ðɪs ɪz ˈɑhmed ˈspikɪŋ/",
+      "pron": "this is speaking صيغة تليفون ثابتة؛ hello الضغط على lo مش على he.",
+      "grammar": "this is + اسم + speaking: صيغة التعريف في التليفون.",
+      "usage": "أول جملة في مكالمة رسمية أو شغل.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-002",
+      "en": "May I speak to Sara, please?",
+      "ar": "ممكن أتكلم مع سارة، لو سمحت؟",
+      "ipa": "/meɪ aɪ spik tu ˈsɑrə pliz/",
+      "pron": "speak الـ ea /i/، والـ k في الآخر بتتقال.",
+      "grammar": "May I + مصدر: طلب رسمي مؤدب.",
+      "usage": "مكالمة شغل أو مع حد كبير، مش مع صاحبك.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-003",
+      "en": "Who is calling, please?",
+      "ar": "مين المتكلم؟",
+      "ipa": "/hu ɪz ˈkɔlɪŋ pliz/",
+      "pron": "calling الـ all /ɔl/، والـ ng /ŋ/ من غير g.",
+      "grammar": "Present continuous للسؤال عن فعل بيحصل دلوقتي.",
+      "usage": "رد موظف استقبال أو سكرتير، رسمي.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-004",
+      "en": "Speaking.",
+      "ar": "أنا هو / أنا هي.",
+      "ipa": "/ˈspikɪŋ/",
+      "pron": "كلمة واحدة، الضغط على spEA، ومفيش /g/ في الآخر.",
+      "grammar": "اختصار لجملة This is he/she speaking.",
+      "usage": "رد على May I speak to…، في الشغل.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-005",
+      "en": "Hold on a moment, please.",
+      "ar": "استنى لحظة، لو سمحت.",
+      "ipa": "/hoʊld ɑn ə ˈmoʊmənt pliz/",
+      "pron": "hold الـ l بتتقال، و moment الضغط على mo.",
+      "grammar": "فعل مركب hold on، والاسم بعده بحرف جر.",
+      "usage": "لما تحتاج تسأل حد أو تدور على معلومة.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-006",
+      "en": "Could you hold, please?",
+      "ar": "ممكن تستنى على الخط؟",
+      "ipa": "/kʊd ju hoʊld pliz/",
+      "pron": "could الـ l ساكتة، فبتتقال /kʊd/.",
+      "grammar": "hold فعل لازم هنا، من غير مفعول.",
+      "usage": "في مكالمة شغل، بأدب قبل ما تسيب الخط.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-007",
+      "en": "Sorry, I have the wrong number.",
+      "ar": "آسف، الرقم غلط.",
+      "ipa": "/ˈsɑri aɪ hæv ðə rɑŋ ˈnʌmbər/",
+      "pron": "wrong الـ w ساكتة، و number الـ b ساكتة كمان، فبتتقال /rɑŋ ˈnʌmər/.",
+      "grammar": "have the wrong + اسم: تعبير ثابت.",
+      "usage": "لما تتصل بحد غلط، وقفل المكالمة بسرعة.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-008",
+      "en": "I think you have the wrong number.",
+      "ar": "أظن حضرتك غلطان في الرقم.",
+      "ipa": "/aɪ θɪŋk ju hæv ðə rɑŋ ˈnʌmbər/",
+      "pron": "think /θ/، و number الـ b ساكتة خالص.",
+      "grammar": "I think + جملة كاملة، بتلطّف التصحيح.",
+      "usage": "لما حد يتصل بيك بالغلط، بنبرة هادية.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-009",
+      "en": "The line is busy.",
+      "ar": "الخط مشغول.",
+      "ipa": "/ðə laɪn ɪz ˈbɪzi/",
+      "pron": "line /aɪ/، و busy الـ u بتتقال /ɪ/ مش /ju/.",
+      "grammar": "Present simple لوصف حالة الخط.",
+      "usage": "لما بتحاول تتصل ومحدش بيرد.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-010",
+      "en": "Could you speak up, please?",
+      "ar": "ممكن ترفع صوتك، لو سمحت؟",
+      "ipa": "/kʊd ju spik ʌp pliz/",
+      "pron": "speak up فعل مركب، الضغط على up في الآخر.",
+      "grammar": "speak up فعل مركب معناه «يرفع صوته».",
+      "usage": "لما الصوت واطي، في مكالمة أو مكان زحمة.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-011",
+      "en": "The connection is bad.",
+      "ar": "الشبكة وحشة.",
+      "ipa": "/ðə kəˈnekʃən ɪz bæd/",
+      "pron": "connection الضغط على nec، والـ tion /ʃən/.",
+      "grammar": "Present simple + صفة: وصف حالة.",
+      "usage": "في مكالمة بتقطع، بتوضح المشكلة.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-012",
+      "en": "Can you hear me now?",
+      "ar": "سامعني دلوقتي؟",
+      "ipa": "/kæn ju hɪr mi naʊ/",
+      "pron": "hear /hɪr/ مش /hɝ/، والـ now /aʊ/.",
+      "grammar": "Can you + مصدر: سؤال عن القدرة.",
+      "usage": "بعد ما الشبكة تتحسن أو تغيّر مكانك.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-013",
+      "en": "I will call you back.",
+      "ar": "هكلمك تاني.",
+      "ipa": "/aɪl kɔl ju bæk/",
+      "pron": "I will بتتقال /aɪl/ كلمة واحدة، و call /kɔl/.",
+      "grammar": "call back فعل مركب، والضمير في النص.",
+      "usage": "لما تحتاج معلومات أو الشبكة وحشة.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-014",
+      "en": "Could you call back later?",
+      "ar": "ممكن تكلم تاني بعدين؟",
+      "ipa": "/kʊd ju kɔl bæk ˈleɪtər/",
+      "pron": "later الضغط على la، والـ t خفيفة شبه d في الأمريكي.",
+      "grammar": "call back + ظرف زمن: ترتيب ثابت.",
+      "usage": "لما حد يتصل في وقت مش مناسب.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-015",
+      "en": "Can I leave a message?",
+      "ar": "ممكن أسيب رسالة؟",
+      "ipa": "/kæn aɪ liv ə ˈmesɪdʒ/",
+      "pron": "message الـ ss /s/ والـ age /ɪdʒ/، والضغط على mes.",
+      "grammar": "leave a message تعبير ثابت.",
+      "usage": "لما اللي عايزه مش موجود.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-016",
+      "en": "Could you take a message?",
+      "ar": "ممكن تاخد رسالة؟",
+      "ipa": "/kʊd ju teɪk ə ˈmesɪdʒ/",
+      "pron": "take /eɪk/، والـ a قبل message /ə/ خفيفة.",
+      "grammar": "take a message تعبير ثابت، عكس leave.",
+      "usage": "مع سكرتير أو زميل بيرد على تليفون حد تاني.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-017",
+      "en": "Please tell him I called.",
+      "ar": "قوله إني كلمته.",
+      "ipa": "/pliz tel hɪm aɪ kɔld/",
+      "pron": "tell الـ ll /l/ واحدة، و called الـ ed /d/.",
+      "grammar": "tell + شخص + جملة: الفعل بياخد مفعولين.",
+      "usage": "لما تسيب رسالة مع حد.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-018",
+      "en": "I am calling about the job advertisement.",
+      "ar": "بتصل بخصوص إعلان الوظيفة.",
+      "ipa": "/aɪ æm ˈkɔlɪŋ əˈbaʊt ðə dʒɑb ədˈvɝtɪsmənt/",
+      "pron": "advertisement الضغط على ver، والـ s في النص /tɪs/ سريعة.",
+      "grammar": "call about + موضوع: حرف الجر about.",
+      "usage": "أول جملة في مكالمة شغل رسمية.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-019",
+      "en": "I am calling to confirm my appointment.",
+      "ar": "بتصل أأكد الميعاد.",
+      "ipa": "/aɪ æm ˈkɔlɪŋ tu kənˈfɝm maɪ əˈpɔɪntmənt/",
+      "pron": "confirm الضغط على firm، والـ appointment الضغط على point.",
+      "grammar": "call to + مصدر: بيحدد سبب المكالمة.",
+      "usage": "مع عيادة أو شركة قبل الميعاد.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-020",
+      "en": "I am returning your call.",
+      "ar": "برد على مكالمتك.",
+      "ipa": "/aɪ æm rɪˈtɝnɪŋ jɔr kɔl/",
+      "pron": "returning الضغط على turn، والـ r في الأول واضحة.",
+      "grammar": "return + مفعول: فعل مباشر.",
+      "usage": "لما حد يتصل بيك ويسيب رسالة.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-021",
+      "en": "Could you transfer me to the manager?",
+      "ar": "ممكن تحولني للمدير؟",
+      "ipa": "/kʊd ju trænsˈfɝ mi tu ðə ˈmænɪdʒər/",
+      "pron": "transfer كفعل الضغط على fer، و manager الـ g /dʒ/.",
+      "grammar": "transfer + شخص + to + شخص: حرف الجر to.",
+      "usage": "في مكالمة خدمة عملاء.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-022",
+      "en": "I am sorry, he is not available right now.",
+      "ar": "آسف، مش موجود دلوقتي.",
+      "ipa": "/aɪ æm ˈsɑri hi ɪz nɑt əˈveɪləbl raɪt naʊ/",
+      "pron": "available الضغط على vail، و right الـ gh ساكتة.",
+      "grammar": "not available صفة منفية، ألطف من he is out.",
+      "usage": "رد سكرتير أو زميل، رسمي ومهذب.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-023",
+      "en": "When is a good time to call?",
+      "ar": "إمتى الوقت المناسب أكلم؟",
+      "ipa": "/wen ɪz ə ɡʊd taɪm tu kɔl/",
+      "pron": "good الـ oo /ʊ/ قصيرة مش /u/ طويلة.",
+      "grammar": "When is + اسم: سؤال عن وقت.",
+      "usage": "في مكالمة شغل، لما الطرف التاني مشغول.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-024",
+      "en": "My battery is almost dead.",
+      "ar": "البطارية هتفصل.",
+      "ipa": "/maɪ ˈbætəri ɪz ˈɔlmoʊst ded/",
+      "pron": "battery الضغط على bat، والـ tt خفيفة شبه d.",
+      "grammar": "almost ظرف بيعدّل الصفة dead.",
+      "usage": "قبل ما المكالمة تقطع، بتاعتذر مسبقاً.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-025",
+      "en": "We got cut off.",
+      "ar": "المكالمة اتقطعت.",
+      "ipa": "/wi ɡɑt kʌt ɑf/",
+      "pron": "cut off فعل مركب، والـ tt و off بيتوصلوا بسرعة.",
+      "grammar": "get cut off: تعبير ثابت في المكالمات.",
+      "usage": "لما تكلم حد تاني بعد ما الخط قطع.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-026",
+      "en": "Could you repeat the number, please?",
+      "ar": "ممكن تعيد الرقم، لو سمحت؟",
+      "ipa": "/kʊd ju rɪˈpit ðə ˈnʌmbər pliz/",
+      "pron": "repeat الضغط على peat، و number الـ b ساكتة.",
+      "grammar": "repeat + مفعول: فعل مباشر.",
+      "usage": "وانت بتكتب رقم على التليفون.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-027",
+      "en": "Let me check that for you.",
+      "ar": "خليني أتأكد لك.",
+      "ipa": "/let mi tʃek ðæt fər ju/",
+      "pron": "let me بتتقال /lemi/ بسرعة في الكلام الطبيعي.",
+      "grammar": "Let me + مصدر: عرض فعل في اللحظة.",
+      "usage": "في خدمة عملاء، بتبني ثقة.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-028",
+      "en": "I will put you on hold for a moment.",
+      "ar": "هستناك لحظة على الخط.",
+      "ipa": "/aɪl pʊt ju ɑn hoʊld fər ə ˈmoʊmənt/",
+      "pron": "put /pʊt/ مش /put/، و hold الـ l بتتقال.",
+      "grammar": "put + شخص + on hold: تعبير ثابت.",
+      "usage": "في مكالمة شغل، قبل ما تسيب الخط.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-029",
+      "en": "Thank you for calling.",
+      "ar": "شكراً على اتصالك.",
+      "ipa": "/θæŋk ju fər ˈkɔlɪŋ/",
+      "pron": "thank /θ/، و calling /ɔl/ مع /ŋ/.",
+      "grammar": "Thank you for + فعل بـ ing.",
+      "usage": "قفل مكالمة خدمة عملاء، رسمي.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-030",
+      "en": "Goodbye, thanks for your help.",
+      "ar": "سلام، شكراً على مساعدتك.",
+      "ipa": "/ˌɡʊdˈbaɪ θæŋks fər jɔr help/",
+      "pron": "goodbye الضغط على bye، والـ d في النص ساكتة غالباً.",
+      "grammar": "جملة وداع + شكر، كل واحدة لوحدها.",
+      "usage": "آخر مكالمة شغل، بتسيب انطباع كويس.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-031",
+      "en": "Sorry for calling so late.",
+      "ar": "آسف إني اتصلت متأخر.",
+      "ipa": "/ˈsɑri fər ˈkɔlɪŋ soʊ leɪt/",
+      "pron": "late /eɪ/، و so /soʊ/ مش /su/.",
+      "grammar": "Sorry for + فعل بـ ing: اعتذار عن فعل حصل.",
+      "usage": "مكالمة بعد وقت متأخر، أو في الويك إند.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-032",
+      "en": "Is this a good time to talk?",
+      "ar": "الوقت مناسب نتكلم؟",
+      "ipa": "/ɪz ðɪs ə ɡʊd taɪm tu tɔk/",
+      "pron": "talk الـ al /ɔ/ والـ l ساكتة، فبتتقال /tɔk/.",
+      "grammar": "Is this + اسم: سؤال تأكيد.",
+      "usage": "قبل ما تدخل في موضوع طويل.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-033",
+      "en": "I will send you the details by message.",
+      "ar": "هبعتلك التفاصيل في رسالة.",
+      "ipa": "/aɪl send ju ðə ˈditeɪlz baɪ ˈmesɪdʒ/",
+      "pron": "details الضغط على de، و by /baɪ/ مش /bi/.",
+      "grammar": "send + شخص + شيء: الفعل بياخد مفعولين.",
+      "usage": "بعد مكالمة شغل، بدل ما تطول على الخط.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-034",
+      "en": "Could you send me that on WhatsApp?",
+      "ar": "ممكن تبعتلي ده على واتساب؟",
+      "ipa": "/kʊd ju send mi ðæt ɑn ˈwɑtsæp/",
+      "pron": "WhatsApp الضغط على Whats، والـ pp في الآخر خفيفة.",
+      "grammar": "send + شخص + شيء + on + تطبيق.",
+      "usage": "في مصر، أنسب من الإيميل في أغلب الحالات.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-035",
+      "en": "Thanks, that is very helpful.",
+      "ar": "شكراً، ده مفيد جداً.",
+      "ipa": "/θæŋks ðæt ɪz ˈveri ˈhelpfl/",
+      "pron": "helpful بتتقال مقطعين /ˈhelpfl/، والـ u ساكتة.",
+      "grammar": "That is + صفة: تعليق على مساعدة.",
+      "usage": "في نهاية مكالمة، للشخص اللي ساعدك.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-036",
+      "en": "Hello, who am I speaking to?",
+      "ar": "أهلاً، مين معايا؟",
+      "ipa": "/həˈloʊ hu æm aɪ ˈspikɪŋ tu/",
+      "pron": "speaking /ˈspikɪŋ/ الضغط على speak.",
+      "grammar": "Who am I speaking to: صيغة رسمية في أول مكالمة.",
+      "usage": "لما ترد على تليفون مش عارف مين المتكلم.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-037",
+      "en": "May I speak to Mr. Hassan, please?",
+      "ar": "ممكن أكلم أ. حسن لو سمحت؟",
+      "ipa": "/meɪ aɪ spik tu ˈmɪstər ˈhæsən pliz/",
+      "pron": "Mr. بتتقال /ˈmɪstər/، والـ r مسموعة.",
+      "grammar": "May I + مصدر: طلب رسمي مهذب.",
+      "usage": "مكالمة شغل أو جهة رسمية.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-038",
+      "en": "This is Mostafa speaking.",
+      "ar": "أنا مصطفى.",
+      "ipa": "/ðɪs ɪz mʊˈstɑfə ˈspikɪŋ/",
+      "pron": "This is في التليفون معناها «أنا»، مش it is.",
+      "grammar": "Speaking جزء ثابت في تعريف نفسك بالتليفون.",
+      "usage": "لما حد يسأل عليك في التليفون.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-039",
+      "en": "Hold on a second, please.",
+      "ar": "استنى لحظة لو سمحت.",
+      "ipa": "/hoʊld ɑn ə ˈsɛkənd pliz/",
+      "pron": "hold /hoʊld/ بـ oʊ.",
+      "grammar": "Hold on: فعل مركب معناه استنى، والـ on ثابتة.",
+      "usage": "لما تحتاج تسأل حد جنبك قبل ما ترد.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-040",
+      "en": "The line is breaking up.",
+      "ar": "الخط بيقطع.",
+      "ipa": "/ðə laɪn ɪz ˈbreɪkɪŋ ʌp/",
+      "pron": "breaking up الضغط على break.",
+      "grammar": "Present continuous لوصف حاصل دلوقتي.",
+      "usage": "لما الصوت يقطع في المكالمة.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-041",
+      "en": "Could you speak up a little?",
+      "ar": "ممكن ترفع صوتك شوية؟",
+      "ipa": "/kʊd ju spik ʌp ə ˈlɪtəl/",
+      "pron": "up /ʌp/ بـ ʌ، والـ t في little بتتقال /d/.",
+      "grammar": "speak up: فعل مركب معناه ارفع صوتك.",
+      "usage": "لما الصوت واطي في المكالمة.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-042",
+      "en": "Can I leave a message for him?",
+      "ar": "ينفع أسيبله رسالة؟",
+      "ipa": "/kæn aɪ liv ə ˈmɛsɪdʒ fər hɪm/",
+      "pron": "leave /liv/ بـ ee طويلة.",
+      "grammar": "leave a message for + شخص: الصيغة الثابتة.",
+      "usage": "لما اللي عايز تكلمه مش موجود.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-043",
+      "en": "Could you ask him to call me back?",
+      "ar": "ممكن تقوله يكلمني تاني؟",
+      "ipa": "/kʊd ju æsk hɪm tu kɔl mi bæk/",
+      "pron": "call me back الضغط على back.",
+      "grammar": "ask + شخص + to + مصدر: الطلب بفعلين.",
+      "usage": "لما تسيب رسالة.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-044",
+      "en": "Sorry, I dialed the wrong number.",
+      "ar": "معلش، أنا اتصلت بالرقم الغلط.",
+      "ipa": "/ˈsɑri aɪ ˈdaɪəld ðə rɔŋ ˈnʌmbər/",
+      "pron": "dialed /ˈdaɪəld/ مقطع واحد تقريباً.",
+      "grammar": "الماضي البسيط لأنه حصل وخلص.",
+      "usage": "لما تكتشف إنك غلطت في الرقم.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-045",
+      "en": "What time is a good time to call?",
+      "ar": "إمتى الوقت المناسب أتصل فيه؟",
+      "ipa": "/wʌt taɪm ɪz ə ɡʊd taɪm tu kɔl/",
+      "pron": "good time الضغط على good.",
+      "grammar": "a good time to + مصدر: التوقيت المناسب لفعل.",
+      "usage": "لما تحدد مكالمة شغل مع حد.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-046",
+      "en": "I'm calling about the invoice we discussed.",
+      "ar": "أنا بتصل بخصوص الفاتورة اللي اتكلمنا فيها.",
+      "ipa": "/aɪm ˈkɔlɪŋ əˈbaʊt ði ˈɪnvɔɪs wi dɪˈskʌst/",
+      "pron": "invoice /ˈɪnvɔɪs/ الضغط على in.",
+      "grammar": "calling about + موضوع: سبب المكالمة في جملة.",
+      "usage": "أول جملة في مكالمة شغل.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-047",
+      "en": "Let me repeat that to make sure.",
+      "ar": "خليني أكررها للتأكد.",
+      "ipa": "/lɛt mi rɪˈpit ðæt tu meɪk ʃʊr/",
+      "pron": "repeat /rɪˈpit/ الضغط على peat.",
+      "grammar": "Let me + مصدر: صيغة تأخذ الإذن لنفسك.",
+      "usage": "لما تاخد رقم أو عنوان على التليفون.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-048",
+      "en": "Can you spell that for me?",
+      "ar": "ممكن تقولهالي حرف حرف؟",
+      "ipa": "/kæn ju spɛl ðæt fər mi/",
+      "pron": "spell /spɛl/ بـ ɛ قصيرة.",
+      "grammar": "spell: معناها تهجّى الحروف، والفعل بعده مفعول مباشر.",
+      "usage": "لما حد يقولك اسم أو إيميل غريب.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-049",
+      "en": "Let me write it down.",
+      "ar": "خليني أكتبه.",
+      "ipa": "/lɛt mi raɪt ɪt daʊn/",
+      "pron": "write it down بتتقال موصولة /raɪtɪtdaʊn/.",
+      "grammar": "write down: فعل مركب معناه يسجّل على ورق.",
+      "usage": "وانت بتسجل معلومة في مكالمة.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-050",
+      "en": "I'll send you an email with the details.",
+      "ar": "هبعتلك إيميل بالتفاصيل.",
+      "ipa": "/aɪl sɛnd ju ən ˈimeɪl wɪð ðə dɪˈteɪlz/",
+      "pron": "details /dɪˈteɪlz/ في الأمريكي الضغط على tails.",
+      "grammar": "send + شخص + شيء: ترتيب المفعولين.",
+      "usage": "لما تقفل مكالمة شغل.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-051",
+      "en": "Can we do this over the phone?",
+      "ar": "ينفع نعمل ده على التليفون؟",
+      "ipa": "/kæn wi du ðɪs ˈoʊvər ðə foʊn/",
+      "pron": "over /ˈoʊvər/ بـ oʊ.",
+      "grammar": "over the phone: تعبير ثابت معناه من غير مقابلة.",
+      "usage": "لما حد يطلب تقابلوه وانتَ عايز تختصر.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-052",
+      "en": "I'll put you on hold for a moment.",
+      "ar": "هخليك على الانتظار لحظة.",
+      "ipa": "/aɪl pʊt ju ɑn hoʊld fər ə ˈmoʊmənt/",
+      "pron": "moment /ˈmoʊmənt/ الضغط على mo.",
+      "grammar": "put someone on hold: تعبير ثابت في التليفون.",
+      "usage": "في شغل خدمة العملاء.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-053",
+      "en": "The call dropped.",
+      "ar": "المكالمة قطعت.",
+      "ipa": "/ðə kɔl drɑpt/",
+      "pron": "dropped /drɑpt/ بـ ɑ و p و t في الآخر.",
+      "grammar": "drop في التليفون معناها المكالمة تتقطع فجأة.",
+      "usage": "لما ترجع تكلم حد بعد قطع.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-054",
+      "en": "My battery died, sorry.",
+      "ar": "البطارية خلصت، آسف.",
+      "ipa": "/maɪ ˈbætəri daɪd ˈsɑri/",
+      "pron": "battery /ˈbætəri/ الضغط على bat.",
+      "grammar": "die عن البطارية: بتتقال died مش finished.",
+      "usage": "تفسير إنك قفلت المكالمة فجأة.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-055",
+      "en": "Can you send me that on WhatsApp?",
+      "ar": "ممكن تبعتلي ده على واتساب؟",
+      "ipa": "/kæn ju sɛnd mi ðæt ɑn ˈwʌtsæp/",
+      "pron": "WhatsApp الضغط على Whats.",
+      "grammar": "on + تطبيق: حرف الجر مع التطبيقات.",
+      "usage": "لما تحتاج صورة أو ملف بسرعة.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-056",
+      "en": "I'll text you the address.",
+      "ar": "هبعتلك العنوان رسالة.",
+      "ipa": "/aɪl tɛkst ju ði əˈdrɛs/",
+      "pron": "text /tɛkst/ بـ cluster في الآخر، والضغط على text.",
+      "grammar": "text كفعل معناها تبعت رسالة نصية.",
+      "usage": "لما حد محتاج عنوان وانت في الطريق.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-057",
+      "en": "Sorry, you're breaking up. Can I call you on a landline?",
+      "ar": "معلش الصوت بيقطع. ممكن أكلمك على الأرضي؟",
+      "ipa": "/ˈsɑri jʊr ˈbreɪkɪŋ ʌp kæn aɪ kɔl ju ɑn ə ˈlændlaɪn/",
+      "pron": "landline /ˈlændlaɪn/ الضغط على land.",
+      "grammar": "breaking up حاصل دلوقتي، فالمضارع المستمر.",
+      "usage": "لما مكالمة الموبايل تبقى سيئة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-058",
+      "en": "Who's calling, please?",
+      "ar": "مين المتكلم لو سمحت؟",
+      "ipa": "/huz ˈkɔlɪŋ pliz/",
+      "pron": "calling /ˈkɔlɪŋ/ الضغط على call.",
+      "grammar": "Who's calling: صيغة مختصرة للسؤال عن المتكلم.",
+      "usage": "لما ترد على تليفون شغل.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-059",
+      "en": "I'm returning your call.",
+      "ar": "أنا برد على مكالمتك.",
+      "ipa": "/aɪm rɪˈtɜrnɪŋ jʊr kɔl/",
+      "pron": "returning /rɪˈtɜrnɪŋ/ الضغط على turn.",
+      "grammar": "return a call: تعبير ثابت معناه تعاود الاتصال بحد كلمك.",
+      "usage": "أول جملة لما تكلم حد كلمك وانت مش موجود.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-060",
+      "en": "Could you transfer me to accounting?",
+      "ar": "ممكن تحولني للمحاسبة؟",
+      "ipa": "/kʊd ju trænsˈfɜr mi tu əˈkaʊntɪŋ/",
+      "pron": "transfer /trænsˈfɜr/ الضغط على fer.",
+      "grammar": "transfer + شخص + to + قسم: تحويل المكالمة.",
+      "usage": "لما تتصل بشركة كبيرة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-061",
+      "en": "I'll wait on the line.",
+      "ar": "هستنى على الخط.",
+      "ipa": "/aɪl weɪt ɑn ðə laɪn/",
+      "pron": "wait /weɪt/، والضغط على line.",
+      "grammar": "on the line: تعبير ثابت معناه على المكالمة.",
+      "usage": "لما يقولك استنى لحظة.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-062",
+      "en": "Thanks for calling. Have a good day.",
+      "ar": "شكراً على اتصالك. يوم سعيد.",
+      "ipa": "/θæŋks fər ˈkɔlɪŋ hæv ə ɡʊd deɪ/",
+      "pron": "calling الضغط على call، و day /deɪ/.",
+      "grammar": "Thanks for + ing: الشكر على فعل حصل.",
+      "usage": "قفل مكالمة خدمة عملاء.",
+      "level": "A1"
+    },
+    {
+      "id": "phone-063",
+      "en": "The number you have dialed is busy.",
+      "ar": "الرقم اللي بتتصل بيه مشغول.",
+      "ipa": "/ðə ˈnʌmbər ju hæv ˈdaɪəld ɪz ˈbɪzi/",
+      "pron": "busy /ˈbɪzi/ بـ i قصيرة زي «بِزي».",
+      "grammar": "الرسالة دي بتيجي مسجلة من الشبكة، مبنية على المضارع التام.",
+      "usage": "لما تسمع الرسالة المسجلة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-064",
+      "en": "Can I call you later? I'm in a meeting.",
+      "ar": "أكلمك بعدين؟ أنا في اجتماع.",
+      "ipa": "/kæn aɪ kɔl ju ˈleɪtər aɪm ɪn ə ˈmitɪŋ/",
+      "pron": "meeting /ˈmitɪŋ/ الضغط على meet.",
+      "grammar": "in a meeting: تعبير ثابت مع in مش at.",
+      "usage": "لما حد يكلمك في وقت مش مناسب.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-065",
+      "en": "Let me check and get back to you.",
+      "ar": "خليني أراجع وأرد عليك.",
+      "ipa": "/lɛt mi tʃɛk ænd ɡɛt bæk tu ju/",
+      "pron": "check /tʃɛk/ بـ tʃ زي «تش».",
+      "grammar": "get back to someone: فعل مركب معناه يرد بعدين.",
+      "usage": "لما تحتاج معلومة مش عندك.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-066",
+      "en": "Could you repeat the last part?",
+      "ar": "ممكن تعيد الجزء الأخير؟",
+      "ipa": "/kʊd ju rɪˈpit ðə læst pɑrt/",
+      "pron": "part /pɑrt/ بـ ɑ و r.",
+      "grammar": "the last + اسم: آخر جزء في تسلسل.",
+      "usage": "لما يفوتك جزء من الكلام.",
+      "level": "A2"
+    },
+    {
+      "id": "phone-067",
+      "en": "I'll send a voice note instead.",
+      "ar": "هبعتلك فويس نوت بدل كده.",
+      "ipa": "/aɪl sɛnd ə vɔɪs noʊt ɪnˈstɛd/",
+      "pron": "instead /ɪnˈstɛd/ الضغط على stead.",
+      "grammar": "instead في الآخر معناها بدل.",
+      "usage": "لما الكلام في التليفون يبقى صعب.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-068",
+      "en": "Sorry, your voice keeps cutting out.",
+      "ar": "آسف، صوتك بيقطع كل شوية.",
+      "ipa": "/ˈsɑri jɔr vɔɪs kips ˈkʌtɪŋ aʊt/",
+      "pron": "voice /vɔɪs/؛ cutting out بتتلزق.",
+      "grammar": "keep + ing = بيفضل.",
+      "usage": "مكالمة وحشة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-069",
+      "en": "I'm calling about my appointment tomorrow.",
+      "ar": "بكلم بخصوص ميعادي بكرة.",
+      "ipa": "/aɪm ˈkɔlɪŋ əˈbaʊt maɪ əˈpɔɪntmənt təˈmɑroʊ/",
+      "pron": "appointment الضغط على POINT.",
+      "grammar": "call about = يكلم بخصوص.",
+      "usage": "تأكيد ميعاد.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-070",
+      "en": "Could you speak a little louder?",
+      "ar": "ممكن ترفع صوتك شوية؟",
+      "ipa": "/kʊd ju spik ə ˈlɪtəl ˈlaʊdɚ/",
+      "pron": "louder /ˈlaʊdɚ/؛ little /ˈlɪtəl/.",
+      "grammar": "could you + فعل للمجاملة.",
+      "usage": "صوت واطي.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-071",
+      "en": "Let me put you on speaker.",
+      "ar": "خليني أشغّلك على السماعة.",
+      "ipa": "/lɛt mi pʊt ju ɑn ˈspikɚ/",
+      "pron": "speaker /ˈspikɚ/؛ put /pʊt/.",
+      "grammar": "let me + فعل.",
+      "usage": "في البيت أو المكتب.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-072",
+      "en": "I think we got disconnected.",
+      "ar": "أظن الخط قطع.",
+      "ipa": "/aɪ θɪŋk wi ɡɑt ˌdɪskəˈnɛktɪd/",
+      "pron": "disconnected /ˌdɪskəˈnɛktɪd/ الضغط على NEK.",
+      "grammar": "get + صفة = حصل.",
+      "usage": "بعد ما الخط يقطع.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-073",
+      "en": "I'll call you right back.",
+      "ar": "هكلمك تاني حالاً.",
+      "ipa": "/aɪl kɔl ju raɪt bæk/",
+      "pron": "right back بتتلزق.",
+      "grammar": "will للمستقبل القريب.",
+      "usage": "لما الخط يقطع.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-074",
+      "en": "Can I leave a message for her?",
+      "ar": "ممكن أسيب لها رسالة؟",
+      "ipa": "/kæn aɪ liv ə ˈmɛsɪdʒ fɚ hɚ/",
+      "pron": "message /ˈmɛsɪdʒ/؛ leave /liv/.",
+      "grammar": "leave a message for + شخص.",
+      "usage": "سكرتارية.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-075",
+      "en": "What's the best number to reach you?",
+      "ar": "إيه أحسن رقم أكلمك عليه؟",
+      "ipa": "/wʌts ðə bɛst ˈnʌmbɚ tə ritʃ ju/",
+      "pron": "reach /ritʃ/ فيها /tʃ/.",
+      "grammar": "to + مصدر = عشان.",
+      "usage": "تأكيد رقم.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-076",
+      "en": "I've been trying to reach you all morning.",
+      "ar": "بحاول أوصلك من الصبح.",
+      "ipa": "/aɪv bɪn ˈtraɪɪŋ tə ritʃ ju ɔl ˈmɔrnɪŋ/",
+      "pron": "trying /ˈtraɪɪŋ/؛ morning /ˈmɔrnɪŋ/.",
+      "grammar": "have been + ing للمدة.",
+      "usage": "متابعة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-077",
+      "en": "Your phone is going straight to voicemail.",
+      "ar": "تليفونك بيروح على الفويس ميل على طول.",
+      "ipa": "/jɔr foʊn ɪz ˈɡoʊɪŋ streɪt tə ˈvɔɪsmeɪl/",
+      "pron": "straight /streɪt/؛ voicemail /ˈvɔɪsmeɪl/.",
+      "grammar": "go straight to = يروح على طول.",
+      "usage": "تليفون مقفول.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-078",
+      "en": "Hold on, I'm writing it down.",
+      "ar": "استنى، بكتب.",
+      "ipa": "/hoʊld ɑn aɪm ˈraɪtɪŋ ɪt daʊn/",
+      "pron": "hold on بتتلزق؛ writing /ˈraɪtɪŋ/.",
+      "grammar": "present continuous مع I'm.",
+      "usage": "بتاخد بيانات.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-079",
+      "en": "Could you say the last bit again?",
+      "ar": "ممكن تقول الجزء الأخير تاني؟",
+      "ipa": "/kʊd ju seɪ ðə læst bɪt əˈɡɛn/",
+      "pron": "bit /bɪt/؛ again /əˈɡɛn/.",
+      "grammar": "say + شيء + again.",
+      "usage": "مش سامع.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-080",
+      "en": "Sorry, this is not the number I wanted.",
+      "ar": "آسف، ده مش الرقم اللي كنت عايزه.",
+      "ipa": "/ˈsɑri ðɪs ɪz nɑt ðə ˈnʌmbɚ aɪ ˈwɑntɪd/",
+      "pron": "wanted /ˈwɑntɪd/؛ number /ˈnʌmbɚ/.",
+      "grammar": "the + اسم + I wanted.",
+      "usage": "رقم غلط.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-081",
+      "en": "Are you free to talk for a minute?",
+      "ar": "عندك دقيقة نتكلم؟",
+      "ipa": "/ɚ ju fri tə tɔk fɚ ə ˈmɪnɪt/",
+      "pron": "free /fri/؛ minute /ˈmɪnɪt/.",
+      "grammar": "are you + صفة.",
+      "usage": "قبل مكالمة طويلة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-082",
+      "en": "The battery died on my phone.",
+      "ar": "البطارية نامت في التليفون.",
+      "ipa": "/ðə ˈbætɚi daɪd ɑn maɪ foʊn/",
+      "pron": "battery /ˈbætɚi/؛ died /daɪd/.",
+      "grammar": "die = يقف/ينام.",
+      "usage": "مشكلة تليفون.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-083",
+      "en": "My signal is really weak here.",
+      "ar": "الشبكة ضعيفة أوي هنا.",
+      "ipa": "/maɪ ˈsɪɡnəl ɪz ˈrɪli wik hir/",
+      "pron": "signal /ˈsɪɡnəl/؛ weak /wik/.",
+      "grammar": "is + صفة + مكان.",
+      "usage": "مكان شبكته وحشة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-084",
+      "en": "Can you text me the address?",
+      "ar": "ممكن تبعتلي العنوان رسالة؟",
+      "ipa": "/kæn ju tɛkst mi ði ˈædrɛs/",
+      "pron": "text /tɛkst/؛ address /ˈædrɛs/.",
+      "grammar": "text + شخص + شيء.",
+      "usage": "بدل ما تكتب.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-085",
+      "en": "I missed a call from this number.",
+      "ar": "فاتني كول من الرقم ده.",
+      "ipa": "/aɪ mɪst ə kɔl frəm ðɪs ˈnʌmbɚ/",
+      "pron": "missed /mɪst/؛ call /kɔl/.",
+      "grammar": "miss a call = يفوته كول.",
+      "usage": "لما ترجع رقم.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-086",
+      "en": "Please don't hang up, I'm almost done.",
+      "ar": "متقفلش، خلصت حالاً.",
+      "ipa": "/pliz doʊnt hæŋ ʌp aɪm ˈɔlmoʊst dʌn/",
+      "pron": "hang up بتتلزق؛ almost /ˈɔlmoʊst/.",
+      "grammar": "don't + فعل = نهي.",
+      "usage": "قبل ما حد يقفل.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-087",
+      "en": "I'll transfer you to the right department.",
+      "ar": "هحوّلك للقسم المظبوط.",
+      "ipa": "/aɪl trænsˈfɝ ju tə ðə raɪt dɪˈpɑrtmənt/",
+      "pron": "transfer الضغط على FER.",
+      "grammar": "transfer + شخص + to.",
+      "usage": "خدمة عملاء.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-088",
+      "en": "The call dropped twice.",
+      "ar": "الكول قطع مرتين.",
+      "ipa": "/ðə kɔl drɑpt twaɪs/",
+      "pron": "dropped /drɑpt/؛ twice /twaɪs/.",
+      "grammar": "past simple + twice.",
+      "usage": "خط بيقطع.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-089",
+      "en": "I'd like to book a table over the phone.",
+      "ar": "عايز أحجز ترابيزة على التليفون.",
+      "ipa": "/aɪd laɪk tə bʊk ə ˈteɪbəl ˈoʊvɚ ðə foʊn/",
+      "pron": "book /bʊk/؛ over the phone بتتلزق.",
+      "grammar": "I'd like to + مصدر.",
+      "usage": "حجز بالتليفون.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-090",
+      "en": "May I ask who is calling?",
+      "ar": "ممكن أعرف مين اللي بيكلم؟",
+      "ipa": "/meɪ aɪ æsk hu ɪz ˈkɔlɪŋ/",
+      "pron": "calling /ˈkɔlɪŋ/؛ may /meɪ/.",
+      "grammar": "may I + مصدر للمجاملة.",
+      "usage": "أول المكالمة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-091",
+      "en": "I hope I did not wake you up.",
+      "ar": "أتمنى مكنتش صحيتك.",
+      "ipa": "/aɪ hoʊp aɪ ˈdɪdənt weɪk ju ʌp/",
+      "pron": "did not /ˈdɪdənt/؛ wake up بتتلزق.",
+      "grammar": "hope + جملة.",
+      "usage": "مكالمة بالليل.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-092",
+      "en": "I'll wait while you check.",
+      "ar": "هستنى لحد ما تبص.",
+      "ipa": "/aɪl weɪt waɪl ju tʃɛk/",
+      "pron": "while /waɪl/ فيها /aɪ/.",
+      "grammar": "while + جملة.",
+      "usage": "وإنت على الخط.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-093",
+      "en": "That line is busy right now.",
+      "ar": "الخط ده مشغول دلوقتي.",
+      "ipa": "/ðæt laɪn ɪz ˈbɪzi raɪt naʊ/",
+      "pron": "busy /ˈbɪzi/؛ right now بتتلزق.",
+      "grammar": "is + صفة + وقت.",
+      "usage": "الخط مشغول.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-094",
+      "en": "Can you put me through to the manager?",
+      "ar": "ممكن تحوّلني للمدير؟",
+      "ipa": "/kæn ju pʊt mi θru tə ðə ˈmænɪdʒɚ/",
+      "pron": "through /θru/ فيها /θ/.",
+      "grammar": "put someone through = يحوّل.",
+      "usage": "تصعيد.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-095",
+      "en": "I'm on my way, I'll call when I arrive.",
+      "ar": "أنا في السكة، هكلمك لما أوصل.",
+      "ipa": "/aɪm ɑn maɪ weɪ aɪl kɔl wɛn aɪ əˈraɪv/",
+      "pron": "arrive /əˈraɪv/؛ on my way بتتلزق.",
+      "grammar": "when + present simple للمستقبل.",
+      "usage": "تأخير.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-096",
+      "en": "There's a lot of background noise.",
+      "ar": "فيه دوشة كتير في الخلفية.",
+      "ipa": "/ðɛrz ə lɑt əv ˈbækɡraʊnd nɔɪz/",
+      "pron": "background /ˈbækɡraʊnd/؛ noise /nɔɪz/.",
+      "grammar": "there's + اسم.",
+      "usage": "مكالمة من مكان زحمة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-097",
+      "en": "Let me read that back to you.",
+      "ar": "خليني أقراه عليك تاني.",
+      "ipa": "/lɛt mi rid ðæt bæk tə ju/",
+      "pron": "read /rid/؛ back /bæk/.",
+      "grammar": "read back = يقرا للتأكيد.",
+      "usage": "تأكيد بيانات.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-098",
+      "en": "I will send it as a voice note.",
+      "ar": "هبعتهالك فويس نوت.",
+      "ipa": "/aɪl sɛnd ɪt æz ə vɔɪs noʊt/",
+      "pron": "voice /vɔɪs/؛ note /noʊt/.",
+      "grammar": "send + شيء + as.",
+      "usage": "بدل مكالمة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-099",
+      "en": "Your mailbox is full.",
+      "ar": "صندوق رسايلك مليان.",
+      "ipa": "/jɔr ˈmeɪlbɑks ɪz fʊl/",
+      "pron": "mailbox /ˈmeɪlbɑks/؛ full /fʊl/.",
+      "grammar": "is + صفة.",
+      "usage": "مش قادر تسيب رسالة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-100",
+      "en": "We kept getting cut off.",
+      "ar": "كل شوية الخط بيقطع.",
+      "ipa": "/wi kɛpt ˈɡɛtɪŋ kʌt ɔf/",
+      "pron": "kept /kɛpt/؛ cut off بتتلزق.",
+      "grammar": "keep + ing = بيفضل.",
+      "usage": "خط سيء.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-101",
+      "en": "How do you spell your last name?",
+      "ar": "بتتهجّى اسم عيلتك إزاي؟",
+      "ipa": "/haʊ du ju spɛl jɔr læst neɪm/",
+      "pron": "spell /spɛl/؛ name /neɪm/.",
+      "grammar": "how do you + فعل.",
+      "usage": "اسم صعب.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-102",
+      "en": "I'm calling from the bank.",
+      "ar": "بكلم من البنك.",
+      "ipa": "/aɪm ˈkɔlɪŋ frəm ðə bæŋk/",
+      "pron": "bank /bæŋk/ فيها /ŋ/.",
+      "grammar": "from + مكان/جهة.",
+      "usage": "تعريف بنفسك.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-103",
+      "en": "The line was busy for an hour.",
+      "ar": "الخط كان مشغول لمدة ساعة.",
+      "ipa": "/ðə laɪn wəz ˈbɪzi fɚ ən aʊɚ/",
+      "pron": "busy /ˈbɪzi/؛ hour /aʊɚ/.",
+      "grammar": "for + مدة.",
+      "usage": "متابعة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-104",
+      "en": "I'll try again in ten minutes.",
+      "ar": "هجرب تاني بعد عشر دقايق.",
+      "ipa": "/aɪl traɪ əˈɡɛn ɪn tɛn ˈmɪnɪts/",
+      "pron": "try /traɪ/؛ again /əˈɡɛn/.",
+      "grammar": "in + مدة = بعد.",
+      "usage": "إعادة محاولة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-105",
+      "en": "Thanks for picking up.",
+      "ar": "شكراً إنك رديت.",
+      "ipa": "/θæŋks fɚ ˈpɪkɪŋ ʌp/",
+      "pron": "picking up بتتلزق؛ thanks فيها /θ/.",
+      "grammar": "thanks for + ing.",
+      "usage": "أول المكالمة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-106",
+      "en": "My phone was on silent.",
+      "ar": "التليفون كان صامت.",
+      "ipa": "/maɪ foʊn wəz ɑn ˈsaɪlənt/",
+      "pron": "silent الضغط على SI.",
+      "grammar": "on + وضع.",
+      "usage": "اعتذار عن عدم الرد.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-107",
+      "en": "Can I call you on video instead?",
+      "ar": "ممكن أكلمك فيديو بدالها؟",
+      "ipa": "/kæn aɪ kɔl ju ɑn ˈvɪdioʊ ɪnˈstɛd/",
+      "pron": "video /ˈvɪdioʊ/؛ instead /ɪnˈstɛd/.",
+      "grammar": "on video = بالفيديو.",
+      "usage": "اقتراح بديل.",
+      "level": "B1"
+    }
+  ]
 }

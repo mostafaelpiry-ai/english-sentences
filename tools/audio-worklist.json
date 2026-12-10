@@ -10348,5 +10348,205 @@
   "id": "complaints-105",
   "topic": "complaints",
   "text": "Thanks for sorting it out so quickly."
+ },
+ {
+  "id": "phone-068",
+  "topic": "phone",
+  "text": "Sorry, your voice keeps cutting out."
+ },
+ {
+  "id": "phone-069",
+  "topic": "phone",
+  "text": "I'm calling about my appointment tomorrow."
+ },
+ {
+  "id": "phone-070",
+  "topic": "phone",
+  "text": "Could you speak a little louder?"
+ },
+ {
+  "id": "phone-071",
+  "topic": "phone",
+  "text": "Let me put you on speaker."
+ },
+ {
+  "id": "phone-072",
+  "topic": "phone",
+  "text": "I think we got disconnected."
+ },
+ {
+  "id": "phone-073",
+  "topic": "phone",
+  "text": "I'll call you right back."
+ },
+ {
+  "id": "phone-074",
+  "topic": "phone",
+  "text": "Can I leave a message for her?"
+ },
+ {
+  "id": "phone-075",
+  "topic": "phone",
+  "text": "What's the best number to reach you?"
+ },
+ {
+  "id": "phone-076",
+  "topic": "phone",
+  "text": "I've been trying to reach you all morning."
+ },
+ {
+  "id": "phone-077",
+  "topic": "phone",
+  "text": "Your phone is going straight to voicemail."
+ },
+ {
+  "id": "phone-078",
+  "topic": "phone",
+  "text": "Hold on, I'm writing it down."
+ },
+ {
+  "id": "phone-079",
+  "topic": "phone",
+  "text": "Could you say the last bit again?"
+ },
+ {
+  "id": "phone-080",
+  "topic": "phone",
+  "text": "Sorry, this is not the number I wanted."
+ },
+ {
+  "id": "phone-081",
+  "topic": "phone",
+  "text": "Are you free to talk for a minute?"
+ },
+ {
+  "id": "phone-082",
+  "topic": "phone",
+  "text": "The battery died on my phone."
+ },
+ {
+  "id": "phone-083",
+  "topic": "phone",
+  "text": "My signal is really weak here."
+ },
+ {
+  "id": "phone-084",
+  "topic": "phone",
+  "text": "Can you text me the address?"
+ },
+ {
+  "id": "phone-085",
+  "topic": "phone",
+  "text": "I missed a call from this number."
+ },
+ {
+  "id": "phone-086",
+  "topic": "phone",
+  "text": "Please don't hang up, I'm almost done."
+ },
+ {
+  "id": "phone-087",
+  "topic": "phone",
+  "text": "I'll transfer you to the right department."
+ },
+ {
+  "id": "phone-088",
+  "topic": "phone",
+  "text": "The call dropped twice."
+ },
+ {
+  "id": "phone-089",
+  "topic": "phone",
+  "text": "I'd like to book a table over the phone."
+ },
+ {
+  "id": "phone-090",
+  "topic": "phone",
+  "text": "May I ask who is calling?"
+ },
+ {
+  "id": "phone-091",
+  "topic": "phone",
+  "text": "I hope I did not wake you up."
+ },
+ {
+  "id": "phone-092",
+  "topic": "phone",
+  "text": "I'll wait while you check."
+ },
+ {
+  "id": "phone-093",
+  "topic": "phone",
+  "text": "That line is busy right now."
+ },
+ {
+  "id": "phone-094",
+  "topic": "phone",
+  "text": "Can you put me through to the manager?"
+ },
+ {
+  "id": "phone-095",
+  "topic": "phone",
+  "text": "I'm on my way, I'll call when I arrive."
+ },
+ {
+  "id": "phone-096",
+  "topic": "phone",
+  "text": "There's a lot of background noise."
+ },
+ {
+  "id": "phone-097",
+  "topic": "phone",
+  "text": "Let me read that back to you."
+ },
+ {
+  "id": "phone-098",
+  "topic": "phone",
+  "text": "I will send it as a voice note."
+ },
+ {
+  "id": "phone-099",
+  "topic": "phone",
+  "text": "Your mailbox is full."
+ },
+ {
+  "id": "phone-100",
+  "topic": "phone",
+  "text": "We kept getting cut off."
+ },
+ {
+  "id": "phone-101",
+  "topic": "phone",
+  "text": "How do you spell your last name?"
+ },
+ {
+  "id": "phone-102",
+  "topic": "phone",
+  "text": "I'm calling from the bank."
+ },
+ {
+  "id": "phone-103",
+  "topic": "phone",
+  "text": "The line was busy for an hour."
+ },
+ {
+  "id": "phone-104",
+  "topic": "phone",
+  "text": "I'll try again in ten minutes."
+ },
+ {
+  "id": "phone-105",
+  "topic": "phone",
+  "text": "Thanks for picking up."
+ },
+ {
+  "id": "phone-106",
+  "topic": "phone",
+  "text": "My phone was on silent."
+ },
+ {
+  "id": "phone-107",
+  "topic": "phone",
+  "text": "Can I call you on video instead?"
  }
 ]

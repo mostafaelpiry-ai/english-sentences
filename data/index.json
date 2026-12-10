@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2070,
+  "total": 2110,
   "topics": [
     {
       "id": "greetings",
@@ -123,11 +123,11 @@
       "titleEn": "Phone calls",
       "icon": "📞",
       "file": "data/phone.json",
-      "count": 67,
+      "count": 107,
       "levels": {
         "A2": 34,
         "A1": 23,
-        "B1": 10
+        "B1": 50
       }
     },
     {
