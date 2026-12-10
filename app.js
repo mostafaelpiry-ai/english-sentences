@@ -549,7 +549,7 @@ function renderHome() {
       <p class="today-line">النهارده: <b id="dueN">${dueToday()}</b> مراجعة · <b id="newN">${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة</p>
       <div class="row streak-row"><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s4.5 4 4.5 8a4.5 4.5 0 0 1-9 0c0-1.6.6-2.8 1.4-3.8"/><path d="M12 21a5 5 0 0 0 5-5c0-2.4-2-4-3-6"/></svg> <b id="streakN">${state.streak.current || 0}</b> يوم ورا بعض</span><span id="goalTxt">${state.streak.todayCount || 0}/${state.streak.goal || 10} النهارده</span></div>
       <div class="bar goal-bar"><i id="goalFill" style="width:${goalPct()}%"></i></div>
-      <p class="batch-note">الدفعة الأولى: ${state.index.length} موضوع و${total} جملة، والباقي بيتضاف على دفعات.</p>
+      <p class="batch-note">الدفعة الأولى: ${state.index.filter(t => t.id !== 'mine').length} موضوع و${total} جملة، والباقي بيتضاف على دفعات.</p>
       ${journeyLine()}
     </div>
     <div class="searchbox">
