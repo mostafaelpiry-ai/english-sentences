@@ -10,12 +10,16 @@ const ICONS = {
   restaurant: '🍽️', shopping: '🛍️', money: '🏦', doctor: '🩺', phone: '📞',
   work: '💼', directions: '🧭', emergency: '🚨', feelings: '💬', complaints: '😤',
   time: '🕒', family: '👨‍👩‍👧', numbers: '🔢', weather: '🌤️', study: '📚',
+  airport: '🛫', transport: '🚌', housing: '🏠', interview: '🗣️', email: '📧',
+  social: '🎉', sports: '⚽', technology: '💻', cooking: '🍳', beauty: '💅',
 };
 
 const files = readdirSync(dataDir).filter(f => f.endsWith('.json') && f !== 'index.json').sort();
 const topics = [];
 for (const file of files) {
   const t = JSON.parse(readFileSync(join(dataDir, file), 'utf8'));
+  // الموضوع الفاضي مش بيظهر في التطبيق لحد ما يبقى فيه جمل
+  if (!(t.sentences || []).length) continue;
   const levels = {};
   for (const s of (t.sentences || [])) {
     if (s && typeof s.level === 'string') levels[s.level] = (levels[s.level] || 0) + 1;
@@ -30,7 +34,8 @@ for (const file of files) {
     levels,
   });
 }
-const ORDER = ['greetings','smalltalk','polite','travel','hotel','restaurant','shopping','money','doctor','phone','work','directions','emergency','feelings','complaints','time','family','numbers','weather','study'];
+const ORDER = ['greetings','smalltalk','polite','travel','hotel','restaurant','shopping','money','doctor','phone','work','directions','emergency','feelings','complaints','time','family','numbers','weather','study',
+  'airport','transport','housing','interview','email','social','sports','technology','cooking','beauty'];
 const rank = id => { const i = ORDER.indexOf(id); return i === -1 ? 999 : i; };
 topics.sort((a, b) => rank(a.id) - rank(b.id) || a.id.localeCompare(b.id));
 const total = topics.reduce((n, t) => n + t.count, 0);
