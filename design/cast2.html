@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كاست الشخصيات الجديد — عيّنة</title>
+<style>
+  :root{--bg:#0e1419;--card:#161f27;--line:#243141;--ink:#eaf2fb;--muted:#9fb0c2;--accent:#3ddc97}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.7 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+  .wrap{max-width:980px;margin:0 auto;padding:18px 14px 60px}
+  h1{font-size:19px;margin:6px 0 2px}
+  h2{font-size:15px;margin:26px 0 10px;color:var(--accent)}
+  p.sub{color:var(--muted);font-size:13px;margin:0 0 12px}
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+  @media (max-width:720px){.grid{grid-template-columns:repeat(2,1fr)}}
+  .cell{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 6px 10px;text-align:center}
+  .cell svg{width:100%;height:auto;max-height:230px;display:block}
+  .cell .lab{font-size:12px;color:var(--muted);margin-top:2px}
+  .demo{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .demo .stage{flex:0 0 210px}
+  .demo .stage svg{width:210px;height:auto;display:block}
+  .demo .side{flex:1 1 260px;min-width:230px}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+  button{background:var(--accent);color:#06231a;border:0;border-radius:12px;padding:10px 16px;font:inherit;font-weight:700;cursor:pointer}
+  button.ghost{background:#22303d;color:var(--ink);font-weight:600}
+  select{background:#22303d;color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:9px 10px;font:inherit}
+  .meter{height:10px;border-radius:99px;background:#22303d;overflow:hidden;margin-top:6px}
+  .meter i{display:block;height:100%;width:0;background:var(--accent);transition:width .05s linear}
+  .hint{font-size:12.5px;color:var(--muted);margin:8px 0 0}
+  code{background:#22303d;border-radius:6px;padding:1px 5px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>ليلى — عيّنة الكاست الجديد</h1>
+  <p class="sub">شخصية كاملة الجسم بأسلوب flat vector، مرسومة SVG جوه الكود، من غير صور خارجية ولا مكتبات. تحت: الخمس حالات + تجربة lip-sync حقيقية على صوت من التطبيق.</p>
+
+  <h2>الخمس حالات</h2>
+  <div class="grid" id="grid"></div>
+
+  <h2>الشفايف بتتحرك على الصوت فعليًا</h2>
+  <div class="demo">
+    <div class="stage" id="stage"></div>
+    <div class="side">
+      <div class="row">
+        <select id="clip"></select>
+        <button id="play">شغّل</button>
+        <button class="ghost" id="stop">وقّف</button>
+      </div>
+      <div class="meter"><i id="bar"></i></div>
+      <p class="hint">الفم بيتقاس من الـwaveform مباشرة (Web Audio API + AnalyserNode على عنصر الـ<code>audio</code>). لما الصوت يقف، الفم بيقفل في نفس اللحظة.</p>
+      <audio id="au" preload="auto"></audio>
+    </div>
+  </div>
+</div>
+<script type="module">
+import { laylaSVG, mountLipSync } from './cast2.js';
+
+const STATES = [['idle','واقفة (idle)'],['happy','مبسوطة (happy)'],['sad','زعلانة (sad)'],['think','بتفكر (think)'],['talk','بتتكلم (talk)']];
+document.getElementById('grid').innerHTML = STATES.map(([s,lab]) =>
+  `<div class="cell">${laylaSVG(s, 's-'+s)}<div class="lab">${lab}</div></div>`).join('');
+
+document.getElementById('stage').innerHTML = laylaSVG('talk', 'demo-cast');
+const svg = document.querySelector('#stage svg');
+const au = document.getElementById('au');
+const bar = document.getElementById('bar');
+
+const CLIPS = [
+  ['../audio/sara/greetings/greetings-001.m4a','Good morning. (سارة)'],
+  ['../audio/sara/market/market-002.m4a','That is too expensive. (سارة)'],
+  ['../audio/adam/work/work-010.m4a','آدم — جملة من الشغل']
+];
+const sel = document.getElementById('clip');
+sel.innerHTML = CLIPS.map(([p,l])=>`<option value="${p}">${l}</option>`).join('');
+au.src = CLIPS[0][0];
+sel.onchange = () => { au.pause(); au.src = sel.value; au.load(); };
+
+const lip = mountLipSync(svg, au);
+document.getElementById('play').onclick = () => { au.currentTime = 0; au.play(); };
+document.getElementById('stop').onclick = () => au.pause();
+
+/* مقياس بسيط جانبًا للمعاينة */
+const AC = window.AudioContext || window.webkitAudioContext;
+let ctx, an, buf, raf;
+function meterStart(){
+  if(!ctx){ ctx = new AC(); const src = ctx.createMediaElementSource(au); an = ctx.createAnalyser(); an.fftSize = 1024; buf = new Uint8Array(an.fftSize); src.connect(an); an.connect(ctx.destination); }
+  if(ctx.state === 'suspended') ctx.resume();
+  if(!raf) raf = requestAnimationFrame(meterLoop);
+}
+function meterLoop(){
+  an.getByteTimeDomainData(buf);
+  let s=0; for(let i=0;i<buf.length;i++){ const x=(buf[i]-128)/128; s+=x*x; }
+  const rms = Math.sqrt(s/buf.length);
+  bar.style.width = Math.min(100, rms*260).toFixed(0)+'%';
+  raf = requestAnimationFrame(meterLoop);
+}
+au.addEventListener('play', meterStart);
+au.addEventListener('ended', ()=>{ bar.style.width='0%'; });
+au.addEventListener('pause', ()=>{ bar.style.width='0%'; });
+</script>
+</body>
+</html>
