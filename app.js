@@ -4,7 +4,7 @@
 const LS = {
   fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
   srs: 'eng6k.srs', streak: 'eng6k.streak', interview: 'eng6k.interview',
-  grammar: 'eng6k.grammar', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors',
+  grammar: 'eng6k.grammar', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge',
 };
 
 const state = {
@@ -34,7 +34,8 @@ const state = {
   red: null,          // قاموس الاختصارات
   errors: [],         // دفتر الغلط: {id, mode, given, correct, at} — آخر 300
   review: { queue: [], i: 0, revealed: false },
-  practice: { mode: 'listen', source: 'review', item: null },
+  practice: { mode: 'listen', source: 'review', item: null, challenge: null },
+  challenge: { day: '', best: 0, last: null, history: [], week: { start: '', count: 0, goal: 30 } },
   expanded: new Set(),
 };
 
@@ -81,6 +82,7 @@ function loadStorage() {
     }
     const mine = JSON.parse(localStorage.getItem(LS.mine) || '[]');
     if (Array.isArray(mine)) state.mine = mine.filter(x => x && typeof x === 'object' && typeof x.en === 'string' && typeof x.ar === 'string' && typeof x.id === 'string').map(x => ({ ...x, source: 'mine' }));
+    chLoad();
     const errs = JSON.parse(localStorage.getItem(LS.errors) || '[]');
     if (Array.isArray(errs)) state.errors = errs.filter(e => e && typeof e === 'object' && typeof e.mode === 'string').slice(0, ERR_CAP);
     const pr = JSON.parse(localStorage.getItem(LS.pron) || '{}');
@@ -416,6 +418,7 @@ function render() {
   if (view === 'pron') return renderPronRoute(parts.slice(1));
   if (view === 'fast') return renderFastRoute(parts.slice(1));
   if (view === 'mistakes') return renderMistakes();
+  if (view === 'challenge') return renderChallenge();
   if (view === 'install') return renderInstall();
   return renderHome();
 }
@@ -446,6 +449,7 @@ function renderHome() {
     <div class="topics" id="topicGrid">${visibleTopics().map(topicCard).join('')}</div>
     ${mineHomeCard()}
     ${grammarHomeCard()}
+    ${chHomeCard()}
     ${mistakesHomeCard()}
     <a class="gram-card" href="#/fast/glossary">
       <span class="gc-icon">🏃</span>
@@ -2459,6 +2463,156 @@ function renderMistakes() {
     location.hash = '#/review';
   };
 }
+/* ---------- تحدي النهارده والأرقام الشخصية ---------- */
+const CH_LEN = 10;
+const CH_MODES = ['listen', 'cloze', 'write', 'order'];
+function chDayKey() { return todayKey(); }
+function chSeed(str) { let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+function chShuffle(arr, seed) {
+  const a = arr.slice();
+  let x = seed || 1;
+  const rnd = () => { x ^= x << 13; x ^= x >>> 17; x ^= x << 5; x >>>= 0; return x / 4294967296; };
+  for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  return a;
+}
+function chLoad() {
+  try {
+    const d = JSON.parse(localStorage.getItem(LS.challenge) || '{}') || {};
+    state.challenge = {
+      day: typeof d.day === 'string' ? d.day : '',
+      best: Number(d.best) || 0,
+      last: d.last && typeof d.last === 'object' ? d.last : null,
+      history: Array.isArray(d.history) ? d.history.slice(0, 30) : [],
+      week: d.week && typeof d.week === 'object' ? d.week : { start: '', count: 0, goal: 30 },
+    };
+  } catch (e) { state.challenge = { day: '', best: 0, last: null, history: [], week: { start: '', count: 0, goal: 30 } }; }
+}
+function chSave() { localStorage.setItem(LS.challenge, JSON.stringify(state.challenge)); }
+function chTodayIds() {
+  const pool = allSentences().filter(s => !isSuspended(s.id) && levelMatch(s));
+  const ids = chShuffle(pool.map(s => s.id), chSeed('eng6k-' + chDayKey())).slice(0, CH_LEN);
+  return ids;
+}
+function chDoneToday() {
+  const c = state.challenge;
+  return c.last && c.last.day === chDayKey();
+}
+function chWeekRoll() {
+  const w = state.challenge.week;
+  const t = chDayKey();
+  const dow = new Date().getDay();
+  const monday = addDays(t, -((dow + 6) % 7));
+  if (!w.start || w.start !== monday) { w.start = monday; w.count = 0; }
+  if (!w.goal) w.goal = 30;
+}
+function chBumpWeek() {
+  chWeekRoll();
+  state.challenge.week.count += 1;
+  chSave();
+}
+function chStart() {
+  state.practice.challenge = { day: chDayKey(), ids: chTodayIds(), i: 0, right: 0, wrong: 0, modes: [], done: false };
+  state.practice.challenge.modes = state.practice.challenge.ids.map((_, k) => CH_MODES[k % CH_MODES.length]);
+  state.practice.item = null;
+  location.hash = '#/practice';
+  render();
+}
+function chActive() { return !!(state.practice.challenge && !state.practice.challenge.done); }
+function chNext() {
+  const c = state.practice.challenge;
+  if (!c) return;
+  c.i += 1;
+  state.practice.item = null;
+  if (c.i >= c.ids.length) {
+    c.done = true;
+    const total = c.right + c.wrong;
+    const acc = total ? Math.round((c.right / total) * 100) : 0;
+    const ch = state.challenge;
+    ch.day = c.day;
+    ch.last = { day: c.day, right: c.right, wrong: c.wrong, acc, at: new Date().toISOString() };
+    ch.history.unshift({ day: c.day, acc, right: c.right, total });
+    ch.history = ch.history.slice(0, 30);
+    if (acc > (ch.best || 0)) ch.best = acc;
+    chSave();
+  }
+  render();
+}
+function chShareText() {
+  const l = state.challenge.last;
+  if (!l) return '';
+  const total = l.right + l.wrong;
+  return `تحدي إنجليزي — ${l.day}\n${l.right}/${total} صح (${l.acc}%)\nأحسن نتيجة: ${state.challenge.best}%\nمن تطبيق جمل إنجليزي`;
+}
+function chResultHTML() {
+  const c = state.practice.challenge;
+  const ch = state.challenge;
+  const total = c.right + c.wrong;
+  const acc = total ? Math.round((c.right / total) * 100) : 0;
+  const isBest = acc > 0 && acc >= (ch.best || 0);
+  return `<div class="ch-card">
+    <p class="ch-kicker">تحدي ${esc(c.day)}</p>
+    <p class="ch-score">${c.right}<span>/${total}</span></p>
+    <p class="ch-acc">${acc}% صح${isBest ? ' · أحسن نتيجة ليك 🎉' : ` · أحسن نتيجة ${ch.best}%`}</p>
+    <div class="ch-bar"><i style="width:${acc}%"></i></div>
+    <pre class="ch-share" id="chShareText">${esc(chShareText())}</pre>
+    <div class="sheet-actions">
+      <button class="btn ghost" id="chCopy">انسخ النتيجة</button>
+      <button class="btn" id="chAgain">تحدي تاني</button>
+    </div>
+    <p class="hint">التحدي بيتغير كل يوم الساعة 12 بالليل. هدف الأسبوع: ${state.challenge.week.count}/${state.challenge.week.goal} جملة.</p>
+  </div>`;
+}
+function chHomeCard() {
+  const ch = state.challenge;
+  chWeekRoll();
+  const done = chDoneToday();
+  const pct = Math.min(100, Math.round((ch.week.count / (ch.week.goal || 30)) * 100));
+  return `<a class="gram-card" href="#/challenge">
+    <span class="gc-icon">🎯</span>
+    <span class="gc-body">
+      <span class="gc-title">تحدي النهارده</span>
+      <span class="gc-sub">${done
+        ? `خلصت بنتيجة ${ch.last.acc}% · أحسن نتيجة ${ch.best}%`
+        : `${CH_LEN} أسئلة مختلطة · أحسن نتيجة ${ch.best || '—'}%`}</span>
+      <span class="ch-week"><span class="ch-week-bar"><i style="width:${pct}%"></i></span>هدف الأسبوع ${ch.week.count}/${ch.week.goal}</span>
+    </span>
+    <span class="gc-arrow">›</span>
+  </a>`;
+}
+function renderChallenge() {
+  setTab('');
+  setHeader('تحدي النهارده', `${CH_LEN} أسئلة مختلطة`, true);
+  const ch = state.challenge;
+  const done = chDoneToday();
+  main.innerHTML = `
+    <div class="ch-hero">
+      <p class="ch-big">${done ? `${ch.last.acc}%` : 'جاهز؟'}</p>
+      <p class="hint">${done
+        ? `نتيجة النهارده: ${ch.last.right}/${ch.last.right + ch.last.wrong} صح. تقدر تعيده براحتك، أحسن نتيجة هي اللي بتتحسب.`
+        : `${CH_LEN} أسئلة من كل الأنواع (سمع · فراغ · كتابة · ترتيب). نفس الأسئلة لكل الناس النهارده.`}</p>
+    </div>
+    <div class="mine-actions">
+      <button class="btn" id="chStartBtn">${done ? 'أعد التحدي' : 'ابدأ التحدي'}</button>
+    </div>
+    <h2 class="sec">أرقامك</h2>
+    <div class="ch-stats">
+      <div class="ch-stat"><b>${ch.best || 0}%</b><span>أحسن نتيجة</span></div>
+      <div class="ch-stat"><b>${ch.history.length}</b><span>تحدي خلصته</span></div>
+      <div class="ch-stat"><b>${ch.week.count}</b><span>جملة الأسبوع</span></div>
+      <div class="ch-stat"><b>${state.streak.current || 0}</b><span>يوم ورا بعض</span></div>
+    </div>
+    ${ch.history.length ? `<h2 class="sec">آخر النتائج</h2>
+      <div class="ch-hist">${ch.history.slice(0, 10).map(h => `<div class="ch-hist-row"><span dir="ltr">${esc(h.day)}</span><b>${h.acc}%</b><span>${h.right}/${h.total}</span></div>`).join('')}</div>` : ''}
+    <p class="sticky-note">التحدي مش امتحان: بيقيس نفسك بنفسك، وكل غلطة بتتسجل في دفتر الغلط لوحدها.</p>`;
+  const b = $('#chStartBtn');
+  if (b) b.onclick = chStart;
+  const copy = $('#chCopy');
+  if (copy) copy.onclick = () => copyText(chShareText());
+}
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); toast('اتنسخت'); }
+  catch (e) { toast('المتصفح مش سامح بالنسخ'); }
+}
 /* ---------- املأ الفراغ (cloze) ---------- */
 const CLOZE_STOP = new Set(("a an the and or but if so to of in on at for with from by as is am are was were be been being it its this that these those " +
   "i you he she we they me him her us them my your his our their do does did not no yes there here what who how when where why which " +
@@ -3028,6 +3182,27 @@ async function practicePool() {
   return pool.length ? pool : allSentences().filter(s => !state.learned.has(s.id) && levelMatch(s));
 }
 async function pickPracticeItem() {
+  const ch = state.practice.challenge;
+  if (ch && !ch.done) {
+    const id = ch.ids[ch.i];
+    const s2 = id ? findSentence(id) : null;
+    if (s2) {
+      const item2 = { id: s2.id, mode: ch.modes[ch.i] || 'listen', answered: false, correct: null, chosen: null, typed: '', result: null };
+      if (item2.mode === 'listen') {
+        const others = shuffle(allSentences().filter(x => x.id !== s2.id)).slice(0, 3);
+        item2.choices = shuffle([{ id: s2.id, ar: s2.ar }, ...others.map(o => ({ id: o.id, ar: o.ar }))]);
+      }
+      if (item2.mode === 'order') item2.words = shuffle(wordsOf(s2.en));
+      if (item2.mode === 'cloze') {
+        item2.cloze = makeCloze(s2);
+        item2.listen = false;
+        item2.choices = item2.cloze ? shuffle([item2.cloze.word, ...clozeDistractors(item2.cloze.norm)]) : [];
+        if (!item2.cloze) item2.mode = 'write';
+      }
+      state.practice.item = item2;
+      return item2;
+    }
+  }
   const pool = await practicePool();
   if (!pool.length) { state.practice.item = null; return null; }
   let s = pool[Math.floor(Math.random() * pool.length)];
@@ -3058,14 +3233,29 @@ async function renderPractice() {
   setHeader('تمرين', 'اختبر نفسك بطرق مختلفة', false);
   setTab('practice');
   const p = state.practice;
+  if (p.challenge && p.challenge.done) {
+    setHeader('نتيجة التحدي', 'تحدي النهارده خلص', false);
+    main.innerHTML = chResultHTML();
+    const copy = $('#chCopy');
+    if (copy) copy.onclick = () => copyText(chShareText());
+    const again = $('#chAgain');
+    if (again) again.onclick = chStart;
+    return;
+  }
+  const chNow = chActive();
   const pool = await practicePool();
-  if (!pool.length) {
+  if (!pool.length && !chNow) {
     main.innerHTML = `<div class="empty"><span class="big">🎯</span>مفيش جمل جاهزة للتمرين${p.source === 'fav' ? ' في المفضلة. علّم نجمة على أي جملة تحبها.' : '.'}</div>`;
     return;
   }
-  if (!p.item || !findSentence(p.item.id) || p.item.mode !== p.mode) await pickPracticeItem();
+  if (!p.item || !findSentence(p.item.id) || (!chNow && p.item.mode !== p.mode)) await pickPracticeItem();
   const item = p.item;
   const s = findSentence(item.id);
+  if (chNow && item.answered && !item.counted) {
+    item.counted = true;
+    if (item.correct) p.challenge.right += 1; else p.challenge.wrong += 1;
+    chBumpWeek();
+  }
   const modeChip = (m, label) => `<button class="chip${p.mode === m ? ' on' : ''}" data-mode="${m}">${label}</button>`;
   const srcChip = (v, label) => `<button class="chip${p.source === v ? ' on' : ''}" data-source="${v}">${label}</button>`;
   let body = '';
@@ -3109,12 +3299,15 @@ async function renderPractice() {
   }
   const feedback = item.answered
     ? `<div class="feedback ${item.correct ? 'ok' : 'bad'}">${item.correct ? 'صح ✓' : 'غلط ✗'} <span dir="ltr">${esc(s.en)}</span></div>
-       <div class="sheet-actions"><button class="btn" id="nextPractice">اللي بعدها ›</button></div>`
+       <div class="sheet-actions"><button class="btn" id="nextPractice">${chNow ? (p.challenge.i + 1 >= p.challenge.ids.length ? 'شوف نتيجتك ›' : 'اللي بعدها ›') : 'اللي بعدها ›'}</button></div>`
     : '';
   main.innerHTML = `
-    <div class="chips">${modeChip('listen', 'اسمع واختار')}${modeChip('order', 'رتّب الكلمات')}${modeChip('write', 'اكتبها')}${modeChip('cloze', 'فراغ')}</div>
+    ${chNow
+      ? `<div class="ch-progress"><span>تحدي النهارده · سؤال ${p.challenge.i + 1} من ${p.challenge.ids.length}</span><span>${p.challenge.right} صح · ${p.challenge.wrong} غلط</span></div>
+         <div class="bar gram-bar"><i style="width:${Math.round((p.challenge.i / p.challenge.ids.length) * 100)}%"></i></div>`
+      : `<div class="chips">${modeChip('listen', 'اسمع واختار')}${modeChip('order', 'رتّب الكلمات')}${modeChip('write', 'اكتبها')}${modeChip('cloze', 'فراغ')}</div>
     <div class="chips"><a class="chip pron-chip" href="#/pron">🎤 تدريب النطق</a><a class="chip pron-chip" href="#/fast">🏃 الكلام السريع</a></div>
-    <div class="chips">${srcChip('review', 'من المراجعة')}${srcChip('fav', 'من المفضلة')}</div>
+    <div class="chips">${srcChip('review', 'من المراجعة')}${srcChip('fav', 'من المفضلة')}</div>`}
     ${body}
     <div id="practiceResult">${item.result || ''}</div>
     ${feedback}`;
@@ -3200,7 +3393,10 @@ async function renderPractice() {
     };
   }
   const next = $('#nextPractice');
-  if (next) next.onclick = () => { state.practice.item = null; renderPractice(); };
+  if (next) next.onclick = () => {
+    if (chActive()) { chNext(); return; }
+    state.practice.item = null; renderPractice();
+  };
 }
 
 /* ---------- settings ---------- */

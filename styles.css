@@ -483,3 +483,25 @@ input[type=range]{accent-color:var(--accent)}
 .cloze-line b{color:var(--accent)}
 .cloze-ar{margin:0 0 12px;font-size:13.5px;color:#cbd8e5;line-height:1.7}
 .options .option[dir="ltr"]{text-align:left;padding-inline-start:18px;font-weight:700;letter-spacing:.2px}
+/* ---------- تحدي النهارده ---------- */
+.ch-progress{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted);margin:2px 0 6px}
+.ch-hero{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px;text-align:center;margin-bottom:12px}
+.ch-big{margin:0 0 6px;font-size:34px;font-weight:800;color:var(--accent)}
+.ch-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 16px;text-align:center}
+.ch-kicker{margin:0;font-size:12px;color:var(--muted)}
+.ch-score{margin:4px 0;font-size:44px;font-weight:800;color:var(--txt)}
+.ch-score span{font-size:22px;color:var(--muted);font-weight:600}
+.ch-acc{margin:0 0 10px;font-size:13.5px;color:var(--accent)}
+.ch-bar{height:8px;background:#0a1016;border-radius:99px;overflow:hidden;margin-bottom:14px}
+.ch-bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.ch-share{background:#0a1016;border:1px solid var(--line);border-radius:12px;padding:12px;font-size:12.5px;line-height:1.8;color:#cbd8e5;text-align:right;white-space:pre-wrap;font-family:inherit;margin:0 0 12px;direction:rtl}
+.ch-stats{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:12px}
+.ch-stat{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px;text-align:center}
+.ch-stat b{display:block;font-size:20px;color:var(--accent)}
+.ch-stat span{font-size:11.5px;color:var(--muted)}
+.ch-hist{display:flex;flex-direction:column;gap:6px}
+.ch-hist-row{display:flex;justify-content:space-between;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:11px;padding:9px 12px;font-size:12.5px;color:var(--muted)}
+.ch-hist-row b{color:var(--txt);font-size:14px}
+.ch-week{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--muted);margin-top:6px}
+.ch-week-bar{flex:1;height:5px;background:#0a1016;border-radius:99px;overflow:hidden;display:block;max-width:110px}
+.ch-week-bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
