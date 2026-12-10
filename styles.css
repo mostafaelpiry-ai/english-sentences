@@ -742,6 +742,7 @@ main.page-in{animation:pageIn .26s cubic-bezier(.2,.7,.3,1)}
 @media (prefers-reduced-motion: reduce){.react-flash{animation:none}}
 /* ---------- الكاست: شخصيات كاملة الجسم ---------- */
 .cast-row{align-items:center}
+.cast-photo{object-fit:contain}
 .cast-body{width:62px;height:93px;flex:0 0 62px;overflow:visible}
 .cast-companion{position:fixed;left:0;right:0;bottom:var(--tabh,58px);height:66px;z-index:29;pointer-events:none;
   display:flex;align-items:flex-end;justify-content:flex-end;padding:0 10px;

@@ -363,6 +363,7 @@ async function boot() {
   loadSrs();
   loadStreak();
   initSpeech();
+  const photos = window.PhotoCast?.load().catch(() => null);
   try {
     const res = await fetch('data/index.json', { cache: 'no-cache' });
     const data = await res.json();
@@ -382,6 +383,7 @@ async function boot() {
     main.innerHTML = '<div class="empty"><span class="big">⚠️</span>مش قادر أحمّل البيانات. اتأكد إن النت شغال وافتح التطبيق تاني.</div>';
     return;
   }
+  await photos;
   render();
   // باقي المواضيع بتتحمّل في الخلفية وقت ما المتصفح فاضي، مش على حساب أول رسمة
   idleLoadTopics();
@@ -553,7 +555,7 @@ function renderHome() {
   const pct = total ? Math.round((learned / total) * 100) : 0;
   main.innerHTML = `
     <div class="progress-card">
-      <div class="mascot-row cast-row">${castSVG('layla', (state.streak.todayCount || 0) >= (state.streak.goal || 10) ? 'happy' : 'idle', 'cast-body')}<p class="mascot-line">${mascotLine()}</p></div>
+      <div class="mascot-row cast-row">${window.PhotoCast?.charIMG('mia', 'cast-body') || ''}<p class="mascot-line">${mascotLine()}</p></div>
       <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
       <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
       <p class="today-line">النهارده: <b id="dueN">${dueToday()}</b> مراجعة · <b id="newN">${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة</p>
