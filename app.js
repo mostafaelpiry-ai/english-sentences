@@ -1083,13 +1083,24 @@ async function renderReview() {
   const rate = (kind) => {
     rateSentence(id, kind);
     bumpMode('review', kind !== 'forgot');
+    flashReact(kind);
     state.review.queue.shift();
     state.review.revealed = false;
-    renderReview();
+    setTimeout(renderReview, kind === 'forgot' ? 420 : 260);
   };
   $('#forgotBtn').onclick = () => rate('forgot');
   $('#hardBtn').onclick = () => rate('hard');
   $('#knowBtn').onclick = () => rate('know');
+}
+function flashReact(kind) {
+  const good = kind !== 'forgot';
+  const el = document.createElement('div');
+  el.className = 'react-flash ' + (good ? 'good' : 'bad');
+  el.setAttribute('aria-hidden', 'true');
+  el.innerHTML = (good ? parrotSVG('cheer', 'small') : catSVG('sad', 'small')) +
+    `<span class="txt">${good ? 'تمام!' : 'معلش، هنرجعلها'}</span>`;
+  document.body.appendChild(el);
+  setTimeout(() => el.remove(), 700);
 }
 function nextReview() { state.review.queue.shift(); state.review.revealed = false; renderReview(); }
 function lcsMatched(a, b) {
