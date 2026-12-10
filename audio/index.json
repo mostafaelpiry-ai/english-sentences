@@ -11,6 +11,16 @@
       "desc": "أنثى أمريكية، دافية وواضحة",
       "count": 1450,
       "bytes": 10929318
+    },
+    {
+      "id": "adam",
+      "name": "آدم",
+      "en": "Adam",
+      "engine": "kokoro",
+      "model": "am_michael",
+      "desc": "ذكر أمريكي، هادي وطبيعي",
+      "count": 1450,
+      "bytes": 12849053
     }
   ]
 }
