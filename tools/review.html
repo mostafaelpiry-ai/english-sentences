@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مراجعة مسودة</title>
+<style>
+  :root{--bg:#0b0f14;--card:#151d26;--line:#243140;--txt:#e8eef5;--muted:#8fa3b8;--ok:#31e0a3;--bad:#ff5d5d}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI","Noto Sans Arabic",Tahoma,system-ui,sans-serif;line-height:1.6}
+  header{position:sticky;top:0;z-index:5;background:rgba(11,15,20,.95);border-bottom:1px solid var(--line);padding:14px 16px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  h1{font-size:16px;margin:0 0 0 auto}
+  .stat{font-size:13px;color:var(--muted)}
+  .stat b{color:var(--txt)}
+  button{font-family:inherit;font-size:14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt);padding:9px 14px;cursor:pointer}
+  button.ok{border-color:#1d8f6a;color:var(--ok)}
+  button.bad{border-color:#7a2626;color:var(--bad)}
+  button.main{background:var(--ok);color:#04221a;font-weight:700;border:none}
+  main{padding:16px;max-width:900px;margin:0 auto}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+  .card.accepted{border-color:#1d8f6a;background:#0f2a22}
+  .card.rejected{border-color:#7a2626;background:#2b1414;opacity:.75}
+  .card .top{display:flex;gap:8px;align-items:center;margin-bottom:10px}
+  .card .id{font-size:12px;color:var(--muted);direction:ltr}
+  .card .top .acts{margin-inline-start:auto;display:flex;gap:8px}
+  label{display:block;margin-bottom:8px}
+  label span{display:block;font-size:11.5px;color:var(--muted);margin-bottom:3px}
+  input,textarea,select{width:100%;background:#0a1016;border:1px solid var(--line);border-radius:9px;color:var(--txt);padding:8px 10px;font-family:inherit;font-size:14px}
+  textarea{resize:vertical;min-height:44px}
+  .en{direction:ltr;text-align:left}
+  .drop{border:1px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--muted)}
+</style>
+</head>
+<body>
+<header>
+  <h1>مراجعة مسودة</h1>
+  <span class="stat">مقبول <b id="nOk">0</b> · مرفوض <b id="nBad">0</b> · الباقي <b id="nLeft">0</b></span>
+  <input type="file" id="file" accept="application/json,.json" style="display:none">
+  <button id="openBtn">افتح مسودة</button>
+  <button class="main" id="exportBtn">تصدير المقبول</button>
+</header>
+<main>
+  <div class="drop" id="drop">افتح ملف من data/_drafts/…json — أو اسحب الملف هنا. كل حاجة بتحصل على جهازك، مفيش أي حاجة بتتبعت لأي مكان.</div>
+  <div id="cards"></div>
+</main>
+<script>
+'use strict';
+let draft = null;
+let items = [];
+
+const FIELDS = [
+  ['en', 'الإنجليزي', 'en'],
+  ['ar', 'العربي', ''],
+  ['ipa', 'النطق (IPA)', 'en'],
+  ['pron', 'كلمات صعبة', ''],
+  ['grammar', 'القاعدة', ''],
+  ['usage', 'امتى تقولها', ''],
+];
+
+function $(s) { return document.querySelector(s); }
+function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
+
+function counts() {
+  const ok = items.filter(i => i.status === 'accepted').length;
+  const bad = items.filter(i => i.status === 'rejected').length;
+  $('#nOk').textContent = ok;
+  $('#nBad').textContent = bad;
+  $('#nLeft').textContent = items.length - ok - bad;
+}
+
+function render() {
+  $('#cards').innerHTML = items.map((it, i) => `
+    <div class="card ${it.status || ''}" data-i="${i}">
+      <div class="top">
+        <span class="id">${esc(it.s.id || 'tmp-' + (i + 1))}</span>
+        <span class="stat">${it.status === 'accepted' ? '✓ مقبول' : it.status === 'rejected' ? '✗ مرفوض' : '— لسه'}</span>
+        <span class="acts">
+          <button class="ok" data-act="accepted" data-i="${i}">قبول</button>
+          <button class="bad" data-act="rejected" data-i="${i}">رفض</button>
+          <button data-act="reset" data-i="${i}">إرجاع</button>
+        </span>
+      </div>
+      ${FIELDS.map(([k, label, dir]) => `<label><span>${label}</span>${(k === 'pron' || k === 'grammar' || k === 'usage')
+        ? `<textarea dir="${dir}" data-field="${k}" data-i="${i}">${esc(it.s[k])}</textarea>`
+        : `<input dir="${dir}" data-field="${k}" data-i="${i}" value="${esc(it.s[k])}">`}</label>`).join('')}
+      <label><span>المستوى</span>
+        <select data-field="level" data-i="${i}">
+          ${['A1', 'A2', 'B1', 'B2'].map(l => `<option${it.s.level === l ? ' selected' : ''}>${l}</option>`).join('')}
+        </select>
+      </label>
+    </div>`).join('');
+  counts();
+}
+
+function load(text, name) {
+  let data;
+  try { data = JSON.parse(text); } catch (e) { alert('الملف مش JSON سليم.'); return; }
+  const list = Array.isArray(data) ? data : (data.sentences || []);
+  if (!list.length) { alert('مفيش جمل في الملف.'); return; }
+  draft = { topic: data.topic || '', level: data.level || '', model: data.model || '' };
+  items = list.map(s => ({ s: { ...s }, status: null }));
+  $('#drop').textContent = `مفتوح: ${name} · الموضوع: ${draft.topic || '—'} · ${list.length} جملة`;
+  render();
+}
+
+$('#openBtn').onclick = () => $('#file').click();
+$('#file').onchange = (e) => {
+  const f = e.target.files && e.target.files[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = () => load(r.result, f.name);
+  r.readAsText(f);
+};
+document.body.addEventListener('dragover', (e) => e.preventDefault());
+document.body.addEventListener('drop', (e) => {
+  e.preventDefault();
+  const f = e.dataTransfer.files && e.dataTransfer.files[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = () => load(r.result, f.name);
+  r.readAsText(f);
+});
+$('#cards').addEventListener('click', (e) => {
+  const b = e.target.closest('button[data-act]');
+  if (!b) return;
+  const i = Number(b.dataset.i);
+  items[i].status = b.dataset.act === 'reset' ? null : b.dataset.act;
+  render();
+});
+$('#cards').addEventListener('input', (e) => {
+  const t = e.target.closest('[data-field]');
+  if (!t) return;
+  items[Number(t.dataset.i)].s[t.dataset.field] = t.value;
+});
+$('#cards').addEventListener('change', (e) => {
+  const t = e.target.closest('select[data-field]');
+  if (!t) return;
+  items[Number(t.dataset.i)].s[t.dataset.field] = t.value;
+});
+$('#exportBtn').onclick = () => {
+  if (!draft) { alert('افتح مسودة الأول.'); return; }
+  const accepted = items.filter(i => i.status === 'accepted').map(i => {
+    const { id, en, ar, ipa, pron, grammar, usage, level } = i.s;
+    return { id: id || null, en, ar, ipa, pron, grammar, usage, level };
+  });
+  if (!accepted.length) { alert('مفيش جمل مقبولة.'); return; }
+  const out = { topic: draft.topic, level: draft.level, model: draft.model, reviewedAt: new Date().toISOString(), sentences: accepted };
+  const blob = new Blob([JSON.stringify(out, null, 2)], { type: 'application/json' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `${draft.topic || 'draft'}-accepted.json`;
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+};
+</script>
+</body>
+</html>
