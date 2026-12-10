@@ -504,6 +504,20 @@ function goalPct() {
   const g = state.streak.goal || 10;
   return Math.min(100, Math.round(((state.streak.todayCount || 0) / g) * 100));
 }
+function journeyLine() {
+  const ls = lessonsState();
+  const rd = readingState();
+  const doneL = (ls.done || []).length;
+  const doneR = Object.keys(rd.done || {}).filter(k => /^R/.test(k)).length;
+  const doneS = Object.keys(rd.done || {}).filter(k => /^S/.test(k)).length;
+  return `<a class="journey" href="#/path">
+    <span class="j-line">📚 الدروس <b>${doneL}</b>/8</span>
+    <span class="j-dot">·</span>
+    <span class="j-line">📖 القراءة <b>${doneR}</b>/3</span>
+    <span class="j-dot">·</span>
+    <span class="j-line">📕 القصص <b>${doneS}</b>/2</span>
+  </a>`;
+}
 function renderHome() {
   setHeader('جمل إنجليزي', 'جمل من الحياة الحقيقية بالعربي', false);
   setTab('home');
@@ -518,6 +532,7 @@ function renderHome() {
       <div class="row streak-row"><span>🔥 <b id="streakN">${state.streak.current || 0}</b> يوم ورا بعض</span><span id="goalTxt">${state.streak.todayCount || 0}/${state.streak.goal || 10} النهارده</span></div>
       <div class="bar goal-bar"><i id="goalFill" style="width:${goalPct()}%"></i></div>
       <p class="batch-note">الدفعة الأولى: ${state.index.length} موضوع و${total} جملة، والباقي بيتضاف على دفعات.</p>
+      ${journeyLine()}
     </div>
     <div class="searchbox">
       <input id="homeSearch" type="search" inputmode="search" placeholder="دوّر بجملة إنجليزي أو عربي…" aria-label="بحث">
@@ -2787,6 +2802,22 @@ function renderStats() {
       <div class="row"><span>اتعلمت <b>${learned}</b> من <b>${total}</b></span><span>${pct}%</span></div>
       <div class="bar"><i style="width:${pct}%"></i></div>
       <p class="today-line">النهارده: <b>${dueToday()}</b> مراجعة · <b>${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة · 🔥 <b>${state.streak.current || 0}</b> يوم</p>
+    </div>
+    <div class="rule-box">
+      <b>مسار الدروس والقراءة</b>
+      ${(() => {
+        const ls2 = lessonsState();
+        const rd2 = readingState();
+        const dl = (ls2.done || []).length;
+        const dr = Object.keys(rd2.done || {}).filter(k => /^R/.test(k)).length;
+        const ds = Object.keys(rd2.done || {}).filter(k => /^S/.test(k)).length;
+        const rr = Object.keys(rd2.done || {}).filter(k => /^R/.test(k)).map(k => rd2.done[k]);
+        const avg = rr.length ? Math.round(rr.reduce((a, b) => a + (b.correct / Math.max(1, b.total)), 0) / rr.length * 100) : 0;
+        return `<div class="word-row"><span>الدروس</span><b>${dl} من 8</b></div>
+          <div class="word-row"><span>نصوص القراءة</span><b>${dr} من 3${dr ? ' · متوسط الفهم ' + avg + '%' : ''}</b></div>
+          <div class="word-row"><span>القصص</span><b>${ds} من 2</b></div>`;
+      })()}
+      <a class="rule-link" href="#/path">افتح مسار الدروس ←</a>
     </div>
 
     <h2 class="sec">مستواك</h2>

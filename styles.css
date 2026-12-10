@@ -600,3 +600,8 @@ input[type=range]{accent-color:var(--accent)}
 .lt-pool{display:flex;flex-wrap:wrap;gap:6px}
 .lt-chip{border:1px solid #2a3040;background:#20262f;color:inherit;border-radius:10px;padding:7px 11px;font-size:14px;font-family:inherit}
 .lt-built .lt-chip{border-color:var(--green,#3ddc97)}
+
+/* سطر المسار في الرئيسية */
+.journey{display:flex;align-items:center;gap:6px;justify-content:center;margin-top:8px;padding:8px;border-radius:12px;background:#0e141b;border:1px solid var(--line,#2a3040);text-decoration:none;color:var(--muted,#8b93a7);font-size:12px}
+.journey b{color:var(--txt)}
+.j-dot{opacity:.5}
