@@ -1,757 +1,897 @@
 {
- "id": "shopping",
- "title": "تسوّق",
- "titleEn": "Shopping",
- "sentences": [
-  {
-   "id": "shopping-001",
-   "en": "How much is this?",
-   "ar": "ده بكام؟",
-   "ipa": "/haʊ mʌtʃ ɪz ðɪs/",
-   "pron": "much بتتقال /mʌtʃ/ بالـ tʃ مش /k/، و this الـ th صوت بين الأسنان مش /z/.",
-   "grammar": "How much is + اسم مفرد: سؤال عن السعر.",
-   "usage": "أول سؤال في أي محل، عادي مع أي بائع.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-002",
-   "en": "Do you have this in a bigger size?",
-   "ar": "عندكم ده مقاس أكبر؟",
-   "ipa": "/du ju hæv ðɪs ɪn ə ˈbɪɡər saɪz/",
-   "pron": "bigger بتتقال /ˈbɪɡər/ بالـ g نطقها /g/ صريحة، والـ a في a بتتقال /ə/ خفيفة.",
-   "grammar": "in + مقاس/لون: حرف الجر الثابت مع المواصفات.",
-   "usage": "في محل هدوم، بعد ما تشوف القطعة.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-003",
-   "en": "Do you have this in another colour?",
-   "ar": "عندكم ده بلون تاني؟",
-   "ipa": "/du ju hæv ðɪs ɪn əˈnʌðər ˈkʌlər/",
-   "pron": "another الـ th هنا /ð/ مجهورة، والضغط على nʌ.",
-   "grammar": "another + اسم مفرد: واحد تاني من نفس النوع.",
-   "usage": "لو اللون مش عاجبك.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-004",
-   "en": "Can I try it on?",
-   "ar": "ممكن أجرّبه؟",
-   "ipa": "/kæn aɪ traɪ ɪt ɑn/",
-   "pron": "try الـ y بتتقال /aɪ/، و it on بيتوصلوا في الكلام السريع /ɪtɑn/.",
-   "grammar": "try on فعل مركب؛ الضمير it بيجي في النص.",
-   "usage": "قبل ما تشتري هدوم أو جزمة.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-005",
-   "en": "Where is the fitting room?",
-   "ar": "غرفة القياس فين؟",
-   "ipa": "/wer ɪz ðə ˈfɪtɪŋ rum/",
-   "pron": "fitting الـ tt بتتقال /t/ واحدة مش مضاعفة، والـ ng /ŋ/ من غير g.",
-   "grammar": "Where is + اسم: سؤال مكان.",
-   "usage": "في محل هدوم كبير.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-006",
-   "en": "It is too tight.",
-   "ar": "ده ضيّق أوي.",
-   "ipa": "/ɪt ɪz tu taɪt/",
-   "pron": "tight الـ gh ساكتة خالص، فبتتقال /taɪt/ زي tide بالظبط.",
-   "grammar": "too + صفة: أكتر من المقبول، مش very.",
-   "usage": "وانت في غرفة القياس، للبائع.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-007",
-   "en": "It fits perfectly.",
-   "ar": "ده مقاسي بالظبط.",
-   "ipa": "/ɪt fɪts ˈpɝfɪktli/",
-   "pron": "fits الـ ts في الآخر بتتقال ورا بعض، و perfectly الضغط على pɝ.",
-   "grammar": "fit فعل بمعنى «يطلع على المقاس»، والظرف بعده.",
-   "usage": "لما القطعة تطلع مظبوطة.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-008",
-   "en": "I am just looking, thanks.",
-   "ar": "بتفرّج بس، شكراً.",
-   "ipa": "/aɪ æm dʒʌst ˈlʊkɪŋ θæŋks/",
-   "pron": "just الـ j بتتقال /dʒ/، و thanks فيها /θ/ بين الأسنان مش /t/ أو /s/.",
-   "grammar": "Present continuous لحاجة بتحصل دلوقتي.",
-   "usage": "رد على بائع عرض المساعدة، بأدب.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-009",
-   "en": "Do you have this in stock?",
-   "ar": "ده موجود عندكم؟",
-   "ipa": "/du ju hæv ðɪs ɪn stɑk/",
-   "pron": "stock الـ o بتتقال /ɑ/ قصيرة، والـ ck /k/ واحدة بس.",
-   "grammar": "in stock تعبير ثابت، عكسه out of stock.",
-   "usage": "لما تكون شايف الموديل على النت أو في فرع تاني.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-010",
-   "en": "Is this on sale?",
-   "ar": "ده عليه تخفيض؟",
-   "ipa": "/ɪz ðɪs ɑn seɪl/",
-   "pron": "sale الـ a بتتقال /eɪ/ مش /æ/، زي sail بالظبط.",
-   "grammar": "on sale = معروض بسعر مخفض، مختلفة عن for sale.",
-   "usage": "قبل ما تدفع، ممكن توفّر.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-011",
-   "en": "Is there a discount?",
-   "ar": "فيه خصم؟",
-   "ipa": "/ɪz ðer ə ˈdɪskaʊnt/",
-   "pron": "discount الضغط على dis، والـ ou بتتقال /aʊ/ زي house.",
-   "grammar": "Is there + اسم: سؤال وجود.",
-   "usage": "في محلات البازار، سؤال عادي جداً في مصر.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-012",
-   "en": "That is too expensive.",
-   "ar": "ده غالي أوي.",
-   "ipa": "/ðæt ɪz tu ɪkˈspensɪv/",
-   "pron": "expensive الضغط على pen مش على ex، والـ x بتتقال /ks/.",
-   "grammar": "too + صفة، بتبان أقوى من very expensive.",
-   "usage": "قبل التفاوض، بنبرة هادية مش اتهام.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-013",
-   "en": "Can you do a better price?",
-   "ar": "ممكن تعملي سعر أحسن؟",
-   "ipa": "/kæn ju du ə ˈbetər praɪs/",
-   "pron": "better الـ tt بتتقال خفيفة شبه d في الأمريكي /ˈbedər/، والـ price /aɪ/.",
-   "grammar": "do a price تعبير عامي شائع في التفاوض.",
-   "usage": "في الأسواق والبازار. مش في المولات بسعر ثابت.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-014",
-   "en": "I will take it.",
-   "ar": "هاخده.",
-   "ipa": "/aɪl teɪk ɪt/",
-   "pron": "will بتتقال /l/ بس في الكلام السريع، فالجملة بتبقى /aɪl teɪk ɪt/.",
-   "grammar": "will + مصدر: قرار في لحظة الكلام.",
-   "usage": "للبائع لما تقرر الشراء.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-015",
-   "en": "I will think about it.",
-   "ar": "هفكر فيه.",
-   "ipa": "/aɪl θɪŋk əˈbaʊt ɪt/",
-   "pron": "think فيها /θ/ بين الأسنان، والـ ng /ŋ/ من غير g خالص.",
-   "grammar": "will + مصدر بعد think about.",
-   "usage": "رفض مهذب من غير ما تقول مش عاجبني.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-016",
-   "en": "Can I return it if it does not fit?",
-   "ar": "ممكن أرجّعه لو مش على مقاسي؟",
-   "ipa": "/kæn aɪ rɪˈtɝn ɪt ɪf ɪt ˈdʌznt fɪt/",
-   "pron": "does not بتتقال /ˈdʌznt/، والـ r في return بتتقال واضحة في الأول.",
-   "grammar": "if + جملة شرط في الحاضر: الحالة الأولى.",
-   "usage": "اسأل قبل الدفع، خصوصاً في الهدوم.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-017",
-   "en": "What is the return policy?",
-   "ar": "سياسة الاسترجاع إيه؟",
-   "ipa": "/wɑt ɪz ðə rɪˈtɝn ˈpɑləsi/",
-   "pron": "policy الضغط على pol، والـ c بتتقال /s/ مش /k/.",
-   "grammar": "What is + اسم: سؤال عن معلومة.",
-   "usage": "في محلات كبيرة أو شراء أونلاين.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-018",
-   "en": "Can I get a refund?",
-   "ar": "ممكن أسترد فلوسي؟",
-   "ipa": "/kæn aɪ ɡet ə ˈrifʌnd/",
-   "pron": "refund كاسم الضغط على re، ولو فعل بتبقى /rɪˈfʌnd/ بالضغط على fund.",
-   "grammar": "get a refund: refund اسم، والفعل معاه get.",
-   "usage": "لما الحاجة تطلع بايظة أو مش زي الوصف.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-019",
-   "en": "Could I have a bag, please?",
-   "ar": "ممكن شنطة، لو سمحت؟",
-   "ipa": "/kʊd aɪ hæv ə bæɡ pliz/",
-   "pron": "could الـ l ساكتة، فبتتقال /kʊd/؛ و please الـ ea /i/.",
-   "grammar": "Could I have + اسم: طلب مؤدب.",
-   "usage": "بعد الدفع، في أي محل.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-020",
-   "en": "Do you accept cards?",
-   "ar": "بتقبلوا كروت؟",
-   "ipa": "/du ju əkˈsept kɑdz/",
-   "pron": "accept الضغط على cept، والـ cc بتتقال /k/ واحدة.",
-   "grammar": "accept + اسم جمع من غير the للتعبير العام.",
-   "usage": "قبل الشراء، لو مش معاك كاش.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-021",
-   "en": "Can I pay cash on delivery?",
-   "ar": "ممكن أدفع كاش عند الاستلام؟",
-   "ipa": "/kæn aɪ peɪ kæʃ ɑn dɪˈlɪvəri/",
-   "pron": "delivery الضغط على liv، والـ e في الأول /ɪ/ خفيفة مش /e/.",
-   "grammar": "cash on delivery تعبير ثابت في الطلبات أونلاين.",
-   "usage": "مع شركات الشحن أو المتاجر الأونلاين.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-022",
-   "en": "Could you gift-wrap it?",
-   "ar": "ممكن تغلّفها هدية؟",
-   "ipa": "/kʊd ju ˈɡɪft ræp ɪt/",
-   "pron": "gift الـ f و t ورا بعض، والـ wrap الـ w ساكتة فبتتقال /ræp/.",
-   "grammar": "اسم مركب gift-wrap بيتحول لفعل، والضمير في النص.",
-   "usage": "لما تشتري حاجة هدية لحد.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-023",
-   "en": "Where can I find the milk?",
-   "ar": "ألاقي اللبن فين؟",
-   "ipa": "/wer kæn aɪ faɪnd ðə mɪlk/",
-   "pron": "milk الـ l قبل الـ k بتتقال، والـ i /ɪ/ قصيرة مش /i/.",
-   "grammar": "Where can I + مصدر: سؤال عن مكان حاجة.",
-   "usage": "في سوبر ماركت كبير، لأي موظف.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-024",
-   "en": "Do you have a smaller pack?",
-   "ar": "عندكم عبوة أصغر؟",
-   "ipa": "/du ju hæv ə ˈsmɔlər pæk/",
-   "pron": "smaller الـ all بتتقال /ɔl/، والـ er /ər/ خفيفة.",
-   "grammar": "صفة مقارنة (smaller) قبل الاسم.",
-   "usage": "لما العبوة الكبيرة كبيرة عليك.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-025",
-   "en": "Is this fresh?",
-   "ar": "ده طازة؟",
-   "ipa": "/ɪz ðɪs freʃ/",
-   "pron": "fresh الـ sh /ʃ/، ومفيش /e/ طويلة خالص.",
-   "grammar": "Is + اسم + صفة: سؤال عن حالة.",
-   "usage": "في سوق خضار أو فرن أو سمك.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-026",
-   "en": "What is the expiry date?",
-   "ar": "تاريخ الانتهاء إمتى؟",
-   "ipa": "/wɑt ɪz ði ɪkˈspaɪri deɪt/",
-   "pron": "expiry الضغط على pi، والـ date /eɪ/ زي late.",
-   "grammar": "What is + اسم: سؤال عن معلومة مطبوعة.",
-   "usage": "لأي حاجة معلبة أو ألبان.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-027",
-   "en": "Do you sell phone chargers?",
-   "ar": "بتبيعوا شواحن موبايل؟",
-   "ipa": "/du ju sel foʊn ˈtʃɑdʒərz/",
-   "pron": "phone الـ ph بتتقال /f/ والـ e ساكتة، و chargers /tʃ/ في الأول.",
-   "grammar": "Do you sell + اسم جمع: سؤال عن توفر منتج.",
-   "usage": "في محل إلكترونيات أو سوبر ماركت.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-028",
-   "en": "I am looking for a gift for my mother.",
-   "ar": "بدوّر على هدية لوالدتي.",
-   "ipa": "/aɪ æm ˈlʊkɪŋ fər ə ɡɪft fər maɪ ˈmʌðər/",
-   "pron": "mother الـ th /ð/ مجهورة، والـ o /ʌ/ مش /ɑ/.",
-   "grammar": "look for = يبحث عن، فعل مركب بحرف جر.",
-   "usage": "في محل هدايا، بيساعد البائع يرشحلك.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-029",
-   "en": "Could you show me that one?",
-   "ar": "ممكن توريني ده؟",
-   "ipa": "/kʊd ju ʃoʊ mi ðæt wʌn/",
-   "pron": "show /ʃoʊ/ مش /soʊ/، و one الـ o بتتقال /wʌ/ غريبة عن الكتابة.",
-   "grammar": "show + شخص + شيء: الفعل بياخد مفعولين.",
-   "usage": "لما تشوف حاجة في الفترينة.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-030",
-   "en": "Do you have this in black?",
-   "ar": "عندكم ده أسود؟",
-   "ipa": "/du ju hæv ðɪs ɪn blæk/",
-   "pron": "black الـ a /æ/ مفتوحة، والـ ck /k/ واحدة.",
-   "grammar": "in + لون: نفس حرف الجر بتاع المقاس.",
-   "usage": "في محل هدوم أو أحذية.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-031",
-   "en": "Can I order it online?",
-   "ar": "ممكن أطلبه أونلاين؟",
-   "ipa": "/kæn aɪ ˈɔdər ɪt ɑnˈlaɪn/",
-   "pron": "order الضغط على or، والـ online الضغط على line في الآخر.",
-   "grammar": "order + مفعول + online ظرف طريقة.",
-   "usage": "لما الحاجة مش موجودة في الفرع.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-032",
-   "en": "How long is the warranty?",
-   "ar": "الضمان كام سنة؟",
-   "ipa": "/haʊ lɑŋ ɪz ðə ˈwɑrənti/",
-   "pron": "warranty الـ rr /r/ واحدة، والضغط على war مش على ty.",
-   "grammar": "How long is + اسم: سؤال عن المدة.",
-   "usage": "لأي جهاز إلكتروني قبل الدفع.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-033",
-   "en": "Does it come with a charger?",
-   "ar": "بييجي معاه شاحن؟",
-   "ipa": "/dʌz ɪt kʌm wɪð ə ˈtʃɑdʒər/",
-   "pron": "charger الـ ch /tʃ/، والـ with هنا /wɪð/ مجهورة لأن بعدها صوت مجهور.",
-   "grammar": "come with = بييجي مع، فعل مركب.",
-   "usage": "قبل شراء موبايل أو لابتوب.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-034",
-   "en": "I need a receipt, please.",
-   "ar": "عايز إيصال، لو سمحت.",
-   "ipa": "/aɪ nid ə rɪˈsit pliz/",
-   "pron": "receipt الـ p ساكتة خالص، فبتتقال /rɪˈsit/ زي receive.",
-   "grammar": "I need + اسم: طلب مباشر ومقبول في المحلات.",
-   "usage": "لازم لأي حاجة ليها ضمان أو استرجاع.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-035",
-   "en": "Can I exchange it for another size?",
-   "ar": "ممكن أبدّله بمقاس تاني؟",
-   "ipa": "/kæn aɪ ɪksˈtʃeɪndʒ ɪt fər əˈnʌðər saɪz/",
-   "pron": "exchange فيها /ks/ بعدين /tʃ/، والضغط على change.",
-   "grammar": "exchange + شيء + for + بديل: حرف الجر for.",
-   "usage": "بعد الشراء، لو المقاس غلط.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-036",
-   "en": "The price tag is missing.",
-   "ar": "مفيش سعر على الحاجة.",
-   "ipa": "/ðə praɪs tæɡ ɪz ˈmɪsɪŋ/",
-   "pron": "price /aɪ/، و missing الـ ss /s/ واحدة والـ ng /ŋ/ من غير g.",
-   "grammar": "Present continuous للوصف الحالي؛ missing صفة.",
-   "usage": "في محل، قبل ما تسأل البائع.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-037",
-   "en": "Is delivery free?",
-   "ar": "التوصيل مجاني؟",
-   "ipa": "/ɪz dɪˈlɪvəri fri/",
-   "pron": "free الـ ee /i/ طويلة، والـ r بتتقال قبل الـ ee.",
-   "grammar": "Is + اسم + صفة: سؤال عن صفة.",
-   "usage": "قبل تأكيد أوردر أونلاين.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-038",
-   "en": "When will it arrive?",
-   "ar": "هيوصل إمتى؟",
-   "ipa": "/wen wɪl ɪt əˈraɪv/",
-   "pron": "arrive الضغط على rive، والـ a في الأول /ə/ خفيفة.",
-   "grammar": "When + will + فاعل + مصدر: سؤال عن المستقبل.",
-   "usage": "بعد الطلب، عشان تعرف تستنى إمتى.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-039",
-   "en": "I would like two of these.",
-   "ar": "عايز اتنين من دول.",
-   "ipa": "/aɪ wʊd laɪk tu əv ðiz/",
-   "pron": "of بتتقال /əv/ مش /ɑf/، و would الـ l ساكتة.",
-   "grammar": "عدد + of + ضمير جمع: كمية من مجموعة.",
-   "usage": "في أي محل، طلب كمية.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-040",
-   "en": "Do you have a loyalty card?",
-   "ar": "عندكم كارت ولاء؟",
-   "ipa": "/du ju hæv ə ˈlɔɪəlti kɑd/",
-   "pron": "loyalty فيها /ɔɪ/ زي boy، والضغط على loy.",
-   "grammar": "Do you have + اسم: سؤال وجود/ملكية.",
-   "usage": "في سوبر ماركت أو صيدلية كبيرة.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-041",
-   "en": "Could you check the stock in another branch?",
-   "ar": "ممكن تتأكد من المخزون في فرع تاني؟",
-   "ipa": "/kʊd ju tʃek ðə stɑk ɪn əˈnʌðər brɑntʃ/",
-   "pron": "check /tʃ/ في الأول، و branch الـ ch /tʃ/ في الآخر.",
-   "grammar": "check + اسم: فعل عادي، من غير حرف جر.",
-   "usage": "لما مقاسك مش موجود في الفرع ده.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-042",
-   "en": "It is out of stock.",
-   "ar": "ده خلص من المخزون.",
-   "ipa": "/ɪt ɪz aʊt əv stɑk/",
-   "pron": "out /aʊ/ زي house، والـ of /əv/ خفيفة.",
-   "grammar": "out of stock تعبير ثابت، عكس in stock.",
-   "usage": "رد البائع، وبتسأل بعدها عن البديل.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-043",
-   "en": "Can you hold it for me until tomorrow?",
-   "ar": "ممكن تحجزهولي لبكرة؟",
-   "ipa": "/kæn ju hoʊld ɪt fər mi ənˈtɪl təˈmɑroʊ/",
-   "pron": "hold الـ l بتتقال، و tomorrow الضغط على mor.",
-   "grammar": "hold + شيء + for me + until + وقت.",
-   "usage": "لما تحتاج ترجع تاني بيوم.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-044",
-   "en": "I paid online but the order did not go through.",
-   "ar": "دفعت أونلاين بس الطلب ما تمّش.",
-   "ipa": "/aɪ peɪd ɑnˈlaɪn bʌt ði ˈɔdər dɪd nɑt ɡoʊ θru/",
-   "pron": "paid /eɪ/ زي said مختلفة، و through الـ gh ساكتة فبتتقال /θru/.",
-   "grammar": "go through فعل مركب معناه «يكتمل بنجاح».",
-   "usage": "مع خدمة العملاء، ومعاك رقم الطلب.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-045",
-   "en": "Thank you, that is all.",
-   "ar": "شكراً، ده كل حاجة.",
-   "ipa": "/θæŋk ju ðæt ɪz ɔl/",
-   "pron": "thank فيها /θ/ بين الأسنان، والـ all /ɔl/ بـ l واضحة.",
-   "grammar": "That is all جملة قصيرة لتأكيد إن الطلب خلص.",
-   "usage": "للبائع اللي بيسأل لو محتاج حاجة تانية.",
-   "level": "A1"
-  },
-  {
-   "id": "shopping-046",
-   "en": "Do you have these in a large?",
-   "ar": "عندك ده مقاس لارج؟",
-   "ipa": "/du ju hæv ðiz ɪn ə lɑrdʒ/",
-   "pron": "these فيها /ð/، والـ large فيها /ɑr/.",
-   "grammar": "Do you have these in + مقاس: سؤال عن مقاس معين.",
-   "usage": "في محل هدوم لما تحب تجرب مقاس أكبر.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-047",
-   "en": "What's the price of this?",
-   "ar": "سعر ده كام؟",
-   "ipa": "/wʌts ðə praɪs əv ðɪs/",
-   "pron": "price فيها /aɪ/، والـ of خفيفة.",
-   "grammar": "What's the price of: سؤال مباشر عن السعر.",
-   "usage": "وانت واقف قدام الحاجة في المحل.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-048",
-   "en": "Is it okay if I try it on?",
-   "ar": "ينفع أقيسه؟",
-   "ipa": "/ɪz ɪt oʊˈkeɪ ɪf aɪ traɪ ɪt ɑn/",
-   "pron": "okay فيها /oʊ/، والـ try فيها /aɪ/.",
-   "grammar": "Is it okay if: طلب إذن مهذب.",
-   "usage": "في محل هدوم قبل الشراء.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-049",
-   "en": "Where can I try these on?",
-   "ar": "فين أقدر أقيس الحاجات دي؟",
-   "ipa": "/wɛr kæn aɪ traɪ ðiz ɑn/",
-   "pron": "try on: الـ on خفيفة، والـ these /ðiz/.",
-   "grammar": "Where can I: سؤال عن مكان ممكن تعمل فيه حاجة.",
-   "usage": "أول ما تدخل محل فيه غرف قياس.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-050",
-   "en": "I'm just looking, thanks.",
-   "ar": "بتفرج بس، شكراً.",
-   "ipa": "/aɪm dʒʌst ˈlʊkɪŋ θæŋks/",
-   "pron": "just فيها /ʌ/، والـ looking فيها /ʊ/.",
-   "grammar": "just looking: رد مهذب على البايع.",
-   "usage": "لما البايع يسألك محتاج مساعدة وانت لسه بتتفرج.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-051",
-   "en": "Do you have it in another colour?",
-   "ar": "عندك منه لون تاني؟",
-   "ipa": "/du ju hæv ɪt ɪn əˈnʌðər ˈkʌlər/",
-   "pron": "colour فيها /ʌ/، والـ another فيها /ʌ/.",
-   "grammar": "in another colour: طلب بديل بلون مختلف.",
-   "usage": "لما اللون اللي شايفه مش عاجبك.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-052",
-   "en": "I'll take this one.",
-   "ar": "هاخد ده.",
-   "ipa": "/aɪl teɪk ðɪs wʌn/",
-   "pron": "take فيها /eɪ/، والـ this فيها /ð/.",
-   "grammar": "I'll take: قرار شراء سريع.",
-   "usage": "في الكاشير أو مع البايع.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-053",
-   "en": "Can I pay by card here?",
-   "ar": "ممكن أدفع بالكارت هنا؟",
-   "ipa": "/kæn aɪ peɪ baɪ kɑrd hɪr/",
-   "pron": "pay فيها /eɪ/، والـ card فيها /ɑr/.",
-   "grammar": "pay by + وسيلة: طريقة الدفع.",
-   "usage": "قبل ما تفتح المحفظة في أي محل.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-054",
-   "en": "Is there a discount on this?",
-   "ar": "فيه خصم على ده؟",
-   "ipa": "/ɪz ðɛr ə ˈdɪskaʊnt ɑn ðɪs/",
-   "pron": "discount الضغط على dis، والـ on خفيفة.",
-   "grammar": "Is there a discount: سؤال عن خصم.",
-   "usage": "في محل فيه عروض أو في موسم تخفيضات.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-055",
-   "en": "Could you check if you have it in stock?",
-   "ar": "ممكن تتأكد لو موجود في المخزن؟",
-   "ipa": "/kʊd ju tʃɛk ɪf ju hæv ɪt ɪn stɑk/",
-   "pron": "stock فيها /ɑ/، والـ check فيها /tʃ/.",
-   "grammar": "in stock: موجود في المخزن، عكس out of stock.",
-   "usage": "لما المقاس أو اللون مش موجود على الرف.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-056",
-   "en": "It's too expensive for me.",
-   "ar": "ده غالي عليّ قوي.",
-   "ipa": "/ɪts tu ɪkˈspɛnsɪv fɔr mi/",
-   "pron": "too فيها /u/ طويلة، والـ expensive الضغط على pen.",
-   "grammar": "too + صفة: أكتر من اللازم.",
-   "usage": "لما تفاصل أو ترفض سعر بلطف.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-057",
-   "en": "Can I return it if it doesn't fit?",
-   "ar": "ممكن أرجعه لو مش على مقاسي؟",
-   "ipa": "/kæn aɪ rɪˈtɜrn ɪt ɪf ɪt ˈdʌzənt fɪt/",
-   "pron": "return الضغط على turn، والـ fit فيها /ɪ/.",
-   "grammar": "if + مضارع: شرط للسياسة.",
-   "usage": "قبل ما تشتري هدوم أو جزمة.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-058",
-   "en": "I'd like a refund, please.",
-   "ar": "عايز أرجّع الفلوس لو سمحت.",
-   "ipa": "/aɪd laɪk ə ˈrifʌnd pliz/",
-   "pron": "refund الضغط على re، والـ please فيها /i/ طويلة.",
-   "grammar": "I'd like a refund: طلب استرداد رسمي.",
-   "usage": "في الكاشير ومعاك الفاتورة.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-059",
-   "en": "The receipt is in the bag.",
-   "ar": "الإيصال في الشنطة.",
-   "ipa": "/ðə rɪˈsit ɪz ɪn ðə bæɡ/",
-   "pron": "receipt فيها p ساكتة، والـ bag فيها /æ/.",
-   "grammar": "is in: مكان الحاجة.",
-   "usage": "لما يطلبوا الفاتورة وانت بتدور عليها.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-060",
-   "en": "Do you deliver to Cairo?",
-   "ar": "بتوصلوا القاهرة؟",
-   "ipa": "/du ju dɪˈlɪvər tə ˈkaɪroʊ/",
-   "pron": "deliver الضغط على liv، والـ Cairo فيها /aɪ/.",
-   "grammar": "deliver to + مكان: التوصيل لمكان.",
-   "usage": "في محل أثاث أو أجهزة كبيرة.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-061",
-   "en": "How long does delivery take?",
-   "ar": "التوصيل بياخد قد إيه؟",
-   "ipa": "/haʊ lɔŋ dʌz dɪˈlɪvəri teɪk/",
-   "pron": "delivery الضغط على liv، والـ take فيها /eɪ/.",
-   "grammar": "How long does + فعل: سؤال عن المدة.",
-   "usage": "وانت بتسأل قبل ما تدفع.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-062",
-   "en": "Can I get a bag, please?",
-   "ar": "ممكن شنطة لو سمحت؟",
-   "ipa": "/kæn aɪ ɡɛt ə bæɡ pliz/",
-   "pron": "bag فيها /æ/، والـ get فيها /ɛ/.",
-   "grammar": "Can I get: طلب بسيط في المحل.",
-   "usage": "عند الكاشير بعد ما تدفع.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-063",
-   "en": "I need a smaller size.",
-   "ar": "محتاج مقاس أصغر.",
-   "ipa": "/aɪ nid ə ˈsmɔlər saɪz/",
-   "pron": "smaller فيها /ɔ/، والـ size فيها /aɪ/.",
-   "grammar": "smaller: مقارنة بسيطة بـ er.",
-   "usage": "وانت في غرفة القياس.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-064",
-   "en": "Does it come with a warranty?",
-   "ar": "بييجي بضمان؟",
-   "ipa": "/dʌz ɪt kʌm wɪð ə ˈwɔrənti/",
-   "pron": "warranty الضغط على war، والـ with فيها /ð/.",
-   "grammar": "come with: بييجي معاه، تعبير ثابت.",
-   "usage": "قبل ما تشتري موبايل أو جهاز.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-065",
-   "en": "Can I exchange it for another one?",
-   "ar": "ممكن أبدله بواحد تاني؟",
-   "ipa": "/kæn aɪ ɪksˈtʃeɪndʒ ɪt fɔr əˈnʌðər wʌn/",
-   "pron": "exchange فيها /ks/ و /tʃ/، والضغط على change.",
-   "grammar": "exchange for: تبديل بحاجة تانية.",
-   "usage": "لما الحاجة مش عاجباك ومش عايز فلوسك.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-066",
-   "en": "I'm looking for a gift for my mother.",
-   "ar": "بدور على هدية لأمي.",
-   "ipa": "/aɪm ˈlʊkɪŋ fɔr ə ɡɪft fɔr maɪ ˈmʌðər/",
-   "pron": "gift فيها /ɡ/، والـ mother فيها /ð/.",
-   "grammar": "looking for: بدور على، فعل مركب.",
-   "usage": "لما تطلب من البايع يساعدك تختار.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-067",
-   "en": "Have you got it in dark blue?",
-   "ar": "عندك منه كحلي غامق؟",
-   "ipa": "/hæv ju ɡɑt ɪt ɪn dɑrk blu/",
-   "pron": "dark فيها /ɑr/، والـ blue فيها /u/ طويلة.",
-   "grammar": "Have you got: صيغة بريطانية شائعة لـ Do you have.",
-   "usage": "لما عايز لون معين ومش لاقيه.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-068",
-   "en": "There's no price on this.",
-   "ar": "مفيش سعر مكتوب على ده.",
-   "ipa": "/ðɛrz noʊ praɪs ɑn ðɪs/",
-   "pron": "There's = There is، والـ price فيها /aɪ/.",
-   "grammar": "There's no + اسم: نفي وجود حاجة.",
-   "usage": "وانت في المحل ومحتاج تعرف السعر.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-069",
-   "en": "Is this the final price?",
-   "ar": "ده السعر النهائي؟",
-   "ipa": "/ɪz ðɪs ðə ˈfaɪnəl praɪs/",
-   "pron": "final الضغط على fi، والـ price فيها /aɪ/.",
-   "grammar": "final price: السعر النهائي بعد الخصم.",
-   "usage": "قبل ما تدفع أو تفاصل.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-070",
-   "en": "Could you keep it for me until tomorrow?",
-   "ar": "ممكن تخليهولي لحد بكرة؟",
-   "ipa": "/kʊd ju kip ɪt fɔr mi ənˈtɪl təˈmɑroʊ/",
-   "pron": "keep فيها /i/ طويلة، والـ until الضغط على til.",
-   "grammar": "Could you keep it: طلب حجز مؤقت بأدب.",
-   "usage": "لما محتاج تفكر أو تجيب فلوس.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-071",
-   "en": "I bought this yesterday and it's broken.",
-   "ar": "اشتريت ده امبارح وهو مكسور.",
-   "ipa": "/aɪ bɔt ðɪs ˈjɛstərdeɪ ænd ɪts ˈbroʊkən/",
-   "pron": "bought فيها /ɔ/، والـ broken فيها /oʊ/.",
-   "grammar": "bought: ماضي buy، و it's broken وصف النتيجة.",
-   "usage": "في الكاشير عشان تبدل أو ترجّع.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-072",
-   "en": "Could you wrap it as a gift?",
-   "ar": "ممكن تغلفه كهدية؟",
-   "ipa": "/kʊd ju ræp ɪt æz ə ɡɪft/",
-   "pron": "wrap فيها w ساكتة، والـ gift فيها /ɡ/.",
-   "grammar": "as a gift: كهدية، تعبير ثابت.",
-   "usage": "بعد ما تشتري هدية لحد.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-073",
-   "en": "Where can I find the shoes?",
-   "ar": "فين ألاقي الجزمة؟",
-   "ipa": "/wɛr kæn aɪ faɪnd ðə ʃuz/",
-   "pron": "shoes فيها /u/ طويلة، والـ find فيها /aɪ/.",
-   "grammar": "Where can I find: سؤال عن مكان قسم معين.",
-   "usage": "في مول كبير أو سوبر ماركت.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-074",
-   "en": "I'll think about it and come back.",
-   "ar": "هفكر وأرجع تاني.",
-   "ipa": "/aɪl θɪŋk əˈbaʊt ɪt ænd kʌm bæk/",
-   "pron": "think فيها /θ/، والـ come فيها /ʌ/.",
-   "grammar": "will + فعل: قرار مؤجل بلطف.",
-   "usage": "لما البايع يزن عليك ومش قررت.",
-   "level": "A2"
-  },
-  {
-   "id": "shopping-075",
-   "en": "Do you have a smaller branch nearby?",
-   "ar": "عندكم فرع أصغر قريب؟",
-   "ipa": "/du ju hæv ə ˈsmɔlər bræntʃ nɪrˈbaɪ/",
-   "pron": "branch فيها /tʃ/، والـ nearby فيها /aɪ/.",
-   "grammar": "Do you have + اسم: سؤال عن توفر.",
-   "usage": "لما المحل كبير ومحتاج حاجة سريعة.",
-   "level": "A2"
-  }
- ]
+  "id": "shopping",
+  "title": "تسوّق",
+  "titleEn": "Shopping",
+  "sentences": [
+    {
+      "id": "shopping-001",
+      "en": "How much is this?",
+      "ar": "ده بكام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ðɪs/",
+      "pron": "much بتتقال /mʌtʃ/ بالـ tʃ مش /k/، و this الـ th صوت بين الأسنان مش /z/.",
+      "grammar": "How much is + اسم مفرد: سؤال عن السعر.",
+      "usage": "أول سؤال في أي محل، عادي مع أي بائع.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-002",
+      "en": "Do you have this in a bigger size?",
+      "ar": "عندكم ده مقاس أكبر؟",
+      "ipa": "/du ju hæv ðɪs ɪn ə ˈbɪɡər saɪz/",
+      "pron": "bigger بتتقال /ˈbɪɡər/ بالـ g نطقها /g/ صريحة، والـ a في a بتتقال /ə/ خفيفة.",
+      "grammar": "in + مقاس/لون: حرف الجر الثابت مع المواصفات.",
+      "usage": "في محل هدوم، بعد ما تشوف القطعة.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-003",
+      "en": "Do you have this in another colour?",
+      "ar": "عندكم ده بلون تاني؟",
+      "ipa": "/du ju hæv ðɪs ɪn əˈnʌðər ˈkʌlər/",
+      "pron": "another الـ th هنا /ð/ مجهورة، والضغط على nʌ.",
+      "grammar": "another + اسم مفرد: واحد تاني من نفس النوع.",
+      "usage": "لو اللون مش عاجبك.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-004",
+      "en": "Can I try it on?",
+      "ar": "ممكن أجرّبه؟",
+      "ipa": "/kæn aɪ traɪ ɪt ɑn/",
+      "pron": "try الـ y بتتقال /aɪ/، و it on بيتوصلوا في الكلام السريع /ɪtɑn/.",
+      "grammar": "try on فعل مركب؛ الضمير it بيجي في النص.",
+      "usage": "قبل ما تشتري هدوم أو جزمة.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-005",
+      "en": "Where is the fitting room?",
+      "ar": "غرفة القياس فين؟",
+      "ipa": "/wer ɪz ðə ˈfɪtɪŋ rum/",
+      "pron": "fitting الـ tt بتتقال /t/ واحدة مش مضاعفة، والـ ng /ŋ/ من غير g.",
+      "grammar": "Where is + اسم: سؤال مكان.",
+      "usage": "في محل هدوم كبير.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-006",
+      "en": "It is too tight.",
+      "ar": "ده ضيّق أوي.",
+      "ipa": "/ɪt ɪz tu taɪt/",
+      "pron": "tight الـ gh ساكتة خالص، فبتتقال /taɪt/ زي tide بالظبط.",
+      "grammar": "too + صفة: أكتر من المقبول، مش very.",
+      "usage": "وانت في غرفة القياس، للبائع.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-007",
+      "en": "It fits perfectly.",
+      "ar": "ده مقاسي بالظبط.",
+      "ipa": "/ɪt fɪts ˈpɝfɪktli/",
+      "pron": "fits الـ ts في الآخر بتتقال ورا بعض، و perfectly الضغط على pɝ.",
+      "grammar": "fit فعل بمعنى «يطلع على المقاس»، والظرف بعده.",
+      "usage": "لما القطعة تطلع مظبوطة.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-008",
+      "en": "I am just looking, thanks.",
+      "ar": "بتفرّج بس، شكراً.",
+      "ipa": "/aɪ æm dʒʌst ˈlʊkɪŋ θæŋks/",
+      "pron": "just الـ j بتتقال /dʒ/، و thanks فيها /θ/ بين الأسنان مش /t/ أو /s/.",
+      "grammar": "Present continuous لحاجة بتحصل دلوقتي.",
+      "usage": "رد على بائع عرض المساعدة، بأدب.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-009",
+      "en": "Do you have this in stock?",
+      "ar": "ده موجود عندكم؟",
+      "ipa": "/du ju hæv ðɪs ɪn stɑk/",
+      "pron": "stock الـ o بتتقال /ɑ/ قصيرة، والـ ck /k/ واحدة بس.",
+      "grammar": "in stock تعبير ثابت، عكسه out of stock.",
+      "usage": "لما تكون شايف الموديل على النت أو في فرع تاني.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-010",
+      "en": "Is this on sale?",
+      "ar": "ده عليه تخفيض؟",
+      "ipa": "/ɪz ðɪs ɑn seɪl/",
+      "pron": "sale الـ a بتتقال /eɪ/ مش /æ/، زي sail بالظبط.",
+      "grammar": "on sale = معروض بسعر مخفض، مختلفة عن for sale.",
+      "usage": "قبل ما تدفع، ممكن توفّر.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-011",
+      "en": "Is there a discount?",
+      "ar": "فيه خصم؟",
+      "ipa": "/ɪz ðer ə ˈdɪskaʊnt/",
+      "pron": "discount الضغط على dis، والـ ou بتتقال /aʊ/ زي house.",
+      "grammar": "Is there + اسم: سؤال وجود.",
+      "usage": "في محلات البازار، سؤال عادي جداً في مصر.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-012",
+      "en": "That is too expensive.",
+      "ar": "ده غالي أوي.",
+      "ipa": "/ðæt ɪz tu ɪkˈspensɪv/",
+      "pron": "expensive الضغط على pen مش على ex، والـ x بتتقال /ks/.",
+      "grammar": "too + صفة، بتبان أقوى من very expensive.",
+      "usage": "قبل التفاوض، بنبرة هادية مش اتهام.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-013",
+      "en": "Can you do a better price?",
+      "ar": "ممكن تعملي سعر أحسن؟",
+      "ipa": "/kæn ju du ə ˈbetər praɪs/",
+      "pron": "better الـ tt بتتقال خفيفة شبه d في الأمريكي /ˈbedər/، والـ price /aɪ/.",
+      "grammar": "do a price تعبير عامي شائع في التفاوض.",
+      "usage": "في الأسواق والبازار. مش في المولات بسعر ثابت.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-014",
+      "en": "I will take it.",
+      "ar": "هاخده.",
+      "ipa": "/aɪl teɪk ɪt/",
+      "pron": "will بتتقال /l/ بس في الكلام السريع، فالجملة بتبقى /aɪl teɪk ɪt/.",
+      "grammar": "will + مصدر: قرار في لحظة الكلام.",
+      "usage": "للبائع لما تقرر الشراء.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-015",
+      "en": "I will think about it.",
+      "ar": "هفكر فيه.",
+      "ipa": "/aɪl θɪŋk əˈbaʊt ɪt/",
+      "pron": "think فيها /θ/ بين الأسنان، والـ ng /ŋ/ من غير g خالص.",
+      "grammar": "will + مصدر بعد think about.",
+      "usage": "رفض مهذب من غير ما تقول مش عاجبني.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-016",
+      "en": "Can I return it if it does not fit?",
+      "ar": "ممكن أرجّعه لو مش على مقاسي؟",
+      "ipa": "/kæn aɪ rɪˈtɝn ɪt ɪf ɪt ˈdʌznt fɪt/",
+      "pron": "does not بتتقال /ˈdʌznt/، والـ r في return بتتقال واضحة في الأول.",
+      "grammar": "if + جملة شرط في الحاضر: الحالة الأولى.",
+      "usage": "اسأل قبل الدفع، خصوصاً في الهدوم.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-017",
+      "en": "What is the return policy?",
+      "ar": "سياسة الاسترجاع إيه؟",
+      "ipa": "/wɑt ɪz ðə rɪˈtɝn ˈpɑləsi/",
+      "pron": "policy الضغط على pol، والـ c بتتقال /s/ مش /k/.",
+      "grammar": "What is + اسم: سؤال عن معلومة.",
+      "usage": "في محلات كبيرة أو شراء أونلاين.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-018",
+      "en": "Can I get a refund?",
+      "ar": "ممكن أسترد فلوسي؟",
+      "ipa": "/kæn aɪ ɡet ə ˈrifʌnd/",
+      "pron": "refund كاسم الضغط على re، ولو فعل بتبقى /rɪˈfʌnd/ بالضغط على fund.",
+      "grammar": "get a refund: refund اسم، والفعل معاه get.",
+      "usage": "لما الحاجة تطلع بايظة أو مش زي الوصف.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-019",
+      "en": "Could I have a bag, please?",
+      "ar": "ممكن شنطة، لو سمحت؟",
+      "ipa": "/kʊd aɪ hæv ə bæɡ pliz/",
+      "pron": "could الـ l ساكتة، فبتتقال /kʊd/؛ و please الـ ea /i/.",
+      "grammar": "Could I have + اسم: طلب مؤدب.",
+      "usage": "بعد الدفع، في أي محل.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-020",
+      "en": "Do you accept cards?",
+      "ar": "بتقبلوا كروت؟",
+      "ipa": "/du ju əkˈsept kɑdz/",
+      "pron": "accept الضغط على cept، والـ cc بتتقال /k/ واحدة.",
+      "grammar": "accept + اسم جمع من غير the للتعبير العام.",
+      "usage": "قبل الشراء، لو مش معاك كاش.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-021",
+      "en": "Can I pay cash on delivery?",
+      "ar": "ممكن أدفع كاش عند الاستلام؟",
+      "ipa": "/kæn aɪ peɪ kæʃ ɑn dɪˈlɪvəri/",
+      "pron": "delivery الضغط على liv، والـ e في الأول /ɪ/ خفيفة مش /e/.",
+      "grammar": "cash on delivery تعبير ثابت في الطلبات أونلاين.",
+      "usage": "مع شركات الشحن أو المتاجر الأونلاين.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-022",
+      "en": "Could you gift-wrap it?",
+      "ar": "ممكن تغلّفها هدية؟",
+      "ipa": "/kʊd ju ˈɡɪft ræp ɪt/",
+      "pron": "gift الـ f و t ورا بعض، والـ wrap الـ w ساكتة فبتتقال /ræp/.",
+      "grammar": "اسم مركب gift-wrap بيتحول لفعل، والضمير في النص.",
+      "usage": "لما تشتري حاجة هدية لحد.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-023",
+      "en": "Where can I find the milk?",
+      "ar": "ألاقي اللبن فين؟",
+      "ipa": "/wer kæn aɪ faɪnd ðə mɪlk/",
+      "pron": "milk الـ l قبل الـ k بتتقال، والـ i /ɪ/ قصيرة مش /i/.",
+      "grammar": "Where can I + مصدر: سؤال عن مكان حاجة.",
+      "usage": "في سوبر ماركت كبير، لأي موظف.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-024",
+      "en": "Do you have a smaller pack?",
+      "ar": "عندكم عبوة أصغر؟",
+      "ipa": "/du ju hæv ə ˈsmɔlər pæk/",
+      "pron": "smaller الـ all بتتقال /ɔl/، والـ er /ər/ خفيفة.",
+      "grammar": "صفة مقارنة (smaller) قبل الاسم.",
+      "usage": "لما العبوة الكبيرة كبيرة عليك.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-025",
+      "en": "Is this fresh?",
+      "ar": "ده طازة؟",
+      "ipa": "/ɪz ðɪs freʃ/",
+      "pron": "fresh الـ sh /ʃ/، ومفيش /e/ طويلة خالص.",
+      "grammar": "Is + اسم + صفة: سؤال عن حالة.",
+      "usage": "في سوق خضار أو فرن أو سمك.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-026",
+      "en": "What is the expiry date?",
+      "ar": "تاريخ الانتهاء إمتى؟",
+      "ipa": "/wɑt ɪz ði ɪkˈspaɪri deɪt/",
+      "pron": "expiry الضغط على pi، والـ date /eɪ/ زي late.",
+      "grammar": "What is + اسم: سؤال عن معلومة مطبوعة.",
+      "usage": "لأي حاجة معلبة أو ألبان.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-027",
+      "en": "Do you sell phone chargers?",
+      "ar": "بتبيعوا شواحن موبايل؟",
+      "ipa": "/du ju sel foʊn ˈtʃɑdʒərz/",
+      "pron": "phone الـ ph بتتقال /f/ والـ e ساكتة، و chargers /tʃ/ في الأول.",
+      "grammar": "Do you sell + اسم جمع: سؤال عن توفر منتج.",
+      "usage": "في محل إلكترونيات أو سوبر ماركت.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-028",
+      "en": "I am looking for a gift for my mother.",
+      "ar": "بدوّر على هدية لوالدتي.",
+      "ipa": "/aɪ æm ˈlʊkɪŋ fər ə ɡɪft fər maɪ ˈmʌðər/",
+      "pron": "mother الـ th /ð/ مجهورة، والـ o /ʌ/ مش /ɑ/.",
+      "grammar": "look for = يبحث عن، فعل مركب بحرف جر.",
+      "usage": "في محل هدايا، بيساعد البائع يرشحلك.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-029",
+      "en": "Could you show me that one?",
+      "ar": "ممكن توريني ده؟",
+      "ipa": "/kʊd ju ʃoʊ mi ðæt wʌn/",
+      "pron": "show /ʃoʊ/ مش /soʊ/، و one الـ o بتتقال /wʌ/ غريبة عن الكتابة.",
+      "grammar": "show + شخص + شيء: الفعل بياخد مفعولين.",
+      "usage": "لما تشوف حاجة في الفترينة.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-030",
+      "en": "Do you have this in black?",
+      "ar": "عندكم ده أسود؟",
+      "ipa": "/du ju hæv ðɪs ɪn blæk/",
+      "pron": "black الـ a /æ/ مفتوحة، والـ ck /k/ واحدة.",
+      "grammar": "in + لون: نفس حرف الجر بتاع المقاس.",
+      "usage": "في محل هدوم أو أحذية.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-031",
+      "en": "Can I order it online?",
+      "ar": "ممكن أطلبه أونلاين؟",
+      "ipa": "/kæn aɪ ˈɔdər ɪt ɑnˈlaɪn/",
+      "pron": "order الضغط على or، والـ online الضغط على line في الآخر.",
+      "grammar": "order + مفعول + online ظرف طريقة.",
+      "usage": "لما الحاجة مش موجودة في الفرع.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-032",
+      "en": "How long is the warranty?",
+      "ar": "الضمان كام سنة؟",
+      "ipa": "/haʊ lɑŋ ɪz ðə ˈwɑrənti/",
+      "pron": "warranty الـ rr /r/ واحدة، والضغط على war مش على ty.",
+      "grammar": "How long is + اسم: سؤال عن المدة.",
+      "usage": "لأي جهاز إلكتروني قبل الدفع.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-033",
+      "en": "Does it come with a charger?",
+      "ar": "بييجي معاه شاحن؟",
+      "ipa": "/dʌz ɪt kʌm wɪð ə ˈtʃɑdʒər/",
+      "pron": "charger الـ ch /tʃ/، والـ with هنا /wɪð/ مجهورة لأن بعدها صوت مجهور.",
+      "grammar": "come with = بييجي مع، فعل مركب.",
+      "usage": "قبل شراء موبايل أو لابتوب.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-034",
+      "en": "I need a receipt, please.",
+      "ar": "عايز إيصال، لو سمحت.",
+      "ipa": "/aɪ nid ə rɪˈsit pliz/",
+      "pron": "receipt الـ p ساكتة خالص، فبتتقال /rɪˈsit/ زي receive.",
+      "grammar": "I need + اسم: طلب مباشر ومقبول في المحلات.",
+      "usage": "لازم لأي حاجة ليها ضمان أو استرجاع.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-035",
+      "en": "Can I exchange it for another size?",
+      "ar": "ممكن أبدّله بمقاس تاني؟",
+      "ipa": "/kæn aɪ ɪksˈtʃeɪndʒ ɪt fər əˈnʌðər saɪz/",
+      "pron": "exchange فيها /ks/ بعدين /tʃ/، والضغط على change.",
+      "grammar": "exchange + شيء + for + بديل: حرف الجر for.",
+      "usage": "بعد الشراء، لو المقاس غلط.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-036",
+      "en": "The price tag is missing.",
+      "ar": "مفيش سعر على الحاجة.",
+      "ipa": "/ðə praɪs tæɡ ɪz ˈmɪsɪŋ/",
+      "pron": "price /aɪ/، و missing الـ ss /s/ واحدة والـ ng /ŋ/ من غير g.",
+      "grammar": "Present continuous للوصف الحالي؛ missing صفة.",
+      "usage": "في محل، قبل ما تسأل البائع.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-037",
+      "en": "Is delivery free?",
+      "ar": "التوصيل مجاني؟",
+      "ipa": "/ɪz dɪˈlɪvəri fri/",
+      "pron": "free الـ ee /i/ طويلة، والـ r بتتقال قبل الـ ee.",
+      "grammar": "Is + اسم + صفة: سؤال عن صفة.",
+      "usage": "قبل تأكيد أوردر أونلاين.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-038",
+      "en": "When will it arrive?",
+      "ar": "هيوصل إمتى؟",
+      "ipa": "/wen wɪl ɪt əˈraɪv/",
+      "pron": "arrive الضغط على rive، والـ a في الأول /ə/ خفيفة.",
+      "grammar": "When + will + فاعل + مصدر: سؤال عن المستقبل.",
+      "usage": "بعد الطلب، عشان تعرف تستنى إمتى.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-039",
+      "en": "I would like two of these.",
+      "ar": "عايز اتنين من دول.",
+      "ipa": "/aɪ wʊd laɪk tu əv ðiz/",
+      "pron": "of بتتقال /əv/ مش /ɑf/، و would الـ l ساكتة.",
+      "grammar": "عدد + of + ضمير جمع: كمية من مجموعة.",
+      "usage": "في أي محل، طلب كمية.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-040",
+      "en": "Do you have a loyalty card?",
+      "ar": "عندكم كارت ولاء؟",
+      "ipa": "/du ju hæv ə ˈlɔɪəlti kɑd/",
+      "pron": "loyalty فيها /ɔɪ/ زي boy، والضغط على loy.",
+      "grammar": "Do you have + اسم: سؤال وجود/ملكية.",
+      "usage": "في سوبر ماركت أو صيدلية كبيرة.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-041",
+      "en": "Could you check the stock in another branch?",
+      "ar": "ممكن تتأكد من المخزون في فرع تاني؟",
+      "ipa": "/kʊd ju tʃek ðə stɑk ɪn əˈnʌðər brɑntʃ/",
+      "pron": "check /tʃ/ في الأول، و branch الـ ch /tʃ/ في الآخر.",
+      "grammar": "check + اسم: فعل عادي، من غير حرف جر.",
+      "usage": "لما مقاسك مش موجود في الفرع ده.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-042",
+      "en": "It is out of stock.",
+      "ar": "ده خلص من المخزون.",
+      "ipa": "/ɪt ɪz aʊt əv stɑk/",
+      "pron": "out /aʊ/ زي house، والـ of /əv/ خفيفة.",
+      "grammar": "out of stock تعبير ثابت، عكس in stock.",
+      "usage": "رد البائع، وبتسأل بعدها عن البديل.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-043",
+      "en": "Can you hold it for me until tomorrow?",
+      "ar": "ممكن تحجزهولي لبكرة؟",
+      "ipa": "/kæn ju hoʊld ɪt fər mi ənˈtɪl təˈmɑroʊ/",
+      "pron": "hold الـ l بتتقال، و tomorrow الضغط على mor.",
+      "grammar": "hold + شيء + for me + until + وقت.",
+      "usage": "لما تحتاج ترجع تاني بيوم.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-044",
+      "en": "I paid online but the order did not go through.",
+      "ar": "دفعت أونلاين بس الطلب ما تمّش.",
+      "ipa": "/aɪ peɪd ɑnˈlaɪn bʌt ði ˈɔdər dɪd nɑt ɡoʊ θru/",
+      "pron": "paid /eɪ/ زي said مختلفة، و through الـ gh ساكتة فبتتقال /θru/.",
+      "grammar": "go through فعل مركب معناه «يكتمل بنجاح».",
+      "usage": "مع خدمة العملاء، ومعاك رقم الطلب.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-045",
+      "en": "Thank you, that is all.",
+      "ar": "شكراً، ده كل حاجة.",
+      "ipa": "/θæŋk ju ðæt ɪz ɔl/",
+      "pron": "thank فيها /θ/ بين الأسنان، والـ all /ɔl/ بـ l واضحة.",
+      "grammar": "That is all جملة قصيرة لتأكيد إن الطلب خلص.",
+      "usage": "للبائع اللي بيسأل لو محتاج حاجة تانية.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-046",
+      "en": "Do you have these in a large?",
+      "ar": "عندك ده مقاس لارج؟",
+      "ipa": "/du ju hæv ðiz ɪn ə lɑrdʒ/",
+      "pron": "these فيها /ð/، والـ large فيها /ɑr/.",
+      "grammar": "Do you have these in + مقاس: سؤال عن مقاس معين.",
+      "usage": "في محل هدوم لما تحب تجرب مقاس أكبر.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-047",
+      "en": "What's the price of this?",
+      "ar": "سعر ده كام؟",
+      "ipa": "/wʌts ðə praɪs əv ðɪs/",
+      "pron": "price فيها /aɪ/، والـ of خفيفة.",
+      "grammar": "What's the price of: سؤال مباشر عن السعر.",
+      "usage": "وانت واقف قدام الحاجة في المحل.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-048",
+      "en": "Is it okay if I try it on?",
+      "ar": "ينفع أقيسه؟",
+      "ipa": "/ɪz ɪt oʊˈkeɪ ɪf aɪ traɪ ɪt ɑn/",
+      "pron": "okay فيها /oʊ/، والـ try فيها /aɪ/.",
+      "grammar": "Is it okay if: طلب إذن مهذب.",
+      "usage": "في محل هدوم قبل الشراء.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-049",
+      "en": "Where can I try these on?",
+      "ar": "فين أقدر أقيس الحاجات دي؟",
+      "ipa": "/wɛr kæn aɪ traɪ ðiz ɑn/",
+      "pron": "try on: الـ on خفيفة، والـ these /ðiz/.",
+      "grammar": "Where can I: سؤال عن مكان ممكن تعمل فيه حاجة.",
+      "usage": "أول ما تدخل محل فيه غرف قياس.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-050",
+      "en": "I'm just looking, thanks.",
+      "ar": "بتفرج بس، شكراً.",
+      "ipa": "/aɪm dʒʌst ˈlʊkɪŋ θæŋks/",
+      "pron": "just فيها /ʌ/، والـ looking فيها /ʊ/.",
+      "grammar": "just looking: رد مهذب على البايع.",
+      "usage": "لما البايع يسألك محتاج مساعدة وانت لسه بتتفرج.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-051",
+      "en": "Do you have it in another colour?",
+      "ar": "عندك منه لون تاني؟",
+      "ipa": "/du ju hæv ɪt ɪn əˈnʌðər ˈkʌlər/",
+      "pron": "colour فيها /ʌ/، والـ another فيها /ʌ/.",
+      "grammar": "in another colour: طلب بديل بلون مختلف.",
+      "usage": "لما اللون اللي شايفه مش عاجبك.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-052",
+      "en": "I'll take this one.",
+      "ar": "هاخد ده.",
+      "ipa": "/aɪl teɪk ðɪs wʌn/",
+      "pron": "take فيها /eɪ/، والـ this فيها /ð/.",
+      "grammar": "I'll take: قرار شراء سريع.",
+      "usage": "في الكاشير أو مع البايع.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-053",
+      "en": "Can I pay by card here?",
+      "ar": "ممكن أدفع بالكارت هنا؟",
+      "ipa": "/kæn aɪ peɪ baɪ kɑrd hɪr/",
+      "pron": "pay فيها /eɪ/، والـ card فيها /ɑr/.",
+      "grammar": "pay by + وسيلة: طريقة الدفع.",
+      "usage": "قبل ما تفتح المحفظة في أي محل.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-054",
+      "en": "Is there a discount on this?",
+      "ar": "فيه خصم على ده؟",
+      "ipa": "/ɪz ðɛr ə ˈdɪskaʊnt ɑn ðɪs/",
+      "pron": "discount الضغط على dis، والـ on خفيفة.",
+      "grammar": "Is there a discount: سؤال عن خصم.",
+      "usage": "في محل فيه عروض أو في موسم تخفيضات.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-055",
+      "en": "Could you check if you have it in stock?",
+      "ar": "ممكن تتأكد لو موجود في المخزن؟",
+      "ipa": "/kʊd ju tʃɛk ɪf ju hæv ɪt ɪn stɑk/",
+      "pron": "stock فيها /ɑ/، والـ check فيها /tʃ/.",
+      "grammar": "in stock: موجود في المخزن، عكس out of stock.",
+      "usage": "لما المقاس أو اللون مش موجود على الرف.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-056",
+      "en": "It's too expensive for me.",
+      "ar": "ده غالي عليّ قوي.",
+      "ipa": "/ɪts tu ɪkˈspɛnsɪv fɔr mi/",
+      "pron": "too فيها /u/ طويلة، والـ expensive الضغط على pen.",
+      "grammar": "too + صفة: أكتر من اللازم.",
+      "usage": "لما تفاصل أو ترفض سعر بلطف.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-057",
+      "en": "Can I return it if it doesn't fit?",
+      "ar": "ممكن أرجعه لو مش على مقاسي؟",
+      "ipa": "/kæn aɪ rɪˈtɜrn ɪt ɪf ɪt ˈdʌzənt fɪt/",
+      "pron": "return الضغط على turn، والـ fit فيها /ɪ/.",
+      "grammar": "if + مضارع: شرط للسياسة.",
+      "usage": "قبل ما تشتري هدوم أو جزمة.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-058",
+      "en": "I'd like a refund, please.",
+      "ar": "عايز أرجّع الفلوس لو سمحت.",
+      "ipa": "/aɪd laɪk ə ˈrifʌnd pliz/",
+      "pron": "refund الضغط على re، والـ please فيها /i/ طويلة.",
+      "grammar": "I'd like a refund: طلب استرداد رسمي.",
+      "usage": "في الكاشير ومعاك الفاتورة.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-059",
+      "en": "The receipt is in the bag.",
+      "ar": "الإيصال في الشنطة.",
+      "ipa": "/ðə rɪˈsit ɪz ɪn ðə bæɡ/",
+      "pron": "receipt فيها p ساكتة، والـ bag فيها /æ/.",
+      "grammar": "is in: مكان الحاجة.",
+      "usage": "لما يطلبوا الفاتورة وانت بتدور عليها.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-060",
+      "en": "Do you deliver to Cairo?",
+      "ar": "بتوصلوا القاهرة؟",
+      "ipa": "/du ju dɪˈlɪvər tə ˈkaɪroʊ/",
+      "pron": "deliver الضغط على liv، والـ Cairo فيها /aɪ/.",
+      "grammar": "deliver to + مكان: التوصيل لمكان.",
+      "usage": "في محل أثاث أو أجهزة كبيرة.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-061",
+      "en": "How long does delivery take?",
+      "ar": "التوصيل بياخد قد إيه؟",
+      "ipa": "/haʊ lɔŋ dʌz dɪˈlɪvəri teɪk/",
+      "pron": "delivery الضغط على liv، والـ take فيها /eɪ/.",
+      "grammar": "How long does + فعل: سؤال عن المدة.",
+      "usage": "وانت بتسأل قبل ما تدفع.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-062",
+      "en": "Can I get a bag, please?",
+      "ar": "ممكن شنطة لو سمحت؟",
+      "ipa": "/kæn aɪ ɡɛt ə bæɡ pliz/",
+      "pron": "bag فيها /æ/، والـ get فيها /ɛ/.",
+      "grammar": "Can I get: طلب بسيط في المحل.",
+      "usage": "عند الكاشير بعد ما تدفع.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-063",
+      "en": "I need a smaller size.",
+      "ar": "محتاج مقاس أصغر.",
+      "ipa": "/aɪ nid ə ˈsmɔlər saɪz/",
+      "pron": "smaller فيها /ɔ/، والـ size فيها /aɪ/.",
+      "grammar": "smaller: مقارنة بسيطة بـ er.",
+      "usage": "وانت في غرفة القياس.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-064",
+      "en": "Does it come with a warranty?",
+      "ar": "بييجي بضمان؟",
+      "ipa": "/dʌz ɪt kʌm wɪð ə ˈwɔrənti/",
+      "pron": "warranty الضغط على war، والـ with فيها /ð/.",
+      "grammar": "come with: بييجي معاه، تعبير ثابت.",
+      "usage": "قبل ما تشتري موبايل أو جهاز.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-065",
+      "en": "Can I exchange it for another one?",
+      "ar": "ممكن أبدله بواحد تاني؟",
+      "ipa": "/kæn aɪ ɪksˈtʃeɪndʒ ɪt fɔr əˈnʌðər wʌn/",
+      "pron": "exchange فيها /ks/ و /tʃ/، والضغط على change.",
+      "grammar": "exchange for: تبديل بحاجة تانية.",
+      "usage": "لما الحاجة مش عاجباك ومش عايز فلوسك.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-066",
+      "en": "I'm looking for a gift for my mother.",
+      "ar": "بدور على هدية لأمي.",
+      "ipa": "/aɪm ˈlʊkɪŋ fɔr ə ɡɪft fɔr maɪ ˈmʌðər/",
+      "pron": "gift فيها /ɡ/، والـ mother فيها /ð/.",
+      "grammar": "looking for: بدور على، فعل مركب.",
+      "usage": "لما تطلب من البايع يساعدك تختار.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-067",
+      "en": "Have you got it in dark blue?",
+      "ar": "عندك منه كحلي غامق؟",
+      "ipa": "/hæv ju ɡɑt ɪt ɪn dɑrk blu/",
+      "pron": "dark فيها /ɑr/، والـ blue فيها /u/ طويلة.",
+      "grammar": "Have you got: صيغة بريطانية شائعة لـ Do you have.",
+      "usage": "لما عايز لون معين ومش لاقيه.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-068",
+      "en": "There's no price on this.",
+      "ar": "مفيش سعر مكتوب على ده.",
+      "ipa": "/ðɛrz noʊ praɪs ɑn ðɪs/",
+      "pron": "There's = There is، والـ price فيها /aɪ/.",
+      "grammar": "There's no + اسم: نفي وجود حاجة.",
+      "usage": "وانت في المحل ومحتاج تعرف السعر.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-069",
+      "en": "Is this the final price?",
+      "ar": "ده السعر النهائي؟",
+      "ipa": "/ɪz ðɪs ðə ˈfaɪnəl praɪs/",
+      "pron": "final الضغط على fi، والـ price فيها /aɪ/.",
+      "grammar": "final price: السعر النهائي بعد الخصم.",
+      "usage": "قبل ما تدفع أو تفاصل.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-070",
+      "en": "Could you keep it for me until tomorrow?",
+      "ar": "ممكن تخليهولي لحد بكرة؟",
+      "ipa": "/kʊd ju kip ɪt fɔr mi ənˈtɪl təˈmɑroʊ/",
+      "pron": "keep فيها /i/ طويلة، والـ until الضغط على til.",
+      "grammar": "Could you keep it: طلب حجز مؤقت بأدب.",
+      "usage": "لما محتاج تفكر أو تجيب فلوس.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-071",
+      "en": "I bought this yesterday and it's broken.",
+      "ar": "اشتريت ده امبارح وهو مكسور.",
+      "ipa": "/aɪ bɔt ðɪs ˈjɛstərdeɪ ænd ɪts ˈbroʊkən/",
+      "pron": "bought فيها /ɔ/، والـ broken فيها /oʊ/.",
+      "grammar": "bought: ماضي buy، و it's broken وصف النتيجة.",
+      "usage": "في الكاشير عشان تبدل أو ترجّع.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-072",
+      "en": "Could you wrap it as a gift?",
+      "ar": "ممكن تغلفه كهدية؟",
+      "ipa": "/kʊd ju ræp ɪt æz ə ɡɪft/",
+      "pron": "wrap فيها w ساكتة، والـ gift فيها /ɡ/.",
+      "grammar": "as a gift: كهدية، تعبير ثابت.",
+      "usage": "بعد ما تشتري هدية لحد.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-073",
+      "en": "Where can I find the shoes?",
+      "ar": "فين ألاقي الجزمة؟",
+      "ipa": "/wɛr kæn aɪ faɪnd ðə ʃuz/",
+      "pron": "shoes فيها /u/ طويلة، والـ find فيها /aɪ/.",
+      "grammar": "Where can I find: سؤال عن مكان قسم معين.",
+      "usage": "في مول كبير أو سوبر ماركت.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-074",
+      "en": "I'll think about it and come back.",
+      "ar": "هفكر وأرجع تاني.",
+      "ipa": "/aɪl θɪŋk əˈbaʊt ɪt ænd kʌm bæk/",
+      "pron": "think فيها /θ/، والـ come فيها /ʌ/.",
+      "grammar": "will + فعل: قرار مؤجل بلطف.",
+      "usage": "لما البايع يزن عليك ومش قررت.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-075",
+      "en": "Do you have a smaller branch nearby?",
+      "ar": "عندكم فرع أصغر قريب؟",
+      "ipa": "/du ju hæv ə ˈsmɔlər bræntʃ nɪrˈbaɪ/",
+      "pron": "branch فيها /tʃ/، والـ nearby فيها /aɪ/.",
+      "grammar": "Do you have + اسم: سؤال عن توفر.",
+      "usage": "لما المحل كبير ومحتاج حاجة سريعة.",
+      "level": "A2"
+    },
+    {
+      "id": "shopping-076",
+      "en": "I want this shirt.",
+      "ar": "عايز القميص ده.",
+      "ipa": "/aɪ wɑnt ðɪs ʃɜrt/",
+      "pron": "shirt فيها /ʃ/ زي sh.",
+      "grammar": "want + this + اسم = عايز الحاجة دي.",
+      "usage": "وانت في المحل.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-077",
+      "en": "This shirt is big.",
+      "ar": "القميص ده كبير.",
+      "ipa": "/ðɪs ʃɜrt ɪz bɪɡ/",
+      "pron": "shirt فيها /ɜr/ زي إِر.",
+      "grammar": "This + اسم + is + صفة.",
+      "usage": "وانت بتقيس.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-078",
+      "en": "This shirt is small.",
+      "ar": "القميص ده صغير.",
+      "ipa": "/ðɪs ʃɜrt ɪz smɔl/",
+      "pron": "small فيها /sm/ ورا بعض.",
+      "grammar": "This + اسم + is + صفة.",
+      "usage": "وانت بتقيس.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-079",
+      "en": "I like this colour.",
+      "ar": "بحب اللون ده.",
+      "ipa": "/aɪ laɪk ðɪs ˈkʌlər/",
+      "pron": "colour فيها /ʌ/ قصيرة.",
+      "grammar": "like + حاجة = بحب حاجة.",
+      "usage": "للبياع.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-080",
+      "en": "The shop is open.",
+      "ar": "المحل فاتح.",
+      "ipa": "/ðə ʃɑp ɪz ˈoʊpən/",
+      "pron": "open فيها /oʊ/ ممدودة.",
+      "grammar": "is open = فاتح.",
+      "usage": "وانت رايح تشتري.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-081",
+      "en": "I go to the shop.",
+      "ar": "بروح المحل.",
+      "ipa": "/aɪ ɡoʊ tu ðə ʃɑp/",
+      "pron": "go to بتنطق جو تَ.",
+      "grammar": "go to + مكان = بروح مكان.",
+      "usage": "في الكلام عن يومك.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-082",
+      "en": "I buy shoes.",
+      "ar": "بشتري جزمة.",
+      "ipa": "/aɪ baɪ ʃuz/",
+      "pron": "shoes فيها /ʃuz/.",
+      "grammar": "buy + حاجة = بشتري حاجة.",
+      "usage": "في المحل.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-083",
+      "en": "The shoes are black.",
+      "ar": "الجزمة سودا.",
+      "ipa": "/ðə ʃuz ɑr blæk/",
+      "pron": "black فيها /æ/ قصيرة.",
+      "grammar": "are + صفة = الجمع صفة.",
+      "usage": "وانت بتختار.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-084",
+      "en": "I need a new bag.",
+      "ar": "محتاج شنطة جديدة.",
+      "ipa": "/aɪ nid ə nu bæɡ/",
+      "pron": "new فيها /nu/.",
+      "grammar": "need a + اسم = محتاج حاجة.",
+      "usage": "قبل ما تسافر أو تخرج.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-085",
+      "en": "This is my size.",
+      "ar": "ده مقاسي.",
+      "ipa": "/ðɪs ɪz maɪ saɪz/",
+      "pron": "size فيها /aɪ/ وآخرها /z/.",
+      "grammar": "my size = مقاسي.",
+      "usage": "في محل الهدوم.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-086",
+      "en": "I pay at the desk.",
+      "ar": "بدفع عند الكاشير.",
+      "ipa": "/aɪ peɪ ət ðə dɛsk/",
+      "pron": "desk فيها /ɛ/ قصيرة.",
+      "grammar": "at the desk = عند الكاشير.",
+      "usage": "آخر حاجة في المحل.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-087",
+      "en": "The girl helps me.",
+      "ar": "البنت بتساعدني.",
+      "ipa": "/ðə ɡɜrl hɛlps mi/",
+      "pron": "girl فيها /ɜr/.",
+      "grammar": "she + فعل + s في المضارع.",
+      "usage": "في المحل.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-088",
+      "en": "I take the blue one.",
+      "ar": "بخد الأزرق.",
+      "ipa": "/aɪ teɪk ðə blu wʌn/",
+      "pron": "blue فيها /blu/.",
+      "grammar": "the + لون + one = الحاجة بلون.",
+      "usage": "وانت بتختار.",
+      "level": "A1"
+    },
+    {
+      "id": "shopping-089",
+      "en": "The shop is in the next street.",
+      "ar": "المحل في الشارع اللي بعده.",
+      "ipa": "/ðə ʃɑp ɪz ɪn ðə nɛkst strit/",
+      "pron": "next فيها /nɛkst/.",
+      "grammar": "in the next street = في الشارع اللي بعده.",
+      "usage": "لما حد يسألك المحل فين.",
+      "level": "A1"
+    }
+  ]
 }

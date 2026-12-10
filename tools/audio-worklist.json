@@ -3420,6 +3420,76 @@
   "text": "Do you have a smaller branch nearby?"
  },
  {
+  "id": "shopping-076",
+  "topic": "shopping",
+  "text": "I want this shirt."
+ },
+ {
+  "id": "shopping-077",
+  "topic": "shopping",
+  "text": "This shirt is big."
+ },
+ {
+  "id": "shopping-078",
+  "topic": "shopping",
+  "text": "This shirt is small."
+ },
+ {
+  "id": "shopping-079",
+  "topic": "shopping",
+  "text": "I like this colour."
+ },
+ {
+  "id": "shopping-080",
+  "topic": "shopping",
+  "text": "The shop is open."
+ },
+ {
+  "id": "shopping-081",
+  "topic": "shopping",
+  "text": "I go to the shop."
+ },
+ {
+  "id": "shopping-082",
+  "topic": "shopping",
+  "text": "I buy shoes."
+ },
+ {
+  "id": "shopping-083",
+  "topic": "shopping",
+  "text": "The shoes are black."
+ },
+ {
+  "id": "shopping-084",
+  "topic": "shopping",
+  "text": "I need a new bag."
+ },
+ {
+  "id": "shopping-085",
+  "topic": "shopping",
+  "text": "This is my size."
+ },
+ {
+  "id": "shopping-086",
+  "topic": "shopping",
+  "text": "I pay at the desk."
+ },
+ {
+  "id": "shopping-087",
+  "topic": "shopping",
+  "text": "The girl helps me."
+ },
+ {
+  "id": "shopping-088",
+  "topic": "shopping",
+  "text": "I take the blue one."
+ },
+ {
+  "id": "shopping-089",
+  "topic": "shopping",
+  "text": "The shop is in the next street."
+ },
+ {
   "id": "money-001",
   "topic": "money",
   "text": "Where is the nearest ATM?"
@@ -7593,6 +7663,131 @@
   "id": "complaints-105",
   "topic": "complaints",
   "text": "Thanks for sorting it out so quickly."
+ },
+ {
+  "id": "complaints-106",
+  "topic": "complaints",
+  "text": "This is broken."
+ },
+ {
+  "id": "complaints-107",
+  "topic": "complaints",
+  "text": "This is not good."
+ },
+ {
+  "id": "complaints-108",
+  "topic": "complaints",
+  "text": "The food is cold."
+ },
+ {
+  "id": "complaints-109",
+  "topic": "complaints",
+  "text": "My room is dirty."
+ },
+ {
+  "id": "complaints-110",
+  "topic": "complaints",
+  "text": "The bus is very late."
+ },
+ {
+  "id": "complaints-111",
+  "topic": "complaints",
+  "text": "I want a new one."
+ },
+ {
+  "id": "complaints-112",
+  "topic": "complaints",
+  "text": "I want my money."
+ },
+ {
+  "id": "complaints-113",
+  "topic": "complaints",
+  "text": "Please fix this today."
+ },
+ {
+  "id": "complaints-114",
+  "topic": "complaints",
+  "text": "This is not what I asked for."
+ },
+ {
+  "id": "complaints-115",
+  "topic": "complaints",
+  "text": "I am not happy."
+ },
+ {
+  "id": "complaints-116",
+  "topic": "complaints",
+  "text": "It does not work."
+ },
+ {
+  "id": "complaints-117",
+  "topic": "complaints",
+  "text": "The door does not close."
+ },
+ {
+  "id": "complaints-118",
+  "topic": "complaints",
+  "text": "The water is not hot."
+ },
+ {
+  "id": "complaints-119",
+  "topic": "complaints",
+  "text": "The TV is not working."
+ },
+ {
+  "id": "complaints-120",
+  "topic": "complaints",
+  "text": "I wait for one hour."
+ },
+ {
+  "id": "complaints-121",
+  "topic": "complaints",
+  "text": "Nobody answers the phone."
+ },
+ {
+  "id": "complaints-122",
+  "topic": "complaints",
+  "text": "I want to speak to the manager."
+ },
+ {
+  "id": "complaints-123",
+  "topic": "complaints",
+  "text": "This is too small."
+ },
+ {
+  "id": "complaints-124",
+  "topic": "complaints",
+  "text": "I call the shop."
+ },
+ {
+  "id": "complaints-125",
+  "topic": "complaints",
+  "text": "The man says sorry."
+ },
+ {
+  "id": "complaints-126",
+  "topic": "complaints",
+  "text": "I need a new room."
+ },
+ {
+  "id": "complaints-127",
+  "topic": "complaints",
+  "text": "The window does not close."
+ },
+ {
+  "id": "complaints-128",
+  "topic": "complaints",
+  "text": "I want to cancel the order."
+ },
+ {
+  "id": "complaints-129",
+  "topic": "complaints",
+  "text": "I will come back tomorrow."
+ },
+ {
+  "id": "complaints-130",
+  "topic": "complaints",
+  "text": "Thanks for listening to me."
  },
  {
   "id": "time-001",

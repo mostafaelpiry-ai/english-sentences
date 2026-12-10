@@ -1,0 +1,147 @@
+{
+ "topic": "shopping",
+ "level": "A1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I want this shirt.",
+   "ar": "عايز القميص ده.",
+   "ipa": "/aɪ wɑnt ðɪs ʃɜrt/",
+   "pron": "shirt فيها /ʃ/ زي sh.",
+   "grammar": "want + this + اسم = عايز الحاجة دي.",
+   "usage": "وانت في المحل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "This shirt is big.",
+   "ar": "القميص ده كبير.",
+   "ipa": "/ðɪs ʃɜrt ɪz bɪɡ/",
+   "pron": "shirt فيها /ɜr/ زي إِر.",
+   "grammar": "This + اسم + is + صفة.",
+   "usage": "وانت بتقيس.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "This shirt is small.",
+   "ar": "القميص ده صغير.",
+   "ipa": "/ðɪs ʃɜrt ɪz smɔl/",
+   "pron": "small فيها /sm/ ورا بعض.",
+   "grammar": "This + اسم + is + صفة.",
+   "usage": "وانت بتقيس.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I like this colour.",
+   "ar": "بحب اللون ده.",
+   "ipa": "/aɪ laɪk ðɪs ˈkʌlər/",
+   "pron": "colour فيها /ʌ/ قصيرة.",
+   "grammar": "like + حاجة = بحب حاجة.",
+   "usage": "للبياع.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "The shop is open.",
+   "ar": "المحل فاتح.",
+   "ipa": "/ðə ʃɑp ɪz ˈoʊpən/",
+   "pron": "open فيها /oʊ/ ممدودة.",
+   "grammar": "is open = فاتح.",
+   "usage": "وانت رايح تشتري.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I go to the shop.",
+   "ar": "بروح المحل.",
+   "ipa": "/aɪ ɡoʊ tu ðə ʃɑp/",
+   "pron": "go to بتنطق جو تَ.",
+   "grammar": "go to + مكان = بروح مكان.",
+   "usage": "في الكلام عن يومك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I buy shoes.",
+   "ar": "بشتري جزمة.",
+   "ipa": "/aɪ baɪ ʃuz/",
+   "pron": "shoes فيها /ʃuz/.",
+   "grammar": "buy + حاجة = بشتري حاجة.",
+   "usage": "في المحل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "The shoes are black.",
+   "ar": "الجزمة سودا.",
+   "ipa": "/ðə ʃuz ɑr blæk/",
+   "pron": "black فيها /æ/ قصيرة.",
+   "grammar": "are + صفة = الجمع صفة.",
+   "usage": "وانت بتختار.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I need a new bag.",
+   "ar": "محتاج شنطة جديدة.",
+   "ipa": "/aɪ nid ə nu bæɡ/",
+   "pron": "new فيها /nu/.",
+   "grammar": "need a + اسم = محتاج حاجة.",
+   "usage": "قبل ما تسافر أو تخرج.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "This is my size.",
+   "ar": "ده مقاسي.",
+   "ipa": "/ðɪs ɪz maɪ saɪz/",
+   "pron": "size فيها /aɪ/ وآخرها /z/.",
+   "grammar": "my size = مقاسي.",
+   "usage": "في محل الهدوم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I pay at the desk.",
+   "ar": "بدفع عند الكاشير.",
+   "ipa": "/aɪ peɪ ət ðə dɛsk/",
+   "pron": "desk فيها /ɛ/ قصيرة.",
+   "grammar": "at the desk = عند الكاشير.",
+   "usage": "آخر حاجة في المحل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The girl helps me.",
+   "ar": "البنت بتساعدني.",
+   "ipa": "/ðə ɡɜrl hɛlps mi/",
+   "pron": "girl فيها /ɜr/.",
+   "grammar": "she + فعل + s في المضارع.",
+   "usage": "في المحل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I take the blue one.",
+   "ar": "بخد الأزرق.",
+   "ipa": "/aɪ teɪk ðə blu wʌn/",
+   "pron": "blue فيها /blu/.",
+   "grammar": "the + لون + one = الحاجة بلون.",
+   "usage": "وانت بتختار.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "The shop is in the next street.",
+   "ar": "المحل في الشارع اللي بعده.",
+   "ipa": "/ðə ʃɑp ɪz ɪn ðə nɛkst strit/",
+   "pron": "next فيها /nɛkst/.",
+   "grammar": "in the next street = في الشارع اللي بعده.",
+   "usage": "لما حد يسألك المحل فين.",
+   "level": "A1"
+  }
+ ]
+}

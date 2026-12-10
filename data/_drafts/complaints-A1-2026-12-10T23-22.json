@@ -1,0 +1,257 @@
+{
+ "topic": "complaints",
+ "level": "A1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "This is broken.",
+   "ar": "ده مكسور.",
+   "ipa": "/ðɪs ɪz ˈbroʊkən/",
+   "pron": "broken فيها /oʊ/ ممدودة.",
+   "grammar": "This is + صفة = ده صفة.",
+   "usage": "وانت بترجع حاجة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "This is not good.",
+   "ar": "ده مش حلو.",
+   "ipa": "/ðɪs ɪz nɑt ɡʊd/",
+   "pron": "not فيها /ɑ/ مفتوحة في الأمريكي.",
+   "grammar": "is not + صفة = مش صفة.",
+   "usage": "في أي شكوى.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "The food is cold.",
+   "ar": "الأكل ساقع.",
+   "ipa": "/ðə fud ɪz koʊld/",
+   "pron": "cold فيها /oʊ/ ممدودة.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "في المطعم.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "My room is dirty.",
+   "ar": "أوضتي مش نضيفة.",
+   "ipa": "/maɪ rum ɪz ˈdɜrti/",
+   "pron": "dirty فيها /ɜr/.",
+   "grammar": "is + صفة = الحاجة صفة.",
+   "usage": "في الفندق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "The bus is very late.",
+   "ar": "الأتوبيس متأخر جداً.",
+   "ipa": "/ðə bʌs ɪz ˈvɛri leɪt/",
+   "pron": "very الضغط على فيه.",
+   "grammar": "very + صفة = صفة جداً.",
+   "usage": "وانت مستني.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I want a new one.",
+   "ar": "عايز واحد جديد.",
+   "ipa": "/aɪ wɑnt ə nu wʌn/",
+   "pron": "one فيها /wʌn/.",
+   "grammar": "a new one = واحد جديد.",
+   "usage": "لما الحاجة تبوظ.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I want my money.",
+   "ar": "عايز فلوسي.",
+   "ipa": "/aɪ wɑnt maɪ ˈmʌni/",
+   "pron": "money فيها /mʌ/.",
+   "grammar": "want + حاجة = عايز حاجة.",
+   "usage": "في الشكوى.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Please fix this today.",
+   "ar": "صلّح ده النهاردة لو سمحت.",
+   "ipa": "/pliz fɪks ðɪs təˈdeɪ/",
+   "pron": "fix فيها /fɪks/.",
+   "grammar": "Please + فعل = لو سمحت اعمل حاجة.",
+   "usage": "في أي مشكلة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "This is not what I asked for.",
+   "ar": "ده مش اللي طلبته.",
+   "ipa": "/ðɪs ɪz nɑt wʌt aɪ æskt fɔr/",
+   "pron": "asked فيها /æskt/.",
+   "grammar": "not what I asked for = مش اللي طلبته.",
+   "usage": "في المطعم أو المحل.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I am not happy.",
+   "ar": "أنا مش مبسوط.",
+   "ipa": "/aɪ æm nɑt ˈhæpi/",
+   "pron": "happy فيها /æ/.",
+   "grammar": "I am not + صفة = أنا مش.",
+   "usage": "في الشكوى.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "It does not work.",
+   "ar": "مش شغال.",
+   "ipa": "/ɪt dʌz nɑt wɜrk/",
+   "pron": "does بتنطق /dʌz/.",
+   "grammar": "it does not + فعل = مش بيعمل.",
+   "usage": "لما حاجة تبوظ.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The door does not close.",
+   "ar": "الباب مش بيقفل.",
+   "ipa": "/ðə dɔr dʌz nɑt kloʊz/",
+   "pron": "close فيها /z/ في الآخر.",
+   "grammar": "does not + فعل = مش بيعمل.",
+   "usage": "في الفندق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "The water is not hot.",
+   "ar": "المية مش سخنة.",
+   "ipa": "/ðə ˈwɔtər ɪz nɑt hɑt/",
+   "pron": "hot فيها /ɑ/ مفتوحة.",
+   "grammar": "is not + صفة = مش صفة.",
+   "usage": "في الحمام.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "The TV is not working.",
+   "ar": "التليفزيون مش شغال.",
+   "ipa": "/ðə ˌtiˈvi ɪz nɑt ˈwɜrkɪŋ/",
+   "pron": "TV بتنطق تي ڤي.",
+   "grammar": "is not working = مش شغال.",
+   "usage": "في الأوضة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I wait for one hour.",
+   "ar": "بستنى ساعة.",
+   "ipa": "/aɪ weɪt fər wʌn ˈaʊər/",
+   "pron": "hour فيها /aʊər/ والـh ساكتة.",
+   "grammar": "wait for + وقت = بستنى مدة.",
+   "usage": "في الشكوى.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Nobody answers the phone.",
+   "ar": "محدش بيرد على التليفون.",
+   "ipa": "/ˈnoʊbɑdi ˈænsərz ðə foʊn/",
+   "pron": "answers فيها /z/ في الآخر.",
+   "grammar": "Nobody + فعل + s.",
+   "usage": "لما محدش يرد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I want to speak to the manager.",
+   "ar": "عايز أكلم المدير.",
+   "ipa": "/aɪ wɑnt tu spik tu ðə ˈmænɪdʒər/",
+   "pron": "manager فيها /dʒ/.",
+   "grammar": "speak to + حد = أكلم حد.",
+   "usage": "لما المشكلة تكبر.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "This is too small.",
+   "ar": "ده صغير أوي.",
+   "ipa": "/ðɪs ɪz tu smɔl/",
+   "pron": "too فيها /u/ ممدودة.",
+   "grammar": "too + صفة = صفة أوي.",
+   "usage": "لما المقاس يبقى غلط.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I call the shop.",
+   "ar": "بتصل بالمحل.",
+   "ipa": "/aɪ kɔl ðə ʃɑp/",
+   "pron": "call فيها /kɔl/.",
+   "grammar": "call + مكان/حد = بتصل بـ.",
+   "usage": "بعد ما تشتري.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "The man says sorry.",
+   "ar": "الراجل بيقول آسف.",
+   "ipa": "/ðə mæn sɛz ˈsɑri/",
+   "pron": "says فيها /sɛz/.",
+   "grammar": "he + فعل + s في المضارع.",
+   "usage": "لما حد يعتذرلك.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I need a new room.",
+   "ar": "محتاج أوضة تانية.",
+   "ipa": "/aɪ nid ə nu rum/",
+   "pron": "room فيها /u/ ممدودة.",
+   "grammar": "need a new + اسم = محتاج حاجة تانية.",
+   "usage": "في الفندق.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "The window does not close.",
+   "ar": "الشباك مش بيقفل.",
+   "ipa": "/ðə ˈwɪndoʊ dʌz nɑt kloʊz/",
+   "pron": "window فيها /w/ في الأول.",
+   "grammar": "does not + فعل = مش بيعمل.",
+   "usage": "في الأوضة.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I want to cancel the order.",
+   "ar": "عايز ألغي الطلب.",
+   "ipa": "/aɪ wɑnt tu ˈkænsəl ði ˈɔrdər/",
+   "pron": "cancel الضغط على كان.",
+   "grammar": "want to + فعل = عايز أعمل حاجة.",
+   "usage": "في التليفون أو الأونلاين.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I will come back tomorrow.",
+   "ar": "هرجع بكرة.",
+   "ipa": "/aɪ wɪl kʌm bæk təˈmɑroʊ/",
+   "pron": "tomorrow الضغط على ما.",
+   "grammar": "will + فعل = هعمل حاجة.",
+   "usage": "لما تحدد ميعاد.",
+   "level": "A1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Thanks for listening to me.",
+   "ar": "شكراً إنك سمعتني.",
+   "ipa": "/θæŋks fər ˈlɪsənɪŋ tu mi/",
+   "pron": "Thanks فيها /θ/؛ listening فيها /s/ ساكتة.",
+   "grammar": "Thanks for + فعل + ing = شكراً على.",
+   "usage": "آخر أي شكوى.",
+   "level": "A1"
+  }
+ ]
+}
