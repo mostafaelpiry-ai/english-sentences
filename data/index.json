@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 706,
+  "total": 745,
   "topics": [
     {
       "id": "greetings",
@@ -17,8 +17,10 @@
       "titleEn": "Small talk",
       "icon": "☕",
       "file": "data/smalltalk.json",
-      "count": 40,
-      "levels": {}
+      "count": 79,
+      "levels": {
+        "A2": 39
+      }
     },
     {
       "id": "polite",

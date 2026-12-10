@@ -1,0 +1,398 @@
+{
+ "topic": "smalltalk",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "How was your weekend?",
+   "ar": "إجازتك كانت إزاي؟",
+   "ipa": "/haʊ wəz jɔːr ˈwikɛnd/",
+   "pron": "weekend الضغط على week، والـ end خفيفة.",
+   "grammar": "How was + اسم: سؤال عن حاجة خلصت.",
+   "usage": "أول يوم شغل، مع زميل أو صاحب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "I stayed at home and watched a series.",
+   "ar": "قعدت في البيت واتفرجت على مسلسل.",
+   "ipa": "/aɪ steɪd æt hoʊm ænd wɑtʃt ə ˈsɪriz/",
+   "pron": "watched فيها /tʃt/، والـ series الضغط على se.",
+   "grammar": "ماضي بسيط: stayed و watched، والـ ed بتتنطق.",
+   "usage": "لما حد يسألك عملت إيه في الأجازة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "The traffic was terrible this morning.",
+   "ar": "الزحمة كانت بشعة الصبح.",
+   "ipa": "/ðə ˈtræfɪk wəz ˈtɛrəbəl ðɪs ˈmɔrnɪŋ/",
+   "pron": "traffic الضغط على tra، والـ terrible الضغط على ter.",
+   "grammar": "was + صفة: وصف حاجة في الماضي.",
+   "usage": "وانت داخل الشغل متأخر أو بتشرح ليه اتأخرت.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I'm going to start going to the gym next week.",
+   "ar": "ناوي أبدأ أروح الجيم الأسبوع الجاي.",
+   "ipa": "/aɪm ˈɡoʊɪŋ tə stɑrt ˈɡoʊɪŋ tə ðə dʒɪm nɛkst wik/",
+   "pron": "gym فيها /dʒ/، والـ next فيها /ks/.",
+   "grammar": "going to + مصدر: خطة قريبة.",
+   "usage": "في كلام عادي عن خططك، مع صاحب أو زميل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Did you see the match last night?",
+   "ar": "شفت الماتش امبارح بالليل؟",
+   "ipa": "/dɪd ju si ðə mætʃ læst naɪt/",
+   "pron": "match فيها /tʃ/، والـ night فيها /aɪ/.",
+   "grammar": "Did you + مصدر: سؤال في الماضي، الفعل مش بيتصرف.",
+   "usage": "مع أصحابك أو زمايلك اللي بيتابعوا الكورة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I couldn't sleep because of the noise.",
+   "ar": "مقدرتش أنام من الدوشة.",
+   "ipa": "/aɪ ˈkʊdənt slip bɪˈkɔz əv ðə nɔɪz/",
+   "pron": "couldn't فيها l ساكتة، والـ noise فيها /ɔɪ/.",
+   "grammar": "couldn't + مصدر: نفي للقدرة في الماضي.",
+   "usage": "لما حد يسألك شكلك تعبان ليه.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "My phone died, so I couldn't call you.",
+   "ar": "موبايلي فصل، فمقدرتش أكلمك.",
+   "ipa": "/maɪ foʊn daɪd soʊ aɪ ˈkʊdənt kɔl ju/",
+   "pron": "died فيها /aɪ/، والـ phone فيها /oʊ/.",
+   "grammar": "so + نتيجة: تربط السبب بالنتيجة.",
+   "usage": "لما تعتذر لحد إنك مردتش عليه.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "What are you doing this evening?",
+   "ar": "بتعمل إيه النهاردة بالليل؟",
+   "ipa": "/wʌt ɑr ju ˈduɪŋ ðɪs ˈivnɪŋ/",
+   "pron": "evening الضغط على eve، والـ ing خفيفة.",
+   "grammar": "are you + ing: سؤال عن حاجة دلوقتي أو قريبة.",
+   "usage": "مع صاحبك وانت بتخطط تخرجوا.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I'm thinking of changing my job.",
+   "ar": "بفكر أغير شغلي.",
+   "ipa": "/aɪm ˈθɪŋkɪŋ əv ˈtʃeɪndʒɪŋ maɪ dʒɑb/",
+   "pron": "thinking فيها /θ/، والـ job فيها /dʒ/.",
+   "grammar": "think of + ing: بتفكر في حاجة بجدية.",
+   "usage": "مع حد قريب منك بتثق فيه، مش في مقابلة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "That sounds like a good idea.",
+   "ar": "دي فكرة كويسة.",
+   "ipa": "/ðæt saʊndz laɪk ə ɡʊd aɪˈdɪə/",
+   "pron": "sounds فيها /aʊ/، والـ idea الضغط على de.",
+   "grammar": "That sounds: تعليق على اقتراح حد.",
+   "usage": "لما حد يقترح حاجة وانت موافق.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I've been busy with work all week.",
+   "ar": "كنت مشغول بالشغل الأسبوع كله.",
+   "ipa": "/aɪv bɪn ˈbɪzi wɪð wɜrk ɔl wik/",
+   "pron": "busy فيها /z/، والـ work فيها /ɜr/.",
+   "grammar": "have been + صفة: حالة مستمرة لحد دلوقتي.",
+   "usage": "لما تعتذر إنك مختفي أو مردتش على حد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Do you want to grab a coffee later?",
+   "ar": "تحب نشرب قهوة بعدين؟",
+   "ipa": "/du ju wɑnt tə ɡræb ə ˈkɔfi ˈleɪtər/",
+   "pron": "grab فيها /æ/، والـ coffee الضغط على cof.",
+   "grammar": "grab a coffee: تعبير عامي معناه نشرب قهوة سريعاً.",
+   "usage": "مع زميل في الشغل أو صاحب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Sorry, I'm running late.",
+   "ar": "معلش، أنا هتأخر.",
+   "ipa": "/ˈsɑri aɪm ˈrʌnɪŋ leɪt/",
+   "pron": "running فيها /ʌ/، والـ late فيها /eɪ/.",
+   "grammar": "be running late: متأخر عن المعاد، بتعبير ثابت.",
+   "usage": "في رسالة أو مكالمة قبل ما توصل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I'll call you back in ten minutes.",
+   "ar": "هكلمك تاني بعد عشر دقايق.",
+   "ipa": "/aɪl kɔl ju bæk ɪn tɛn ˈmɪnɪts/",
+   "pron": "back فيها /æ/، والـ minutes فيها /ɪ/.",
+   "grammar": "will + فعل: قرار لحظي، و in + مدة.",
+   "usage": "وانت في وسط حاجة ومش قادر تتكلم.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "It's much colder than yesterday.",
+   "ar": "الجو أبرد بكتير من امبارح.",
+   "ipa": "/ɪts mʌtʃ ˈkoʊldər ðæn ˈjɛstərdeɪ/",
+   "pron": "colder فيها /oʊ/، والـ than فيها /ð/.",
+   "grammar": "much + مقارنة + than: فرق كبير في المقارنة.",
+   "usage": "في كلام عادي عن الجو، مع أي حد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I forgot my umbrella and got wet.",
+   "ar": "نسيت الشمسية واتبلت.",
+   "ipa": "/aɪ fərˈɡɑt maɪ ʌmˈbrɛlə ænd ɡɑt wɛt/",
+   "pron": "forgot الضغط على got، والـ umbrella الضغط على brel.",
+   "grammar": "forgot: ماضي forget، و got wet تعبير ثابت.",
+   "usage": "لما تحكي عن يوم مطر حصل معاك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "My brother is getting married next month.",
+   "ar": "أخويا هيتجوز الشهر الجاي.",
+   "ipa": "/maɪ ˈbrʌðər ɪz ˈɡɛtɪŋ ˈmærid nɛkst mʌnθ/",
+   "pron": "brother فيها /ð/، والـ married الضغط على mar.",
+   "grammar": "is getting married: حدث قريب مرتب له.",
+   "usage": "في كلام عائلي مع زميل أو صاحب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I'm not really into football, to be honest.",
+   "ar": "أنا مش متابع كورة بصراحة.",
+   "ipa": "/aɪm nɑt ˈrɪli ˈɪntu ˈfʊtbɔl tə bi ˈɑnəst/",
+   "pron": "into فيها /ɪ/، والـ football الضغط على foot.",
+   "grammar": "be into: مهتم بحاجة، تعبير عامي.",
+   "usage": "لما حد يسألك عن هواية مش بتحبها.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "We should meet up sometime next week.",
+   "ar": "لازم نتقابل الأسبوع الجاي في وقت ما.",
+   "ipa": "/wi ʃʊd mit ʌp ˈsʌmtaɪm nɛkst wik/",
+   "pron": "meet up: الـ up خفيفة، والـ sometime فيها /ʌ/.",
+   "grammar": "meet up: فعل مركب معناه نتقابل.",
+   "usage": "مع صاحب بقالك فترة مشوفتوش.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Sorry for the late reply.",
+   "ar": "معلش على التأخير في الرد.",
+   "ipa": "/ˈsɑri fɔr ðə leɪt rɪˈplaɪ/",
+   "pron": "reply الضغط على ply، والـ late فيها /eɪ/.",
+   "grammar": "Sorry for + اسم: اعتذار عن حاجة حصلت.",
+   "usage": "في رسالة واتساب أو إيميل مردتش عليه بسرعة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I've got a lot on my plate this week.",
+   "ar": "عندي شغل كتير الأسبوع ده.",
+   "ipa": "/aɪv ɡɑt ə lɑt ɑn maɪ pleɪt ðɪs wik/",
+   "pron": "plate فيها /eɪ/، والـ lot فيها /ɑ/.",
+   "grammar": "have got: عندي، وأسلوب بريطاني شائع.",
+   "usage": "لما حد يطلب منك حاجة وانت مضغوط.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "That's exactly what I thought.",
+   "ar": "ده بالظبط اللي أنا فكرت فيه.",
+   "ipa": "/ðæts ɪɡˈzæktli wʌt aɪ θɔt/",
+   "pron": "exactly الضغط على zact، والـ thought فيها /ɔ/.",
+   "grammar": "That's + جملة: تعليق بيأكد كلام اللي قدامك.",
+   "usage": "في كلام عادي لما حد يقول رأيك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Let's take a short break.",
+   "ar": "خلينا ناخد بريك قصير.",
+   "ipa": "/lɛts teɪk ə ʃɔrt breɪk/",
+   "pron": "short فيها /ɔr/، والـ break فيها /eɪ/.",
+   "grammar": "Let's + مصدر: اقتراح مشترك.",
+   "usage": "في الشغل أو في أي جلسة طويلة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I didn't catch what you said.",
+   "ar": "مسمعتش اللي قلته.",
+   "ipa": "/aɪ ˈdɪdənt kætʃ wʌt ju sɛd/",
+   "pron": "catch فيها /æ/، والـ said فيها /ɛ/.",
+   "grammar": "didn't catch: مسمعتش، تعبير مهذب.",
+   "usage": "في مكالمة أو في مكان فيه دوشة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "He's been working here for five years.",
+   "ar": "هو بيشتغل هنا من خمس سنين.",
+   "ipa": "/hiz bɪn ˈwɜrkɪŋ hɪr fɔr faɪv jɪrz/",
+   "pron": "years فيها /ɪr/، والـ working فيها /ɜr/.",
+   "grammar": "has been + ing + for: مدة مستمرة لحد دلوقتي.",
+   "usage": "وانت بتتكلم عن حد في الشغل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "I'd love to, but I'm busy that day.",
+   "ar": "نفسي، بس أنا مشغول اليوم ده.",
+   "ipa": "/aɪd lʌv tu bʌt aɪm ˈbɪzi ðæt deɪ/",
+   "pron": "love فيها /ʌ/، والـ busy فيها /z/.",
+   "grammar": "I'd love to, but: رفض مهذب مع سبب.",
+   "usage": "لما حد يعزمك ومش قادر تروح.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Can you give me a hand with this?",
+   "ar": "ممكن تساعدني في ده؟",
+   "ipa": "/kæn ju ɡɪv mi ə hænd wɪð ðɪs/",
+   "pron": "hand فيها /æ/، والـ with فيها /ð/.",
+   "grammar": "give me a hand: ساعدني، تعبير عامي.",
+   "usage": "في الشغل أو في البيت لما تحتاج مساعدة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I'll text you when I get there.",
+   "ar": "هبعتلك رسالة لما أوصل.",
+   "ipa": "/aɪl tɛkst ju wɛn aɪ ɡɛt ðɛr/",
+   "pron": "text فيها /ks/, والـ there فيها /ð/.",
+   "grammar": "when + مضارع: بعد لما، مش will.",
+   "usage": "قبل ما تخرج ومعاك حد مستني يعرف.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "It's been a long day.",
+   "ar": "كان يوم طويل.",
+   "ipa": "/ɪts bɪn ə lɔŋ deɪ/",
+   "pron": "long فيها /ɔ/، والـ day فيها /eɪ/.",
+   "grammar": "It's been: كان ولسه أثره، مضارع تام.",
+   "usage": "وانت راجع البيت أو بتتكلم في آخر اليوم.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "I'm not feeling well today.",
+   "ar": "مش حاسس نفسي كويس النهاردة.",
+   "ipa": "/aɪm nɑt ˈfilɪŋ wɛl təˈdeɪ/",
+   "pron": "feeling فيها /i/ طويلة، والـ well فيها /ɛ/.",
+   "grammar": "be feeling + صفة: حالتك دلوقتي.",
+   "usage": "لما تعتذر عن الشغل أو تشرح ليه مش مركز.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Do you mind if I join you?",
+   "ar": "تزعل لو قعدت معاك؟",
+   "ipa": "/du ju maɪnd ɪf aɪ dʒɔɪn ju/",
+   "pron": "join فيها /ɔɪ/، والـ mind فيها /aɪ/.",
+   "grammar": "Do you mind if: طلب إذن مؤدب.",
+   "usage": "في كافيه أو في أي مكان مزدحم.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I'll let you know by tomorrow.",
+   "ar": "هقولك بكرة بالكتير.",
+   "ipa": "/aɪl lɛt ju noʊ baɪ təˈmɑroʊ/",
+   "pron": "know فيها k ساكتة، والـ by فيها /aɪ/.",
+   "grammar": "let you know: هبلغك، تعبير مهني.",
+   "usage": "لما حد يسألك على قرار ولسه محتاج وقت.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "We had a great time at the beach.",
+   "ar": "اتمتعنا جداً على البحر.",
+   "ipa": "/wi hæd ə ɡreɪt taɪm æt ðə bitʃ/",
+   "pron": "great فيها /eɪ/، والـ beach فيها /i/ طويلة.",
+   "grammar": "have a great time: تعبير ثابت معناه اتبسطنا.",
+   "usage": "لما تحكي عن أجازة أو نزهة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "My mother called me three times today.",
+   "ar": "أمي كلمتني تلات مرات النهاردة.",
+   "ipa": "/maɪ ˈmʌðər kɔld mi θri taɪmz təˈdeɪ/",
+   "pron": "mother فيها /ð/، والـ times فيها /aɪ/.",
+   "grammar": "ماضي بسيط مع عدد مرات.",
+   "usage": "في كلام عائلي مع زميل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I usually wake up at six, but not on Fridays.",
+   "ar": "عادة بصحى ستة، بس مش يوم الجمعة.",
+   "ipa": "/aɪ ˈjuʒuəli weɪk ʌp æt sɪks bʌt nɑt ɑn ˈfraɪdeɪz/",
+   "pron": "usually الضغط على u، والـ Fridays فيها /aɪ/.",
+   "grammar": "usually + مضارع: عادة، و but للاستثناء.",
+   "usage": "لما حد يسألك عن يومك أو مواعيدك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "What do you usually do after work?",
+   "ar": "بتعمل إيه عادة بعد الشغل؟",
+   "ipa": "/wʌt du ju ˈjuʒuəli du ˈæftər wɜrk/",
+   "pron": "after فيها /æ/، والـ work فيها /ɜr/.",
+   "grammar": "What do you usually do: سؤال عن الروتين.",
+   "usage": "في كلام عادي مع زميل أو صاحب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I'm saving up for a new laptop.",
+   "ar": "بجمع فلوس للابتوب جديد.",
+   "ipa": "/aɪm ˈseɪvɪŋ ʌp fɔr ə nu ˈlæptɑp/",
+   "pron": "saving فيها /eɪ/، والـ laptop الضغط على lap.",
+   "grammar": "save up: يجمع فلوس، فعل مركب.",
+   "usage": "في كلام عن خططك أو مشترياتك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I'd better get going, or I'll miss my bus.",
+   "ar": "لازم أمشي خلاص، وإلا هفوّت الأتوبيس.",
+   "ipa": "/aɪd ˈbɛtər ɡɛt ˈɡoʊɪŋ ɔr aɪl mɪs maɪ bʌs/",
+   "pron": "better فيها /t/ خفيفة، والـ going الضغط على go.",
+   "grammar": "had better + مصدر: الأفضل تعملها دلوقتي، و or بتحذر من نتيجة.",
+   "usage": "لما تستأذن من حد وانت مستعجل على مواصلة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "See you tomorrow, take care.",
+   "ar": "أشوفك بكرة، خلي بالك من نفسك.",
+   "ipa": "/si ju təˈmɑroʊ teɪk kɛr/",
+   "pron": "care فيها /ɛr/، والـ tomorrow الضغط على mor.",
+   "grammar": "See you + وقت: وداع قصير، و take care دعوة.",
+   "usage": "وانت بتسلم على حد في الشغل أو بره.",
+   "level": "A2"
+  }
+ ]
+}
