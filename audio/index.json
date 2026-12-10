@@ -41,6 +41,16 @@
       "desc": "ذكر، نبرة أعمق",
       "count": 1450,
       "bytes": 10392860
+    },
+    {
+      "id": "karim",
+      "name": "كريم",
+      "en": "Karim",
+      "engine": "piper",
+      "model": "ryan-high",
+      "desc": "ذكر أبطأ وأوضح، زي مدرّس",
+      "count": 1450,
+      "bytes": 9668263
     }
   ]
 }
