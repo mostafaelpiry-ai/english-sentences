@@ -1,0 +1,77 @@
+{
+ "id": "R08",
+ "level": "A2",
+ "minutes": 5,
+ "title": "أكل في مطعم",
+ "titleEn": "Dinner at a restaurant",
+ "topic": "restaurant",
+ "paras": [
+  {
+   "en": "Karim and his sister went to a small restaurant near the station. The waiter brought the menu and asked if they had a booking.",
+   "ar": "كريم وأخته راحوا مطعم صغير جنب المحطة. الجرسون جاب المنيو وسألهم لو عندهم حجز."
+  },
+  {
+   "en": "They did not, but there was a free table by the window. He said it would be needed again at eight, so they had one hour.",
+   "ar": "ماكانش عندهم، بس كان في طرابيزة فاضية جنب الشباك. قال إنها هتتطلب تاني الساعة تمانية، فمعاهم ساعة واحدة."
+  },
+  {
+   "en": "They ordered two main dishes, one soup and water. When the food came, one dish was cold, and the waiter changed it without a word.",
+   "ar": "طلبوا طبقين أساسيين وشوربة ومياه. لما الأكل جه، طبق كان بارد، والجرسون غيّره من غير كلام."
+  },
+  {
+   "en": "The bill came to 240 pounds. Karim left a little extra and said the cold dish was not a problem, because they fixed it fast.",
+   "ar": "الحساب طلع 240 جنيه. كريم ساب زيادة صغيرة وقال إن الطبق البارد مش مشكلة، لأنهم صلّحوها بسرعة."
+  }
+ ],
+ "words": [
+  {
+   "en": "booking",
+   "ar": "حجز"
+  },
+  {
+   "en": "main dish",
+   "ar": "طبق أساسي"
+  },
+  {
+   "en": "bill",
+   "ar": "الحساب"
+  },
+  {
+   "en": "extra",
+   "ar": "زيادة"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Did they have a booking?",
+   "options": [
+    "Yes, at eight.",
+    "No.",
+    "Yes, by the window."
+   ],
+   "a": 1,
+   "why": "ماكانش عندهم حجز."
+  },
+  {
+   "q": "What was wrong with the food?",
+   "options": [
+    "One dish was cold.",
+    "The soup was late.",
+    "There was no water."
+   ],
+   "a": 0,
+   "why": "طبق كان بارد."
+  },
+  {
+   "q": "How much was the bill?",
+   "options": [
+    "214 pounds.",
+    "204 pounds.",
+    "240 pounds."
+   ],
+   "a": 2,
+   "why": "الحساب كان 240 جنيه."
+  }
+ ],
+ "tip": "\"By the window\" معناها جنب الشباك. ولو عايز تسأل عن الحجز: \"Do you have a table for two?\""
+}

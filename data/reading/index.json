@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 6,
+ "total": 12,
  "texts": [
   {
    "id": "R01",
@@ -61,6 +61,66 @@
    "words": 4,
    "qs": 3,
    "file": "data/reading/R06.json"
+  },
+  {
+   "id": "R07",
+   "title": "مشوار بالتاكسي",
+   "titleEn": "A ride across town",
+   "level": "A2",
+   "minutes": 5,
+   "words": 4,
+   "qs": 3,
+   "file": "data/reading/R07.json"
+  },
+  {
+   "id": "R08",
+   "title": "أكل في مطعم",
+   "titleEn": "Dinner at a restaurant",
+   "level": "A2",
+   "minutes": 5,
+   "words": 4,
+   "qs": 3,
+   "file": "data/reading/R08.json"
+  },
+  {
+   "id": "R09",
+   "title": "الكارت اترفض",
+   "titleEn": "The card was refused",
+   "level": "A2",
+   "minutes": 4,
+   "words": 4,
+   "qs": 3,
+   "file": "data/reading/R09.json"
+  },
+  {
+   "id": "R10",
+   "title": "موعد السفارة",
+   "titleEn": "The visa appointment",
+   "level": "A2",
+   "minutes": 5,
+   "words": 4,
+   "qs": 3,
+   "file": "data/reading/R10.json"
+  },
+  {
+   "id": "R11",
+   "title": "جيران جداد",
+   "titleEn": "New neighbours",
+   "level": "A2",
+   "minutes": 4,
+   "words": 4,
+   "qs": 3,
+   "file": "data/reading/R11.json"
+  },
+  {
+   "id": "R12",
+   "title": "صيانة الموبايل",
+   "titleEn": "The phone repair",
+   "level": "A2",
+   "minutes": 4,
+   "words": 4,
+   "qs": 3,
+   "file": "data/reading/R12.json"
   }
  ]
 }

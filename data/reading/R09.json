@@ -1,0 +1,77 @@
+{
+ "id": "R09",
+ "level": "A2",
+ "minutes": 4,
+ "title": "الكارت اترفض",
+ "titleEn": "The card was refused",
+ "topic": "money",
+ "paras": [
+  {
+   "en": "At the supermarket the machine refused Mona's card twice. The cashier said it might be the bank, not the card.",
+   "ar": "في السوبر ماركت الماكينة رفضت كارت منى مرتين. الكاشير قال يمكن البنك، مش الكارت."
+  },
+  {
+   "en": "Mona opened her banking app in the queue. The card was blocked because she had used it in another city that morning, and the bank wanted to be sure.",
+   "ar": "منى فتحت تطبيق البنك وهي في الصف. الكارت كان متوقف لأنه استخدم في مدينة تانية الصبح، والبنك عايز يتأكد."
+  },
+  {
+   "en": "She pressed a button in the app to confirm the payment, and the card worked on the third try.",
+   "ar": "دوست على زرار في التطبيق تأكيد للعملية، والكارت اشتغل في المحاولة التالتة."
+  },
+  {
+   "en": "The cashier told her this happens a lot with travel. Mona now keeps a little cash in her bag for the days the bank asks questions.",
+   "ar": "الكاشير قال لها ده بيحصل كتير مع السفر. منى بقت تحتفظ بشوية كاش في الشنطة للأيام اللي البنك يسأل فيها."
+  }
+ ],
+ "words": [
+  {
+   "en": "refused",
+   "ar": "رفض"
+  },
+  {
+   "en": "blocked",
+   "ar": "متوقف"
+  },
+  {
+   "en": "confirm",
+   "ar": "يأكّد"
+  },
+  {
+   "en": "cash",
+   "ar": "كاش"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How many times was the card refused?",
+   "options": [
+    "Once.",
+    "Twice.",
+    "Three times."
+   ],
+   "a": 1,
+   "why": "الماكينة رفضت الكارت مرتين."
+  },
+  {
+   "q": "Why was the card blocked?",
+   "options": [
+    "It was old.",
+    "She used it in another city that morning.",
+    "She forgot her PIN."
+   ],
+   "a": 1,
+   "why": "لأنه استخدم في مدينة تانية الصبح."
+  },
+  {
+   "q": "How did she fix it?",
+   "options": [
+    "She called the bank.",
+    "She pressed a button in the app.",
+    "She paid cash."
+   ],
+   "a": 1,
+   "why": "دوست على زرار تأكيد في التطبيق."
+  }
+ ],
+ "tip": "لو الكارت اترفض، جرّب تاني مرة واحدة وبعدها افتح تطبيق البنك: أغلب الحالات تأكيد عملية، مش مشكلة في الكارت."
+}

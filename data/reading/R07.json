@@ -1,0 +1,77 @@
+{
+ "id": "R07",
+ "level": "A2",
+ "minutes": 5,
+ "title": "مشوار بالتاكسي",
+ "titleEn": "A ride across town",
+ "topic": "transport",
+ "paras": [
+  {
+   "en": "Nour ordered a ride from her phone at nine. The app said four minutes, but the car arrived after twelve, because the driver took the wrong exit.",
+   "ar": "نور طلبت عربية من الموبايل الساعة تسعة. التطبيق قال أربع دقايق، بس العربية وصلت بعد اتناشر، لأن السواق خد مخرج غلط."
+  },
+  {
+   "en": "She sent him a message with the name of the shop on the corner. He found her two minutes later and said sorry twice.",
+   "ar": "بعتتله رسالة فيها اسم المحل اللي على الناصية. لقاها بعد دقيقتين وقال آسف مرتين."
+  },
+  {
+   "en": "On the way he asked if she was in a hurry. She said yes, so he took the ring road and skipped the bridge.",
+   "ar": "في الطريق سألها لو مستعجلة. قالت آه، فخد الدائري وسبق الكوبري."
+  },
+  {
+   "en": "She arrived five minutes early and paid the same price the app showed. She says the message with the shop name was the useful part.",
+   "ar": "وصلت قبل الميعاد بخمس دقايق ودفعت نفس السعر اللي التطبيق عرضه. بتقول إن الرسالة اللي فيها اسم المحل كانت أحسن حاجة عملتها."
+  }
+ ],
+ "words": [
+  {
+   "en": "ride",
+   "ar": "مشوار بعربية"
+  },
+  {
+   "en": "exit",
+   "ar": "مخرج"
+  },
+  {
+   "en": "ring road",
+   "ar": "الطريق الدائري"
+  },
+  {
+   "en": "in a hurry",
+   "ar": "مستعجل"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Why was the car late?",
+   "options": [
+    "The driver took the wrong exit.",
+    "The app was wrong.",
+    "Nour was late."
+   ],
+   "a": 0,
+   "why": "السواق خد مخرج غلط."
+  },
+  {
+   "q": "What did Nour send the driver?",
+   "options": [
+    "A photo of herself.",
+    "The name of the shop on the corner.",
+    "Her address number."
+   ],
+   "a": 1,
+   "why": "بعتتله اسم المحل اللي على الناصية."
+  },
+  {
+   "q": "How much did she pay?",
+   "options": [
+    "More than the app showed.",
+    "Less than the app showed.",
+    "The same price the app showed."
+   ],
+   "a": 2,
+   "why": "دفعت نفس السعر اللي التطبيق عرضه."
+  }
+ ],
+ "tip": "\"On the way\" معناها في الطريق، و\"in a hurry\" معناها مستعجل. الاتنين بييجوا في الكلام اليومي أكتر من كلمة \"hurry\" لوحدها."
+}

@@ -1,0 +1,77 @@
+{
+ "id": "R11",
+ "level": "A2",
+ "minutes": 4,
+ "title": "جيران جداد",
+ "titleEn": "New neighbours",
+ "topic": "housing",
+ "paras": [
+  {
+   "en": "A family moved into the flat above Salma last month. The first week was noisy: chairs, music and a drill on Sunday morning.",
+   "ar": "عيلة سكنت في الشقة اللي فوق سلمى الشهر اللي فات. أول أسبوع كان دوشة: كراسي، مزيكا، وشاكوش يوم الأحد الصبح."
+  },
+  {
+   "en": "Salma did not knock on the door angry. She waited until the evening and took them a plate of biscuits.",
+   "ar": "سلمى ماخبطتش الباب وهي متعصبة. استنت لغاية بالليل وخدت لهم طبق بسكوت."
+  },
+  {
+   "en": "She said, in a friendly way, that the ceiling is thin and that the drill woke her son. The father said sorry and moved the drill to the afternoon.",
+   "ar": "قالت، بطريقة ودّية، إن السقف رفيع وإن الشاكوش صحّى ابنها. الأب اعتذر ونقل الشغل بعد الضهر."
+  },
+  {
+   "en": "Since then they say hello in the stairs, and the music stops at ten. Salma says the biscuits cost less than a fight.",
+   "ar": "من ساعتها بيسلّموا على بعض في السلم، والمزيكا بتقف الساعة عشرة. سلمى بتقول إن البسكوت كلف أقل من خناقة."
+  }
+ ],
+ "words": [
+  {
+   "en": "drill",
+   "ar": "شاكوش / دريل"
+  },
+  {
+   "en": "ceiling",
+   "ar": "سقف"
+  },
+  {
+   "en": "friendly",
+   "ar": "ودّي"
+  },
+  {
+   "en": "since then",
+   "ar": "من ساعتها"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the noise on Sunday morning?",
+   "options": [
+    "A drill.",
+    "A party.",
+    "A dog."
+   ],
+   "a": 0,
+   "why": "كان في شاكوش يوم الأحد الصبح."
+  },
+  {
+   "q": "What did Salma take to them?",
+   "options": [
+    "A letter.",
+    "A plate of biscuits.",
+    "A book."
+   ],
+   "a": 1,
+   "why": "خدت لهم طبق بسكوت."
+  },
+  {
+   "q": "What changed after that?",
+   "options": [
+    "The music stops at ten.",
+    "The family moved out.",
+    "Salma moved out."
+   ],
+   "a": 0,
+   "why": "المزيكا بقت تقف الساعة عشرة، والشاكوش اتنقل بعد الضهر."
+  }
+ ],
+ "tip": "\"In a friendly way\" معناها بطريقة ودّية. الجملة دي بتلطّف أي شكوى، وبتخلّي الجار يسمعك بدل ما يتخانق."
+}

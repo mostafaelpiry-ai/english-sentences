@@ -1,0 +1,77 @@
+{
+ "id": "R12",
+ "level": "A2",
+ "minutes": 4,
+ "title": "صيانة الموبايل",
+ "titleEn": "The phone repair",
+ "topic": "shopping",
+ "paras": [
+  {
+   "en": "Hassan's phone stopped charging on a Friday. Two shops told him to buy a new one, and the third asked to see the phone first.",
+   "ar": "موبايل حسن بطل يشحن يوم الجمعة. محلين قالوله اشتري واحد جديد، والتالت قاله خليني أشوفه الأول."
+  },
+  {
+   "en": "The man in the third shop cleaned the port with a small brush and tried another cable. The phone started charging in a minute.",
+   "ar": "الراجل في المحل التالت نضّف الفتحة بفرشاة صغيرة وجرّب كابل تاني. الموبايل بدأ يشحن في دقيقة."
+  },
+  {
+   "en": "He charged Hassan for the cable only, not for the cleaning. He also said: keep the phone out of the bathroom, because steam is worse than water.",
+   "ar": "حسب له على الكابل بس، مش على التنضيف. وقال كمان: بعّد الموبايل عن الحمام، لأن البخار أخطر من المية."
+  },
+  {
+   "en": "Hassan paid 60 pounds instead of 6000. He now asks one question before he buys anything new: can someone look at it first?",
+   "ar": "حسن دفع 60 جنيه بدل 6000. بقى يسأل سؤال واحد قبل ما يشتري أي حاجة جديدة: حد يقدر يبصّ عليها الأول؟"
+  }
+ ],
+ "words": [
+  {
+   "en": "charging",
+   "ar": "شحن"
+  },
+  {
+   "en": "port",
+   "ar": "فتحة الشحن"
+  },
+  {
+   "en": "steam",
+   "ar": "بخار"
+  },
+  {
+   "en": "look at it",
+   "ar": "يبصّ عليه"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What was the problem?",
+   "options": [
+    "The screen was broken.",
+    "The phone stopped charging.",
+    "It was too old."
+   ],
+   "a": 1,
+   "why": "الموبايل بطل يشحن."
+  },
+  {
+   "q": "How did they fix it?",
+   "options": [
+    "They changed the whole phone.",
+    "They cleaned the port and tried another cable.",
+    "They put it in water."
+   ],
+   "a": 1,
+   "why": "نضّفوا الفتحة وجرّبوا كابل تاني."
+  },
+  {
+   "q": "How much did Hassan pay?",
+   "options": [
+    "60 pounds.",
+    "600 pounds.",
+    "6000 pounds."
+   ],
+   "a": 0,
+   "why": "دفع 60 جنيه بدل 6000."
+  }
+ ],
+ "tip": "\"Can someone look at it first?\" سؤال بسيط بيوفّر فلوس كتير قبل أي شراء جديد."
+}

@@ -1,0 +1,77 @@
+{
+ "id": "R10",
+ "level": "A2",
+ "minutes": 5,
+ "title": "موعد السفارة",
+ "titleEn": "The visa appointment",
+ "topic": "travel",
+ "paras": [
+  {
+   "en": "Ahmed booked an appointment for a visa six weeks before his trip. The first free date was only nine days before the flight.",
+   "ar": "أحمد حجز ميعاد فيزا ست أسابيع قبل السفر. أول تاريخ فاضي كان تسع أيام بس قبل الطيارة."
+  },
+  {
+   "en": "He printed the form, the photo and the bank statement. The site said the photo must be six months old or newer, and his was from last year.",
+   "ar": "طبع الفورم والصورة وكشف الحساب. الموقع قال إن الصورة لازم تكون ست شهور أو أحدث، وصورته كانت من السنة اللي فاتت."
+  },
+  {
+   "en": "He took a new photo in a shop near the office, then checked the file name and the size again at home.",
+   "ar": "عمل صورة جديدة في محل جنب المكتب، وبعدها راجع اسم الملف والحجم تاني في البيت."
+  },
+  {
+   "en": "At the office they asked two questions and kept his passport for four days. He says the photo was the only thing that nearly stopped him.",
+   "ar": "في المكتب سألوا سؤالين وخدوا الباسبور أربع أيام. بيقول إن الصورة كانت الحاجة الوحيدة اللي كادت توقفّه."
+  }
+ ],
+ "words": [
+  {
+   "en": "appointment",
+   "ar": "ميعاد"
+  },
+  {
+   "en": "bank statement",
+   "ar": "كشف حساب"
+  },
+  {
+   "en": "passport",
+   "ar": "باسبور"
+  },
+  {
+   "en": "nearly",
+   "ar": "كاد / تقريبًا"
+  }
+ ],
+ "qs": [
+  {
+   "q": "When was the first free appointment?",
+   "options": [
+    "Six weeks before the trip.",
+    "Nine days before the flight.",
+    "After the flight."
+   ],
+   "a": 1,
+   "why": "أول تاريخ فاضي كان تسع أيام قبل الطيارة."
+  },
+  {
+   "q": "What was wrong with his photo?",
+   "options": [
+    "It was too old.",
+    "It was too small.",
+    "It was black and white."
+   ],
+   "a": 0,
+   "why": "الصورة كانت من السنة اللي فاتت، والموقع طالب ست شهور أو أحدث."
+  },
+  {
+   "q": "How long did they keep his passport?",
+   "options": [
+    "One day.",
+    "Four days.",
+    "Six weeks."
+   ],
+   "a": 1,
+   "why": "خدوا الباسبور أربع أيام."
+  }
+ ],
+ "tip": "\"Six months old or newer\" تركيبة شائعة في الشروط: \"قديمة ست شهور أو أحدث\". راجع الشروط قبل ما تحجز الصورة."
+}
