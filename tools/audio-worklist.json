@@ -9748,5 +9748,205 @@
   "id": "cooking-080",
   "topic": "cooking",
   "text": "I'll wash the vegetables and you start the rice."
+ },
+ {
+  "id": "banking-061",
+  "topic": "banking",
+  "text": "I'd like to open a savings account."
+ },
+ {
+  "id": "banking-062",
+  "topic": "banking",
+  "text": "There's a monthly fee on this account."
+ },
+ {
+  "id": "banking-063",
+  "topic": "banking",
+  "text": "The transfer should arrive within two days."
+ },
+ {
+  "id": "banking-064",
+  "topic": "banking",
+  "text": "The machine wouldn't take my card."
+ },
+ {
+  "id": "banking-065",
+  "topic": "banking",
+  "text": "Can I change my PIN at the machine?"
+ },
+ {
+  "id": "banking-066",
+  "topic": "banking",
+  "text": "I need a statement for the last three months."
+ },
+ {
+  "id": "banking-067",
+  "topic": "banking",
+  "text": "The interest rate went up this year."
+ },
+ {
+  "id": "banking-068",
+  "topic": "banking",
+  "text": "I'd like to set up a standing order."
+ },
+ {
+  "id": "banking-069",
+  "topic": "banking",
+  "text": "There's a charge I don't recognize."
+ },
+ {
+  "id": "banking-070",
+  "topic": "banking",
+  "text": "I need to block my card right now."
+ },
+ {
+  "id": "banking-071",
+  "topic": "banking",
+  "text": "How long does a refund take?"
+ },
+ {
+  "id": "banking-072",
+  "topic": "banking",
+  "text": "I'm paying off my loan early."
+ },
+ {
+  "id": "banking-073",
+  "topic": "banking",
+  "text": "The ATM swallowed my card."
+ },
+ {
+  "id": "banking-074",
+  "topic": "banking",
+  "text": "My salary gets paid on the 28th."
+ },
+ {
+  "id": "banking-075",
+  "topic": "banking",
+  "text": "Can I pay this in instalments?"
+ },
+ {
+  "id": "banking-076",
+  "topic": "banking",
+  "text": "I want to close the account."
+ },
+ {
+  "id": "banking-077",
+  "topic": "banking",
+  "text": "What's the exchange rate today?"
+ },
+ {
+  "id": "banking-078",
+  "topic": "banking",
+  "text": "He transferred the money by mistake."
+ },
+ {
+  "id": "banking-079",
+  "topic": "banking",
+  "text": "The payment is still pending."
+ },
+ {
+  "id": "banking-080",
+  "topic": "banking",
+  "text": "I need to update my address."
+ },
+ {
+  "id": "banking-081",
+  "topic": "banking",
+  "text": "They charged me twice for the same thing."
+ },
+ {
+  "id": "banking-082",
+  "topic": "banking",
+  "text": "Keep your receipts in case you need them."
+ },
+ {
+  "id": "banking-083",
+  "topic": "banking",
+  "text": "I set up online banking last week."
+ },
+ {
+  "id": "banking-084",
+  "topic": "banking",
+  "text": "There's not enough money in the account."
+ },
+ {
+  "id": "banking-085",
+  "topic": "banking",
+  "text": "I'd rather pay in cash."
+ },
+ {
+  "id": "banking-086",
+  "topic": "banking",
+  "text": "The branch closes at two on Fridays."
+ },
+ {
+  "id": "banking-087",
+  "topic": "banking",
+  "text": "She works at a bank downtown."
+ },
+ {
+  "id": "banking-088",
+  "topic": "banking",
+  "text": "Can you break this note into smaller ones?"
+ },
+ {
+  "id": "banking-089",
+  "topic": "banking",
+  "text": "I lost my wallet with all my cards."
+ },
+ {
+  "id": "banking-090",
+  "topic": "banking",
+  "text": "The loan needs a guarantor."
+ },
+ {
+  "id": "banking-091",
+  "topic": "banking",
+  "text": "Check the balance before you withdraw."
+ },
+ {
+  "id": "banking-092",
+  "topic": "banking",
+  "text": "He owes me two hundred pounds."
+ },
+ {
+  "id": "banking-093",
+  "topic": "banking",
+  "text": "I paid the bill a day late."
+ },
+ {
+  "id": "banking-094",
+  "topic": "banking",
+  "text": "There's a limit on daily withdrawals."
+ },
+ {
+  "id": "banking-095",
+  "topic": "banking",
+  "text": "I'd like to make a complaint about the service."
+ },
+ {
+  "id": "banking-096",
+  "topic": "banking",
+  "text": "The signature doesn't match the one on file."
+ },
+ {
+  "id": "banking-097",
+  "topic": "banking",
+  "text": "Keep your PIN to yourself."
+ },
+ {
+  "id": "banking-098",
+  "topic": "banking",
+  "text": "The transaction went through twice."
+ },
+ {
+  "id": "banking-099",
+  "topic": "banking",
+  "text": "My account was frozen without warning."
+ },
+ {
+  "id": "banking-100",
+  "topic": "banking",
+  "text": "I'm saving up for a car."
  }
 ]

@@ -602,6 +602,406 @@
       "grammar": "if في سؤال غير مباشر بعد know = إذا كان.",
       "usage": "قبل توقيع أي قرض.",
       "level": "B1"
+    },
+    {
+      "id": "banking-061",
+      "en": "I'd like to open a savings account.",
+      "ar": "عايز أفتح حساب توفير.",
+      "ipa": "/aɪd laɪk tə ˈoʊpən ə ˈseɪvɪŋz əˈkaʊnt/",
+      "pron": "savings /ˈseɪvɪŋz/؛ account /əˈkaʊnt/.",
+      "grammar": "I'd like to + فعل = عايز بأدب.",
+      "usage": "في البنك.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-062",
+      "en": "There's a monthly fee on this account.",
+      "ar": "في رسوم شهرية على الحساب ده.",
+      "ipa": "/ðɛrz ə ˈmʌnθli fi ɑn ðɪs əˈkaʊnt/",
+      "pron": "monthly الضغط على MONTH؛ fee /fi/.",
+      "grammar": "there's + اسم.",
+      "usage": "سؤال عن التكاليف.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-063",
+      "en": "The transfer should arrive within two days.",
+      "ar": "التحويل المفروض يوصل في خلال يومين.",
+      "ipa": "/ðə ˈtrænsfɚ ʃʊd əˈraɪv wɪˈðɪn tu deɪz/",
+      "pron": "transfer /ˈtrænsfɚ/؛ within /wɪˈðɪn/.",
+      "grammar": "should = المفروض.",
+      "usage": "متابعة تحويل.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-064",
+      "en": "The machine wouldn't take my card.",
+      "ar": "الماكينة رفضت الكارت.",
+      "ipa": "/ðə məˈʃin ˈwʊdənt teɪk maɪ kɑrd/",
+      "pron": "wouldn't /ˈwʊdənt/؛ machine /məˈʃin/.",
+      "grammar": "wouldn't = رفض يعمل.",
+      "usage": "مشكلة دفع.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-065",
+      "en": "Can I change my PIN at the machine?",
+      "ar": "أقدر أغير الرقم السري على الماكينة؟",
+      "ipa": "/kæn aɪ tʃeɪndʒ maɪ pɪn æt ðə məˈʃin/",
+      "pron": "PIN تنطق حروف /pɪn/؛ machine /məˈʃin/.",
+      "grammar": "can I + فعل.",
+      "usage": "في البنك.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-066",
+      "en": "I need a statement for the last three months.",
+      "ar": "محتاج كشف حساب لتلات شهور اللي فاتوا.",
+      "ipa": "/aɪ nid ə ˈsteɪtmənt fɚ ðə læst θri mʌnθs/",
+      "pron": "statement الضغط على STATE؛ months فيها /θ/.",
+      "grammar": "for + مدة.",
+      "usage": "طلب ورقة.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-067",
+      "en": "The interest rate went up this year.",
+      "ar": "فايدة البنك زادت السنة دي.",
+      "ipa": "/ði ˈɪntrəst reɪt wɛnt ʌp ðɪs jɪr/",
+      "pron": "interest /ˈɪntrəst/؛ rate /reɪt/.",
+      "grammar": "went up = زاد.",
+      "usage": "كلام عن البنك.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-068",
+      "en": "I'd like to set up a standing order.",
+      "ar": "عايز أعمل أمر دفع ثابت.",
+      "ipa": "/aɪd laɪk tə sɛt ʌp ə ˈstændɪŋ ˈɔrdɚ/",
+      "pron": "standing order بتتلزق؛ order /ˈɔrdɚ/.",
+      "grammar": "set up = يعمل/يجهز.",
+      "usage": "دفع شهري.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-069",
+      "en": "There's a charge I don't recognize.",
+      "ar": "في مبلغ متخصم مش عارفه.",
+      "ipa": "/ðɛrz ə tʃɑrdʒ aɪ doʊnt ˈrɛkəɡˌnaɪz/",
+      "pron": "charge /tʃɑrdʒ/؛ recognize /ˈrɛkəɡˌnaɪz/.",
+      "grammar": "relative clause من غير that.",
+      "usage": "اعتراض على خصم.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-070",
+      "en": "I need to block my card right now.",
+      "ar": "محتاج أقفل الكارت على طول.",
+      "ipa": "/aɪ nid tə blɑk maɪ kɑrd raɪt naʊ/",
+      "pron": "block /blɑk/؛ right now بتتلزق.",
+      "grammar": "need to + فعل.",
+      "usage": "كارت ضايع.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-071",
+      "en": "How long does a refund take?",
+      "ar": "الاسترداد بياخد قد إيه؟",
+      "ipa": "/haʊ lɔŋ dʌz ə ˈrifʌnd teɪk/",
+      "pron": "refund هنا اسم والضغط على RE.",
+      "grammar": "how long does it take.",
+      "usage": "سؤال عن وقت.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-072",
+      "en": "I'm paying off my loan early.",
+      "ar": "بدفع القرض بتاعي بدري.",
+      "ipa": "/aɪm ˈpeɪɪŋ ɔf maɪ loʊn ˈɚli/",
+      "pron": "pay off بتتلزق؛ loan /loʊn/.",
+      "grammar": "pay off = يسدد.",
+      "usage": "قرض.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-073",
+      "en": "The ATM swallowed my card.",
+      "ar": "الماكينة بلعت الكارت.",
+      "ipa": "/ði ˌeɪ ti ˈɛm ˈswɑloʊd maɪ kɑrd/",
+      "pron": "ATM تنطق حروف؛ swallowed /ˈswɑloʊd/.",
+      "grammar": "past simple.",
+      "usage": "مشكلة ماكينة.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-074",
+      "en": "My salary gets paid on the 28th.",
+      "ar": "مرتبي بيتحول يوم ٢٨.",
+      "ipa": "/maɪ ˈsæləri ɡɛts peɪd ɑn ðə ˈtwɛnti eɪtθ/",
+      "pron": "salary الضغط على SA؛ 28th فيها /θ/.",
+      "grammar": "get + p.p. = بيحصل له.",
+      "usage": "كلام عن المرتب.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-075",
+      "en": "Can I pay this in instalments?",
+      "ar": "أقدر أدفع ده بالتقسيط؟",
+      "ipa": "/kæn aɪ peɪ ðɪs ɪn ɪnˈstɔlmənts/",
+      "pron": "instalments الضغط على STAL.",
+      "grammar": "pay in instalments.",
+      "usage": "شراء بالتقسيط.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-076",
+      "en": "I want to close the account.",
+      "ar": "عايز أقفل الحساب.",
+      "ipa": "/aɪ wɑnt tə kloʊz ði əˈkaʊnt/",
+      "pron": "close /kloʊz/ بـ /z/.",
+      "grammar": "want to + فعل.",
+      "usage": "في البنك.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-077",
+      "en": "What's the exchange rate today?",
+      "ar": "سعر الصرف النهارده كام؟",
+      "ipa": "/wʌts ði ɪksˈtʃeɪndʒ reɪt təˈdeɪ/",
+      "pron": "exchange /ɪksˈtʃeɪndʒ/ فيها /tʃ/.",
+      "grammar": "what's + سؤال.",
+      "usage": "تحويل عملة.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-078",
+      "en": "He transferred the money by mistake.",
+      "ar": "حوّل الفلوس بالغلط.",
+      "ipa": "/hi trænsˈfɚd ðə ˈmʌni baɪ mɪˈsteɪk/",
+      "pron": "transferred الضغط على FERRED؛ mistake /mɪˈsteɪk/.",
+      "grammar": "by mistake = بالغلط.",
+      "usage": "غلطة تحويل.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-079",
+      "en": "The payment is still pending.",
+      "ar": "الدفعة لسه معلقة.",
+      "ipa": "/ðə ˈpeɪmənt ɪz stɪl ˈpɛndɪŋ/",
+      "pron": "payment الضغط على PAY؛ pending /ˈpɛndɪŋ/.",
+      "grammar": "is + صفة.",
+      "usage": "متابعة دفع.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-080",
+      "en": "I need to update my address.",
+      "ar": "محتاج أحدّث عنواني.",
+      "ipa": "/aɪ nid tə ʌpˈdeɪt maɪ əˈdrɛs/",
+      "pron": "update هنا فعل والضغط على DATE.",
+      "grammar": "need to + فعل.",
+      "usage": "بيانات الحساب.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-081",
+      "en": "They charged me twice for the same thing.",
+      "ar": "خصمولي مرتين على نفس الحاجة.",
+      "ipa": "/ðeɪ tʃɑrdʒd mi twaɪs fɚ ðə seɪm θɪŋ/",
+      "pron": "charged /tʃɑrdʒd/؛ twice /twaɪs/.",
+      "grammar": "charge someone for.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-082",
+      "en": "Keep your receipts in case you need them.",
+      "ar": "احتفظ بالفواتير في حالة إنك احتجتها.",
+      "ipa": "/kip jɚ rɪˈsits ɪn keɪs ju nid ðɛm/",
+      "pron": "receipts الكاف ساكنة /rɪˈsits/.",
+      "grammar": "in case = في حالة إن.",
+      "usage": "نصيحة.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-083",
+      "en": "I set up online banking last week.",
+      "ar": "فعّلت الخدمة البنكية أونلاين الأسبوع اللي فات.",
+      "ipa": "/aɪ sɛt ʌp ˈɑnlaɪn ˈbæŋkɪŋ læst wik/",
+      "pron": "banking الضغط على BANK.",
+      "grammar": "set up = فعّل.",
+      "usage": "خدمات البنك.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-084",
+      "en": "There's not enough money in the account.",
+      "ar": "مفيش فلوس كفاية في الحساب.",
+      "ipa": "/ðɛrz nɑt ɪˈnʌf ˈmʌni ɪn ði əˈkaʊnt/",
+      "pron": "enough /ɪˈnʌf/ فيها /f/.",
+      "grammar": "not enough + اسم.",
+      "usage": "مشكلة رصيد.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-085",
+      "en": "I'd rather pay in cash.",
+      "ar": "أفضل أدفع كاش.",
+      "ipa": "/aɪd ˈræðɚ peɪ ɪn kæʃ/",
+      "pron": "rather /ˈræðɚ/؛ cash /kæʃ/.",
+      "grammar": "would rather + فعل.",
+      "usage": "اختيار طريقة دفع.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-086",
+      "en": "The branch closes at two on Fridays.",
+      "ar": "الفرع بيقفل الساعة ٢ يوم الجمعة.",
+      "ipa": "/ðə bræntʃ ˈkloʊzɪz æt tu ɑn ˈfraɪdeɪz/",
+      "pron": "branch /bræntʃ/؛ closes /ˈkloʊzɪz/.",
+      "grammar": "present simple + مواعيد.",
+      "usage": "مواعيد البنك.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-087",
+      "en": "She works at a bank downtown.",
+      "ar": "هي بتشتغل في بنك في وسط البلد.",
+      "ipa": "/ʃi wɜrks æt ə bæŋk ˈdaʊnˌtaʊn/",
+      "pron": "works /wɜrks/؛ downtown الضغط على DOWN.",
+      "grammar": "present simple.",
+      "usage": "تعريف بحد.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-088",
+      "en": "Can you break this note into smaller ones?",
+      "ar": "ممكن تفكلي الورقة دي لفئات أصغر؟",
+      "ipa": "/kæn ju breɪk ðɪs noʊt ˈɪntu ˈsmɔlɚ wʌnz/",
+      "pron": "note /noʊt/؛ break /breɪk/.",
+      "grammar": "break a note = يفك ورقة.",
+      "usage": "في البنك.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-089",
+      "en": "I lost my wallet with all my cards.",
+      "ar": "ضاع محفظتي وكل كروتي معاها.",
+      "ipa": "/aɪ lɔst maɪ ˈwɑlɪt wɪθ ɔl maɪ kɑrdz/",
+      "pron": "wallet /ˈwɑlɪt/؛ lost /lɔst/.",
+      "grammar": "past simple.",
+      "usage": "كروت ضايعة.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-090",
+      "en": "The loan needs a guarantor.",
+      "ar": "القرض محتاج ضامن.",
+      "ipa": "/ðə loʊn nidz ə ˌɡærənˈtɔr/",
+      "pron": "guarantor الضغط على TOR.",
+      "grammar": "need + اسم.",
+      "usage": "قرض.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-091",
+      "en": "Check the balance before you withdraw.",
+      "ar": "اتأكد من الرصيد قبل ما تسحب.",
+      "ipa": "/tʃɛk ðə ˈbæləns bɪˈfɔr ju wɪθˈdrɔ/",
+      "pron": "balance /ˈbæləns/؛ withdraw /wɪθˈdrɔ/.",
+      "grammar": "أمر + before.",
+      "usage": "سحب فلوس.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-092",
+      "en": "He owes me two hundred pounds.",
+      "ar": "هو مدين لي بميتين جنيه.",
+      "ipa": "/hi oʊz mi tu ˈhʌndrəd paʊndz/",
+      "pron": "owes /oʊz/ من غير و؛ pounds /paʊndz/.",
+      "grammar": "owe someone + مبلغ.",
+      "usage": "فلوس بين الناس.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-093",
+      "en": "I paid the bill a day late.",
+      "ar": "دفعت الفاتورة متأخر يوم.",
+      "ipa": "/aɪ peɪd ðə bɪl ə deɪ leɪt/",
+      "pron": "paid /peɪd/؛ late /leɪt/.",
+      "grammar": "past simple.",
+      "usage": "فاتورة.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-094",
+      "en": "There's a limit on daily withdrawals.",
+      "ar": "في حد أقصى للسحب اليومي.",
+      "ipa": "/ðɛrz ə ˈlɪmɪt ɑn ˈdeɪli wɪθˈdrɔəlz/",
+      "pron": "limit /ˈlɪmɪt/؛ withdrawals الضغط على DRAW.",
+      "grammar": "limit on + اسم.",
+      "usage": "سياسة البنك.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-095",
+      "en": "I'd like to make a complaint about the service.",
+      "ar": "عايز أقدم شكوى عن الخدمة.",
+      "ipa": "/aɪd laɪk tə meɪk ə kəmˈpleɪnt əˈbaʊt ðə ˈsɚvɪs/",
+      "pron": "complaint الضغط على PLAINT.",
+      "grammar": "make a complaint about.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-096",
+      "en": "The signature doesn't match the one on file.",
+      "ar": "التوقيع مش مطابق اللي في الملف.",
+      "ipa": "/ðə ˈsɪɡnətʃɚ ˈdʌzənt mætʃ ðə wʌn ɑn faɪl/",
+      "pron": "signature /ˈsɪɡnətʃɚ/؛ match /mætʃ/.",
+      "grammar": "doesn't + فعل.",
+      "usage": "مشكلة توثيق.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-097",
+      "en": "Keep your PIN to yourself.",
+      "ar": "خلي الرقم السري لنفسك.",
+      "ipa": "/kip jɚ pɪn tə jɚˈsɛlf/",
+      "pron": "PIN /pɪn/؛ yourself /jɚˈsɛlf/.",
+      "grammar": "keep + شيء + لنفسك.",
+      "usage": "تحذير أمان.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-098",
+      "en": "The transaction went through twice.",
+      "ar": "العملية عدّت مرتين.",
+      "ipa": "/ðə trænˈzækʃən wɛnt θru twaɪs/",
+      "pron": "transaction الضغط على ZAK.",
+      "grammar": "go through = يعدي/ينفذ.",
+      "usage": "مشكلة خصم.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-099",
+      "en": "My account was frozen without warning.",
+      "ar": "حسابي اتجمد من غير إنذار.",
+      "ipa": "/maɪ əˈkaʊnt wʌz ˈfroʊzən wɪˈðaʊt ˈwɔrnɪŋ/",
+      "pron": "frozen /ˈfroʊzən/؛ warning /ˈwɔrnɪŋ/.",
+      "grammar": "past passive.",
+      "usage": "مشكلة حساب.",
+      "level": "B1"
+    },
+    {
+      "id": "banking-100",
+      "en": "I'm saving up for a car.",
+      "ar": "بجمع فلوس لعربية.",
+      "ipa": "/aɪm ˈseɪvɪŋ ʌp fɚ ə kɑr/",
+      "pron": "saving up بتتلزق /seɪvɪŋʌp/.",
+      "grammar": "save up for = يجمع لـ.",
+      "usage": "هدف مالي.",
+      "level": "B1"
     }
   ]
 }
