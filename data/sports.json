@@ -402,6 +402,406 @@
       "grammar": "My favorite + اسم = المفضل عندي.",
       "usage": "لما حد يسألك عن رياضتك.",
       "level": "A2"
+    },
+    {
+      "id": "sports-041",
+      "en": "I try to hit the gym before work.",
+      "ar": "بحاول أروح الجيم قبل الشغل.",
+      "ipa": "/aɪ traɪ tə hɪt ðə dʒɪm bɪˈfɔr wɚk/",
+      "pron": "gym فيها /dʒ/ زي ج؛ before /bɪˈfɔr/.",
+      "grammar": "try to + فعل.",
+      "usage": "روتين يومي.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-042",
+      "en": "He pulled a muscle during the match.",
+      "ar": "شد عضلة في الماتش.",
+      "ipa": "/hi pʊld ə ˈmʌsəl ˈdʊrɪŋ ðə mætʃ/",
+      "pron": "muscle /ˈmʌsəl/ الـc ساكنة؛ match /mætʃ/.",
+      "grammar": "pull a muscle تعبير ثابت.",
+      "usage": "إصابة بسيطة.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-043",
+      "en": "We lost the game by one goal.",
+      "ar": "خسرنا الماتش بهدف واحد.",
+      "ipa": "/wi lɔst ðə ɡeɪm baɪ wʌn ɡoʊl/",
+      "pron": "lost /lɔst/؛ goal /ɡoʊl/.",
+      "grammar": "by + فرق = بالفارق.",
+      "usage": "بتحكي نتيجة.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-044",
+      "en": "She broke the club record last season.",
+      "ar": "كسرت رقم النادي القياسي الموسم اللي فات.",
+      "ipa": "/ʃi broʊk ðə klʌb ˈrɛkɚd læst ˈsizən/",
+      "pron": "record هنا اسم والضغط على الأول؛ season /ˈsizən/.",
+      "grammar": "past simple.",
+      "usage": "إنجاز رياضي.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-045",
+      "en": "Are you watching the match tonight?",
+      "ar": "هتتفرج على الماتش النهارده؟",
+      "ipa": "/ɑr ju ˈwɑtʃɪŋ ðə mætʃ təˈnaɪt/",
+      "pron": "watching /ˈwɑtʃɪŋ/ فيها /tʃ/.",
+      "grammar": "present continuous + سؤال.",
+      "usage": "سؤال أو دعوة.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-046",
+      "en": "I'm training for a half marathon.",
+      "ar": "بتدرب على نص ماراثون.",
+      "ipa": "/aɪm ˈtreɪnɪŋ fɚ ə hæf ˈmærəˌθɑn/",
+      "pron": "marathon الضغط على MA؛ half /hæf/.",
+      "grammar": "for + هدف = عشان.",
+      "usage": "هدف رياضي.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-047",
+      "en": "The referee stopped the game early.",
+      "ar": "الحكم وقّف الماتش بدري.",
+      "ipa": "/ðə ˌrɛfəˈri stɑpt ðə ɡeɪm ˈɚli/",
+      "pron": "referee الضغط على RI؛ early /ˈɚli/.",
+      "grammar": "past simple.",
+      "usage": "كورة.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-048",
+      "en": "They tied in the last minute.",
+      "ar": "تعادلوا في آخر دقيقة.",
+      "ipa": "/ðeɪ taɪd ɪn ðə læst ˈmɪnɪt/",
+      "pron": "tied /taɪd/؛ minute /ˈmɪnɪt/.",
+      "grammar": "tie = يتعادل.",
+      "usage": "نتيجة ماتش.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-049",
+      "en": "I need to work on my stamina.",
+      "ar": "محتاج أشتغل على تحملي.",
+      "ipa": "/aɪ nid tə wɚk ɑn maɪ ˈstæmənə/",
+      "pron": "stamina الضغط على STA.",
+      "grammar": "work on + حاجة = يطورها.",
+      "usage": "خطة تدريب.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-050",
+      "en": "He's the best player on the team.",
+      "ar": "هو أحسن لاعب في الفريق.",
+      "ipa": "/hiz ðə bɛst ˈpleɪɚ ɑn ðə tim/",
+      "pron": "player /ˈpleɪɚ/؛ team /tim/.",
+      "grammar": "the best + on the team.",
+      "usage": "مدح لاعب.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-051",
+      "en": "Let's warm up before we start.",
+      "ar": "خلينا نسخّن قبل ما نبدأ.",
+      "ipa": "/lɛts wɔrm ʌp bɪˈfɔr wi stɑrt/",
+      "pron": "warm up بتتلزق /wɔrmʌp/.",
+      "grammar": "let's + فعل.",
+      "usage": "قبل التمرين.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-052",
+      "en": "My knee still hurts from last week.",
+      "ar": "ركبتي لسه بتوجعني من الأسبوع اللي فات.",
+      "ipa": "/maɪ ni stɪl hɚts frʌm læst wik/",
+      "pron": "knee الكاف ساكنة /ni/؛ hurts /hɚts/.",
+      "grammar": "still = لسه.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-053",
+      "en": "She coaches the kids on Saturdays.",
+      "ar": "بتدرّب العيال يوم السبت.",
+      "ipa": "/ʃi ˈkoʊtʃɪz ðə kɪdz ɑn ˈsætɚdeɪz/",
+      "pron": "coaches فيها /tʃ/ زي تش؛ Saturdays /ˈsætɚdeɪz/.",
+      "grammar": "present simple + on + يوم.",
+      "usage": "روتين أسبوعي.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-054",
+      "en": "I signed up for a swimming class.",
+      "ar": "سجلت في كلاس سباحة.",
+      "ipa": "/aɪ saɪnd ʌp fɚ ə ˈswɪmɪŋ klæs/",
+      "pron": "signed up بتتلزق /saɪndʌp/.",
+      "grammar": "sign up for = يسجل في.",
+      "usage": "اشتراك.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-055",
+      "en": "The stadium was packed.",
+      "ar": "الاستاد كان مليان عن آخره.",
+      "ipa": "/ðə ˈsteɪdiəm wʌz pækt/",
+      "pron": "stadium الضغط على STA؛ packed /pækt/.",
+      "grammar": "was + صفة.",
+      "usage": "وصف الجو.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-056",
+      "en": "We need two more players.",
+      "ar": "محتاجين لاعبين كمان.",
+      "ipa": "/wi nid tu mɔr ˈpleɪɚz/",
+      "pron": "more بعد الرقم = كمان.",
+      "grammar": "need + عدد + more.",
+      "usage": "نقص في الفريق.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-057",
+      "en": "He sprained his ankle on the stairs.",
+      "ar": "لوى كاحله على السلم.",
+      "ipa": "/hi spreɪnd hɪz ˈæŋkəl ɑn ðə stɛrz/",
+      "pron": "sprained /spreɪnd/؛ ankle /ˈæŋkəl/.",
+      "grammar": "sprain = يلوي.",
+      "usage": "إصابة.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-058",
+      "en": "I'm not in shape like I used to be.",
+      "ar": "مش في نفس لياقتي زي الأول.",
+      "ipa": "/aɪm nɑt ɪn ʃeɪp laɪk aɪ just tə bi/",
+      "pron": "shape /ʃeɪp/؛ used to be بتتلزق.",
+      "grammar": "used to be = كان زمان.",
+      "usage": "كلام عن اللياقة.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-059",
+      "en": "Do you play any sports?",
+      "ar": "بتلعب رياضة؟",
+      "ipa": "/du ju pleɪ ˈɛni spɔrts/",
+      "pron": "sports فيها /sp/ في الأول و/s/ في الآخر.",
+      "grammar": "do + سؤال عن هواية.",
+      "usage": "تعارف.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-060",
+      "en": "They won the championship last year.",
+      "ar": "كسبوا البطولة السنة اللي فاتت.",
+      "ipa": "/ðeɪ wʌn ðə ˈtʃæmpiənˌʃɪp læst jɪr/",
+      "pron": "championship الضغط على CHAM.",
+      "grammar": "past simple.",
+      "usage": "إنجاز.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-061",
+      "en": "I usually run in the morning.",
+      "ar": "عادةً بجري الصبح.",
+      "ipa": "/aɪ ˈjuʒuəli rʌn ɪn ðə ˈmɔrnɪŋ/",
+      "pron": "usually /ˈjuʒuəli/؛ morning /ˈmɔrnɪŋ/.",
+      "grammar": "usually + present simple.",
+      "usage": "روتين.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-062",
+      "en": "That was a foul, not a penalty.",
+      "ar": "دي كانت مخالفة مش ضربة جزاء.",
+      "ipa": "/ðæt wʌz ə faʊl nɑt ə ˈpɛnəlti/",
+      "pron": "foul /faʊl/؛ penalty الضغط على PE.",
+      "grammar": "not بعد فاصلة = تصحيح.",
+      "usage": "اعتراض على الحكم.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-063",
+      "en": "He never misses a training session.",
+      "ar": "عمره ما غاب عن تمرين.",
+      "ipa": "/hi ˈnɛvɚ ˈmɪsɪz ə ˈtreɪnɪŋ ˈsɛʃən/",
+      "pron": "never + present simple؛ session /ˈsɛʃən/.",
+      "grammar": "never = ولا مرة.",
+      "usage": "مدح الالتزام.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-064",
+      "en": "My team is playing away this week.",
+      "ar": "فريقي بيلعب بره الأسبوع ده.",
+      "ipa": "/maɪ tim ɪz ˈpleɪɪŋ əˈweɪ ðɪs wik/",
+      "pron": "away /əˈweɪ/؛ playing بتتلزق.",
+      "grammar": "playing away = بره الأرض.",
+      "usage": "جدول الماتشات.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-065",
+      "en": "I hurt my back lifting weights.",
+      "ar": "ظهري اتعب من رفع الأثقال.",
+      "ipa": "/aɪ hɚt maɪ bæk ˈlɪftɪŋ weɪts/",
+      "pron": "hurt /hɚt/ مش بتتغير؛ weights /weɪts/.",
+      "grammar": "فعل + ing بعد الحدث.",
+      "usage": "إصابة في الجيم.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-066",
+      "en": "She finished third in the race.",
+      "ar": "جت تالتة في السباق.",
+      "ipa": "/ʃi ˈfɪnɪʃt θɚd ɪn ðə reɪs/",
+      "pron": "third فيها /θ/ زي ث.",
+      "grammar": "finished + ترتيب.",
+      "usage": "نتيجة سباق.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-067",
+      "en": "Keep your eye on the ball.",
+      "ar": "خلي عينك على الكورة.",
+      "ipa": "/kip jɚ aɪ ɑn ðə bɔl/",
+      "pron": "eye /aɪ/؛ ball /bɔl/.",
+      "grammar": "أمر + keep.",
+      "usage": "نصيحة في الملعب.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-068",
+      "en": "We practise every Tuesday and Thursday.",
+      "ar": "بنتمرن كل تلات وخميس.",
+      "ipa": "/wi ˈpræktɪs ˈɛvri ˈtuzdeɪ ænd ˈθɚzdeɪ/",
+      "pron": "practise فيها /s/ في الآخر؛ Tuesday /ˈtuzdeɪ/.",
+      "grammar": "every + يوم.",
+      "usage": "جدول التمرين.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-069",
+      "en": "He got benched for the whole game.",
+      "ar": "قعد على الدكة الماتش كله.",
+      "ipa": "/hi ɡɑt bɛntʃt fɚ ðə hoʊl ɡeɪm/",
+      "pron": "benched /bɛntʃt/؛ whole /hoʊl/.",
+      "grammar": "get benched = يتشال من اللعب.",
+      "usage": "كورة.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-070",
+      "en": "I'm trying to build some muscle.",
+      "ar": "بحاول أزوّد عضل.",
+      "ipa": "/aɪm ˈtraɪɪŋ tə bɪld sʌm ˈmʌsəl/",
+      "pron": "build /bɪld/؛ muscle /ˈmʌsəl/.",
+      "grammar": "try to + فعل.",
+      "usage": "هدف في الجيم.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-071",
+      "en": "The match was called off because of rain.",
+      "ar": "الماتش اتلغى بسبب المطر.",
+      "ipa": "/ðə mætʃ wʌz kɔld ɔf bɪˈkɔz əv reɪn/",
+      "pron": "called off بتتلزق /kɔldɔf/.",
+      "grammar": "call off = يلغي.",
+      "usage": "خبر إلغاء.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-072",
+      "en": "She's recovering from a shoulder injury.",
+      "ar": "بتتعافى من إصابة في كتفها.",
+      "ipa": "/ʃiz rɪˈkʌvərɪŋ frʌm ə ˈʃoʊldɚ ˈɪndʒəri/",
+      "pron": "shoulder /ˈʃoʊldɚ/؛ injury الضغط على IN.",
+      "grammar": "recover from = يتعافى من.",
+      "usage": "إصابة.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-073",
+      "en": "Let's stretch for a few minutes.",
+      "ar": "خلينا نعمل تمارين إطالة دقايق.",
+      "ipa": "/lɛts strɛtʃ fɚ ə fju ˈmɪnɪts/",
+      "pron": "stretch /strɛtʃ/ فيها /tʃ/.",
+      "grammar": "for + مدة.",
+      "usage": "قبل أو بعد التمرين.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-074",
+      "en": "He runs faster than anyone on the team.",
+      "ar": "بيجري أسرع من أي حد في الفريق.",
+      "ipa": "/hi rʌnz ˈfæstɚ ðæn ˈɛniwʌn ɑn ðə tim/",
+      "pron": "faster /ˈfæstɚ/؛ than /ðæn/.",
+      "grammar": "مقارنة: er + than.",
+      "usage": "مقارنة.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-075",
+      "en": "I've never been good at basketball.",
+      "ar": "عمري ما كنت شاطر في البسكتبول.",
+      "ipa": "/aɪv ˈnɛvɚ bɪn ɡʊd æt ˈbæskɪtˌbɔl/",
+      "pron": "good at + لعبة؛ basketball الضغط على BAS.",
+      "grammar": "good at + اسم.",
+      "usage": "كلام عن نفسك.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-076",
+      "en": "The coach changed the whole plan.",
+      "ar": "المدرب غيّر الخطة كلها.",
+      "ipa": "/ðə koʊtʃ tʃeɪndʒd ðə hoʊl plæn/",
+      "pron": "changed /tʃeɪndʒd/؛ coach /koʊtʃ/.",
+      "grammar": "past simple.",
+      "usage": "تكتيك.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-077",
+      "en": "We played against a stronger team.",
+      "ar": "لعبنا ضد فريق أقوى.",
+      "ipa": "/wi pleɪd əˈɡɛnst ə ˈstrɔŋɡɚ tim/",
+      "pron": "against /əˈɡɛnst/؛ stronger /ˈstrɔŋɡɚ/.",
+      "grammar": "against = ضد.",
+      "usage": "حكاية ماتش.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-078",
+      "en": "Take it easy, don't overdo it.",
+      "ar": "خدها بالراحة، متشدش على نفسك.",
+      "ipa": "/teɪk ɪt ˈizi doʊnt ˌoʊvɚˈdu ɪt/",
+      "pron": "overdo الضغط على DU.",
+      "grammar": "أمر + نصيحة.",
+      "usage": "بتحذّر حد من الإرهاق.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-079",
+      "en": "My legs are sore from yesterday.",
+      "ar": "رجليّ بتوجعني من امبارح.",
+      "ipa": "/maɪ lɛɡz ɑr sɔr frʌm ˈjɛstɚdeɪ/",
+      "pron": "sore /sɔr/؛ yesterday /ˈjɛstɚdeɪ/.",
+      "grammar": "sore from = متعب من.",
+      "usage": "بعد تمرين قاسي.",
+      "level": "B1"
+    },
+    {
+      "id": "sports-080",
+      "en": "Sports help me clear my head.",
+      "ar": "الرياضة بتفضّي دماغي.",
+      "ipa": "/spɔrts hɛlp mi klɪr maɪ hɛd/",
+      "pron": "sports /spɔrts/؛ clear /klɪr/.",
+      "grammar": "help + مفعول + فعل.",
+      "usage": "ليه بتحب الرياضة.",
+      "level": "B1"
     }
   ]
 }

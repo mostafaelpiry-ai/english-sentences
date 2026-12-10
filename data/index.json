@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1830,
+  "total": 1870,
   "topics": [
     {
       "id": "greetings",
@@ -280,9 +280,10 @@
       "titleEn": "Sports",
       "icon": "⚽",
       "file": "data/sports.json",
-      "count": 40,
+      "count": 80,
       "levels": {
-        "A2": 40
+        "A2": 40,
+        "B1": 40
       }
     },
     {
