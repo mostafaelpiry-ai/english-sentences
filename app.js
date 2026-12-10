@@ -637,7 +637,7 @@ function sentenceCard(s, topicId) {
     <div class="sent-head">
       <div class="sent-txt" data-act="toggle">
         <div class="en" dir="ltr">${wordify(s.en)}</div>
-        <div class="ar">${esc(s.ar)}</div>
+        <div class="ar">${esc(s.ar)}${s.level ? ` <span class="tag lvl">${esc(s.level)}</span>` : ''}</div>
       </div>
       <div class="sent-actions">
         <button class="mini play" data-act="play" aria-label="اسمع النطق" ${state.englishVoice ? '' : 'disabled'}>🔊</button>
@@ -659,7 +659,7 @@ function sentenceCard(s, topicId) {
       <div class="mic-result"></div>` : ''}
       ${shadowHTML(s.en)}
       ${fastOf(s.en) ? `<div class="note fast-note"><h4>بسرعة</h4><p class="fast-en" dir="ltr">${esc(fastOf(s.en))}</p><button class="mini play" data-act="playfast" aria-label="اسمع بسرعة">🔊</button></div>` : ''}
-      ${isMine(s) ? '' : `<span class="tag">${esc(topicTitle(topicId) || '')}</span>`}${s.level ? ` <span class="tag lvl">${esc(s.level)}</span>` : ''}${isMine(s) ? '<span class="tag mine">من عندك</span>' : ''}
+      ${isMine(s) ? '' : `<span class="tag">${esc(topicTitle(topicId) || '')}</span>`}${isMine(s) ? '<span class="tag mine">من عندك</span>' : ''}
       ${isMine(s) ? '' : `<a class="lesson-link copy-link" href="#/mine/new" data-act="copy">خدها من هنا وابدأ منها</a>`}
       ${leechHTML(s.id)}
     </div>
