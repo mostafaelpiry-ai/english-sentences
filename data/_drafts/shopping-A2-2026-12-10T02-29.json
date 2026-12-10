@@ -1,0 +1,308 @@
+{
+ "topic": "shopping",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Do you have these in a large?",
+   "ar": "عندك ده مقاس لارج؟",
+   "ipa": "/du ju hæv ðiz ɪn ə lɑrdʒ/",
+   "pron": "these فيها /ð/، والـ large فيها /ɑr/.",
+   "grammar": "Do you have these in + مقاس: سؤال عن مقاس معين.",
+   "usage": "في محل هدوم لما تحب تجرب مقاس أكبر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "What's the price of this?",
+   "ar": "سعر ده كام؟",
+   "ipa": "/wʌts ðə praɪs əv ðɪs/",
+   "pron": "price فيها /aɪ/، والـ of خفيفة.",
+   "grammar": "What's the price of: سؤال مباشر عن السعر.",
+   "usage": "وانت واقف قدام الحاجة في المحل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Is it okay if I try it on?",
+   "ar": "ينفع أقيسه؟",
+   "ipa": "/ɪz ɪt oʊˈkeɪ ɪf aɪ traɪ ɪt ɑn/",
+   "pron": "okay فيها /oʊ/، والـ try فيها /aɪ/.",
+   "grammar": "Is it okay if: طلب إذن مهذب.",
+   "usage": "في محل هدوم قبل الشراء.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Where can I try these on?",
+   "ar": "فين أقدر أقيس الحاجات دي؟",
+   "ipa": "/wɛr kæn aɪ traɪ ðiz ɑn/",
+   "pron": "try on: الـ on خفيفة، والـ these /ðiz/.",
+   "grammar": "Where can I: سؤال عن مكان ممكن تعمل فيه حاجة.",
+   "usage": "أول ما تدخل محل فيه غرف قياس.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I'm just looking, thanks.",
+   "ar": "بتفرج بس، شكراً.",
+   "ipa": "/aɪm dʒʌst ˈlʊkɪŋ θæŋks/",
+   "pron": "just فيها /ʌ/، والـ looking فيها /ʊ/.",
+   "grammar": "just looking: رد مهذب على البايع.",
+   "usage": "لما البايع يسألك محتاج مساعدة وانت لسه بتتفرج.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Do you have it in another colour?",
+   "ar": "عندك منه لون تاني؟",
+   "ipa": "/du ju hæv ɪt ɪn əˈnʌðər ˈkʌlər/",
+   "pron": "colour فيها /ʌ/، والـ another فيها /ʌ/.",
+   "grammar": "in another colour: طلب بديل بلون مختلف.",
+   "usage": "لما اللون اللي شايفه مش عاجبك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I'll take this one.",
+   "ar": "هاخد ده.",
+   "ipa": "/aɪl teɪk ðɪs wʌn/",
+   "pron": "take فيها /eɪ/، والـ this فيها /ð/.",
+   "grammar": "I'll take: قرار شراء سريع.",
+   "usage": "في الكاشير أو مع البايع.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Can I pay by card here?",
+   "ar": "ممكن أدفع بالكارت هنا؟",
+   "ipa": "/kæn aɪ peɪ baɪ kɑrd hɪr/",
+   "pron": "pay فيها /eɪ/، والـ card فيها /ɑr/.",
+   "grammar": "pay by + وسيلة: طريقة الدفع.",
+   "usage": "قبل ما تفتح المحفظة في أي محل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Is there a discount on this?",
+   "ar": "فيه خصم على ده؟",
+   "ipa": "/ɪz ðɛr ə ˈdɪskaʊnt ɑn ðɪs/",
+   "pron": "discount الضغط على dis، والـ on خفيفة.",
+   "grammar": "Is there a discount: سؤال عن خصم.",
+   "usage": "في محل فيه عروض أو في موسم تخفيضات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Could you check if you have it in stock?",
+   "ar": "ممكن تتأكد لو موجود في المخزن؟",
+   "ipa": "/kʊd ju tʃɛk ɪf ju hæv ɪt ɪn stɑk/",
+   "pron": "stock فيها /ɑ/، والـ check فيها /tʃ/.",
+   "grammar": "in stock: موجود في المخزن، عكس out of stock.",
+   "usage": "لما المقاس أو اللون مش موجود على الرف.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "It's too expensive for me.",
+   "ar": "ده غالي عليّ قوي.",
+   "ipa": "/ɪts tu ɪkˈspɛnsɪv fɔr mi/",
+   "pron": "too فيها /u/ طويلة، والـ expensive الضغط على pen.",
+   "grammar": "too + صفة: أكتر من اللازم.",
+   "usage": "لما تفاصل أو ترفض سعر بلطف.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Can I return it if it doesn't fit?",
+   "ar": "ممكن أرجعه لو مش على مقاسي؟",
+   "ipa": "/kæn aɪ rɪˈtɜrn ɪt ɪf ɪt ˈdʌzənt fɪt/",
+   "pron": "return الضغط على turn، والـ fit فيها /ɪ/.",
+   "grammar": "if + مضارع: شرط للسياسة.",
+   "usage": "قبل ما تشتري هدوم أو جزمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I'd like a refund, please.",
+   "ar": "عايز أرجّع الفلوس لو سمحت.",
+   "ipa": "/aɪd laɪk ə ˈrifʌnd pliz/",
+   "pron": "refund الضغط على re، والـ please فيها /i/ طويلة.",
+   "grammar": "I'd like a refund: طلب استرداد رسمي.",
+   "usage": "في الكاشير ومعاك الفاتورة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "The receipt is in the bag.",
+   "ar": "الإيصال في الشنطة.",
+   "ipa": "/ðə rɪˈsit ɪz ɪn ðə bæɡ/",
+   "pron": "receipt فيها p ساكتة، والـ bag فيها /æ/.",
+   "grammar": "is in: مكان الحاجة.",
+   "usage": "لما يطلبوا الفاتورة وانت بتدور عليها.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Do you deliver to Cairo?",
+   "ar": "بتوصلوا القاهرة؟",
+   "ipa": "/du ju dɪˈlɪvər tə ˈkaɪroʊ/",
+   "pron": "deliver الضغط على liv، والـ Cairo فيها /aɪ/.",
+   "grammar": "deliver to + مكان: التوصيل لمكان.",
+   "usage": "في محل أثاث أو أجهزة كبيرة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "How long does delivery take?",
+   "ar": "التوصيل بياخد قد إيه؟",
+   "ipa": "/haʊ lɔŋ dʌz dɪˈlɪvəri teɪk/",
+   "pron": "delivery الضغط على liv، والـ take فيها /eɪ/.",
+   "grammar": "How long does + فعل: سؤال عن المدة.",
+   "usage": "وانت بتسأل قبل ما تدفع.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Can I get a bag, please?",
+   "ar": "ممكن شنطة لو سمحت؟",
+   "ipa": "/kæn aɪ ɡɛt ə bæɡ pliz/",
+   "pron": "bag فيها /æ/، والـ get فيها /ɛ/.",
+   "grammar": "Can I get: طلب بسيط في المحل.",
+   "usage": "عند الكاشير بعد ما تدفع.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I need a smaller size.",
+   "ar": "محتاج مقاس أصغر.",
+   "ipa": "/aɪ nid ə ˈsmɔlər saɪz/",
+   "pron": "smaller فيها /ɔ/، والـ size فيها /aɪ/.",
+   "grammar": "smaller: مقارنة بسيطة بـ er.",
+   "usage": "وانت في غرفة القياس.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Does it come with a warranty?",
+   "ar": "بييجي بضمان؟",
+   "ipa": "/dʌz ɪt kʌm wɪð ə ˈwɔrənti/",
+   "pron": "warranty الضغط على war، والـ with فيها /ð/.",
+   "grammar": "come with: بييجي معاه، تعبير ثابت.",
+   "usage": "قبل ما تشتري موبايل أو جهاز.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Can I exchange it for another one?",
+   "ar": "ممكن أبدله بواحد تاني؟",
+   "ipa": "/kæn aɪ ɪksˈtʃeɪndʒ ɪt fɔr əˈnʌðər wʌn/",
+   "pron": "exchange فيها /ks/ و /tʃ/، والضغط على change.",
+   "grammar": "exchange for: تبديل بحاجة تانية.",
+   "usage": "لما الحاجة مش عاجباك ومش عايز فلوسك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I'm looking for a gift for my mother.",
+   "ar": "بدور على هدية لأمي.",
+   "ipa": "/aɪm ˈlʊkɪŋ fɔr ə ɡɪft fɔr maɪ ˈmʌðər/",
+   "pron": "gift فيها /ɡ/، والـ mother فيها /ð/.",
+   "grammar": "looking for: بدور على، فعل مركب.",
+   "usage": "لما تطلب من البايع يساعدك تختار.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Have you got it in dark blue?",
+   "ar": "عندك منه كحلي غامق؟",
+   "ipa": "/hæv ju ɡɑt ɪt ɪn dɑrk blu/",
+   "pron": "dark فيها /ɑr/، والـ blue فيها /u/ طويلة.",
+   "grammar": "Have you got: صيغة بريطانية شائعة لـ Do you have.",
+   "usage": "لما عايز لون معين ومش لاقيه.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "There's no price on this.",
+   "ar": "مفيش سعر مكتوب على ده.",
+   "ipa": "/ðɛrz noʊ praɪs ɑn ðɪs/",
+   "pron": "There's = There is، والـ price فيها /aɪ/.",
+   "grammar": "There's no + اسم: نفي وجود حاجة.",
+   "usage": "وانت في المحل ومحتاج تعرف السعر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Is this the final price?",
+   "ar": "ده السعر النهائي؟",
+   "ipa": "/ɪz ðɪs ðə ˈfaɪnəl praɪs/",
+   "pron": "final الضغط على fi، والـ price فيها /aɪ/.",
+   "grammar": "final price: السعر النهائي بعد الخصم.",
+   "usage": "قبل ما تدفع أو تفاصل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Could you keep it for me until tomorrow?",
+   "ar": "ممكن تخليهولي لحد بكرة؟",
+   "ipa": "/kʊd ju kip ɪt fɔr mi ənˈtɪl təˈmɑroʊ/",
+   "pron": "keep فيها /i/ طويلة، والـ until الضغط على til.",
+   "grammar": "Could you keep it: طلب حجز مؤقت بأدب.",
+   "usage": "لما محتاج تفكر أو تجيب فلوس.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "I bought this yesterday and it's broken.",
+   "ar": "اشتريت ده امبارح وهو مكسور.",
+   "ipa": "/aɪ bɔt ðɪs ˈjɛstərdeɪ ænd ɪts ˈbroʊkən/",
+   "pron": "bought فيها /ɔ/، والـ broken فيها /oʊ/.",
+   "grammar": "bought: ماضي buy، و it's broken وصف النتيجة.",
+   "usage": "في الكاشير عشان تبدل أو ترجّع.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Could you wrap it as a gift?",
+   "ar": "ممكن تغلفه كهدية؟",
+   "ipa": "/kʊd ju ræp ɪt æz ə ɡɪft/",
+   "pron": "wrap فيها w ساكتة، والـ gift فيها /ɡ/.",
+   "grammar": "as a gift: كهدية، تعبير ثابت.",
+   "usage": "بعد ما تشتري هدية لحد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Where can I find the shoes?",
+   "ar": "فين ألاقي الجزمة؟",
+   "ipa": "/wɛr kæn aɪ faɪnd ðə ʃuz/",
+   "pron": "shoes فيها /u/ طويلة، والـ find فيها /aɪ/.",
+   "grammar": "Where can I find: سؤال عن مكان قسم معين.",
+   "usage": "في مول كبير أو سوبر ماركت.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I'll think about it and come back.",
+   "ar": "هفكر وأرجع تاني.",
+   "ipa": "/aɪl θɪŋk əˈbaʊt ɪt ænd kʌm bæk/",
+   "pron": "think فيها /θ/، والـ come فيها /ʌ/.",
+   "grammar": "will + فعل: قرار مؤجل بلطف.",
+   "usage": "لما البايع يزن عليك ومش قررت.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Do you have a smaller branch nearby?",
+   "ar": "عندكم فرع أصغر قريب؟",
+   "ipa": "/du ju hæv ə ˈsmɔlər bræntʃ nɪrˈbaɪ/",
+   "pron": "branch فيها /tʃ/، والـ nearby فيها /aɪ/.",
+   "grammar": "Do you have + اسم: سؤال عن توفر.",
+   "usage": "لما المحل كبير ومحتاج حاجة سريعة.",
+   "level": "A2"
+  }
+ ]
+}

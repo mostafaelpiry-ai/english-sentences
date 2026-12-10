@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 804,
+  "total": 864,
   "topics": [
     {
       "id": "greetings",
@@ -72,8 +72,10 @@
       "titleEn": "Shopping",
       "icon": "🛍️",
       "file": "data/shopping.json",
-      "count": 45,
-      "levels": {}
+      "count": 75,
+      "levels": {
+        "A2": 30
+      }
     },
     {
       "id": "money",
@@ -108,8 +110,10 @@
       "titleEn": "Work and interviews",
       "icon": "💼",
       "file": "data/work.json",
-      "count": 45,
-      "levels": {}
+      "count": 75,
+      "levels": {
+        "B1": 30
+      }
     },
     {
       "id": "directions",

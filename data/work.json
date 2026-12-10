@@ -407,6 +407,306 @@
       "pron": "feedback اسم مركب الضغط على feed، والـ back /bæk/.",
       "grammar": "Thank you for + اسم: شكر محدد.",
       "usage": "بعد تقييم أو مراجعة شغل، حتى لو نقد."
+    },
+    {
+      "id": "work-046",
+      "en": "I'll send you the report by the end of the day.",
+      "ar": "هبعتلك التقرير قبل آخر اليوم.",
+      "ipa": "/aɪl sɛnd ju ðə rɪˈpɔrt baɪ ði ɛnd əv ðə deɪ/",
+      "pron": "report الضغط على port، والـ by فيها /aɪ/.",
+      "grammar": "by + وقت: قبل معاد معين.",
+      "usage": "في إيميل أو مكالمة مع مديرك.",
+      "level": "B1"
+    },
+    {
+      "id": "work-047",
+      "en": "Could you walk me through the numbers again?",
+      "ar": "ممكن تشرحلي الأرقام تاني خطوة خطوة؟",
+      "ipa": "/kʊd ju wɔk mi θru ðə ˈnʌmbərz əˈɡɛn/",
+      "pron": "walk فيها /ɔ/، والـ numbers فيها /ʌ/.",
+      "grammar": "walk someone through: يشرح خطوة بخطوة.",
+      "usage": "في اجتماع لما الأرقام مش واضحة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-048",
+      "en": "I've been asked to take over the project next month.",
+      "ar": "اتطلب مني أمسك المشروع الشهر الجاي.",
+      "ipa": "/aɪv bɪn æskt tə teɪk ˈoʊvər ðə ˈprɑdʒɛkt nɛkst mʌnθ/",
+      "pron": "project الضغط على pro، والـ asked فيها /æ/.",
+      "grammar": "have been asked: مبني للمجهول في المضارع التام.",
+      "usage": "لما تشرح تغيير في مسؤولياتك.",
+      "level": "B1"
+    },
+    {
+      "id": "work-049",
+      "en": "We need to push the deadline by a week.",
+      "ar": "لازم نأجل الموعد النهائي أسبوع.",
+      "ipa": "/wi nid tə pʊʃ ðə ˈdɛdlaɪn baɪ ə wik/",
+      "pron": "deadline الضغط على dead، والـ push فيها /ʊ/.",
+      "grammar": "push by + مدة: تأجيل بمقدار معين.",
+      "usage": "مع فريقك أو مع العميل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-050",
+      "en": "I'll follow up with the client tomorrow morning.",
+      "ar": "هتابع مع العميل بكرة الصبح.",
+      "ipa": "/aɪl ˈfɑloʊ ʌp wɪð ðə ˈklaɪənt təˈmɑroʊ ˈmɔrnɪŋ/",
+      "pron": "follow فيها /ɑ/، والـ client فيها /aɪ/.",
+      "grammar": "follow up with: يتابع مع حد.",
+      "usage": "في اجتماع أو رسالة عن خطواتك الجاية.",
+      "level": "B1"
+    },
+    {
+      "id": "work-051",
+      "en": "Can we move the meeting to Thursday afternoon?",
+      "ar": "ممكن نأجل الاجتماع لخميس بعد الضهر؟",
+      "ipa": "/kæn wi muv ðə ˈmitɪŋ tə ˈθɜrzdeɪ ˌæftərˈnun/",
+      "pron": "Thursday فيها /θ/، والـ afternoon الضغط على noon.",
+      "grammar": "move something to + وقت: تغيير الموعد.",
+      "usage": "مع فريقك لما الموعد مش مناسب.",
+      "level": "B1"
+    },
+    {
+      "id": "work-052",
+      "en": "I'm not sure I follow — could you explain that part again?",
+      "ar": "مش متأكد إني فهمت، ممكن تشرح الجزء ده تاني؟",
+      "ipa": "/aɪm nɑt ʃʊr aɪ ˈfɑloʊ kʊd ju ɪkˈspleɪn ðæt pɑrt əˈɡɛn/",
+      "pron": "explain الضغط على plain، والـ part فيها /ɑr/.",
+      "grammar": "I'm not sure I follow: اعتذار مهذب لعدم الفهم.",
+      "usage": "في اجتماع لما نقطة مش واضحة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-053",
+      "en": "Let's put that on hold until we hear back from finance.",
+      "ar": "خلينا نأجل ده لحد ما نسمع من الحسابات.",
+      "ipa": "/lɛts pʊt ðæt ɑn hoʊld ənˈtɪl wi hɪr bæk frɑm ˈfaɪnæns/",
+      "pron": "finance الضغط على fi، والـ hold فيها /oʊ/.",
+      "grammar": "put on hold: تأجيل مؤقت.",
+      "usage": "في اجتماع لما قرار مستني معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-054",
+      "en": "I'd rather finish this before we start anything new.",
+      "ar": "أفضل نخلص ده قبل ما نبدأ أي حاجة جديدة.",
+      "ipa": "/aɪd ˈræðər ˈfɪnɪʃ ðɪs bɪˈfɔr wi stɑrt ˈɛniθɪŋ nu/",
+      "pron": "finish فيها /ɪ/، والـ rather فيها /ð/.",
+      "grammar": "would rather + مصدر: تفضيل شخصي.",
+      "usage": "في الشغل لما الطلبات تتزاحم.",
+      "level": "B1"
+    },
+    {
+      "id": "work-055",
+      "en": "The client hasn't confirmed the order yet.",
+      "ar": "العميل لسه ماكدش الطلب.",
+      "ipa": "/ðə ˈklaɪənt ˈhæzənt kənˈfɜrmd ði ˈɔrdər jɛt/",
+      "pron": "confirmed فيها /ɜr/، والـ yet فيها /ɛ/.",
+      "grammar": "hasn't + p.p + yet: لسه ما حصلش لحد دلوقتي.",
+      "usage": "في تحديث حالة مشروع.",
+      "level": "B1"
+    },
+    {
+      "id": "work-056",
+      "en": "I'll take care of it and update you.",
+      "ar": "هتصرف في الموضوع وأقولك.",
+      "ipa": "/aɪl teɪk kɛr əv ɪt ænd ˈʌpdeɪt ju/",
+      "pron": "care فيها /ɛr/، والـ update الضغط على up.",
+      "grammar": "take care of: يتولى حاجة، تعبير ثابت.",
+      "usage": "لما مديرك يطلب منك حاجة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-057",
+      "en": "We're running behind schedule, so we may need extra hands.",
+      "ar": "إحنا متأخرين عن الجدول، فممكن نحتاج ناس زيادة.",
+      "ipa": "/wɪr ˈrʌnɪŋ bɪˈhaɪnd ˈskɛdʒul soʊ wi meɪ nid ˈɛkstrə hændz/",
+      "pron": "schedule فيها /sk/، والـ hands فيها /æ/.",
+      "grammar": "be behind schedule: متأخر عن الخطة.",
+      "usage": "في اجتماع متابعة مشروع.",
+      "level": "B1"
+    },
+    {
+      "id": "work-058",
+      "en": "Would you mind copying me on that email?",
+      "ar": "تزعل تحطني في نسخة على الإيميل ده؟",
+      "ipa": "/wʊd ju maɪnd ˈkɑpiɪŋ mi ɑn ðæt ˈimeɪl/",
+      "pron": "copying الضغط على cop، والـ email الضغط على e.",
+      "grammar": "copy someone on: يحط حد في نسخة.",
+      "usage": "في الشغل لما محتاج تتابع موضوع.",
+      "level": "B1"
+    },
+    {
+      "id": "work-059",
+      "en": "I've already flagged this to my manager.",
+      "ar": "أنا بلغت مديري بالموضوع خلاص.",
+      "ipa": "/aɪv ɔlˈrɛdi flæɡd ðɪs tə maɪ ˈmænɪdʒər/",
+      "pron": "flagged فيها /æ/، والـ manager الضغط على man.",
+      "grammar": "flag something to: ينبّه حد لحاجة.",
+      "usage": "لما حد يسألك عن مشكلة وانت بلغت.",
+      "level": "B1"
+    },
+    {
+      "id": "work-060",
+      "en": "Let's agree on who does what before we leave.",
+      "ar": "خلينا نتفق مين هيعمل إيه قبل ما نمشي.",
+      "ipa": "/lɛts əˈɡri ɑn hu dʌz wʌt bɪˈfɔr wi liv/",
+      "pron": "agree فيها /i/ طويلة، والـ who فيها /hu/.",
+      "grammar": "agree on: يتفق على حاجة معينة.",
+      "usage": "في آخر اجتماع عشان مفيش لبس.",
+      "level": "B1"
+    },
+    {
+      "id": "work-061",
+      "en": "I'd like to raise one point before we close.",
+      "ar": "عايز أطرح نقطة قبل ما نقفل.",
+      "ipa": "/aɪd laɪk tə reɪz wʌn pɔɪnt bɪˈfɔr wi kloʊz/",
+      "pron": "raise فيها /eɪ/، والـ point فيها /ɔɪ/.",
+      "grammar": "raise a point: يطرح نقطة للنقاش.",
+      "usage": "في آخر اجتماع قبل القرارات.",
+      "level": "B1"
+    },
+    {
+      "id": "work-062",
+      "en": "The system was down for two hours this morning.",
+      "ar": "السيستم كان واقع ساعتين الصبح.",
+      "ipa": "/ðə ˈsɪstəm wəz daʊn fɔr tu ˈaʊərz ðɪs ˈmɔrnɪŋ/",
+      "pron": "system الضغط على sys، والـ down فيها /aʊ/.",
+      "grammar": "be down: واقع أو مش شغال.",
+      "usage": "لما تشرح ليه الشغل اتأخر.",
+      "level": "B1"
+    },
+    {
+      "id": "work-063",
+      "en": "I'll need your approval before I sign anything.",
+      "ar": "محتاج موافقتك قبل ما أمضي أي حاجة.",
+      "ipa": "/aɪl nid jɔːr əˈpruvəl bɪˈfɔr aɪ saɪn ˈɛniθɪŋ/",
+      "pron": "approval الضغط على prov، والـ sign فيها /aɪ/ ساكتة g.",
+      "grammar": "before + جملة: ترتيب زمني.",
+      "usage": "في الشغل مع أي عقد أو مصاريف.",
+      "level": "B1"
+    },
+    {
+      "id": "work-064",
+      "en": "Could you send me the latest version of the file?",
+      "ar": "ممكن تبعتلي آخر نسخة من الملف؟",
+      "ipa": "/kʊd ju sɛnd mi ðə ˈleɪtɪst ˈvɜrʒən əv ðə faɪl/",
+      "pron": "latest فيها /eɪ/، والـ version فيها /ʒ/.",
+      "grammar": "the latest version: آخر نسخة.",
+      "usage": "في إيميل أو شات الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-065",
+      "en": "We should document this so it doesn't happen again.",
+      "ar": "لازم نوثّق ده عشان ميتكررش.",
+      "ipa": "/wi ʃʊd ˈdɑkjəmɛnt ðɪs soʊ ɪt ˈdʌzənt ˈhæpən əˈɡɛn/",
+      "pron": "document الضغط على doc، والـ happen فيها /æ/.",
+      "grammar": "so + نتيجة: تربط الحل بالسبب.",
+      "usage": "بعد أي مشكلة في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-066",
+      "en": "I'm on annual leave next week, so Ahmed will cover.",
+      "ar": "أنا في أجازة الأسبوع الجاي، فأحمد هيغطي.",
+      "ipa": "/aɪm ɑn ˈænjuəl liv nɛkst wik soʊ ˈɑmɛd wɪl ˈkʌvər/",
+      "pron": "annual فيها /æ/، والـ cover فيها /ʌ/.",
+      "grammar": "on leave: في أجازة، و will cover: هيغطي.",
+      "usage": "قبل ما تسيب الشغل لأي مدة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-067",
+      "en": "That's outside my area, but I can point you to the right person.",
+      "ar": "ده بره تخصصي، بس أقدر أدلّك على الشخص الصح.",
+      "ipa": "/ðæts aʊtˈsaɪd maɪ ˈɛriə bʌt aɪ kæn pɔɪnt ju tə ðə raɪt ˈpɜrsən/",
+      "pron": "area فيها /ɛr/، والـ right فيها /aɪ/.",
+      "grammar": "point someone to: يدل حد على حد.",
+      "usage": "لما حد يسألك عن حاجة مش شغلك.",
+      "level": "B1"
+    },
+    {
+      "id": "work-068",
+      "en": "Let's keep the meeting short, I have another one at three.",
+      "ar": "خلينا نخلي الاجتماع قصير، عندي واحد تاني الساعة تلاتة.",
+      "ipa": "/lɛts kip ðə ˈmitɪŋ ʃɔrt aɪ hæv əˈnʌðər wʌn æt θri/",
+      "pron": "short فيها /ɔr/، والـ three فيها /θ/.",
+      "grammar": "keep it short: يخليه قصير، تعبير ثابت.",
+      "usage": "في بداية اجتماع لما وقتك ضيق.",
+      "level": "B1"
+    },
+    {
+      "id": "work-069",
+      "en": "I've finished my part; the rest depends on IT.",
+      "ar": "خلصت الجزء بتاعي، والباقي متوقف على الـ IT.",
+      "ipa": "/aɪv ˈfɪnɪʃt maɪ pɑrt ðə rɛst dɪˈpɛndz ɑn ˌaɪˈti/",
+      "pron": "finished فيها /t/، والـ depends فيها /z/.",
+      "grammar": "depends on: متوقف على، تعبير ثابت.",
+      "usage": "في تحديث حالة أي شغل جماعي.",
+      "level": "B1"
+    },
+    {
+      "id": "work-070",
+      "en": "Can you give me a rough estimate by Friday?",
+      "ar": "ممكن تديني تقدير مبدئي قبل الجمعة؟",
+      "ipa": "/kæn ju ɡɪv mi ə rʌf ˈɛstəmət baɪ ˈfraɪdeɪ/",
+      "pron": "rough فيها /ʌ/، والـ estimate الضغط على es.",
+      "grammar": "rough estimate: تقدير تقريبي.",
+      "usage": "في الشغل مع أي طلب تكلفة أو وقت.",
+      "level": "B1"
+    },
+    {
+      "id": "work-071",
+      "en": "We agreed on the budget last month, so let's stick to it.",
+      "ar": "اتفقنا على الميزانية الشهر اللي فات، فخلينا نلتزم بيها.",
+      "ipa": "/wi əˈɡrid ɑn ðə ˈbʌdʒɪt læst mʌnθ soʊ lɛts stɪk tə ɪt/",
+      "pron": "budget فيها /ʌ/، والـ stick فيها /ɪ/.",
+      "grammar": "stick to: يلتزم بـ، فعل مركب.",
+      "usage": "في اجتماع لما حد عايز يغير الخطة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-072",
+      "en": "I'll prepare a short summary for the team.",
+      "ar": "هجهز ملخص قصير للفريق.",
+      "ipa": "/aɪl prɪˈpɛr ə ʃɔrt ˈsʌməri fɔr ðə tim/",
+      "pron": "prepare الضغط على pare، والـ summary الضغط على sum.",
+      "grammar": "will + فعل: التزام بسيط.",
+      "usage": "في آخر اجتماع أو في إيميل متابعة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-073",
+      "en": "If we don't hear from them by Monday, we'll escalate.",
+      "ar": "لو مسمعناش منهم قبل الاثنين، هنصعّد الموضوع.",
+      "ipa": "/ɪf wi doʊnt hɪr frɑm ðɛm baɪ ˈmʌndeɪ wil ˈɛskəleɪt/",
+      "pron": "escalate الضغط على es، والـ hear فيها /ɪr/.",
+      "grammar": "If + مضارع + will: شرط ونتيجته.",
+      "usage": "في اجتماع عن مشكلة مع طرف خارجي.",
+      "level": "B1"
+    },
+    {
+      "id": "work-074",
+      "en": "I'd suggest we test it on one branch first.",
+      "ar": "أقترح نجرّبه على فرع واحد الأول.",
+      "ipa": "/aɪd səˈdʒɛst wi tɛst ɪt ɑn wʌn bræntʃ fɜrst/",
+      "pron": "suggest فيها /dʒ/، والـ branch فيها /tʃ/.",
+      "grammar": "I'd suggest we: اقتراح مهذب، والفعل من غير to.",
+      "usage": "في اجتماع قبل أي تغيير كبير.",
+      "level": "B1"
+    },
+    {
+      "id": "work-075",
+      "en": "Thanks everyone, good session today.",
+      "ar": "شكراً للكل، كان اجتماع كويس النهاردة.",
+      "ipa": "/θæŋks ˈɛvriwʌn ɡʊd ˈsɛʃən təˈdeɪ/",
+      "pron": "session فيها /ʃ/، والـ thanks فيها /θ/.",
+      "grammar": "Thanks everyone: شكر جماعي قصير.",
+      "usage": "في آخر اجتماع أو آخر اليوم.",
+      "level": "B1"
     }
   ]
 }
