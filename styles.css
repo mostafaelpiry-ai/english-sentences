@@ -740,3 +740,10 @@ main.page-in{animation:pageIn .26s cubic-bezier(.2,.7,.3,1)}
 .react-flash.bad .txt{color:#ff9a8a}
 @keyframes reactPop{0%{opacity:0;transform:translate(-50%,12px) scale(.9)}60%{opacity:1;transform:translate(-50%,-2px) scale(1.03)}100%{opacity:1;transform:translate(-50%,0) scale(1)}}
 @media (prefers-reduced-motion: reduce){.react-flash{animation:none}}
+/* ---------- الكاست: شخصيات كاملة الجسم ---------- */
+.cast-row{align-items:center}
+.cast-body{width:62px;height:93px;flex:0 0 62px;overflow:visible}
+.cast-companion{position:fixed;inset-inline-end:12px;bottom:82px;width:78px;z-index:60;pointer-events:none;opacity:0;transform:translateY(12px) scale(.94);transition:opacity .22s ease,transform .22s ease}
+.cast-companion.on{opacity:1;transform:none}
+.cast-companion-svg{width:78px;height:117px;display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+@media (prefers-reduced-motion: reduce){.cast-companion{transition:none}}

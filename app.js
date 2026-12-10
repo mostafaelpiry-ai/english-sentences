@@ -277,6 +277,7 @@ async function loadAudioIndex() {
 function setMouthTalking(on) {
   const list = document.querySelectorAll('.mouth');
   for (let i = 0; i < list.length; i++) list[i].classList.toggle('talking', !!on);
+  castSpeak(!!on);
 }
 function playClip(url, text, btn, rate) {
   const a = audioEl();
@@ -552,7 +553,7 @@ function renderHome() {
   const pct = total ? Math.round((learned / total) * 100) : 0;
   main.innerHTML = `
     <div class="progress-card">
-      <div class="mascot-row">${mascotSVG((state.streak.todayCount || 0) >= (state.streak.goal || 10) ? 'happy' : '')}<p class="mascot-line">${mascotLine()}</p></div>
+      <div class="mascot-row cast-row">${castSVG('layla', (state.streak.todayCount || 0) >= (state.streak.goal || 10) ? 'happy' : 'idle', 'cast-body')}<p class="mascot-line">${mascotLine()}</p></div>
       <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
       <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
       <p class="today-line">النهارده: <b id="dueN">${dueToday()}</b> مراجعة · <b id="newN">${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة</p>
@@ -2679,7 +2680,7 @@ function renderMistakes() {
   const list = state.errors;
   setHeader('دفتر الغلط', list.length ? `${list.length} غلطة متسجلة` : 'لسه مفيش غلط', true);
   if (!list.length) {
-    main.innerHTML = `<div class="mascot-row">${catSVG('happy')}<p class="mascot-line">أنا مشمش. مفيش غلط متسجل لحد دلوقتي — يعني إنت ماشي مظبوط.</p></div><div class="empty"><span class="big">🧾</span>أي حاجة تغلط فيها في المراجعة أو التمارين هتتسجل هنا لوحدها، وتقدر تدرسها لوحدها.</div>`;
+    main.innerHTML = `<div class="mascot-row">${castSVG('kenji', 'happy', 'cast-body')}<p class="mascot-line">أنا كينجي. مفيش غلط متسجل لحد دلوقتي — يعني إنت ماشي مظبوط.</p></div><div class="empty"><span class="big">🧾</span>أي حاجة تغلط فيها في المراجعة أو التمارين هتتسجل هنا لوحدها، وتقدر تدرسها لوحدها.</div>`;
     return;
   }
   const byMode = {};
@@ -2689,7 +2690,7 @@ function renderMistakes() {
   const counts = {};
   for (const e of list) if (e.id) counts[e.id] = (counts[e.id] || 0) + 1;
   main.innerHTML = `
-    <div class="mascot-row">${catSVG('idle')}<p class="mascot-line">أنا مشمش. الغلط اللي هنا مش عيب — ده اللي هنشتغل عليه مع بعض.</p></div>
+    <div class="mascot-row">${castSVG('kenji', 'idle', 'cast-body')}<p class="mascot-line">أنا كينجي. الغلط اللي هنا مش عيب — ده اللي هنشتغل عليه مع بعض.</p></div>
     <div class="mine-actions">
       <button class="btn" id="drillMistakes"${drillIds.length ? '' : ' disabled'}>ادرس غلطك (${drillIds.length})</button>
     </div>
@@ -3402,7 +3403,7 @@ async function renderLesson(id) {
   const next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
   setHeader(l.titleAr, `${l.title} · ${l.level}`, true);
   main.innerHTML = `
-    <div class="mascot-row">${turtleSVG('think')}<p class="mascot-line">أنا تُرتو. هشرحلك القاعدة على مهلي، وجملة جملة.</p></div>
+    <div class="mascot-row">${castSVG('david', 'think', 'cast-body')}<p class="mascot-line">أنا ديفيد. هشرحلك القاعدة على مهلي، وجملة جملة.</p></div>
     <div class="lesson-hero">
       <span class="lh-icon">${esc(l.icon || '📘')}</span>
       <p class="lh-what">${esc(l.what)}</p>
@@ -3652,6 +3653,37 @@ function mascotSVG(cls) {
   const happy = /happy/.test(c);
   const small = /small/.test(c);
   return parrotSVG(happy ? 'cheer' : 'idle', small ? 'small' : '');
+}
+/* ---------- الكاست: شخصيات كاملة الجسم + lip-sync حقيقي ---------- */
+const CK = (typeof window !== 'undefined' && window.CastKit) || null;
+function castSVG(id, mood, cls) {
+  if (!CK) return mascotSVG(mood === 'happy' || mood === 'cheer' ? 'happy' : (mood === 'sad' ? '' : ''));
+  const map = { idle: 'idle', happy: 'happy', cheer: 'happy', sad: 'sad', think: 'think', talk: 'talk' };
+  return CK.charSVG(id, map[mood] || 'idle', cls || '');
+}
+let castCompanion = null, castLip = null;
+function castSpeak(on) {
+  if (!CK) return;
+  if (on) {
+    if (!castCompanion) {
+      castCompanion = document.createElement('div');
+      castCompanion.className = 'cast-companion';
+      castCompanion.setAttribute('aria-hidden', 'true');
+      castCompanion.innerHTML = castSVG('layla', 'talk', 'cast-companion-svg');
+      document.body.appendChild(castCompanion);
+    }
+    const playing = state.audio.el && !state.audio.el.paused ? state.audio.el : null;
+    if (!castLip || castLip.el !== playing) {
+      const svg = castCompanion.querySelector('svg');
+      castLip = svg ? CK.mountLipSync(svg, playing) : null;
+      if (castLip) castLip.el = playing;
+    }
+    castCompanion.classList.add('on');
+    if (castLip) castLip.start();
+  } else if (castCompanion) {
+    if (castLip) castLip.stop();
+    castCompanion.classList.remove('on');
+  }
 }
 function mascotLine() {
   const t = state.streak.todayCount || 0, g = state.streak.goal || 10;
