@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1750,
+  "total": 1790,
   "topics": [
     {
       "id": "greetings",
@@ -260,6 +260,17 @@
         "B1": 18,
         "B2": 6,
         "A2": 50
+      }
+    },
+    {
+      "id": "social",
+      "title": "مناسبات واجتماعية",
+      "titleEn": "Social situations",
+      "icon": "🎉",
+      "file": "data/social.json",
+      "count": 40,
+      "levels": {
+        "A2": 40
       }
     },
     {

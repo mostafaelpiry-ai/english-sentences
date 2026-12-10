@@ -1,0 +1,409 @@
+{
+ "id": "social",
+ "topic": "social",
+ "title": "مناسبات واجتماعية",
+ "source": "agent",
+ "level": "A2",
+ "sentences": [
+  {
+   "id": "so-1",
+   "en": "Are you coming to the wedding on Saturday?",
+   "ar": "جاي الفرح السبت؟",
+   "ipa": "/ɑr ju ˈkʌmɪŋ tə ðə ˈwɛdɪŋ ɑn ˈsætɚdeɪ/",
+   "pron": "wedding /ˈwɛdɪŋ/ فيها /ɛ/ و/ŋ/؛ Saturday /ˈsætɚdeɪ/.",
+   "grammar": "are + ing = سؤال عن خطة قريبة.",
+   "usage": "لما تعزم حد على فرح.",
+   "level": "A2"
+  },
+  {
+   "id": "so-2",
+   "en": "The engagement party is at their house.",
+   "ar": "حفلة الخطوبة في بيتهم.",
+   "ipa": "/ði ɪnˈɡeɪdʒmənt ˈpɑrti ɪz æt ðɛr haʊs/",
+   "pron": "engagement /ɪnˈɡeɪdʒmənt/ الضغط على GA؛ party /ˈpɑrti/.",
+   "grammar": "at + مكان = في المكان.",
+   "usage": "وانت بتقول لحد فين الحفلة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-3",
+   "en": "She invited me to her wedding.",
+   "ar": "هي عزمتني على فرحها.",
+   "ipa": "/ʃi ɪnˈvaɪtɪd mi tə hɝ ˈwɛdɪŋ/",
+   "pron": "invited /ɪnˈvaɪtɪd/ فيها /aɪ/ وآخرها /ɪd/.",
+   "grammar": "invite + شخص + to = يعزم حد على.",
+   "usage": "وانت بتحكي عن عزومة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-4",
+   "en": "What should I wear to the wedding?",
+   "ar": "ألبس إيه في الفرح؟",
+   "ipa": "/wʌt ʃʊd aɪ wɛr tə ðə ˈwɛdɪŋ/",
+   "pron": "should /ʃʊd/ فيها /ʃ/؛ wear /wɛr/.",
+   "grammar": "should I + مصدر = المفروض أعمل إيه.",
+   "usage": "قبل مناسبة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-5",
+   "en": "I bought a gift for the bride.",
+   "ar": "جبت هدية للعروسة.",
+   "ipa": "/aɪ bɔt ə ɡɪft fɚ ðə braɪd/",
+   "pron": "gift /ɡɪft/ فيها /ɪ/؛ bride /braɪd/ فيها /aɪ/.",
+   "grammar": "for + الشخص = للشخص.",
+   "usage": "وانت رايح فرح.",
+   "level": "A2"
+  },
+  {
+   "id": "so-6",
+   "en": "The wedding was simple and beautiful.",
+   "ar": "الفرح كان بسيط وجميل.",
+   "ipa": "/ðə ˈwɛdɪŋ wəz ˈsɪmpəl ən ˈbjutɪfəl/",
+   "pron": "simple /ˈsɪmpəl/ الضغط على SIM؛ beautiful /ˈbjutɪfəl/.",
+   "grammar": "was + صفتين = وصف حاجة خلصت.",
+   "usage": "بعد فرح حضرته.",
+   "level": "A2"
+  },
+  {
+   "id": "so-7",
+   "en": "They served dinner after the ceremony.",
+   "ar": "قدّموا العشا بعد الحفل.",
+   "ipa": "/ðeɪ sɝvd ˈdɪnɚ ˈæftɚ ðə ˈsɛrəmoʊni/",
+   "pron": "served /sɝvd/ فيها /ɝ/؛ ceremony /ˈsɛrəmoʊni/.",
+   "grammar": "after + الاسم = بعد.",
+   "usage": "في وصف الفرح.",
+   "level": "A2"
+  },
+  {
+   "id": "so-8",
+   "en": "We danced until midnight.",
+   "ar": "رقصنا لحد نص الليل.",
+   "ipa": "/wi dænst ənˈtɪl ˈmɪdnaɪt/",
+   "pron": "danced /dænst/ آخرها /nst/؛ midnight /ˈmɪdnaɪt/.",
+   "grammar": "until + وقت = لحد.",
+   "usage": "بعد حفلة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-9",
+   "en": "Congratulations to both of you.",
+   "ar": "مبروك عليكم الاتنين.",
+   "ipa": "/kənˌɡrætʃəˈleɪʃənz tə boʊθ əv ju/",
+   "pron": "Congratulations /kənˌɡrætʃəˈleɪʃənz/ الضغط على LA.",
+   "grammar": "to + الشخص = ليه.",
+   "usage": "في فرح أو خطوبة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-10",
+   "en": "They had a baby boy last week.",
+   "ar": "خلفوا ولد الأسبوع اللي فات.",
+   "ipa": "/ðeɪ hæd ə ˈbeɪbi bɔɪ læst wik/",
+   "pron": "baby /ˈbeɪbi/ فيها /eɪ/؛ boy /bɔɪ/.",
+   "grammar": "have a baby = يخلفوا.",
+   "usage": "لما تبارك لحد.",
+   "level": "A2"
+  },
+  {
+   "id": "so-11",
+   "en": "I visited them when the baby was born.",
+   "ar": "زرتهم لما البيبي اتولد.",
+   "ipa": "/aɪ ˈvɪzɪtɪd ðɛm wɛn ðə ˈbeɪbi wəz bɔrn/",
+   "pron": "visited /ˈvɪzɪtɪd/ فيها /ɪd/؛ born /bɔrn/.",
+   "grammar": "when + جملة = لما.",
+   "usage": "وانت بتحكي عن زيارة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-12",
+   "en": "We are going to visit your aunt tonight.",
+   "ar": "هنروح نزور خالتك النهاردة بالليل.",
+   "ipa": "/wi ɑr ˈɡoʊɪŋ tə ˈvɪzɪt jɔr ænt təˈnaɪt/",
+   "pron": "aunt /ænt/ فيها /æ/؛ tonight /təˈnaɪt/.",
+   "grammar": "going to + مصدر = هنعمل (خطة).",
+   "usage": "في ترتيب زيارة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-13",
+   "en": "Should I bring anything with me?",
+   "ar": "أجيب معايا حاجة؟",
+   "ipa": "/ʃʊd aɪ brɪŋ ˈɛniθɪŋ wɪð mi/",
+   "pron": "bring /brɪŋ/ فيها /ɪ/ و/ŋ/.",
+   "grammar": "Should I = المفروض أعمل؟",
+   "usage": "قبل ما تزور حد.",
+   "level": "A2"
+  },
+  {
+   "id": "so-14",
+   "en": "I brought some sweets for the kids.",
+   "ar": "جبت حلويات للعيال.",
+   "ipa": "/aɪ brɔt sʌm swits fɚ ðə kɪdz/",
+   "pron": "brought /brɔt/ فيها /ɔ/؛ sweets /swits/.",
+   "grammar": "brought ماضي bring.",
+   "usage": "وانت رايح زيارة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-15",
+   "en": "Thanks for having us.",
+   "ar": "شكرًا على العزومة.",
+   "ipa": "/θæŋks fɚ ˈhævɪŋ ʌs/",
+   "pron": "thanks /θæŋks/ فيها /θ/؛ having /ˈhævɪŋ/.",
+   "grammar": "Thanks for + ing = شكرًا على.",
+   "usage": "وانت ماشي من عند حد.",
+   "level": "A2"
+  },
+  {
+   "id": "so-16",
+   "en": "It was a lovely evening.",
+   "ar": "كانت ليلة جميلة.",
+   "ipa": "/ɪt wəz ə ˈlʌvli ˈivnɪŋ/",
+   "pron": "lovely /ˈlʌvli/ فيها /ʌ/؛ evening /ˈivnɪŋ/.",
+   "grammar": "was + صفة = وصف حاجة خلصت.",
+   "usage": "وانت بتشكر مضيفك.",
+   "level": "A2"
+  },
+  {
+   "id": "so-17",
+   "en": "Please sit down, dinner is almost ready.",
+   "ar": "اتفضل اقعد، العشا خلاص جاهز.",
+   "ipa": "/pliz sɪt daʊn ˈdɪnɚ ɪz ˈɔlmoʊst ˈrɛdi/",
+   "pron": "almost /ˈɔlmoʊst/ الضغط على AL؛ ready /ˈrɛdi/.",
+   "grammar": "فعل أمر + جملة تانية = طلب وطمأنة.",
+   "usage": "لما حد يزورك.",
+   "level": "A2"
+  },
+  {
+   "id": "so-18",
+   "en": "I am sorry for your loss.",
+   "ar": "البقاء لله.",
+   "ipa": "/aɪm ˈsɑri fɚ jɔr lɔs/",
+   "pron": "sorry /ˈsɑri/ فيها /ɑ/؛ loss /lɔs/.",
+   "grammar": "sorry for + حاجة = متأسف على.",
+   "usage": "في العزا.",
+   "level": "A2"
+  },
+  {
+   "id": "so-19",
+   "en": "Everyone came to support the family.",
+   "ar": "الكل جه يساند العيلة.",
+   "ipa": "/ˈɛvriwʌn keɪm tə səˈpɔrt ðə ˈfæməli/",
+   "pron": "everyone /ˈɛvriwʌn/ كلمة واحدة؛ support /səˈpɔrt/.",
+   "grammar": "to + مصدر = عشان يعمل.",
+   "usage": "وانت بتحكي عن العزا.",
+   "level": "A2"
+  },
+  {
+   "id": "so-20",
+   "en": "He passed away last Friday.",
+   "ar": "اتوفى الجمعة اللي فاتت.",
+   "ipa": "/hi pæst əˈweɪ læst ˈfraɪdeɪ/",
+   "pron": "passed /pæst/ آخرها /st/؛ away /əˈweɪ/.",
+   "grammar": "passed away = مات، بأدب.",
+   "usage": "في الكلام عن العزا.",
+   "level": "A2"
+  },
+  {
+   "id": "so-21",
+   "en": "I will go to the funeral tomorrow.",
+   "ar": "هروح العزا بكرة.",
+   "ipa": "/aɪ wɪl ɡoʊ tə ðə ˈfjunərəl təˈmɑroʊ/",
+   "pron": "funeral /ˈfjunərəl/ الضغط على FU.",
+   "grammar": "go to + مناسبة = يروح.",
+   "usage": "لما تنسّق مع حد.",
+   "level": "A2"
+  },
+  {
+   "id": "so-22",
+   "en": "Let me know if you need anything.",
+   "ar": "قوللي لو محتاج أي حاجة.",
+   "ipa": "/lɛt mi noʊ ɪf ju nid ˈɛniθɪŋ/",
+   "pron": "know /noʊ/ الـk ساكنة؛ need /nid/.",
+   "grammar": "Let me know = قوللي، تعبير ثابت.",
+   "usage": "في وقت ضيق لحد.",
+   "level": "A2"
+  },
+  {
+   "id": "so-23",
+   "en": "Get well soon.",
+   "ar": "ألف سلامة عليك.",
+   "ipa": "/ɡɛt wɛl sun/",
+   "pron": "get /ɡɛt/ فيها /ɛ/؛ well /wɛl/.",
+   "grammar": "أمر مباشر قصير للتمني.",
+   "usage": "لما حد يبقى تعبان.",
+   "level": "A2"
+  },
+  {
+   "id": "so-24",
+   "en": "We visited him in the hospital.",
+   "ar": "زرناه في المستشفى.",
+   "ipa": "/wi ˈvɪzɪtɪd hɪm ɪn ðə ˈhɑspɪtəl/",
+   "pron": "hospital /ˈhɑspɪtəl/ الضغط على HOS.",
+   "grammar": "in the hospital = في المستشفى.",
+   "usage": "وانت بتحكي عن مريض.",
+   "level": "A2"
+  },
+  {
+   "id": "so-25",
+   "en": "He is doing better now, thank God.",
+   "ar": "بقى أحسن دلوقتي، الحمد لله.",
+   "ipa": "/hi ɪz ˈduɪŋ ˈbɛtɚ naʊ θæŋk ɡɑd/",
+   "pron": "doing /ˈduɪŋ/؛ better /ˈbɛtɚ/.",
+   "grammar": "is doing better = بقى أحسن.",
+   "usage": "لما تسأل عن مريض.",
+   "level": "A2"
+  },
+  {
+   "id": "so-26",
+   "en": "I will pray for him.",
+   "ar": "هدعي له.",
+   "ipa": "/aɪ wɪl preɪ fɚ hɪm/",
+   "pron": "pray /preɪ/ فيها /eɪ/.",
+   "grammar": "pray for = يدعي لـ.",
+   "usage": "في وقت مرض أو ضيق.",
+   "level": "A2"
+  },
+  {
+   "id": "so-27",
+   "en": "We are having dinner at our place on Friday.",
+   "ar": "عندنا عشا في بيتنا يوم الجمعة.",
+   "ipa": "/wi ɑr ˈhævɪŋ ˈdɪnɚ æt ˈaʊɚ pleɪs ɑn ˈfraɪdeɪ/",
+   "pron": "having /ˈhævɪŋ/؛ place /pleɪs/.",
+   "grammar": "at our place = في بيتنا.",
+   "usage": "لما تعزم حد.",
+   "level": "A2"
+  },
+  {
+   "id": "so-28",
+   "en": "Would you like to come over?",
+   "ar": "تحب تيجي عندنا؟",
+   "ipa": "/wʊd ju laɪk tə kʌm ˈoʊvɚ/",
+   "pron": "come over = ييجي عند حد، الضغط على O.",
+   "grammar": "Would you like to + مصدر = تحب تعمل؟",
+   "usage": "عزومة بأدب.",
+   "level": "A2"
+  },
+  {
+   "id": "so-29",
+   "en": "Sorry, I can't make it this time.",
+   "ar": "معلش، مش هقدر أجي المرة دي.",
+   "ipa": "/ˈsɑri aɪ kænt meɪk ɪt ðɪs taɪm/",
+   "pron": "make it = يقدر يوصل/يجي، تعبير ثابت.",
+   "grammar": "can't + مصدر = مش قادر.",
+   "usage": "لما تعتذر عن عزومة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-30",
+   "en": "What time should I arrive?",
+   "ar": "أوصل الساعة كام؟",
+   "ipa": "/wʌt taɪm ʃʊd aɪ əˈraɪv/",
+   "pron": "arrive /əˈraɪv/ الضغط على RIVE.",
+   "grammar": "should I + مصدر = المفروض أعمل إيه.",
+   "usage": "قبل مناسبة أو عزومة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-31",
+   "en": "The guests are already here.",
+   "ar": "الضيوف وصلوا خلاص.",
+   "ipa": "/ðə ɡɛsts ɑr ɔlˈrɛdi hɪr/",
+   "pron": "guests /ɡɛsts/ آخرها /sts/؛ already /ɔlˈrɛdi/.",
+   "grammar": "already = خلاص، في وسط الجملة.",
+   "usage": "لما حد يسألك.",
+   "level": "A2"
+  },
+  {
+   "id": "so-32",
+   "en": "I have to go now, the guests are waiting.",
+   "ar": "لازم أمشي دلوقتي، الضيوف مستنيين.",
+   "ipa": "/aɪ hæv tə ɡoʊ naʊ ðə ɡɛsts ɑr ˈweɪtɪŋ/",
+   "pron": "have to /hæv tə/ = لازم؛ waiting /ˈweɪtɪŋ/.",
+   "grammar": "have to + مصدر = لازم.",
+   "usage": "وانت بتقفل مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-33",
+   "en": "Give my regards to your parents.",
+   "ar": "سلّم على والدتك ووالدك.",
+   "ipa": "/ɡɪv maɪ rɪˈɡɑrdz tə jɔr ˈpɛrənts/",
+   "pron": "regards /rɪˈɡɑrdz/ الضغط على GARDS.",
+   "grammar": "give my regards to = سلّم على.",
+   "usage": "وانت بتقفل مع حد.",
+   "level": "A2"
+  },
+  {
+   "id": "so-34",
+   "en": "Say hello to your family for me.",
+   "ar": "سلّم على أهلك.",
+   "ipa": "/seɪ hɛˈloʊ tə jɔr ˈfæməli fɚ mi/",
+   "pron": "hello /hɛˈloʊ/ الضغط على LO.",
+   "grammar": "Say hello to + شخص = سلّم على.",
+   "usage": "في آخر الكلام.",
+   "level": "A2"
+  },
+  {
+   "id": "so-35",
+   "en": "We are celebrating at my grandmother's house.",
+   "ar": "بنحتفل في بيت جدتي.",
+   "ipa": "/wi ɑr ˈsɛləbreɪtɪŋ æt maɪ ˈɡrænmʌðɚz haʊs/",
+   "pron": "celebrating /ˈsɛləbreɪtɪŋ/ الضغط على CEL.",
+   "grammar": "at + بيت حد = في بيت.",
+   "usage": "في مناسبة عائلية.",
+   "level": "A2"
+  },
+  {
+   "id": "so-36",
+   "en": "The party starts at eight.",
+   "ar": "الحفلة بتبدأ الساعة تمانية.",
+   "ipa": "/ðə ˈpɑrti stɑrts æt eɪt/",
+   "pron": "party /ˈpɑrti/؛ eight /eɪt/ الـgh ساكنة.",
+   "grammar": "starts at + وقت = بيبدأ الساعة.",
+   "usage": "قبل ما تنزل.",
+   "level": "A2"
+  },
+  {
+   "id": "so-37",
+   "en": "We stayed until the end.",
+   "ar": "قعدنا لآخر الحفلة.",
+   "ipa": "/wi steɪd ənˈtɪl ði ɛnd/",
+   "pron": "stayed /steɪd/ فيها /eɪ/؛ until /ənˈtɪl/.",
+   "grammar": "until + الاسم = لحد.",
+   "usage": "وانت بتحكي عن حفلة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-38",
+   "en": "Did you get the invitation card?",
+   "ar": "وصلتك كارت العزومة؟",
+   "ipa": "/dɪd ju ɡɛt ði ˌɪnvɪˈteɪʃən kɑrd/",
+   "pron": "invitation /ˌɪnvɪˈteɪʃən/ الضغط على TA.",
+   "grammar": "Did في الأول = سؤال في الماضي.",
+   "usage": "قبل مناسبة.",
+   "level": "A2"
+  },
+  {
+   "id": "so-39",
+   "en": "I will see you at the party.",
+   "ar": "هشوفك في الحفلة.",
+   "ipa": "/aɪ wɪl si ju æt ðə ˈpɑrti/",
+   "pron": "see /si/ فيها /i/ طويلة.",
+   "grammar": "will + مصدر = هيحصل بعدين.",
+   "usage": "وانت بتودّع حد.",
+   "level": "A2"
+  },
+  {
+   "id": "so-40",
+   "en": "Let's meet before the wedding.",
+   "ar": "نتقابل قبل الفرح.",
+   "ipa": "/lɛts mit bɪˈfɔr ðə ˈwɛdɪŋ/",
+   "pron": "meet /mit/ فيها /i/ طويلة؛ before /bɪˈfɔr/.",
+   "grammar": "Let's + مصدر = يلا نعمل.",
+   "usage": "لما تنسّق مع صاحبك.",
+   "level": "A2"
+  }
+ ]
+}
