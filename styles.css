@@ -657,10 +657,10 @@ input[type=range]{accent-color:var(--accent)}
 .m-eye{fill:#0a1016;stroke:var(--accent);stroke-width:2;transform-origin:center;animation:mBlink 5s ease-in-out infinite}
 .m-pupil{fill:var(--accent)}
 .m-beak{fill:var(--accent);fill-opacity:.75}
-.m-shadow{fill:#000;opacity:.22;transform-origin:60px 110px;animation:mShadow 3.6s ease-in-out infinite}
+.m-shadow{fill:#000;opacity:.14;transform-origin:60px 106px;animation:mShadow 3.6s ease-in-out infinite}
 .m-body{animation:mFloat 3.6s ease-in-out infinite;transform-origin:60px 74px}
 @keyframes mFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
-@keyframes mShadow{0%,100%{transform:scale(1);opacity:.22}50%{transform:scale(.86);opacity:.13}}
+@keyframes mShadow{0%,100%{transform:scale(1);opacity:.14}50%{transform:scale(.84);opacity:.08}}
 @keyframes mBlink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
 .mascot.happy .m-body{animation:mHop .6s ease}
 @keyframes mHop{0%,100%{transform:translateY(0)}30%{transform:translateY(-14px)}55%{transform:translateY(2px)}}
@@ -672,4 +672,19 @@ input[type=range]{accent-color:var(--accent)}
 @keyframes jawMove{0%,100%{transform:translateY(0)}45%,60%{transform:translateY(var(--dy,8px))}}
 @media (prefers-reduced-motion: reduce){
   .m-body,.m-shadow,.m-eye,.mascot.happy .m-body,.mascot.sad .m-body,.mouth.live .jaw{animation:none}
+}
+
+/* موشن: انتقال بين الشاشات ولمسة على الأزرار */
+main.page-in{animation:pageIn .26s cubic-bezier(.2,.7,.3,1)}
+@keyframes pageIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.tabbar a svg{transition:transform .18s ease}
+.tabbar a.active svg{animation:tabPop .34s cubic-bezier(.2,.8,.3,1.4)}
+@keyframes tabPop{0%{transform:scale(1)}45%{transform:scale(1.22)}100%{transform:scale(1)}}
+.opt:active,.option:active,.word:active,.btn:active,.pron-play:active{transform:scale(.97)}
+.opt,.option,.word,.btn,.pron-play{transition:transform .12s ease,background .15s ease,border-color .15s ease}
+.streak-row.goal-hit{animation:goalPulse 1.6s ease-in-out 2}
+@keyframes goalPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@media (prefers-reduced-motion: reduce){
+  main.page-in,.tabbar a.active svg,.streak-row.goal-hit{animation:none}
+  .opt,.option,.word,.btn,.pron-play{transition:none}
 }

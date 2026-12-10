@@ -479,6 +479,8 @@ function render() {
   const parts = hash.replace(/^#\/?/, '').split('/');
   const view = parts[0] || '';
   window.scrollTo(0, 0);
+  const mEl = document.querySelector('main');
+  if (mEl) { mEl.classList.remove('page-in'); void mEl.offsetWidth; mEl.classList.add('page-in'); }
   if (view === 'topic' && parts[1]) return renderTopic(decodeURIComponent(parts[1]));
   if (view === 'search') return renderSearch();
   if (view === 'fav') return renderFav();
@@ -543,11 +545,11 @@ function renderHome() {
   const pct = total ? Math.round((learned / total) * 100) : 0;
   main.innerHTML = `
     <div class="progress-card">
-      <div class="mascot-row">${mascotSVG('')}<p class="mascot-line">${mascotLine()}</p></div>
+      <div class="mascot-row">${mascotSVG((state.streak.todayCount || 0) >= (state.streak.goal || 10) ? 'happy' : '')}<p class="mascot-line">${mascotLine()}</p></div>
       <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
       <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
       <p class="today-line">النهارده: <b id="dueN">${dueToday()}</b> مراجعة · <b id="newN">${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة</p>
-      <div class="row streak-row"><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s4.5 4 4.5 8a4.5 4.5 0 0 1-9 0c0-1.6.6-2.8 1.4-3.8"/><path d="M12 21a5 5 0 0 0 5-5c0-2.4-2-4-3-6"/></svg> <b id="streakN">${state.streak.current || 0}</b> يوم ورا بعض</span><span id="goalTxt">${state.streak.todayCount || 0}/${state.streak.goal || 10} النهارده</span></div>
+      <div class="row streak-row${(state.streak.todayCount || 0) >= (state.streak.goal || 10) ? ' goal-hit' : ''}"><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s4.5 4 4.5 8a4.5 4.5 0 0 1-9 0c0-1.6.6-2.8 1.4-3.8"/><path d="M12 21a5 5 0 0 0 5-5c0-2.4-2-4-3-6"/></svg> <b id="streakN">${state.streak.current || 0}</b> يوم ورا بعض</span><span id="goalTxt">${state.streak.todayCount || 0}/${state.streak.goal || 10} النهارده</span></div>
       <div class="bar goal-bar"><i id="goalFill" style="width:${goalPct()}%"></i></div>
       <p class="batch-note">الدفعة الأولى: ${state.index.filter(t => t.id !== 'mine').length} موضوع و${total} جملة، والباقي بيتضاف على دفعات.</p>
       ${journeyLine()}
@@ -3468,7 +3470,7 @@ function renderQuiz(l) {
 /* ---------- شخصية متحركة (SVG + CSS، من غير مكتبات) ---------- */
 function mascotSVG(cls) {
   return `<svg class="mascot${cls ? ' ' + cls : ''}" viewBox="0 0 120 120" aria-hidden="true">
-    <ellipse class="m-shadow" cx="60" cy="110" rx="24" ry="4.5"/>
+    <ellipse class="m-shadow" cx="60" cy="106" rx="17" ry="3.4"/>
     <g class="m-body">
       <path class="m-head" d="M60 12c23 0 39 16 39 38 0 25-17 42-39 42S21 75 21 50c0-22 16-38 39-38z"/>
       <path class="m-wing" d="M23 62c-7 3-10 9-8 14"/><path class="m-wing" d="M97 62c7 3 10 9 8 14"/>
