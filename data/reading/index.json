@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total": 3,
+ "total": 6,
  "texts": [
   {
    "id": "R01",
@@ -31,6 +31,36 @@
    "words": 4,
    "qs": 4,
    "file": "data/reading/R03.json"
+  },
+  {
+   "id": "R04",
+   "title": "يوم في المستشفى",
+   "titleEn": "A day at the hospital",
+   "level": "A2",
+   "minutes": 5,
+   "words": 4,
+   "qs": 3,
+   "file": "data/reading/R04.json"
+  },
+  {
+   "id": "R05",
+   "title": "طلب وظيفة أونلاين",
+   "titleEn": "Applying for a job online",
+   "level": "A2",
+   "minutes": 5,
+   "words": 4,
+   "qs": 3,
+   "file": "data/reading/R05.json"
+  },
+  {
+   "id": "R06",
+   "title": "قط الشارع",
+   "titleEn": "The street cat",
+   "level": "A2",
+   "minutes": 4,
+   "words": 4,
+   "qs": 3,
+   "file": "data/reading/R06.json"
   }
  ]
 }

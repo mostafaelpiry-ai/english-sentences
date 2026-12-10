@@ -4219,6 +4219,7 @@ async function renderReadingRoute(sub) {
 }
 async function renderReadingText(id, kind) {
   kind = kind === 'stories' ? 'stories' : 'reading';
+  state.reading.kind = kind;
   setTab('');
   main.innerHTML = '<div class="empty">بحمّل…</div>';
   const t = kind === 'stories' ? await loadStory(id) : await loadReadingText(id);
@@ -4290,7 +4291,7 @@ function renderReadingQuiz(t) {
     saveReading();
     box.innerHTML = `<div class="rule-box"><b>خلصت النص ✓</b>
       <p>${cur.correct} من ${qs.length} صح.</p>
-      <a class="rule-link" href="${kind === 'stories' ? '#/stories' : '#/reading'}">${kind === 'stories' ? 'ارجع لكل القصص' : 'ارجع لكل النصوص'} ←</a></div>`;
+      <a class="rule-link" href="${state.reading.kind === 'stories' ? '#/stories' : '#/reading'}">${state.reading.kind === 'stories' ? 'ارجع لكل القصص' : 'ارجع لكل النصوص'} ←</a></div>`;
     return;
   }
   const q = qs[cur.i];

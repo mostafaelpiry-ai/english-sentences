@@ -1,0 +1,77 @@
+{
+ "id": "R05",
+ "level": "A2",
+ "minutes": 5,
+ "title": "طلب وظيفة أونلاين",
+ "titleEn": "Applying for a job online",
+ "topic": "work",
+ "paras": [
+  {
+   "en": "Youssef found a job advert on Sunday night. The advert asked for a short CV and a cover letter of no more than one page.",
+   "ar": "يوسف لقى إعلان وظيفة ليلة الأحد. الإعلان طالب CV قصير وخطاب تقديم مش أكتر من صفحة."
+  },
+  {
+   "en": "He did not send the same letter he used before. He read the advert twice and copied three words from it into his first sentence.",
+   "ar": "مابعتش نفس الخطاب اللي استخدمه قبل كده. قرا الإعلان مرتين ونقل تلات كلمات منه في أول جملة."
+  },
+  {
+   "en": "Then he checked the file name. \"CV_final_final2.pdf\" became \"Youssef-CV-2026.pdf\". Small details, he says, show that you read the advert.",
+   "ar": "بعدها راجع اسم الملف. «CV_final_final2.pdf» بقى «Youssef-CV-2026.pdf». التفاصيل الصغيرة، زي ما بيقول، بتبيّن إنك قريت الإعلان."
+  },
+  {
+   "en": "He got a reply after four days. The manager told him later that his file name was the reason they opened his email first.",
+   "ar": "وصلّه رد بعد أربع أيام. المدير قاله بعدين إن اسم الملف كان السبب إنهم فتحوا إيميله الأول."
+  }
+ ],
+ "words": [
+  {
+   "en": "advert",
+   "ar": "إعلان"
+  },
+  {
+   "en": "cover letter",
+   "ar": "خطاب تقديم"
+  },
+  {
+   "en": "reply",
+   "ar": "رد"
+  },
+  {
+   "en": "details",
+   "ar": "تفاصيل"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What did the advert ask for?",
+   "options": [
+    "A long CV only.",
+    "A short CV and a one-page letter.",
+    "A phone call."
+   ],
+   "a": 1,
+   "why": "CV قصير وخطاب مش أكتر من صفحة."
+  },
+  {
+   "q": "What did Youssef change in the letter?",
+   "options": [
+    "He copied three words from the advert.",
+    "He wrote four pages.",
+    "He sent the old letter."
+   ],
+   "a": 0,
+   "why": "نقل تلات كلمات من الإعلان في أول جملة."
+  },
+  {
+   "q": "Why did they open his email first?",
+   "options": [
+    "Because of the file name.",
+    "Because he called them.",
+    "Because he knew the manager."
+   ],
+   "a": 0,
+   "why": "المدير قال إن اسم الملف كان السبب."
+  }
+ ],
+ "tip": "سمّي ملف الـCV باسمك، وخُد كلمات من الإعلان نفسه في أول سطرين. التفاصيل دي بتفرق."
+}

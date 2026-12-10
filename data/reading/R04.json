@@ -1,0 +1,77 @@
+{
+ "id": "R04",
+ "level": "A2",
+ "minutes": 5,
+ "title": "يوم في المستشفى",
+ "titleEn": "A day at the hospital",
+ "topic": "doctor",
+ "paras": [
+  {
+   "en": "Hala took her father to the hospital at seven in the morning. The appointment was at eight, but the queue was already long.",
+   "ar": "هالة ودّت أبوها المستشفى الساعة سبعة الصبح. الميعاد كان تمانية، بس الصف كان طويل خلاص."
+  },
+  {
+   "en": "She brought his medicine list, his ID and a bottle of water. A nurse told her to keep the list in her hand, because every doctor would ask for it.",
+   "ar": "خدت معاها قايمة الأدوية، البطاقة، وزجاجة مياه. ممرضة قالت لها خلي القايمة في إيدك، لأن كل دكتور هيسأل عليها."
+  },
+  {
+   "en": "The doctor read the list and changed one medicine. He explained the new dose twice, and Hala wrote it on her phone so she would not forget.",
+   "ar": "الدكتور قرا القايمة وغيّر دوا واحد. شرح الجرعة الجديدة مرتين، وهالة كتبتها على الموبايل عشان ما تنساهاش."
+  },
+  {
+   "en": "They left at noon, tired but calm. Hala says the list was the best thing she took with her: it saved twenty minutes of questions.",
+   "ar": "خرجوا الضهر، تعبانين بس هاديين. هالة بتقول إن القايمة كانت أحسن حاجة خدتها معاها: وفّرت عشرين دقيقة أسئلة."
+  }
+ ],
+ "words": [
+  {
+   "en": "appointment",
+   "ar": "ميعاد"
+  },
+  {
+   "en": "queue",
+   "ar": "صف"
+  },
+  {
+   "en": "dose",
+   "ar": "جرعة"
+  },
+  {
+   "en": "noon",
+   "ar": "الضهر"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Why did Hala bring the medicine list?",
+   "options": [
+    "To show it to every doctor.",
+    "To throw it away.",
+    "To give it to the nurse only."
+   ],
+   "a": 0,
+   "why": "الممرضة قالت لها تخليها في إيدها لأن كل دكتور هيسأل."
+  },
+  {
+   "q": "What did the doctor change?",
+   "options": [
+    "The hospital.",
+    "One medicine.",
+    "The appointment time."
+   ],
+   "a": 1,
+   "why": "غيّر دوا واحد وشرح الجرعة الجديدة."
+  },
+  {
+   "q": "Where did Hala write the new dose?",
+   "options": [
+    "On paper.",
+    "On her phone.",
+    "On the wall."
+   ],
+   "a": 1,
+   "why": "كتبتها على الموبايل عشان ما تنساهاش."
+  }
+ ],
+ "tip": "قايمة الأدوية أهم حاجة تاخدها معاك للدكتور. اكتب الجرعات على الموبايل قبل ما تخرج."
+}

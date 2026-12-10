@@ -1,0 +1,77 @@
+{
+ "id": "R06",
+ "level": "A2",
+ "minutes": 4,
+ "title": "قط الشارع",
+ "titleEn": "The street cat",
+ "topic": "housing",
+ "paras": [
+  {
+   "en": "A small cat started sitting outside Rania's building in the winter. At first she only watched it from the window.",
+   "ar": "قطة صغيرة بدأت تقعد برّه عمارة رانيا في الشتا. في الأول كانت بس بتبص عليها من الشباك."
+  },
+  {
+   "en": "Then one cold night she put a box near the door with an old towel inside. The cat slept in it before midnight.",
+   "ar": "بعدها في ليلة ساقعة حطّت كرتونة جنب الباب وفيها فوطة قديمة. القطة نامت فيها قبل نص الليل."
+  },
+  {
+   "en": "The neighbours saw the box and started leaving food and water. One of them wrote a small note: \"Please do not move the box.\"",
+   "ar": "الجيران شافوا الكرتونة وبدأوا يحطوا أكل ومياه. واحد منهم كتب ورقة صغيرة: «لو سمحتوا متحركوش الكرتونة.»"
+  },
+  {
+   "en": "By spring the cat had a name, a box, and four people who checked on it every morning. Rania says it started with one towel.",
+   "ar": "مع الربيع القطة بقى عندها اسم، وكرتونة، وأربع أشخاص بيسألوا عليها كل صباح. رانيا بتقول إنها بدأت بفوطة واحدة."
+  }
+ ],
+ "words": [
+  {
+   "en": "neighbours",
+   "ar": "جيران"
+  },
+  {
+   "en": "towel",
+   "ar": "فوطة"
+  },
+  {
+   "en": "note",
+   "ar": "ورقة مكتوبة"
+  },
+  {
+   "en": "checked on it",
+   "ar": "سألوا عنها"
+  }
+ ],
+ "qs": [
+  {
+   "q": "What did Rania put in the box?",
+   "options": [
+    "Food.",
+    "An old towel.",
+    "A note."
+   ],
+   "a": 1,
+   "why": "حطّت فوطة قديمة جوه الكرتونة."
+  },
+  {
+   "q": "What did the neighbours do?",
+   "options": [
+    "They moved the box.",
+    "They left food and water.",
+    "They called the police."
+   ],
+   "a": 1,
+   "why": "بدأوا يحطوا أكل ومياه وكتبوا ورقة."
+  },
+  {
+   "q": "When did the cat get a name?",
+   "options": [
+    "In winter.",
+    "By spring.",
+    "Never."
+   ],
+   "a": 1,
+   "why": "مع الربيع بقى عندها اسم."
+  }
+ ],
+ "tip": "\"Check on\" معناها تسأل وتطمّن على حد. و\"at first\" معناها في الأول — مفيدة في الحكي."
+}
