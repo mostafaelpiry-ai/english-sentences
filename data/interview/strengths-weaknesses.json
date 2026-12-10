@@ -2,5 +2,132 @@
   "id": "strengths-weaknesses",
   "title": "قوتك وضعفك",
   "titleEn": "Strengths and weaknesses",
-  "questions": []
+  "questions": [
+    {
+      "id": "iv-strengths-weaknesses-001",
+      "q": "What is your greatest strength?",
+      "ar": "إيه أقوى حاجة فيك؟",
+      "ipa": "/wʌt ɪz jɔːr ˈɡreɪtəst strɛŋkθ/",
+      "why": "بيدوروا على صفة ليها علاقة بالوظيفة، ومعاها دليل. الصفة من غير مثال مش بتتحسب.",
+      "answerBasic": "My greatest strength is that I am organized. I plan my day and I finish my work before the deadline.",
+      "answerStrong": "My greatest strength is follow-up. In my current job I keep one file for every supplier and I update it the same day. Because of that, when a supplier said we did not pay an invoice, I found the transfer and the receipt in two minutes and we closed the problem the same morning.",
+      "answerAr": "اختار صفة الوظيفة محتاجاها فعلاً، وبعدين مثال واحد قصير: الموقف، اللي عملته، والنتيجة. وبلاش أكتر من صفة واحدة.",
+      "keyPhrases": [
+        "my greatest strength is",
+        "in my current job I",
+        "because of that",
+        "we closed the problem"
+      ],
+      "mistakes": "متقولش «أنا بشتغل تحت الضغط» من غير مثال، ومتقولش صفة مالهاش علاقة بالوظيفة زي «أنا بحب السفر».",
+      "followUps": [
+        "Can you give me another example?",
+        "How does that strength help the team?"
+      ],
+      "star": true,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-strengths-weaknesses-002",
+      "q": "What is your biggest weakness?",
+      "ar": "إيه أكبر نقطة ضعف فيك؟",
+      "ipa": "/wʌt ɪz jɔːr ˈbɪɡəst ˈwiːknəs/",
+      "why": "مش عايزين نقطة ضعف قاتلة، ولا «مفيش عندي». عايزين يشوفوا صدق وخطة تحسين حقيقية.",
+      "answerBasic": "I sometimes find it hard to say no, so I take more work than I can finish. I am learning to ask my manager which task comes first.",
+      "answerStrong": "I used to take every task people asked me for, and once I was late on my own report because of that. Now I ask one question before I accept anything: when do you need it? If it clashes with the closing, I tell my manager and he decides. I have not been late on the closing since.",
+      "answerAr": "اختار ضعف حقيقي بس مش خطير على الوظيفة، وقول عملت إيه عشان تحله. النقطة المهمة إنك بتشتغل عليه، مش إنك كامل.",
+      "keyPhrases": [
+        "I used to",
+        "now I",
+        "before I accept anything",
+        "I have not been late since"
+      ],
+      "mistakes": "متقولش «أنا بجتهد زيادة» ولا «مفيش عندي ضعف». ومتختارش ضعف في أساس الوظيفة زي «مش دقيق في الأرقام» لو بتتقدم لمحاسبة.",
+      "followUps": [
+        "How is it going now?",
+        "What did your manager say about that?"
+      ],
+      "star": true,
+      "tracks": [
+        "general"
+      ]
+    },
+    {
+      "id": "iv-strengths-weaknesses-003",
+      "q": "Tell me about a time you failed.",
+      "ar": "احكيلي عن مرة فشلت فيها.",
+      "ipa": "/tɛl mi əˈbaʊt ə taɪm ju feɪld/",
+      "why": "بيدوروا على شخص بيعترف بالغلط وبعدين يصلحه. الفشل نفسه مش المشكلة، اللي بعده هو المهم.",
+      "answerBasic": "Once I sent a report with a wrong number and my manager found it. I said sorry and I checked every report twice after that.",
+      "answerStrong": "Two years ago I sent a monthly report with a duplicated invoice, and the manager used the number in a meeting. I felt bad, but the same day I opened every invoice again, corrected the report and sent a short email explaining what happened. After that I added a simple check on the total before sending, and we have not had a repeat.",
+      "answerAr": "احكي بصدق: الموقف، غلطتك انت (مش غلط حد تاني)، اللي عملته بعدها، والنتيجة. واختار غلطة صغيرة ومصلحتها.",
+      "keyPhrases": [
+        "two years ago I",
+        "the same day I",
+        "after that I",
+        "we have not had a repeat"
+      ],
+      "mistakes": "متحولش الغلطة على زميلك أو على «السيستم». ومتختارش فشل كبير يخليهم يخافوا يشغلوك.",
+      "followUps": [
+        "What did you learn from it?",
+        "Did anyone else get affected?"
+      ],
+      "star": true,
+      "tracks": [
+        "general"
+      ]
+    },
+    {
+      "id": "iv-strengths-weaknesses-004",
+      "q": "How do you handle stress and pressure?",
+      "ar": "بتتعامل إزاي مع الضغط؟",
+      "ipa": "/haʊ du ju ˈhændəl strɛs ænd ˈprɛʃər/",
+      "why": "كل شغل فيه ضغط، وعايزين يعرفوا انت بتنظم نفسك وقت الزحمة ولا بتتجمّد.",
+      "answerBasic": "I make a list of what I have to do, I start with the most important task, and I take a short break if I need it.",
+      "answerStrong": "At the end of every month we have the closing, and it is always tight. What I do is write the tasks on paper, put the one with the deadline first, and tell my manager early if something will not make it. I also stop and check the numbers before I send anything, because mistakes under pressure are the expensive ones.",
+      "answerAr": "قول خطوات عملية بتعملها فعلاً: ترتيب أولويات، كلام مبكر مع المدير، ومراجعة قبل التسليم. وبلاش «مبتوترش خالص».",
+      "keyPhrases": [
+        "what I do is",
+        "I start with",
+        "I tell my manager early",
+        "before I send anything"
+      ],
+      "mistakes": "متقولش «أنا مش بتوتر» لأن محدش هيصدق. ومتدي إجابة نظرية من غير مثال من شغلك.",
+      "followUps": [
+        "What was the most stressful day you had?",
+        "How do you switch off after a hard day?"
+      ],
+      "star": true,
+      "tracks": [
+        "general"
+      ]
+    },
+    {
+      "id": "iv-strengths-weaknesses-005",
+      "q": "Tell me about a time you worked in a team.",
+      "ar": "احكيلي عن مرة اشتغلت فيها مع فريق.",
+      "ipa": "/tɛl mi əˈbaʊt ə taɪm ju wɜrkt ɪn ə tiːm/",
+      "why": "بيدوروا على حد بيعرف يشارك وينفّذ دوره من غير ما يعطّل الناس، وبيعترف بمجهود التانيين.",
+      "answerBasic": "We had a project with four people. I did the numbers, and we finished it together before the deadline.",
+      "answerStrong": "Last year we had to move all the supplier files to a new system in three weeks, and we were four people. I took the old invoices, sorted them by year and checked the totals, while my colleague did the data entry. Every morning we spent ten minutes on what was left and who was behind. We finished two days early, and the manager kept our check file as the standard one.",
+      "answerAr": "وضّح دورك انت بالظبط، وإزاي الفريق اتنسّق، والنتيجة. والاعتراف بمجهود زمايلك بيزوّد مصداقيتك مش بيقلّلها.",
+      "keyPhrases": [
+        "we had to",
+        "I took",
+        "every morning we",
+        "we finished two days early"
+      ],
+      "mistakes": "متحكيش كل حاجة لوحدك كأنك انت اللي عملت المشروع. ومتشتكيش من زميل قديم بالاسم.",
+      "followUps": [
+        "What would you do differently?",
+        "How did you solve a disagreement in that team?"
+      ],
+      "star": true,
+      "tracks": [
+        "general"
+      ]
+    }
+  ]
 }

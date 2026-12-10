@@ -2,5 +2,133 @@
   "id": "about-you",
   "title": "أسئلة عنك",
   "titleEn": "About you",
-  "questions": []
+  "questions": [
+    {
+      "id": "iv-about-you-001",
+      "q": "Tell me about yourself.",
+      "ar": "عرّفنا بنفسك.",
+      "ipa": "/tɛl mi əˈbaʊt jɔːrˈsɛlf/",
+      "why": "أول سؤال في أغلب المقابلات، ومش عايزين سيرتك كاملة. عايزين يشوفوا لو انت عارف تختصر وتوصل اللي يهمهم في دقيقة.",
+      "answerBasic": "My name is Ahmed. I work as an accountant in a trading company. I have been there for three years, and before that I worked in a small office.",
+      "answerStrong": "I work as an accountant in a trading company, and I have been doing that for three years. I started with data entry, and now I handle the monthly closing for two branches by myself. Last year I rebuilt the supplier statement file, and the closing went from nine days to six. I like work that needs accuracy and follow-up, and that is why I applied here.",
+      "answerAr": "ابدأ بالوظيفة اللي انت فيها دلوقتي، وبعدين إنجاز واحد بالأرقام، وبعدين جملة صغيرة تربطك بالوظيفة اللي بتتقدم لها. متحكيش طفولتك ولا مدرستك.",
+      "keyPhrases": [
+        "I work as",
+        "I have been doing that for",
+        "now I handle",
+        "that is why I applied here"
+      ],
+      "mistakes": "متبدأش بـ«أنا اتولدت في…» ولا تسرد كل شغل عملته. ومتقولش «أنا شخص مجتهد» من غير مثال.",
+      "followUps": [
+        "What do you like most about accounting?",
+        "Why are you looking for a new job now?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-about-you-002",
+      "q": "Walk me through your CV.",
+      "ar": "عدّي على السي في بتاعك.",
+      "ipa": "/wɔk mi θru jɔːr ˌsiːˈviː/",
+      "why": "بيسألوه عشان يتأكد إن اللي مكتوب حقيقي، ويشوف لو انت عارف تختار اللي يخص الوظيفة من تاريخك.",
+      "answerBasic": "I graduated in 2021. I worked in a small office for one year, then I moved to my current company as an accountant. I also took a course in Excel.",
+      "answerStrong": "I graduated in 2021 with a degree in accounting. My first job was in a small office where I learned the basics of invoices and receipts. After one year I moved to my current company, where I took over the monthly closing and now train the new junior. I also finished an advanced Excel course, and I use it every day for reports.",
+      "answerAr": "امشي بالترتيب: تعليمك، أول شغل، الشغل الحالي، وأي حاجة إضافية بتخدم الوظيفة. كل مرحلة جملة أو جملتين وبس.",
+      "keyPhrases": [
+        "I graduated in",
+        "my first job was",
+        "after that I moved to",
+        "now I"
+      ],
+      "mistakes": "متقراش السي في كلمة كلمة، ومتقولش تواريخ غلط. ولو فيه فترة فاضية في السي في، جهز لها جملة قصيرة.",
+      "followUps": [
+        "Why did you leave your first job?",
+        "What did you learn in that Excel course?"
+      ],
+      "star": false,
+      "tracks": [
+        "general"
+      ]
+    },
+    {
+      "id": "iv-about-you-003",
+      "q": "What do you do in your current job?",
+      "ar": "بتعمل إيه في شغلك الحالي؟",
+      "ipa": "/wʌt du ju du ɪn jɔːr ˈkɜrənt dʒɑb/",
+      "why": "بيدوروا على تفاصيل حقيقية مش مسمّى الوظيفة. عايزين يعرفوا انت مسؤول عن إيه بالظبط.",
+      "answerBasic": "I work as an accountant. I record the invoices, follow the payments, and prepare the monthly report for my manager.",
+      "answerStrong": "I am responsible for the daily accounting for two branches. In the morning I check the bank statement and match it with the invoices, then I follow up on late payments with the sales team. At the end of the month I prepare the closing file and the summary report for my manager, and I answer any question the auditor asks.",
+      "answerAr": "قول مسؤولياتك بالترتيب اللي بتعملها بيه: يومي، أسبوعي، شهري. والكلام يكون على أفعال مش صفات.",
+      "keyPhrases": [
+        "I am responsible for",
+        "in the morning I",
+        "at the end of the month",
+        "I prepare"
+      ],
+      "mistakes": "متقولش «بشتغل شغل مكتبي» ولا كلام عام. ومتخبّيش حاجة انت مش عارف تعملها لأنهم هيسألوا عليها.",
+      "followUps": [
+        "Who do you report to?",
+        "What is the hardest part of that work?"
+      ],
+      "star": false,
+      "tracks": [
+        "general",
+        "accounting"
+      ]
+    },
+    {
+      "id": "iv-about-you-004",
+      "q": "How would your colleagues describe you?",
+      "ar": "زمايلك بيوصفوك إزاي؟",
+      "ipa": "/haʊ wʊd jɔːr ˈkɑliɡz dɪˈskraɪb ju/",
+      "why": "بيسألوه عشان يشوفوا انت شايف نفسك إزاي وسط الفريق، وهل عندك وعي بصورتك عند الناس.",
+      "answerBasic": "They would say I am organized and calm. I always finish my work on time and I help them when they have a problem.",
+      "answerStrong": "They would say I am the person who keeps the file organized. When we had the audit last quarter, two colleagues came to me for the old invoices because they knew I had them sorted. They also say I stay calm when the manager is in a hurry, and I think that is fair.",
+      "answerAr": "اختار صفتين بس، وادّي مثال حقيقي على كل واحدة. ويستحسن تقول حاجة الناس فعلاً قالوها لك.",
+      "keyPhrases": [
+        "they would say",
+        "when we had",
+        "they also say",
+        "and I think that is fair"
+      ],
+      "mistakes": "متمدحش نفسك بخمس صفات. ومتقولش «مش عارف، اسألهم». ولو هتقول حاجة سلبية، قولها كحقيقة محايدة.",
+      "followUps": [
+        "Is there anything they would change about you?",
+        "Do you prefer working alone or in a team?"
+      ],
+      "star": false,
+      "tracks": [
+        "general"
+      ]
+    },
+    {
+      "id": "iv-about-you-005",
+      "q": "What do you like to do outside of work?",
+      "ar": "بتحب تعمل إيه بره الشغل؟",
+      "ipa": "/wʌt du ju laɪk tə du aʊtˈsaɪd əv wɜrk/",
+      "why": "سؤال خفيف بيكسر التوتر، بس بيفرق: عايزين يشوفوا انسان متوازن ويعرف يتكلم بشكل طبيعي.",
+      "answerBasic": "I like football and I play with my friends every Friday. I also watch movies with my family.",
+      "answerStrong": "I play football with the same group every Friday, and I have been doing that for years. It taught me to show up on time even when I am tired. I also read about personal finance, mostly short articles, because I like numbers and it helps me at work.",
+      "answerAr": "قول هواية حقيقية بتعملها فعلاً، واربط واحدة منها بحاجة بسيطة في شخصيتك. جملتين أو تلاتة كفاية.",
+      "keyPhrases": [
+        "I play football",
+        "I have been doing that for",
+        "it taught me",
+        "I also read about"
+      ],
+      "mistakes": "متقولش هوايات مش بتعملها، ولا تدي إجابة طويلة على سؤال خفيف. وابعد عن أي حاجة سياسية أو جدلية.",
+      "followUps": [
+        "Do you play in a team?",
+        "How do you manage your time between work and that?"
+      ],
+      "star": false,
+      "tracks": [
+        "general"
+      ]
+    }
+  ]
 }

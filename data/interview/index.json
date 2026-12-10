@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "total": 0,
+  "total": 35,
   "tracks": [
     {
       "id": "general",
       "title": "عام",
-      "count": 0
+      "count": 15
     },
     {
       "id": "accounting",
       "title": "محاسبة",
-      "count": 0
+      "count": 4
     },
     {
       "id": "developer",
@@ -33,7 +33,7 @@
       "id": "about-you",
       "title": "أسئلة عنك",
       "titleEn": "About you",
-      "count": 0,
+      "count": 5,
       "kind": "questions",
       "file": "data/interview/about-you.json"
     },
@@ -49,7 +49,7 @@
       "id": "motivation",
       "title": "الدافع والوظيفة",
       "titleEn": "Motivation",
-      "count": 0,
+      "count": 5,
       "kind": "questions",
       "file": "data/interview/motivation.json"
     },
@@ -57,7 +57,7 @@
       "id": "phrases",
       "title": "عبارات المقابلة",
       "titleEn": "Interview phrases",
-      "count": 0,
+      "count": 20,
       "kind": "phrases",
       "file": "data/interview/phrases.json"
     },
@@ -89,7 +89,7 @@
       "id": "strengths-weaknesses",
       "title": "قوتك وضعفك",
       "titleEn": "Strengths and weaknesses",
-      "count": 0,
+      "count": 5,
       "kind": "questions",
       "file": "data/interview/strengths-weaknesses.json"
     }
