@@ -51,6 +51,16 @@
       "desc": "ذكر أبطأ وأوضح، زي مدرّس",
       "count": 1450,
       "bytes": 9668263
+    },
+    {
+      "id": "nour",
+      "name": "نور",
+      "en": "Nour",
+      "engine": "piper",
+      "model": "lessac-high",
+      "desc": "أنثى واضحة جداً",
+      "count": 1450,
+      "bytes": 10916372
     }
   ]
 }
