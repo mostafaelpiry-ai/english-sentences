@@ -1,0 +1,49 @@
+{
+ "id": "L10",
+ "stage": "s3",
+ "unit": "u5",
+ "title": "في المطعم",
+ "titleEn": "At the restaurant",
+ "level": "A2",
+ "minutes": 7,
+ "topic": "restaurant",
+ "grammar": "questions",
+ "goal": "تطلب أكل، تسأل عن المكونات، وتطلب الحساب.",
+ "dialogue": {
+  "title": "في مطعم",
+  "lines": [
+   {
+    "who": "A",
+    "en": "A table for two, please.",
+    "ar": "ترابيزة لاتنين، لو سمحت."
+   },
+   {
+    "who": "B",
+    "en": "Of course. Would you like to see the menu?",
+    "ar": "طبعاً. تحب تشوف المنيو؟"
+   },
+   {
+    "who": "A",
+    "en": "Yes, please. Does this dish have nuts in it?",
+    "ar": "أيوه لو سمحت. الطبق ده فيه مكسرات؟"
+   },
+   {
+    "who": "B",
+    "en": "No, it does not. And the bill at the end, please.",
+    "ar": "لأ مفيش. والحساب في الآخر لو سمحت."
+   }
+  ]
+ },
+ "tip": "\"Does this have ... in it?\" أفضل من \"Is there ...?\" لما تسأل عن مكوّن في طبق معيّن.",
+ "sentences": [
+  "restaurant-001",
+  "restaurant-002",
+  "restaurant-003",
+  "restaurant-004",
+  "restaurant-005",
+  "restaurant-006",
+  "restaurant-007",
+  "restaurant-008",
+  "restaurant-009"
+ ]
+}

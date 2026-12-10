@@ -1,0 +1,49 @@
+{
+ "id": "L16",
+ "stage": "s4",
+ "unit": "u8",
+ "title": "طوارئ ومساعدة",
+ "titleEn": "Emergencies and asking for help",
+ "level": "A2",
+ "minutes": 7,
+ "topic": "emergency",
+ "grammar": "past-simple",
+ "goal": "تطلب مساعدة بسرعة وتوصف اللي حصل.",
+ "dialogue": {
+  "title": "حد وقع في الشارع",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Call an ambulance, please. He fell down.",
+    "ar": "اتصل بالإسعاف، لو سمحت. هو وقع."
+   },
+   {
+    "who": "B",
+    "en": "Is he breathing?",
+    "ar": "بيتنفس؟"
+   },
+   {
+    "who": "A",
+    "en": "Yes, but he cannot stand up.",
+    "ar": "أيوه، بس مش قادر يقف."
+   },
+   {
+    "who": "B",
+    "en": "I called them. They are coming now.",
+    "ar": "اتصلت بيهم. جايين دلوقتي."
+   }
+  ]
+ },
+ "tip": "في الطوارئ جمل قصيرة وواضحة أفضل: \"Call an ambulance\" و\"He fell down\". الماضي البسيط هنا هو اللي بيوصف اللي حصل.",
+ "sentences": [
+  "emergency-001",
+  "emergency-002",
+  "emergency-003",
+  "emergency-004",
+  "emergency-005",
+  "emergency-006",
+  "emergency-007",
+  "emergency-008",
+  "emergency-009"
+ ]
+}

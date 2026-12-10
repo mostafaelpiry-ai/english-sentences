@@ -1,0 +1,49 @@
+{
+ "id": "L11",
+ "stage": "s3",
+ "unit": "u5",
+ "title": "في السوق",
+ "titleEn": "Shopping",
+ "level": "A2",
+ "minutes": 7,
+ "topic": "shopping",
+ "grammar": "comparatives-superlatives",
+ "goal": "تسأل عن مقاس وسعر وتقارن بين حاجتين.",
+ "dialogue": {
+  "title": "بتشتري جزمة",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Do you have this in a bigger size?",
+    "ar": "عندك ده مقاس أكبر؟"
+   },
+   {
+    "who": "B",
+    "en": "Yes, we have forty-one and forty-two.",
+    "ar": "أيوه، عندنا ٤١ و٤٢."
+   },
+   {
+    "who": "A",
+    "en": "Which one is cheaper?",
+    "ar": "أنهي أرخص؟"
+   },
+   {
+    "who": "B",
+    "en": "The forty-two is cheaper, and it is more comfortable.",
+    "ar": "الـ٤٢ أرخص، وكمان أريح."
+   }
+  ]
+ },
+ "tip": "للمقارنة بين حاجتين: cheaper / more comfortable. ولو بتسأل عن مقاس: \"in a bigger size\" مش \"a big size\".",
+ "sentences": [
+  "shopping-001",
+  "shopping-002",
+  "shopping-003",
+  "shopping-004",
+  "shopping-005",
+  "shopping-006",
+  "shopping-007",
+  "shopping-008",
+  "shopping-009"
+ ]
+}

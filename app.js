@@ -369,6 +369,7 @@ async function boot() {
     ensureMineTopic();
     await loadGrammarIndex();
     await loadAudioIndex();
+    loadTotals().catch(() => {});
   } catch (e) {
     main.innerHTML = '<div class="empty"><span class="big">⚠️</span>مش قادر أحمّل البيانات. اتأكد إن النت شغال وافتح التطبيق تاني.</div>';
     return;
@@ -504,6 +505,22 @@ function goalPct() {
   const g = state.streak.goal || 10;
   return Math.min(100, Math.round(((state.streak.todayCount || 0) / g) * 100));
 }
+async function loadTotals() {
+  try {
+    const [li, ri, si] = await Promise.all([
+      fetch('data/lessons/index.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null),
+      fetch('data/reading/index.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null),
+      fetch('data/stories/index.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => null),
+    ]);
+    state.totals = {
+      lessons: (li && (li.lessons || []).length) || 0,
+      reading: (ri && (ri.texts || []).length) || 0,
+      stories: (si && (si.stories || []).length) || 0,
+    };
+    if (!location.hash || location.hash === '#/') renderHome();
+  } catch (e) { /* الأرقام هتفضل على الافتراضي */ }
+}
+function totals() { return state.totals || { lessons: 16, reading: 3, stories: 2 }; }
 function journeyLine() {
   const ls = lessonsState();
   const rd = readingState();
@@ -511,11 +528,11 @@ function journeyLine() {
   const doneR = Object.keys(rd.done || {}).filter(k => /^R/.test(k)).length;
   const doneS = Object.keys(rd.done || {}).filter(k => /^S/.test(k)).length;
   return `<a class="journey" href="#/path">
-    <span class="j-line">📚 الدروس <b>${doneL}</b>/8</span>
+    <span class="j-line">📚 الدروس <b>${doneL}</b>/${totals().lessons}</span>
     <span class="j-dot">·</span>
-    <span class="j-line">📖 القراءة <b>${doneR}</b>/3</span>
+    <span class="j-line">📖 القراءة <b>${doneR}</b>/${totals().reading}</span>
     <span class="j-dot">·</span>
-    <span class="j-line">📕 القصص <b>${doneS}</b>/2</span>
+    <span class="j-line">📕 القصص <b>${doneS}</b>/${totals().stories}</span>
   </a>`;
 }
 function renderHome() {
@@ -2813,9 +2830,10 @@ function renderStats() {
         const ds = Object.keys(rd2.done || {}).filter(k => /^S/.test(k)).length;
         const rr = Object.keys(rd2.done || {}).filter(k => /^R/.test(k)).map(k => rd2.done[k]);
         const avg = rr.length ? Math.round(rr.reduce((a, b) => a + (b.correct / Math.max(1, b.total)), 0) / rr.length * 100) : 0;
-        return `<div class="word-row"><span>الدروس</span><b>${dl} من 8</b></div>
-          <div class="word-row"><span>نصوص القراءة</span><b>${dr} من 3${dr ? ' · متوسط الفهم ' + avg + '%' : ''}</b></div>
-          <div class="word-row"><span>القصص</span><b>${ds} من 2</b></div>`;
+        const tt = totals();
+        return `<div class="word-row"><span>الدروس</span><b>${dl} من ${tt.lessons}</b></div>
+          <div class="word-row"><span>نصوص القراءة</span><b>${dr} من ${tt.reading}${dr ? ' · متوسط الفهم ' + avg + '%' : ''}</b></div>
+          <div class="word-row"><span>القصص</span><b>${ds} من ${tt.stories}</b></div>`;
       })()}
       <a class="rule-link" href="#/path">افتح مسار الدروس ←</a>
     </div>

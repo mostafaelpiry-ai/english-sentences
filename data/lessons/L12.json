@@ -1,0 +1,49 @@
+{
+ "id": "L12",
+ "stage": "s3",
+ "unit": "u6",
+ "title": "فلوس وبنك",
+ "titleEn": "Money and the bank",
+ "level": "A2",
+ "minutes": 8,
+ "topic": "money",
+ "grammar": "countable-uncountable",
+ "goal": "تسأل عن رصيدك وتحوّل فلوس وتفهم المصاريف.",
+ "dialogue": {
+  "title": "في البنك",
+  "lines": [
+   {
+    "who": "A",
+    "en": "I would like to open an account.",
+    "ar": "عايز أفتح حساب."
+   },
+   {
+    "who": "B",
+    "en": "Do you have your ID with you?",
+    "ar": "معاك البطاقة؟"
+   },
+   {
+    "who": "A",
+    "en": "Yes. How much is the monthly fee?",
+    "ar": "أيوه. المصاريف الشهرية كام؟"
+   },
+   {
+    "who": "B",
+    "en": "There is no fee for the first year.",
+    "ar": "مفيش مصاريف في أول سنة."
+   }
+  ]
+ },
+ "tip": "فلوس = money (مش moneys). وبنسأل \"How much\" للفلوس، و\"How many\" للحاجات اللي بتتعد.",
+ "sentences": [
+  "money-001",
+  "money-002",
+  "money-003",
+  "money-004",
+  "money-005",
+  "money-006",
+  "money-007",
+  "money-008",
+  "money-009"
+ ]
+}

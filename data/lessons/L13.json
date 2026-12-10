@@ -1,0 +1,49 @@
+{
+ "id": "L13",
+ "stage": "s4",
+ "unit": "u7",
+ "title": "عند الدكتور",
+ "titleEn": "At the doctor",
+ "level": "A2",
+ "minutes": 7,
+ "topic": "doctor",
+ "grammar": "modals",
+ "goal": "توصف اللي حاسس بيه وتفهم تعليمات الدوا.",
+ "dialogue": {
+  "title": "في العيادة",
+  "lines": [
+   {
+    "who": "A",
+    "en": "I have had a headache for three days.",
+    "ar": "عندي صداع بقاله تلات أيام."
+   },
+   {
+    "who": "B",
+    "en": "Do you have a fever?",
+    "ar": "عندك سخونية؟"
+   },
+   {
+    "who": "A",
+    "en": "No, but I cannot sleep well.",
+    "ar": "لأ، بس مش بقدر أنام كويس."
+   },
+   {
+    "who": "B",
+    "en": "Take this twice a day after food.",
+    "ar": "خد ده مرتين في اليوم بعد الأكل."
+   }
+  ]
+ },
+ "tip": "\"I have had ... for three days\" هي الصيغة الصح للمدة. \"I have a headache for three days\" غلط.",
+ "sentences": [
+  "doctor-001",
+  "doctor-002",
+  "doctor-003",
+  "doctor-004",
+  "doctor-005",
+  "doctor-006",
+  "doctor-007",
+  "doctor-008",
+  "doctor-009"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "L09",
+ "stage": "s3",
+ "unit": "u5",
+ "title": "في الفندق",
+ "titleEn": "At the hotel",
+ "level": "A2",
+ "minutes": 7,
+ "topic": "hotel",
+ "grammar": "modals",
+ "goal": "تحجز أوضة، تسأل عن الخدمات، وتعرف مشكلة في الحجز.",
+ "dialogue": {
+  "title": "عند الاستقبال",
+  "lines": [
+   {
+    "who": "A",
+    "en": "I have a reservation for two nights.",
+    "ar": "عندي حجز لليلتين."
+   },
+   {
+    "who": "B",
+    "en": "May I have your passport, please?",
+    "ar": "ممكن الباسبور، لو سمحت؟"
+   },
+   {
+    "who": "A",
+    "en": "Sure. Is breakfast included?",
+    "ar": "أكيد. الفطار شامل؟"
+   },
+   {
+    "who": "B",
+    "en": "Yes, from seven to ten in the morning.",
+    "ar": "أيوه، من سبعة لعشرة الصبح."
+   }
+  ]
+ },
+ "tip": "\"I have a reservation\" هي الجملة اللي بتبدأ بيها. لو الحجز مش موجود، قول \"I booked online\" ووريهم الإيميل.",
+ "sentences": [
+  "hotel-001",
+  "hotel-002",
+  "hotel-003",
+  "hotel-004",
+  "hotel-005",
+  "hotel-006",
+  "hotel-007",
+  "hotel-008",
+  "hotel-009"
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "id": "L15",
+ "stage": "s4",
+ "unit": "u8",
+ "title": "اتجاهات ومواصلات",
+ "titleEn": "Directions and transport",
+ "level": "A2",
+ "minutes": 7,
+ "topic": "directions",
+ "grammar": "prepositions",
+ "goal": "تسأل عن الطريق وتفهم الاتجاهات وتركب مواصلة.",
+ "dialogue": {
+  "title": "تايه في الشارع",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Excuse me, how do I get to the metro station?",
+    "ar": "لو سمحت، أوصل لمحطة المترو إزاي؟"
+   },
+   {
+    "who": "B",
+    "en": "Go straight, then turn left at the bank.",
+    "ar": "امشي على طول، وبعدين خد شمال عند البنك."
+   },
+   {
+    "who": "A",
+    "en": "Is it far from here?",
+    "ar": "هي بعيدة من هنا؟"
+   },
+   {
+    "who": "B",
+    "en": "No, about five minutes on foot.",
+    "ar": "لأ، حوالي خمس دقايق مشي."
+   }
+  ]
+ },
+ "tip": "\"How do I get to ...?\" هي أسهل طريقة تسأل بيها عن الطريق، و\"on foot\" معناها مشي.",
+ "sentences": [
+  "directions-001",
+  "directions-002",
+  "directions-003",
+  "directions-004",
+  "directions-005",
+  "directions-006",
+  "directions-007",
+  "directions-008",
+  "directions-009"
+ ]
+}

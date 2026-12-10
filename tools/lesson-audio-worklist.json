@@ -193,5 +193,165 @@
   "id": "L08-6",
   "topic": "lessons",
   "text": "Nice. What do you do for a living?"
+ },
+ {
+  "id": "L09-1",
+  "topic": "lessons",
+  "text": "I have a reservation for two nights."
+ },
+ {
+  "id": "L09-2",
+  "topic": "lessons",
+  "text": "May I have your passport, please?"
+ },
+ {
+  "id": "L09-3",
+  "topic": "lessons",
+  "text": "Sure. Is breakfast included?"
+ },
+ {
+  "id": "L09-4",
+  "topic": "lessons",
+  "text": "Yes, from seven to ten in the morning."
+ },
+ {
+  "id": "L10-1",
+  "topic": "lessons",
+  "text": "A table for two, please."
+ },
+ {
+  "id": "L10-2",
+  "topic": "lessons",
+  "text": "Of course. Would you like to see the menu?"
+ },
+ {
+  "id": "L10-3",
+  "topic": "lessons",
+  "text": "Yes, please. Does this dish have nuts in it?"
+ },
+ {
+  "id": "L10-4",
+  "topic": "lessons",
+  "text": "No, it does not. And the bill at the end, please."
+ },
+ {
+  "id": "L11-1",
+  "topic": "lessons",
+  "text": "Do you have this in a bigger size?"
+ },
+ {
+  "id": "L11-2",
+  "topic": "lessons",
+  "text": "Yes, we have forty-one and forty-two."
+ },
+ {
+  "id": "L11-3",
+  "topic": "lessons",
+  "text": "Which one is cheaper?"
+ },
+ {
+  "id": "L11-4",
+  "topic": "lessons",
+  "text": "The forty-two is cheaper, and it is more comfortable."
+ },
+ {
+  "id": "L12-1",
+  "topic": "lessons",
+  "text": "I would like to open an account."
+ },
+ {
+  "id": "L12-2",
+  "topic": "lessons",
+  "text": "Do you have your ID with you?"
+ },
+ {
+  "id": "L12-3",
+  "topic": "lessons",
+  "text": "Yes. How much is the monthly fee?"
+ },
+ {
+  "id": "L12-4",
+  "topic": "lessons",
+  "text": "There is no fee for the first year."
+ },
+ {
+  "id": "L13-1",
+  "topic": "lessons",
+  "text": "I have had a headache for three days."
+ },
+ {
+  "id": "L13-2",
+  "topic": "lessons",
+  "text": "Do you have a fever?"
+ },
+ {
+  "id": "L13-3",
+  "topic": "lessons",
+  "text": "No, but I cannot sleep well."
+ },
+ {
+  "id": "L13-4",
+  "topic": "lessons",
+  "text": "Take this twice a day after food."
+ },
+ {
+  "id": "L14-1",
+  "topic": "lessons",
+  "text": "Hello, can I speak to Mr. Hassan, please?"
+ },
+ {
+  "id": "L14-2",
+  "topic": "lessons",
+  "text": "He is in a meeting right now. Can I take a message?"
+ },
+ {
+  "id": "L14-3",
+  "topic": "lessons",
+  "text": "Yes, please. I am calling about the invoice."
+ },
+ {
+  "id": "L14-4",
+  "topic": "lessons",
+  "text": "I will ask him to call you back."
+ },
+ {
+  "id": "L15-1",
+  "topic": "lessons",
+  "text": "Excuse me, how do I get to the metro station?"
+ },
+ {
+  "id": "L15-2",
+  "topic": "lessons",
+  "text": "Go straight, then turn left at the bank."
+ },
+ {
+  "id": "L15-3",
+  "topic": "lessons",
+  "text": "Is it far from here?"
+ },
+ {
+  "id": "L15-4",
+  "topic": "lessons",
+  "text": "No, about five minutes on foot."
+ },
+ {
+  "id": "L16-1",
+  "topic": "lessons",
+  "text": "Call an ambulance, please. He fell down."
+ },
+ {
+  "id": "L16-2",
+  "topic": "lessons",
+  "text": "Is he breathing?"
+ },
+ {
+  "id": "L16-3",
+  "topic": "lessons",
+  "text": "Yes, but he cannot stand up."
+ },
+ {
+  "id": "L16-4",
+  "topic": "lessons",
+  "text": "I called them. They are coming now."
  }
 ]

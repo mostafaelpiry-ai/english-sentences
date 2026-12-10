@@ -1,0 +1,49 @@
+{
+ "id": "L14",
+ "stage": "s4",
+ "unit": "u7",
+ "title": "مكالمة تليفون",
+ "titleEn": "A phone call",
+ "level": "A2",
+ "minutes": 7,
+ "topic": "phone",
+ "grammar": "present-continuous",
+ "goal": "تبدأ مكالمة، تسأل عن حد، وتقفلها بأدب.",
+ "dialogue": {
+  "title": "بتتصل بشركة",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Hello, can I speak to Mr. Hassan, please?",
+    "ar": "أهلاً، ممكن أتكلم مع أستاذ حسن؟"
+   },
+   {
+    "who": "B",
+    "en": "He is in a meeting right now. Can I take a message?",
+    "ar": "هو في اجتماع دلوقتي. تحب أسجّل رسالة؟"
+   },
+   {
+    "who": "A",
+    "en": "Yes, please. I am calling about the invoice.",
+    "ar": "أيوه لو سمحت. بتصل بخصوص الفاتورة."
+   },
+   {
+    "who": "B",
+    "en": "I will ask him to call you back.",
+    "ar": "هطلب منه يرجعلك."
+   }
+  ]
+ },
+ "tip": "في التليفون الإنجليزي بيقولوا \"Can I speak to\" مش \"Can I talk with\". و\"call you back\" معناها يرجعلك.",
+ "sentences": [
+  "phone-001",
+  "phone-002",
+  "phone-003",
+  "phone-004",
+  "phone-005",
+  "phone-006",
+  "phone-007",
+  "phone-008",
+  "phone-009"
+ ]
+}

@@ -48,6 +48,54 @@
      ]
     }
    ]
+  },
+  {
+   "id": "s3",
+   "title": "بره البيت",
+   "titleEn": "Out and about",
+   "desc": "فندق، مطعم، سوق، وفلوس.",
+   "units": [
+    {
+     "id": "u5",
+     "title": "فندق ومطعم وسوق",
+     "lessons": [
+      "L09",
+      "L10",
+      "L11"
+     ]
+    },
+    {
+     "id": "u6",
+     "title": "فلوس",
+     "lessons": [
+      "L12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "وقت الحاجة",
+   "titleEn": "When you need help",
+   "desc": "دكتور، تليفون، اتجاهات، وطوارئ.",
+   "units": [
+    {
+     "id": "u7",
+     "title": "دكتور وتليفون",
+     "lessons": [
+      "L13",
+      "L14"
+     ]
+    },
+    {
+     "id": "u8",
+     "title": "تايه أو محتاج مساعدة",
+     "lessons": [
+      "L15",
+      "L16"
+     ]
+    }
+   ]
   }
  ],
  "lessons": [
@@ -154,6 +202,110 @@
    "grammar": "present-simple",
    "count": 9,
    "file": "data/lessons/L08.json"
+  },
+  {
+   "id": "L09",
+   "title": "في الفندق",
+   "titleEn": "At the hotel",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s3",
+   "unit": "u5",
+   "topic": "hotel",
+   "grammar": "modals",
+   "count": 9,
+   "file": "data/lessons/L09.json"
+  },
+  {
+   "id": "L10",
+   "title": "في المطعم",
+   "titleEn": "At the restaurant",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s3",
+   "unit": "u5",
+   "topic": "restaurant",
+   "grammar": "questions",
+   "count": 9,
+   "file": "data/lessons/L10.json"
+  },
+  {
+   "id": "L11",
+   "title": "في السوق",
+   "titleEn": "Shopping",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s3",
+   "unit": "u5",
+   "topic": "shopping",
+   "grammar": "comparatives-superlatives",
+   "count": 9,
+   "file": "data/lessons/L11.json"
+  },
+  {
+   "id": "L12",
+   "title": "فلوس وبنك",
+   "titleEn": "Money and the bank",
+   "level": "A2",
+   "minutes": 8,
+   "stage": "s3",
+   "unit": "u6",
+   "topic": "money",
+   "grammar": "countable-uncountable",
+   "count": 9,
+   "file": "data/lessons/L12.json"
+  },
+  {
+   "id": "L13",
+   "title": "عند الدكتور",
+   "titleEn": "At the doctor",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s4",
+   "unit": "u7",
+   "topic": "doctor",
+   "grammar": "modals",
+   "count": 9,
+   "file": "data/lessons/L13.json"
+  },
+  {
+   "id": "L14",
+   "title": "مكالمة تليفون",
+   "titleEn": "A phone call",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s4",
+   "unit": "u7",
+   "topic": "phone",
+   "grammar": "present-continuous",
+   "count": 9,
+   "file": "data/lessons/L14.json"
+  },
+  {
+   "id": "L15",
+   "title": "اتجاهات ومواصلات",
+   "titleEn": "Directions and transport",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s4",
+   "unit": "u8",
+   "topic": "directions",
+   "grammar": "prepositions",
+   "count": 9,
+   "file": "data/lessons/L15.json"
+  },
+  {
+   "id": "L16",
+   "title": "طوارئ ومساعدة",
+   "titleEn": "Emergencies and asking for help",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s4",
+   "unit": "u8",
+   "topic": "emergency",
+   "grammar": "past-simple",
+   "count": 9,
+   "file": "data/lessons/L16.json"
   }
  ]
 }
