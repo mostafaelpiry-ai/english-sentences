@@ -1625,6 +1625,206 @@
   "text": "Thank you, the trim looks neat."
  },
  {
+  "id": "beauty-080",
+  "topic": "beauty",
+  "text": "I want a haircut."
+ },
+ {
+  "id": "beauty-081",
+  "topic": "beauty",
+  "text": "My hair is long."
+ },
+ {
+  "id": "beauty-082",
+  "topic": "beauty",
+  "text": "Cut it short, please."
+ },
+ {
+  "id": "beauty-083",
+  "topic": "beauty",
+  "text": "I wash my hair."
+ },
+ {
+  "id": "beauty-084",
+  "topic": "beauty",
+  "text": "I need a mirror."
+ },
+ {
+  "id": "beauty-085",
+  "topic": "beauty",
+  "text": "The soap is cheap."
+ },
+ {
+  "id": "beauty-086",
+  "topic": "beauty",
+  "text": "I like red."
+ },
+ {
+  "id": "beauty-087",
+  "topic": "beauty",
+  "text": "My sister has long hair."
+ },
+ {
+  "id": "beauty-088",
+  "topic": "beauty",
+  "text": "The water is warm."
+ },
+ {
+  "id": "beauty-089",
+  "topic": "beauty",
+  "text": "I brush my hair."
+ },
+ {
+  "id": "beauty-090",
+  "topic": "beauty",
+  "text": "She cuts my hair."
+ },
+ {
+  "id": "beauty-091",
+  "topic": "beauty",
+  "text": "The salon is open."
+ },
+ {
+  "id": "beauty-092",
+  "topic": "beauty",
+  "text": "I buy soap."
+ },
+ {
+  "id": "beauty-093",
+  "topic": "beauty",
+  "text": "My skin is dry."
+ },
+ {
+  "id": "beauty-094",
+  "topic": "beauty",
+  "text": "I use this cream."
+ },
+ {
+  "id": "beauty-095",
+  "topic": "beauty",
+  "text": "The cream smells good."
+ },
+ {
+  "id": "beauty-096",
+  "topic": "beauty",
+  "text": "I am ready now."
+ },
+ {
+  "id": "beauty-097",
+  "topic": "beauty",
+  "text": "Look at my hair."
+ },
+ {
+  "id": "beauty-098",
+  "topic": "beauty",
+  "text": "It is very nice."
+ },
+ {
+  "id": "beauty-099",
+  "topic": "beauty",
+  "text": "I want a new comb."
+ },
+ {
+  "id": "beauty-100",
+  "topic": "beauty",
+  "text": "The bottle is small."
+ },
+ {
+  "id": "beauty-101",
+  "topic": "beauty",
+  "text": "I take a shower."
+ },
+ {
+  "id": "beauty-102",
+  "topic": "beauty",
+  "text": "My nails are long."
+ },
+ {
+  "id": "beauty-103",
+  "topic": "beauty",
+  "text": "She paints my nails."
+ },
+ {
+  "id": "beauty-104",
+  "topic": "beauty",
+  "text": "I sit in the chair."
+ },
+ {
+  "id": "beauty-105",
+  "topic": "beauty",
+  "text": "The towel is clean."
+ },
+ {
+  "id": "beauty-106",
+  "topic": "beauty",
+  "text": "Please sit here."
+ },
+ {
+  "id": "beauty-107",
+  "topic": "beauty",
+  "text": "I pay for the haircut."
+ },
+ {
+  "id": "beauty-108",
+  "topic": "beauty",
+  "text": "My face is clean."
+ },
+ {
+  "id": "beauty-109",
+  "topic": "beauty",
+  "text": "The sun is hot."
+ },
+ {
+  "id": "beauty-110",
+  "topic": "beauty",
+  "text": "I need a haircut today."
+ },
+ {
+  "id": "beauty-111",
+  "topic": "beauty",
+  "text": "This soap smells nice."
+ },
+ {
+  "id": "beauty-112",
+  "topic": "beauty",
+  "text": "I cut my nails."
+ },
+ {
+  "id": "beauty-113",
+  "topic": "beauty",
+  "text": "He works in a salon."
+ },
+ {
+  "id": "beauty-114",
+  "topic": "beauty",
+  "text": "My hands are dry."
+ },
+ {
+  "id": "beauty-115",
+  "topic": "beauty",
+  "text": "The mirror is big."
+ },
+ {
+  "id": "beauty-116",
+  "topic": "beauty",
+  "text": "I go to the salon."
+ },
+ {
+  "id": "beauty-117",
+  "topic": "beauty",
+  "text": "She is very kind."
+ },
+ {
+  "id": "beauty-118",
+  "topic": "beauty",
+  "text": "I feel good today."
+ },
+ {
+  "id": "beauty-119",
+  "topic": "beauty",
+  "text": "That looks good."
+ },
+ {
   "id": "complaints-001",
   "topic": "complaints",
   "text": "I would like to make a complaint."
@@ -12063,6 +12263,206 @@
   "id": "technology-080",
   "topic": "technology",
   "text": "Can you show me how to do that?"
+ },
+ {
+  "id": "technology-081",
+  "topic": "technology",
+  "text": "I have a phone."
+ },
+ {
+  "id": "technology-082",
+  "topic": "technology",
+  "text": "My phone is on."
+ },
+ {
+  "id": "technology-083",
+  "topic": "technology",
+  "text": "I use my laptop."
+ },
+ {
+  "id": "technology-084",
+  "topic": "technology",
+  "text": "The battery is empty."
+ },
+ {
+  "id": "technology-085",
+  "topic": "technology",
+  "text": "I press the button."
+ },
+ {
+  "id": "technology-086",
+  "topic": "technology",
+  "text": "The screen is dark."
+ },
+ {
+  "id": "technology-087",
+  "topic": "technology",
+  "text": "I need the password."
+ },
+ {
+  "id": "technology-088",
+  "topic": "technology",
+  "text": "I type on the keyboard."
+ },
+ {
+  "id": "technology-089",
+  "topic": "technology",
+  "text": "The charger is in my bag."
+ },
+ {
+  "id": "technology-090",
+  "topic": "technology",
+  "text": "I charge my phone."
+ },
+ {
+  "id": "technology-091",
+  "topic": "technology",
+  "text": "The wifi is free."
+ },
+ {
+  "id": "technology-092",
+  "topic": "technology",
+  "text": "I take a photo."
+ },
+ {
+  "id": "technology-093",
+  "topic": "technology",
+  "text": "The photo is nice."
+ },
+ {
+  "id": "technology-094",
+  "topic": "technology",
+  "text": "I get a message."
+ },
+ {
+  "id": "technology-095",
+  "topic": "technology",
+  "text": "My phone is slow."
+ },
+ {
+  "id": "technology-096",
+  "topic": "technology",
+  "text": "The app is new."
+ },
+ {
+  "id": "technology-097",
+  "topic": "technology",
+  "text": "I open the app."
+ },
+ {
+  "id": "technology-098",
+  "topic": "technology",
+  "text": "I listen to music."
+ },
+ {
+  "id": "technology-099",
+  "topic": "technology",
+  "text": "The sound is loud."
+ },
+ {
+  "id": "technology-100",
+  "topic": "technology",
+  "text": "I turn off the screen."
+ },
+ {
+  "id": "technology-101",
+  "topic": "technology",
+  "text": "The video is short."
+ },
+ {
+  "id": "technology-102",
+  "topic": "technology",
+  "text": "I call my sister on the app."
+ },
+ {
+  "id": "technology-103",
+  "topic": "technology",
+  "text": "The line is bad."
+ },
+ {
+  "id": "technology-104",
+  "topic": "technology",
+  "text": "I need a new cable."
+ },
+ {
+  "id": "technology-105",
+  "topic": "technology",
+  "text": "The mouse is not working."
+ },
+ {
+  "id": "technology-106",
+  "topic": "technology",
+  "text": "I click here."
+ },
+ {
+  "id": "technology-107",
+  "topic": "technology",
+  "text": "The internet is off."
+ },
+ {
+  "id": "technology-108",
+  "topic": "technology",
+  "text": "I save my photos."
+ },
+ {
+  "id": "technology-109",
+  "topic": "technology",
+  "text": "The keyboard is small."
+ },
+ {
+  "id": "technology-110",
+  "topic": "technology",
+  "text": "I watch a video."
+ },
+ {
+  "id": "technology-111",
+  "topic": "technology",
+  "text": "My laptop is heavy."
+ },
+ {
+  "id": "technology-112",
+  "topic": "technology",
+  "text": "I buy a new phone."
+ },
+ {
+  "id": "technology-113",
+  "topic": "technology",
+  "text": "It costs a lot."
+ },
+ {
+  "id": "technology-114",
+  "topic": "technology",
+  "text": "I turn it on."
+ },
+ {
+  "id": "technology-115",
+  "topic": "technology",
+  "text": "The light is red."
+ },
+ {
+  "id": "technology-116",
+  "topic": "technology",
+  "text": "I write a message on my phone."
+ },
+ {
+  "id": "technology-117",
+  "topic": "technology",
+  "text": "The screen is cracked."
+ },
+ {
+  "id": "technology-118",
+  "topic": "technology",
+  "text": "I need help with this."
+ },
+ {
+  "id": "technology-119",
+  "topic": "technology",
+  "text": "My friend fixes computers."
+ },
+ {
+  "id": "technology-120",
+  "topic": "technology",
+  "text": "I learn something new every day."
  },
  {
   "id": "time-001",

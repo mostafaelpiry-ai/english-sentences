@@ -802,6 +802,406 @@
       "grammar": "show someone how to.",
       "usage": "طلب مساعدة.",
       "level": "B1"
+    },
+    {
+      "id": "technology-081",
+      "en": "I have a phone.",
+      "ar": "عندي تليفون.",
+      "ipa": "/aɪ hæv ə foʊn/",
+      "pron": "have فيها /hæv/.",
+      "grammar": "I have + اسم = عندي حاجة.",
+      "usage": "في أي وقت.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-082",
+      "en": "My phone is on.",
+      "ar": "تليفوني شغال.",
+      "ipa": "/maɪ foʊn ɪz ɑn/",
+      "pron": "on فيها /ɑn/.",
+      "grammar": "is on = شغال.",
+      "usage": "قبل ما تستخدمه.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-083",
+      "en": "I use my laptop.",
+      "ar": "بستخدم اللابتوب بتاعي.",
+      "ipa": "/aɪ juz maɪ ˈlæptɑp/",
+      "pron": "laptop فيها /læp/.",
+      "grammar": "use my + حاجة = بستخدم حاجتي.",
+      "usage": "في الشغل.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-084",
+      "en": "The battery is empty.",
+      "ar": "البطارية خلصت.",
+      "ipa": "/ðə ˈbætəri ɪz ˈɛmpti/",
+      "pron": "battery الضغط على bæt.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بره.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-085",
+      "en": "I press the button.",
+      "ar": "بدوس على الزرار.",
+      "ipa": "/aɪ prɛs ðə ˈbʌtən/",
+      "pron": "press آخرها /s/.",
+      "grammar": "press the + حاجة = بدوس على.",
+      "usage": "على أي جهاز.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-086",
+      "en": "The screen is dark.",
+      "ar": "الشاشة مطفية.",
+      "ipa": "/ðə skrin ɪz dɑrk/",
+      "pron": "dark فيها /ɑr/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما الجهاز يقفل.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-087",
+      "en": "I need the password.",
+      "ar": "محتاج الباسورد.",
+      "ipa": "/aɪ nid ðə ˈpæswɜrd/",
+      "pron": "password فيها /pæs/.",
+      "grammar": "need the + حاجة = محتاج الحاجة دي.",
+      "usage": "قبل ما تدخل.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-088",
+      "en": "I type on the keyboard.",
+      "ar": "بكتب على الكيبورد.",
+      "ipa": "/aɪ taɪp ɑn ðə ˈkibɔrd/",
+      "pron": "keyboard فيها /ki/.",
+      "grammar": "on the + حاجة = على الحاجة.",
+      "usage": "في الشغل.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-089",
+      "en": "The charger is in my bag.",
+      "ar": "الشاحن في الشنطة.",
+      "ipa": "/ðə ˈtʃɑrdʒər ɪz ɪn maɪ bæɡ/",
+      "pron": "charger فيها /tʃ/.",
+      "grammar": "in my bag = في الشنطة.",
+      "usage": "وانت مسافر.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-090",
+      "en": "I charge my phone.",
+      "ar": "بشحن تليفوني.",
+      "ipa": "/aɪ tʃɑrdʒ maɪ foʊn/",
+      "pron": "charge فيها /tʃ/ وآخرها /dʒ/.",
+      "grammar": "charge my + حاجة = بشحن حاجتي.",
+      "usage": "بالليل.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-091",
+      "en": "The wifi is free.",
+      "ar": "الواي فاي مجاني.",
+      "ipa": "/ðə ˈwaɪfaɪ ɪz fri/",
+      "pron": "wifi بتنطق واي فاي.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "في الكافيه.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-092",
+      "en": "I take a photo.",
+      "ar": "باخد صورة.",
+      "ipa": "/aɪ teɪk ə ˈfoʊtoʊ/",
+      "pron": "photo أولها /f/.",
+      "grammar": "take a photo = باخد صورة.",
+      "usage": "في أي مكان.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-093",
+      "en": "The photo is nice.",
+      "ar": "الصورة حلوة.",
+      "ipa": "/ðə ˈfoʊtoʊ ɪz naɪs/",
+      "pron": "nice فيها /aɪ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "بعد ما تصور.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-094",
+      "en": "I get a message.",
+      "ar": "بيجيلي رسالة.",
+      "ipa": "/aɪ ɡɛt ə ˈmɛsɪdʒ/",
+      "pron": "get فيها /ɡɛt/.",
+      "grammar": "get a + اسم = بيجيلي حاجة.",
+      "usage": "على الموبايل.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-095",
+      "en": "My phone is slow.",
+      "ar": "تليفوني بطيء.",
+      "ipa": "/maɪ foʊn ɪz sloʊ/",
+      "pron": "slow فيها /oʊ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما يعلق.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-096",
+      "en": "The app is new.",
+      "ar": "التطبيق جديد.",
+      "ipa": "/ði æp ɪz nu/",
+      "pron": "app فيها /æp/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتتكلم عن تطبيق.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-097",
+      "en": "I open the app.",
+      "ar": "بفتح التطبيق.",
+      "ipa": "/aɪ ˈoʊpən ði æp/",
+      "pron": "open فيها /oʊ/.",
+      "grammar": "open the + حاجة = بفتح حاجة.",
+      "usage": "على الموبايل.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-098",
+      "en": "I listen to music.",
+      "ar": "بسمع موسيقى.",
+      "ipa": "/aɪ ˈlɪsən tu ˈmjuzɪk/",
+      "pron": "listen فيها /s/ ساكتة الـt.",
+      "grammar": "listen to = بسمع.",
+      "usage": "في المواصلات.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-099",
+      "en": "The sound is loud.",
+      "ar": "الصوت عالي.",
+      "ipa": "/ðə saʊnd ɪz laʊd/",
+      "pron": "sound فيها /aʊ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "في الفيديو.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-100",
+      "en": "I turn off the screen.",
+      "ar": "بقفل الشاشة.",
+      "ipa": "/aɪ tɜrn ɔf ðə skrin/",
+      "pron": "turn off = يقفل.",
+      "grammar": "turn off = يقفل.",
+      "usage": "قبل ما تنام.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-101",
+      "en": "The video is short.",
+      "ar": "الفيديو قصير.",
+      "ipa": "/ðə ˈvɪdioʊ ɪz ʃɔrt/",
+      "pron": "video فيها /vɪ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتشوف.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-102",
+      "en": "I call my sister on the app.",
+      "ar": "بتصل بأختي على التطبيق.",
+      "ipa": "/aɪ kɔl maɪ ˈsɪstər ɑn ði æp/",
+      "pron": "on the app = على التطبيق.",
+      "grammar": "call + حد + on = بتصل بحد على.",
+      "usage": "وانت مسافر.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-103",
+      "en": "The line is bad.",
+      "ar": "الخط وحش.",
+      "ipa": "/ðə laɪn ɪz bæd/",
+      "pron": "line فيها /aɪ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "في المكالمة.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-104",
+      "en": "I need a new cable.",
+      "ar": "محتاج كابل جديد.",
+      "ipa": "/aɪ nid ə nu ˈkeɪbəl/",
+      "pron": "cable فيها /keɪ/.",
+      "grammar": "a new + اسم = حاجة جديدة.",
+      "usage": "لما القديم يبوظ.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-105",
+      "en": "The mouse is not working.",
+      "ar": "الماوس مش شغال.",
+      "ipa": "/ðə maʊs ɪz nɑt ˈwɜrkɪŋ/",
+      "pron": "mouse فيها /aʊ/.",
+      "grammar": "is not working = مش شغال.",
+      "usage": "في الشغل.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-106",
+      "en": "I click here.",
+      "ar": "بدوس هنا.",
+      "ipa": "/aɪ klɪk hɪr/",
+      "pron": "click فيها /kl/.",
+      "grammar": "here = هنا.",
+      "usage": "على الشاشة.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-107",
+      "en": "The internet is off.",
+      "ar": "النت قاطع.",
+      "ipa": "/ði ˈɪntərnɛt ɪz ɔf/",
+      "pron": "off فيها /ɔf/.",
+      "grammar": "is off = مقفول / قاطع.",
+      "usage": "لما النت يقطع.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-108",
+      "en": "I save my photos.",
+      "ar": "بحفظ صوري.",
+      "ipa": "/aɪ seɪv maɪ ˈfoʊtoʊz/",
+      "pron": "photos آخرها /z/.",
+      "grammar": "save my + حاجة = بحفظ حاجتي.",
+      "usage": "قبل ما تمسح.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-109",
+      "en": "The keyboard is small.",
+      "ar": "الكيبورد صغير.",
+      "ipa": "/ðə ˈkibɔrd ɪz smɔl/",
+      "pron": "keyboard الضغط على ki.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتشتري.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-110",
+      "en": "I watch a video.",
+      "ar": "بتفرج على فيديو.",
+      "ipa": "/aɪ wɑtʃ ə ˈvɪdioʊ/",
+      "pron": "watch فيها /tʃ/.",
+      "grammar": "watch a + اسم = بتفرج على.",
+      "usage": "في وقت الفراغ.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-111",
+      "en": "My laptop is heavy.",
+      "ar": "اللابتوب تقيل.",
+      "ipa": "/maɪ ˈlæptɑp ɪz ˈhɛvi/",
+      "pron": "heavy فيها /hɛv/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت شايله.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-112",
+      "en": "I buy a new phone.",
+      "ar": "بشتري تليفون جديد.",
+      "ipa": "/aɪ baɪ ə nu foʊn/",
+      "pron": "buy فيها /aɪ/.",
+      "grammar": "buy a new + اسم = بشتري حاجة جديدة.",
+      "usage": "في المحل.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-113",
+      "en": "It costs a lot.",
+      "ar": "ده بيكلف كتير.",
+      "ipa": "/ɪt kɔsts ə lɑt/",
+      "pron": "costs آخرها /sts/.",
+      "grammar": "It costs = بيكلف.",
+      "usage": "وانت بتقارن.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-114",
+      "en": "I turn it on.",
+      "ar": "بشغله.",
+      "ipa": "/aɪ tɜrn ɪt ɑn/",
+      "pron": "turn on = يشغل.",
+      "grammar": "turn it on = شغله.",
+      "usage": "أول حاجة تعملها.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-115",
+      "en": "The light is red.",
+      "ar": "النور أحمر.",
+      "ipa": "/ðə laɪt ɪz rɛd/",
+      "pron": "light فيها /aɪ/.",
+      "grammar": "is + لون = الحاجة لون.",
+      "usage": "على الشاحن.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-116",
+      "en": "I write a message on my phone.",
+      "ar": "بكتب رسالة على تليفوني.",
+      "ipa": "/aɪ raɪt ə ˈmɛsɪdʒ ɑn maɪ foʊn/",
+      "pron": "write أولها /r/.",
+      "grammar": "on my phone = على تليفوني.",
+      "usage": "في الشات.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-117",
+      "en": "The screen is cracked.",
+      "ar": "الشاشة مشروخة.",
+      "ipa": "/ðə skrin ɪz krækt/",
+      "pron": "cracked آخرها /kt/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما تقع منك.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-118",
+      "en": "I need help with this.",
+      "ar": "محتاج مساعدة في ده.",
+      "ipa": "/aɪ nid hɛlp wɪð ðɪs/",
+      "pron": "help فيها /hɛlp/.",
+      "grammar": "need help with = محتاج مساعدة في.",
+      "usage": "لما الجهاز يعلق.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-119",
+      "en": "My friend fixes computers.",
+      "ar": "صاحبي بيصلح كمبيوترات.",
+      "ipa": "/maɪ frɛnd ˈfɪksɪz kəmˈpjutərz/",
+      "pron": "fixes آخرها /ɪz/.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "لما تحتاج حد.",
+      "level": "A1"
+    },
+    {
+      "id": "technology-120",
+      "en": "I learn something new every day.",
+      "ar": "بتعلم حاجة جديدة كل يوم.",
+      "ipa": "/aɪ lɜrn ˈsʌmθɪŋ nu ˈɛvri deɪ/",
+      "pron": "learn فيها /ɜr/.",
+      "grammar": "every day = كل يوم.",
+      "usage": "في الكلام عن نفسك.",
+      "level": "A1"
     }
   ]
 }

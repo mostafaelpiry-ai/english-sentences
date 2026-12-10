@@ -792,6 +792,406 @@
       "grammar": "looks + صفة = باين عليه كذا.",
       "usage": "في آخر الجلسة قبل ما تمشي.",
       "level": "A2"
+    },
+    {
+      "id": "beauty-080",
+      "en": "I want a haircut.",
+      "ar": "عايز أقص شعري.",
+      "ipa": "/aɪ wɑnt ə ˈhɛrkʌt/",
+      "pron": "haircut الضغط على hɛr.",
+      "grammar": "want a + اسم = عايز حاجة.",
+      "usage": "في الكوافير.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-081",
+      "en": "My hair is long.",
+      "ar": "شعري طويل.",
+      "ipa": "/maɪ hɛr ɪz lɔŋ/",
+      "pron": "hair فيها /ɛr/.",
+      "grammar": "my + اسم + is + صفة.",
+      "usage": "قبل ما تقص.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-082",
+      "en": "Cut it short, please.",
+      "ar": "قصه قصير لو سمحت.",
+      "ipa": "/kʌt ɪt ʃɔrt pliz/",
+      "pron": "short فيها /ʃ/.",
+      "grammar": "Please في الآخر = لو سمحت.",
+      "usage": "للكوافير.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-083",
+      "en": "I wash my hair.",
+      "ar": "بغسل شعري.",
+      "ipa": "/aɪ wɑʃ maɪ hɛr/",
+      "pron": "wash فيها /ʃ/.",
+      "grammar": "wash my + حاجة = بغسل حاجتي.",
+      "usage": "في الحمام.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-084",
+      "en": "I need a mirror.",
+      "ar": "محتاج مراية.",
+      "ipa": "/aɪ nid ə ˈmɪrər/",
+      "pron": "mirror الضغط على mɪr.",
+      "grammar": "need a + اسم = محتاج حاجة.",
+      "usage": "في الكوافير.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-085",
+      "en": "The soap is cheap.",
+      "ar": "الصابونة رخيصة.",
+      "ipa": "/ðə soʊp ɪz tʃip/",
+      "pron": "soap فيها /oʊ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "في المحل.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-086",
+      "en": "I like red.",
+      "ar": "بحب الأحمر.",
+      "ipa": "/aɪ laɪk rɛd/",
+      "pron": "red فيها /ɛ/.",
+      "grammar": "like + حاجة = بحب حاجة.",
+      "usage": "وانت بتختار لون.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-087",
+      "en": "My sister has long hair.",
+      "ar": "أختي شعرها طويل.",
+      "ipa": "/maɪ ˈsɪstər hæz lɔŋ hɛr/",
+      "pron": "has آخرها /z/.",
+      "grammar": "he/she has = عنده.",
+      "usage": "في الكلام عن أهلك.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-088",
+      "en": "The water is warm.",
+      "ar": "المية دافية.",
+      "ipa": "/ðə ˈwɔtər ɪz wɔrm/",
+      "pron": "warm فيها /ɔr/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما تغسل وشك.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-089",
+      "en": "I brush my hair.",
+      "ar": "بمشط شعري.",
+      "ipa": "/aɪ brʌʃ maɪ hɛr/",
+      "pron": "brush آخرها /ʃ/.",
+      "grammar": "brush my + حاجة = بمشط حاجتي.",
+      "usage": "الصبح.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-090",
+      "en": "She cuts my hair.",
+      "ar": "هي بتقص شعري.",
+      "ipa": "/ʃi kʌts maɪ hɛr/",
+      "pron": "cuts آخرها /ts/.",
+      "grammar": "she + فعل + s = هي بتعمل.",
+      "usage": "في الكوافير.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-091",
+      "en": "The salon is open.",
+      "ar": "الكوافير فاتح.",
+      "ipa": "/ðə səˈlɑn ɪz ˈoʊpən/",
+      "pron": "salon الضغط على lɑn.",
+      "grammar": "is + صفة = المكان صفة.",
+      "usage": "قبل ما تروح.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-092",
+      "en": "I buy soap.",
+      "ar": "بشتري صابون.",
+      "ipa": "/aɪ baɪ soʊp/",
+      "pron": "buy فيها /aɪ/.",
+      "grammar": "buy + حاجة = بشتري حاجة.",
+      "usage": "من السوبر ماركت.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-093",
+      "en": "My skin is dry.",
+      "ar": "بشرتي ناشفة.",
+      "ipa": "/maɪ skɪn ɪz draɪ/",
+      "pron": "skin فيها /sk/.",
+      "grammar": "my + اسم + is + صفة.",
+      "usage": "في الصيدلية.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-094",
+      "en": "I use this cream.",
+      "ar": "بستخدم الكريم ده.",
+      "ipa": "/aɪ juz ðɪs krim/",
+      "pron": "use آخرها /z/.",
+      "grammar": "use + حاجة = بستخدم حاجة.",
+      "usage": "في الروتين اليومي.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-095",
+      "en": "The cream smells good.",
+      "ar": "الكريم ريحته حلوة.",
+      "ipa": "/ðə krim smɛlz ɡʊd/",
+      "pron": "smells آخرها /z/.",
+      "grammar": "it + فعل + s = هو بيعمل.",
+      "usage": "وانت بتشتري.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-096",
+      "en": "I am ready now.",
+      "ar": "أنا جاهز دلوقتي.",
+      "ipa": "/aɪ æm ˈrɛdi naʊ/",
+      "pron": "ready فيها /rɛd/.",
+      "grammar": "I am + صفة = أنا كذا.",
+      "usage": "قبل ما تخرج.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-097",
+      "en": "Look at my hair.",
+      "ar": "بص على شعري.",
+      "ipa": "/lʊk ət maɪ hɛr/",
+      "pron": "Look at = بص على.",
+      "grammar": "look at = بص على.",
+      "usage": "بعد ما تقص.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-098",
+      "en": "It is very nice.",
+      "ar": "ده حلو أوي.",
+      "ipa": "/ɪt ɪz ˈvɛri naɪs/",
+      "pron": "nice فيها /aɪ/ وآخرها /s/.",
+      "grammar": "It is + صفة = ده صفة.",
+      "usage": "لما تعجبك حاجة.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-099",
+      "en": "I want a new comb.",
+      "ar": "عايز مشط جديد.",
+      "ipa": "/aɪ wɑnt ə nu koʊm/",
+      "pron": "comb آخرها /m/ والـb ساكتة.",
+      "grammar": "a new + اسم = حاجة جديدة.",
+      "usage": "في المحل.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-100",
+      "en": "The bottle is small.",
+      "ar": "الزجاجة صغيرة.",
+      "ipa": "/ðə ˈbɑtəl ɪz smɔl/",
+      "pron": "bottle فيها /təl/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "وانت بتشتري.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-101",
+      "en": "I take a shower.",
+      "ar": "بستحمى.",
+      "ipa": "/aɪ teɪk ə ˈʃaʊər/",
+      "pron": "shower فيها /ʃaʊ/.",
+      "grammar": "take a shower = بستحمى.",
+      "usage": "الصبح أو بالليل.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-102",
+      "en": "My nails are long.",
+      "ar": "ضوافري طويلة.",
+      "ipa": "/maɪ neɪlz ɑr lɔŋ/",
+      "pron": "nails آخرها /lz/.",
+      "grammar": "my + جمع + are + صفة.",
+      "usage": "قبل المانيكير.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-103",
+      "en": "She paints my nails.",
+      "ar": "هي بتدهن ضوافري.",
+      "ipa": "/ʃi peɪnts maɪ neɪlz/",
+      "pron": "paints آخرها /ts/.",
+      "grammar": "she + فعل + s = هي بتعمل.",
+      "usage": "في الكوافير.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-104",
+      "en": "I sit in the chair.",
+      "ar": "بقعد على الكرسي.",
+      "ipa": "/aɪ sɪt ɪn ðə tʃɛr/",
+      "pron": "chair فيها /tʃ/.",
+      "grammar": "sit in the + حاجة = بقعد في.",
+      "usage": "في الكوافير.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-105",
+      "en": "The towel is clean.",
+      "ar": "الفوطة نضيفة.",
+      "ipa": "/ðə ˈtaʊəl ɪz klin/",
+      "pron": "towel فيها /taʊ/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "في الحمام.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-106",
+      "en": "Please sit here.",
+      "ar": "اقعد هنا لو سمحت.",
+      "ipa": "/pliz sɪt hɪr/",
+      "pron": "sit فيها /sɪt/.",
+      "grammar": "Please + فعل = لو سمحت اعمل.",
+      "usage": "لما الكوافير مشغول.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-107",
+      "en": "I pay for the haircut.",
+      "ar": "بدفع قص الشعر.",
+      "ipa": "/aɪ peɪ fər ðə ˈhɛrkʌt/",
+      "pron": "pay for = بدفع مقابل.",
+      "grammar": "pay for + حاجة = بدفع تمنها.",
+      "usage": "آخر الزيارة.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-108",
+      "en": "My face is clean.",
+      "ar": "وشي نضيف.",
+      "ipa": "/maɪ feɪs ɪz klin/",
+      "pron": "face آخرها /s/.",
+      "grammar": "my + اسم + is + صفة.",
+      "usage": "بعد الغسيل.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-109",
+      "en": "The sun is hot.",
+      "ar": "الشمس حامية.",
+      "ipa": "/ðə sʌn ɪz hɑt/",
+      "pron": "sun فيها /sʌn/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "في الصيف.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-110",
+      "en": "I need a haircut today.",
+      "ar": "محتاج أقص شعري النهاردة.",
+      "ipa": "/aɪ nid ə ˈhɛrkʌt təˈdeɪ/",
+      "pron": "today الضغط على deɪ.",
+      "grammar": "need + حاجة + وقت = محتاجها امتى.",
+      "usage": "في التليفون.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-111",
+      "en": "This soap smells nice.",
+      "ar": "الصابونة دي ريحتها حلوة.",
+      "ipa": "/ðɪs soʊp smɛlz naɪs/",
+      "pron": "smells آخرها /z/.",
+      "grammar": "This + اسم + فعل + s.",
+      "usage": "في المحل.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-112",
+      "en": "I cut my nails.",
+      "ar": "بقص ضوافري.",
+      "ipa": "/aɪ kʌt maɪ neɪlz/",
+      "pron": "cut فيها /ʌ/.",
+      "grammar": "cut my + حاجة = بقص حاجتي.",
+      "usage": "في البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-113",
+      "en": "He works in a salon.",
+      "ar": "هو بيشتغل في كوافير.",
+      "ipa": "/hi wɜrks ɪn ə səˈlɑn/",
+      "pron": "works آخرها /ks/.",
+      "grammar": "he + فعل + s = هو بيعمل.",
+      "usage": "في الكلام عن حد.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-114",
+      "en": "My hands are dry.",
+      "ar": "إيديا ناشفة.",
+      "ipa": "/maɪ hændz ɑr draɪ/",
+      "pron": "hands آخرها /dz/.",
+      "grammar": "my + جمع + are + صفة.",
+      "usage": "في الشتا.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-115",
+      "en": "The mirror is big.",
+      "ar": "المراية كبيرة.",
+      "ipa": "/ðə ˈmɪrər ɪz bɪɡ/",
+      "pron": "mirror فيها /mɪr/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "في الكوافير.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-116",
+      "en": "I go to the salon.",
+      "ar": "بروح الكوافير.",
+      "ipa": "/aɪ ɡoʊ tu ðə səˈlɑn/",
+      "pron": "go to بتنطق جو تَ.",
+      "grammar": "go to + مكان = بروح مكان.",
+      "usage": "كل شهر.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-117",
+      "en": "She is very kind.",
+      "ar": "هي لطيفة أوي.",
+      "ipa": "/ʃi ɪz ˈvɛri kaɪnd/",
+      "pron": "kind آخرها /d/.",
+      "grammar": "is + صفة = الحاجة صفة.",
+      "usage": "لما حد يساعدك.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-118",
+      "en": "I feel good today.",
+      "ar": "حاسس إني كويس النهاردة.",
+      "ipa": "/aɪ fil ɡʊd təˈdeɪ/",
+      "pron": "feel فيها /i/ ممدودة.",
+      "grammar": "feel + صفة = حاسس بكذا.",
+      "usage": "بعد ما تخلص.",
+      "level": "A1"
+    },
+    {
+      "id": "beauty-119",
+      "en": "That looks good.",
+      "ar": "ده شكله حلو.",
+      "ipa": "/ðæt lʊks ɡʊd/",
+      "pron": "looks آخرها /ks/.",
+      "grammar": "That looks + صفة = ده شكله.",
+      "usage": "بعد ما تخلص القص.",
+      "level": "A1"
     }
   ]
 }

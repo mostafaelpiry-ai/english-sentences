@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2867,
+  "total": 2947,
   "topics": [
     {
       "id": "greetings",
@@ -293,10 +293,11 @@
       "titleEn": "Technology",
       "icon": "💻",
       "file": "data/technology.json",
-      "count": 80,
+      "count": 120,
       "levels": {
         "A2": 40,
-        "B1": 40
+        "B1": 40,
+        "A1": 40
       }
     },
     {
@@ -318,10 +319,11 @@
       "titleEn": "Beauty and care",
       "icon": "💅",
       "file": "data/beauty.json",
-      "count": 79,
+      "count": 119,
       "levels": {
         "B1": 40,
-        "A2": 39
+        "A2": 39,
+        "A1": 40
       }
     },
     {
