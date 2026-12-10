@@ -3391,6 +3391,8 @@ async function renderLesson(id) {
       <div class="mist-right" dir="ltr">✓ ${esc(m.right)}</div>
       <div class="mist-why">${esc(m.why)}</div>
     </div>`).join('')}</div>
+    <h2 class="sec">رتّب الجملة</h2>
+    <div id="grOrder"></div>
     <h2 class="sec">جرّب نفسك · ${(l.quiz || []).length} أسئلة</h2>
     <div id="quiz"></div>
     <div id="grRelated"></div>
@@ -3402,6 +3404,7 @@ async function renderLesson(id) {
     b.onclick = () => speak(l.examples[Number(b.dataset.ex)].en, b);
   });
   renderQuiz(l);
+  renderLessonOrder(l);
   renderRelated(l);
 }
 let grAnswers = {};   // lessonId -> [index|null] — في الذاكرة بس، مش بيتحفظ
@@ -3454,6 +3457,129 @@ function renderQuiz(l) {
   });
   const retry = $('#grRetry');
   if (retry) retry.onclick = () => { grAnswers[l.id] = quiz.map(() => null); renderQuiz(l); };
+}
+
+/* ---------- رتّب الجملة: سحب باللمس + بديل بالدوس ---------- */
+let grOrderState = {};
+function ocWords(en) { return en.replace(/[.?!]+$/, '').split(/\s+/).filter(Boolean); }
+function ocIndexAt(zone, x, y) {
+  const chips = [...zone.querySelectorAll('.oc-chip')];
+  let idx = 0;
+  chips.forEach((c) => {
+    const r = c.getBoundingClientRect();
+    const cy = r.top + r.height / 2, cx = r.left + r.width / 2;
+    if (y > cy + r.height / 2) idx++;
+    else if (Math.abs(y - cy) <= r.height / 2 && x > cx) idx++;
+  });
+  return Math.min(idx, chips.length);
+}
+function ocCheckSVG() {
+  return `<svg class="oc-check" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15"/><path d="M10 18 l5 5 l10 -12"/></svg>`;
+}
+function renderLessonOrder(l) {
+  const box = $('#grOrder');
+  if (!box) return;
+  const ex = (l.examples || []).filter(e => e && e.en).slice(0, 3);
+  if (!ex.length) { box.innerHTML = '<p class="hint">مفيش أمثلة كفاية في الدرس ده.</p>'; return; }
+  if (!grOrderState[l.id] || grOrderState[l.id].length !== ex.length) {
+    grOrderState[l.id] = ex.map(e => ({ en: e.en, ar: e.ar || '', bank: shuffleArr(ocWords(e.en)), chosen: [], done: null }));
+  }
+  const st = grOrderState[l.id];
+  box.innerHTML = st.map((it, i) => `<div class="order-card${it.done === true ? ' order-ok' : it.done === false ? ' order-bad' : ''}" data-oc="${i}">
+      ${it.ar ? `<p class="oc-ar">${esc(it.ar)}</p>` : ''}
+      <div class="answer-zone oc-zone" data-zone="${i}">${it.chosen.length
+        ? it.chosen.map((w, j) => `<button class="word oc-chip" data-ci="${j}">${esc(w)}</button>`).join('')
+        : '<span class="ph">اسحب الكلمات هنا بالترتيب، أو دوس عليها.</span>'}</div>
+      <div class="word-bank oc-bank" data-bank="${i}">${it.bank.map((w, j) => `<button class="word oc-bankchip" data-bi="${j}">${esc(w)}</button>`).join('')}</div>
+      ${it.done === true ? `<p class="oc-done">${ocCheckSVG()} <bdi dir="ltr">${esc(it.en)}</bdi></p>`
+        : it.done === false ? `<p class="oc-fix">الترتيب الصح: <bdi dir="ltr">${esc(it.en)}</bdi></p>`
+        : ''}
+      ${it.done !== null ? `<button class="btn ghost oc-reset" data-reset="${i}">جرّب تاني</button>` : ''}
+    </div>`).join('');
+  box.querySelectorAll('[data-reset]').forEach(b => {
+    b.onclick = () => {
+      const i = Number(b.dataset.reset);
+      st[i] = { en: st[i].en, ar: st[i].ar, bank: shuffleArr(ocWords(st[i].en)), chosen: [], done: null };
+      renderLessonOrder(l);
+    };
+  });
+  box.querySelectorAll('.oc-bankchip').forEach(el => {
+    el.addEventListener('pointerdown', (ev) => ocDrag(ev, el, l, Number(el.closest('.order-card').dataset.oc), 'bank', Number(el.dataset.bi)));
+  });
+  box.querySelectorAll('.oc-chip').forEach(el => {
+    el.addEventListener('pointerdown', (ev) => ocDrag(ev, el, l, Number(el.closest('.order-card').dataset.oc), 'chosen', Number(el.dataset.ci)));
+  });
+}
+function ocCommit(l, i) {
+  const it = grOrderState[l.id][i];
+  if (!it.bank.length && it.chosen.length) {
+    const attempt = it.chosen.join(' ');
+    it.done = normSentence(attempt) === normSentence(it.en);
+    if (it.done) {
+      const prev = state.gr.progress[l.id] || {};
+      state.gr.progress[l.id] = { ...prev, order: Math.max((prev.order || 0), 1), at: new Date().toISOString().slice(0, 10) };
+      saveGrammar();
+    }
+  }
+  renderLessonOrder(l);
+}
+function ocDrag(ev, el, l, i, kind, j) {
+  ev.preventDefault();
+  const st = grOrderState[l.id];
+  const it = st[i];
+  if (it.done !== null) return;
+  const startX = ev.clientX, startY = ev.clientY;
+  let ghost = null, moved = false;
+  const move = (e) => {
+    if (!moved && Math.hypot(e.clientX - startX, e.clientY - startY) > 7) {
+      moved = true;
+      ghost = el.cloneNode(true);
+      ghost.className = 'word drag-ghost';
+      document.body.appendChild(ghost);
+      el.classList.add('dragging');
+    }
+    if (ghost) { ghost.style.left = e.clientX + 'px'; ghost.style.top = e.clientY + 'px'; }
+  };
+  const up = (e) => {
+    document.removeEventListener('pointermove', move);
+    document.removeEventListener('pointerup', up);
+    document.removeEventListener('pointercancel', up);
+    if (ghost) ghost.remove();
+    el.classList.remove('dragging');
+    const zone = document.querySelector(`.oc-zone[data-zone="${i}"]`);
+    if (!moved) {
+      if (kind === 'bank') { it.chosen.push(it.bank[j]); it.bank.splice(j, 1); }
+      else { it.bank.push(it.chosen[j]); it.chosen.splice(j, 1); }
+      ocCommit(l, i);
+      return;
+    }
+    if (!zone) return;
+    const r = zone.getBoundingClientRect();
+    const inside = e.clientX >= r.left - 12 && e.clientX <= r.right + 12 && e.clientY >= r.top - 20 && e.clientY <= r.bottom + 20;
+    if (kind === 'bank') {
+      if (!inside) return;
+      const word = it.bank[j];
+      const at = ocIndexAt(zone, e.clientX, e.clientY);
+      it.bank.splice(j, 1);
+      it.chosen.splice(at, 0, word);
+      ocCommit(l, i);
+    } else {
+      const word = it.chosen[j];
+      if (!inside) {
+        it.chosen.splice(j, 1);
+        it.bank.push(word);
+        ocCommit(l, i);
+        return;
+      }
+      it.chosen.splice(j, 1);
+      const at = ocIndexAt(zone, e.clientX, e.clientY);
+      it.chosen.splice(at, 0, word);
+      ocCommit(l, i);
+    }
+  };
+  document.addEventListener('pointermove', move);
+  document.addEventListener('pointerup', up);
+  document.addEventListener('pointercancel', up);
 }
 async function renderRelated(l) {
   const box = $('#grRelated');
