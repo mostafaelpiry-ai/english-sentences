@@ -528,11 +528,11 @@ function journeyLine() {
   const doneR = Object.keys(rd.done || {}).filter(k => /^R/.test(k)).length;
   const doneS = Object.keys(rd.done || {}).filter(k => /^S/.test(k)).length;
   return `<a class="journey" href="#/path">
-    <span class="j-line">📚 الدروس <b>${doneL}</b>/${totals().lessons}</span>
+    <span class="j-line"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5h5v13H4z"/><path d="M9.5 5.5h5v14h-5z"/><path d="M15 7h5v12h-5z"/></svg> الدروس <b>${doneL}</b>/${totals().lessons}</span>
     <span class="j-dot">·</span>
-    <span class="j-line">📖 القراءة <b>${doneR}</b>/${totals().reading}</span>
+    <span class="j-line"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6a2 2 0 0 1 2-2h5v14H6a2 2 0 0 0-2 2z"/><path d="M20 6a2 2 0 0 0-2-2h-5v14h5a2 2 0 0 1 2 2z"/></svg> القراءة <b>${doneR}</b>/${totals().reading}</span>
     <span class="j-dot">·</span>
-    <span class="j-line">📕 القصص <b>${doneS}</b>/${totals().stories}</span>
+    <span class="j-line"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4.5h12v15H6z"/><path d="M15 4.5v6l-2-1.6-2 1.6v-6"/></svg> القصص <b>${doneS}</b>/${totals().stories}</span>
   </a>`;
 }
 function renderHome() {
@@ -546,7 +546,7 @@ function renderHome() {
       <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
       <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
       <p class="today-line">النهارده: <b id="dueN">${dueToday()}</b> مراجعة · <b id="newN">${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة</p>
-      <div class="row streak-row"><span>🔥 <b id="streakN">${state.streak.current || 0}</b> يوم ورا بعض</span><span id="goalTxt">${state.streak.todayCount || 0}/${state.streak.goal || 10} النهارده</span></div>
+      <div class="row streak-row"><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s4.5 4 4.5 8a4.5 4.5 0 0 1-9 0c0-1.6.6-2.8 1.4-3.8"/><path d="M12 21a5 5 0 0 0 5-5c0-2.4-2-4-3-6"/></svg> <b id="streakN">${state.streak.current || 0}</b> يوم ورا بعض</span><span id="goalTxt">${state.streak.todayCount || 0}/${state.streak.goal || 10} النهارده</span></div>
       <div class="bar goal-bar"><i id="goalFill" style="width:${goalPct()}%"></i></div>
       <p class="batch-note">الدفعة الأولى: ${state.index.length} موضوع و${total} جملة، والباقي بيتضاف على دفعات.</p>
       ${journeyLine()}
@@ -2843,7 +2843,7 @@ function renderStats() {
     <div class="progress-card">
       <div class="row"><span>اتعلمت <b>${learned}</b> من <b>${total}</b></span><span>${pct}%</span></div>
       <div class="bar"><i style="width:${pct}%"></i></div>
-      <p class="today-line">النهارده: <b>${dueToday()}</b> مراجعة · <b>${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة · 🔥 <b>${state.streak.current || 0}</b> يوم</p>
+      <p class="today-line">النهارده: <b>${dueToday()}</b> مراجعة · <b>${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة · <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s4.5 4 4.5 8a4.5 4.5 0 0 1-9 0c0-1.6.6-2.8 1.4-3.8"/><path d="M12 21a5 5 0 0 0 5-5c0-2.4-2-4-3-6"/></svg> <b>${state.streak.current || 0}</b> يوم</p>
     </div>
     <div class="rule-box">
       <b>مسار الدروس والقراءة</b>
