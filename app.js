@@ -30,6 +30,8 @@ const state = {
   gr: { index: null, lessons: {}, progress: {}, loading: false },
   mine: [],           // جمل المستخدم نفسه — في localStorage بس، مش في data/
   pron: { index: null, progress: {}, loading: false },
+  playRate: 1,        // سرعة النطق الحالية (0.7 / 1 / 1.25)
+  red: null,          // قاموس الاختصارات
   review: { queue: [], i: 0, revealed: false },
   practice: { mode: 'listen', source: 'review', item: null },
   expanded: new Set(),
@@ -225,7 +227,7 @@ function currentVoice() {
   const want = state.settings.voiceURI;
   return state.voices.find(v => v.voiceURI === want) || state.voices.find(v => /en[-_]US/i.test(v.lang)) || state.voices[0];
 }
-function speak(text, btn) {
+function speak(text, btn, rate) {
   if (!state.speechOK) return;
   if (!state.englishVoice) { updateVoiceWarn(true); return; }
   try {
@@ -233,7 +235,7 @@ function speak(text, btn) {
     const u = new SpeechSynthesisUtterance(text);
     const v = currentVoice();
     if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = 'en-US'; }
-    u.rate = state.settings.rate;
+    u.rate = rate || state.settings.rate;
     u.pitch = 1;
     if (btn) {
       btn.classList.add('on');
@@ -409,6 +411,7 @@ function render() {
   if (view === 'grammar') return renderGrammar(parts.slice(1));
   if (view === 'mine') return renderMineRoute(parts.slice(1));
   if (view === 'pron') return renderPronRoute(parts.slice(1));
+  if (view === 'fast') return renderFastRoute(parts.slice(1));
   if (view === 'install') return renderInstall();
   return renderHome();
 }
@@ -439,6 +442,14 @@ function renderHome() {
     <div class="topics" id="topicGrid">${visibleTopics().map(topicCard).join('')}</div>
     ${mineHomeCard()}
     ${grammarHomeCard()}
+    <a class="gram-card" href="#/fast/glossary">
+      <span class="gc-icon">🏃</span>
+      <span class="gc-body">
+        <span class="gc-title">الاختصارات والكلام السريع</span>
+        <span class="gc-sub">gonna · wanna · gotta · lemme · didja — وتمرين بالسرعة الطبيعية</span>
+      </span>
+      <span class="gc-arrow">›</span>
+    </a>
     <p class="sticky-note">اضغط على أي موضوع تشوف جمله. علامة ✓ معناها اتعلمتها، والنجمة تحفظها في المفضلة.</p>
   `;
   const s = $('#homeSearch');
@@ -508,6 +519,7 @@ function sentenceCard(s, topicId) {
       </div>
       <div class="sent-actions">
         <button class="mini play" data-act="play" aria-label="اسمع النطق" ${state.englishVoice ? '' : 'disabled'}>🔊</button>
+        <button class="mini rate" data-act="rate" aria-label="سرعة النطق">${rateLabel()}</button>
         <button class="mini${fav ? ' on' : ''}" data-act="fav" aria-label="المفضلة">${fav ? '★' : '☆'}</button>
         <button class="mini${learned ? ' on' : ''}" data-act="learned" aria-label="اتعلمتها">${learned ? '✓' : '○'}</button>
         ${isMine(s) ? '<button class="mini del" data-act="del" aria-label="امسح الجملة">🗑</button>' : ''}
@@ -524,6 +536,7 @@ function sentenceCard(s, topicId) {
       </div>
       <div class="mic-result"></div>` : ''}
       ${shadowHTML(s.en)}
+      ${fastOf(s.en) ? `<div class="note fast-note"><h4>بسرعة</h4><p class="fast-en" dir="ltr">${esc(fastOf(s.en))}</p><button class="mini play" data-act="playfast" aria-label="اسمع بسرعة">🔊</button></div>` : ''}
       ${isMine(s) ? '' : `<span class="tag">${esc(topicTitle(topicId) || '')}</span>`}${s.level ? ` <span class="tag lvl">${esc(s.level)}</span>` : ''}${isMine(s) ? '<span class="tag mine">من عندك</span>' : ''}
       ${isMine(s) ? '' : `<a class="lesson-link copy-link" href="#/mine/new" data-act="copy">خدها من هنا وابدأ منها</a>`}
     </div>
@@ -542,7 +555,9 @@ function wireSentenceCards(root = document) {
       const act = btn.dataset.act;
       const sent = findSentence(id);
       if (!sent) return;
-      if (act === 'play') { speak(sent.en, btn); return; }
+      if (act === 'play') { speak(sent.en, btn, state.playRate); return; }
+      if (act === 'playfast') { speak(fastOf(sent.en) || sent.en, btn, 1.25); return; }
+      if (act === 'rate') { cycleRate(); speak(sent.en, null, state.playRate); return; }
       if (act === 'copy') {
         minePrefill = { en: sent.en, ar: sent.ar, ipa: sent.ipa, pron: sent.pron, grammar: sent.grammar, usage: sent.usage, level: sent.level || '' };
         return;
@@ -2136,6 +2151,186 @@ function wireShadow(root) {
     };
   });
 }
+/* ---------- الكلام السريع والاختصارات ---------- */
+const FAST_RULES = [
+  [/\bgoing to\b/gi, 'gonna'],
+  [/\bwant to\b/gi, 'wanna'],
+  [/\bhave to\b/gi, 'hafta'],
+  [/\bgot to\b/gi, 'gotta'],
+  [/\bkind of\b/gi, 'kinda'],
+  [/\bsort of\b/gi, 'sorta'],
+  [/\blet me\b/gi, 'lemme'],
+  [/\bgive me\b/gi, 'gimme'],
+  [/\bdid you\b/gi, 'didja'],
+  [/\bwhat are you\b/gi, 'whaddya'],
+  [/\bcome on\b/gi, "c'mon"],
+  [/\bout of\b/gi, 'outta'],
+  [/\bbecause\b/gi, "'cause"],
+];
+const CONTRACT_RULES = [
+  [/\bI am\b/gi, "I'm"], [/\byou are\b/gi, "you're"], [/\bwe are\b/gi, "we're"],
+  [/\bthey are\b/gi, "they're"], [/\bit is\b/gi, "it's"], [/\bthat is\b/gi, "that's"],
+  [/\bdo not\b/gi, "don't"], [/\bdoes not\b/gi, "doesn't"], [/\bdid not\b/gi, "didn't"],
+  [/\bI will\b/gi, "I'll"], [/\bwe will\b/gi, "we'll"], [/\bcan not\b/gi, "can't"],
+  [/\bcannot\b/gi, "can't"], [/\bI have\b/gi, "I've"], [/\bwill not\b/gi, "won't"],
+];
+// بيرجّع الشكل السريع للجملة لو فيه اختصار حقيقي، وإلا null
+function fastOf(en) {
+  let out = String(en || '');
+  let hits = 0;
+  for (const [re, to] of FAST_RULES) {
+    const before = out;
+    out = out.replace(re, to);
+    if (out !== before) hits++;
+  }
+  if (!hits) return null;
+  for (const [re, to] of CONTRACT_RULES) out = out.replace(re, to);
+  out = out.trim();
+  // لو الجملة الأصلية بتبدأ بحرف كابيتال، خلي الشكل السريع كمان
+  if (/^[A-Z]/.test(String(en).trim()) && out) out = out[0].toUpperCase() + out.slice(1);
+  return out;
+}
+function rateLabel() { return state.playRate === 1 ? '1×' : state.playRate + '×'; }
+function cycleRate() {
+  const order = [0.7, 1, 1.25];
+  const i = order.indexOf(state.playRate);
+  state.playRate = order[(i + 1) % order.length];
+  document.querySelectorAll('.mini.rate').forEach(b => { b.textContent = rateLabel(); });
+  return state.playRate;
+}
+function renderFastRoute(sub) {
+  const a = sub && sub[0];
+  if (a === 'glossary') return renderFastGlossary();
+  return renderFastDrill();
+}
+async function loadReductions() {
+  if (state.red) return state.red;
+  try {
+    const res = await fetch('data/reductions.json', { cache: 'no-cache' });
+    state.red = res.ok ? await res.json() : { items: [] };
+  } catch (e) { state.red = { items: [] }; }
+  return state.red;
+}
+function fastPool(items) {
+  const pool = items.map(it => ({ slow: it.slowSentence, fast: it.fastSentence, ar: it.ar, tag: it.fast }));
+  for (const s of allSentences()) {
+    const f = fastOf(s.en);
+    if (f) pool.push({ slow: s.en, fast: f, ar: s.ar, tag: 'من التطبيق', id: s.id });
+  }
+  return pool;
+}
+async function renderFastGlossary() {
+  setTab('');
+  await loadReductions();
+  const items = (state.red && state.red.items) || [];
+  setHeader('الاختصارات', 'اللي بيتشال من الكلام السريع', true);
+  main.innerHTML = `
+    <div class="mine-hero"><p>الإنجليزي في الكلام العادي بيتاكل شوية: gonna بدل going to. الجدول ده هو اللي هتسمعه في الأفلام والشغل والمكالمات.</p></div>
+    <div class="gloss-list">${items.map(it => `<div class="gloss">
+      <div class="gloss-head"><b dir="ltr">${esc(it.fast)}</b><span dir="ltr">${esc(it.slow)}</span><i>${esc(it.means)}</i></div>
+      <div class="gloss-ex">
+        <div><button class="mini play" data-gl="${esc(it.fastSentence)}" aria-label="اسمع السريع">🔊</button><span dir="ltr">${esc(it.fastSentence)}</span></div>
+        <div class="gloss-slow"><span dir="ltr">${esc(it.slowSentence)}</span></div>
+        <div class="gloss-ar">${esc(it.ar)}</div>
+      </div>
+      <p class="gloss-note">${esc(it.note)}</p>
+    </div>`).join('')}</div>
+    <div class="lesson-nav"><a class="btn ghost" href="#/fast">جرّب التمرين</a></div>`;
+  main.querySelectorAll('[data-gl]').forEach(b => { b.onclick = () => speak(b.dataset.gl, b, 1.25); });
+}
+let fastState = null;
+async function renderFastDrill() {
+  setTab('');
+  await loadReductions();
+  const items = (state.red && state.red.items) || [];
+  if (!items.length) {
+    main.innerHTML = '<div class="empty"><span class="big">🏃</span>قاموس الاختصارات مش متاح دلوقتي.</div>';
+    return;
+  }
+  if (!fastState) fastState = { mode: 'pick', items: null, i: 0, right: 0, chosen: null, typed: '', checked: false };
+  if (!fastState.items) {
+    const pool = fastPool(items);
+    fastState.items = shuffleArr(pool).slice(0, 8).map(it => {
+      const wrongs = shuffleArr(pool.filter(x => x.slow !== it.slow)).slice(0, 3).map(x => x.slow);
+      return { ...it, options: shuffleArr([it.slow, ...wrongs]) };
+    });
+  }
+  const st = fastState;
+  const total = st.items.length;
+  setHeader('الكلام السريع', `${st.mode === 'pick' ? 'اختار' : 'اكتب'} · ${Math.min(st.i + 1, total)}/${total}`, true);
+  if (st.i >= total) {
+    const pct = Math.round((st.right / total) * 100);
+    main.innerHTML = `
+      <div class="quiz-result">
+        <div class="qr-score">${st.right}/${total}</div>
+        <p class="qr-msg">${pct >= 80 ? 'ودنك بقت ماسكة الكلام الطبيعي.' : pct >= 50 ? 'كويس، بس محتاج تسمع السريع أكتر.' : 'ابدأ بقاموس الاختصارات وارجع تاني.'}</p>
+        <button class="btn ghost" id="fastRetry">جرّب تاني</button>
+      </div>
+      <div class="lesson-nav"><a class="btn ghost" href="#/fast/glossary">الاختصارات</a></div>`;
+    $('#fastRetry').onclick = () => { fastState = null; renderFastDrill(); };
+    return;
+  }
+  const it = st.items[st.i];
+  const answered = st.mode === 'pick' ? st.chosen !== null : st.checked;
+  main.innerHTML = `
+    <div class="chips">
+      <button class="chip${st.mode === 'pick' ? ' on' : ''}" data-fm="pick">اختار</button>
+      <button class="chip${st.mode === 'write' ? ' on' : ''}" data-fm="write">اكتبها</button>
+    </div>
+    <div class="bar gram-bar"><i style="width:${Math.round((st.i / total) * 100)}%"></i></div>
+    <div class="pron-card">
+      <button class="pron-play" id="fastPlay" aria-label="اسمع بسرعة">🔊</button>
+      <p class="hint">اسمع الجملة بالسرعة الطبيعية${st.mode === 'write' ? ' واكتبها' : ' واختار اللي سمعته'}</p>
+      ${st.mode === 'pick'
+        ? `<div class="pron-opts">${it.options.map((o, oi) => {
+            let cls = 'opt';
+            if (answered) { if (o === it.slow) cls += ' ok'; else if (oi === st.chosen) cls += ' bad'; }
+            return `<button class="${cls}" data-fo="${oi}" dir="ltr"${answered ? ' disabled' : ''}>${esc(o)}</button>`;
+          }).join('')}</div>`
+        : `<input class="fast-input" id="fastType" dir="ltr" placeholder="Type what you heard" value="${esc(st.typed)}"${answered ? ' disabled' : ''}>
+           <button class="btn" id="fastCheck"${answered ? ' disabled' : ''}>اتأكد</button>`}
+      <div class="pron-fb">${answered ? fastFeedback(it, st) : ''}</div>
+      ${answered ? '<button class="btn" id="fastNext">التالي</button>' : ''}
+    </div>
+    <p class="sticky-note">الجملة بتتقرا بسرعة 1.25×. بعد ما تجاوب هتشوف الشكل الكامل والاختصارات اللي فيها.</p>`;
+  $('#fastPlay').onclick = () => speak(it.fast, null, 1.25);
+  main.querySelectorAll('[data-fm]').forEach(b => {
+    b.onclick = () => { st.mode = b.dataset.fm; st.chosen = null; st.checked = false; st.typed = ''; renderFastDrill(); };
+  });
+  main.querySelectorAll('[data-fo]').forEach(b => {
+    b.onclick = () => {
+      if (answered) return;
+      st.chosen = Number(b.dataset.fo);
+      if (it.options[st.chosen] === it.slow) st.right++;
+      renderFastDrill();
+    };
+  });
+  const typeEl = $('#fastType');
+  if (typeEl) {
+    typeEl.addEventListener('input', () => { st.typed = typeEl.value; });
+    const check = () => {
+      st.typed = typeEl.value;
+      st.checked = true;
+      if (fastAnswerOk(st.typed, it)) st.right++;
+      renderFastDrill();
+    };
+    $('#fastCheck').onclick = check;
+    typeEl.addEventListener('keydown', (e) => { if (e.key === 'Enter') check(); });
+  }
+  const next = $('#fastNext');
+  if (next) next.onclick = () => { st.i++; st.chosen = null; st.checked = false; st.typed = ''; renderFastDrill(); };
+  setTimeout(() => { const b = $('#fastPlay'); if (b) b.click(); }, 350);
+}
+function fastAnswerOk(typed, it) {
+  const norm = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9' ]/g, '').replace(/\s+/g, ' ').trim();
+  const t = norm(typed);
+  if (!t) return false;
+  return t === norm(it.slow) || t === norm(it.fast);
+}
+function fastFeedback(it, st) {
+  const good = st.mode === 'pick' ? it.options[st.chosen] === it.slow : fastAnswerOk(st.typed, it);
+  return `<p class="q-why ${good ? 'good' : 'bad-w'}">${good ? 'صح' : 'لأ'} — اللي سمعته هو <b dir="ltr">${esc(it.fast)}</b>${it.tag && it.tag !== 'من التطبيق' ? ` (<b dir="ltr">${esc(it.tag)}</b>)` : ''} يعني <b dir="ltr">${esc(it.slow)}</b> — ${esc(it.ar)}</p>`;
+}
 /* ---------- دروس النحو ---------- */
 async function loadGrammarIndex() {
   if (state.gr.index) return state.gr.index;
@@ -2641,7 +2836,7 @@ async function renderPractice() {
     : '';
   main.innerHTML = `
     <div class="chips">${modeChip('listen', 'اسمع واختار')}${modeChip('order', 'رتّب الكلمات')}${modeChip('write', 'اكتبها')}</div>
-    <div class="chips"><a class="chip pron-chip" href="#/pron">🎤 تدريب النطق</a></div>
+    <div class="chips"><a class="chip pron-chip" href="#/pron">🎤 تدريب النطق</a><a class="chip pron-chip" href="#/fast">🏃 الكلام السريع</a></div>
     <div class="chips">${srcChip('review', 'من المراجعة')}${srcChip('fav', 'من المفضلة')}</div>
     ${body}
     <div id="practiceResult">${item.result || ''}</div>

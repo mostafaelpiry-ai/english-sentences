@@ -1,0 +1,125 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "gonna",
+   "fast": "gonna",
+   "slow": "going to",
+   "means": "هحصل / ناوي",
+   "slowSentence": "I am going to call you later.",
+   "fastSentence": "I'm gonna call you later.",
+   "ar": "هكلمك بعدين.",
+   "note": "الـ going to بتتقري gonna في الكلام العادي."
+  },
+  {
+   "id": "wanna",
+   "fast": "wanna",
+   "slow": "want to",
+   "means": "عايز",
+   "slowSentence": "Do you want to come with us?",
+   "fastSentence": "Wanna come with us?",
+   "ar": "تحب تيجي معانا؟",
+   "note": "want to بتتقري wanna، والسؤال بيبدأ بيها على طول."
+  },
+  {
+   "id": "gotta",
+   "fast": "gotta",
+   "slow": "have got to",
+   "means": "لازم",
+   "slowSentence": "I have got to go now.",
+   "fastSentence": "I gotta go now.",
+   "ar": "لازم أمشي دلوقتي.",
+   "note": "gotta = got to، وبتنطق «جوتا»."
+  },
+  {
+   "id": "kinda",
+   "fast": "kinda",
+   "slow": "kind of",
+   "means": "شوية / نوعًا ما",
+   "slowSentence": "It is kind of expensive.",
+   "fastSentence": "It's kinda expensive.",
+   "ar": "غالية شوية.",
+   "note": "kinda بتخفف الكلام، مش معناها «نوع من»."
+  },
+  {
+   "id": "lemme",
+   "fast": "lemme",
+   "slow": "let me",
+   "means": "خليني",
+   "slowSentence": "Let me check the numbers.",
+   "fastSentence": "Lemme check the numbers.",
+   "ar": "خليني أراجع الأرقام.",
+   "note": "let me بتتقري lemme بسرعة."
+  },
+  {
+   "id": "didja",
+   "fast": "didja",
+   "slow": "did you",
+   "means": "إنت عملت؟",
+   "slowSentence": "Did you eat already?",
+   "fastSentence": "Didja eat already?",
+   "ar": "أكلت خلاص؟",
+   "note": "did you بتتقري didja، والـ d وy بيدوبوا مع بعض."
+  },
+  {
+   "id": "whaddya",
+   "fast": "whaddya",
+   "slow": "what are you / what do you",
+   "means": "بتعمل إيه",
+   "slowSentence": "What are you going to do?",
+   "fastSentence": "Whaddya gonna do?",
+   "ar": "هتعمل إيه؟",
+   "note": "what are you بتتقري whaddya."
+  },
+  {
+   "id": "cmon",
+   "fast": "c'mon",
+   "slow": "come on",
+   "means": "يلا",
+   "slowSentence": "Come on, we are late.",
+   "fastSentence": "C'mon, we're late.",
+   "ar": "يلا بينا، إحنا متأخرين.",
+   "note": "come on بتتقري c'mon."
+  },
+  {
+   "id": "aint",
+   "fast": "ain't",
+   "slow": "am not / is not / are not",
+   "means": "مش (عامية)",
+   "slowSentence": "It is not easy.",
+   "fastSentence": "It ain't easy.",
+   "ar": "مش سهلة.",
+   "note": "عامية جدًا. مفهومة في الأفلام والأغاني، ومش مكانها في مقابلة شغل."
+  },
+  {
+   "id": "gimme",
+   "fast": "gimme",
+   "slow": "give me",
+   "means": "اديني",
+   "slowSentence": "Give me a second.",
+   "fastSentence": "Gimme a second.",
+   "ar": "استنيني لحظة.",
+   "note": "give me بتتقري gimme."
+  },
+  {
+   "id": "outta",
+   "fast": "outta",
+   "slow": "out of",
+   "means": "خلص من",
+   "slowSentence": "I am out of time.",
+   "fastSentence": "I'm outta time.",
+   "ar": "خلص وقتي.",
+   "note": "out of بتتقري outta."
+  },
+  {
+   "id": "hafta",
+   "fast": "hafta",
+   "slow": "have to",
+   "means": "لازم",
+   "slowSentence": "I have to go to work.",
+   "fastSentence": "I hafta go to work.",
+   "ar": "لازم أروح الشغل.",
+   "note": "have to بتتقري hafta في الكلام السريع."
+  }
+ ]
+}

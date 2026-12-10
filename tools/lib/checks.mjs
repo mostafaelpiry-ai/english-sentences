@@ -34,6 +34,10 @@ export function checkSentence(s, opts = {}) {
   if (s.grammar && s.grammar.length > LIMITS.grammar) errors.push(`${where}: grammar note too long (${s.grammar.length})`);
   if (s.usage && s.usage.length > LIMITS.usage) errors.push(`${where}: usage note too long (${s.usage.length})`);
   if (s.en && s.en.length > LIMITS.en) warnings.push(`${where}: very long sentence (${s.en.length})`);
+  if (s.fast !== undefined) {
+    if (typeof s.fast !== 'string' || !s.fast.trim()) errors.push(`${where}: "fast" must be a non-empty string when present`);
+    else if (s.en && s.fast.trim().length >= s.en.trim().length) warnings.push(`${where}: fast form is not shorter than the sentence`);
+  }
   if (s.level === undefined) warnings.push(`${where}: no level (A1|A2|B1|B2)`);
   else if (typeof s.level !== 'string' || !LEVELS.includes(s.level)) {
     errors.push(`${where}: level must be one of ${LEVELS.join('|')}, got ${JSON.stringify(s.level)}`);
