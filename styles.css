@@ -267,3 +267,26 @@ input[type=range]{accent-color:var(--accent)}
 .iv-q{display:block;font-size:15px;font-weight:600;direction:ltr;text-align:left;line-height:1.4}
 .iv-ar{display:block;font-size:13px;color:var(--muted);margin-top:4px}
 .iv-ready{position:absolute;inset-inline-start:12px;top:12px;font-size:11px;color:var(--accent);border:1px solid #1d8f6a;border-radius:99px;padding:1px 7px}
+
+.iv-qhead{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.iv-qbig{margin:0;font-size:19px;font-weight:700;line-height:1.45}
+.iv-qar{margin:6px 0 0;font-size:14px;color:var(--muted)}
+.iv-qacts{display:flex;gap:8px;align-items:center;margin-top:14px;flex-wrap:wrap}
+.iv-qacts .btn{flex:1;min-width:120px}
+.iv-fav{font-size:18px;padding:6px 12px}
+.iv-sec{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:8px;overflow:hidden}
+.iv-sec>summary{cursor:pointer;padding:13px 14px;font-size:14px;font-weight:600;display:flex;align-items:center;gap:8px;list-style:none}
+.iv-sec>summary::-webkit-details-marker{display:none}
+.iv-sec>summary::before{content:'▾';color:var(--muted);font-size:12px;transition:transform .2s}
+.iv-sec:not([open])>summary::before{transform:rotate(-90deg)}
+.iv-sec>summary .mini{margin-inline-start:auto}
+.iv-sec>p,.iv-sec>ul{padding:0 14px 14px;margin:0;font-size:13.5px;line-height:1.7;color:#cbd8e5}
+.iv-sec-open{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.iv-sec-open h4{margin:0 0 6px;font-size:13px;color:var(--accent)}
+.iv-sec-open p{margin:0;font-size:13.5px;line-height:1.7;color:#cbd8e5}
+.iv-answer{margin:0 0 10px!important;direction:ltr;text-align:left;font-size:14.5px;line-height:1.65;color:var(--txt)}
+.iv-answer-ar{padding:0 14px 14px;margin:0;font-size:13px;color:var(--muted);line-height:1.7}
+.iv-mark{background:#1d4d3a;color:#8ff0c4;border-radius:4px;padding:0 2px}
+.iv-phrases{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 14px}
+.iv-phrase{font-family:inherit;font-size:12.5px;background:#12352a;border:1px solid #1d8f6a;color:#8ff0c4;border-radius:99px;padding:5px 10px;cursor:pointer;direction:ltr}
+.iv-follow li{margin-bottom:6px;direction:ltr;text-align:left;font-size:13.5px}

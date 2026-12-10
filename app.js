@@ -852,6 +852,7 @@ function renderInterview(sub) {
   if (sub === 'c') { /* مسار قديم */ }
   const rest = sub.split('/');
   if (rest[0] === 'c' && rest[1]) return renderInterviewCategory(decodeURIComponent(rest[1]));
+  if (rest[0] === 'q' && rest[1]) return renderInterviewQuestion(decodeURIComponent(rest[1]));
   renderInterviewHome();
 }
 
@@ -922,6 +923,117 @@ function renderInterviewCategory(catId) {
       <span class="iv-ar">${esc(it.ar)}</span>
       ${state.interview.ready.includes(it.id) ? '<span class="iv-ready">✓ جاهز</span>' : ''}
     </a>`).join('')}</div>`;
+}
+
+function findIvItem(id) {
+  for (const catId of Object.keys(state.iv.cats)) {
+    const cat = state.iv.cats[catId];
+    const isPhrases = catId === 'phrases';
+    const items = isPhrases ? (cat.phrases || []) : (cat.questions || []);
+    const item = items.find(x => x.id === id);
+    if (item) return { catId, cat, item, isPhrases };
+  }
+  return null;
+}
+
+function ivHighlight(text, phrases) {
+  let html = esc(text);
+  for (const p of (phrases || [])) {
+    const safe = esc(p).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    if (!safe) continue;
+    html = html.replace(new RegExp(safe, 'gi'), m => `<mark class="iv-mark">${m}</mark>`);
+  }
+  return html;
+}
+
+function renderInterviewQuestion(id) {
+  const found = findIvItem(id);
+  if (!found) { location.hash = '#/interview'; return; }
+  const { catId, cat, item, isPhrases } = found;
+  const track = state.interview.track;
+  setHeader(cat.title, isPhrases ? 'عبارة جاهزة' : `${ivTrackTitle(track)} · سؤال مقابلة`, true);
+  setTab('interview');
+  const isFav = state.interview.fav.includes(id);
+  const isReady = state.interview.ready.includes(id);
+
+  if (isPhrases) {
+    main.innerHTML = `
+      <div class="iv-qhead">
+        <p class="iv-qbig en">${esc(item.en)}</p>
+        <p class="iv-qar">${esc(item.ar)}</p>
+        <p class="ipa">${esc(item.ipa)}</p>
+        <div class="iv-qacts">
+          <button class="btn ghost iv-speak" data-say="${esc(item.en)}">🔊 اسمعها</button>
+          <button class="mini iv-fav${isFav ? ' on' : ''}" id="ivFav" aria-label="مفضلة">${isFav ? '★' : '☆'}</button>
+          <button class="btn ${isReady ? 'ghost' : ''}" id="ivReady">${isReady ? '✓ جاهز' : 'جاهز للعبارة دي ✓'}</button>
+        </div>
+      </div>
+      <div class="iv-sec-open"><h4>امتى تقولها</h4><p>${esc(item.usage)}</p></div>`;
+  } else {
+    main.innerHTML = `
+      <div class="iv-qhead">
+        <p class="iv-qbig en">${esc(item.q)}</p>
+        <p class="iv-qar">${esc(item.ar)}</p>
+        <p class="ipa">${esc(item.ipa)}</p>
+        <div class="iv-qacts">
+          <button class="btn ghost iv-speak" data-say="${esc(item.q)}">🔊 اسمع السؤال</button>
+          <button class="mini iv-fav${isFav ? ' on' : ''}" id="ivFav" aria-label="مفضلة">${isFav ? '★' : '☆'}</button>
+          <button class="btn ${isReady ? 'ghost' : ''}" id="ivReady">${isReady ? '✓ جاهز' : 'جاهز للسؤال ده ✓'}</button>
+        </div>
+      </div>
+      <details class="iv-sec" open>
+        <summary>ليه بيسألوه</summary>
+        <p>${esc(item.why)}</p>
+      </details>
+      <details class="iv-sec">
+        <summary>إجابة بسيطة <button class="mini play" data-say="${esc(item.answerBasic)}" aria-label="اسمع">🔊</button></summary>
+        <p class="iv-answer en">${ivHighlight(item.answerBasic, item.keyPhrases)}</p>
+      </details>
+      <details class="iv-sec">
+        <summary>إجابة قوية <button class="mini play" data-say="${esc(item.answerStrong)}" aria-label="اسمع">🔊</button></summary>
+        <p class="iv-answer en">${ivHighlight(item.answerStrong, item.keyPhrases)}</p>
+        <p class="iv-answer-ar">${esc(item.answerAr)}</p>
+      </details>
+      <details class="iv-sec">
+        <summary>العبارات المهمة (${(item.keyPhrases || []).length})</summary>
+        <div class="iv-phrases">${(item.keyPhrases || []).map(p => `<button class="iv-phrase" data-say="${esc(p)}">${esc(p)}</button>`).join('')}</div>
+      </details>
+      <details class="iv-sec">
+        <summary>أخطاء شائعة</summary>
+        <p>${esc(item.mistakes)}</p>
+      </details>
+      <details class="iv-sec">
+        <summary>أسئلة ممكن تيجي بعده (${(item.followUps || []).length})</summary>
+        ${(item.followUps || []).length ? `<ul class="iv-follow">${item.followUps.map(f => `<li><span class="en">${esc(f)}</span></li>`).join('')}</ul>` : '<p>مفيش.</p>'}
+      </details>
+      <div id="ivAnswerBox"></div>`;
+
+    if (item.followUps && item.followUps.length) {
+      main.querySelectorAll('.iv-follow li').forEach((li, i) => {
+        li.insertAdjacentHTML('beforeend', ` <button class="mini play" data-say="${esc(item.followUps[i])}" aria-label="اسمع">🔊</button>`);
+      });
+    }
+  }
+
+  main.querySelectorAll('[data-say]').forEach(b => {
+    b.addEventListener('click', (e) => { e.preventDefault(); speak(b.dataset.say, b); });
+  });
+  const favBtn = $('#ivFav');
+  if (favBtn) favBtn.onclick = () => {
+    const set = new Set(state.interview.fav);
+    if (set.has(id)) set.delete(id); else set.add(id);
+    state.interview.fav = [...set];
+    saveInterview();
+    renderInterviewQuestion(id);
+  };
+  const readyBtn = $('#ivReady');
+  if (readyBtn) readyBtn.onclick = () => {
+    const set = new Set(state.interview.ready);
+    if (set.has(id)) set.delete(id); else set.add(id);
+    state.interview.ready = [...set];
+    saveInterview();
+    renderInterviewQuestion(id);
+  };
 }
 
 /* ---------- install tab ---------- */
