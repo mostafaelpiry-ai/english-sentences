@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كاست الشخصيات</title>
+<style>
+  :root{--bg:#0b1117;--card:#121b24;--line:#22303d;--txt:#e8f1f7;--muted:#93a7b6}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,"Segoe UI",Tahoma,sans-serif;padding:14px}
+  h1{font-size:17px;margin:0 0 4px}
+  .sub{color:var(--muted);font-size:12.5px;margin:0 0 14px;line-height:1.7}
+  .who{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:12px}
+  .who h2{font-size:15px;margin:0 0 2px}
+  .who .kind{color:var(--muted);font-size:12px;margin:0 0 10px}
+  .row{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+  .cell{display:flex;flex-direction:column;align-items:center;gap:4px}
+  .cell svg{width:100%;height:auto;max-width:66px}
+  .cell span{font-size:10.5px;color:var(--muted)}
+  /* حركة مستمرة */
+  .ch-body{animation:chFloat 3.4s ease-in-out infinite;transform-origin:80px 100px}
+  @keyframes chFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+  .ch-shadow{animation:chShadow 3.4s ease-in-out infinite;transform-origin:center}
+  @keyframes chShadow{0%,100%{opacity:.18;transform:scaleX(1)}50%{opacity:.1;transform:scaleX(.88)}}
+  .ch-eye,.ch-pupil{transform-origin:center;animation:chBlink 5s ease-in-out infinite}
+  @keyframes chBlink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+  .m-cheer .ch-wing-l{animation:chWaveL .55s ease-in-out infinite}
+  .m-cheer .ch-wing-r{animation:chWaveR .55s ease-in-out infinite}
+  @keyframes chWaveL{0%,100%{transform:rotate(0)}50%{transform:rotate(-24deg)}}
+  @keyframes chWaveR{0%,100%{transform:rotate(0)}50%{transform:rotate(24deg)}}
+  .ch-spark{animation:chTwinkle 1.4s ease-in-out infinite;transform-origin:80px 60px}
+  @keyframes chTwinkle{0%,100%{opacity:.4;transform:scale(.9)}50%{opacity:1;transform:scale(1.1)}}
+  .ch-idea{animation:chIdea 1.8s ease-in-out infinite}
+  @keyframes chIdea{0%,100%{opacity:.45;transform:translateY(0)}50%{opacity:1;transform:translateY(-3px)}}
+  .ch-tear{animation:chTear 2.2s ease-in-out infinite}
+  @keyframes chTear{0%{opacity:0;transform:translateY(-3px)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+  .ch-tail{transform-origin:80px 130px;animation:chTail 2.6s ease-in-out infinite}
+  @keyframes chTail{0%,100%{transform:rotate(0)}50%{transform:rotate(7deg)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<h1>كاست الشخصيات — مقترح</h1>
+<p class="sub">٣ شخصيات، كل واحدة ليها شخصية ولون وشكل مختلف، و٥ حالات: هادي، مبسوط، بيشجّع، زعلان، بيفكّر. الحركة مستمرة (تنفّس + رمشة).</p>
+<div id="app"></div>
+<script src="chars.js"></script>
+<script>
+const MOODS = [['idle','هادي'],['happy','مبسوط'],['cheer','بيشجّع'],['sad','زعلان'],['think','بيفكّر']];
+const list = [
+  ['parrot','parrotSVG','كوكو','البغبغان — المدرب المتحمس، بيشجّعك ويكمّل معاك'],
+  ['cat','catSVG','مشمش','القطة — صاحبك اللي بيعلّق ويضحك عليك لما تغلط'],
+  ['turtle','turtleSVG','تُرتو','السلحفاة — المدرس الحكيم، بيشرح النحو بهدوء'],
+];
+const app = document.getElementById('app');
+app.innerHTML = list.map(([id,fn,name,kind]) => `<section class="who" id="who-${id}">
+  <h2>${name}</h2><p class="kind">${kind}</p>
+  <div class="row">${MOODS.map(([m,label]) => `<div class="cell">${window[fn](m)}<span>${label}</span></div>`).join('')}</div>
+</section>`).join('');
+</script>
+</body>
+</html>
