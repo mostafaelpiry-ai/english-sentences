@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 668,
+  "total": 706,
   "topics": [
     {
       "id": "greetings",
@@ -35,10 +35,11 @@
       "titleEn": "Travel and airport",
       "icon": "✈️",
       "file": "data/travel.json",
-      "count": 103,
+      "count": 141,
       "levels": {
         "A2": 19,
-        "A1": 39
+        "A1": 39,
+        "B1": 38
       }
     },
     {
