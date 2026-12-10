@@ -125,11 +125,10 @@
   }
  ],
  "presenter": {
-  "base": "img/cast/mia.png",
-  "w": 441,
-  "h": 877,
-  "eyesImg": "img/cast/mia-eyes.png",
-  "name": "Mia"
+  "base": "img/cast/laila.png",
+  "w": 388,
+  "h": 868,
+  "name": "Laila"
  },
  "presenterOld": {
   "base": "img/videos/kyoko.png",

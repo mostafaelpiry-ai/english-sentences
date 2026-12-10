@@ -82,5 +82,37 @@
   "src": "image-cb8ff7c7.jpg",
   "mouth": null,
   "eyes": null
+ },
+ "laila": {
+  "base": "img/cast/laila.png",
+  "w": 388,
+  "h": 868,
+  "src": "image-8f7e2e75.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "fares": {
+  "base": "img/cast/fares.png",
+  "w": 400,
+  "h": 875,
+  "src": "image-b4acbac3.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "nagwa": {
+  "base": "img/cast/nagwa.png",
+  "w": 402,
+  "h": 870,
+  "src": "image-5a0db8ea.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "tyrese": {
+  "base": "img/cast/tyrese.png",
+  "w": 401,
+  "h": 877,
+  "src": "image-8062a4e7.jpg",
+  "mouth": null,
+  "eyes": null
  }
 }
