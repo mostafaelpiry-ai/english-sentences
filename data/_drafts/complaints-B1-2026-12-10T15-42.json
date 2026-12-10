@@ -1,0 +1,409 @@
+{
+ "id": "complaints",
+ "topic": "complaints",
+ "title": "شكاوى ومشاكل",
+ "source": "agent",
+ "level": "B1",
+ "sentences": [
+  {
+   "id": "cp-b1-1",
+   "en": "The package arrived two days late.",
+   "ar": "الباكيدج وصل متأخر يومين.",
+   "ipa": "/ðə ˈpækɪdʒ əˈraɪvd tu deɪz leɪt/",
+   "pron": "package الضغط على PAC؛ arrived /əˈraɪvd/.",
+   "grammar": "arrive + وقت، من غير in.",
+   "usage": "لما الطلب يتأخر.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-2",
+   "en": "One of the items was missing from the box.",
+   "ar": "حاجة من اللي في الكرتونة كانت ناقصة.",
+   "ipa": "/wʌn əv ði ˈaɪtəmz wəz ˈmɪsɪŋ frəm ðə bɑks/",
+   "pron": "missing /ˈmɪsɪŋ/؛ item /ˈaɪtəm/.",
+   "grammar": "one of + جمع.",
+   "usage": "في الشكوى المكتوبة.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-3",
+   "en": "What I got is not what the picture showed.",
+   "ar": "اللي وصلني مش زي اللي في الصورة.",
+   "ipa": "/wʌt aɪ ɡɑt ɪz nɑt wʌt ðə ˈpɪktʃɚ ʃoʊd/",
+   "pron": "picture /ˈpɪktʃɚ/؛ showed /ʃoʊd/.",
+   "grammar": "what I got = اللي وصلني.",
+   "usage": "لما الطلب ييجي غلط.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-4",
+   "en": "The same charge shows up twice on my card.",
+   "ar": "نفس الخصم ظاهر مرتين على الكارت.",
+   "ipa": "/ðə seɪm tʃɑrdʒ ʃoʊz ʌp twaɪs ɑn maɪ kɑrd/",
+   "pron": "charge /tʃɑrdʒ/؛ twice /twaɪs/.",
+   "grammar": "show up = يظهر.",
+   "usage": "مع البنك أو المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-5",
+   "en": "Could you check the delivery status for me?",
+   "ar": "ممكن تبصلي على حالة التوصيل؟",
+   "ipa": "/kʊd ju tʃɛk ðə dɪˈlɪvɚi ˈsteɪtəs fɚ mi/",
+   "pron": "delivery الضغط على LIV؛ status /ˈsteɪtəs/.",
+   "grammar": "could you + فعل للمجاملة.",
+   "usage": "على التليفون.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-6",
+   "en": "The screen came with a scratch on it.",
+   "ar": "الشاشة وصلت وفيها خدش.",
+   "ipa": "/ðə skrin keɪm wɪθ ə skrætʃ ɑn ɪt/",
+   "pron": "scratch فيها /tʃ/؛ screen /skrin/.",
+   "grammar": "came with = وصل ومعاه.",
+   "usage": "استرجاع منتج.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-7",
+   "en": "I've been waiting on hold for twenty minutes.",
+   "ar": "مستني على الخط عشرين دقيقة.",
+   "ipa": "/aɪv bɪn ˈweɪtɪŋ ɑn hoʊld fɚ ˈtwɛnti ˈmɪnɪts/",
+   "pron": "hold /hoʊld/؛ minutes /ˈmɪnɪts/.",
+   "grammar": "have been + ing للمدة.",
+   "usage": "وإنت مستني خدمة العملاء.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-8",
+   "en": "Nobody told me the appointment was cancelled.",
+   "ar": "محدش قالي إن الميعاد اتلغى.",
+   "ipa": "/ˈnoʊbədi toʊld mi ði əˈpɔɪntmənt wəz ˈkænsəld/",
+   "pron": "appointment الضغط على POINT؛ cancelled /ˈkænsəld/.",
+   "grammar": "nobody + فعل مفرد.",
+   "usage": "عيادة أو صيانة.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-9",
+   "en": "I'd like a refund, not a replacement.",
+   "ar": "عايز فلوسي ترجع، مش بديل.",
+   "ipa": "/aɪd laɪk ə ˈrifʌnd nɑt ə rɪˈpleɪsmənt/",
+   "pron": "refund الضغط على F؛ replacement /rɪˈpleɪsmənt/.",
+   "grammar": "I'd like = I would like.",
+   "usage": "قرار استرجاع.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-10",
+   "en": "The work wasn't done properly.",
+   "ar": "الشغل ما اتعملش مظبوط.",
+   "ipa": "/ðə wɝk wəznt dʌn ˈprɑpɚli/",
+   "pron": "properly /ˈprɑpɚli/؛ wasn't /ˈwʌzənt/.",
+   "grammar": "wasn't + التصريف التالت.",
+   "usage": "شغل صيانة.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-11",
+   "en": "Can I speak to someone in charge?",
+   "ar": "ممكن أكلم المسؤول؟",
+   "ipa": "/kæn aɪ spik tə ˈsʌmwʌn ɪn tʃɑrdʒ/",
+   "pron": "in charge بتتلزق /ɪn tʃɑrdʒ/.",
+   "grammar": "in charge = المسؤول.",
+   "usage": "لما تحتاج مدير.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-12",
+   "en": "This is the third time I've called about it.",
+   "ar": "دي تالت مرة أكلم عن نفس الموضوع.",
+   "ipa": "/ðɪs ɪz ðə θɝd taɪm aɪv kɔld əˈbaʊt ɪt/",
+   "pron": "third /θɝd/ فيها /θ/؛ called /kɔld/.",
+   "grammar": "the third time + present perfect.",
+   "usage": "تأكيد الشكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-13",
+   "en": "The noise from upstairs starts at six every morning.",
+   "ar": "الدوشة من فوق بتبدأ ستة الصبح كل يوم.",
+   "ipa": "/ðə nɔɪz frəm ʌpˈstɛrz stɑrts æt sɪks ˈɛvri ˈmɔrnɪŋ/",
+   "pron": "upstairs الضغط على STAIRS؛ noise /nɔɪz/.",
+   "grammar": "every + اسم مفرد.",
+   "usage": "شكوى جيران.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-14",
+   "en": "I asked for no onions, but there were onions.",
+   "ar": "طلبت من غير بصل، وكان فيه بصل.",
+   "ipa": "/aɪ æskt fɚ noʊ ˈʌnjənz bʌt ðɛr wɚ ˈʌnjənz/",
+   "pron": "onions /ˈʌnjənz/؛ asked /æskt/.",
+   "grammar": "ask for + اسم.",
+   "usage": "أوردر أكل.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-15",
+   "en": "The technician never showed up.",
+   "ar": "الفني مجاش خالص.",
+   "ipa": "/ðə tɛkˈnɪʃən ˈnɛvɚ ʃoʊd ʌp/",
+   "pron": "technician /tɛkˈnɪʃən/؛ showed up بتتلزق.",
+   "grammar": "never + past simple.",
+   "usage": "صيانة في البيت.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-16",
+   "en": "I need this fixed by the end of the week.",
+   "ar": "محتاج ده يتصلح قبل آخر الأسبوع.",
+   "ipa": "/aɪ nid ðɪs fɪkst baɪ ði ɛnd əv ðə wik/",
+   "pron": "fixed /fɪkst/؛ week /wik/.",
+   "grammar": "by + وقت = قبل.",
+   "usage": "تحديد مهلة.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-17",
+   "en": "You promised a callback and I never got one.",
+   "ar": "وعدتوني تكلموني ومحدش كلمني.",
+   "ipa": "/ju ˈprɑmɪst ə ˈkɔlbæk ænd aɪ ˈnɛvɚ ɡɑt wʌn/",
+   "pron": "promised /ˈprɑmɪst/؛ callback /ˈkɔlbæk/.",
+   "grammar": "promise + شخص + شيء.",
+   "usage": "وعد متأخر.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-18",
+   "en": "The price on the shelf was different.",
+   "ar": "السعر على الرف كان مختلف.",
+   "ipa": "/ðə praɪs ɑn ðə ʃɛlf wəz ˈdɪfɚənt/",
+   "pron": "shelf /ʃɛlf/؛ different /ˈdɪfɚənt/.",
+   "grammar": "different from / than.",
+   "usage": "فرق سعر.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-19",
+   "en": "It broke after two days of use.",
+   "ar": "خرب بعد يومين استخدام.",
+   "ipa": "/ɪt broʊk ˈæftɚ tu deɪz əv jus/",
+   "pron": "broke /broʊk/؛ use /jus/.",
+   "grammar": "after + مدة.",
+   "usage": "منتج جديد خرب.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-20",
+   "en": "I'd like to cancel the subscription.",
+   "ar": "عايز ألغي الاشتراك.",
+   "ipa": "/aɪd laɪk tə ˈkænsəl ðə səbˈskrɪpʃən/",
+   "pron": "cancel /ˈkænsəl/؛ subscription الضغط على SCRIP.",
+   "grammar": "I'd like to + مصدر.",
+   "usage": "إلغاء خدمة.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-21",
+   "en": "There's a mistake on my bill.",
+   "ar": "فيه غلط في فاتورتي.",
+   "ipa": "/ðɛrz ə mɪˈsteɪk ɑn maɪ bɪl/",
+   "pron": "mistake /mɪˈsteɪk/؛ bill /bɪl/.",
+   "grammar": "there's + مفرد.",
+   "usage": "فاتورة غلط.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-22",
+   "en": "The room wasn't cleaned when we arrived.",
+   "ar": "الأوضة مكانتش نضيفة لما وصلنا.",
+   "ipa": "/ðə rum wəznt ˈklɛn wɛn wi əˈraɪvd/",
+   "pron": "cleaned /klɛnd/؛ arrived /əˈraɪvd/.",
+   "grammar": "when + past simple.",
+   "usage": "شكوى فندق.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-23",
+   "en": "I'm not happy with how this was handled.",
+   "ar": "مش راضي عن طريقة التعامل.",
+   "ipa": "/aɪm nɑt ˈhæpi wɪθ haʊ ðɪs wəz ˈhændəld/",
+   "pron": "handled /ˈhændəld/؛ happy /ˈhæpi/.",
+   "grammar": "how + مبني للمجهول.",
+   "usage": "تقييم خدمة.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-24",
+   "en": "Could you send me that in writing?",
+   "ar": "ممكن تبعتلي ده مكتوب؟",
+   "ipa": "/kʊd ju sɛnd mi ðæt ɪn ˈraɪtɪŋ/",
+   "pron": "writing /ˈraɪtɪŋ/ فيها /t/.",
+   "grammar": "send + شخص + شيء.",
+   "usage": "توثيق الشكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-25",
+   "en": "The app keeps crashing when I open it.",
+   "ar": "الأبلكيشن بيقفل كل ما أفتحه.",
+   "ipa": "/ði æp kips ˈkræʃɪŋ wɛn aɪ ˈoʊpən ɪt/",
+   "pron": "crashing /ˈkræʃɪŋ/؛ app /æp/.",
+   "grammar": "keep + ing = بيفضل.",
+   "usage": "مشكلة تقنية.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-26",
+   "en": "I waited an hour and nobody came.",
+   "ar": "استنيت ساعة ومحدش جه.",
+   "ipa": "/aɪ weɪtɪd ən aʊɚ ænd ˈnoʊbədi keɪm/",
+   "pron": "waited /ˈweɪtɪd/؛ hour /aʊɚ/.",
+   "grammar": "wait + مدة.",
+   "usage": "ميعاد ضاع.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-27",
+   "en": "That's not what we agreed on.",
+   "ar": "ده مش اللي اتفقنا عليه.",
+   "ipa": "/ðæts nɑt wʌt wi əˈɡrid ɑn/",
+   "pron": "agreed /əˈɡrid/؛ agreed on بتتلزق.",
+   "grammar": "agree on = يتفق على.",
+   "usage": "اتفاق مش واضح.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-28",
+   "en": "I'd like to return it and get my money back.",
+   "ar": "عايز أرجّعه وأخد فلوسي.",
+   "ipa": "/aɪd laɪk tə rɪˈtɝn ɪt ænd ɡɛt maɪ ˈmʌni bæk/",
+   "pron": "return /rɪˈtɝn/؛ money /ˈmʌni/.",
+   "grammar": "get my money back = استرجاع.",
+   "usage": "استرجاع فلوس.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-29",
+   "en": "The delivery driver left it outside the gate.",
+   "ar": "السواق سابها بره البوابة.",
+   "ipa": "/ðə dɪˈlɪvɚi ˈdraɪvɚ lɛft ɪt aʊtˈsaɪd ðə ɡeɪt/",
+   "pron": "driver /ˈdraɪvɚ/؛ gate /ɡeɪt/.",
+   "grammar": "leave + شيء + مكان.",
+   "usage": "توصيل سيء.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-30",
+   "en": "Please make sure it doesn't happen again.",
+   "ar": "خلّي بالك ما يتكررش تاني.",
+   "ipa": "/pliz meɪk ʃʊr ɪt ˈdʌzənt ˈhæpən əˈɡɛn/",
+   "pron": "make sure بتتلزق؛ again /əˈɡɛn/.",
+   "grammar": "make sure + جملة.",
+   "usage": "طلب عدم التكرار.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-31",
+   "en": "I've sent three emails and got no answer.",
+   "ar": "بعت تلات إيميلات ومفيش رد.",
+   "ipa": "/aɪv sɛnt θri ˈimeɪlz ænd ɡɑt noʊ ˈænsɚ/",
+   "pron": "emails /ˈimeɪlz/؛ answer /ˈænsɚ/.",
+   "grammar": "present perfect + got.",
+   "usage": "متابعة شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-32",
+   "en": "The seat was broken on the flight.",
+   "ar": "الكرسي كان مكسور في الطيارة.",
+   "ipa": "/ðə sit wəz ˈbroʊkən ɑn ðə flaɪt/",
+   "pron": "flight /flaɪt/؛ seat /sit/.",
+   "grammar": "on + وسيلة مواصلات.",
+   "usage": "شكوى طيران.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-33",
+   "en": "I was overcharged for the extra bag.",
+   "ar": "اتاخد مني أكتر من حق الشنطة الزيادة.",
+   "ipa": "/aɪ wəz ˌoʊvɚˈtʃɑrdʒd fɚ ði ˈɛkstrə bæɡ/",
+   "pron": "overcharged /ˌoʊvɚˈtʃɑrdʒd/ الضغط على CHARGED.",
+   "grammar": "over + فعل = زيادة.",
+   "usage": "رسوم زيادة.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-34",
+   "en": "Can you give me a new delivery date?",
+   "ar": "ممكن تقولي ميعاد توصيل جديد؟",
+   "ipa": "/kæn ju ɡɪv mi ə nu dɪˈlɪvɚi deɪt/",
+   "pron": "delivery /dɪˈlɪvɚi/؛ date /deɪt/.",
+   "grammar": "a new + اسم.",
+   "usage": "إعادة جدولة.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-35",
+   "en": "The manager was rude to me.",
+   "ar": "المدير اتعامل معايا بجفاء.",
+   "ipa": "/ðə ˈmænɪdʒɚ wəz rud tə mi/",
+   "pron": "manager /ˈmænɪdʒɚ/؛ rude /rud/.",
+   "grammar": "was rude to = اتعامل بجفاء.",
+   "usage": "شكوى على موظف.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-36",
+   "en": "I'd rather have a credit than a refund.",
+   "ar": "أفضل يكون ليّا رصيد بدل ما ترجعوا الفلوس.",
+   "ipa": "/aɪd ˈræðɚ hæv ə ˈkrɛdɪt ðæn ə ˈrifʌnd/",
+   "pron": "rather /ˈræðɚ/ فيها /ð/؛ credit /ˈkrɛdɪt/.",
+   "grammar": "I'd rather + مصدر من غير to.",
+   "usage": "خيار التعويض.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-37",
+   "en": "It's not fair to charge me for that.",
+   "ar": "مش منطقي تخصم مني على ده.",
+   "ipa": "/ɪts nɑt fɛr tə tʃɑrdʒ mi fɚ ðæt/",
+   "pron": "fair /fɛr/؛ charge /tʃɑrdʒ/.",
+   "grammar": "it's not fair to + مصدر.",
+   "usage": "اعتراض على خصم.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-38",
+   "en": "I'm still waiting for the repair.",
+   "ar": "لسه مستني التصليح.",
+   "ipa": "/aɪm stɪl ˈweɪtɪŋ fɚ ðə rɪˈpɛr/",
+   "pron": "repair /rɪˈpɛr/؛ still /stɪl/.",
+   "grammar": "still + present continuous.",
+   "usage": "متابعة تصليح.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-39",
+   "en": "Let's find a solution that works for both of us.",
+   "ar": "خلينا نلاقي حل يرضي الطرفين.",
+   "ipa": "/lɛts faɪnd ə səˈluʃən ðæt wɝks fɚ boʊθ əv ʌs/",
+   "pron": "solution /səˈluʃən/؛ both /boʊθ/.",
+   "grammar": "that works for = يناسب.",
+   "usage": "حل وسط.",
+   "level": "B1"
+  },
+  {
+   "id": "cp-b1-40",
+   "en": "Thanks for sorting it out so quickly.",
+   "ar": "شكراً إنك خلصت الموضوع بسرعة.",
+   "ipa": "/θæŋks fɚ ˈsɔrtɪŋ ɪt aʊt soʊ ˈkwɪkli/",
+   "pron": "sorting out بتتلزق؛ quickly /ˈkwɪkli/.",
+   "grammar": "thanks for + ing.",
+   "usage": "شكر بعد الحل.",
+   "level": "B1"
+  }
+ ]
+}

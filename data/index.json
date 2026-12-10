@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2030,
+  "total": 2070,
   "topics": [
     {
       "id": "greetings",
@@ -189,11 +189,11 @@
       "titleEn": "Complaints and problems",
       "icon": "😤",
       "file": "data/complaints.json",
-      "count": 65,
+      "count": 105,
       "levels": {
         "A2": 27,
         "A1": 15,
-        "B1": 18,
+        "B1": 58,
         "B2": 5
       }
     },
