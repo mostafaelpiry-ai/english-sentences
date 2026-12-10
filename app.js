@@ -274,9 +274,14 @@ async function loadAudioIndex() {
     if (!state.settings.appVoice && data.default) state.settings.appVoice = data.default;
   } catch (e) { state.audio.voices = []; }
 }
+function setMouthTalking(on) {
+  const list = document.querySelectorAll('.mouth');
+  for (let i = 0; i < list.length; i++) list[i].classList.toggle('talking', !!on);
+}
 function playClip(url, text, btn, rate) {
   const a = audioEl();
   try { a.pause(); } catch (e) {}
+  setMouthTalking(false);
   a.onended = a.onerror = null;
   a.src = url;
   a.playbackRate = Math.min(2, Math.max(0.5, rate || state.settings.rate || 1));
@@ -286,12 +291,15 @@ function playClip(url, text, btn, rate) {
   const fail = () => {
     if (failed) return;
     failed = true;
+    setMouthTalking(false);
     if (btn) btn.classList.remove('on');
     a.onerror = null;
     if (text) speakDevice(text, btn, rate); // الملف مش موجود أو الشبكة قطعت
   };
-  a.onended = () => { if (btn) btn.classList.remove('on'); };
+  a.onended = () => { if (btn) btn.classList.remove('on'); setMouthTalking(false); };
   a.onerror = fail;
+  a.onpause = () => setMouthTalking(false);
+  setMouthTalking(true);
   const p = a.play();
   if (p && p.catch) p.catch(fail);
 }
@@ -311,10 +319,9 @@ function speakDevice(text, btn, rate) {
     if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = 'en-US'; }
     u.rate = rate || state.settings.rate;
     u.pitch = 1;
-    if (btn) {
-      btn.classList.add('on');
-      u.onend = u.onerror = () => btn.classList.remove('on');
-    }
+    if (btn) btn.classList.add('on');
+    u.onstart = () => setMouthTalking(true);
+    u.onend = u.onerror = () => { setMouthTalking(false); if (btn) btn.classList.remove('on'); };
     window.speechSynthesis.speak(u);
   } catch (e) { /* device refused speech */ }
 }
@@ -625,7 +632,20 @@ function visibleTopics() {
 }
 function renderHomeCounts() {
   const grid = $('#topicGrid');
-  if (grid) grid.innerHTML = visibleTopics().map(topicCard).join('');
+  if (grid) {
+    grid.innerHTML = visibleTopics().map(topicCard).join('');
+    if (!grid.dataset.tapBound) {
+      grid.dataset.tapBound = '1';
+      grid.addEventListener('pointerdown', (e) => {
+        const t = e.target.closest('.topic');
+        if (!t) return;
+        t.classList.remove('tapped');
+        void t.offsetWidth;
+        t.classList.add('tapped');
+        setTimeout(() => t.classList.remove('tapped'), 460);
+      });
+    }
+  }
   const l = $('#learnedN'), tt = $('#totalN'), p = $('#pctN'), b = $('#barFill');
   if (l && tt && p && b) {
     const total = totalCount(), learned = state.learned.size;
