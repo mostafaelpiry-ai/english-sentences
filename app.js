@@ -2459,6 +2459,41 @@ function renderMistakes() {
     location.hash = '#/review';
   };
 }
+/* ---------- املأ الفراغ (cloze) ---------- */
+const CLOZE_STOP = new Set(("a an the and or but if so to of in on at for with from by as is am are was were be been being it its this that these those " +
+  "i you he she we they me him her us them my your his our their do does did not no yes there here what who how when where why which " +
+  "will would can could should may might must have has had i'm i'd i'll i've you're we're they're he's she's it's that's there's let's " +
+  "don't doesn't didn't can't won't isn't aren't wasn't weren't very just also too than then now some any all one two three").split(' '));
+function makeCloze(s) {
+  const tokens = String(s.en).match(/[A-Za-z][A-Za-z'’-]*/g) || [];
+  let best = null;
+  for (const w of tokens) {
+    const n = normWord(w);
+    if (!n || n.length < 3 || CLOZE_STOP.has(n)) continue;
+    if (!best || n.length > best.n.length) best = { w, n };
+  }
+  if (!best) return null;
+  const safe = best.w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const gapped = String(s.en).replace(new RegExp(`\\b${safe}\\b`), '____');
+  return { word: best.w, norm: best.n, gapped };
+}
+function clozeDistractors(answer) {
+  const pool = [];
+  for (const s of allSentences()) {
+    for (const w of (String(s.en).match(/[A-Za-z][A-Za-z'’-]*/g) || [])) {
+      const n = normWord(w);
+      if (n.length < 3 || n === answer || CLOZE_STOP.has(n)) continue;
+      if (Math.abs(n.length - answer.length) > 2) continue;
+      pool.push(w);
+    }
+  }
+  const uniq = [...new Set(pool)];
+  return shuffle(uniq).slice(0, 3);
+}
+function clozeSentenceHTML(s, word) {
+  const safe = String(word).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return esc(s.en).replace(new RegExp(`\\b${safe}\\b`, 'i'), '<b>$&</b>');
+}
 /* ---------- طبقة الكلمات ---------- */
 const POS_AR = { n: 'اسم', v: 'فعل', adj: 'صفة', adv: 'ظرف', pron: 'ضمير', prep: 'حرف جر', det: 'أداة', conj: 'رابط', aux: 'فعل مساعد', num: 'رقم', int: 'تعبير' };
 let wordsCache = null;
@@ -2995,7 +3030,12 @@ async function practicePool() {
 async function pickPracticeItem() {
   const pool = await practicePool();
   if (!pool.length) { state.practice.item = null; return null; }
-  const s = pool[Math.floor(Math.random() * pool.length)];
+  let s = pool[Math.floor(Math.random() * pool.length)];
+  if (state.practice.mode === 'cloze') {
+    // الفراغ محتاج جملة فيها كلمة محتوى؛ نختار من الجمل الصالحة بس
+    const ok = pool.filter(x => makeCloze(x));
+    if (ok.length) s = ok[Math.floor(Math.random() * ok.length)];
+  }
   const item = { id: s.id, mode: state.practice.mode, answered: false, correct: null, chosen: null, typed: '', result: null };
   if (item.mode === 'listen') {
     const sameTopic = allSentences().filter(x => x.topic === s.topic && x.id !== s.id);
@@ -3004,6 +3044,12 @@ async function pickPracticeItem() {
     item.choices = shuffle([{ id: s.id, ar: s.ar }, ...others.map(o => ({ id: o.id, ar: o.ar }))]);
   }
   if (item.mode === 'order') item.words = shuffle(wordsOf(s.en));
+  if (item.mode === 'cloze') {
+    item.cloze = makeCloze(s);
+    item.listen = !!state.practice.clozeListen;
+    item.choices = item.cloze ? shuffle([item.cloze.word, ...clozeDistractors(item.cloze.norm)]) : [];
+    if (!item.cloze) { item.mode = 'write'; }
+  }
   state.practice.item = item;
   return item;
 }
@@ -3038,6 +3084,22 @@ async function renderPractice() {
         ${item.words.map((w, i) => `<button class="word${(item.chosen || []).includes(w + '§' + i) ? ' used' : ''}" data-word="${i}">${esc(w)}</button>`).join('')}
       </div>
       <button class="btn full" id="checkOrder">تحقق</button>`;
+  } else if (item.mode === 'cloze') {
+    const c = item.cloze;
+    const optCls = (w) => 'option' + (item.answered && normWord(w) === c.norm ? ' correct' : '') + (item.answered && item.chosen === w && normWord(w) !== c.norm ? ' wrong' : '');
+    body = `
+      <p class="sticky-note">${item.listen ? 'اسمع الجملة واختار الكلمة الناقصة.' : 'اختار الكلمة اللي تكمّل الجملة.'}</p>
+      <div class="chips">
+        <button class="chip${item.listen ? '' : ' on'}" data-cloze-mode="read">قراءة</button>
+        <button class="chip${item.listen ? ' on' : ''}" data-cloze-mode="listen">سمع</button>
+      </div>
+      ${item.listen
+        ? `<button class="btn inst-btn" id="clozePlay" ${state.englishVoice ? '' : 'disabled'}>🔊 اسمع الجملة</button>`
+        : `<p class="cloze-line" dir="ltr">${esc(c.gapped)}</p>
+           <p class="cloze-ar">${esc(s.ar)}</p>`}
+      <div class="options">
+        ${item.choices.map(w => `<button class="${optCls(w)}" data-cloze-word="${esc(w)}" dir="ltr">${esc(w)}</button>`).join('')}
+      </div>`;
   } else {
     body = `
       <p class="sticky-note">اكتب الجملة بالإنجليزي.</p>
@@ -3050,7 +3112,7 @@ async function renderPractice() {
        <div class="sheet-actions"><button class="btn" id="nextPractice">اللي بعدها ›</button></div>`
     : '';
   main.innerHTML = `
-    <div class="chips">${modeChip('listen', 'اسمع واختار')}${modeChip('order', 'رتّب الكلمات')}${modeChip('write', 'اكتبها')}</div>
+    <div class="chips">${modeChip('listen', 'اسمع واختار')}${modeChip('order', 'رتّب الكلمات')}${modeChip('write', 'اكتبها')}${modeChip('cloze', 'فراغ')}</div>
     <div class="chips"><a class="chip pron-chip" href="#/pron">🎤 تدريب النطق</a><a class="chip pron-chip" href="#/fast">🏃 الكلام السريع</a></div>
     <div class="chips">${srcChip('review', 'من المراجعة')}${srcChip('fav', 'من المفضلة')}</div>
     ${body}
@@ -3075,6 +3137,25 @@ async function renderPractice() {
       if (!item.correct) logError({ id: item.id, mode: 'listen', given: (findSentence(picked) || {}).en || '', correct: s.en });
       renderPractice();
     });
+  } else if (item.mode === 'cloze') {
+    document.querySelectorAll('[data-cloze-mode]').forEach(b => b.onclick = () => {
+      state.practice.clozeListen = b.dataset.clozeMode === 'listen';
+      item.listen = state.practice.clozeListen;
+      renderPractice();
+    });
+    const play = $('#clozePlay');
+    if (play) play.onclick = () => speak(s.en, play);
+    document.querySelectorAll('[data-cloze-word]').forEach(btn => btn.onclick = () => {
+      if (item.answered) return;
+      const picked = btn.dataset.clozeWord;
+      item.answered = true; item.chosen = picked;
+      item.correct = normWord(picked) === item.cloze.norm;
+      item.result = `<p class="cloze-line" dir="ltr">${clozeSentenceHTML(s, item.cloze.word)}</p><p class="cloze-ar">${esc(s.ar)}</p>`;
+      rateSentence(item.id, item.correct ? 'know' : 'forgot', false);
+      if (!item.correct) logError({ id: item.id, mode: 'cloze', given: picked, correct: item.cloze.word });
+      renderPractice();
+    });
+    if (item.listen && !item.answered) setTimeout(() => { const b = $('#clozePlay'); if (b) b.click(); }, 400);
   } else if (item.mode === 'order') {
     item.chosen = item.chosen || [];
     document.querySelectorAll('[data-word]').forEach(btn => btn.onclick = () => {
