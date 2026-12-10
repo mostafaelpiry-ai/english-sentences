@@ -12,7 +12,7 @@ const state = {
   order: [],         // topic ids in display order
   fav: new Set(),
   learned: new Set(),
-  settings: { voiceURI: '', rate: 1, newPerDay: 10, reverse: false },
+  settings: { voiceURI: '', rate: 1, newPerDay: 10, reverse: false, level: 'all' },
   srs: {},           // sentenceId -> {box, due, seen, lapses}
   streak: {},        // {current, best, lastDay, todayCount, goal}
   voices: [],
@@ -56,6 +56,7 @@ function loadStorage() {
       if (typeof s.rate === 'number') state.settings.rate = Math.min(1.3, Math.max(0.5, s.rate));
       if (typeof s.newPerDay === 'number') state.settings.newPerDay = Math.min(50, Math.max(1, Math.round(s.newPerDay)));
       if (typeof s.reverse === 'boolean') state.settings.reverse = s.reverse;
+      if (typeof s.level === 'string' && ['all', 'A1', 'A2', 'B1', 'B2'].includes(s.level)) state.settings.level = s.level;
     }
   } catch (e) { /* ignore corrupt storage */ }
 }
@@ -92,6 +93,17 @@ function totalCount() {
 }
 function loadedCount() {
   return state.order.reduce((n, id) => n + (state.topics[id] ? state.topics[id].sentences.length : 0), 0);
+}
+function levelMatch(s) {
+  const lvl = state.settings.level;
+  return !lvl || lvl === 'all' || s.level === lvl;
+}
+function topicVisibleCount(t) {
+  const lvl = state.settings.level;
+  if (!lvl || lvl === 'all') return state.topics[t.id] ? state.topics[t.id].sentences.length : (t.count || 0);
+  const data = state.topics[t.id];
+  if (data) return data.sentences.filter(levelMatch).length;
+  return (t.levels && t.levels[lvl]) || 0;
 }
 function learnedIn(topicId) {
   const t = state.topics[topicId];
@@ -274,8 +286,8 @@ function renderHome() {
     <div class="searchbox">
       <input id="homeSearch" type="search" inputmode="search" placeholder="دوّر بجملة إنجليزي أو عربي…" aria-label="بحث">
     </div>
-    <h2 class="sec">المواضيع (${state.index.length})</h2>
-    <div class="topics" id="topicGrid">${state.index.map(topicCard).join('')}</div>
+    <h2 class="sec">المواضيع (${visibleTopics().length})</h2>
+    <div class="topics" id="topicGrid">${visibleTopics().map(topicCard).join('')}</div>
     <p class="sticky-note">اضغط على أي موضوع تشوف جمله. علامة ✓ معناها اتعلمتها، والنجمة تحفظها في المفضلة.</p>
   `;
   const s = $('#homeSearch');
@@ -286,7 +298,7 @@ function renderHome() {
 }
 let pendingSearch = '';
 function topicCard(t) {
-  const n = state.topics[t.id] ? state.topics[t.id].sentences.length : (t.count || 0);
+  const n = topicVisibleCount(t);
   const d = learnedIn(t.id);
   const pct = n ? Math.round((d / n) * 100) : 0;
   return `<a class="topic" href="#/topic/${encodeURIComponent(t.id)}">
@@ -296,9 +308,12 @@ function topicCard(t) {
     <span class="count">${n} جملة${d ? ` · <span class="done">اتعلمت ${d}</span>` : ''}</span>
   </a>`;
 }
+function visibleTopics() {
+  return state.index.filter(t => topicVisibleCount(t) > 0);
+}
 function renderHomeCounts() {
   const grid = $('#topicGrid');
-  if (grid) grid.innerHTML = state.index.map(topicCard).join('');
+  if (grid) grid.innerHTML = visibleTopics().map(topicCard).join('');
   const l = $('#learnedN'), tt = $('#totalN'), p = $('#pctN'), b = $('#barFill');
   if (l && tt && p && b) {
     const total = totalCount(), learned = state.learned.size;
@@ -320,8 +335,10 @@ async function renderTopic(id) {
   if (!meta) { location.hash = '#/'; return; }
   setTab('');
   const data = state.topics[id] || await loadTopic(id);
-  setHeader(meta.title, `${data.sentences.length} جملة · ${learnedIn(id)} اتعلمتها`, true);
-  main.innerHTML = `<div id="sentList">${data.sentences.map(s => sentenceCard(s, id)).join('') || '<div class="empty">الموضوع ده لسه فاضي.</div>'}</div>`;
+  const list = data.sentences.filter(levelMatch);
+  setHeader(meta.title, `${list.length} جملة · ${learnedIn(id)} اتعلمتها`, true);
+  main.innerHTML = `<div id="sentList">${list.map(s => sentenceCard(s, id)).join('') ||
+    '<div class="empty"><span class="big">🔎</span>مفيش جمل بالمستوى ده في الموضوع ده.</div>'}</div>`;
   wireSentenceCards();
 }
 
@@ -351,7 +368,7 @@ function sentenceCard(s, topicId) {
         <span class="mic-hint">جرّب تنطقها</span>
       </div>
       <div class="mic-result"></div>` : ''}
-      <span class="tag">${esc(topicTitle(topicId) || '')}</span>
+      <span class="tag">${esc(topicTitle(topicId) || '')}</span>${s.level ? ` <span class="tag lvl">${esc(s.level)}</span>` : ''}
     </div>
   </article>`;
 }
@@ -562,7 +579,7 @@ function buildReviewQueue() {
   const t = todayKey();
   const all = allSentences();
   const due = all.filter(s => state.srs[s.id] && (state.srs[s.id].due || t) <= t).map(s => s.id);
-  const fresh = all.filter(s => !state.srs[s.id]).map(s => s.id);
+  const fresh = all.filter(s => !state.srs[s.id] && levelMatch(s)).map(s => s.id);
   const cap = Math.max(1, state.settings.newPerDay || 10);
   return [...shuffle(due), ...shuffle(fresh).slice(0, cap)];
 }
@@ -825,10 +842,10 @@ function normSentence(str) { return wordsOf(str).map(normWord).filter(Boolean).j
 
 function practicePool() {
   const all = allSentences();
-  if (state.practice.source === 'fav') return all.filter(s => state.fav.has(s.id));
+  if (state.practice.source === 'fav') return all.filter(s => state.fav.has(s.id) && levelMatch(s));
   const ids = buildReviewQueue();
   const pool = ids.map(id => findSentence(id)).filter(Boolean);
-  return pool.length ? pool : all.filter(s => !state.learned.has(s.id));
+  return pool.length ? pool : all.filter(s => !state.learned.has(s.id) && levelMatch(s));
 }
 function pickPracticeItem() {
   const pool = practicePool();
@@ -965,6 +982,7 @@ function wireSettings() {
     $('#newPerDay').value = state.settings.newPerDay;
     $('#reverseMode').checked = !!state.settings.reverse;
     $('#goalInput').value = state.streak.goal || 10;
+    $('#levelSelect').value = state.settings.level || 'all';
     $('#rateVal').textContent = state.settings.rate.toFixed(1) + '×';
     $('#voiceHint').textContent = state.englishVoice
       ? 'النطق بيجي من صوت الجهاز نفسه، مفيش ملفات صوت. لو الصوت مش عاجبك جرّب صوت تاني.'
@@ -973,6 +991,13 @@ function wireSettings() {
   $('#closeSettings').onclick = () => { $('#settingsSheet').hidden = true; };
   $('#settingsSheet').addEventListener('click', (e) => { if (e.target.id === 'settingsSheet') $('#settingsSheet').hidden = true; });
   $('#voiceSelect').onchange = (e) => { state.settings.voiceURI = e.target.value; saveSettings(); };
+  $('#levelSelect').onchange = (e) => {
+    state.settings.level = e.target.value;
+    saveSettings();
+    state.review.queue = [];
+    state.practice.item = null;
+    render();
+  };
   $('#goalInput').onchange = (e) => {
     const n = parseInt(e.target.value, 10);
     state.streak.goal = Number.isFinite(n) ? Math.min(100, Math.max(1, n)) : 10;

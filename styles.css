@@ -251,3 +251,6 @@ input[type=range]{accent-color:var(--accent)}
 .goal-bar{height:6px;margin-top:6px}
 
 .btn.full{width:100%;flex:0 0 auto}
+
+/* ---------- شارة المستوى ---------- */
+.tag.lvl{color:var(--accent);border-color:#1d8f6a;font-weight:700;direction:ltr}
