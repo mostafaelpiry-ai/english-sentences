@@ -130,5 +130,21 @@
   "src": "image-a52b79da.jpg",
   "mouth": null,
   "eyes": null
+ },
+ "zoe": {
+  "base": "img/cast/zoe.png",
+  "w": 415,
+  "h": 865,
+  "src": "image-5a1d13c3.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "youssef": {
+  "base": "img/cast/youssef.png",
+  "w": 400,
+  "h": 876,
+  "src": "image-92399733.jpg",
+  "mouth": null,
+  "eyes": null
  }
 }
