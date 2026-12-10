@@ -386,3 +386,20 @@ input[type=range]{accent-color:var(--accent)}
 .lesson-nav{display:flex;gap:8px;margin-top:18px}
 .lesson-nav .btn{flex:1;font-size:13px}
 .q-n{display:inline-block;min-width:19px;height:19px;line-height:19px;text-align:center;border-radius:7px;background:#0a1016;border:1px solid var(--line);color:var(--muted);font-size:11px;margin-inline-end:6px;vertical-align:1px}
+/* ---------- جمل من عندي ---------- */
+.mine-hero{background:#12202b;border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-bottom:10px}
+.mine-hero p{margin:0;font-size:13px;line-height:1.7;color:#cbd8e5}
+.mine-actions{display:flex;gap:8px;margin-bottom:12px}
+.mine-actions .btn{flex:1;text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px}
+.form-card .field{display:block;margin-bottom:12px}
+.form-card .field span{display:block;font-size:12.5px;color:var(--muted);margin-bottom:5px}
+.form-card textarea,.form-card input,.form-card select{width:100%;background:#0a1016;border:1px solid var(--line);border-radius:11px;color:var(--txt);padding:11px 12px;font-family:inherit;font-size:14.5px;line-height:1.6}
+.form-card textarea{resize:vertical}
+.form-more{margin-bottom:10px}
+.form-more summary{cursor:pointer;font-size:13px;color:var(--accent);padding:6px 0;list-style:none}
+.form-more summary::-webkit-details-marker{display:none}
+.form-err{background:#2a1515;border:1px solid #7a2626;color:#ffd0c2;border-radius:11px;padding:10px 12px;font-size:13px;line-height:1.6;margin:0 0 10px}
+.tag.mine{background:#12352a;border:1px solid #1d8f6a;color:#8ff0c4}
+.mini.del{font-size:14px}
+.copy-link{display:inline-block;margin-top:8px}
