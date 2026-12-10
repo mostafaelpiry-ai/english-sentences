@@ -505,3 +505,21 @@ input[type=range]{accent-color:var(--accent)}
 .ch-week{display:flex;align-items:center;gap:7px;font-size:11px;color:var(--muted);margin-top:6px}
 .ch-week-bar{flex:1;height:5px;background:#0a1016;border-radius:99px;overflow:hidden;display:block;max-width:110px}
 .ch-week-bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+/* ---------- لوحة التقدّم ---------- */
+.goal-box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;margin-bottom:12px}
+.goal-line{margin:0 0 8px;font-size:13px;line-height:1.8;color:#cbd8e5}
+.goal-line b{color:var(--accent)}
+.goal-form{display:flex;flex-direction:column;gap:8px}
+.goal-form input{width:100%;background:#0a1016;border:1px solid var(--line);border-radius:11px;color:var(--txt);padding:11px 12px;font-family:inherit;font-size:14px}
+.stat-list{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}
+.stat-row{display:flex;align-items:center;gap:9px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:12.5px;color:var(--muted)}
+.stat-name{min-width:82px;color:var(--txt);font-size:13px}
+.stat-bar{flex:1;height:7px;background:#0a1016;border-radius:99px;overflow:hidden;display:block}
+.stat-bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.stat-row b{color:var(--accent);font-size:13px;min-width:38px;text-align:left}
+.stat-sub{font-size:11px}
+.stat-go{font-size:11.5px;color:var(--accent);text-decoration:none;margin-inline-start:auto}
+.spark{display:flex;align-items:flex-end;gap:4px;height:64px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px;margin-bottom:12px}
+.spark-col{flex:1;height:100%;display:flex;align-items:flex-end;background:#0a1016;border-radius:5px;overflow:hidden}
+.spark-col i{display:block;width:100%;background:var(--accent);border-radius:5px;min-height:2px}
+.goal-line.soft{color:var(--muted);font-size:12px;line-height:1.8;border-top:1px dashed var(--line);padding-top:9px}

@@ -4,7 +4,7 @@
 const LS = {
   fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
   srs: 'eng6k.srs', streak: 'eng6k.streak', interview: 'eng6k.interview',
-  grammar: 'eng6k.grammar', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge',
+  grammar: 'eng6k.grammar', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge', stats: 'eng6k.stats', goal: 'eng6k.goal',
 };
 
 const state = {
@@ -36,6 +36,8 @@ const state = {
   review: { queue: [], i: 0, revealed: false },
   practice: { mode: 'listen', source: 'review', item: null, challenge: null },
   challenge: { day: '', best: 0, last: null, history: [], week: { start: '', count: 0, goal: 30 } },
+  stats: { modes: {}, days: {} },
+  goal: { date: '', label: '', daily: 0 },
   expanded: new Set(),
 };
 
@@ -83,6 +85,8 @@ function loadStorage() {
     const mine = JSON.parse(localStorage.getItem(LS.mine) || '[]');
     if (Array.isArray(mine)) state.mine = mine.filter(x => x && typeof x === 'object' && typeof x.en === 'string' && typeof x.ar === 'string' && typeof x.id === 'string').map(x => ({ ...x, source: 'mine' }));
     chLoad();
+    stLoad();
+    goalLoad();
     const errs = JSON.parse(localStorage.getItem(LS.errors) || '[]');
     if (Array.isArray(errs)) state.errors = errs.filter(e => e && typeof e === 'object' && typeof e.mode === 'string').slice(0, ERR_CAP);
     const pr = JSON.parse(localStorage.getItem(LS.pron) || '{}');
@@ -419,6 +423,7 @@ function render() {
   if (view === 'fast') return renderFastRoute(parts.slice(1));
   if (view === 'mistakes') return renderMistakes();
   if (view === 'challenge') return renderChallenge();
+  if (view === 'stats') return renderStats();
   if (view === 'install') return renderInstall();
   return renderHome();
 }
@@ -449,6 +454,7 @@ function renderHome() {
     <div class="topics" id="topicGrid">${visibleTopics().map(topicCard).join('')}</div>
     ${mineHomeCard()}
     ${grammarHomeCard()}
+    ${goalHomeCard()}
     ${chHomeCard()}
     ${mistakesHomeCard()}
     <a class="gram-card" href="#/fast/glossary">
@@ -921,6 +927,7 @@ async function renderReview() {
   if (revealBtn) revealBtn.onclick = () => { state.review.revealed = true; renderReview(); };
   const rate = (kind) => {
     rateSentence(id, kind);
+    bumpMode('review', kind !== 'forgot');
     state.review.queue.shift();
     state.review.revealed = false;
     renderReview();
@@ -2463,6 +2470,165 @@ function renderMistakes() {
     location.hash = '#/review';
   };
 }
+/* ---------- خطة الهدف ولوحة التقدّم ---------- */
+const ST_MODE_AR = { review: 'مراجعة', listen: 'سمع', order: 'ترتيب', write: 'كتابة', cloze: 'فراغ', pron: 'نطق', fast: 'سريع' };
+function stLoad() {
+  try {
+    const d = JSON.parse(localStorage.getItem(LS.stats) || '{}') || {};
+    state.stats = {
+      modes: d.modes && typeof d.modes === 'object' ? d.modes : {},
+      days: d.days && typeof d.days === 'object' ? d.days : {},
+    };
+  } catch (e) { state.stats = { modes: {}, days: {} }; }
+}
+function stSave() { localStorage.setItem(LS.stats, JSON.stringify(state.stats)); }
+function bumpMode(mode, ok) {
+  if (!mode) return;
+  const m = state.stats.modes[mode] || { r: 0, w: 0 };
+  if (ok) m.r += 1; else m.w += 1;
+  state.stats.modes[mode] = m;
+  const t = todayKey();
+  const d = state.stats.days[t] || { r: 0, w: 0 };
+  if (ok) d.r += 1; else d.w += 1;
+  state.stats.days[t] = d;
+  stSave();
+}
+function goalLoad() {
+  try {
+    const g = JSON.parse(localStorage.getItem(LS.goal) || '{}') || {};
+    state.goal = { date: typeof g.date === 'string' ? g.date : '', label: typeof g.label === 'string' ? g.label : '', daily: Number(g.daily) || 0 };
+  } catch (e) { state.goal = { date: '', label: '', daily: 0 }; }
+}
+function goalSave() { localStorage.setItem(LS.goal, JSON.stringify(state.goal)); }
+function goalDaysLeft() {
+  if (!state.goal.date) return 0;
+  return Math.max(0, daysBetween(todayKey(), state.goal.date));
+}
+function goalPerDay() {
+  const left = Math.max(0, totalCount() - state.learned.size);
+  const days = goalDaysLeft();
+  if (!days) return 0;
+  return Math.ceil(left / days);
+}
+function goalHomeCard() {
+  const g = state.goal;
+  if (!g.date) {
+    return `<a class="gram-card" href="#/stats">
+      <span class="gc-icon">📅</span>
+      <span class="gc-body">
+        <span class="gc-title">حدّد هدفك</span>
+        <span class="gc-sub">لو وراك مقابلة أو ميعاد، قولّي التاريخ وأنا أحسبلك كل يوم كام جملة</span>
+      </span>
+      <span class="gc-arrow">›</span>
+    </a>`;
+  }
+  const days = goalDaysLeft();
+  const per = goalPerDay();
+  const left = Math.max(0, totalCount() - state.learned.size);
+  return `<a class="gram-card" href="#/stats">
+    <span class="gc-icon">📅</span>
+    <span class="gc-body">
+      <span class="gc-title">${esc(g.label || 'هدفك')} — فاضل ${days} يوم</span>
+      <span class="gc-sub">${left ? `عايز ${per} جملة في اليوم عشان تخلص الـ${left} الباقيين قبل ${esc(g.date)}` : 'خلصت كل الجمل. زوّد جمل جديدة من عندك!'}</span>
+    </span>
+    <span class="gc-arrow">›</span>
+  </a>`;
+}
+function retentionBuckets() {
+  const b = { 'أقل من يوم': 0, '1–3 أيام': 0, '3–7 أيام': 0, 'أسبوع–3 أسابيع': 0, 'أكتر من 3 أسابيع': 0 };
+  for (const [id, raw] of Object.entries(state.srs)) {
+    const e = srsNormalize(raw);
+    if (!e) continue;
+    if (e.suspended) continue;
+    const s = e.s || 0;
+    if (s < 1) b['أقل من يوم'] += 1;
+    else if (s < 3) b['1–3 أيام'] += 1;
+    else if (s < 7) b['3–7 أيام'] += 1;
+    else if (s < 21) b['أسبوع–3 أسابيع'] += 1;
+    else b['أكتر من 3 أسابيع'] += 1;
+  }
+  return b;
+}
+function weakTopics() {
+  const byTopic = {};
+  for (const e of state.errors) {
+    if (!e.id) continue;
+    const s = findSentence(e.id);
+    if (!s) continue;
+    byTopic[s.topic] = (byTopic[s.topic] || 0) + 1;
+  }
+  return Object.entries(byTopic).sort((a, b) => b[1] - a[1]).slice(0, 5);
+}
+function last14Days() {
+  const out = [];
+  for (let k = 13; k >= 0; k--) {
+    const d = addDays(todayKey(), -k);
+    const rec = state.stats.days[d] || { r: 0, w: 0 };
+    out.push({ day: d, total: rec.r + rec.w });
+  }
+  return out;
+}
+function renderStats() {
+  setTab('');
+  setHeader('تقدّمك', 'كل رقم هنا من شغلك انت', true);
+  const learned = state.learned.size, total = totalCount();
+  const pct = total ? Math.round((learned / total) * 100) : 0;
+  const modes = Object.entries(state.stats.modes).filter(([, v]) => v && (v.r + v.w) > 0);
+  const buckets = retentionBuckets();
+  const maxBucket = Math.max(1, ...Object.values(buckets));
+  const weak = weakTopics();
+  const days = last14Days();
+  const maxDay = Math.max(1, ...days.map(d => d.total));
+  const g = state.goal;
+  const daysLeft = goalDaysLeft();
+  main.innerHTML = `
+    <div class="progress-card">
+      <div class="row"><span>اتعلمت <b>${learned}</b> من <b>${total}</b></span><span>${pct}%</span></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <p class="today-line">النهارده: <b>${dueToday()}</b> مراجعة · <b>${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة · 🔥 <b>${state.streak.current || 0}</b> يوم</p>
+    </div>
+
+    <h2 class="sec">خطة الهدف</h2>
+    <div class="goal-box">
+      ${g.date ? `<p class="goal-line">${esc(g.label || 'هدفك')} — <b dir="ltr">${esc(g.date)}</b> · فاضل <b>${daysLeft}</b> يوم</p>
+        <p class="goal-line">عليك <b>${goalPerDay()}</b> جملة في اليوم عشان تخلص الـ<b>${Math.max(0, total - learned)}</b> الباقيين.</p>
+        ${goalPerDay() > 25 ? `<p class="goal-line soft">الرقم ده كبير يا صاحبي. مش لازم تخلص كل حاجة قبل الميعاد — 20–25 جملة ثابتين كل يوم أقوى من 44 يومين وتوقف. ركّز على مواضيع المقابلة والشغل الأول.</p>` : ''}` : '<p class="goal-line">حدّد تاريخ هدفك (مقابلة، سفر، امتحان) وأنا أحسبلك المطلوب كل يوم.</p>'}
+      <div class="goal-form">
+        <input id="goalDate" type="date" value="${esc(g.date)}" dir="ltr">
+        <input id="goalLabel" type="text" placeholder="اسم الهدف (مقابلة مثلًا)" value="${esc(g.label)}">
+        <button class="btn" id="goalSaveBtn">احفظ الهدف</button>
+      </div>
+    </div>
+
+    <h2 class="sec">دقتك في كل نوع تمرين</h2>
+    ${modes.length ? `<div class="stat-list">${modes.map(([m, v]) => {
+      const tot = v.r + v.w, acc = Math.round((v.r / tot) * 100);
+      return `<div class="stat-row"><span class="stat-name">${esc(ST_MODE_AR[m] || m)}</span><span class="stat-bar"><i style="width:${acc}%"></i></span><b>${acc}%</b><span class="stat-sub">${tot} سؤال</span></div>`;
+    }).join('')}</div>` : '<p class="hint">لسه مفيش تمارين متسجلة. أي إجابة في المراجعة أو التمرين بتتحسب هنا.</p>'}
+
+    <h2 class="sec">آخر 14 يوم</h2>
+    <div class="spark">${days.map(d => `<span class="spark-col" title="${esc(d.day)}: ${d.total}"><i style="height:${Math.round((d.total / maxDay) * 100)}%"></i></span>`).join('')}</div>
+
+    <h2 class="sec">قوة الحفظ</h2>
+    <div class="stat-list">${Object.entries(buckets).map(([k, v]) => `<div class="stat-row"><span class="stat-name">${esc(k)}</span><span class="stat-bar"><i style="width:${Math.round((v / maxBucket) * 100)}%"></i></span><b>${v}</b></div>`).join('')}</div>
+
+    <h2 class="sec">أضعف مواضيعك</h2>
+    ${weak.length ? `<div class="stat-list">${weak.map(([t, n]) => `<div class="stat-row"><span class="stat-name">${esc(topicTitle(t) || t)}</span><span class="stat-sub">${n} غلطة</span><a class="stat-go" href="#/topic/${encodeURIComponent(t)}">ذاكرها ›</a></div>`).join('')}</div>` : '<p class="hint">مفيش غلطات متسجلة لسه. حلو.</p>'}
+
+    <p class="sticky-note">كل الأرقام دي محفوظة على جهازك بس، ومش بتطلع لأي مكان. التصدير من الإعدادات بياخدها معاه.</p>`;
+  const btn = $('#goalSaveBtn');
+  if (btn) btn.onclick = () => {
+    const d = $('#goalDate').value;
+    const l = $('#goalLabel').value.trim();
+    if (!d) { toast('اختار تاريخ الهدف الأول'); return; }
+    if (d <= todayKey()) { toast('اختار تاريخ بعد النهارده'); return; }
+    state.goal.date = d;
+    state.goal.label = l.slice(0, 40);
+    goalSave();
+    toast('الهدف اتحفظ');
+    renderStats();
+  };
+}
 /* ---------- تحدي النهارده والأرقام الشخصية ---------- */
 const CH_LEN = 10;
 const CH_MODES = ['listen', 'cloze', 'write', 'order'];
@@ -3327,6 +3493,7 @@ async function renderPractice() {
       const picked = btn.dataset.choice;
       item.answered = true; item.chosen = picked; item.correct = picked === item.id;
       rateSentence(item.id, item.correct ? 'know' : 'forgot', false);
+      bumpMode('listen', item.correct);
       if (!item.correct) logError({ id: item.id, mode: 'listen', given: (findSentence(picked) || {}).en || '', correct: s.en });
       renderPractice();
     });
@@ -3345,6 +3512,7 @@ async function renderPractice() {
       item.correct = normWord(picked) === item.cloze.norm;
       item.result = `<p class="cloze-line" dir="ltr">${clozeSentenceHTML(s, item.cloze.word)}</p><p class="cloze-ar">${esc(s.ar)}</p>`;
       rateSentence(item.id, item.correct ? 'know' : 'forgot', false);
+      bumpMode('cloze', item.correct);
       if (!item.correct) logError({ id: item.id, mode: 'cloze', given: picked, correct: item.cloze.word });
       renderPractice();
     });
@@ -3368,6 +3536,7 @@ async function renderPractice() {
       item.answered = true;
       item.correct = normSentence(attempt) === normSentence(s.en);
       rateSentence(item.id, item.correct ? 'know' : 'forgot', false);
+      bumpMode('order', item.correct);
       if (!item.correct) logError({ id: item.id, mode: 'order', given: attempt, correct: s.en });
       renderPractice();
     };
@@ -3388,6 +3557,7 @@ async function renderPractice() {
       item.result = `<div class="words-check" dir="ltr">${target.map((w, i) => `<span class="${ok[i] ? 'w-ok' : 'w-bad'}">${esc(w)}</span>`).join(' ')}</div>
         <p class="hint">${pct}% من الكلمات صح.</p>`;
       rateSentence(item.id, item.correct ? 'know' : 'forgot', false);
+      bumpMode('write', item.correct);
       if (!item.correct) logError({ id: item.id, mode: 'write', given: item.typed || '', correct: s.en });
       renderPractice();
     };
