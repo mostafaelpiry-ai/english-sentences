@@ -2288,8 +2288,8 @@ async function renderPronDrill(id) {
       </div>
       <div class="pron-fb">${answered
         ? (st.chosen === item.side
-          ? `<p class="q-why good">صح — كانت <b dir="ltr">${esc(target)}</b>. اسمع الاتنين ورا بعض.</p>`
-          : `<p class="q-why bad-w">لأ — كانت <b dir="ltr">${esc(target)}</b>. اسمع الاتنين ورا بعض وكرّر.</p>`)
+          ? `<p class="q-why good">${mascotSVG('happy small')}صح — كانت <b dir="ltr">${esc(target)}</b>. اسمع الاتنين ورا بعض.</p>`
+          : `<p class="q-why bad-w">${catSVG('sad', 'small')}لأ — كانت <b dir="ltr">${esc(target)}</b>. اسمع الاتنين ورا بعض وكرّر.</p>`)
         : ''}</div>
       ${answered ? '<button class="btn" id="pronNext">التالي</button>' : ''}
     </div>
@@ -4836,7 +4836,7 @@ function renderLessonTest(les, sents) {
   }
   box.innerHTML = `<div class="rule-box">
       ${body}
-      ${st.answered ? `<p class="q-why">${st.ok ? '✓ صح' : '✗ الصح: <bdi>' + esc(it.answer) + '</bdi>'}</p>
+      ${st.answered ? `<p class="q-why">${st.ok ? mascotSVG('happy small') + ' صح' : catSVG('sad', 'small') + ' الصح: <bdi>' + esc(it.answer) + '</bdi>'}</p>
         <button class="mini" id="ltNext">${st.i + 1 === items.length ? 'شوف النتيجة' : 'اللي بعده ›'}</button>` : '<button class="mini" id="ltCheck">تحقّق</button>'}
       <p class="hint">سؤال ${st.i + 1} من ${items.length} · صح ${st.correct}</p>
     </div>`;
