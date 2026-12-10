@@ -391,7 +391,7 @@ function render() {
   if (view === 'fav') return renderFav();
   if (view === 'review') return renderReview();
   if (view === 'practice') return renderPractice();
-  if (view === 'interview') return renderInterview(parts[1] || '');
+  if (view === 'interview') return renderInterview(parts.slice(1).join('/'));
   if (view === 'install') return renderInstall();
   return renderHome();
 }
@@ -849,7 +849,7 @@ function renderInterview(sub) {
   if (!idx) {
     setHeader('المقابلات', 'أسئلة وأجوبة بالإنجليزي', false);
     main.innerHTML = '<div class="empty"><span class="big">💼</span>بنجهّز أسئلة المقابلات…</div>';
-    loadInterview().then(() => { if (location.hash.startsWith('#/interview')) renderInterview(location.hash.split('/')[2] || ''); });
+    loadInterview().then(() => { if (location.hash.startsWith('#/interview')) render(); });
     return;
   }
   if (sub === 'c') { /* مسار قديم */ }
@@ -1202,7 +1202,7 @@ function renderIvMock() {
   if (!state.iv.index) {
     setHeader('مقابلة تجريبية', 'اختار المسار وعدد الأسئلة والوقت', true);
     main.innerHTML = '<div class="empty"><span class="big">💼</span>بنجهّز…</div>';
-    loadInterview().then(() => { if (location.hash.startsWith('#/interview/mock')) renderIvMock(); });
+    loadInterview().then(() => { if (location.hash.startsWith('#/interview/mock')) render(); });
     return;
   }
   const m = state.ivMock;
@@ -1355,7 +1355,7 @@ function renderIvMockQuestion() {
   // مرحلة السؤال
   main.innerHTML = `
     <div class="iv-qhead">
-      <div class="iv-fb-row"><span>⏱ <b id="ivmClock">${mm}:${ss}</b></span><span class="iv-progress">${n} / ${m.queue.length}</span></div>
+      <div class="iv-fb-row"><span>⏱ <b id="ivmClock">${mm}:${ss}</b></span><span class="iv-progress" dir="ltr">${n} / ${m.queue.length}</span></div>
       <p class="iv-qbig en">${esc(item.q)}</p>
       <p class="iv-qar">${esc(item.ar)}</p>
       <div class="iv-qacts">
@@ -1502,7 +1502,7 @@ function renderIvMockSummary() {
     if (state.interview.sessions.length > 50) state.interview.sessions = state.interview.sessions.slice(-50);
     saveInterview();
   }
-  setHeader('خلصت المقابلة', `${results.length} أسئلة · ${pct}%`, true);
+  setHeader('خلصت المقابلة', `${results.length} أسئلة · ${pct}٪`, true);
   setTab('interview');
   main.innerHTML = `
     <div class="progress-card">

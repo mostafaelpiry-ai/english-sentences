@@ -1,0 +1,127 @@
+{
+ "kind": "interview",
+ "category": "motivation",
+ "source": "agent",
+ "model": "hand-written-seed",
+ "createdAt": "2026-12-10T02-10-53",
+ "questions": [
+  {
+   "q": "Why do you want to work here?",
+   "ar": "ليه عايز تشتغل هنا؟",
+   "ipa": "/waɪ du ju wɑnt tə wɜrk hɪr/",
+   "why": "بيدوروا على سبب حقيقي يخص الشركة دي، مش كلام عن نفسك بس. ويعرفوا لو انت قرأت عنهم فعلاً.",
+   "answerBasic": "I want to work here because the company is growing and I can use my accounting experience here. I also heard that the team is good.",
+   "answerStrong": "I follow your company because you opened two new branches in the last year, and that means more monthly closing work for the accounting team. That is exactly what I do now for two branches, so I can start without a long learning period. I also like that you sell directly to customers, because I prefer numbers that are close to real sales.",
+   "answerAr": "اربط بين حاجة حقيقية في الشركة (من موقعهم أو من كلام حد) وحاجة انت عملتها فعلاً. ومتقولش «عشان محتاج شغل» بس.",
+   "keyPhrases": [
+    "I follow your company",
+    "that is exactly what I do now",
+    "I can start without a long learning period"
+   ],
+   "mistakes": "متقولش كلام يصلح لأي شركة تانية. ومتقولش «سمعت إنكم بتدفعوا كويس».",
+   "followUps": [
+    "What do you know about our products?",
+    "What would you change here in your first year?"
+   ],
+   "star": false,
+   "tracks": [
+    "general",
+    "accounting"
+   ]
+  },
+  {
+   "q": "Why are you leaving your current job?",
+   "ar": "ليه سايب شغلك الحالي؟",
+   "ipa": "/waɪ ɑr ju ˈliːvɪŋ jɔːr ˈkɜrənt dʒɑb/",
+   "why": "عايزين يعرفوا هل هتسيبهم بنفس السرعة كمان، وهل مشاكلك مع المدير القديم هتتكرر هنا.",
+   "answerBasic": "I am looking for a bigger role. In my current job there is no chance to grow, and I want to work on bigger accounts.",
+   "answerStrong": "I learned a lot in my current company, but the accounting team is only three people and the senior role is taken. I have been doing the same closing for two years, and I want to work on bigger accounts and learn consolidation. Your job has that, and that is the main reason I am here.",
+   "answerAr": "اتكلم عن النمو والفرصة، مش عن المشاكل. لو فيه مشكلة حقيقية، قولها بجملة محايدة واحدة وبعدين ارجع للفرصة الجديدة.",
+   "keyPhrases": [
+    "I learned a lot in",
+    "there is no chance to grow",
+    "I want to work on",
+    "that is the main reason I am here"
+   ],
+   "mistakes": "متشتمش مديرك القديم ولا الشركة القديمة. ومتقولش «الشغل بعيد» لو المكان الجديد بعيد برضه.",
+   "followUps": [
+    "What would make you stay in a company?",
+    "Did you tell your manager?"
+   ],
+   "star": false,
+   "tracks": [
+    "general"
+   ]
+  },
+  {
+   "q": "Where do you see yourself in three years?",
+   "ar": "شايف نفسك فين بعد تلات سنين؟",
+   "ipa": "/wɛr du ju si jɔːrˈsɛlf ɪn θriː jɪrz/",
+   "why": "بيشوفوا لو خطتك قريبة من الوظيفة، ولا انت بتاخد الشغل كمحطة لحد ما تلاقي حاجة تانية.",
+   "answerBasic": "In three years I want to be a senior accountant and handle my own team.",
+   "answerStrong": "In three years I want to be the person who owns the closing for the whole company, not only two branches, and to have one junior working with me. To get there I need consolidation experience, which is why this role matters to me. I am not in a hurry to change companies; I would rather grow inside one.",
+   "answerAr": "اربط هدفك بالوظيفة دي، وقول حاجة واحدة انت محتاج تتعلمها هنا. ومتقولش إنك عايز تسيب الشغل أو تفتح بيزنس.",
+   "keyPhrases": [
+    "in three years I want to",
+    "to get there I need",
+    "I would rather grow inside one"
+   ],
+   "mistakes": "متقولش «مش عارف» ولا هدف بعيد عن الوظيفة زي «عايز أسافر». ولو هتقول منصب، اربطه بمهارة مش بكرسي.",
+   "followUps": [
+    "What is the first thing you want to learn here?",
+    "Who do you want to learn from?"
+   ],
+   "star": false,
+   "tracks": [
+    "general"
+   ]
+  },
+  {
+   "q": "What do you know about our company?",
+   "ar": "بتعرف إيه عن الشركة بتاعتنا؟",
+   "ipa": "/wʌt du ju noʊ əˈbaʊt ˈaʊər ˈkʌmpəni/",
+   "why": "بيفرق بين واحد قرأ عن الشركة وواحد باعت السي في لكل حاجة. حتى معلومتين صح بيعملوا فرق.",
+   "answerBasic": "You sell home appliances and you have branches in Cairo and Alexandria. I saw that on your website.",
+   "answerStrong": "You have been selling home appliances for around fifteen years, and you have your own service center, not a subcontractor. I read on your page that you opened a branch in Alexandria last year. That service center is the part I liked, because it means the returns and the spare parts go through your accounting, and that is real work.",
+   "answerAr": "قول معلومتين أو تلاتة صح من موقعهم، وبعدين اربط واحدة منهم بالوظيفة. لو مش عارف حاجة، قول إنك قرأت عن كذا وسألت.",
+   "keyPhrases": [
+    "you have been selling",
+    "I read on your page",
+    "the part I liked",
+    "that is real work"
+   ],
+   "mistakes": "متخترعش معلومات. ولو مش لاقي حاجة، قول «قرأت عن الشركة وسألت حد شغال في المجال» بدل ما تألف.",
+   "followUps": [
+    "What do you think we should improve?",
+    "Do you know any of our products?"
+   ],
+   "star": false,
+   "tracks": [
+    "general"
+   ]
+  },
+  {
+   "q": "Why should we hire you?",
+   "ar": "ليه إحنا نختارك انت؟",
+   "ipa": "/waɪ ʃʊd wi haɪr ju/",
+   "why": "آخر سؤال وبيتلخص فيه كل حاجة. عايزين جملة واضحة عن اللي هتضيفه، ومعاها دليل.",
+   "answerBasic": "You should hire me because I have three years of accounting experience and I am ready to start quickly.",
+   "answerStrong": "You should hire me because I have done this exact closing for two branches for two years, so I will not need months to learn it. I am also the person who fixes the file when it breaks: in my current job I rebuilt the supplier file and saved the team three days every month. I am not the most experienced person you will meet, but I am the one who follows up until the number is right.",
+   "answerAr": "لخّص في تلات حاجات: خبرة مطابقة، دليل بالأرقام، وصفة شخصية تخص الوظيفة. اقفل بجملة واثقة من غير مبالغة.",
+   "keyPhrases": [
+    "you should hire me because",
+    "I will not need months to learn it",
+    "I am the one who follows up"
+   ],
+   "mistakes": "متقولش «أنا أحسن من غيري» ولا تكرر السي في. ومتقولش «محتاج الشغل» كسبب.",
+   "followUps": [
+    "What if another candidate has more experience?",
+    "What will you do in your first month?"
+   ],
+   "star": false,
+   "tracks": [
+    "general"
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
-const CACHE = 'eng6k-v9';
-const SHELL = ['./', './index.html', './styles.css?v=20261210g', './app.js?v=20261210g', './manifest.webmanifest', './data/index.json', './data/search.json',
+const CACHE = 'eng6k-v10';
+const SHELL = ['./', './index.html', './styles.css?v=20261210h', './app.js?v=20261210h', './manifest.webmanifest', './data/index.json', './data/search.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
@@ -13,6 +13,13 @@ self.addEventListener('install', (e) => {
       const files = (idx.topics || []).map(t => './' + t.file);
       await Promise.all(files.map(f => cache.add(f).catch(() => {})));
     } catch (err) { /* مفيش نت أو الملف مش موجود — التطبيق هيشتغل باللي اتخزن */ }
+    // ملفات قسم المقابلات زي المواضيع بالظبط
+    try {
+      const res = await fetch('./data/interview/index.json', { cache: 'no-cache' });
+      const ivIdx = await res.json();
+      const ivFiles = ['./data/interview/index.json', ...(ivIdx.categories || []).map(c => './' + c.file)];
+      await Promise.all(ivFiles.map(f => cache.add(f).catch(() => {})));
+    } catch (err) { /* نفس الكلام: نكمّل باللي اتخزن */ }
     await self.skipWaiting();
   })());
 });

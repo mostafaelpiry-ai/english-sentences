@@ -1,0 +1,129 @@
+{
+ "kind": "interview",
+ "category": "phrases",
+ "source": "agent",
+ "model": "hand-written-seed",
+ "createdAt": "2026-12-10T02-10-53",
+ "phrases": [
+  {
+   "en": "Could you repeat the question, please?",
+   "ar": "ممكن تعيد السؤال لو سمحت؟",
+   "ipa": "/kʊd ju rɪˈpiːt ðə ˈkwɛstʃən pliːz/",
+   "usage": "لو السؤال جرى بسرعة أو مفهمتوش. اطلبها بهدوء وابتسامة، مش بكسوف."
+  },
+  {
+   "en": "Sorry, I did not catch that.",
+   "ar": "معلش، مسمعتش الكلام ده.",
+   "ipa": "/ˈsɑri aɪ dɪd nɑt kætʃ ðæt/",
+   "usage": "لما متسمعش آخر جزء من السؤال. أبسط وأخف من «ممكن تعيد»."
+  },
+  {
+   "en": "Do you mean the monthly closing?",
+   "ar": "تقصد الإقفال الشهري؟",
+   "ipa": "/du ju miːn ðə ˈmʌnθli ˈkloʊzɪŋ/",
+   "usage": "لما تحتاج تتأكد إنك فهمت الموضوع صح قبل ما تجاوب. بتبين إنك مركز."
+  },
+  {
+   "en": "Let me think for a second.",
+   "ar": "خليني أفكر لحظة.",
+   "ipa": "/lɛt mi θɪŋk fɔr ə ˈsɛkənd/",
+   "usage": "بدل السكوت الطويل. خد نفس وقولها، وبعدين ابدأ إجابتك."
+  },
+  {
+   "en": "That is a good question.",
+   "ar": "ده سؤال كويس.",
+   "ipa": "/ðæt ɪz ə ɡʊd ˈkwɛstʃən/",
+   "usage": "بتشتري بيه ثانية تفكير من غير ما تبان متلخبط."
+  },
+  {
+   "en": "Let me give you an example.",
+   "ar": "خليني أديك مثال.",
+   "ipa": "/lɛt mi ɡɪv ju ən ɪɡˈzæmpəl/",
+   "usage": "قبل ما تحكي موقف من شغلك. الجملة دي بتخلي المستمع يركز معاك."
+  },
+  {
+   "en": "In my current job, I...",
+   "ar": "في شغلي الحالي، أنا…",
+   "ipa": "/ɪn maɪ ˈkɜrənt dʒɑb aɪ/",
+   "usage": "بداية آمنة لأي إجابة عن خبرتك، لأنها بتربط الكلام بواقع ملموس."
+  },
+  {
+   "en": "For example, last year we...",
+   "ar": "مثلاً، السنة اللي فاتت إحنا…",
+   "ipa": "/fɔr ɪɡˈzæmpəl læst jɪr wi/",
+   "usage": "لما تحب تدخل في موقف حقيقي بسرعة من غير مقدمة طويلة."
+  },
+  {
+   "en": "To be honest, I am still learning that.",
+   "ar": "أكون صريح معاك، لسه بتعلم الحاجة دي.",
+   "ipa": "/tu bi ˈɑnəst aɪ æm stɪl ˈlɜrnɪŋ ðæt/",
+   "usage": "لما يسألوك على حاجة مش قوي فيها. الصدق مع خطة تعلّم أحسن من ادعاء."
+  },
+  {
+   "en": "I am not sure, but I would say...",
+   "ar": "مش متأكد، بس أعتقد إن…",
+   "ipa": "/aɪ æm nɑt ʃʊr bʌt aɪ wʊd seɪ/",
+   "usage": "لو السؤال تخميني. كده بتجاوب من غير ما تدّعي إنك متأكد."
+  },
+  {
+   "en": "I would handle it by...",
+   "ar": "كنت هتعامل معاها بـ…",
+   "ipa": "/aɪ wʊd ˈhændəl ɪt baɪ/",
+   "usage": "في الأسئلة الافتراضية «لو حصل كذا هتعمل إيه». بتبدأ بيها وتكمل خطوات."
+  },
+  {
+   "en": "First, I would... Then I would...",
+   "ar": "الأول كنت هعمل… وبعدين…",
+   "ipa": "/fɜrst aɪ wʊd ðɛn aɪ wʊd/",
+   "usage": "بتنظّم إجابة السؤال الافتراضي في خطوتين واضحتين."
+  },
+  {
+   "en": "The result was that we saved three days.",
+   "ar": "النتيجة إننا وفّرنا تلات أيام.",
+   "ipa": "/ðə rɪˈzʌlt wʌz ðæt wi seɪvd θriː deɪz/",
+   "usage": "لما تقفل حكاية بموقف، اقفلها بنتيجة. الرقم بيثبت الكلام."
+  },
+  {
+   "en": "I work well under pressure.",
+   "ar": "بشتغل كويس تحت الضغط.",
+   "ipa": "/aɪ wɜrk wɛl ˈʌndər ˈprɛʃər/",
+   "usage": "جملة معروفة، فمتحكيهاش لوحدها. لازم بعدها مثال قصير من شغلك."
+  },
+  {
+   "en": "I am looking for a place where I can grow.",
+   "ar": "بدور على مكان أقدر أتطور فيه.",
+   "ipa": "/aɪ æm ˈlʊkɪŋ fɔr ə pleɪs wɛr aɪ kæn ɡroʊ/",
+   "usage": "رد محترم على سؤال «ليه سايب شغلك» من غير ما تشتم حد."
+  },
+  {
+   "en": "I am ready to start as soon as you need me.",
+   "ar": "أنا جاهز أبدأ في الوقت اللي تحتاجوني فيه.",
+   "ipa": "/aɪ æm ˈrɛdi tə stɑrt æz sun æz ju niːd mi/",
+   "usage": "في آخر المقابلة، بتبين مرونة والتزام من غير ما تبان مستعجل."
+  },
+  {
+   "en": "Can I ask about the next step?",
+   "ar": "ممكن أسأل عن الخطوة الجاية؟",
+   "ipa": "/kæn aɪ æsk əˈbaʊt ðə nɛkst stɛp/",
+   "usage": "في آخر المقابلة بدل ما تسيب الموضوع معلق. سؤال مهني ومحترم."
+  },
+  {
+   "en": "Thank you for your time today.",
+   "ar": "شكراً على وقتك النهارده.",
+   "ipa": "/θæŋk ju fɔr jɔːr taɪm təˈdeɪ/",
+   "usage": "جملة الختام. قولها وانت بتبتسم وبتبص في عين اللي قدامك."
+  },
+  {
+   "en": "Could you tell me more about the team?",
+   "ar": "ممكن تحكيلي أكتر عن الفريق؟",
+   "ipa": "/kʊd ju tɛl mi mɔr əˈbaʊt ðə tiːm/",
+   "usage": "من أسئلة «عندك سؤال؟». بتوريهم إنك مهتم بالشغل نفسه مش بالراتب بس."
+  },
+  {
+   "en": "What does success look like in this role?",
+   "ar": "إيه اللي يعتبر نجاح في الوظيفة دي؟",
+   "ipa": "/wʌt dʌz səkˈsɛs lʊk laɪk ɪn ðɪs roʊl/",
+   "usage": "سؤال قوي في آخر المقابلة. بيبين إنك بتفكر في النتيجة مش في المظهر."
+  }
+ ]
+}
