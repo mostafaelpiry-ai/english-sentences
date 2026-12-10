@@ -1034,6 +1034,105 @@ function renderInterviewQuestion(id) {
     saveInterview();
     renderInterviewQuestion(id);
   };
+  if (!isPhrases) renderIvAnswerBox(id, item);
+}
+
+/* ---------- اكتب إجابتك ---------- */
+const STAR_PARTS = [
+  ['s', 'S · الموقف', 'Situation', 'كان فين وامتى، وإيه اللي كان بيحصل.'],
+  ['t', 'T · المهمة', 'Task', 'كانت مهمتك انت إيه بالظبط في الموقف ده.'],
+  ['a', 'A · اللي عملته', 'Action', 'عملت إيه انت شخصياً، خطوة خطوة.'],
+  ['r', 'R · النتيجة', 'Result', 'النتيجة بالأرقام أو بالتغيير اللي حصل.'],
+];
+function ivWords(t) { return String(t || '').trim().split(/\s+/).filter(Boolean).length; }
+function ivReadTime(words) { return Math.round((words / 130) * 60); }
+function ivTimeLabel(sec) {
+  if (!sec) return '';
+  if (sec < 60) return `${sec} ثانية`;
+  return `${Math.floor(sec / 60)} دقيقة${sec % 60 ? ` و${sec % 60} ثانية` : ''}`;
+}
+
+function renderIvAnswerBox(id, item) {
+  const box = $('#ivAnswerBox');
+  if (!box) return;
+  const saved = state.interview.answers[id] || null;
+  const isStar = !!item.star;
+  const text = (saved && saved.text) || '';
+  const parts = (saved && saved.star) || {};
+  const words = ivWords(text);
+  const sec = ivReadTime(words);
+  const timeClass = !words ? '' : sec < 40 ? 'iv-time-short' : sec > 100 ? 'iv-time-long' : 'iv-time-ok';
+  const timeNote = !words ? 'اكتب إجابتك وهنحسب الوقت.'
+    : sec < 40 ? 'قصيرة شوية. المقابلة بتحب إجابة من 60 لـ 90 ثانية.'
+    : sec > 100 ? 'طويلة شوية. اختصرها لحد 90 ثانية.'
+    : 'الطول تمام للمقابلة.';
+
+  box.innerHTML = `
+    <details class="iv-sec"${saved ? '' : ''}>
+      <summary>✍️ اكتب إجابتك${saved ? ' · محفوظة' : ''}</summary>
+      ${isStar ? `<div class="iv-star">
+        ${STAR_PARTS.map(([k, label, en, hint]) => `
+          <label class="iv-star-part">
+            <span><b>${label}</b> <i class="en">${en}</i></span>
+            <textarea data-star-part="${k}" rows="2" placeholder="${esc(hint)}">${esc(parts[k] || '')}</textarea>
+            <small>${esc(hint)}</small>
+          </label>`).join('')}
+        <button class="btn ghost" id="ivStarJoin">اجمعهم في إجابة واحدة</button>
+      </div>` : ''}
+      <div class="iv-answer-edit">
+        <textarea id="ivMyAnswer" rows="${isStar ? 5 : 4}" placeholder="اكتب هنا بالكلمات بتاعتك…" dir="ltr">${esc(text)}</textarea>
+        <div class="iv-meter"><span id="ivWordCount">${words} كلمة</span><span id="ivReadTime" class="${timeClass}">${ivTimeLabel(sec)}</span></div>
+        <p class="hint" id="ivTimeNote">${timeNote}</p>
+        <div class="iv-qacts">
+          <button class="btn ghost" id="ivSayMine">🔊 اسمع إجابتك</button>
+          <button class="btn" id="ivSaveMine">احفظ</button>
+        </div>
+        <p class="hint" id="ivSavedNote">${saved ? 'آخر تعديل: ' + new Date(saved.updatedAt).toLocaleDateString('ar-EG') : ''}</p>
+      </div>
+    </details>`;
+
+  const ta = $('#ivMyAnswer');
+  const updMeter = () => {
+    const w = ivWords(ta.value);
+    const s = ivReadTime(w);
+    $('#ivWordCount').textContent = `${w} كلمة`;
+    $('#ivReadTime').textContent = ivTimeLabel(s);
+    $('#ivReadTime').className = !w ? '' : s < 40 ? 'iv-time-short' : s > 100 ? 'iv-time-long' : 'iv-time-ok';
+    $('#ivTimeNote').textContent = !w ? 'اكتب إجابتك وهنحسب الوقت.'
+      : s < 40 ? 'قصيرة شوية. المقابلة بتحب إجابة من 60 لـ 90 ثانية.'
+      : s > 100 ? 'طويلة شوية. اختصرها لحد 90 ثانية.'
+      : 'الطول تمام للمقابلة.';
+  };
+  ta.addEventListener('input', updMeter);
+
+  const joinBtn = $('#ivStarJoin');
+  if (joinBtn) joinBtn.onclick = () => {
+    const picked = STAR_PARTS.map(([k]) => (parts[k] || '').trim()).filter(Boolean);
+    if (!picked.length) return;
+    ta.value = picked.join(' ');
+    updMeter();
+    ta.focus();
+  };
+  box.querySelectorAll('[data-star-part]').forEach(el => {
+    el.addEventListener('input', () => { parts[el.dataset.starPart] = el.value; });
+  });
+  $('#ivSayMine').onclick = () => {
+    const t = ta.value.trim();
+    if (!t) { ta.focus(); return; }
+    speak(t, $('#ivSayMine'));
+  };
+  $('#ivSaveMine').onclick = () => {
+    const t = ta.value.trim();
+    if (!t) { ta.focus(); return; }
+    state.interview.answers[id] = {
+      text: t,
+      star: isStar ? { ...parts } : {},
+      updatedAt: new Date().toISOString(),
+    };
+    saveInterview();
+    $('#ivSavedNote').textContent = 'اتحفظت ✓';
+    renderInterviewQuestion(id);
+  };
 }
 
 /* ---------- install tab ---------- */
@@ -1110,6 +1209,7 @@ function exportProgress() {
     srs: state.srs || {},
     settings: state.settings,
     streak: state.streak || {},
+    interview: state.interview,
   };
 }
 function downloadProgress() {
@@ -1131,6 +1231,7 @@ function checkImportShape(d) {
   if (d.srs !== undefined && (typeof d.srs !== 'object' || d.srs === null || Array.isArray(d.srs))) return 'الملف فيه جزء المراجعة بشكل غلط.';
   if (d.settings !== undefined && (typeof d.settings !== 'object' || d.settings === null)) return 'الملف فيه جزء الإعدادات بشكل غلط.';
   if (d.streak !== undefined && (typeof d.streak !== 'object' || d.streak === null)) return 'الملف فيه جزء السلسلة بشكل غلط.';
+  if (d.interview !== undefined && (typeof d.interview !== 'object' || d.interview === null || Array.isArray(d.interview))) return 'الملف فيه جزء المقابلات بشكل غلط.';
   return '';
 }
 function applyImport(d, mode) {
@@ -1165,6 +1266,30 @@ function applyImport(d, mode) {
       }
     }
   }
+  const iv = d.interview;
+  if (iv && typeof iv === 'object') {
+    if (mode === 'replace') {
+      state.interview = {
+        track: IV_TRACKS.some(t => t.id === iv.track) ? iv.track : state.interview.track,
+        answers: (iv.answers && typeof iv.answers === 'object') ? iv.answers : {},
+        ready: Array.isArray(iv.ready) ? iv.ready : [],
+        fav: Array.isArray(iv.fav) ? iv.fav : [],
+        sessions: Array.isArray(iv.sessions) ? iv.sessions : [],
+      };
+    } else {
+      for (const [qid, ans] of Object.entries(iv.answers || {})) {
+        if (!ans || typeof ans !== 'object') continue;
+        const cur = state.interview.answers[qid];
+        if (!cur || String(ans.updatedAt || '') > String(cur.updatedAt || '')) state.interview.answers[qid] = ans;
+      }
+      const mergeList = (a, b) => [...new Set([...(a || []), ...(Array.isArray(b) ? b : [])])];
+      state.interview.ready = mergeList(state.interview.ready, iv.ready);
+      state.interview.fav = mergeList(state.interview.fav, iv.fav);
+      const seen = new Set(state.interview.sessions.map(s => s && s.date));
+      for (const s of (Array.isArray(iv.sessions) ? iv.sessions : [])) if (s && !seen.has(s.date)) state.interview.sessions.push(s);
+    }
+    saveInterview();
+  }
   saveFav(); saveLearned();
   if (typeof saveSrs === 'function') saveSrs();
   if (typeof saveStreak === 'function') saveStreak();
@@ -1186,6 +1311,7 @@ function wireImport() {
     importData = parsed;
     $('#importInfo').textContent =
       `الملف فيه ${parsed.fav.length} مفضلة و${parsed.learned.length} جملة متعلمة` +
+      (parsed.interview ? ` و${Object.keys(parsed.interview.answers || {}).length} إجابة مقابلة` : '') +
       (parsed.exportedAt ? ` · اتصدّر في ${new Date(parsed.exportedAt).toLocaleDateString('ar-EG')}` : '');
     $('#importSheet').hidden = false;
   };

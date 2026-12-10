@@ -290,3 +290,16 @@ input[type=range]{accent-color:var(--accent)}
 .iv-phrases{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 14px}
 .iv-phrase{font-family:inherit;font-size:12.5px;background:#12352a;border:1px solid #1d8f6a;color:#8ff0c4;border-radius:99px;padding:5px 10px;cursor:pointer;direction:ltr}
 .iv-follow li{margin-bottom:6px;direction:ltr;text-align:left;font-size:13.5px}
+
+.iv-answer-edit{padding:0 14px 14px}
+.iv-answer-edit textarea{width:100%;background:#0a1016;border:1px solid var(--line);border-radius:10px;color:var(--txt);padding:10px;font-family:inherit;font-size:14px;line-height:1.6;resize:vertical}
+.iv-meter{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-top:6px}
+.iv-time-ok{color:var(--accent)}
+.iv-time-short{color:#ffd479}
+.iv-time-long{color:#ff9a76}
+.iv-star{padding:0 14px}
+.iv-star-part{display:block;margin-bottom:10px}
+.iv-star-part>span{display:block;font-size:13px;margin-bottom:4px}
+.iv-star-part>span i{color:var(--muted);font-style:normal;font-size:11.5px}
+.iv-star-part small{display:block;font-size:11.5px;color:#6f8599;margin-top:3px}
+.iv-star .btn{width:100%;margin-bottom:12px}
