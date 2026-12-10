@@ -42,10 +42,14 @@ function faceSVG(state) {
   }
 
   const closedMouth = state === 'sad'
-    ? `<path d="M113 107 q7 -4 14 0" fill="none" stroke="${C.mouth}" stroke-width="2.8" stroke-linecap="round"/>`
+    ? `<path d="M113 109 q7 -5 14 0" fill="none" stroke="${C.mouth}" stroke-width="2.8" stroke-linecap="round"/>`
     : state === 'think'
-    ? `<ellipse cx="120" cy="107" rx="4.4" ry="3.8" fill="${C.mouth}"/>`
-    : `<path d="M112 105 q8 6 16 0" fill="none" stroke="${C.mouth}" stroke-width="2.8" stroke-linecap="round"/>`;
+    ? `<ellipse cx="120" cy="106" rx="4.2" ry="3.6" fill="${C.mouth}"/>`
+    : state === 'happy'
+    ? `<path d="M111 103 q9 8 18 0" fill="none" stroke="${C.mouth}" stroke-width="2.8" stroke-linecap="round"/>`
+    : state === 'talk'
+    ? `<path d="M113 104 q7 5 14 0" fill="none" stroke="${C.mouth}" stroke-width="2.6" stroke-linecap="round"/>`
+    : `<path d="M114 105 q6 3.6 12 0" fill="none" stroke="${C.mouth}" stroke-width="2.5" stroke-linecap="round"/>`;
 
   return `
     ${browSVG}
@@ -73,8 +77,8 @@ function headSVG(state) {
     <ellipse cx="120" cy="88" rx="29" ry="31" fill="${C.skin}" ${OL}/>
     <path d="M120 57 c-14 0 -25 9 -28 22 c6 -10 16 -15 28 -15 c12 0 22 5 28 15 c-3 -13 -14 -22 -28 -22 z" fill="${C.hijabShade}" opacity=".35"/>
     ${faceSVG(state)}
-    <path d="M106 105 q14 11 28 0 q-2 11 -14 11 q-12 0 -14 -11 z" fill="${C.hijab}" ${OL}/>
-    <path d="M109 108 q11 8 22 0" stroke="${C.hijabDeep}" stroke-width="1.5" fill="none" opacity=".6"/>
+    <path d="M106 113 q14 10 28 0 q-2 10 -14 10 q-12 0 -14 -10 z" fill="${C.hijab}" ${OL}/>
+    <path d="M109 115 q11 7 22 0" stroke="${C.hijabDeep}" stroke-width="1.5" fill="none" opacity=".6"/>
   </g>`;
 }
 
