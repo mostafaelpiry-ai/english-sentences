@@ -1,0 +1,49 @@
+{
+ "id": "L24",
+ "stage": "s6",
+ "unit": "u12",
+ "title": "شكوى ومشكلة",
+ "titleEn": "Complaints and problems",
+ "level": "A2",
+ "minutes": 8,
+ "topic": "complaints",
+ "grammar": "past-simple",
+ "goal": "تشتكي من حاجة بهدوء وتطلب حل واضح.",
+ "dialogue": {
+  "title": "حاجة وصلت غلط",
+  "lines": [
+   {
+    "who": "A",
+    "en": "I ordered a large size, but I received a small one.",
+    "ar": "أنا طلبت مقاس لارج، بس وصلني صغير."
+   },
+   {
+    "who": "B",
+    "en": "I am sorry about that. Do you have the order number?",
+    "ar": "آسف على ده. معاك رقم الطلب؟"
+   },
+   {
+    "who": "A",
+    "en": "Yes, it is on the receipt. Can you replace it?",
+    "ar": "أيوه، موجود على الإيصال. ممكن تبدلوه؟"
+   },
+   {
+    "who": "B",
+    "en": "Of course. We will collect it tomorrow.",
+    "ar": "طبعاً. هنستلمه بكرة."
+   }
+  ]
+ },
+ "tip": "الشكوى الهادية بتبدأ بالحقيقة مش بالزعيق: \"I ordered X, but I received Y\". وبعدها اطلب الحل على طول.",
+ "sentences": [
+  "complaints-001",
+  "complaints-002",
+  "complaints-003",
+  "complaints-004",
+  "complaints-005",
+  "complaints-006",
+  "complaints-007",
+  "complaints-008",
+  "complaints-009"
+ ]
+}

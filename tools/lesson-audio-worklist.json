@@ -353,5 +353,165 @@
   "id": "L16-4",
   "topic": "lessons",
   "text": "I called them. They are coming now."
+ },
+ {
+  "id": "L17-1",
+  "topic": "lessons",
+  "text": "Have you ever been to Turkey?"
+ },
+ {
+  "id": "L17-2",
+  "topic": "lessons",
+  "text": "Yes, I went there twice."
+ },
+ {
+  "id": "L17-3",
+  "topic": "lessons",
+  "text": "I have just booked a flight to Istanbul."
+ },
+ {
+  "id": "L17-4",
+  "topic": "lessons",
+  "text": "Great. How long are you staying?"
+ },
+ {
+  "id": "L18-1",
+  "topic": "lessons",
+  "text": "Good morning. I am checking in for the flight to Rome."
+ },
+ {
+  "id": "L18-2",
+  "topic": "lessons",
+  "text": "Window or aisle?"
+ },
+ {
+  "id": "L18-3",
+  "topic": "lessons",
+  "text": "Aisle, please. Which gate is it?"
+ },
+ {
+  "id": "L18-4",
+  "topic": "lessons",
+  "text": "Gate twelve, boarding at nine thirty."
+ },
+ {
+  "id": "L19-1",
+  "topic": "lessons",
+  "text": "How much is a ticket to Alexandria?"
+ },
+ {
+  "id": "L19-2",
+  "topic": "lessons",
+  "text": "One way or return?"
+ },
+ {
+  "id": "L19-3",
+  "topic": "lessons",
+  "text": "Return, please. What time does it leave?"
+ },
+ {
+  "id": "L19-4",
+  "topic": "lessons",
+  "text": "At four fifteen from platform three."
+ },
+ {
+  "id": "L20-1",
+  "topic": "lessons",
+  "text": "How many rooms does the flat have?"
+ },
+ {
+  "id": "L20-2",
+  "topic": "lessons",
+  "text": "Two bedrooms and a living room."
+ },
+ {
+  "id": "L20-3",
+  "topic": "lessons",
+  "text": "Is the water bill included?"
+ },
+ {
+  "id": "L20-4",
+  "topic": "lessons",
+  "text": "Yes, but electricity is not."
+ },
+ {
+  "id": "L21-1",
+  "topic": "lessons",
+  "text": "Can you finish the report by Thursday?"
+ },
+ {
+  "id": "L21-2",
+  "topic": "lessons",
+  "text": "Yes, but I need the numbers first."
+ },
+ {
+  "id": "L21-3",
+  "topic": "lessons",
+  "text": "I will send them today, so you can start tomorrow."
+ },
+ {
+  "id": "L21-4",
+  "topic": "lessons",
+  "text": "Perfect. I will also check the old report."
+ },
+ {
+  "id": "L22-1",
+  "topic": "lessons",
+  "text": "I did not receive the invoice yet."
+ },
+ {
+  "id": "L22-2",
+  "topic": "lessons",
+  "text": "Sorry about that. I will resend it now."
+ },
+ {
+  "id": "L22-3",
+  "topic": "lessons",
+  "text": "Thank you. Please copy my manager too."
+ },
+ {
+  "id": "L22-4",
+  "topic": "lessons",
+  "text": "Done. Let me know if it does not arrive."
+ },
+ {
+  "id": "L23-1",
+  "topic": "lessons",
+  "text": "You look tired. Are you okay?"
+ },
+ {
+  "id": "L23-2",
+  "topic": "lessons",
+  "text": "I am a bit stressed, honestly."
+ },
+ {
+  "id": "L23-3",
+  "topic": "lessons",
+  "text": "Do you want to talk about it?"
+ },
+ {
+  "id": "L23-4",
+  "topic": "lessons",
+  "text": "Not now, but thanks for asking."
+ },
+ {
+  "id": "L24-1",
+  "topic": "lessons",
+  "text": "I ordered a large size, but I received a small one."
+ },
+ {
+  "id": "L24-2",
+  "topic": "lessons",
+  "text": "I am sorry about that. Do you have the order number?"
+ },
+ {
+  "id": "L24-3",
+  "topic": "lessons",
+  "text": "Yes, it is on the receipt. Can you replace it?"
+ },
+ {
+  "id": "L24-4",
+  "topic": "lessons",
+  "text": "Of course. We will collect it tomorrow."
  }
 ]

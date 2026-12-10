@@ -96,6 +96,54 @@
      ]
     }
    ]
+  },
+  {
+   "id": "s5",
+   "title": "سفر وبيت",
+   "titleEn": "Travel and home",
+   "desc": "سفر، مطار، مواصلات، وسكن.",
+   "units": [
+    {
+     "id": "u9",
+     "title": "سفر ومواصلات",
+     "lessons": [
+      "L17",
+      "L18",
+      "L19"
+     ]
+    },
+    {
+     "id": "u10",
+     "title": "سكن",
+     "lessons": [
+      "L20"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "شغل وناس",
+   "titleEn": "Work and people",
+   "desc": "شغل، إيميلات، مشاعر، وشكاوى.",
+   "units": [
+    {
+     "id": "u11",
+     "title": "شغل ومراسلات",
+     "lessons": [
+      "L21",
+      "L22"
+     ]
+    },
+    {
+     "id": "u12",
+     "title": "مشاعر ومشاكل",
+     "lessons": [
+      "L23",
+      "L24"
+     ]
+    }
+   ]
   }
  ],
  "lessons": [
@@ -306,6 +354,110 @@
    "grammar": "past-simple",
    "count": 9,
    "file": "data/lessons/L16.json"
+  },
+  {
+   "id": "L17",
+   "title": "السفر",
+   "titleEn": "Travel",
+   "level": "A2",
+   "minutes": 8,
+   "stage": "s5",
+   "unit": "u9",
+   "topic": "travel",
+   "grammar": "present-perfect",
+   "count": 9,
+   "file": "data/lessons/L17.json"
+  },
+  {
+   "id": "L18",
+   "title": "في المطار",
+   "titleEn": "At the airport",
+   "level": "A2",
+   "minutes": 8,
+   "stage": "s5",
+   "unit": "u9",
+   "topic": "airport",
+   "grammar": "prepositions",
+   "count": 9,
+   "file": "data/lessons/L18.json"
+  },
+  {
+   "id": "L19",
+   "title": "المواصلات",
+   "titleEn": "Getting around",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s5",
+   "unit": "u9",
+   "topic": "transport",
+   "grammar": "questions",
+   "count": 9,
+   "file": "data/lessons/L19.json"
+  },
+  {
+   "id": "L20",
+   "title": "سكن وإيجار",
+   "titleEn": "Housing and rent",
+   "level": "A2",
+   "minutes": 8,
+   "stage": "s5",
+   "unit": "u10",
+   "topic": "housing",
+   "grammar": "countable-uncountable",
+   "count": 9,
+   "file": "data/lessons/L20.json"
+  },
+  {
+   "id": "L21",
+   "title": "في الشغل",
+   "titleEn": "At work",
+   "level": "A2",
+   "minutes": 8,
+   "stage": "s6",
+   "unit": "u11",
+   "topic": "work",
+   "grammar": "connectors",
+   "count": 9,
+   "file": "data/lessons/L21.json"
+  },
+  {
+   "id": "L22",
+   "title": "إيميل ومراسلات",
+   "titleEn": "Emails and messages",
+   "level": "A2",
+   "minutes": 8,
+   "stage": "s6",
+   "unit": "u11",
+   "topic": "email",
+   "grammar": "negatives",
+   "count": 9,
+   "file": "data/lessons/L22.json"
+  },
+  {
+   "id": "L23",
+   "title": "مشاعر ورأي",
+   "titleEn": "Feelings and opinions",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s6",
+   "unit": "u12",
+   "topic": "feelings",
+   "grammar": "adverbs",
+   "count": 9,
+   "file": "data/lessons/L23.json"
+  },
+  {
+   "id": "L24",
+   "title": "شكوى ومشكلة",
+   "titleEn": "Complaints and problems",
+   "level": "A2",
+   "minutes": 8,
+   "stage": "s6",
+   "unit": "u12",
+   "topic": "complaints",
+   "grammar": "past-simple",
+   "count": 9,
+   "file": "data/lessons/L24.json"
   }
  ]
 }

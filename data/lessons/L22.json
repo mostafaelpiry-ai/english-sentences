@@ -1,0 +1,49 @@
+{
+ "id": "L22",
+ "stage": "s6",
+ "unit": "u11",
+ "title": "إيميل ومراسلات",
+ "titleEn": "Emails and messages",
+ "level": "A2",
+ "minutes": 8,
+ "topic": "email",
+ "grammar": "negatives",
+ "goal": "تكتب إيميل قصير وتسأل عن رد وتعتذر.",
+ "dialogue": {
+  "title": "إيميل لعميل",
+  "lines": [
+   {
+    "who": "A",
+    "en": "I did not receive the invoice yet.",
+    "ar": "أنا لسه ماستلمتش الفاتورة."
+   },
+   {
+    "who": "B",
+    "en": "Sorry about that. I will resend it now.",
+    "ar": "آسف على ده. هبعتها تاني دلوقتي."
+   },
+   {
+    "who": "A",
+    "en": "Thank you. Please copy my manager too.",
+    "ar": "شكراً. لو سمحت حط مديري في النسخة."
+   },
+   {
+    "who": "B",
+    "en": "Done. Let me know if it does not arrive.",
+    "ar": "اتعمل. قولي لو ماجتش."
+   }
+  ]
+ },
+ "tip": "في الإيميل \"Please copy me\" أو \"cc me\" — مش \"make me a copy\". و\"Did not receive\" أأدب من \"You did not send\".",
+ "sentences": [
+  "email-001",
+  "email-002",
+  "email-003",
+  "email-004",
+  "email-005",
+  "email-006",
+  "email-007",
+  "email-008",
+  "email-009"
+ ]
+}

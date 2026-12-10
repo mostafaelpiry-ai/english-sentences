@@ -1,0 +1,49 @@
+{
+ "id": "L19",
+ "stage": "s5",
+ "unit": "u9",
+ "title": "المواصلات",
+ "titleEn": "Getting around",
+ "level": "A2",
+ "minutes": 7,
+ "topic": "transport",
+ "grammar": "questions",
+ "goal": "تسأل عن تذكرة ومواعيد وتغيّر محطتك.",
+ "dialogue": {
+  "title": "في محطة القطر",
+  "lines": [
+   {
+    "who": "A",
+    "en": "How much is a ticket to Alexandria?",
+    "ar": "التذكرة للإسكندرية بكام؟"
+   },
+   {
+    "who": "B",
+    "en": "One way or return?",
+    "ar": "ذهاب بس ولا رايح جاي؟"
+   },
+   {
+    "who": "A",
+    "en": "Return, please. What time does it leave?",
+    "ar": "رايح جاي لو سمحت. بيقوم الساعة كام؟"
+   },
+   {
+    "who": "B",
+    "en": "At four fifteen from platform three.",
+    "ar": "أربعة وربع من رصيف ٣."
+   }
+  ]
+ },
+ "tip": "\"One way or return?\" هو السؤال القياسي في المحطات. و\"leave\" للقطر، و\"take off\" للطيارة بس.",
+ "sentences": [
+  "transport-001",
+  "transport-002",
+  "transport-003",
+  "transport-004",
+  "transport-005",
+  "transport-006",
+  "transport-007",
+  "transport-008",
+  "transport-009"
+ ]
+}

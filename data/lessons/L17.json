@@ -1,0 +1,49 @@
+{
+ "id": "L17",
+ "stage": "s5",
+ "unit": "u9",
+ "title": "السفر",
+ "titleEn": "Travel",
+ "level": "A2",
+ "minutes": 8,
+ "topic": "travel",
+ "grammar": "present-perfect",
+ "goal": "تحكي عن سفرك وتسأل عن رحلة وتتعامل مع الحجز.",
+ "dialogue": {
+  "title": "في مكتب السفر",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Have you ever been to Turkey?",
+    "ar": "سافرت تركيا قبل كده؟"
+   },
+   {
+    "who": "B",
+    "en": "Yes, I went there twice.",
+    "ar": "أيوه، رحت هناك مرتين."
+   },
+   {
+    "who": "A",
+    "en": "I have just booked a flight to Istanbul.",
+    "ar": "أنا لسه حاجز طيارة لإسطنبول."
+   },
+   {
+    "who": "B",
+    "en": "Great. How long are you staying?",
+    "ar": "جامد. هتقعد قد إيه؟"
+   }
+  ]
+ },
+ "tip": "\"Have you ever been to...?\" للسؤال عن تجربة في العمر، و\"went\" للمكان والتاريخ المحدد.",
+ "sentences": [
+  "travel-001",
+  "travel-002",
+  "travel-003",
+  "travel-004",
+  "travel-005",
+  "travel-006",
+  "travel-007",
+  "travel-008",
+  "travel-009"
+ ]
+}

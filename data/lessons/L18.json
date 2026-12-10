@@ -1,0 +1,49 @@
+{
+ "id": "L18",
+ "stage": "s5",
+ "unit": "u9",
+ "title": "في المطار",
+ "titleEn": "At the airport",
+ "level": "A2",
+ "minutes": 8,
+ "topic": "airport",
+ "grammar": "prepositions",
+ "goal": "تعمل check-in وتسأل عن البوابة وتفهم الإعلانات.",
+ "dialogue": {
+  "title": "عند الكاونتر",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Good morning. I am checking in for the flight to Rome.",
+    "ar": "صباح الخير. بعمل check-in لطيارة روما."
+   },
+   {
+    "who": "B",
+    "en": "Window or aisle?",
+    "ar": "شباك ولا ممر؟"
+   },
+   {
+    "who": "A",
+    "en": "Aisle, please. Which gate is it?",
+    "ar": "ممر لو سمحت. البوابة رقم كام؟"
+   },
+   {
+    "who": "B",
+    "en": "Gate twelve, boarding at nine thirty.",
+    "ar": "بوابة ١٢، والركوب تسعة ونص."
+   }
+  ]
+ },
+ "tip": "\"Which gate\" و\"at gate 12\" — البوابة بتاخد at. و\"boarding\" معناها وقت الركوب مش وقت الطيران.",
+ "sentences": [
+  "airport-001",
+  "airport-002",
+  "airport-003",
+  "airport-004",
+  "airport-005",
+  "airport-006",
+  "airport-007",
+  "airport-008",
+  "airport-009"
+ ]
+}

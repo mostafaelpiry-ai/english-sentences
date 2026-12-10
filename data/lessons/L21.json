@@ -1,0 +1,49 @@
+{
+ "id": "L21",
+ "stage": "s6",
+ "unit": "u11",
+ "title": "في الشغل",
+ "titleEn": "At work",
+ "level": "A2",
+ "minutes": 8,
+ "topic": "work",
+ "grammar": "connectors",
+ "goal": "تتكلم عن شغلك وتفهم تعليمات وتوضّح أولوياتك.",
+ "dialogue": {
+  "title": "اجتماع صغير",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Can you finish the report by Thursday?",
+    "ar": "تقدر تخلص التقرير قبل الخميس؟"
+   },
+   {
+    "who": "B",
+    "en": "Yes, but I need the numbers first.",
+    "ar": "أيوه، بس محتاج الأرقام الأول."
+   },
+   {
+    "who": "A",
+    "en": "I will send them today, so you can start tomorrow.",
+    "ar": "هبعتهم النهاردة، فتقدر تبدأ بكرة."
+   },
+   {
+    "who": "B",
+    "en": "Perfect. I will also check the old report.",
+    "ar": "تمام. وكمان هراجع التقرير القديم."
+   }
+  ]
+ },
+ "tip": "\"by Thursday\" معناها قبل الخميس أو الخميس نفسه، لكن \"until Thursday\" معناها لحد الخميس — فرق كبير في الشغل.",
+ "sentences": [
+  "work-001",
+  "work-002",
+  "work-003",
+  "work-004",
+  "work-005",
+  "work-006",
+  "work-007",
+  "work-008",
+  "work-009"
+ ]
+}

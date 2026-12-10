@@ -1,0 +1,49 @@
+{
+ "id": "L23",
+ "stage": "s6",
+ "unit": "u12",
+ "title": "مشاعر ورأي",
+ "titleEn": "Feelings and opinions",
+ "level": "A2",
+ "minutes": 7,
+ "topic": "feelings",
+ "grammar": "adverbs",
+ "goal": "تقول إحساسك ورأيك من غير ما تجرح حد.",
+ "dialogue": {
+  "title": "بعد يوم طويل",
+  "lines": [
+   {
+    "who": "A",
+    "en": "You look tired. Are you okay?",
+    "ar": "شكلك تعبان. انت كويس؟"
+   },
+   {
+    "who": "B",
+    "en": "I am a bit stressed, honestly.",
+    "ar": "أنا متوتر شوية، بصراحة."
+   },
+   {
+    "who": "A",
+    "en": "Do you want to talk about it?",
+    "ar": "عايز تتكلم في الموضوع؟"
+   },
+   {
+    "who": "B",
+    "en": "Not now, but thanks for asking.",
+    "ar": "مش دلوقتي، بس شكراً إنك سألت."
+   }
+  ]
+ },
+ "tip": "\"I am a bit stressed\" أهون من \"I am very stressed\" في الشغل. و\"honestly\" بتخلي الكلام صادق من غير ما يبقى تقيل.",
+ "sentences": [
+  "feelings-001",
+  "feelings-002",
+  "feelings-003",
+  "feelings-004",
+  "feelings-005",
+  "feelings-006",
+  "feelings-007",
+  "feelings-008",
+  "feelings-009"
+ ]
+}

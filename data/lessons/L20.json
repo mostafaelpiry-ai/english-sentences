@@ -1,0 +1,49 @@
+{
+ "id": "L20",
+ "stage": "s5",
+ "unit": "u10",
+ "title": "سكن وإيجار",
+ "titleEn": "Housing and rent",
+ "level": "A2",
+ "minutes": 8,
+ "topic": "housing",
+ "grammar": "countable-uncountable",
+ "goal": "تسأل عن شقة وتتفق على الإيجار والمصاريف.",
+ "dialogue": {
+  "title": "بتبص على شقة",
+  "lines": [
+   {
+    "who": "A",
+    "en": "How many rooms does the flat have?",
+    "ar": "الشقة فيها كام أوضة؟"
+   },
+   {
+    "who": "B",
+    "en": "Two bedrooms and a living room.",
+    "ar": "أوضتين وريسبشن."
+   },
+   {
+    "who": "A",
+    "en": "Is the water bill included?",
+    "ar": "فاتورة المية شاملة؟"
+   },
+   {
+    "who": "B",
+    "en": "Yes, but electricity is not.",
+    "ar": "أيوه، بس الكهربا لأ."
+   }
+  ]
+ },
+ "tip": "\"How many\" للحاجات اللي بتتعد (أوض، شهور)، و\"How much\" للحاجات اللي مش بتتعد (مياه، كهربا، إيجار).",
+ "sentences": [
+  "housing-001",
+  "housing-002",
+  "housing-003",
+  "housing-004",
+  "housing-005",
+  "housing-006",
+  "housing-007",
+  "housing-008",
+  "housing-009"
+ ]
+}
