@@ -577,7 +577,7 @@ input[type=range]{accent-color:var(--accent)}
 .para{background:var(--card,#1b1f27);border:1px solid var(--line,#2a3040);border-radius:14px;padding:12px;margin-bottom:10px}
 .para-en{font-size:15px;line-height:1.75}
 .para-ar{margin-top:8px;font-size:13px;line-height:1.8;color:var(--muted,#8b93a7);border-top:1px dashed #2a3040;padding-top:8px}
-.para-acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;justify-content:flex-end}
+.para-acts{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;justify-content:flex-start}
 .mini{border:1px solid #2a3040;background:#20262f;color:inherit;border-radius:10px;padding:7px 12px;font-size:12px;font-family:inherit;white-space:nowrap;flex:0 0 auto;align-self:flex-start;line-height:1.2}
 .mini.on{border-color:var(--green,#3ddc97);color:var(--green,#3ddc97)}
 .word-row{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0;border-bottom:1px dashed #20262f}
