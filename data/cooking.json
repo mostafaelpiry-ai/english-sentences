@@ -402,6 +402,406 @@
       "grammar": "after + جملة كاملة = بعد ما.",
       "usage": "لما تخلص أكل وتلمّ السفرة.",
       "level": "A2"
+    },
+    {
+      "id": "cooking-041",
+      "en": "Let the dough rest for an hour.",
+      "ar": "سيب العجين يرتاح ساعة.",
+      "ipa": "/lɛt ðə doʊ rɛst fɚ ən aʊɚ/",
+      "pron": "dough /doʊ/ الكاف ساكنة؛ hour /aʊɚ/.",
+      "grammar": "let + مفعول + فعل = سيبه.",
+      "usage": "وصفة عجين.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-042",
+      "en": "Preheat the oven to 180 degrees.",
+      "ar": "سخّن الفرن على 180 درجة.",
+      "ipa": "/ˌpriˈhit ði ˈʌvən tə wʌn ˈeɪti dɪˈɡriz/",
+      "pron": "preheat الضغط على HEAT؛ oven /ˈʌvən/.",
+      "grammar": "أمر + to + درجة.",
+      "usage": "تحضير الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-043",
+      "en": "Chop the onions into small pieces.",
+      "ar": "قطّع البصل قطع صغيرة.",
+      "ipa": "/tʃɑp ði ˈʌnjənz ˈɪntu smɔl ˈpisɪz/",
+      "pron": "chop فيها /tʃ/ زي تش؛ onions /ˈʌnjənz/.",
+      "grammar": "chop into = يقطّع لـ.",
+      "usage": "وصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-044",
+      "en": "It needs a bit more salt.",
+      "ar": "محتاج شوية ملح كمان.",
+      "ipa": "/ɪt nidz ə bɪt mɔr sɔlt/",
+      "pron": "needs /nidz/؛ salt /sɔlt/.",
+      "grammar": "need + اسم.",
+      "usage": "تعديل الطعم.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-045",
+      "en": "Stir it slowly so it doesn't burn.",
+      "ar": "حرّكه بهدوء عشان ما يحرقش.",
+      "ipa": "/stɚ ɪt ˈsloʊli soʊ ɪt ˈdʌzənt bɚn/",
+      "pron": "stir /stɚ/؛ burn /bɚn/.",
+      "grammar": "so = عشان.",
+      "usage": "نصيحة في الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-046",
+      "en": "I burned the rice again.",
+      "ar": "حرقت الرز تاني.",
+      "ipa": "/aɪ bɚnd ðə raɪs əˈɡɛn/",
+      "pron": "burned /bɚnd/؛ rice /raɪs/.",
+      "grammar": "past simple.",
+      "usage": "اعتراف بغلطة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-047",
+      "en": "There are leftovers in the fridge from yesterday.",
+      "ar": "لسه عندنا بواقي من امبارح.",
+      "ipa": "/ðɛr ɑr ˈlɛftˌoʊvɚz ɪn ðə frɪdʒ frʌm ˈjɛstɚdeɪ/",
+      "pron": "leftovers الضغط على LEFT؛ fridge /frɪdʒ/.",
+      "grammar": "have + اسم.",
+      "usage": "تنظيم أكل البيت.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-048",
+      "en": "Add the garlic at the end.",
+      "ar": "ضيف الثوم في الآخر.",
+      "ipa": "/æd ðə ˈɡɑrlɪk æt ði ɛnd/",
+      "pron": "garlic الضغط على GAR؛ at the end بتتلزق.",
+      "grammar": "أمر + at the end.",
+      "usage": "وصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-049",
+      "en": "Let it simmer for twenty minutes.",
+      "ar": "سيبه ينضج على نار هادية عشرين دقيقة.",
+      "ipa": "/lɛt ɪt ˈsɪmɚ fɚ ˈtwɛnti ˈmɪnɪts/",
+      "pron": "simmer /ˈsɪmɚ/؛ twenty /ˈtwɛnti/.",
+      "grammar": "let it + فعل.",
+      "usage": "وصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-050",
+      "en": "The sauce is too thick.",
+      "ar": "الصلصة تقيلة أوي.",
+      "ipa": "/ðə sɔs ɪz tu θɪk/",
+      "pron": "sauce /sɔs/؛ thick فيها /θ/ زي ث.",
+      "grammar": "too + صفة.",
+      "usage": "تقييم الأكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-051",
+      "en": "Can you taste it and tell me?",
+      "ar": "تدوقه وتقولي؟",
+      "ipa": "/kæn ju teɪst ɪt ænd tɛl mi/",
+      "pron": "taste /teɪst/؛ tell /tɛl/.",
+      "grammar": "can you + فعلين.",
+      "usage": "طلب رأي.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-052",
+      "en": "I'm trying a new recipe tonight.",
+      "ar": "بجرب وصفة جديدة النهارده.",
+      "ipa": "/aɪm ˈtraɪɪŋ ə nu ˈrɛsəpi təˈnaɪt/",
+      "pron": "recipe /ˈrɛsəpi/ الضغط على RE.",
+      "grammar": "present continuous للخطة.",
+      "usage": "كلام عن الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-053",
+      "en": "Cut the chicken into cubes.",
+      "ar": "قطّع الفراخ مكعبات.",
+      "ipa": "/kʌt ðə ˈtʃɪkɪn ˈɪntu kjubz/",
+      "pron": "chicken /ˈtʃɪkɪn/؛ cubes /kjubz/.",
+      "grammar": "cut into = يقطع لـ.",
+      "usage": "وصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-054",
+      "en": "Don't overcook the pasta.",
+      "ar": "متسلقش المكرونة زيادة.",
+      "ipa": "/doʊnt ˌoʊvɚˈkʊk ðə ˈpɑstə/",
+      "pron": "overcook الضغط على COOK؛ pasta /ˈpɑstə/.",
+      "grammar": "don't + فعل.",
+      "usage": "نصيحة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-055",
+      "en": "She makes the best stuffed peppers.",
+      "ar": "هي بتعمل أحلى فلفل محشي.",
+      "ipa": "/ʃi meɪks ðə bɛst stʌft ˈpɛpɚz/",
+      "pron": "stuffed /stʌft/؛ peppers /ˈpɛpɚz/.",
+      "grammar": "the best + اسم.",
+      "usage": "مدح أكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-056",
+      "en": "Peel the potatoes before you boil them.",
+      "ar": "قشّر البطاطس قبل ما تسلقها.",
+      "ipa": "/pil ðə pəˈteɪtoʊz bɪˈfɔr ju bɔɪl ðɛm/",
+      "pron": "peel /pil/؛ potatoes /pəˈteɪtoʊz/.",
+      "grammar": "أمر + before.",
+      "usage": "تحضير.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-057",
+      "en": "The bread has gone stale.",
+      "ar": "العيش نشّف.",
+      "ipa": "/ðə brɛd hæz ɡɔn steɪl/",
+      "pron": "stale /steɪl/؛ bread /brɛd/.",
+      "grammar": "has gone + صفة.",
+      "usage": "وصف أكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-058",
+      "en": "I need to buy more cooking oil.",
+      "ar": "محتاج أشتري زيت طبخ كمان.",
+      "ipa": "/aɪ nid tə baɪ mɔr ˈkʊkɪŋ ɔɪl/",
+      "pron": "oil /ɔɪl/؛ cooking /ˈkʊkɪŋ/.",
+      "grammar": "need to + فعل.",
+      "usage": "قايمة مشتريات.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-059",
+      "en": "Mix the eggs and sugar together.",
+      "ar": "اخفق البيض والسكر مع بعض.",
+      "ipa": "/mɪks ði ɛɡz ænd ˈʃʊɡɚ təˈɡɛðɚ/",
+      "pron": "sugar /ˈʃʊɡɚ/؛ together /təˈɡɛðɚ/.",
+      "grammar": "أمر + together.",
+      "usage": "وصفة حلويات.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-060",
+      "en": "It smells amazing in here.",
+      "ar": "ريحة الأكل تحفة هنا.",
+      "ipa": "/ɪt smɛlz əˈmeɪzɪŋ ɪn hɪr/",
+      "pron": "smells /smɛlz/؛ amazing الضغط على MA.",
+      "grammar": "it smells + صفة.",
+      "usage": "مدح.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-061",
+      "en": "Serve it hot with some bread.",
+      "ar": "قدّمه سخن مع شوية عيش.",
+      "ipa": "/sɚv ɪt hɑt wɪθ sʌm brɛd/",
+      "pron": "serve /sɚv/؛ hot /hɑt/.",
+      "grammar": "أمر + with.",
+      "usage": "تقديم الأكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-062",
+      "en": "This pan is too small for all of it.",
+      "ar": "الطاسة دي صغيرة على كل ده.",
+      "ipa": "/ðɪs pæn ɪz tu smɔl fɚ ɔl əv ɪt/",
+      "pron": "pan /pæn/؛ small /smɔl/.",
+      "grammar": "too + صفة + for.",
+      "usage": "مشكلة مطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-063",
+      "en": "Let me help you with the dishes.",
+      "ar": "خليني أساعدك في المواعين.",
+      "ipa": "/lɛt mi hɛlp ju wɪθ ðə ˈdɪʃɪz/",
+      "pron": "dishes /ˈdɪʃɪz/ فيها /ʃ/ زي ش.",
+      "grammar": "let me + فعل.",
+      "usage": "عرض مساعدة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-064",
+      "en": "I'll bring dessert, you make the main dish.",
+      "ar": "أنا هجيب الحلو وإنت اعمل الأكل.",
+      "ipa": "/aɪl brɪŋ dɪˈzɚt ju meɪk ðə meɪn dɪʃ/",
+      "pron": "dessert الضغط على SERT؛ main /meɪn/.",
+      "grammar": "تقسيم المهام.",
+      "usage": "تنسيق عزومة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-065",
+      "en": "Do we have enough plates for everyone?",
+      "ar": "عندنا أطباق كفاية للكل؟",
+      "ipa": "/du wi hæv ɪˈnʌf pleɪts fɚ ˈɛvriˌwʌn/",
+      "pron": "enough /ɪˈnʌf/ فيها /f/؛ plates /pleɪts/.",
+      "grammar": "enough + اسم.",
+      "usage": "تجهيز عزومة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-066",
+      "en": "It tastes better the next day.",
+      "ar": "طعمه بيبقى أحلى تاني يوم.",
+      "ipa": "/ɪt teɪsts ˈbɛtɚ ðə nɛkst deɪ/",
+      "pron": "tastes /teɪsts/؛ better /ˈbɛtɚ/.",
+      "grammar": "مقارنة بـ er.",
+      "usage": "كلام عن الأكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-067",
+      "en": "Keep it in the fridge overnight.",
+      "ar": "سيبه في التلاجة ليلتها.",
+      "ipa": "/kip ɪt ɪn ðə frɪdʒ ˈoʊvɚˌnaɪt/",
+      "pron": "fridge /frɪdʒ/؛ overnight الضغط على NIGHT.",
+      "grammar": "keep + مكان.",
+      "usage": "تخزين.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-068",
+      "en": "Wash your hands before you start.",
+      "ar": "اغسل إيديك قبل ما تبدأ.",
+      "ipa": "/wɑʃ jɚ hændz bɪˈfɔr ju stɑrt/",
+      "pron": "wash /wɑʃ/؛ hands /hændz/.",
+      "grammar": "أمر + before.",
+      "usage": "نظافة المطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-069",
+      "en": "He can't cook anything without a recipe.",
+      "ar": "مش بيعرف يطبخ أي حاجة من غير وصفة.",
+      "ipa": "/hi kænt kʊk ˈɛniˌθɪŋ wɪˈðaʊt ə ˈrɛsəpi/",
+      "pron": "without /wɪˈðaʊt/؛ recipe /ˈrɛsəpi/.",
+      "grammar": "without = من غير.",
+      "usage": "تعليق على حد.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-070",
+      "en": "I'm not a big fan of spicy food.",
+      "ar": "أنا مش بحب الأكل الحار أوي.",
+      "ipa": "/aɪm nɑt ə bɪɡ fæn əv ˈspaɪsi fud/",
+      "pron": "spicy /ˈspaɪsi/؛ fan /fæn/.",
+      "grammar": "not a big fan = مش بحب أوي.",
+      "usage": "رأي في الأكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-071",
+      "en": "The soup needs more water.",
+      "ar": "الشوربة محتاجة مية أكتر.",
+      "ipa": "/ðə sup nidz mɔr ˈwɔtɚ/",
+      "pron": "soup /sup/؛ water /ˈwɔtɚ/.",
+      "grammar": "need + اسم.",
+      "usage": "تعديل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-072",
+      "en": "Turn the heat down a little.",
+      "ar": "وطّي النار شوية.",
+      "ipa": "/tɚn ðə hit daʊn ə ˈlɪtəl/",
+      "pron": "heat /hit/؛ turn down بتتلزق.",
+      "grammar": "turn down = يوطّي.",
+      "usage": "نصيحة في الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-073",
+      "en": "Cover the pot and wait.",
+      "ar": "غطّي الحلة واستنى.",
+      "ipa": "/ˈkʌvɚ ðə pɑt ænd weɪt/",
+      "pron": "cover /ˈkʌvɚ/؛ pot /pɑt/.",
+      "grammar": "أمرين بـ and.",
+      "usage": "وصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-074",
+      "en": "This knife is blunt, it won't cut.",
+      "ar": "السكينة دي تلمه مش بتقطع.",
+      "ipa": "/ðɪs naɪf ɪz blʌnt ɪt woʊnt kʌt/",
+      "pron": "knife الكاف ساكنة /naɪf/؛ blunt /blʌnt/.",
+      "grammar": "won't = مش هيعمل.",
+      "usage": "مشكلة مطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-075",
+      "en": "I ordered takeout because I was tired.",
+      "ar": "طلبت أكل من بره عشان كنت تعبان.",
+      "ipa": "/aɪ ˈɔrdɚd ˈteɪkˌaʊt bɪˈkɔz aɪ wʌz taɪɚd/",
+      "pron": "ordered /ˈɔrdɚd/؛ takeout الضغط على TAKE.",
+      "grammar": "because = عشان.",
+      "usage": "كلام يومي.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-076",
+      "en": "There's not enough food for six people.",
+      "ar": "الأكل مش كفاية لستة.",
+      "ipa": "/ðɛrz nɑt ɪˈnʌf fud fɚ sɪks ˈpipəl/",
+      "pron": "enough /ɪˈnʌf/؛ people /ˈpipəl/.",
+      "grammar": "not enough + اسم.",
+      "usage": "تنظيم عزومة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-077",
+      "en": "My mom taught me this dish.",
+      "ar": "أمي علمتني الأكلة دي.",
+      "ipa": "/maɪ mɑm tɔt mi ðɪs dɪʃ/",
+      "pron": "taught /tɔt/؛ dish /dɪʃ/.",
+      "grammar": "teach someone something.",
+      "usage": "حكاية عن الأكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-078",
+      "en": "Let it cool before you put it away.",
+      "ar": "سيبه يبرد قبل ما تحطه.",
+      "ipa": "/lɛt ɪt kul bɪˈfɔr ju pʊt ɪt əˈweɪ/",
+      "pron": "cool /kul/؛ put away بتتلزق.",
+      "grammar": "let it + فعل.",
+      "usage": "تخزين.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-079",
+      "en": "It's missing something, maybe lemon.",
+      "ar": "ناقصه حاجة، يمكن ليمون.",
+      "ipa": "/ɪts ˈmɪsɪŋ ˈsʌmθɪŋ ˈmeɪbi ˈlɛmən/",
+      "pron": "missing /ˈmɪsɪŋ/؛ lemon /ˈlɛmən/.",
+      "grammar": "it's missing + اسم.",
+      "usage": "تعديل الطعم.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-080",
+      "en": "I'll wash the vegetables and you start the rice.",
+      "ar": "أنا هغسل الخضار وإنت ابدأ الرز.",
+      "ipa": "/aɪl wɑʃ ðə ˈvɛdʒtəbəlz ænd ju stɑrt ðə raɪs/",
+      "pron": "vegetables الضغط على VEG؛ rice /raɪs/.",
+      "grammar": "تقسيم المهام.",
+      "usage": "طبخ مع حد.",
+      "level": "B1"
     }
   ]
 }
