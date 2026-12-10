@@ -1,0 +1,49 @@
+{
+ "id": "L04",
+ "stage": "s1",
+ "unit": "u2",
+ "title": "الساعة كام؟",
+ "titleEn": "Telling the time",
+ "level": "A1",
+ "minutes": 7,
+ "goal": "تسأل عن الوقت وتقول الساعة وتفهم المواعيد.",
+ "topic": "time",
+ "grammar": "present-simple",
+ "sentences": [
+  "time-001",
+  "time-002",
+  "time-003",
+  "time-019",
+  "time-021",
+  "time-009",
+  "time-013",
+  "time-015",
+  "time-018"
+ ],
+ "dialogue": {
+  "title": "متأخر على ميعاد",
+  "lines": [
+   {
+    "who": "A",
+    "en": "What time is it?",
+    "ar": "الساعة كام؟"
+   },
+   {
+    "who": "B",
+    "en": "It is half past nine.",
+    "ar": "الساعة تسعة ونص."
+   },
+   {
+    "who": "A",
+    "en": "My appointment is at ten. How long will it take?",
+    "ar": "ميعادي الساعة عشرة. هياخد قد إيه؟"
+   },
+   {
+    "who": "B",
+    "en": "About twenty minutes. I will be back in ten.",
+    "ar": "حوالي عشرين دقيقة. هرجع بعد عشر دقايق."
+   }
+  ]
+ },
+ "tip": "الأمريكان بيقولوا \"nine thirty\" أكتر من \"half past nine\" في الكلام اليومي، و\"a quarter to six\" بقت رسمية شوية."
+}

@@ -1,0 +1,49 @@
+{
+ "id": "L03",
+ "stage": "s1",
+ "unit": "u1",
+ "title": "سلّم وامشي",
+ "titleEn": "Saying goodbye",
+ "level": "A1",
+ "minutes": 6,
+ "goal": "تقفل الكلام وتحدد إمتى هتشوف حد تاني.",
+ "topic": "greetings",
+ "grammar": "present-simple",
+ "sentences": [
+  "greetings-016",
+  "greetings-017",
+  "greetings-018",
+  "greetings-019",
+  "greetings-020",
+  "greetings-023",
+  "greetings-024",
+  "greetings-011",
+  "greetings-012"
+ ],
+ "dialogue": {
+  "title": "بعد اجتماع",
+  "lines": [
+   {
+    "who": "A",
+    "en": "I am sorry I am late.",
+    "ar": "آسف إني اتأخرت."
+   },
+   {
+    "who": "B",
+    "en": "No problem at all.",
+    "ar": "مفيش مشكلة خالص."
+   },
+   {
+    "who": "A",
+    "en": "Take care. See you tomorrow.",
+    "ar": "خلي بالك من نفسك. أشوفك بكرة."
+   },
+   {
+    "who": "B",
+    "en": "See you. Bye for now.",
+    "ar": "أشوفك. سلام مؤقت."
+   }
+  ]
+ },
+ "tip": "\"Take care\" بتتقال لما تكون قلقان على حد أو بتمشي، و\"See you\" أسهل وأخف. \"Goodbye\" رسمية شوية."
+}

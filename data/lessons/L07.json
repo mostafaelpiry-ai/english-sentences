@@ -1,0 +1,59 @@
+{
+ "id": "L07",
+ "stage": "s2",
+ "unit": "u3",
+ "title": "أدب وطلب",
+ "titleEn": "Being polite",
+ "level": "A2",
+ "minutes": 7,
+ "goal": "تطلب حاجة بأدب وترد على الشكر صح.",
+ "topic": "polite",
+ "grammar": "modals",
+ "sentences": [
+  "polite-001",
+  "polite-002",
+  "polite-005",
+  "polite-009",
+  "polite-010",
+  "polite-012",
+  "polite-015",
+  "polite-016",
+  "polite-006"
+ ],
+ "dialogue": {
+  "title": "بتطلب مساعدة في مكتب",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Could you help me, please?",
+    "ar": "ممكن تساعدني، لو سمحت؟"
+   },
+   {
+    "who": "B",
+    "en": "Of course. What do you need?",
+    "ar": "طبعاً. محتاج إيه؟"
+   },
+   {
+    "who": "A",
+    "en": "May I come in for a minute?",
+    "ar": "ممكن أدخل دقيقة؟"
+   },
+   {
+    "who": "B",
+    "en": "Sure, come in.",
+    "ar": "أكيد، اتفضل."
+   },
+   {
+    "who": "A",
+    "en": "Thank you so much. That is very kind of you.",
+    "ar": "شكراً جزيلاً. ده لطف كبير منك."
+   },
+   {
+    "who": "B",
+    "en": "Do not mention it.",
+    "ar": "حاجة بسيطة."
+   }
+  ]
+ },
+ "tip": "\"Could you\" أأدب من \"Can you\"، و\"Would you mind\" أأدب أكتر بس بتحتاج رد بـ \"Not at all\". في الشغل استخدم \"Could\"."
+}

@@ -1,0 +1,159 @@
+{
+ "version": 1,
+ "stages": [
+  {
+   "id": "s1",
+   "title": "الأساسيات",
+   "titleEn": "Foundations",
+   "desc": "أول كلام، تعرّف، وقت ومواعيد.",
+   "units": [
+    {
+     "id": "u1",
+     "title": "أول كلام",
+     "lessons": [
+      "L01",
+      "L02",
+      "L03"
+     ]
+    },
+    {
+     "id": "u2",
+     "title": "الوقت والمواعيد",
+     "lessons": [
+      "L04",
+      "L05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "الحياة اليومية",
+   "titleEn": "Everyday life",
+   "desc": "تأخير، أدب، كلام مع الناس.",
+   "units": [
+    {
+     "id": "u3",
+     "title": "لما يحصل ظرف",
+     "lessons": [
+      "L06",
+      "L07"
+     ]
+    },
+    {
+     "id": "u4",
+     "title": "كلام مع الناس",
+     "lessons": [
+      "L08"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "id": "L01",
+   "title": "التحية",
+   "titleEn": "Saying hello",
+   "level": "A1",
+   "minutes": 6,
+   "stage": "s1",
+   "unit": "u1",
+   "topic": "greetings",
+   "grammar": "verb-to-be",
+   "count": 9,
+   "file": "data/lessons/L01.json"
+  },
+  {
+   "id": "L02",
+   "title": "تعرّف على حد جديد",
+   "titleEn": "Meeting someone new",
+   "level": "A1",
+   "minutes": 7,
+   "stage": "s1",
+   "unit": "u1",
+   "topic": "greetings",
+   "grammar": "verb-to-be",
+   "count": 9,
+   "file": "data/lessons/L02.json"
+  },
+  {
+   "id": "L03",
+   "title": "سلّم وامشي",
+   "titleEn": "Saying goodbye",
+   "level": "A1",
+   "minutes": 6,
+   "stage": "s1",
+   "unit": "u1",
+   "topic": "greetings",
+   "grammar": "present-simple",
+   "count": 9,
+   "file": "data/lessons/L03.json"
+  },
+  {
+   "id": "L04",
+   "title": "الساعة كام؟",
+   "titleEn": "Telling the time",
+   "level": "A1",
+   "minutes": 7,
+   "stage": "s1",
+   "unit": "u2",
+   "topic": "time",
+   "grammar": "present-simple",
+   "count": 9,
+   "file": "data/lessons/L04.json"
+  },
+  {
+   "id": "L05",
+   "title": "حدّد ميعاد",
+   "titleEn": "Making an appointment",
+   "level": "A1",
+   "minutes": 8,
+   "stage": "s1",
+   "unit": "u2",
+   "topic": "time",
+   "grammar": "future-forms",
+   "count": 9,
+   "file": "data/lessons/L05.json"
+  },
+  {
+   "id": "L06",
+   "title": "اتأخرت",
+   "titleEn": "Running late",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s2",
+   "unit": "u3",
+   "topic": "time",
+   "grammar": "present-continuous",
+   "count": 9,
+   "file": "data/lessons/L06.json"
+  },
+  {
+   "id": "L07",
+   "title": "أدب وطلب",
+   "titleEn": "Being polite",
+   "level": "A2",
+   "minutes": 7,
+   "stage": "s2",
+   "unit": "u3",
+   "topic": "polite",
+   "grammar": "modals",
+   "count": 9,
+   "file": "data/lessons/L07.json"
+  },
+  {
+   "id": "L08",
+   "title": "كلام صغير",
+   "titleEn": "Small talk",
+   "level": "A2",
+   "minutes": 8,
+   "stage": "s2",
+   "unit": "u4",
+   "topic": "smalltalk",
+   "grammar": "present-simple",
+   "count": 9,
+   "file": "data/lessons/L08.json"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "id": "L01",
+ "stage": "s1",
+ "unit": "u1",
+ "title": "التحية",
+ "titleEn": "Saying hello",
+ "level": "A1",
+ "minutes": 6,
+ "goal": "تسلّم على أي حد في أي وقت من اليوم وترد على التحية.",
+ "topic": "greetings",
+ "grammar": "verb-to-be",
+ "sentences": [
+  "greetings-001",
+  "greetings-002",
+  "greetings-003",
+  "greetings-010",
+  "greetings-013",
+  "greetings-015",
+  "greetings-018",
+  "greetings-020",
+  "greetings-019"
+ ],
+ "dialogue": {
+  "title": "في الشغل الصبح",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Good morning, how are you?",
+    "ar": "صباح الخير، إزيك؟"
+   },
+   {
+    "who": "B",
+    "en": "Good morning. I am fine, thanks. And you?",
+    "ar": "صباح الخير. أنا كويس، شكراً. وانت؟"
+   },
+   {
+    "who": "A",
+    "en": "Not bad at all.",
+    "ar": "مش وحش خالص."
+   },
+   {
+    "who": "B",
+    "en": "Have a nice day.",
+    "ar": "يوم سعيد."
+   },
+   {
+    "who": "A",
+    "en": "You too. See you later.",
+    "ar": "وانت كمان. أشوفك بعدين."
+   }
+  ]
+ },
+ "tip": "في أمريكا \"How are you?\" تحية مش سؤال حقيقي، والرد القصير \"Good, thanks\" كفاية. متحكيش كل حاجة."
+}

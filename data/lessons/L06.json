@@ -1,0 +1,49 @@
+{
+ "id": "L06",
+ "stage": "s2",
+ "unit": "u3",
+ "title": "اتأخرت",
+ "titleEn": "Running late",
+ "level": "A2",
+ "minutes": 7,
+ "goal": "تعرف حد إنك متأخر وتطلب تأجيل من غير ما تبان مهمل.",
+ "topic": "time",
+ "grammar": "present-continuous",
+ "sentences": [
+  "time-012",
+  "time-014",
+  "time-022",
+  "time-023",
+  "time-024",
+  "time-011",
+  "time-005",
+  "time-016",
+  "time-017"
+ ],
+ "dialogue": {
+  "title": "تليفون قبل الاجتماع",
+  "lines": [
+   {
+    "who": "A",
+    "en": "I am running late. I will be there in five minutes.",
+    "ar": "أنا اتأخرت. هكون هناك في خمس دقايق."
+   },
+   {
+    "who": "B",
+    "en": "No problem. Could we move it to Thursday instead?",
+    "ar": "مفيش مشكلة. ممكن نأجلها للخميس بدل كده؟"
+   },
+   {
+    "who": "A",
+    "en": "Is it too late to change?",
+    "ar": "متأخر أوي إني أغيّر؟"
+   },
+   {
+    "who": "B",
+    "en": "Not at all. Let us do it next week.",
+    "ar": "ولا يهمك. خلينا نعملها الأسبوع الجاي."
+   }
+  ]
+ },
+ "tip": "\"I am running late\" هي الجملة الطبيعية اللي بتقولها قبل الميعاد. \"I am late\" بتبان كأنك وصلت خلاص وانت متأخر."
+}

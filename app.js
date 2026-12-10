@@ -4,7 +4,7 @@
 const LS = {
   fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
   srs: 'eng6k.srs', streak: 'eng6k.streak', interview: 'eng6k.interview',
-  grammar: 'eng6k.grammar', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge', stats: 'eng6k.stats', goal: 'eng6k.goal', place: 'eng6k.place',
+  grammar: 'eng6k.grammar', lessons: 'eng6k.lessons', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge', stats: 'eng6k.stats', goal: 'eng6k.goal', place: 'eng6k.place',
 };
 
 const state = {
@@ -29,6 +29,7 @@ const state = {
   ivSetup: { count: 5, seconds: 90 },
   interview: { track: 'general', answers: {}, ready: [], fav: [], sessions: [] },
   gr: { index: null, lessons: {}, progress: {}, loading: false },
+  lessonIndex: null, lessonCache: {}, lessons: { done: [], last: '' }, lessonsLoaded: false,
   mine: [],           // جمل المستخدم نفسه — في localStorage بس، مش في data/
   pron: { index: null, progress: {}, loading: false },
   playRate: 1,        // سرعة النطق الحالية (0.7 / 1 / 1.25)
@@ -483,6 +484,8 @@ function render() {
   if (view === 'practice') return renderPractice();
   if (view === 'interview') return renderInterview(parts.slice(1).join('/'));
   if (view === 'grammar') return renderGrammar(parts.slice(1));
+  if (view === 'path') return renderPath();
+  if (view === 'lesson' && parts[1]) return renderLessonRoute(decodeURIComponent(parts[1]));
   if (view === 'mine') return renderMineRoute(parts.slice(1));
   if (view === 'pron') return renderPronRoute(parts.slice(1));
   if (view === 'fast') return renderFastRoute(parts.slice(1));
@@ -519,6 +522,7 @@ function renderHome() {
     <h2 class="sec">المواضيع (${visibleTopics().length})</h2>
     <div class="topics" id="topicGrid">${visibleTopics().map(topicCard).join('')}</div>
     ${mineHomeCard()}
+    ${lessonHomeCard()}
     ${grammarHomeCard()}
     ${goalHomeCard()}
     ${chHomeCard()}
@@ -3876,6 +3880,161 @@ async function clearVoiceOffline(v) {
   delete state.settings.offlineVoice[v];
   saveSettings();
   renderVoiceOffline();
+}
+
+/* ---------- مسار الدروس ---------- */
+function lessonsState() {
+  if (!state.lessonsLoaded) {
+    try { state.lessons = JSON.parse(localStorage.getItem(LS.lessons) || '{}') || {}; } catch (e) { state.lessons = {}; }
+    state.lessons.done = Array.isArray(state.lessons.done) ? state.lessons.done : [];
+    state.lessonsLoaded = true;
+  }
+  return state.lessons;
+}
+function saveLessons() { localStorage.setItem(LS.lessons, JSON.stringify(state.lessons)); }
+async function loadLessonIndex() {
+  if (state.lessonIndex) return state.lessonIndex;
+  try {
+    const r = await fetch('data/lessons/index.json', { cache: 'no-cache' });
+    state.lessonIndex = await r.json();
+  } catch (e) { state.lessonIndex = null; }
+  return state.lessonIndex;
+}
+async function loadLessonFile(id) {
+  if (state.lessonCache[id]) return state.lessonCache[id];
+  try {
+    const r = await fetch('data/lessons/' + encodeURIComponent(id) + '.json');
+    state.lessonCache[id] = await r.json();
+  } catch (e) { return null; }
+  return state.lessonCache[id];
+}
+async function grammarMeta(gid) {
+  try {
+    if (!state.gr.index) {
+      const r = await fetch('data/grammar/index.json');
+      state.gr.index = await r.json();
+    }
+    return (state.gr.index.lessons || []).find(l => l.id === gid) || null;
+  } catch (e) { return null; }
+}
+function lessonHomeCard() {
+  const ls = lessonsState();
+  const n = (ls.done || []).length;
+  return `<a class="gram-card" href="#/path">
+    <span class="gc-icon">📚</span>
+    <span class="gc-body">
+      <span class="gc-title">مسار الدروس</span>
+      <span class="gc-sub">دروس مرتّبة: جمل + القاعدة + موقف من الحياة${n ? ' · خلصت ' + n : ''}</span>
+    </span>
+    <span class="gc-arrow">›</span>
+  </a>`;
+}
+async function renderPath() {
+  setTab('');
+  setHeader('مسار الدروس', 'خطوة خطوة، من أول تحية لحد الكلام في الشغل', true);
+  main.innerHTML = '<div class="empty">بحمّل…</div>';
+  const idx = await loadLessonIndex();
+  if (!idx || !Array.isArray(idx.lessons)) {
+    main.innerHTML = '<div class="empty"><span class="big">📚</span>مش قادر أحمّل الدروس. اتأكد إنك على النت وافتح التطبيق تاني.</div>';
+    return;
+  }
+  const ls = lessonsState();
+  const done = new Set(ls.done || []);
+  const lessons = idx.lessons;
+  const doneN = lessons.filter(l => done.has(l.id)).length;
+  const next = lessons.find(l => !done.has(l.id)) || lessons[0];
+  const pct = lessons.length ? Math.round((doneN / lessons.length) * 100) : 0;
+  main.innerHTML = `
+    <div class="progress-card">
+      <div class="row"><span>خلصت <b>${doneN}</b> من <b>${lessons.length}</b> دروس</span><span>${pct}%</span></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <p class="today-line">${doneN ? 'الجاي: ' + esc(next.title) : 'كل درس من ٦ لـ٨ دقايق: جمل + قاعدة + موقف.'}</p>
+      <button class="btn" id="pathGo">${doneN ? 'كمّل من حيث ما وقفت' : 'ابدأ أول درس'}</button>
+    </div>
+    ${(idx.stages || []).map(st => `
+      <h2 class="sec">${esc(st.title)}</h2>
+      <p class="hint">${esc(st.desc || '')}</p>
+      ${(st.units || []).map(u => `
+        <div class="unit-block">
+          <div class="unit-title">${esc(u.title)}</div>
+          ${(u.lessons || []).map(id => {
+            const l = lessons.find(x => x.id === id);
+            if (!l) return '';
+            const isDone = done.has(l.id);
+            return `<a class="lesson-row${isDone ? ' done' : ''}" href="#/lesson/${encodeURIComponent(l.id)}">
+              <span class="lstate">${isDone ? '✓' : '▶'}</span>
+              <span class="lbody"><b>${esc(l.title)}</b>
+                <span class="lsub">${esc(l.titleEn || '')} · ${l.count} جملة · ${l.minutes} دقايق · ${esc(l.level)}</span></span>
+              <span class="larrow">›</span>
+            </a>`;
+          }).join('')}
+        </div>`).join('')}
+    `).join('')}
+    <p class="sticky-note">مفيش ترتيب إجباري، بس الأسهل تمشي بالترتيب. الدرس اللي بتخلصه بيتحفظ على جهازك.</p>`;
+  const go = $('#pathGo');
+  if (go) go.onclick = () => { location.hash = '#/lesson/' + encodeURIComponent(next.id); };
+}
+async function renderLessonRoute(id) {
+  setTab('');
+  main.innerHTML = '<div class="empty">بحمّل…</div>';
+  const les = await loadLessonFile(id);
+  const idx = await loadLessonIndex();
+  if (!les) {
+    setHeader('درس', '', true);
+    main.innerHTML = '<div class="empty"><span class="big">📚</span>الدرس مش موجود. ارجع لمسار الدروس.</div>';
+    return;
+  }
+  const meta = ((idx && idx.lessons) || []).find(l => l.id === id) || les;
+  setHeader(les.title, `${les.level} · ${les.minutes} دقايق`, true);
+  const data = state.topics[les.topic] || await loadTopic(les.topic);
+  const byId = new Map(((data && data.sentences) || []).map(x => [x.id, x]));
+  const sents = (les.sentences || []).map(x => byId.get(x)).filter(Boolean);
+  const gm = les.grammar ? await grammarMeta(les.grammar) : null;
+  const ls = lessonsState();
+  const isDone = (ls.done || []).includes(les.id);
+  main.innerHTML = `
+    <div class="lesson-head">
+      <div class="lmeta">${esc(les.titleEn || '')} · ${esc(les.level)} · ${les.minutes} دقايق${isDone ? ' · ✓ خلصته' : ''}</div>
+      <p class="lgoal">${esc(les.goal || '')}</p>
+    </div>
+    <h2 class="sec">١ · الجمل (${sents.length})</h2>
+    <div id="lessonSents"></div>
+    <h2 class="sec">٢ · القاعدة</h2>
+    <div class="rule-box">
+      <b>${esc((gm && gm.titleAr) || les.grammar || '')}</b>
+      <p>${esc((gm && gm.what) || '')}</p>
+      ${gm ? `<a class="rule-link" href="#/grammar/${encodeURIComponent(gm.id)}">افتح درس القاعدة كامل ←</a>` : ''}
+    </div>
+    <h2 class="sec">٣ · موقف من الحياة</h2>
+    <div class="dlg">
+      <div class="dlg-title">${esc((les.dialogue && les.dialogue.title) || '')}</div>
+      ${((les.dialogue && les.dialogue.lines) || []).map((ln, i) => `
+        <div class="dlg-line ${ln.who === 'A' ? 'a' : 'b'}">
+          <span class="dlg-who">${esc(ln.who)}</span>
+          <div class="dlg-txt"><div class="en" dir="ltr">${esc(ln.en)}</div><div class="ar">${esc(ln.ar)}</div></div>
+          <button class="dlg-play" data-i="${i}" aria-label="اسمع">▶</button>
+        </div>`).join('')}
+    </div>
+    <p class="hint">${esc(les.tip || '')}</p>
+    <button class="btn" id="lessonFinish">${isDone ? 'خلصته قبل كده — رجّعني للمسار' : 'خلصت الدرس ✓'}</button>
+    <p class="sticky-note">الجمل دي موجودة كمان في مواضيعها، فبترجع في المراجعة عادي.</p>`;
+  const list = $('#lessonSents');
+  if (list) renderBatched(list, sents, x => sentenceCard(x, les.topic));
+  main.querySelectorAll('.dlg-play').forEach(b => {
+    b.onclick = () => {
+      const i = Number(b.getAttribute('data-i'));
+      const ln = les.dialogue.lines[i];
+      if (ln) speak(ln.en, b);
+    };
+  });
+  const fin = $('#lessonFinish');
+  if (fin) fin.onclick = () => {
+    const st = lessonsState();
+    st.done = Array.from(new Set([...(st.done || []), les.id]));
+    st.last = les.id;
+    saveLessons();
+    location.hash = '#/path';
+  };
 }
 
 function renderAppVoices() {

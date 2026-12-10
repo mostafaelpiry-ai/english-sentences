@@ -541,3 +541,34 @@ input[type=range]{accent-color:var(--accent)}
 .offline-box .off-row b{color:var(--txt);font-size:14px}
 .offline-box .btn{width:100%}
 .offline-box .hint{margin:0;font-size:12px;line-height:1.6;color:var(--muted,#8b93a7)}
+
+/* مسار الدروس */
+.lesson-head{margin-bottom:14px}
+.lmeta{font-size:12px;color:var(--muted,#8b93a7);margin-bottom:4px}
+.ltitle{font-size:22px;margin:0 0 6px}
+.lgoal{margin:0;font-size:14px;line-height:1.7;color:var(--txt)}
+.sec-sub{font-size:12px;color:var(--muted,#8b93a7);font-weight:400}
+.unit-block{margin:10px 0 16px}
+.unit-title{font-size:13px;color:var(--muted,#8b93a7);margin-bottom:8px}
+.lesson-row{display:flex;align-items:center;gap:10px;background:var(--card,#1b1f27);border:1px solid var(--line,#2a3040);border-radius:14px;padding:12px;margin-bottom:8px;text-decoration:none;color:inherit}
+.lesson-row.done{border-color:var(--green,#3ddc97)}
+.lstate{width:26px;height:26px;flex:0 0 26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;background:#20262f;color:var(--muted,#8b93a7)}
+.lesson-row.done .lstate{background:var(--green,#3ddc97);color:#08110c}
+.lbody{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.lbody b{font-size:15px}
+.lsub{font-size:12px;color:var(--muted,#8b93a7)}
+.larrow{color:var(--muted,#8b93a7);font-size:18px}
+.rule-box{background:var(--card,#1b1f27);border:1px solid var(--line,#2a3040);border-radius:14px;padding:13px;display:flex;flex-direction:column;gap:6px}
+.rule-box b{font-size:15px}
+.rule-box p{margin:0;font-size:13px;line-height:1.7;color:var(--muted,#8b93a7)}
+.rule-link{font-size:13px;color:var(--green,#3ddc97);text-decoration:none}
+.dlg{display:flex;flex-direction:column;gap:8px}
+.dlg-title{font-size:13px;color:var(--muted,#8b93a7);margin-bottom:2px}
+.dlg-line{display:flex;align-items:center;gap:8px;background:var(--card,#1b1f27);border:1px solid var(--line,#2a3040);border-radius:14px;padding:10px 12px}
+.dlg-line.b{background:#182029}
+.dlg-who{flex:0 0 22px;height:22px;border-radius:50%;background:#20262f;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--muted,#8b93a7)}
+.dlg-txt{flex:1;min-width:0}
+.dlg-txt .en{font-size:15px;line-height:1.4}
+.dlg-txt .ar{font-size:12px;color:var(--muted,#8b93a7);margin-top:2px}
+.dlg-play{flex:0 0 36px;height:36px;border-radius:10px;border:1px solid #2a3040;background:#20262f;color:inherit;font-size:13px}
+.dlg-play.on{border-color:var(--green,#3ddc97);color:var(--green,#3ddc97)}

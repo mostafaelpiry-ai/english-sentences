@@ -1,0 +1,54 @@
+{
+ "id": "L05",
+ "stage": "s1",
+ "unit": "u2",
+ "title": "حدّد ميعاد",
+ "titleEn": "Making an appointment",
+ "level": "A1",
+ "minutes": 8,
+ "goal": "تقترح ميعاد وتوافق على ميعاد وتأكده.",
+ "topic": "time",
+ "grammar": "future-forms",
+ "sentences": [
+  "time-004",
+  "time-005",
+  "time-006",
+  "time-007",
+  "time-008",
+  "time-010",
+  "time-017",
+  "time-016",
+  "time-020"
+ ],
+ "dialogue": {
+  "title": "حجز مقابلة",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Are you free tomorrow evening?",
+    "ar": "فاضي بكرة بالليل؟"
+   },
+   {
+    "who": "B",
+    "en": "I am available after five.",
+    "ar": "متاح بعد الخمسة."
+   },
+   {
+    "who": "A",
+    "en": "Let us meet at six then.",
+    "ar": "خلينا نتقابل ستة كده."
+   },
+   {
+    "who": "B",
+    "en": "The meeting starts at six sharp, right?",
+    "ar": "الاجتماع يبدأ ستة بالظبط، صح؟"
+   },
+   {
+    "who": "A",
+    "en": "Exactly. I will call you tomorrow morning.",
+    "ar": "بالظبط. هكلمك بكرة الصبح."
+   }
+  ]
+ },
+ "tip": "\"Are you free\" أخف من \"Do you have time\" في الكلام الودي. و\"sharp\" معناها بالظبط، بتتقال للمواعيد المهمة."
+}

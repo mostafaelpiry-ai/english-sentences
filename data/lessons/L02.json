@@ -1,0 +1,54 @@
+{
+ "id": "L02",
+ "stage": "s1",
+ "unit": "u1",
+ "title": "تعرّف على حد جديد",
+ "titleEn": "Meeting someone new",
+ "level": "A1",
+ "minutes": 7,
+ "goal": "تعرّف بنفسك وتسأل عن الاسم وتقدّم حد معاك.",
+ "topic": "greetings",
+ "grammar": "verb-to-be",
+ "sentences": [
+  "greetings-004",
+  "greetings-005",
+  "greetings-006",
+  "greetings-007",
+  "greetings-008",
+  "greetings-009",
+  "greetings-014",
+  "greetings-021",
+  "greetings-022"
+ ],
+ "dialogue": {
+  "title": "أول يوم في شركة جديدة",
+  "lines": [
+   {
+    "who": "A",
+    "en": "Hi, I am Mostafa. What is your name?",
+    "ar": "أهلاً، أنا مصطفى. اسمك إيه؟"
+   },
+   {
+    "who": "B",
+    "en": "Nice to meet you. I am Sara.",
+    "ar": "تشرّفنا. أنا سارة."
+   },
+   {
+    "who": "A",
+    "en": "Nice to meet you too. This is my friend, Omar.",
+    "ar": "الشرف ليّا. ده صاحبي عمر."
+   },
+   {
+    "who": "B",
+    "en": "Good to see you again, Omar.",
+    "ar": "نوّرت تاني يا عمر."
+   },
+   {
+    "who": "A",
+    "en": "Please say hi to your family for me.",
+    "ar": "سلّملي على أهلك."
+   }
+  ]
+ },
+ "tip": "\"This is ...\" هي الطريقة الطبيعية لتقديم حد. متقولش \"He is my friend\" في التقديم، الصيغة \"This is\" هي الصح."
+}

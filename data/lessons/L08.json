@@ -1,0 +1,59 @@
+{
+ "id": "L08",
+ "stage": "s2",
+ "unit": "u4",
+ "title": "كلام صغير",
+ "titleEn": "Small talk",
+ "level": "A2",
+ "minutes": 8,
+ "goal": "تفتح كلام مع حد ما تعرفهوش وتكمّل الكلام من غير ما تقف.",
+ "topic": "smalltalk",
+ "grammar": "present-simple",
+ "sentences": [
+  "smalltalk-001",
+  "smalltalk-002",
+  "smalltalk-005",
+  "smalltalk-006",
+  "smalltalk-007",
+  "smalltalk-009",
+  "smalltalk-010",
+  "smalltalk-013",
+  "smalltalk-014"
+ ],
+ "dialogue": {
+  "title": "في الأسانسير",
+  "lines": [
+   {
+    "who": "A",
+    "en": "How is the weather today?",
+    "ar": "الجو النهاردة إيه؟"
+   },
+   {
+    "who": "B",
+    "en": "It is really hot today.",
+    "ar": "الجو حر أوي النهاردة."
+   },
+   {
+    "who": "A",
+    "en": "Where are you from?",
+    "ar": "انت منين؟"
+   },
+   {
+    "who": "B",
+    "en": "I am from Egypt. Do you live around here?",
+    "ar": "أنا من مصر. ساكن هنا قريب؟"
+   },
+   {
+    "who": "A",
+    "en": "Yes, just two streets away.",
+    "ar": "أيوه، على بعد شارعين."
+   },
+   {
+    "who": "B",
+    "en": "Nice. What do you do for a living?",
+    "ar": "حلو. بتشتغل إيه؟"
+   }
+  ]
+ },
+ "tip": "الكلام الصغير في أمريكا بيبدأ بالجو والويك إند، مش بالسياسة أو الفلوس. \"How is the weather\" أأمن بداية."
+}
