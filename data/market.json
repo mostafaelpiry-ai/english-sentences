@@ -1,0 +1,247 @@
+{
+  "id": "market",
+  "title": "السوق والخضار",
+  "titleEn": "At the market",
+  "sentences": [
+    {
+      "id": "market-001",
+      "en": "How much is a kilo of tomatoes?",
+      "ar": "كيلو الطماطم بكام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ə ˈkiloʊ əv təˈmeɪtoʊz/",
+      "pron": "kilo /ˈkiloʊ/ الضغط على KI، وtomatoes /təˈmeɪtoʊz/ الضغط على MAY.",
+      "grammar": "بنسأل عن السعر بـ how much مش how many، لأن الكمية وزن.",
+      "usage": "أول سؤال في السوق، بتبدأ بيه من غير مقدمات.",
+      "level": "A2"
+    },
+    {
+      "id": "market-002",
+      "en": "That is too expensive. Can you make it cheaper?",
+      "ar": "ده غالي أوي. تقدر تنزّل السعر؟",
+      "ipa": "/ðæt ɪz tu ɪkˈspɛnsɪv kæn ju meɪk ɪt ˈtʃipər/",
+      "pron": "expensive /ɪkˈspɛnsɪv/ الضغط على SPEN.",
+      "grammar": "too + صفة معناها أكتر من اللازم، وmake it cheaper = ينزّل السعر.",
+      "usage": "الفصال العادي في السوق، قولها بابتسامة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-003",
+      "en": "I will take two kilos, but give me a better price.",
+      "ar": "هاخد كيلوين، بس اديني سعر أحسن.",
+      "ipa": "/aɪ wɪl teɪk tu ˈkiloʊz bʌt ɡɪv mi ə ˈbɛtər praɪs/",
+      "pron": "kilos /ˈkiloʊz/ بحرف z في الآخر مش s.",
+      "grammar": "will + فعل للقرار اللحظي، وbut بتربط الطلب بالسعر.",
+      "usage": "أقوى من «غالي»: بتربط الكمية بالسعر فالبائع بيرضى أسرع.",
+      "level": "A2"
+    },
+    {
+      "id": "market-004",
+      "en": "Is this fresh today?",
+      "ar": "ده طازة النهارده؟",
+      "ipa": "/ɪz ðɪs frɛʃ təˈdeɪ/",
+      "pron": "fresh /frɛʃ/ بحرف sh في الآخر.",
+      "grammar": "سؤال بـ is في الأول للصفة: Is this + صفة؟",
+      "usage": "قبل ما تشتري خضار أو سمك.",
+      "level": "A2"
+    },
+    {
+      "id": "market-005",
+      "en": "Do you have change for a hundred?",
+      "ar": "عندك فكة لمية؟",
+      "ipa": "/du ju hæv tʃeɪndʒ fər ə ˈhʌndrəd/",
+      "pron": "change /tʃeɪndʒ/ بحرف tʃ في الأول زي «تش».",
+      "grammar": "Do you have + اسم: سؤال عن وجود حاجة. change هنا معناها فكة مش تغيير.",
+      "usage": "لما تكون معاك ورقة كبيرة بس.",
+      "level": "A2"
+    },
+    {
+      "id": "market-006",
+      "en": "Give me half a kilo, please.",
+      "ar": "اديني نص كيلو، لو سمحت.",
+      "ipa": "/ɡɪv mi hæf ə ˈkiloʊ pliz/",
+      "pron": "half /hæf/ بحرف a مفتوح زي «هاف» مش «هالف».",
+      "grammar": "half a kilo من غير of: التركيبة الثابتة half a + وحدة.",
+      "usage": "لما تكون الكمية صغيرة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-007",
+      "en": "Is the price per kilo or per piece?",
+      "ar": "السعر بالكيلو ولا بالواحدة؟",
+      "ipa": "/ɪz ðə praɪs pər ˈkiloʊ ɔr pər pis/",
+      "pron": "per /pər/ خفيفة، وpiece /pis/ بحرف i طويل.",
+      "grammar": "per معناها «لكل»، وبنستخدمها في الأسعار والمواصلات.",
+      "usage": "سؤال مهم في الفاكهة المستوردة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-008",
+      "en": "I do not need a bag, thank you.",
+      "ar": "مش محتاج شنطة، شكراً.",
+      "ipa": "/aɪ du nɑt nid ə bæɡ θæŋk ju/",
+      "pron": "need /nid/ بحرف i طويل، وbag /bæɡ/.",
+      "grammar": "do not + فعل للنفي في المضارع البسيط.",
+      "usage": "لما تكون جايب شنطة معاك.",
+      "level": "A2"
+    },
+    {
+      "id": "market-009",
+      "en": "Do you take cards, or is it cash only?",
+      "ar": "بتاخدوا كارت ولا كاش بس؟",
+      "ipa": "/du ju teɪk kɑrdz ɔr ɪz ɪt kæʃ ˈoʊnli/",
+      "pron": "cards /kɑrdz/ بحرف dz في الآخر، وcash /kæʃ/.",
+      "grammar": "سؤال بالاختيار: A or B؟ بنستخدم or بين البديلين.",
+      "usage": "في السوق اللي مش كل بسطة فيها ماكينة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-010",
+      "en": "Keep what is left, it is fine.",
+      "ar": "خلّي الباقي، مفيش مشكلة.",
+      "ipa": "/kip wʌt ɪz lɛft ɪt ɪz faɪn/",
+      "pron": "left /lɛft/ بحرف e مفتوح، وfine /faɪn/ بحرف ai.",
+      "grammar": "what is left = اللي فضل، وجملة وصف صغيرة بعد what.",
+      "usage": "لما الباقي صغير ومش عايز تشيله.",
+      "level": "A2"
+    },
+    {
+      "id": "market-011",
+      "en": "Where can I find the spices?",
+      "ar": "ألاقي البهارات فين؟",
+      "ipa": "/wɛr kæn aɪ faɪnd ðə ˈspaɪsɪz/",
+      "pron": "spices /ˈspaɪsɪz/ الضغط على SPAI.",
+      "grammar": "Where can I find...؟ تركيبة مفيدة في أي محل.",
+      "usage": "في السوق الكبير أو السوبر ماركت.",
+      "level": "A2"
+    },
+    {
+      "id": "market-012",
+      "en": "This one looks better than that one.",
+      "ar": "ده شكله أحسن من ده.",
+      "ipa": "/ðɪs wʌn lʊks ˈbɛtər ðæn ðæt wʌn/",
+      "pron": "better /ˈbɛtər/ الضغط على BET.",
+      "grammar": "المقارنة: better than، وone بديلة عن الاسم عشان ما نكررش.",
+      "usage": "لما تقارن بين حاجتين.",
+      "level": "A2"
+    },
+    {
+      "id": "market-013",
+      "en": "How much for all of this?",
+      "ar": "كل ده بكام؟",
+      "ipa": "/haʊ mʌtʃ fər ɔl əv ðɪs/",
+      "pron": "all /ɔl/ بحرف o مفتوح زي «أول».",
+      "grammar": "How much for + حاجة = بكام.",
+      "usage": "لما تجمع كذا حاجة وتدفع مرة واحدة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-014",
+      "en": "Can you give me a receipt?",
+      "ar": "تقدر تديني إيصال؟",
+      "ipa": "/kæn ju ɡɪv mi ə rɪˈsit/",
+      "pron": "receipt /rɪˈsit/ حرف الـp ساكت خالص، والضغط على SIT.",
+      "grammar": "Can you + فعل = طلب مؤدب.",
+      "usage": "لازم في السوق لو هترجّع حاجة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-015",
+      "en": "I want a bag that can carry these.",
+      "ar": "عايز شنطة تشيل الحاجات دي.",
+      "ipa": "/aɪ wɑnt ə bæɡ ðæt kæn kæri ðiz/",
+      "pron": "carry /ˈkæri/ الضغط على CA.",
+      "grammar": "that + جملة بتوصف الاسم اللي قبلها.",
+      "usage": "لما تكون الحاجات تقيلة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-016",
+      "en": "Is there a cheaper option?",
+      "ar": "في حاجة أرخص؟",
+      "ipa": "/ɪz ðɛr ə ˈtʃipər ˈɑpʃən/",
+      "pron": "option /ˈɑpʃən/ الضغط على OP.",
+      "grammar": "cheaper صفة مقارنة، والـer بتتضاف للصفات القصيرة.",
+      "usage": "سؤال مباشر ومحترم في نفس الوقت.",
+      "level": "A2"
+    },
+    {
+      "id": "market-017",
+      "en": "These are not ripe yet.",
+      "ar": "دي لسه مش مستوية.",
+      "ipa": "/ðiz ɑr nɑt raɪp jɛt/",
+      "pron": "ripe /raɪp/ بحرف ai زي «راي».",
+      "grammar": "yet في آخر النفي معناها «لسه».",
+      "usage": "عن الفاكهة اللي مش ناضجة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-018",
+      "en": "Give me a little more, I am a regular customer.",
+      "ar": "زوّدني شوية، أنا عميل دايم.",
+      "ipa": "/ɡɪv mi ə ˈlɪtəl mɔr aɪ æm ə ˈrɛɡjələr ˈkʌstəmər/",
+      "pron": "regular /ˈrɛɡjələr/ الضغط على REG.",
+      "grammar": "a little more = شوية زيادة، وregular customer = عميل دايم.",
+      "usage": "أسلوب مصري بيتقال بالإنجليزي في السوق.",
+      "level": "A2"
+    },
+    {
+      "id": "market-019",
+      "en": "Do you deliver to my area?",
+      "ar": "بتوصلوا للمنطقة بتاعتي؟",
+      "ipa": "/du ju dɪˈlɪvər tu maɪ ˈɛriə/",
+      "pron": "deliver /dɪˈlɪvər/ الضغط على LIV.",
+      "grammar": "deliver to + مكان.",
+      "usage": "لو الحاجات تقيلة ومحتاج توصيل.",
+      "level": "A2"
+    },
+    {
+      "id": "market-020",
+      "en": "I will come back tomorrow morning.",
+      "ar": "هرجع بكره الصبح.",
+      "ipa": "/aɪ wɪl kʌm bæk təˈmɑroʊ ˈmɔrnɪŋ/",
+      "pron": "tomorrow /təˈmɑroʊ/ الضغط على MA.",
+      "grammar": "will + فعل للوعد أو القرار.",
+      "usage": "لما الحاجة مش موجودة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-021",
+      "en": "Is this the best price you can do?",
+      "ar": "ده أحسن سعر تقدر تعمله؟",
+      "ipa": "/ɪz ðɪs ðə bɛst praɪs ju kæn du/",
+      "pron": "best /bɛst/ بحرف e مفتوح زي «بست».",
+      "grammar": "you can do في الآخر معناها اللي تقدر عليه.",
+      "usage": "سؤال مفاوضة مؤدب.",
+      "level": "A2"
+    },
+    {
+      "id": "market-022",
+      "en": "Put the vegetables in two bags, please.",
+      "ar": "حط الخضار في كيسين، لو سمحت.",
+      "ipa": "/pʊt ðə ˈvɛdʒtəbəlz ɪn tu bæɡz pliz/",
+      "pron": "vegetables /ˈvɛdʒtəbəlz/ الضغط على VEG ومفيش حرف e في النص.",
+      "grammar": "Put + حاجة + in + مكان: أمر مباشر ومهذب بـ please.",
+      "usage": "لما تشتري كمية كبيرة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-023",
+      "en": "I only have a hundred-pound note.",
+      "ar": "معايا بس ورقة مية جنيه.",
+      "ipa": "/aɪ ˈoʊnli hæv ə ˈhʌndrəd paʊnd noʊt/",
+      "pron": "hundred /ˈhʌndrəd/ الضغط على HUN، وnote /noʊt/.",
+      "grammar": "only قبل الفعل معناها «بس»، وnote = ورقة نقدية.",
+      "usage": "في السوق الصغير اللي مفيهوش فكة.",
+      "level": "A2"
+    },
+    {
+      "id": "market-024",
+      "en": "Thank you, keep the rest.",
+      "ar": "شكراً، خلّي الباقي معاك.",
+      "ipa": "/θæŋk ju kip ðə rɛst/",
+      "pron": "rest /rɛst/ بحرف e مفتوح.",
+      "grammar": "the rest = الباقي.",
+      "usage": "طريقة ودّية لإنهاء البيع.",
+      "level": "A2"
+    }
+  ]
+}

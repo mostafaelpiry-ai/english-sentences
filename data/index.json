@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1349,
+  "total": 1373,
   "topics": [
     {
       "id": "greetings",
@@ -260,6 +260,17 @@
         "B1": 18,
         "B2": 6,
         "A2": 10
+      }
+    },
+    {
+      "id": "market",
+      "title": "السوق والخضار",
+      "titleEn": "At the market",
+      "icon": "💬",
+      "file": "data/market.json",
+      "count": 24,
+      "levels": {
+        "A2": 24
       }
     }
   ]
