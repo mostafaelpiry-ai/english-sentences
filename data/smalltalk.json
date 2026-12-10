@@ -17,7 +17,7 @@
       "en": "It is really hot today.",
       "ar": "الجو حر أوي النهاردة.",
       "ipa": "/ɪts ˈrɪəli hɑt təˈdeɪ/",
-      "pron": "hot /hɒt/ قصيرة، ومفيش /həʊt/.",
+      "pron": "hot /hɑt/ قصيرة، ومفيش /hoʊt/.",
       "grammar": "It is + صفة: it للجو والطقس، مش بيشاور على حاجة.",
       "usage": "آمن مع أي حد، وبيبدأ كلام من غير مناسبة."
     },
@@ -44,7 +44,7 @@
       "en": "Did you have a good weekend?",
       "ar": "عملت إيه في الويك إند؟",
       "ipa": "/dɪd ju hæv ə ɡʊd ˈwikend/",
-      "pron": "weekend اسم مركب الضغط على week، والـ ee /iː/.",
+      "pron": "weekend اسم مركب الضغط على week، والـ ee /i/.",
       "grammar": "Did + مصدر: سؤال في الماضي؛ have هنا بمعنى «قضيت».",
       "usage": "صباح أول يوم شغل مع الزمايل. مش أول حاجة تقولها لمدير."
     },
@@ -53,7 +53,7 @@
       "en": "I had a quiet weekend.",
       "ar": "الويك إند كان هادي.",
       "ipa": "/aɪ hæd ə ˈkwaɪət ˈwikend/",
-      "pron": "quiet فيها /kwaɪət/ تلات أصوات، مش /kiːt/.",
+      "pron": "quiet فيها /kwaɪət/ تلات أصوات، مش /kit/.",
       "grammar": "had + صفة: وصف تجربة كاملة في الماضي.",
       "usage": "رد على السؤال اللي فوق لما محصلش حاجة كبيرة."
     },
@@ -89,7 +89,7 @@
       "en": "I am from Egypt.",
       "ar": "أنا من مصر.",
       "ipa": "/aɪm frəm ˈidʒɪpt/",
-      "pron": "Egypt الـ e /iː/ والـ g /dʒ/، والـ p في الآخر بتتقال.",
+      "pron": "Egypt الـ e /i/ والـ g /dʒ/، والـ p في الآخر بتتقال.",
       "grammar": "be + from + مكان: الأصل أو الجنسية.",
       "usage": "رد مباشر. ضيف Cairo لو عايز توضيح أكتر."
     },
@@ -98,7 +98,7 @@
       "en": "How long have you been here?",
       "ar": "بقالك قد إيه هنا؟",
       "ipa": "/haʊ lɑŋ həv ju bin hɪr/",
-      "pron": "been /biːn/، و here /hɪər/ فيها /ɪə/.",
+      "pron": "been /bin/، و here /hɪr/ فيها /ɪə/.",
       "grammar": "Present perfect: have been + مدة، من الماضي لحد دلوقتي.",
       "usage": "لحد غريب في بلدك أو في مدينة جديدة."
     },
@@ -134,7 +134,7 @@
       "en": "I work in a bank.",
       "ar": "بشتغل في بنك.",
       "ipa": "/aɪ wɝk ɪn ə bæŋk/",
-      "pron": "work /wɜːk/، و bank /bæŋk/ بـ /ŋk/ في الآخر.",
+      "pron": "work /wɝk/، و bank /bæŋk/ بـ /ŋk/ في الآخر.",
       "grammar": "Present simple للوظيفة الثابتة، مش للفعل اللي بيحصل دلوقتي.",
       "usage": "رد مختصر. متدخلش في تفاصيل مرتب أو شركة."
     },
@@ -143,7 +143,7 @@
       "en": "How is work these days?",
       "ar": "الشغل عامل إيه اليومين دول؟",
       "ipa": "/haʊ ɪz wɝk ðiz deɪz/",
-      "pron": "these فيها /ð/ و/iː/، ومفيش /z/ في الأول.",
+      "pron": "these فيها /ð/ و/i/، ومفيش /z/ في الأول.",
       "grammar": "How is + اسم: سؤال عن الحالة، من غير فعل مساعد.",
       "usage": "لزميل أو صاحب، بيبان مهتم من غير تدخل."
     },
@@ -188,7 +188,7 @@
       "en": "What do you like to do in your free time?",
       "ar": "بتحب تعمل إيه في وقت فراغك؟",
       "ipa": "/wɑt du ju laɪk tu du ɪn jɔr fri taɪm/",
-      "pron": "like /laɪk/، و free /friː/ فيها /fr/ ورا بعض.",
+      "pron": "like /laɪk/، و free /fri/ فيها /fr/ ورا بعض.",
       "grammar": "like + to + مصدر: التفضيل في صيغة الفعل.",
       "usage": "تعارف ودّي، آمن مع أي حد."
     },
@@ -206,7 +206,7 @@
       "en": "Do you follow any sports?",
       "ar": "بتتابع رياضة؟",
       "ipa": "/du ju ˈfɑloʊ ˈeni spɔts/",
-      "pron": "follow الضغط على fol، والـ ow /əʊ/.",
+      "pron": "follow الضغط على fol، والـ ow /oʊ/.",
       "grammar": "follow هنا بمعنى «يتابع بانتظام»، فعل عادي مش phrasal verb.",
       "usage": "سؤال خفيف في أي تجمع."
     },
@@ -242,7 +242,7 @@
       "en": "I think so too.",
       "ar": "أنا كمان شايف كده.",
       "ipa": "/aɪ θɪŋk soʊ tu/",
-      "pron": "so /səʊ/ مش /suː/، و too /tuː/.",
+      "pron": "so /soʊ/ مش /su/، و too /tu/.",
       "grammar": "I think + so: so بتختصر الجملة كلها.",
       "usage": "رد على رأي انت متفق معاه."
     },
@@ -251,7 +251,7 @@
       "en": "I am not sure about that.",
       "ar": "مش متأكد من ده.",
       "ipa": "/aɪm nɑt ʃɔr əˈbaʊt ðæt/",
-      "pron": "sure /ʃɔːr/ فيها /ʃ/، ومفيش /s/.",
+      "pron": "sure /ʃɔr/ فيها /ʃ/، ومفيش /s/.",
       "grammar": "be + not + sure + about: نفي مؤدب للرأي.",
       "usage": "اعتراض ناعم، أحسن بكتير من You are wrong."
     },
@@ -278,7 +278,7 @@
       "en": "Let us talk later.",
       "ar": "نتكلم بعدين.",
       "ipa": "/lets tɔk ˈleɪtər/",
-      "pron": "talk الـ al /ɔː/ والـ l ساكتة، فبتتقال /tɔːk/.",
+      "pron": "talk الـ al /ɔ/ والـ l ساكتة، فبتتقال /tɔk/.",
       "grammar": "Let us + مصدر: اقتراح جماعي.",
       "usage": "مع صاحب أو زميل. في الشغل الرسمي قول I will call you later."
     },
@@ -287,7 +287,7 @@
       "en": "That sounds good to me.",
       "ar": "الفكرة عاجباني.",
       "ipa": "/ðæt saʊndz ɡʊd tu mi/",
-      "pron": "good /ɡʊd/ قصيرة، و to me بتتوصل /təˈmiː/.",
+      "pron": "good /ɡʊd/ قصيرة، و to me بتتوصل /təˈmi/.",
       "grammar": "sound + صفة + to me: تقييم شخصي.",
       "usage": "رد على اقتراح ميعاد أو خطة."
     },
@@ -296,7 +296,7 @@
       "en": "Same here.",
       "ar": "وأنا كمان.",
       "ipa": "/seɪm hɪr/",
-      "pron": "here /hɪər/ مش /hɜːr/.",
+      "pron": "here /hɪr/ مش /hɝ/.",
       "grammar": "Same + here: اختصار قوي لـ Me too.",
       "usage": "كلام ودّي سريع مع الأصحاب."
     },
@@ -323,7 +323,7 @@
       "en": "I did not know that.",
       "ar": "مكنتش أعرف ده.",
       "ipa": "/aɪ dɪd nɑt noʊ ðæt/",
-      "pron": "know الـ k ساكتة، فبتتقال /nəʊ/ زي no.",
+      "pron": "know الـ k ساكتة، فبتتقال /noʊ/ زي no.",
       "grammar": "did not + مصدر: نفي الماضي.",
       "usage": "رد على معلومة جديدة، وبيشجّع الطرف التاني يكمل."
     },
@@ -350,7 +350,7 @@
       "en": "I see what you mean.",
       "ar": "فاهم قصدك.",
       "ipa": "/aɪ si wɑt ju min/",
-      "pron": "see /siː/، و mean /miːn/، الاتنين /iː/ طويلة.",
+      "pron": "see /si/، و mean /min/، الاتنين /i/ طويلة.",
       "grammar": "see هنا بمعنى «يفهم»، مش بالعين.",
       "usage": "لما حد يوضح رأيه، حتى لو مش متفق معاه."
     },

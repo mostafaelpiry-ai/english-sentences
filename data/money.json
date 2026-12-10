@@ -8,7 +8,7 @@
       "en": "Where is the nearest ATM?",
       "ar": "أقرب ماكينة صراف آلي فين؟",
       "ipa": "/wer ɪz ðə ˈnɪrɪst ˌeɪ ti ˈem/",
-      "pron": "ATM بتتقال حرف حرف /ˌeɪ tiː ˈem/، و nearest الضغط على near.",
+      "pron": "ATM بتتقال حرف حرف /ˌeɪ ti ˈem/، و nearest الضغط على near.",
       "grammar": "nearest صيغة تفضيل عليا من near، وبعدها اسم.",
       "usage": "في الشارع أو المول، لأي حد."
     },
@@ -107,7 +107,7 @@
       "en": "I need to report a lost card.",
       "ar": "عايز أبلّغ عن كارت ضايع.",
       "ipa": "/aɪ nid tu rɪˈpɔt ə lɑst kɑd/",
-      "pron": "report الضغط على port، و lost الـ o /ɒ/ قصيرة.",
+      "pron": "report الضغط على port، و lost الـ o /ɑ/ قصيرة.",
       "grammar": "report + اسم: فعل مباشر، و lost صفة قبل الاسم.",
       "usage": "اتصل بالبنك فوراً، دي مسألة أمان."
     },
@@ -116,7 +116,7 @@
       "en": "I did not receive the money.",
       "ar": "الفلوس ما وصلتش.",
       "ipa": "/aɪ dɪd nɑt rɪˈsiv ðə ˈmʌni/",
-      "pron": "receive الـ ei /iː/، والـ c /s/؛ money الـ o /ʌ/.",
+      "pron": "receive الـ ei /i/، والـ c /s/؛ money الـ o /ʌ/.",
       "grammar": "did not + مصدر: نفي الماضي.",
       "usage": "مع خدمة العملاء، ومعاك رقم العملية."
     },
@@ -143,7 +143,7 @@
       "en": "What is the monthly fee?",
       "ar": "الرسوم الشهرية كام؟",
       "ipa": "/wɑt ɪz ðə ˈmʌnθli fi/",
-      "pron": "monthly فيها /θ/ بين الأسنان بعدها l، وفيه /iː/ في fee.",
+      "pron": "monthly فيها /θ/ بين الأسنان بعدها l، وفيه /i/ في fee.",
       "grammar": "What is + اسم: سؤال عن مبلغ.",
       "usage": "قبل فتح حساب أو طلب كارت."
     },
@@ -269,7 +269,7 @@
       "en": "I need small notes, please.",
       "ar": "عايز فكة صغيرة، لو سمحت.",
       "ipa": "/aɪ nid smɔl noʊts pliz/",
-      "pron": "notes الـ o /əʊ/ والـ tes /ts/، و small الـ all /ɔːl/.",
+      "pron": "notes الـ o /oʊ/ والـ tes /ts/، و small الـ all /ɔl/.",
       "grammar": "small notes = ورق فلوس صغير، تعبير شائع.",
       "usage": "في البنك أو الصرافة أو مع السواق."
     },
@@ -296,7 +296,7 @@
       "en": "I would like to close my account.",
       "ar": "عايز أقفل حسابي.",
       "ipa": "/aɪ wʊd laɪk tu kloʊz maɪ əˈkaʊnt/",
-      "pron": "close كفعل الـ s /z/، والـ o /əʊ/؛ account الضغط على count.",
+      "pron": "close كفعل الـ s /z/، والـ o /oʊ/؛ account الضغط على count.",
       "grammar": "would like + to + مصدر: طلب رسمي.",
       "usage": "في البنك، ومعاك إثبات هوية."
     },

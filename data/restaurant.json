@@ -17,7 +17,7 @@
       "en": "Do you have a table by the window?",
       "ar": "عندكم طربيزة جنب الشباك؟",
       "ipa": "/du ju hæv ə ˈteɪbl baɪ ðə ˈwɪndoʊ/",
-      "pron": "window الضغط على win، والـ ow /əʊ/.",
+      "pron": "window الضغط على win، والـ ow /oʊ/.",
       "grammar": "by + اسم = جنب، حرف جر للمكان.",
       "usage": "لو بتحب المكان الهادي، اسأل قبل ما تقعد."
     },
@@ -26,7 +26,7 @@
       "en": "Could I see the menu, please?",
       "ar": "ممكن أشوف المنيو، لو سمحت؟",
       "ipa": "/kʊd aɪ si ðə ˈmenju pliz/",
-      "pron": "menu الضغط على men، والـ u /juː/.",
+      "pron": "menu الضغط على men، والـ u /ju/.",
       "grammar": "Could I + مصدر: طلب مؤدب.",
       "usage": "للويتر بعد ما تقعد."
     },
@@ -44,7 +44,7 @@
       "en": "What is the dish of the day?",
       "ar": "طبق اليوم إيه؟",
       "ipa": "/wɑt ɪz ðə dɪʃ əv ðə deɪ/",
-      "pron": "dish /dɪʃ/ قصيرة، ومفيش /diːʃ/.",
+      "pron": "dish /dɪʃ/ قصيرة، ومفيش /diʃ/.",
       "grammar": "of the day صفة مركبة بتيجي بعد الاسم.",
       "usage": "في مطاعم بتقدم طبق يومي بسعر أقل."
     },
@@ -71,7 +71,7 @@
       "en": "I do not eat meat.",
       "ar": "مش باكل لحمة.",
       "ipa": "/aɪ du nɑt it mit/",
-      "pron": "meat /miːt/ زي meet، ومفيش /met/.",
+      "pron": "meat /mit/ زي meet، ومفيش /met/.",
       "grammar": "Present simple منفي: do not + مصدر.",
       "usage": "للويتر، بسيطة ومفهومة أكتر من I am vegetarian."
     },
@@ -80,7 +80,7 @@
       "en": "Does this contain pork?",
       "ar": "ده فيه لحم خنزير؟",
       "ipa": "/dʌz ðɪs kənˈteɪn pɔk/",
-      "pron": "contain الضغط على tain، و pork /pɔːk/.",
+      "pron": "contain الضغط على tain، و pork /pɔk/.",
       "grammar": "Does + فاعل + مصدر: سؤال Present simple.",
       "usage": "سؤال مهم جداً في بلاد أجنبية."
     },
@@ -107,7 +107,7 @@
       "en": "Could I have some water, please?",
       "ar": "ممكن مياه، لو سمحت؟",
       "ipa": "/kʊd aɪ hæv sʌm ˈwɔtər pliz/",
-      "pron": "water الـ a /ɔː/، والـ t خفيفة شبه d في الأمريكي.",
+      "pron": "water الـ a /ɔ/، والـ t خفيفة شبه d في الأمريكي.",
       "grammar": "some مع الأسماء غير المعدودة زي water.",
       "usage": "للويتر في أي وقت."
     },
@@ -134,7 +134,7 @@
       "en": "Could you make it less spicy?",
       "ar": "ممكن تخليها أقل حرارة؟",
       "ipa": "/kʊd ju meɪk ɪt les ˈspaɪsi/",
-      "pron": "less /les/ قصيرة، ومفيش /liːs/.",
+      "pron": "less /les/ قصيرة، ومفيش /lis/.",
       "grammar": "make + مفعول + صفة: الفعل make مع وصف النتيجة.",
       "usage": "للمطبخ عن طريق الويتر، قبل التحضير."
     },
@@ -143,7 +143,7 @@
       "en": "How long will the food take?",
       "ar": "الأكل هياخد قد إيه؟",
       "ipa": "/haʊ lɑŋ wɪl ðə fud teɪk/",
-      "pron": "food /fuːd/ طويلة، ومفيش /fʊd/.",
+      "pron": "food /fud/ طويلة، ومفيش /fʊd/.",
       "grammar": "How long + will + فاعل + take: سؤال عن المدة.",
       "usage": "لو مستعجل، أو المطعم زحمة."
     },
@@ -170,7 +170,7 @@
       "en": "This is cold.",
       "ar": "ده بارد.",
       "ipa": "/ðɪs ɪz koʊld/",
-      "pron": "cold /kəʊld/ فيها /l/ قبل /d/، مش /kɔːd/.",
+      "pron": "cold /koʊld/ فيها /l/ قبل /d/، مش /kɔd/.",
       "grammar": "This is + صفة: جملة وصف قصيرة.",
       "usage": "للويتر، وبتفتح باب طلب التسخين أو التغيير."
     },
@@ -179,7 +179,7 @@
       "en": "Could you warm it up?",
       "ar": "ممكن تسخّنه؟",
       "ipa": "/kʊd ju wɔm ɪt ʌp/",
-      "pron": "warm /wɔːm/، و up /ʌp/ في الآخر.",
+      "pron": "warm /wɔm/، و up /ʌp/ في الآخر.",
       "grammar": "warm up فعل مركب، الضمير في النص.",
       "usage": "لما الأكل ييجي بارد."
     },
@@ -197,7 +197,7 @@
       "en": "Could we have the bill, please?",
       "ar": "ممكن الحساب، لو سمحت؟",
       "ipa": "/kʊd wi hæv ðə bɪl pliz/",
-      "pron": "bill /bɪl/ قصيرة، ومفيش /biːl/.",
+      "pron": "bill /bɪl/ قصيرة، ومفيش /bil/.",
       "grammar": "Could we have + اسم: طلب جماعي مؤدب.",
       "usage": "في مصر: الحساب. في أمريكا: the check."
     },
@@ -278,7 +278,7 @@
       "en": "How much is the delivery fee?",
       "ar": "رسوم التوصيل بكام؟",
       "ipa": "/haʊ mʌtʃ ɪz ðə dɪˈlɪvəri fi/",
-      "pron": "fee /fiː/ طويلة، ومفيش /feɪ/.",
+      "pron": "fee /fi/ طويلة، ومفيش /feɪ/.",
       "grammar": "How much is + اسم: سؤال عن السعر.",
       "usage": "قبل تأكيد الطلب، عشان تعرف التكلفة الكاملة."
     },
@@ -296,7 +296,7 @@
       "en": "Is this seat free?",
       "ar": "الكرسي ده فاضي؟",
       "ipa": "/ɪz ðɪs sit fri/",
-      "pron": "free /friː/ فيها /fr/ ورا بعض.",
+      "pron": "free /fri/ فيها /fr/ ورا بعض.",
       "grammar": "Is + اسم + صفة: سؤال عن حالة.",
       "usage": "قبل ما تقعد جنب حد في كافيه زحمة."
     },
@@ -305,7 +305,7 @@
       "en": "We are ready to order.",
       "ar": "إحنا جاهزين نطلب.",
       "ipa": "/wɪr ˈredi tu ˈɔdər/",
-      "pron": "we are بتتوصل /wɪər/، و ready الضغط على re.",
+      "pron": "we are بتتوصل /wɪr/، و ready الضغط على re.",
       "grammar": "be ready + to + مصدر: الاستعداد لفعل.",
       "usage": "لما الويتر يعدّي عليكم."
     },
@@ -323,7 +323,7 @@
       "en": "Could I have some more bread?",
       "ar": "ممكن عيش زيادة؟",
       "ipa": "/kʊd aɪ hæv sʌm mɔr bred/",
-      "pron": "bread الـ ea /e/ قصيرة، ومفيش /briːd/.",
+      "pron": "bread الـ ea /e/ قصيرة، ومفيش /brid/.",
       "grammar": "more + اسم غير معدود: طلب كمية إضافية.",
       "usage": "في مطعم بيقدم عيش مجاني."
     },
@@ -332,7 +332,7 @@
       "en": "No ice, please.",
       "ar": "من غير تلج، لو سمحت.",
       "ipa": "/noʊ aɪs pliz/",
-      "pron": "ice /aɪs/ فيها /aɪ/ و/s/، ومفيش /iːs/.",
+      "pron": "ice /aɪs/ فيها /aɪ/ و/s/، ومفيش /is/.",
       "grammar": "No + اسم: نفي مختصر في الطلبات.",
       "usage": "في مصر الناس بتحب من غير تلج، بره العكس."
     },
@@ -359,7 +359,7 @@
       "en": "Could you bring me a fork?",
       "ar": "ممكن تجيبلي شوكة؟",
       "ipa": "/kʊd ju brɪŋ mi ə fɔk/",
-      "pron": "bring الـ ng /ŋ/، و fork الـ or /ɔː/.",
+      "pron": "bring الـ ng /ŋ/، و fork الـ or /ɔ/.",
       "grammar": "bring + شخص + شيء: الفعل بياخد مفعولين.",
       "usage": "لما الأدوات ناقصة على الطربيزة."
     },
@@ -368,7 +368,7 @@
       "en": "This is too salty.",
       "ar": "ده مالح أوي.",
       "ipa": "/ðɪs ɪz tu ˈsɔlti/",
-      "pron": "salty الـ al /ɔːl/، والـ l بتتقال.",
+      "pron": "salty الـ al /ɔl/، والـ l بتتقال.",
       "grammar": "too + صفة: أكتر من المقبول، مختلفة عن very.",
       "usage": "شكوى هادية، ممكن تطلب بديل."
     },
@@ -377,7 +377,7 @@
       "en": "It is on me.",
       "ar": "الحساب عليّا.",
       "ipa": "/ɪts ɑn mi/",
-      "pron": "on me بتتوصل /ɒnmi/ في الكلام السريع.",
+      "pron": "on me بتتوصل /ɑnmi/ في الكلام السريع.",
       "grammar": "on + ضمير: تعبير ثابت معناه «أنا هادفع».",
       "usage": "مع أصحاب، بتبان كريمة ومحترمة."
     },
@@ -395,7 +395,7 @@
       "en": "Thank you, it was a lovely meal.",
       "ar": "شكراً، الأكل كان حلو.",
       "ipa": "/θæŋk ju ɪt wɑz ə ˈlʌvli mil/",
-      "pron": "meal /miːl/ طويلة، و lovely الضغط على love.",
+      "pron": "meal /mil/ طويلة، و lovely الضغط على love.",
       "grammar": "was + صفة + اسم: تقييم تجربة كاملة.",
       "usage": "وانت ماشي، للمضيف أو الويتر."
     },
@@ -404,7 +404,7 @@
       "en": "Could you call us a taxi, please?",
       "ar": "ممكن تناديلنا تاكسي، لو سمحت؟",
       "ipa": "/kʊd ju kɔl ʌs ə ˈtæksi pliz/",
-      "pron": "call us بتتوصل /ˈkɔːləs/، و taxi الضغط على tax.",
+      "pron": "call us بتتوصل /ˈkɔləs/، و taxi الضغط على tax.",
       "grammar": "call + شخص + شيء: الفعل بياخد مفعولين.",
       "usage": "بعد الأكل، من المطعم أو الكافيه."
     }

@@ -44,7 +44,7 @@
       "en": "I have a sore throat.",
       "ar": "زوري بيوجعني.",
       "ipa": "/aɪ hæv ə sɔr θroʊt/",
-      "pron": "sore /sɔːr/ مش /sɒr/، و throat الـ th /θ/ والـ oa /əʊ/.",
+      "pron": "sore /sɔr/ مش /sɑr/، و throat الـ th /θ/ والـ oa /oʊ/.",
       "grammar": "sore صفة قبل الاسم، بتوصف الالتهاب.",
       "usage": "للدكتور، وبيوصف العرض بدقة."
     },
@@ -71,7 +71,7 @@
       "en": "It hurts here.",
       "ar": "هنا بيوجعني.",
       "ipa": "/ɪt hɝts hɪr/",
-      "pron": "hurts الـ ur /ɜː/ والـ ts بتتقال، مش /harts/.",
+      "pron": "hurts الـ ur /ɝ/ والـ ts بتتقال، مش /harts/.",
       "grammar": "hurt فعل، والـ s للفاعل it في الحاضر.",
       "usage": "وانت بتشاور على المكان للدكتور."
     },
@@ -80,7 +80,7 @@
       "en": "I have been coughing for three days.",
       "ar": "بسعل من تلات أيام.",
       "ipa": "/aɪ hæv bin ˈkɑfɪŋ fər θri deɪz/",
-      "pron": "coughing الـ ough بتتقال /ɒf/ مش /uː/، فالفعل /kɒf/.",
+      "pron": "coughing الـ ough بتتقال /ɑf/ مش /u/، فالفعل /kɑf/.",
       "grammar": "Present perfect continuous: have been + ing + for + مدة.",
       "usage": "للدكتور، المدة مهمة للتشخيص."
     },
@@ -170,7 +170,7 @@
       "en": "Should I take it before or after food?",
       "ar": "آخده قبل الأكل ولا بعده؟",
       "ipa": "/ʃʊd aɪ teɪk ɪt bɪˈfɔr ɔr ˈɑftər fud/",
-      "pron": "before الضغط على fore، و after الـ a /ɑː/ في الأمريكي.",
+      "pron": "before الضغط على fore، و after الـ a /ɑ/ في الأمريكي.",
       "grammar": "before/after + اسم: حروف جر للزمن.",
       "usage": "سؤال أساسي مع أي دوا."
     },
@@ -233,7 +233,7 @@
       "en": "I think I broke my arm.",
       "ar": "أظن ذراعي اتكسر.",
       "ipa": "/aɪ θɪŋk aɪ broʊk maɪ ɑm/",
-      "pron": "broke الـ o /əʊ/، والـ arm فيها /ɑːr/ بـ r واضحة.",
+      "pron": "broke الـ o /oʊ/، والـ arm فيها /ɑr/ بـ r واضحة.",
       "grammar": "think + جملة من غير that، والماضي للحدث.",
       "usage": "في الطوارئ أو أي عيادة قريبة."
     },
@@ -242,7 +242,7 @@
       "en": "Could you call a doctor?",
       "ar": "ممكن تنادي دكتور؟",
       "ipa": "/kʊd ju kɔl ə ˈdɑktər/",
-      "pron": "call الـ all /ɔːl/، والـ l في الآخر بتتقال.",
+      "pron": "call الـ all /ɔl/، والـ l في الآخر بتتقال.",
       "grammar": "call + مفعول: فعل مباشر.",
       "usage": "في فندق أو مكان عام، للريسبشن."
     },
@@ -287,7 +287,7 @@
       "en": "Can I get a sick note for work?",
       "ar": "ممكن شهادة مرضية للشغل؟",
       "ipa": "/kæn aɪ ɡet ə sɪk noʊt fər wɝk/",
-      "pron": "sick الـ ck /k/، و note /əʊ/، و work الـ or /ɜː/.",
+      "pron": "sick الـ ck /k/، و note /oʊ/، و work الـ or /ɝ/.",
       "grammar": "sick note اسم مركب، و for + الغرض.",
       "usage": "من الدكتور، محتاجها لصاحب العمل."
     },

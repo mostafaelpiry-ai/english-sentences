@@ -8,7 +8,7 @@
       "en": "I have an interview tomorrow.",
       "ar": "عندي مقابلة بكرة.",
       "ipa": "/aɪ hæv ən ˈɪntəvju təˈmɑroʊ/",
-      "pron": "interview الضغط على in، والـ view /vjuː/؛ an قبل interview لأن الكلمة بتبدأ بحرف متحرك.",
+      "pron": "interview الضغط على in، والـ view /vju/؛ an قبل interview لأن الكلمة بتبدأ بحرف متحرك.",
       "grammar": "have + a/an + اسم: ملكية أو ارتباط بحدث.",
       "usage": "كلام عادي مع صاحب، أو لتأكيد ميعاد."
     },
@@ -26,7 +26,7 @@
       "en": "Tell me about yourself.",
       "ar": "احكيلي عن نفسك.",
       "ipa": "/tel mi əˈbaʊt jɔˈself/",
-      "pron": "yourself الضغط على self، والـ your /jɔːr/.",
+      "pron": "yourself الضغط على self، والـ your /jɔr/.",
       "grammar": "فعل أمر + about + ضمير انعكاسي.",
       "usage": "أشهر سؤال في المقابلات، جاوب في دقيقة ونص."
     },
@@ -107,7 +107,7 @@
       "en": "I would like to know the working hours.",
       "ar": "عايز أعرف مواعيد الشغل.",
       "ipa": "/aɪ wʊd laɪk tu noʊ ðə ˈwɝkɪŋ aʊrz/",
-      "pron": "hours الـ our /aʊər/، والـ h ساكتة خالص.",
+      "pron": "hours الـ our /aʊr/، والـ h ساكتة خالص.",
       "grammar": "would like to know + اسم: طلب معلومات بأدب.",
       "usage": "في المقابلة أو أول يوم شغل."
     },
@@ -116,7 +116,7 @@
       "en": "When can you start?",
       "ar": "تقدر تبدأ إمتى؟",
       "ipa": "/wen kæn ju stɑt/",
-      "pron": "start فيها /ɑːr/ مش /æ/، والـ t في الآخر بتتقال.",
+      "pron": "start فيها /ɑr/ مش /æ/، والـ t في الآخر بتتقال.",
       "grammar": "When + can + فاعل + مصدر: سؤال عن المستقبل.",
       "usage": "آخر أسئلة المقابلة عادة."
     },
@@ -143,7 +143,7 @@
       "en": "I will send you my CV today.",
       "ar": "هبعتلك السيرة الذاتية النهاردة.",
       "ipa": "/aɪl send ju maɪ ˌsi ˈvi təˈdeɪ/",
-      "pron": "CV بتتقال حرفين /ˌsiː ˈviː/ في الإنجليزي، مش كلمة.",
+      "pron": "CV بتتقال حرفين /ˌsi ˈvi/ في الإنجليزي، مش كلمة.",
       "grammar": "will + مصدر: وعد أو نية.",
       "usage": "في المقابلة أو في إيميل التقديم."
     },
@@ -152,7 +152,7 @@
       "en": "Could you tell me more about the role?",
       "ar": "ممكن تحكيلي أكتر عن الوظيفة؟",
       "ipa": "/kʊd ju tel mi mɔr əˈbaʊt ðə roʊl/",
-      "pron": "role الـ o /əʊ/ والـ e ساكتة، فبتتقال /rəʊl/ زي roll.",
+      "pron": "role الـ o /oʊ/ والـ e ساكتة، فبتتقال /roʊl/ زي roll.",
       "grammar": "tell + شخص + more about: طلب تفاصيل.",
       "usage": "في المقابلة، بيسيب انطباع إنك مهتم."
     },
@@ -161,7 +161,7 @@
       "en": "What does the job involve?",
       "ar": "الوظيفة بتشمل إيه؟",
       "ipa": "/wɑt dʌz ðə dʒɑb ɪnˈvɑlv/",
-      "pron": "involve الضغط على volve، والـ o التانية /ɒ/.",
+      "pron": "involve الضغط على volve، والـ o التانية /ɑ/.",
       "grammar": "What does + فاعل + مصدر: سؤال عن المحتوى.",
       "usage": "في المقابلة، سؤال محترم ومفيد."
     },
@@ -170,7 +170,7 @@
       "en": "Is there a training period?",
       "ar": "فيه فترة تدريب؟",
       "ipa": "/ɪz ðer ə ˈtreɪnɪŋ ˈpɪriəd/",
-      "pron": "training الضغط على trai، و period تلات مقاطع /ˈpɪəriəd/.",
+      "pron": "training الضغط على trai، و period تلات مقاطع /ˈpɪriəd/.",
       "grammar": "Is there + اسم: سؤال وجود.",
       "usage": "قبل ما تقبل الوظيفة."
     },
@@ -242,7 +242,7 @@
       "en": "I am working on it now.",
       "ar": "بشتغل عليه دلوقتي.",
       "ipa": "/aɪ æm ˈwɝkɪŋ ɑn ɪt naʊ/",
-      "pron": "working on it بتتوصل في الكلام السريع /ˈwɜːkɪŋɒnɪt/.",
+      "pron": "working on it بتتوصل في الكلام السريع /ˈwɝkɪŋɑnɪt/.",
       "grammar": "work on + شيء: حرف الجر on للمشروع.",
       "usage": "رد على متابعة من مديرك."
     },
@@ -251,7 +251,7 @@
       "en": "The report will be ready by Thursday.",
       "ar": "التقرير هيكون جاهز يوم الخميس.",
       "ipa": "/ðə rɪˈpɔt wɪl bi ˈredi baɪ ˈθɝzdeɪ/",
-      "pron": "Thursday الـ th /θ/ والـ s ساكتة في النص: /ˈθɜːzdeɪ/.",
+      "pron": "Thursday الـ th /θ/ والـ s ساكتة في النص: /ˈθɝzdeɪ/.",
       "grammar": "by + يوم: يعني قبل أو في اليوم ده، مش بعده.",
       "usage": "في الشغل، وعد بميعاد محدد."
     },
@@ -305,7 +305,7 @@
       "en": "I think we should focus on the main issue.",
       "ar": "أظن لازم نركز على المشكلة الأساسية.",
       "ipa": "/aɪ θɪŋk wi ʃʊd ˈfoʊkəs ɑn ðə meɪn ˈɪʃu/",
-      "pron": "focus الضغط على fo، و issue /ˈɪʃuː/ مش /ˈɪsjuː/ في الأمريكي.",
+      "pron": "focus الضغط على fo، و issue /ˈɪʃu/ مش /ˈɪsju/ في الأمريكي.",
       "grammar": "should + مصدر: اقتراح، أخف من must.",
       "usage": "في اجتماع لما الكلام يتشعب."
     },
@@ -359,7 +359,7 @@
       "en": "The deadline is next Monday.",
       "ar": "آخر ميعاد الاثنين الجاي.",
       "ipa": "/ðə ˈdedlaɪn ɪz nekst ˈmʌndeɪ/",
-      "pron": "deadline اسم مركب الضغط على dead، والـ Monday /ˈmʌndeɪ/ مش /ˈmɒndeɪ/.",
+      "pron": "deadline اسم مركب الضغط على dead، والـ Monday /ˈmʌndeɪ/ مش /ˈmɑndeɪ/.",
       "grammar": "Present simple لميعاد محدد في المستقبل.",
       "usage": "في الشغل، بيحدد المسؤولية."
     },
@@ -368,7 +368,7 @@
       "en": "I am on annual leave next week.",
       "ar": "أنا في أجازة الأسبوع الجاي.",
       "ipa": "/aɪ æm ɑn ˈænjuəl liv nekst wik/",
-      "pron": "annual الضغط على an، والـ u /ju/، و leave /iːv/.",
+      "pron": "annual الضغط على an، والـ u /ju/، و leave /iv/.",
       "grammar": "on leave تعبير ثابت، بحرف الجر on.",
       "usage": "في الشغل، بلّغ مديرك قبلها بوقت."
     },
@@ -395,7 +395,7 @@
       "en": "I have finished the task.",
       "ar": "خلّصت المهمة.",
       "ipa": "/aɪ hæv ˈfɪnɪʃt ðə tɑsk/",
-      "pron": "finished الـ ed /t/ بعد /ʃ/، و task /ɑː/ في الأمريكي.",
+      "pron": "finished الـ ed /t/ بعد /ʃ/، و task /ɑ/ في الأمريكي.",
       "grammar": "Present perfect: النتيجة مهمة دلوقتي.",
       "usage": "في الشغل، بلاغ مختصر وواضح."
     },

@@ -17,7 +17,7 @@
       "en": "I would like to book a room for two nights.",
       "ar": "عايز أحجز أوضة لليلتين.",
       "ipa": "/aɪ wʊd laɪk tu bʊk ə rum fər tu naɪts/",
-      "pron": "book كفعل الـ oo /ʊ/ قصيرة، مش /buːk/.",
+      "pron": "book كفعل الـ oo /ʊ/ قصيرة، مش /buk/.",
       "grammar": "book + اسم + for + مدة: المدة الكاملة للحجز.",
       "usage": "في الريسبشن أو على التليفون."
     },
@@ -35,7 +35,7 @@
       "en": "How much is a double room per night?",
       "ar": "الأوضة المزدوجة بكام في الليلة؟",
       "ipa": "/haʊ mʌtʃ ɪz ə ˈdʌbl rum pɝ naɪt/",
-      "pron": "double بتتقال /ˈdʌbl/، والـ ou /ʌ/ مش /uː/.",
+      "pron": "double بتتقال /ˈdʌbl/، والـ ou /ʌ/ مش /u/.",
       "grammar": "per + وحدة = لكل وحدة، تعبير ثابت للسعر.",
       "usage": "قبل ما تحجز، اسأل دايماً عن السعر لليلة."
     },
@@ -62,7 +62,7 @@
       "en": "Could I see the room first?",
       "ar": "ممكن أشوف الأوضة الأول؟",
       "ipa": "/kʊd aɪ si ðə rum fɝst/",
-      "pron": "first فيها /ɜː/، ومفيش /fɪəst/.",
+      "pron": "first فيها /ɝ/، ومفيش /fɪəst/.",
       "grammar": "Could I + مصدر: طلب إذن مؤدب.",
       "usage": "قبل ما تحجز أو تستلم، حق طبيعي."
     },
@@ -98,7 +98,7 @@
       "en": "I would like a room with a view.",
       "ar": "عايز أوضة بمنظر.",
       "ipa": "/aɪ wʊd laɪk ə rum wɪð ə vju/",
-      "pron": "view /vjuː/ بـ /v/ بعدها /juː/.",
+      "pron": "view /vju/ بـ /v/ بعدها /ju/.",
       "grammar": "with + اسم: بيوصف مواصفات الأوضة.",
       "usage": "عند الحجز، بيترتب عليها سعر أعلى."
     },
@@ -107,7 +107,7 @@
       "en": "The air conditioning is not working.",
       "ar": "التكييف مش شغال.",
       "ipa": "/ði er kənˈdɪʃənɪŋ ɪz nɑt ˈwɝkɪŋ/",
-      "pron": "working الـ or /ɜː/، والـ ng /ŋ/ من غير g.",
+      "pron": "working الـ or /ɝ/، والـ ng /ŋ/ من غير g.",
       "grammar": "is not + فعل بـ ing: نفي الحالة المستمرة.",
       "usage": "للريسبشن، جملة واضحة من غير لف."
     },
@@ -116,7 +116,7 @@
       "en": "There is no hot water.",
       "ar": "مفيش مياه سخنة.",
       "ipa": "/ðer ɪz noʊ hɑt ˈwɔtər/",
-      "pron": "water الـ a /ɔː/، والـ t خفيفة شبه d في الأمريكي.",
+      "pron": "water الـ a /ɔ/، والـ t خفيفة شبه d في الأمريكي.",
       "grammar": "There is + no + اسم: نفي وجود حاجة.",
       "usage": "للريسبشن أو للصيانة."
     },
@@ -161,7 +161,7 @@
       "en": "What is the Wi-Fi password?",
       "ar": "باسورد الواي فاي إيه؟",
       "ipa": "/wɑt ɪz ðə ˈwaɪfaɪ ˈpɑswɝd/",
-      "pron": "password اسم مركب الضغط على pass، والـ word /wɜːd/.",
+      "pron": "password اسم مركب الضغط على pass، والـ word /wɝd/.",
       "grammar": "What is + اسم: سؤال عن معلومة محددة.",
       "usage": "في الريسبشن أو على كارت في الأوضة."
     },
@@ -197,7 +197,7 @@
       "en": "Could I have the bill, please?",
       "ar": "ممكن الحساب، لو سمحت؟",
       "ipa": "/kʊd aɪ hæv ðə bɪl pliz/",
-      "pron": "bill /bɪl/ قصيرة، ومفيش /biːl/.",
+      "pron": "bill /bɪl/ قصيرة، ومفيش /bil/.",
       "grammar": "Could I have + اسم: طلب مؤدب في مكان خدمي.",
       "usage": "في الفندق أو المطعم."
     },
@@ -215,7 +215,7 @@
       "en": "Could I pay by card, please?",
       "ar": "ممكن أدفع بالكارت، لو سمحت؟",
       "ipa": "/kʊd aɪ peɪ baɪ kɑd pliz/",
-      "pron": "could الـ l ساكتة، والـ please /pliːz/ بـ /z/ في الآخر.",
+      "pron": "could الـ l ساكتة، والـ please /pliz/ بـ /z/ في الآخر.",
       "grammar": "pay by + وسيلة الدفع.",
       "usage": "في الريسبشن أو أي مكان."
     },
@@ -233,7 +233,7 @@
       "en": "Is the hotel close to the beach?",
       "ar": "الفندق قريب من البحر؟",
       "ipa": "/ɪz ðə hoʊˈtel kloʊs tu ðə bitʃ/",
-      "pron": "close كصفة الـ s /s/، و beach /biːtʃ/.",
+      "pron": "close كصفة الـ s /s/، و beach /bitʃ/.",
       "grammar": "close to + مكان: صفة + حرف جر ثابت.",
       "usage": "قبل الحجز، أو في الريسبشن."
     },
@@ -242,7 +242,7 @@
       "en": "Could you recommend a good restaurant nearby?",
       "ar": "ممكن ترشّح مطعم حلو قريب؟",
       "ipa": "/kʊd ju ˌrekəˈmend ə ɡʊd ˈrestrɑnt ˈnɪəbaɪ/",
-      "pron": "restaurant بتتقال /ˈrestrɒnt/ تلات مقاطع، والـ au ساكتة.",
+      "pron": "restaurant بتتقال /ˈrestrɑnt/ تلات مقاطع، والـ au ساكتة.",
       "grammar": "recommend + مفعول مباشر، مفيش حرف جر.",
       "usage": "في الريسبشن، نصيحة محلية أحسن من الخريطة."
     },
@@ -251,7 +251,7 @@
       "en": "I lost my key card.",
       "ar": "ضيّعت كارت الأوضة.",
       "ipa": "/aɪ lɑst maɪ ki kɑd/",
-      "pron": "key /kiː/، و lost /lɒst/ قصيرة.",
+      "pron": "key /ki/، و lost /lɑst/ قصيرة.",
       "grammar": "lost ماضي بسيط من lose، حدث مكتمل.",
       "usage": "في الريسبشن، غالباً هتدفع غرامة صغيرة."
     },

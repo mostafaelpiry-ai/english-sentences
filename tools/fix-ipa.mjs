@@ -33,13 +33,17 @@ for (const file of files) {
   const data = JSON.parse(readFileSync(path, 'utf8'));
   let changed = 0;
   for (const s of (data.sentences || [])) {
-    if (typeof s.ipa !== 'string') continue;
-    const next = toGenAm(s.ipa);
-    if (next !== s.ipa) {
-      console.log(`${s.id}: ${s.ipa} → ${next}`);
-      s.ipa = next;
-      changed++;
+    let touched = false;
+    for (const field of ['ipa', 'pron', 'grammar', 'usage']) {
+      if (typeof s[field] !== 'string') continue;
+      const next = toGenAm(s[field]);
+      if (next !== s[field]) {
+        console.log(`${s.id}.${field}: ${s[field]} → ${next}`);
+        s[field] = next;
+        touched = true;
+      }
     }
+    if (touched) changed++;
   }
   if (changed) {
     totalChanged += changed;

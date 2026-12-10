@@ -35,7 +35,7 @@
       "en": "I have been waiting for an hour.",
       "ar": "مستني من ساعة.",
       "ipa": "/aɪ hæv bin ˈweɪtɪŋ fər ən ˈaʊr/",
-      "pron": "hour الـ h ساكتة خالص، فبتتقال /ˈaʊər/ زي our.",
+      "pron": "hour الـ h ساكتة خالص، فبتتقال /ˈaʊr/ زي our.",
       "grammar": "Present perfect continuous: have been + ing + for + مدة.",
       "usage": "في مطعم أو عيادة، بيوضح حجم المشكلة."
     },
@@ -44,7 +44,7 @@
       "en": "This is the third time I have called.",
       "ar": "دي تالت مرة أتصل.",
       "ipa": "/ðɪs ɪz ðə θɝd taɪm aɪ hæv kɔld/",
-      "pron": "third فيها /θ/ والـ r، صعبة: /θɜːd/ مش /tɜːd/.",
+      "pron": "third فيها /θ/ والـ r، صعبة: /θɝd/ مش /tɝd/.",
       "grammar": "Present perfect بعد It is the first/second time.",
       "usage": "في متابعة شكوى قديمة، بيوريهم الجدية."
     },
@@ -71,7 +71,7 @@
       "en": "Could I speak to someone in charge?",
       "ar": "ممكن أتكلم مع المسؤول؟",
       "ipa": "/kʊd aɪ spik tu ˈsʌmwʌn ɪn tʃɑdʒ/",
-      "pron": "charge الـ ch /tʃ/ والـ ar /ɑː/، فبتتقال /tʃɑːdʒ/.",
+      "pron": "charge الـ ch /tʃ/ والـ ar /ɑ/، فبتتقال /tʃɑdʒ/.",
       "grammar": "someone in charge = المسؤول، تعبير ثابت.",
       "usage": "لما الموظف مش قادر يحل المشكلة."
     },
@@ -98,7 +98,7 @@
       "en": "The product is faulty.",
       "ar": "المنتج فيه عيب.",
       "ipa": "/ðə ˈprɑdʌkt ɪz ˈfɔlti/",
-      "pron": "faulty الـ au /ɔː/ والـ l ساكتة، فبتتقال /ˈfɔːlti/.",
+      "pron": "faulty الـ au /ɔ/ والـ l ساكتة، فبتتقال /ˈfɔlti/.",
       "grammar": "faulty صفة قبل الاسم، بمعنى «فيه عيب صناعة».",
       "usage": "في الضمان أو الاسترجاع."
     },
@@ -116,7 +116,7 @@
       "en": "I was charged twice.",
       "ar": "اتخصم مني مرتين.",
       "ipa": "/aɪ wɑz tʃɑdʒd twaɪs/",
-      "pron": "charged الـ ed /d/ بعد /dʒ/، فبتتقال /tʃɑːdʒd/.",
+      "pron": "charged الـ ed /d/ بعد /dʒ/، فبتتقال /tʃɑdʒd/.",
       "grammar": "مبني للمجهول: was + التصريف التالت.",
       "usage": "مع البنك أو خدمة العملاء، وراجع كشف الحساب."
     },
@@ -125,7 +125,7 @@
       "en": "I never received the order.",
       "ar": "الطلب ما وصلش خالص.",
       "ipa": "/aɪ ˈnevər rɪˈsivd ði ˈɔdər/",
-      "pron": "received الـ ei /iː/ والـ ed /d/، و order الضغط على or.",
+      "pron": "received الـ ei /i/ والـ ed /d/، و order الضغط على or.",
       "grammar": "never + ماضي بسيط: نفي قوي للحدث.",
       "usage": "مع المتجر، ومعاك رقم الطلب."
     },
@@ -179,7 +179,7 @@
       "en": "I have the receipt here.",
       "ar": "الإيصال معايا هنا.",
       "ipa": "/aɪ hæv ðə rɪˈsit hɪr/",
-      "pron": "receipt الـ p ساكتة خالص، فبتتقال /rɪˈsiːt/.",
+      "pron": "receipt الـ p ساكتة خالص، فبتتقال /rɪˈsit/.",
       "grammar": "have + اسم: ملكية.",
       "usage": "في محل أو خدمة عملاء، بتقوّي موقفك."
     },
@@ -197,7 +197,7 @@
       "en": "Please log my complaint.",
       "ar": "سجّل شكواي، لو سمحت.",
       "ipa": "/pliz lɑɡ maɪ kəmˈpleɪnt/",
-      "pron": "log الـ o /ɒ/، ومفيش /əʊ/.",
+      "pron": "log الـ o /ɑ/، ومفيش /oʊ/.",
       "grammar": "log + مفعول: فعل بمعنى «يسجّل رسمياً».",
       "usage": "في مكالمة خدمة عملاء، عشان يبقى فيه رقم شكوى."
     },
@@ -206,7 +206,7 @@
       "en": "I am still waiting for an answer.",
       "ar": "لسه مستني رد.",
       "ipa": "/aɪ æm stɪl ˈweɪtɪŋ fər ən ˈɑnsər/",
-      "pron": "answer الـ w ساكتة، فبتتقال /ˈɑːnsər/.",
+      "pron": "answer الـ w ساكتة، فبتتقال /ˈɑnsər/.",
       "grammar": "still في النص بين الفعل المساعد والصفة.",
       "usage": "في متابعة شكوى مفتوحة."
     },
@@ -224,7 +224,7 @@
       "en": "I understand, but that does not solve my problem.",
       "ar": "فاهم، بس ده مش بيحل مشكلتي.",
       "ipa": "/aɪ ˌʌndəˈstænd bʌt ðæt dʌz nɑt sɑlv maɪ ˈprɑbləm/",
-      "pron": "solve الـ o /ɒ/ والـ v، ومفيش /sɒljuː/ خيالية.",
+      "pron": "solve الـ o /ɑ/ والـ v، ومفيش /sɑlju/ خيالية.",
       "grammar": "but بيربط تعاطف مع رفض.",
       "usage": "في خدمة عملاء، بيوقف الأعذار الجاهزة."
     },
@@ -242,7 +242,7 @@
       "en": "I will take this further.",
       "ar": "هروح بالموضوع أبعد.",
       "ipa": "/aɪl teɪk ðɪs ˈfɝðər/",
-      "pron": "further فيها /ɜː/ و/ð/، والـ th مجهورة.",
+      "pron": "further فيها /ɝ/ و/ð/، والـ th مجهورة.",
       "grammar": "take further تعبير معناه «يشتكي لمستوى أعلى».",
       "usage": "آخر خطوة في شكوى، قولها بعد ما استنفدت الحلول."
     },
@@ -260,7 +260,7 @@
       "en": "The room was not clean.",
       "ar": "الأوضة مكانتش نضيفة.",
       "ipa": "/ðə rum wɑz nɑt klin/",
-      "pron": "room /ruːm/ بـ /uː/ طويلة، ومفيش /ʊ/.",
+      "pron": "room /rum/ بـ /u/ طويلة، ومفيش /ʊ/.",
       "grammar": "was not + صفة: وصف حالة في الماضي.",
       "usage": "في فندق، وأفضل تقولها بدري."
     },
@@ -269,7 +269,7 @@
       "en": "The food arrived cold.",
       "ar": "الأكل وصل بارد.",
       "ipa": "/ðə fud əˈraɪvd koʊld/",
-      "pron": "arrived الـ ed /d/ بعد /v/، و cold /əʊ/ مع l ساكتة قبلها.",
+      "pron": "arrived الـ ed /d/ بعد /v/، و cold /oʊ/ مع l ساكتة قبلها.",
       "grammar": "arrive + صفة: الفعل بيوصف حالة الوصول.",
       "usage": "في مطعم أو دليفري، بيطلب تعويض."
     },
@@ -278,7 +278,7 @@
       "en": "Your colleague promised me a call.",
       "ar": "زميلك وعدني بمكالمة.",
       "ipa": "/jɔr ˈkɑliɡ ˈprɑmɪst mi ə kɔl/",
-      "pron": "colleague الضغط على col، والـ league /liːɡ/؛ promised الـ ed /t/.",
+      "pron": "colleague الضغط على col، والـ league /liɡ/؛ promised الـ ed /t/.",
       "grammar": "promise + شخص + شيء: الفعل بياخد مفعولين.",
       "usage": "في متابعة، بيوضح إن فيه وعد اتاخد."
     },
@@ -287,7 +287,7 @@
       "en": "I am not asking for much.",
       "ar": "أنا مش بطلب كتير.",
       "ipa": "/aɪ æm nɑt ˈɑskɪŋ fər mʌtʃ/",
-      "pron": "asking الـ a /ɑː/ في الأمريكي، والـ ng /ŋ/.",
+      "pron": "asking الـ a /ɑ/ في الأمريكي، والـ ng /ŋ/.",
       "grammar": "Present continuous مع نفي: بيخفف الطلب.",
       "usage": "في تفاوض على حل، بنبرة معقولة."
     },
@@ -305,7 +305,7 @@
       "en": "Thank you for sorting it out.",
       "ar": "شكراً إنك حلّيتها.",
       "ipa": "/θæŋk ju fər ˈsɔtɪŋ ɪt aʊt/",
-      "pron": "sorting الـ or /ɔː/، و sort out فعل مركب معناه «يحل».",
+      "pron": "sorting الـ or /ɔ/، و sort out فعل مركب معناه «يحل».",
       "grammar": "sort out فعل مركب، والضمير في النص.",
       "usage": "لما المشكلة تتحل، بتسيب العلاقة كويسة."
     },

@@ -17,7 +17,7 @@
       "en": "It is half past nine.",
       "ar": "الساعة تسعة ونص.",
       "ipa": "/ɪt ɪz hɑf pɑst naɪn/",
-      "pron": "half الـ l ساكتة، فبتتقال /hɑːf/ زي haff.",
+      "pron": "half الـ l ساكتة، فبتتقال /hɑf/ زي haff.",
       "grammar": "half past + ساعة: صيغة الوقت البريطانية.",
       "usage": "في بريطانيا. في أمريكا بيقولوا nine thirty."
     },
@@ -44,7 +44,7 @@
       "en": "Are you free tomorrow evening?",
       "ar": "فاضي بكرة بالليل؟",
       "ipa": "/ɑr ju fri təˈmɑroʊ ˈivnɪŋ/",
-      "pron": "free /friː/، و evening الضغط على eve.",
+      "pron": "free /fri/، و evening الضغط على eve.",
       "grammar": "free + ظرف زمن: وصف التوفر.",
       "usage": "قبل ما تعزم حد، سؤال مهذب."
     },
@@ -53,7 +53,7 @@
       "en": "Let us meet at noon.",
       "ar": "خلينا نتقابل الضهر.",
       "ipa": "/lets mit ət nun/",
-      "pron": "noon /nuːn/ بـ /uː/ طويلة، ومفيش /ʊ/.",
+      "pron": "noon /nun/ بـ /u/ طويلة، ومفيش /ʊ/.",
       "grammar": "meet at + وقت: حرف الجر at.",
       "usage": "مع زمايل أو أصحاب، ميعاد واضح."
     },
@@ -71,7 +71,7 @@
       "en": "It is on Monday.",
       "ar": "يوم الاثنين.",
       "ipa": "/ɪt ɪz ɑn ˈmʌndeɪ/",
-      "pron": "Monday الضغط على Mon، والـ o /ʌ/ مش /ɒ/.",
+      "pron": "Monday الضغط على Mon، والـ o /ʌ/ مش /ɑ/.",
       "grammar": "on + يوم: حرف الجر الثابت مع الأيام.",
       "usage": "لما تحدد ميعاد أو مناسبة."
     },
@@ -80,7 +80,7 @@
       "en": "I will be back in ten minutes.",
       "ar": "هرجع بعد عشر دقايق.",
       "ipa": "/aɪl bi bæk ɪn ten ˈmɪnɪts/",
-      "pron": "minutes الضغط على min، والـ u /ɪ/ مش /juː/.",
+      "pron": "minutes الضغط على min، والـ u /ɪ/ مش /ju/.",
       "grammar": "in + مدة = بعد مدة، مختلفة عن within.",
       "usage": "في الشغل أو مكالمة، تقدير زمني."
     },
@@ -89,7 +89,7 @@
       "en": "The meeting starts at nine sharp.",
       "ar": "الاجتماع يبدأ تسعة بالظبط.",
       "ipa": "/ðə ˈmitɪŋ stɑts ət naɪn ʃɑp/",
-      "pron": "sharp /ʃɑːp/ فيها /ʃ/، ومفيش /s/ في الأول.",
+      "pron": "sharp /ʃɑp/ فيها /ʃ/، ومفيش /s/ في الأول.",
       "grammar": "sharp بعد الوقت معناها «بالظبط».",
       "usage": "في الشغل، بتوضح إن التأخير مش مقبول."
     },
@@ -98,7 +98,7 @@
       "en": "Could we move it to Thursday?",
       "ar": "ممكن نأجلها للخميس؟",
       "ipa": "/kʊd wi muv ɪt tu ˈθɝzdeɪ/",
-      "pron": "Thursday الـ th /θ/ والـ s ساكتة: /ˈθɜːzdeɪ/.",
+      "pron": "Thursday الـ th /θ/ والـ s ساكتة: /ˈθɝzdeɪ/.",
       "grammar": "move + شيء + to + وقت: تغيير الميعاد.",
       "usage": "في الشغل، قبل الميعاد بوقت كافي."
     },
@@ -143,7 +143,7 @@
       "en": "See you next week.",
       "ar": "أشوفك الأسبوع الجاي.",
       "ipa": "/ˈsi ju nekst wik/",
-      "pron": "next فيها /kst/ ورا بعض، والـ week /iːk/.",
+      "pron": "next فيها /kst/ ورا بعض، والـ week /ik/.",
       "grammar": "next + اسم زمن، من غير the.",
       "usage": "وداع مع زميل أو صاحب."
     },
@@ -188,7 +188,7 @@
       "en": "It is already past ten.",
       "ar": "عدّت عشرة خلاص.",
       "ipa": "/ɪt ɪz ɔlˈredi pɑst ten/",
-      "pron": "already الضغط على re، والـ al في الأول /ɔːl/.",
+      "pron": "already الضغط على re، والـ al في الأول /ɔl/.",
       "grammar": "already ظرف بيحط بين المساعد والفعل أو قبله.",
       "usage": "لما الوقت فات، بتستعجل حد بلطف."
     },
@@ -197,7 +197,7 @@
       "en": "I need more time.",
       "ar": "محتاج وقت أكتر.",
       "ipa": "/aɪ nid mɔr taɪm/",
-      "pron": "more /mɔːr/ مش /mʊər/، والـ time /taɪm/.",
+      "pron": "more /mɔr/ مش /mʊr/، والـ time /taɪm/.",
       "grammar": "more + اسم غير معدود: كمية أكبر.",
       "usage": "في الشغل، ولو ممكن حدد كام يوم."
     },
@@ -224,7 +224,7 @@
       "en": "The shop closes at nine.",
       "ar": "المحل بيقفل تسعة.",
       "ipa": "/ðə ʃɑp ˈkloʊzɪz ət naɪn/",
-      "pron": "closes الـ es /ɪz/ لأن الفعل بينتهي بصوت /z/، و shop /ʃɒp/.",
+      "pron": "closes الـ es /ɪz/ لأن الفعل بينتهي بصوت /z/، و shop /ʃɑp/.",
       "grammar": "Present simple لمواعيد ثابتة.",
       "usage": "قبل ما تروح محل، مهم تعرفها."
     },

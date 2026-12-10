@@ -44,7 +44,7 @@
       "en": "Someone is hurt.",
       "ar": "فيه حد مصاب.",
       "ipa": "/ˈsʌmwʌn ɪz hɝt/",
-      "pron": "someone بتتقال كلمة واحدة، و hurt الـ ur /ɜː/.",
+      "pron": "someone بتتقال كلمة واحدة، و hurt الـ ur /ɝ/.",
       "grammar": "Someone + is + صفة/اسم: فاعل غير محدد.",
       "usage": "في مكان حادثة، لللي بيتصل بالإسعاف."
     },
@@ -53,7 +53,7 @@
       "en": "He is not breathing.",
       "ar": "مش بيتنفس.",
       "ipa": "/hi ɪz nɑt ˈbriðɪŋ/",
-      "pron": "breathing الـ ea /iː/ والـ th /ð/ مجهورة، مش /θ/.",
+      "pron": "breathing الـ ea /i/ والـ th /ð/ مجهورة، مش /θ/.",
       "grammar": "Present continuous منفي: حالة جارية دلوقتي.",
       "usage": "معلومة حرجة في مكالمة إسعاف."
     },
@@ -80,7 +80,7 @@
       "en": "My bag has been stolen.",
       "ar": "شنطتي اتسرقت.",
       "ipa": "/maɪ bæɡ hæz bin ˈstoʊlən/",
-      "pron": "stolen التصريف التالت من steal، الـ o /əʊ/.",
+      "pron": "stolen التصريف التالت من steal، الـ o /oʊ/.",
       "grammar": "Present perfect مبني للمجهول: has been + التصريف التالت.",
       "usage": "في قسم الشرطة أو مع الفندق."
     },
@@ -89,7 +89,7 @@
       "en": "I lost my passport.",
       "ar": "ضيّعت جواز سفري.",
       "ipa": "/aɪ lɑst maɪ ˈpɑspɔt/",
-      "pron": "passport الضغط على pass، والـ port /pɔːt/.",
+      "pron": "passport الضغط على pass، والـ port /pɔt/.",
       "grammar": "lost ماضي بسيط من lose.",
       "usage": "اتصل بسفارتك فوراً، ومعاك صورة الجواز."
     },
@@ -98,7 +98,7 @@
       "en": "Someone took my phone.",
       "ar": "حد خد تليفوني.",
       "ipa": "/ˈsʌmwʌn tʊk maɪ foʊn/",
-      "pron": "took /tʊk/ مش /tuːk/، و phone الـ ph /f/.",
+      "pron": "took /tʊk/ مش /tuk/، و phone الـ ph /f/.",
       "grammar": "took ماضي شاذ من take.",
       "usage": "في قسم الشرطة، وبيوصف المكان والوقت."
     },
@@ -152,7 +152,7 @@
       "en": "Is there a doctor here?",
       "ar": "فيه دكتور هنا؟",
       "ipa": "/ɪz ðer ə ˈdɑktər hɪr/",
-      "pron": "doctor الضغط على doc، و here /hɪər/.",
+      "pron": "doctor الضغط على doc، و here /hɪr/.",
       "grammar": "Is there + اسم + ظرف مكان.",
       "usage": "في مكان عام لما حد يتعب."
     },
@@ -161,7 +161,7 @@
       "en": "I am bleeding.",
       "ar": "أنا بنزف.",
       "ipa": "/aɪ æm ˈblidɪŋ/",
-      "pron": "bleeding الـ ee /iː/ طويلة، والـ ng /ŋ/ من غير g.",
+      "pron": "bleeding الـ ee /i/ طويلة، والـ ng /ŋ/ من غير g.",
       "grammar": "Present continuous: حاجة بتحصل دلوقتي.",
       "usage": "للمسعف أو أي حد قريب، وبتحدد مكان الجرح."
     },
@@ -233,7 +233,7 @@
       "en": "Please hurry.",
       "ar": "بسرعة، لو سمحت.",
       "ipa": "/pliz ˈhʌri/",
-      "pron": "hurry الـ ur /ʌ/ مش /ɜː/، والـ rr /r/ واحدة.",
+      "pron": "hurry الـ ur /ʌ/ مش /ɝ/، والـ rr /r/ واحدة.",
       "grammar": "فعل أمر في كلمة واحدة، بيستعجل الطرف التاني.",
       "usage": "في مكالمة طوارئ، بنبرة واضحة مش صراخ."
     },
@@ -242,7 +242,7 @@
       "en": "Stay calm.",
       "ar": "اهدى.",
       "ipa": "/steɪ kɑm/",
-      "pron": "calm الـ l ساكتة، فبتتقال /kɑːm/ زي come في النطق تقريباً.",
+      "pron": "calm الـ l ساكتة، فبتتقال /kɑm/ زي come في النطق تقريباً.",
       "grammar": "فعل أمر + صفة: تعليمة مطمّنة.",
       "usage": "لمصاب أو لحد متوتر، في موقف طارئ."
     },
@@ -260,7 +260,7 @@
       "en": "Are you okay?",
       "ar": "انت كويس؟",
       "ipa": "/ɑr ju oʊˈkeɪ/",
-      "pron": "okay الضغط على kay، و are /ɑːr/ واضحة في السؤال.",
+      "pron": "okay الضغط على kay، و are /ɑr/ واضحة في السؤال.",
       "grammar": "be + صفة في سؤال: حالة الشخص.",
       "usage": "لما حد يقع أو يحصله حاجة."
     },

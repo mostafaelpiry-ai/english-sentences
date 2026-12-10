@@ -62,7 +62,7 @@
       "en": "I am proud of you.",
       "ar": "أنا فخور بيك.",
       "ipa": "/aɪ æm praʊd əv ju/",
-      "pron": "proud /praʊd/ فيها /aʊ/، والـ of /əv/ مش /ɒf/.",
+      "pron": "proud /praʊd/ فيها /aʊ/، والـ of /əv/ مش /ɑf/.",
       "grammar": "proud of + شخص: حرف الجر of.",
       "usage": "لابنك أو صاحبك، جملة دعم قوية."
     },
@@ -89,7 +89,7 @@
       "en": "I am not in the mood.",
       "ar": "مش في المزاج.",
       "ipa": "/aɪ æm nɑt ɪn ðə mud/",
-      "pron": "mood /muːd/ بـ /uː/ طويلة، ومفيش /ʊ/.",
+      "pron": "mood /mud/ بـ /u/ طويلة، ومفيش /ʊ/.",
       "grammar": "in the mood تعبير ثابت معناه «لائق نفسياً».",
       "usage": "مع الأصحاب، بترفض دعوة من غير تفصيل."
     },
@@ -107,7 +107,7 @@
       "en": "I do not care.",
       "ar": "مش فارقة معايا.",
       "ipa": "/aɪ du nɑt ker/",
-      "pron": "care فيها /eər/، ومفيش /kɑːr/.",
+      "pron": "care فيها /er/، ومفيش /kɑr/.",
       "grammar": "do not + مصدر: نفي الحاضر.",
       "usage": "خد بالك: بتبان باردة. مع الغريب أحسن I do not mind."
     },
@@ -116,7 +116,7 @@
       "en": "I love it.",
       "ar": "أنا حبيته.",
       "ipa": "/aɪ lʌv ɪt/",
-      "pron": "love الـ o /ʌ/ مش /ɒ/، والـ v صوت مجهور.",
+      "pron": "love الـ o /ʌ/ مش /ɑ/، والـ v صوت مجهور.",
       "grammar": "love + مفعول: فعل مباشر.",
       "usage": "عن حاجة أو فكرة، حماس حقيقي مش مجاملة."
     },
@@ -179,7 +179,7 @@
       "en": "That is not fair.",
       "ar": "ده مش عدل.",
       "ipa": "/ðæt ɪz nɑt fer/",
-      "pron": "fair /feər/ زي fare، ومفيش /fɑːr/.",
+      "pron": "fair /fer/ زي fare، ومفيش /fɑr/.",
       "grammar": "be + not + صفة: حكم على الموقف.",
       "usage": "مع الأصحاب أو في نقاش، بحذر في الشغل."
     },
@@ -260,7 +260,7 @@
       "en": "I am over it now.",
       "ar": "عدّت خلاص.",
       "ipa": "/aɪ æm ˈoʊvər ɪt naʊ/",
-      "pron": "over الـ o /əʊ/، والـ r في الآخر خفيفة.",
+      "pron": "over الـ o /oʊ/، والـ r في الآخر خفيفة.",
       "grammar": "be over + شيء: تعبير معناه «خلصت منه نفسياً».",
       "usage": "لما حد يسأل عن مشكلة قديمة."
     },
@@ -278,7 +278,7 @@
       "en": "I am glad to hear that.",
       "ar": "مبسوط أسمع ده.",
       "ipa": "/aɪ æm ɡlæd tu hɪr ðæt/",
-      "pron": "glad /ɡlæd/ بـ /æ/، و hear /hɪər/.",
+      "pron": "glad /ɡlæd/ بـ /æ/، و hear /hɪr/.",
       "grammar": "glad + to + مصدر: رد على خبر.",
       "usage": "لما حد يقول خبر حلو، رسمي أو ودّي."
     },
@@ -287,7 +287,7 @@
       "en": "I am sorry to hear that.",
       "ar": "آسف أسمع ده.",
       "ipa": "/aɪ æm ˈsɑri tu hɪr ðæt/",
-      "pron": "sorry الـ o /ɒ/، والضغط على sor.",
+      "pron": "sorry الـ o /ɑ/، والضغط على sor.",
       "grammar": "sorry + to + مصدر: تعاطف مع خبر.",
       "usage": "لما حد يقول خبر وحش، بأدب من غير تفاصيل."
     },
@@ -314,7 +314,7 @@
       "en": "It means a lot to me.",
       "ar": "ده يعنيلي كتير.",
       "ipa": "/ɪt minz ə lɑt tu mi/",
-      "pron": "means الـ s /z/، و lot /lɒt/ قصيرة.",
+      "pron": "means الـ s /z/، و lot /lɑt/ قصيرة.",
       "grammar": "mean + مفعول: فعل مباشر.",
       "usage": "لما حد يعمل لك حاجة أو يقول كلمة مؤثرة."
     }

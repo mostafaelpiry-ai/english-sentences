@@ -26,7 +26,7 @@
       "en": "Here is my passport and ticket.",
       "ar": "ده جواز سفري وتذكرتي.",
       "ipa": "/hɪr ɪz maɪ ˈpɑspɔt ənd ˈtɪkɪt/",
-      "pron": "passport الضغط على pass، والـ port /pɔːt/.",
+      "pron": "passport الضغط على pass، والـ port /pɔt/.",
       "grammar": "Here is + اسم: صيغة تسليم حاجة لموظف.",
       "usage": "لما الموظف يطلب أوراقك في المطار."
     },
@@ -35,7 +35,7 @@
       "en": "Do I need to check this bag?",
       "ar": "لازم أسجّل الشنطة دي؟",
       "ipa": "/du aɪ nid tu tʃek ðɪs bæɡ/",
-      "pron": "need to بتتقال /ˈniːdtə/ سريعة، و bag /bæɡ/.",
+      "pron": "need to بتتقال /ˈnidtə/ سريعة، و bag /bæɡ/.",
       "grammar": "Do I need to + مصدر: سؤال عن الضرورة.",
       "usage": "عند الكاونتر، للشنطة اللي مش عارف حجمها مسموح ولا لأ."
     },
@@ -71,7 +71,7 @@
       "en": "What time does boarding start?",
       "ar": "الصعود للطيارة بيبدأ الساعة كام؟",
       "ipa": "/wɑt taɪm dʌz ˈbɔdɪŋ stɑt/",
-      "pron": "boarding الـ oa /ɔː/، والـ ng /ŋ/ من غير g.",
+      "pron": "boarding الـ oa /ɔ/، والـ ng /ŋ/ من غير g.",
       "grammar": "What time + does + فاعل + مصدر: سؤال عن التوقيت.",
       "usage": "عند البوابة أو مع موظف الشركة."
     },
@@ -152,7 +152,7 @@
       "en": "Is the flight on time?",
       "ar": "الطيارة في الميعاد؟",
       "ipa": "/ɪz ðə flaɪt ɑn taɪm/",
-      "pron": "on time بتتوصل /ɒnˈtaɪm/ في الكلام السريع.",
+      "pron": "on time بتتوصل /ɑnˈtaɪm/ في الكلام السريع.",
       "grammar": "on time صفة مركبة، عكس delayed.",
       "usage": "قبل ما تروح المطار، مع أي موظف."
     },
@@ -206,7 +206,7 @@
       "en": "Where is passport control?",
       "ar": "الجوازات فين؟",
       "ipa": "/wer ɪz ˈpɑspɔt kənˈtroʊl/",
-      "pron": "control الضغط على trol، والـ o /əʊ/.",
+      "pron": "control الضغط على trol، والـ o /oʊ/.",
       "grammar": "Where is + اسم: سؤال مكان بسيط.",
       "usage": "في المطار، مع أي موظف."
     },
@@ -242,7 +242,7 @@
       "en": "I am staying for a week.",
       "ar": "هقعد أسبوع.",
       "ipa": "/aɪm ˈsteɪɪŋ fər ə wik/",
-      "pron": "week /wiːk/ طويلة، ومفيش /wɪk/.",
+      "pron": "week /wik/ طويلة، ومفيش /wɪk/.",
       "grammar": "for + مدة: المدة الكاملة للإقامة.",
       "usage": "رد على سؤال المدة، أو في الفندق."
     },
@@ -269,7 +269,7 @@
       "en": "Does this bus go to the airport?",
       "ar": "الباص ده رايح المطار؟",
       "ipa": "/dʌz ðɪs bʌs ɡoʊ tu ði ˈeəpɔt/",
-      "pron": "airport الضغط على air، والـ port /pɔːt/.",
+      "pron": "airport الضغط على air، والـ port /pɔt/.",
       "grammar": "Does + فاعل + مصدر: سؤال Present simple.",
       "usage": "وانت بتستقل باص أو قبل ما تطلع."
     },
@@ -278,7 +278,7 @@
       "en": "Is it far from here?",
       "ar": "بعيد من هنا؟",
       "ipa": "/ɪz ɪt fɑr frəm hɪr/",
-      "pron": "far /fɑːr/، و from بتتقال /frəm/ خفيفة.",
+      "pron": "far /fɑr/، و from بتتقال /frəm/ خفيفة.",
       "grammar": "far from: حرف جر ثابت مع far.",
       "usage": "سؤال سريع عن المسافة، لأي حد."
     },
@@ -296,7 +296,7 @@
       "en": "How long does the journey take?",
       "ar": "الرحلة بتاخد قد إيه؟",
       "ipa": "/haʊ lɑŋ dʌz ðə ˈdʒɝni teɪk/",
-      "pron": "journey الضغط على jour، والـ our /ɜː/.",
+      "pron": "journey الضغط على jour، والـ our /ɝ/.",
       "grammar": "How long + does + فاعل + take: سؤال عن مدة الرحلة.",
       "usage": "قبل ما تركب تاكسي أو قطر."
     },
@@ -323,7 +323,7 @@
       "en": "Which platform does the train leave from?",
       "ar": "القطر بيقوم من أي رصيف؟",
       "ipa": "/wɪtʃ ˈplætfɔm dʌz ðə treɪn liv frɑm/",
-      "pron": "platform الضغط على plat، والـ orm /ɔːm/.",
+      "pron": "platform الضغط على plat، والـ orm /ɔm/.",
       "grammar": "leave from + مكان: حرف الجر جزء من الفعل.",
       "usage": "في المحطة، قبل الميعاد."
     },
@@ -359,7 +359,7 @@
       "en": "Can I pay by card?",
       "ar": "ممكن أدفع بالكارت؟",
       "ipa": "/kæn aɪ peɪ baɪ kɑd/",
-      "pron": "pay /peɪ/، و card /kɑːd/ بـ /ɑː/ في البريطاني.",
+      "pron": "pay /peɪ/، و card /kɑd/ بـ /ɑ/ في البريطاني.",
       "grammar": "pay by + وسيلة الدفع: حرف الجر by.",
       "usage": "في أي مكان، قبل ما تطلب أو تدفع."
     },

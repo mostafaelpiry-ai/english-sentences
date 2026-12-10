@@ -17,7 +17,7 @@
       "en": "Can I ask you something?",
       "ar": "ممكن أسألك حاجة؟",
       "ipa": "/kæn aɪ ɑsk ju ˈsʌmθɪŋ/",
-      "pron": "ask الـ a /ɑː/ في الأمريكي، و something الـ th /θ/.",
+      "pron": "ask الـ a /ɑ/ في الأمريكي، و something الـ th /θ/.",
       "grammar": "Can I + مصدر: طلب إذن.",
       "usage": "قبل سؤال شخصي أو طلب، بيهيّئ الطرف التاني."
     },
@@ -35,7 +35,7 @@
       "en": "Do you mind if I sit here?",
       "ar": "تمانع لو أقعد هنا؟",
       "ipa": "/du ju maɪnd ɪf aɪ sɪt hɪr/",
-      "pron": "sit /sɪt/ قصيرة، و here /hɪər/.",
+      "pron": "sit /sɪt/ قصيرة، و here /hɪr/.",
       "grammar": "Do you mind if + جملة كاملة؛ الرد المنفي معناه «اتفضل».",
       "usage": "في قطر أو كافيه فيه مكان فاضي جنب حد."
     },
@@ -53,7 +53,7 @@
       "en": "Is it okay if I leave early today?",
       "ar": "ينفع أمشي بدري النهاردة؟",
       "ipa": "/ɪz ɪt oʊˈkeɪ ɪf aɪ liv ˈɝli təˈdeɪ/",
-      "pron": "early فيها /ɜː/ و/l/، ومفيش /ˈɪərli/.",
+      "pron": "early فيها /ɝ/ و/l/، ومفيش /ˈɪrli/.",
       "grammar": "Is it okay if + جملة: طلب إذن بصيغة سؤال.",
       "usage": "مع مديرك أو المسؤول، بيسيب له مساحة يقول لأ."
     },
@@ -62,7 +62,7 @@
       "en": "I would like a glass of water, please.",
       "ar": "عايز كوباية مياه، لو سمحت.",
       "ipa": "/aɪ wʊd laɪk ə ɡlɑs əv ˈwɔtər pliz/",
-      "pron": "water الـ a /ɔː/، والـ t خفيفة شبه d في الأمريكي.",
+      "pron": "water الـ a /ɔ/، والـ t خفيفة شبه d في الأمريكي.",
       "grammar": "would like + اسم: ألطف من want، وبيسيب مجال للرفض.",
       "usage": "في مطعم أو عند حد. want لوحدها بتبان أوامر."
     },
@@ -71,7 +71,7 @@
       "en": "Could I have a receipt, please?",
       "ar": "ممكن إيصال، لو سمحت؟",
       "ipa": "/kʊd aɪ hæv ə rɪˈsit pliz/",
-      "pron": "receipt الـ p ساكتة خالص، فبتتقال /rɪˈsiːt/.",
+      "pron": "receipt الـ p ساكتة خالص، فبتتقال /rɪˈsit/.",
       "grammar": "Could I have + اسم: طلب مؤدب في مكان خدمي.",
       "usage": "في محل أو بنك أو أي مكان بيدفع."
     },
@@ -89,7 +89,7 @@
       "en": "Thanks a lot.",
       "ar": "شكراً كتير.",
       "ipa": "/θæŋks ə lɑt/",
-      "pron": "thanks الـ ks /ks/، و lot /lɒt/ قصيرة.",
+      "pron": "thanks الـ ks /ks/، و lot /lɑt/ قصيرة.",
       "grammar": "a lot كمحدد للكمية، من غير of.",
       "usage": "ودّي وسريع، مع الأصحاب والزمايل."
     },
@@ -125,7 +125,7 @@
       "en": "It is the least I could do.",
       "ar": "ده أقل حاجة أقدر أعملها.",
       "ipa": "/ɪts ðə list aɪ kʊd du/",
-      "pron": "least /liːst/ فيها /st/ في الآخر، و could الـ l ساكتة.",
+      "pron": "least /list/ فيها /st/ في الآخر، و could الـ l ساكتة.",
       "grammar": "the least + جملة موصولة محذوفة، صيغة تفضيل.",
       "usage": "لما حد بيشكرك على مساعدة، تواضع في الشغل."
     },
@@ -170,7 +170,7 @@
       "en": "Would you like some tea?",
       "ar": "تحب تشرب شاي؟",
       "ipa": "/wʊd ju laɪk sʌm ti/",
-      "pron": "tea /tiː/ طويلة، ومفيش /teɪ/.",
+      "pron": "tea /ti/ طويلة، ومفيش /teɪ/.",
       "grammar": "Would you like + اسم: عرض مؤدب، والرد بـ Yes, please.",
       "usage": "لضيف في بيتك أو زميل في الشغل."
     },
@@ -179,7 +179,7 @@
       "en": "Yes, please.",
       "ar": "أيوه، لو سمحت.",
       "ipa": "/jes pliz/",
-      "pron": "yes /jes/، و please /pliːz/ بـ /z/ في الآخر.",
+      "pron": "yes /jes/، و please /pliz/ بـ /z/ في الآخر.",
       "grammar": "الرد المهذب على العرض، please أساسية هنا.",
       "usage": "لما تقبل عرض أكل أو مساعدة."
     },
@@ -197,7 +197,7 @@
       "en": "Help yourself.",
       "ar": "اتفضل، خود براحتك.",
       "ipa": "/help jɔˈself/",
-      "pron": "yourself الضغط على self، والـ our /ɔː/.",
+      "pron": "yourself الضغط على self، والـ our /ɔ/.",
       "grammar": "فعل أمر + ضمير انعكاسي: تعبير ثابت للضيافة.",
       "usage": "لضيف على سفرة أو بوفيه."
     },
@@ -224,7 +224,7 @@
       "en": "Sorry to bother you.",
       "ar": "آسف إني بزعجك.",
       "ipa": "/ˈsɑri tu ˈbɑðər ju/",
-      "pron": "bother الـ th /ð/ مجهورة والـ o /ɒ/.",
+      "pron": "bother الـ th /ð/ مجهورة والـ o /ɑ/.",
       "grammar": "Sorry + to + مصدر: اعتذار عن فعل جاي.",
       "usage": "قبل طلب من حد مشغول."
     },
@@ -233,7 +233,7 @@
       "en": "Sorry, I did not mean that.",
       "ar": "آسف، مقصدتش كده.",
       "ipa": "/ˈsɑri aɪ dɪd nɑt min ðæt/",
-      "pron": "mean /miːn/ مش /men/، والـ th في that /ð/.",
+      "pron": "mean /min/ مش /men/، والـ th في that /ð/.",
       "grammar": "did not mean: نفي الماضي بفعل mean بمعنى «يقصد».",
       "usage": "لما كلمة طلعت وحشة أو فهمت غلط."
     },
@@ -260,7 +260,7 @@
       "en": "No worries at all.",
       "ar": "ولا يهمك خالص.",
       "ipa": "/noʊ ˈwʌriz ət ɔl/",
-      "pron": "worries الـ o /ʌ/ والـ ie /i/، و all /ɔːl/.",
+      "pron": "worries الـ o /ʌ/ والـ ie /i/، و all /ɔl/.",
       "grammar": "No + اسم جمع: نفي قوي، تعبير عامي للطمأنة.",
       "usage": "رد على اعتذار، ودّي جداً."
     },
@@ -269,7 +269,7 @@
       "en": "That is all right.",
       "ar": "مفيش مشكلة، عادي.",
       "ipa": "/ðæts ɔl raɪt/",
-      "pron": "all right فيها /ɔːl/ بعدها /r/، فبتتوصل /ɔːlraɪt/.",
+      "pron": "all right فيها /ɔl/ بعدها /r/، فبتتوصل /ɔlraɪt/.",
       "grammar": "all right صفة مركبة، بتتكتب كلمتين.",
       "usage": "رد محايد ومهذب على اعتذار."
     },
@@ -323,7 +323,7 @@
       "en": "Could you do me a favour?",
       "ar": "ممكن تعملي خدمة؟",
       "ipa": "/kʊd ju du mi ə ˈfeɪvər/",
-      "pron": "favour الـ ou /eɪ/، ومفيش /fævɔːr/.",
+      "pron": "favour الـ ou /eɪ/، ومفيش /fævɔr/.",
       "grammar": "do somebody a favour تعبير ثابت، مفيش حرف جر.",
       "usage": "قبل ما تطلب حاجة أكبر من عادي."
     },
@@ -332,7 +332,7 @@
       "en": "Of course, no problem.",
       "ar": "طبعاً، مفيش مشكلة.",
       "ipa": "/əv kɔs noʊ ˈprɑbləm/",
-      "pron": "of /əv/، و course الـ our /ɔː/ والـ s /s/.",
+      "pron": "of /əv/، و course الـ our /ɔ/ والـ s /s/.",
       "grammar": "Of course = بالتأكيد، رد إيجابي قوي.",
       "usage": "رد على طلب بسيط من صاحب أو زميل."
     },
@@ -341,7 +341,7 @@
       "en": "I owe you one.",
       "ar": "أنا مدين لك بخدمة.",
       "ipa": "/aɪ oʊ ju wʌn/",
-      "pron": "owe الـ w ساكتة، فبتتقال /əʊ/ زي oh.",
+      "pron": "owe الـ w ساكتة، فبتتقال /oʊ/ زي oh.",
       "grammar": "owe + شخص + one: تعبير عامي معناه «هردّها لك».",
       "usage": "مع الأصحاب والزمايل القريبين."
     },

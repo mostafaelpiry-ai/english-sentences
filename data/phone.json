@@ -17,7 +17,7 @@
       "en": "May I speak to Sara, please?",
       "ar": "ممكن أتكلم مع سارة، لو سمحت؟",
       "ipa": "/meɪ aɪ spik tu ˈsɑrə pliz/",
-      "pron": "speak الـ ea /iː/، والـ k في الآخر بتتقال.",
+      "pron": "speak الـ ea /i/، والـ k في الآخر بتتقال.",
       "grammar": "May I + مصدر: طلب رسمي مؤدب.",
       "usage": "مكالمة شغل أو مع حد كبير، مش مع صاحبك."
     },
@@ -26,7 +26,7 @@
       "en": "Who is calling, please?",
       "ar": "مين المتكلم؟",
       "ipa": "/hu ɪz ˈkɔlɪŋ pliz/",
-      "pron": "calling الـ all /ɔːl/، والـ ng /ŋ/ من غير g.",
+      "pron": "calling الـ all /ɔl/، والـ ng /ŋ/ من غير g.",
       "grammar": "Present continuous للسؤال عن فعل بيحصل دلوقتي.",
       "usage": "رد موظف استقبال أو سكرتير، رسمي."
     },
@@ -62,7 +62,7 @@
       "en": "Sorry, I have the wrong number.",
       "ar": "آسف، الرقم غلط.",
       "ipa": "/ˈsɑri aɪ hæv ðə rɑŋ ˈnʌmbər/",
-      "pron": "wrong الـ w ساكتة، و number الـ b ساكتة كمان، فبتتقال /rɒŋ ˈnʌmər/.",
+      "pron": "wrong الـ w ساكتة، و number الـ b ساكتة كمان، فبتتقال /rɑŋ ˈnʌmər/.",
       "grammar": "have the wrong + اسم: تعبير ثابت.",
       "usage": "لما تتصل بحد غلط، وقفل المكالمة بسرعة."
     },
@@ -80,7 +80,7 @@
       "en": "The line is busy.",
       "ar": "الخط مشغول.",
       "ipa": "/ðə laɪn ɪz ˈbɪzi/",
-      "pron": "line /aɪ/، و busy الـ u بتتقال /ɪ/ مش /juː/.",
+      "pron": "line /aɪ/، و busy الـ u بتتقال /ɪ/ مش /ju/.",
       "grammar": "Present simple لوصف حالة الخط.",
       "usage": "لما بتحاول تتصل ومحدش بيرد."
     },
@@ -107,7 +107,7 @@
       "en": "Can you hear me now?",
       "ar": "سامعني دلوقتي؟",
       "ipa": "/kæn ju hɪr mi naʊ/",
-      "pron": "hear /hɪər/ مش /hɜːr/، والـ now /aʊ/.",
+      "pron": "hear /hɪr/ مش /hɝ/، والـ now /aʊ/.",
       "grammar": "Can you + مصدر: سؤال عن القدرة.",
       "usage": "بعد ما الشبكة تتحسن أو تغيّر مكانك."
     },
@@ -116,7 +116,7 @@
       "en": "I will call you back.",
       "ar": "هكلمك تاني.",
       "ipa": "/aɪl kɔl ju bæk/",
-      "pron": "I will بتتقال /aɪl/ كلمة واحدة، و call /kɔːl/.",
+      "pron": "I will بتتقال /aɪl/ كلمة واحدة، و call /kɔl/.",
       "grammar": "call back فعل مركب، والضمير في النص.",
       "usage": "لما تحتاج معلومات أو الشبكة وحشة."
     },
@@ -206,7 +206,7 @@
       "en": "When is a good time to call?",
       "ar": "إمتى الوقت المناسب أكلم؟",
       "ipa": "/wen ɪz ə ɡʊd taɪm tu kɔl/",
-      "pron": "good الـ oo /ʊ/ قصيرة مش /uː/ طويلة.",
+      "pron": "good الـ oo /ʊ/ قصيرة مش /u/ طويلة.",
       "grammar": "When is + اسم: سؤال عن وقت.",
       "usage": "في مكالمة شغل، لما الطرف التاني مشغول."
     },
@@ -251,7 +251,7 @@
       "en": "I will put you on hold for a moment.",
       "ar": "هستناك لحظة على الخط.",
       "ipa": "/aɪl pʊt ju ɑn hoʊld fər ə ˈmoʊmənt/",
-      "pron": "put /pʊt/ مش /puːt/، و hold الـ l بتتقال.",
+      "pron": "put /pʊt/ مش /put/، و hold الـ l بتتقال.",
       "grammar": "put + شخص + on hold: تعبير ثابت.",
       "usage": "في مكالمة شغل، قبل ما تسيب الخط."
     },
@@ -260,7 +260,7 @@
       "en": "Thank you for calling.",
       "ar": "شكراً على اتصالك.",
       "ipa": "/θæŋk ju fər ˈkɔlɪŋ/",
-      "pron": "thank /θ/، و calling /ɔːl/ مع /ŋ/.",
+      "pron": "thank /θ/، و calling /ɔl/ مع /ŋ/.",
       "grammar": "Thank you for + فعل بـ ing.",
       "usage": "قفل مكالمة خدمة عملاء، رسمي."
     },
@@ -278,7 +278,7 @@
       "en": "Sorry for calling so late.",
       "ar": "آسف إني اتصلت متأخر.",
       "ipa": "/ˈsɑri fər ˈkɔlɪŋ soʊ leɪt/",
-      "pron": "late /eɪ/، و so /səʊ/ مش /suː/.",
+      "pron": "late /eɪ/، و so /soʊ/ مش /su/.",
       "grammar": "Sorry for + فعل بـ ing: اعتذار عن فعل حصل.",
       "usage": "مكالمة بعد وقت متأخر، أو في الويك إند."
     },
@@ -287,7 +287,7 @@
       "en": "Is this a good time to talk?",
       "ar": "الوقت مناسب نتكلم؟",
       "ipa": "/ɪz ðɪs ə ɡʊd taɪm tu tɔk/",
-      "pron": "talk الـ al /ɔː/ والـ l ساكتة، فبتتقال /tɔːk/.",
+      "pron": "talk الـ al /ɔ/ والـ l ساكتة، فبتتقال /tɔk/.",
       "grammar": "Is this + اسم: سؤال تأكيد.",
       "usage": "قبل ما تدخل في موضوع طويل."
     },
@@ -296,7 +296,7 @@
       "en": "I will send you the details by message.",
       "ar": "هبعتلك التفاصيل في رسالة.",
       "ipa": "/aɪl send ju ðə ˈditeɪlz baɪ ˈmesɪdʒ/",
-      "pron": "details الضغط على de، و by /baɪ/ مش /biː/.",
+      "pron": "details الضغط على de، و by /baɪ/ مش /bi/.",
       "grammar": "send + شخص + شيء: الفعل بياخد مفعولين.",
       "usage": "بعد مكالمة شغل، بدل ما تطول على الخط."
     },
