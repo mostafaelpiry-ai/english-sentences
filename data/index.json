@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1790,
+  "total": 1830,
   "topics": [
     {
       "id": "greetings",
@@ -268,9 +268,10 @@
       "titleEn": "Social situations",
       "icon": "🎉",
       "file": "data/social.json",
-      "count": 40,
+      "count": 80,
       "levels": {
-        "A2": 40
+        "A2": 40,
+        "B1": 40
       }
     },
     {

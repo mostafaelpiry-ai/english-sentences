@@ -402,6 +402,406 @@
       "grammar": "Let's + مصدر = يلا نعمل.",
       "usage": "لما تنسّق مع صاحبك.",
       "level": "A2"
+    },
+    {
+      "id": "social-041",
+      "en": "We're hosting dinner at our place on Friday.",
+      "ar": "إحنا عاملين عشاء في بيتنا يوم الجمعة.",
+      "ipa": "/wɪr ˈhoʊstɪŋ ˈdɪnɚ æt aʊr ˈpleɪs ɑn ˈfraɪdeɪ/",
+      "pron": "hosting /ˈhoʊstɪŋ/ فيها /oʊ/ مش /ɔ/؛ dinner /ˈdɪnɚ/ فيها ɚ.",
+      "grammar": "present continuous + خطة مؤكدة قريبة.",
+      "usage": "لما تعزم حد في بيتك.",
+      "level": "B1"
+    },
+    {
+      "id": "social-042",
+      "en": "Feel free to bring someone with you.",
+      "ar": "خد معاك حد لو حابب.",
+      "ipa": "/fil fri tə brɪŋ ˈsʌmwʌn wɪθ ju/",
+      "pron": "feel /fil/ مدّ طويلة؛ free /fri/.",
+      "grammar": "feel free to + فعل = اسمح لنفسك.",
+      "usage": "بترحّب وتسيب الاختيار للطرف التاني.",
+      "level": "B1"
+    },
+    {
+      "id": "social-043",
+      "en": "I'll let you know by tomorrow if I can make it.",
+      "ar": "هقولك بكرة لو هقدر أجي.",
+      "ipa": "/aɪl lɛt ju noʊ baɪ təˈmɑroʊ ɪf aɪ kən meɪk ɪt/",
+      "pron": "know /noʊ/ الكاف ساكنة؛ make it بتتلزق /meɪkɪt/.",
+      "grammar": "by + وقت = آخر موعد للرد.",
+      "usage": "رد مؤدب وإنت لسه مش متأكد.",
+      "level": "B1"
+    },
+    {
+      "id": "social-044",
+      "en": "Sorry to cancel at the last minute.",
+      "ar": "آسف إني ألغي في آخر لحظة.",
+      "ipa": "/ˈsɑri tə ˈkænsəl æt ðə læst ˈmɪnɪt/",
+      "pron": "last minute الضغط على MIN؛ cancel /ˈkænsəl/.",
+      "grammar": "at the last minute تعبير ثابت.",
+      "usage": "اعتذار عن إلغاء متأخر.",
+      "level": "B1"
+    },
+    {
+      "id": "social-045",
+      "en": "Something came up, so I can't come tonight.",
+      "ar": "حصل حاجة طارئة، فمش هقدر أجي النهارده.",
+      "ipa": "/ˈsʌmθɪŋ keɪm ʌp soʊ aɪ kænt kʌm təˈnaɪt/",
+      "pron": "came up بتتلزق /keɪmʌp/؛ can't فيها /kænt/.",
+      "grammar": "come up = يظهر فجأة.",
+      "usage": "عذر مقبول من غير تفاصيل.",
+      "level": "B1"
+    },
+    {
+      "id": "social-046",
+      "en": "Thanks a lot for having us over.",
+      "ar": "شكرًا إنك عزمتنا عندك.",
+      "ipa": "/θæŋks ə lɑt fɚ ˈhævɪŋ ʌs ˈoʊvɚ/",
+      "pron": "having us over بتتلزق كلها؛ th في thanks /θ/.",
+      "grammar": "have someone over = تعزمه في بيتك.",
+      "usage": "وإنت ماشي من عند حد عزمك.",
+      "level": "B1"
+    },
+    {
+      "id": "social-047",
+      "en": "Help yourself to anything in the fridge.",
+      "ar": "خد اللي نفسك فيه من التلاجة.",
+      "ipa": "/hɛlp jɚˈsɛlf tə ˈɛniθɪŋ ɪn ðə frɪdʒ/",
+      "pron": "help yourself بتتلزق؛ fridge /frɪdʒ/ فيها ج ناعمة.",
+      "grammar": "help yourself to + شيء.",
+      "usage": "بتشجّع ضيف ياكل.",
+      "level": "B1"
+    },
+    {
+      "id": "social-048",
+      "en": "Would you mind if I brought my sister along?",
+      "ar": "تزعل لو جبت معايا أختي؟",
+      "ipa": "/wʊd ju maɪnd ɪf aɪ brɔt maɪ ˈsɪstɚ əˈlɔŋ/",
+      "pron": "brought /brɔt/؛ along /əˈlɔŋ/.",
+      "grammar": "Would you mind if + ماضي = طلب مؤدب جدًا.",
+      "usage": "قبل ما تجيب حد معاك.",
+      "level": "B1"
+    },
+    {
+      "id": "social-049",
+      "en": "Let's split the bill evenly.",
+      "ar": "خلينا نقسم الحساب بالتساوي.",
+      "ipa": "/lɛts splɪt ðə bɪl ˈivənli/",
+      "pron": "split /splɪt/؛ evenly /ˈivənli/.",
+      "grammar": "let's + فعل = اقتراح.",
+      "usage": "تقسيم الحساب.",
+      "level": "B1"
+    },
+    {
+      "id": "social-050",
+      "en": "I owe you one for covering me last time.",
+      "ar": "أنا مدين لك لأنك غطيت عليّا المرة اللي فاتت.",
+      "ipa": "/aɪ oʊ ju wʌn fɚ ˈkʌvərɪŋ mi læst taɪm/",
+      "pron": "owe /oʊ/ من غير و؛ covering /ˈkʌvərɪŋ/.",
+      "grammar": "owe someone one = مدين بمعروف.",
+      "usage": "شكر عملي.",
+      "level": "B1"
+    },
+    {
+      "id": "social-051",
+      "en": "He and I don't really get along.",
+      "ar": "أنا وهو مش متوافقين.",
+      "ipa": "/hi ænd aɪ doʊnt ˈrɪli ɡɛt əˈlɔŋ/",
+      "pron": "really /ˈrɪli/؛ get along بتتلزق.",
+      "grammar": "get along = يتوافق.",
+      "usage": "بتحكي عن علاقة مش مريحة.",
+      "level": "B1"
+    },
+    {
+      "id": "social-052",
+      "en": "She's easy to talk to.",
+      "ar": "الكلام معاها سهل.",
+      "ipa": "/ʃiz ˈizi tə tɔk tu/",
+      "pron": "easy /ˈizi/ فيها /z/ مش /s/.",
+      "grammar": "صفة + to + فعل.",
+      "usage": "وصف حد ودود.",
+      "level": "B1"
+    },
+    {
+      "id": "social-053",
+      "en": "We hit it off right away.",
+      "ar": "اتفقنا من أول لقاء.",
+      "ipa": "/wi hɪt ɪt ɔf raɪt əˈweɪ/",
+      "pron": "hit it off بتتلزق /hɪtɪtɔf/.",
+      "grammar": "hit it off = توافقوا من أول مرة.",
+      "usage": "حكاية أول لقاء.",
+      "level": "B1"
+    },
+    {
+      "id": "social-054",
+      "en": "I didn't mean to offend anyone.",
+      "ar": "مكانش قصدي أزعل حد.",
+      "ipa": "/aɪ ˈdɪdənt min tə əˈfɛnd ˈɛniwʌn/",
+      "pron": "didn't فيها /dənt/ سريعة؛ offend الضغط على FEND.",
+      "grammar": "mean to + فعل = كان قصدي.",
+      "usage": "اعتذار.",
+      "level": "B1"
+    },
+    {
+      "id": "social-055",
+      "en": "No hard feelings, right?",
+      "ar": "مفيش زعل بينا، صح؟",
+      "ipa": "/noʊ hɑrd ˈfilɪŋz raɪt/",
+      "pron": "hard /hɑrd/ فيها ɑr.",
+      "grammar": "عبارة ثابتة.",
+      "usage": "بعد خلاف صغير.",
+      "level": "B1"
+    },
+    {
+      "id": "social-056",
+      "en": "Can we keep this between us?",
+      "ar": "ينفع الكلام ده يفضل بينا؟",
+      "ipa": "/kæn wi kip ðɪs bɪˈtwin ʌs/",
+      "pron": "between الضغط على TWEEN؛ us خفيفة.",
+      "grammar": "keep + شيء + between us.",
+      "usage": "طلب سرية.",
+      "level": "B1"
+    },
+    {
+      "id": "social-057",
+      "en": "I heard it through the grapevine.",
+      "ar": "عرفت الكلام ده من هنا وهنا.",
+      "ipa": "/aɪ hɚd ɪt θru ðə ˈɡreɪpvaɪn/",
+      "pron": "heard /hɚd/؛ grapevine /ˈɡreɪpvaɪn/.",
+      "grammar": "تعبير ثابت.",
+      "usage": "خبر من غير مصدر رسمي.",
+      "level": "B1"
+    },
+    {
+      "id": "social-058",
+      "en": "Don't take it personally.",
+      "ar": "متاخدهاش بشكل شخصي.",
+      "ipa": "/doʊnt teɪk ɪt ˈpɚsənəli/",
+      "pron": "personally الضغط على PER، والباقي سريع.",
+      "grammar": "take it personally = يزعل.",
+      "usage": "بتهدّي حد زعل.",
+      "level": "B1"
+    },
+    {
+      "id": "social-059",
+      "en": "We've been invited to a housewarming next week.",
+      "ar": "اتعزمنا على حفلة سكن جديد الأسبوع الجاي.",
+      "ipa": "/wiv bɪn ɪnˈvaɪtɪd tə ə ˈhaʊsˌwɔrmɪŋ nɛkst wik/",
+      "pron": "invited /ɪnˈvaɪtɪd/ فيها /ɪd/ مش /aɪtɪd/.",
+      "grammar": "present perfect passive.",
+      "usage": "خبر عزومة.",
+      "level": "B1"
+    },
+    {
+      "id": "social-060",
+      "en": "I'd rather not talk about it right now.",
+      "ar": "أفضل ما أتكلمش في الموضوع ده دلوقتي.",
+      "ipa": "/aɪd ˈræðɚ nɑt tɔk əˈbaʊt ɪt raɪt naʊ/",
+      "pron": "rather فيها /ð/ زي ذ؛ about خفيفة.",
+      "grammar": "would rather not + فعل.",
+      "usage": "رفض مؤدب.",
+      "level": "B1"
+    },
+    {
+      "id": "social-061",
+      "en": "Let's catch up over coffee sometime.",
+      "ar": "نتقابل على قهوة نعرف أخبار بعض.",
+      "ipa": "/lɛts kætʃ ʌp ˈoʊvɚ ˈkɔfi ˈsʌmtaɪm/",
+      "pron": "catch up بتتلزق /kætʃʌp/.",
+      "grammar": "catch up = يعرف آخر الأخبار.",
+      "usage": "دعوة ودّية.",
+      "level": "B1"
+    },
+    {
+      "id": "social-062",
+      "en": "It was nice catching up with you.",
+      "ar": "كان حلو إني عرفت أخبارك.",
+      "ipa": "/ɪt wʌz naɪs ˈkætʃɪŋ ʌp wɪθ ju/",
+      "pron": "catching فيها /tʃ/ زي تش.",
+      "grammar": "it was nice + ing.",
+      "usage": "نهاية كلام.",
+      "level": "B1"
+    },
+    {
+      "id": "social-063",
+      "en": "Give my regards to your family.",
+      "ar": "سلّم على أهلك.",
+      "ipa": "/ɡɪv maɪ rɪˈɡɑrdz tə jɚ ˈfæməli/",
+      "pron": "regards الضغط على GARDS.",
+      "grammar": "أمر + to.",
+      "usage": "توصية.",
+      "level": "B1"
+    },
+    {
+      "id": "social-064",
+      "en": "Congratulations on the new baby!",
+      "ar": "ألف مبروك على البيبي الجديد!",
+      "ipa": "/kənˌɡrætʃəˈleɪʃənz ɑn ðə nu ˈbeɪbi/",
+      "pron": "congratulations خمس مقاطع والضغط على LEI.",
+      "grammar": "congratulations on + شيء.",
+      "usage": "تهنئة.",
+      "level": "B1"
+    },
+    {
+      "id": "social-065",
+      "en": "I'm so sorry for your loss.",
+      "ar": "البقاء لله.",
+      "ipa": "/aɪm soʊ ˈsɑri fɚ jɚ lɔs/",
+      "pron": "loss /lɔs/ مدورة.",
+      "grammar": "sorry for + اسم.",
+      "usage": "تعزية.",
+      "level": "B1"
+    },
+    {
+      "id": "social-066",
+      "en": "Let me know if there's anything I can do.",
+      "ar": "قولّي لو في حاجة أقدر أعملها.",
+      "ipa": "/lɛt mi noʊ ɪf ðɛrz ˈɛniθɪŋ aɪ kən du/",
+      "pron": "there's بتتلزق؛ anything الضغط على E.",
+      "grammar": "if clause.",
+      "usage": "عرض مساعدة.",
+      "level": "B1"
+    },
+    {
+      "id": "social-067",
+      "en": "Do you mind giving us a hand with the chairs?",
+      "ar": "تساعدنا في الكراسي؟",
+      "ipa": "/du ju maɪnd ˈɡɪvɪŋ ʌs ə hænd wɪθ ðə tʃɛrz/",
+      "pron": "giving us بتتلزق؛ chairs /tʃɛrz/.",
+      "grammar": "mind + ing.",
+      "usage": "طلب مساعدة.",
+      "level": "B1"
+    },
+    {
+      "id": "social-068",
+      "en": "We should do this more often.",
+      "ar": "لازم نعمل كده أكتر.",
+      "ipa": "/wi ʃʊd du ðɪs mɔr ˈɔfən/",
+      "pron": "often /ˈɔfən/ التاء ساكنة.",
+      "grammar": "should + فعل.",
+      "usage": "بعد لقاء حلو.",
+      "level": "B1"
+    },
+    {
+      "id": "social-069",
+      "en": "He talks behind people's backs.",
+      "ar": "بيتكلم على الناس من ورا ظهرهم.",
+      "ipa": "/hi tɔks bɪˈhaɪnd ˈpipəlz bæks/",
+      "pron": "talks فيها /ks/ في الآخر؛ behind الضغط على HIND.",
+      "grammar": "behind someone's back.",
+      "usage": "وصف سلوك وحش.",
+      "level": "B1"
+    },
+    {
+      "id": "social-070",
+      "en": "She always shows up late.",
+      "ar": "دايمًا بتوصل متأخر.",
+      "ipa": "/ʃi ˈɔlweɪz ʃoʊz ʌp leɪt/",
+      "pron": "shows up بتتلزق /ʃoʊzʌp/.",
+      "grammar": "show up = يوصل.",
+      "usage": "شكوى خفيفة.",
+      "level": "B1"
+    },
+    {
+      "id": "social-071",
+      "en": "I'll send you the location on WhatsApp.",
+      "ar": "هبعتلك اللوكيشن على واتساب.",
+      "ipa": "/aɪl sɛnd ju ðə loʊˈkeɪʃən ɑn ˈwɔtsæp/",
+      "pron": "location /loʊˈkeɪʃən/ الضغط على KEI.",
+      "grammar": "send someone something.",
+      "usage": "تنظيم لقاء.",
+      "level": "B1"
+    },
+    {
+      "id": "social-072",
+      "en": "Count me in.",
+      "ar": "حسبوني معاكم.",
+      "ipa": "/kaʊnt mi ɪn/",
+      "pron": "count فيها /aʊ/ زي آو.",
+      "grammar": "تعبير ثابت.",
+      "usage": "موافقة على خطة.",
+      "level": "B1"
+    },
+    {
+      "id": "social-073",
+      "en": "I'll pass on this one.",
+      "ar": "هعديها المرة دي.",
+      "ipa": "/aɪl pæs ɑn ðɪs wʌn/",
+      "pron": "pass فيها /æ/ مفتوحة زي آه.",
+      "grammar": "pass on = يعتذر عن.",
+      "usage": "رفض لطيف.",
+      "level": "B1"
+    },
+    {
+      "id": "social-074",
+      "en": "Are you free on Saturday evening?",
+      "ar": "فاضي السبت بالليل؟",
+      "ipa": "/ɑr ju fri ɑn ˈsætɚdeɪ ˈivnɪŋ/",
+      "pron": "free /fri/؛ Saturday /ˈsætɚdeɪ/.",
+      "grammar": "free on + يوم.",
+      "usage": "سؤال عن معاد.",
+      "level": "B1"
+    },
+    {
+      "id": "social-075",
+      "en": "Let's keep it casual.",
+      "ar": "خلينا نعملها بسيطة.",
+      "ipa": "/lɛts kip ɪt ˈkæʒuəl/",
+      "pron": "casual فيها /ʒ/ زي ج الفرنسية.",
+      "grammar": "keep it + صفة.",
+      "usage": "بتحدد شكل اللقاء.",
+      "level": "B1"
+    },
+    {
+      "id": "social-076",
+      "en": "He introduced me to his colleagues.",
+      "ar": "عرّفني على زمايله.",
+      "ipa": "/hi ˌɪntrəˈdust mi tə hɪz ˈkɑlɪɡz/",
+      "pron": "introduced /ˌɪntrəˈdust/؛ colleagues /ˈkɑlɪɡz/.",
+      "grammar": "introduce someone to someone.",
+      "usage": "تعارف.",
+      "level": "B1"
+    },
+    {
+      "id": "social-077",
+      "en": "It's rude to leave without saying goodbye.",
+      "ar": "قلة أدب تمشي من غير ما تسلّم.",
+      "ipa": "/ɪts rud tə liv wɪˈðaʊt ˈseɪɪŋ ɡʊdˈbaɪ/",
+      "pron": "without الضغط على THOUT؛ goodbye الضغط على BAI.",
+      "grammar": "it's + صفة + to + فعل.",
+      "usage": "آداب اجتماعية.",
+      "level": "B1"
+    },
+    {
+      "id": "social-078",
+      "en": "Keep your voice down at the table.",
+      "ar": "اتكلم بصوت واطي على السفرة.",
+      "ipa": "/kip jɚ vɔɪs daʊn æt ðə ˈteɪbəl/",
+      "pron": "voice فيها /ɔɪ/ زي أوي.",
+      "grammar": "keep + صفة.",
+      "usage": "تلميح أدب.",
+      "level": "B1"
+    },
+    {
+      "id": "social-079",
+      "en": "We're not that close.",
+      "ar": "إحنا مش قريبين أوي من بعض.",
+      "ipa": "/wɪr nɑt ðæt kloʊs/",
+      "pron": "close هنا صفة تنطق /kloʊs/ بـ س مش ز.",
+      "grammar": "that + صفة = للدرجة دي.",
+      "usage": "بتوضح حدود العلاقة.",
+      "level": "B1"
+    },
+    {
+      "id": "social-080",
+      "en": "I'd love to, but I already have plans.",
+      "ar": "نفسي، بس عندي ارتباط.",
+      "ipa": "/aɪd lʌv tu bʌt aɪ ɔlˈrɛdi hæv plænz/",
+      "pron": "already الضغط على RED؛ plans فيها /æ/ مفتوحة.",
+      "grammar": "I'd love to = نفسي.",
+      "usage": "رفض مؤدب مع سبب.",
+      "level": "B1"
     }
   ]
 }
