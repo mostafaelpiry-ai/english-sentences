@@ -4979,10 +4979,84 @@ function wireSettings() {
   $('#backBtn').onclick = () => { history.length > 1 ? history.back() : (location.hash = '#/'); };
 }
 
+
+/* ---------- بديل الإيموجي: أيقونات SVG مضمونة على كل جهاز ---------- */
+const EMOJI_ICO = {
+  '\u{1F3A4}': '<path d="M12 3.5a2.8 2.8 0 0 1 2.8 2.8v5.4a2.8 2.8 0 0 1-5.6 0V6.3A2.8 2.8 0 0 1 12 3.5z"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/>',
+  '\u{1F4D8}': '<path d="M5 5.6A2.6 2.6 0 0 1 7.6 3H19v14.5H7.6A2.6 2.6 0 0 0 5 20.1z"/><path d="M9 3v14.5"/>',
+  '\u{1F9FE}': '<path d="M6.5 3h11v18l-2.8-1.8L12 21l-2.7-1.8L6.5 21z"/><path d="M9.5 8h5M9.5 12h5"/>',
+  '\u{1F3AF}': '<circle cx="12" cy="12" r="8.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="12" cy="12" r="1"/>',
+  '\u{1F4D6}': '<path d="M12 6.6C10 5.1 7.6 4.6 4 5.1v13c3.6-.5 6 0 8 1.5 2-1.5 4.4-2 8-1.5v-13c-3.6-.5-6 0-8 1.5z"/><path d="M12 6.6v13"/>',
+  '\u{1F50E}': '<circle cx="11" cy="11" r="6.2"/><path d="M15.6 15.6 21 21"/>',
+  '\u{1F4AC}': '<path d="M4 5.5h16v10.5H9.5L4 20z"/>',
+  '\u{1F3C3}': '<circle cx="14.5" cy="4.6" r="1.9"/><path d="M9 21l3.2-5.6 2 1.8.9 3.8"/><path d="M6 12.4l4-3.2 3.2 3 3.3-1.1"/>',
+  '\u{1F524}': '<path d="M4 7h7M4 12h9M4 17h6"/><path d="M15 6.5 19.5 12 15 17.5"/>',
+  '\u{1F517}': '<path d="M9.5 14.5 14.5 9.5"/><path d="M8 12 6 14a3 3 0 0 0 4.2 4.2L12 16"/><path d="M16 12l2-2a3 3 0 0 0-4.2-4.2L12 8"/>',
+  '\u{1F6AB}': '<circle cx="12" cy="12" r="8.5"/><path d="M6.2 17.8 17.8 6.2"/>',
+  '\u{1F4CD}': '<path d="M12 21s6-5.4 6-10a6 6 0 1 0-12 0c0 4.6 6 10 6 10z"/><circle cx="12" cy="11" r="2.3"/>',
+  '\u{1F501}': '<path d="M4 11a7 7 0 0 1 12-4.9L19 9"/><path d="M19 4.5V9h-4.5"/><path d="M20 13a7 7 0 0 1-12 4.9L5 15"/><path d="M5 19.5V15h4.5"/>',
+  '\u{1F504}': '<path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v4.5h-4.5"/>',
+  '\u{1F500}': '<path d="M4 7h4l8 10h4"/><path d="M4 17h4l8-10h4"/><path d="M17.5 4.5 20 7l-2.5 2.5"/><path d="M17.5 14.5 20 17l-2.5 2.5"/>',
+  '\u{1F9E9}': '<path d="M10 4h4v2.5a1.5 1.5 0 0 0 3 0V4h3v4h-2.5a1.5 1.5 0 0 0 0 3H20v4h-3v-2.5a1.5 1.5 0 0 0-3 0V15h-4v-3H7.5a1.5 1.5 0 0 1 0-3H10z"/>',
+  '\u{1F9F0}': '<rect x="3" y="8" width="18" height="11" rx="2"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 12.5h18"/>',
+  '\u{1F9EE}': '<rect x="4" y="3.5" width="16" height="17" rx="2"/><path d="M8 8h8M8 12h2M12 12h2M16 12h.01M8 16h2M12 16h2M16 16h.01"/>',
+  '\u{1F4C8}': '<path d="M4 18.5h16"/><path d="M4 15l5-5 4 3 7-7"/><path d="M15.5 6H20v4.5"/>',
+  '\u{23ED}': '<path d="M6 6l7 6-7 6z"/><path d="M16 6v12"/>',
+  '\u{23EA}': '<path d="M18 6l-7 6 7 6z"/><path d="M8 6v12"/>',
+  '\u{23EE}': '<path d="M6 6l7 6-7 6z"/><path d="M18 6v12"/>',
+  '\u{1FAA2}': '<path d="M8 6a4 4 0 0 1 8 0v3a4 4 0 0 1-8 0z"/><path d="M12 13v8"/><path d="M8 21h8"/>',
+  '\u{1F9F7}': '<path d="M12 3.5 15 7l-3 3.5L9 7z"/><path d="M12 10.5V21"/>',
+  '\u{1F7E2}': '<circle cx="12" cy="12" r="6"/>',
+  '\u{1F4BC}': '<rect x="3" y="7.6" width="18" height="12" rx="2.2"/><path d="M9 7.6V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.6"/><path d="M3 12.6h18"/>',
+};
+const EMOJI_RE = new RegExp('[' + Object.keys(EMOJI_ICO).join('') + ']', 'u');
+function icoEl(ch) {
+  const span = document.createElement('span');
+  span.className = 'ico';
+  span.setAttribute('aria-hidden', 'true');
+  span.innerHTML = '<svg viewBox="0 0 24 24">' + EMOJI_ICO[ch] + '</svg>';
+  return span;
+}
+function deEmojiTree(root) {
+  if (!root) return;
+  if (root.nodeType === 3) {
+    const v = root.nodeValue;
+    if (!v || !EMOJI_RE.test(v)) return;
+    const frag = document.createDocumentFragment();
+    let last = 0, m;
+    const re = new RegExp(EMOJI_RE.source, 'gu');
+    while ((m = re.exec(v))) {
+      if (m.index > last) frag.appendChild(document.createTextNode(v.slice(last, m.index)));
+      frag.appendChild(icoEl(m[0]));
+      last = m.index + m[0].length;
+    }
+    if (last < v.length) frag.appendChild(document.createTextNode(v.slice(last)));
+    if (root.parentNode) root.parentNode.replaceChild(frag, root);
+    return;
+  }
+  if (root.nodeType !== 1) return;
+  if (root.classList && (root.classList.contains('ico') || root.tagName === 'svg' || root.tagName === 'SCRIPT')) return;
+  const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+  const nodes = [];
+  while (walker.nextNode()) nodes.push(walker.currentNode);
+  nodes.forEach(deEmojiTree);
+}
+function watchEmoji() {
+  deEmojiTree(document.body);
+  const ob = new MutationObserver((muts) => {
+    for (const mu of muts) {
+      if (mu.type === 'childList') { for (const n of mu.addedNodes) deEmojiTree(n); }
+      else if (mu.type === 'characterData') deEmojiTree(mu.target);
+    }
+  });
+  ob.observe(document.body, { childList: true, subtree: true, characterData: true });
+}
+
 /* ---------- start ---------- */
 wireSettings();
 wireImport();
 window.addEventListener('hashchange', render);
+watchEmoji();
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 }
