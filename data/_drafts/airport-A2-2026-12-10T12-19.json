@@ -1,0 +1,248 @@
+{
+ "topic": "airport",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Where is the self check-in kiosk?",
+   "ar": "فين ماكينة تسجيل الوصول الذاتي؟",
+   "ipa": "/wɛr ɪz ðə sɛlf ˈtʃɛk ɪn ˈkiɑsk/",
+   "pron": "kiosk /ˈkiɑsk/ الضغط على ki، والـ o بتتقال /ɑ/.",
+   "grammar": "self check-in: تسجيل الوصول بنفسك من غير موظف.",
+   "usage": "في صالة السفر قبل الكوانتر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Can I change my seat to an aisle seat?",
+   "ar": "ممكن أغير كرسيي لواحد على الممر؟",
+   "ipa": "/kæn aɪ tʃeɪndʒ maɪ sit tu ən aɪl sit/",
+   "pron": "aisle /aɪl/ الـ s فيها ساكنة خالص.",
+   "grammar": "change A to B: تحوّل حاجة لحاجة.",
+   "usage": "لما تحب تقعد على الممر مش على الشباك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I would like extra legroom, please.",
+   "ar": "عايز مساحة زيادة للرجلين لو سمحت.",
+   "ipa": "/aɪ wʊd laɪk ˈɛkstrə ˈlɛɡrum pliz/",
+   "pron": "legroom كلمة واحدة /ˈlɛɡrum/، الضغط على leg.",
+   "grammar": "extra + اسم: زيادة في حاجة.",
+   "usage": "في الرحلات الطويلة أو لو رجلك طويلة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Does this bag count as hand luggage?",
+   "ar": "الشنطة دي بتحسب شنطة يد؟",
+   "ipa": "/dʌz ðɪs bæɡ kaʊnt æz hænd ˈlʌɡɪdʒ/",
+   "pron": "count as: بيتحسب كـ. luggage /ˈlʌɡɪdʒ/ بـ dʒ في الآخر.",
+   "grammar": "Does + فاعل + count as: يسأل عن التصنيف.",
+   "usage": "وانت بتسأل الموظف قبل الكوانتر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "My bag is too heavy. What should I do?",
+   "ar": "شنطتي تقيلة أوي. أعمل إيه؟",
+   "ipa": "/maɪ bæɡ ɪz tu ˈhɛvi wʌt ʃʊd aɪ du/",
+   "pron": "too heavy: تقيل أكتر من المسموح، مش very heavy.",
+   "grammar": "too + صفة: أكتر من الحد.",
+   "usage": "لو الوزن عدّى المسموح.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "How much is the excess baggage fee?",
+   "ar": "رسوم الوزن الزيادة كام؟",
+   "ipa": "/haʊ mʌtʃ ɪz ði ˈɛksɛs ˈbæɡɪdʒ fi/",
+   "pron": "excess /ˈɛksɛs/ الضغط على ek، والـ x بتتقال /ks/.",
+   "grammar": "excess baggage: الشنط الزيادة عن المسموح.",
+   "usage": "بعد ما توزن الشنطة وتلاقيها زيادة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Which boarding group am I in?",
+   "ar": "أنا في مجموعة صعود رقم كام؟",
+   "ipa": "/wɪtʃ ˈbɔrdɪŋ ɡrup æm aɪ ɪn/",
+   "pron": "boarding /ˈbɔrdɪŋ/ من غير g في الآخر.",
+   "grammar": "Which group am I in: سؤال عن المكانة.",
+   "usage": "وانت مستني النداء على البوابة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Please have your passport and boarding pass ready.",
+   "ar": "خلي الباسبور وورقة الصعود جاهزين لو سمحت.",
+   "ipa": "/pliz hæv jʊr ˈpæspɔrt ænd ˈbɔrdɪŋ pæs ˈrɛdi/",
+   "pron": "have … ready: خلي الحاجة جاهزة.",
+   "grammar": "have + شيء + ready: أمر مؤدب.",
+   "usage": "دي حاجة بتسمعها من الموظف عند البوابة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Is the gate still the same?",
+   "ar": "البوابة لسه زي ما هي؟",
+   "ipa": "/ɪz ðə ɡeɪt stɪl ðə seɪm/",
+   "pron": "still: لحد دلوقتي.",
+   "grammar": "still في السؤال: بيتأكد إن الحاجة ما اتغيرتش.",
+   "usage": "لو سمعت إعلان تغيير بوابة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Is this the gate for flight two fourteen?",
+   "ar": "ده بوابة رحلة 214؟",
+   "ipa": "/ɪz ðɪs ðə ɡeɪt fɔr flaɪt tu fɔrˈtin/",
+   "pron": "fourteen الضغط على teen، مش على four.",
+   "grammar": "gate for + flight: بوابة رحلة كذا.",
+   "usage": "قبل ما تقعد تستنى.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Where is the nearest restroom?",
+   "ar": "أقرب حمام فين؟",
+   "ipa": "/wɛr ɪz ðə ˈnɪrəst ˈrɛstrum/",
+   "pron": "restroom: الحمام في أمريكا، وبريطانيا بيقولوا toilet.",
+   "grammar": "nearest: أقرب، من near.",
+   "usage": "في أي مكان في المطار.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Can I take this power bank on board?",
+   "ar": "الباور بانك ده ممكن أطلع بيه الطيارة؟",
+   "ipa": "/kæn aɪ teɪk ðɪs ˈpaʊɚ bæŋk ɑn bɔrd/",
+   "pron": "power /ˈpaʊɚ/ فيها /aʊ/ وبعدها r.",
+   "grammar": "on board: على الطيارة.",
+   "usage": "وانت بتسأل في التفتيش.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Do I need to take off my belt?",
+   "ar": "لازم أقلع الحزام؟",
+   "ipa": "/du aɪ nid tu teɪk ɔf maɪ bɛlt/",
+   "pron": "take off: يقلع.",
+   "grammar": "need to + فعل: لازم.",
+   "usage": "عند جهاز التفتيش.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "My flight was cancelled. What are my options?",
+   "ar": "رحلتي اتلغت. إيه الخيارات عندي؟",
+   "ipa": "/maɪ flaɪt wʌz ˈkænsəld wʌt ɑr maɪ ˈɑpʃənz/",
+   "pron": "cancelled /ˈkænsəld/: اتلغت.",
+   "grammar": "was cancelled: مبني للمجهول.",
+   "usage": "لو شوفت شاشة الطيران مكتوب Cancelled.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Where is the airline counter?",
+   "ar": "مكتب شركة الطيران فين؟",
+   "ipa": "/wɛr ɪz ði ˈɛrlaɪn ˈkaʊntɚ/",
+   "pron": "airline: شركة الطيران، وcounter الضغط على coun.",
+   "grammar": "Where is + مكان: سؤال مكان.",
+   "usage": "عشان تعدّل حجز أو تسأل عن رحلة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I missed my connection.",
+   "ar": "فاتتني رحلة الربط.",
+   "ipa": "/aɪ mɪst maɪ kəˈnɛkʃən/",
+   "pron": "connection /kəˈnɛkʃən/ الضغط على nek.",
+   "grammar": "miss a flight: يفوّت الطيارة.",
+   "usage": "لو وصلت بعد ما البوابة قفلت.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Can you put me on the next flight?",
+   "ar": "ممكن تحطني على أقرب رحلة؟",
+   "ipa": "/kæn ju pʊt mi ɑn ðə nɛkst flaɪt/",
+   "pron": "put me on a flight: يحطني على رحلة.",
+   "grammar": "put + حد + on + رحلة: تعبير ثابت.",
+   "usage": "في مكتب الشركة بعد ما رحلتك تفوت.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Where do I pick up my bag?",
+   "ar": "أستلم شنطتي منين؟",
+   "ipa": "/wɛr du aɪ pɪk ʌp maɪ bæɡ/",
+   "pron": "pick up: يستلم.",
+   "grammar": "Where do I + فعل: سؤال عن مكان العمل.",
+   "usage": "في صالة الوصول.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "My bag is damaged.",
+   "ar": "شنطتي اتكسرت.",
+   "ipa": "/maɪ bæɡ ɪz ˈdæmɪdʒd/",
+   "pron": "damaged /ˈdæmɪdʒd/: متكسرة.",
+   "grammar": "is + صفة: وصف حالة.",
+   "usage": "وانت بتستلم الشنطة على السير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Is there a place to wrap my luggage?",
+   "ar": "فيه مكان بيلفوا فيه الشنط؟",
+   "ipa": "/ɪz ðer ə pleɪs tu ræp maɪ ˈlʌɡɪdʒ/",
+   "pron": "wrap /ræp/: يلف.",
+   "grammar": "Is there + اسم: فيه؟",
+   "usage": "قبل الكوانتر لو خايف على الشنطة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Is there a mobile shop in the arrivals hall?",
+   "ar": "فيه محل موبايلات في صالة الوصول؟",
+   "ipa": "/ɪz ðer ə ˈmoʊbəl ʃɑp ɪn ði əˈraɪvəlz hɔl/",
+   "pron": "mobile في الأمريكي /ˈmoʊbəl/، وممكن تقول cell phone. arrivals الضغط على rive.",
+   "grammar": "Is there + اسم + in + مكان: فيه حاجة في مكان؟",
+   "usage": "بعد ما تنزل عشان تشتري خط محلي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Can I pay by card at the exchange office?",
+   "ar": "أقدر أدفع بالكارت في مكتب الصرافة؟",
+   "ipa": "/kæn aɪ peɪ baɪ kɑrd æt ði ɪksˈtʃeɪndʒ ˈɔfɪs/",
+   "pron": "exchange /ɪksˈtʃeɪndʒ/ الضغط على tʃeɪndʒ.",
+   "grammar": "pay by card: يدفع بالكارت.",
+   "usage": "قبل ما تحوّل فلوس.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I left my jacket on the plane.",
+   "ar": "نسيت جاكتي في الطيارة.",
+   "ipa": "/aɪ lɛft maɪ ˈdʒækɪt ɑn ðə pleɪn/",
+   "pron": "left: ساب أو نسي، ماضي leave.",
+   "grammar": "leave + شيء + on/in: ينسى حاجة في مكان.",
+   "usage": "في مكتب المفقودات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Do we board from this gate?",
+   "ar": "بنطلع الطيارة من البوابة دي؟",
+   "ipa": "/du wi bɔrd frʌm ðɪs ɡeɪt/",
+   "pron": "board /bɔrd/ من غير r واضحة زيادة.",
+   "grammar": "Do we + فعل: سؤال عن إجراء.",
+   "usage": "قبل ما تقعد تستنى في المكان.",
+   "level": "A2"
+  }
+ ]
+}

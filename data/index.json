@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1433,
+  "total": 1473,
   "topics": [
     {
       "id": "greetings",
@@ -216,11 +216,11 @@
       "titleEn": "At the airport",
       "icon": "🛫",
       "file": "data/airport.json",
-      "count": 32,
+      "count": 72,
       "levels": {
-        "A2": 17,
+        "A2": 41,
         "A1": 6,
-        "B1": 9
+        "B1": 25
       }
     },
     {

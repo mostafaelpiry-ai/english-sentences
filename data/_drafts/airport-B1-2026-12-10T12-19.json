@@ -1,0 +1,168 @@
+{
+ "topic": "airport",
+ "level": "B1",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I have nothing to declare, but I am carrying medication.",
+   "ar": "مفيش حاجة أصرح بيها، بس معايا أدوية.",
+   "ipa": "/aɪ hæv ˈnʌθɪŋ tu dɪˈklɛr bʌt aɪ æm ˈkæriɪŋ ˌmɛdɪˈkeɪʃən/",
+   "pron": "declare /dɪˈklɛr/ الضغط على cler.",
+   "grammar": "nothing to declare: تعبير الجمارك.",
+   "usage": "عند جمرك الوصول.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Could you check if my bag was loaded onto the flight?",
+   "ar": "ممكن تتأكد لو شنطتي اتحمت على الرحلة؟",
+   "ipa": "/kʊd ju tʃɛk ɪf maɪ bæɡ wʌz ˈloʊdɪd ˈɑntu ðə flaɪt/",
+   "pron": "loaded /ˈloʊdɪd/: اتحمت.",
+   "grammar": "was loaded: مبني للمجهول في الماضي.",
+   "usage": "لو الشنطة اتأخرت أو ضاعت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "My connecting flight was delayed, so I need to be rebooked.",
+   "ar": "رحلة الربط اتأخرت، فمحتاج يتعملي حجز جديد.",
+   "ipa": "/maɪ kəˈnɛktɪŋ flaɪt wʌz dɪˈleɪd soʊ aɪ nid tu bi riˈbʊkt/",
+   "pron": "rebooked /riˈbʊkt/: حجز جديد.",
+   "grammar": "need to be + p.p: محتاج حد يعمل الحاجة ليّ.",
+   "usage": "في مكتب الشركة بعد التأخير.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Is compensation available for the delay?",
+   "ar": "فيه تعويض عن التأخير؟",
+   "ipa": "/ɪz ˌkɑmpənˈseɪʃən əˈveɪləbəl fɔr ðə dɪˈleɪ/",
+   "pron": "compensation الضغط على seɪ.",
+   "grammar": "available for: متاح لـ.",
+   "usage": "لو التأخير طويل والشركة مسؤولة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I would prefer a morning flight if there is availability.",
+   "ar": "أفضل رحلة الصبح لو فيه مكان.",
+   "ipa": "/aɪ wʊd prɪˈfɝ ə ˈmɔrnɪŋ flaɪt ɪf ðer ɪz əˌveɪləˈbɪləti/",
+   "pron": "prefer /prɪˈfɝ/: يفضّل، الضغط على fer.",
+   "grammar": "would prefer: تفضيل مؤدب.",
+   "usage": "وانت بتعيد الحجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Will my luggage go straight through to the final destination?",
+   "ar": "الشنط هتروح على الوجهة الأخيرة على طول؟",
+   "ipa": "/wɪl maɪ ˈlʌɡɪdʒ ɡoʊ streɪt θru tu ðə ˈfaɪnəl ˌdɛstɪˈneɪʃən/",
+   "pron": "straight through: على طول من غير ما تستلمها.",
+   "grammar": "Will + فاعل + فعل: سؤال عن المستقبل.",
+   "usage": "في رحلة فيها ترانزيت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I need to request a special meal for dietary reasons.",
+   "ar": "محتاج أطلب وجبة خاصة لأسباب صحية.",
+   "ipa": "/aɪ nid tu rɪˈkwɛst ə ˈspɛʃəl mil fɔr ˈdaɪətɛri ˈrizənz/",
+   "pron": "dietary /ˈdaɪətɛri/: متعلق بالأكل الصحي.",
+   "grammar": "request: يطلب بشكل رسمي.",
+   "usage": "قبل الرحلة بـ 24 ساعة أو في الحجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Can I get a seat near the emergency exit?",
+   "ar": "ممكن كرسي جنب باب الطوارئ؟",
+   "ipa": "/kæn aɪ ɡɛt ə sit nɪr ði ɪˈmɝdʒənsi ˈɛɡzɪt/",
+   "pron": "emergency /ɪˈmɝdʒənsi/، وexit /ˈɛɡzɪt/.",
+   "grammar": "near + مكان: قريب من.",
+   "usage": "وانت بتختار الكرسي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Are there restrictions on what I can carry in my hand luggage?",
+   "ar": "فيه قيود على اللي أقدر أشيله في شنطة اليد؟",
+   "ipa": "/ɑr ðer rɪˈstrɪkʃənz ɑn wʌt aɪ kæn ˈkæri ɪn maɪ hænd ˈlʌɡɪdʒ/",
+   "pron": "restrictions: قيود، الضغط على strik.",
+   "grammar": "on + what: عن إيه المسموح.",
+   "usage": "قبل ما تحزم شنطة اليد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "The airline sent me an email about a schedule change.",
+   "ar": "شركة الطيران بعتت إيميل بتغيير في المواعيد.",
+   "ipa": "/ði ˈɛrlaɪn sɛnt mi ən ˈimeɪl əˈbaʊt ə ˈskɛdʒul tʃeɪndʒ/",
+   "pron": "schedule /ˈskɛdʒul/ في الأمريكي.",
+   "grammar": "about + اسم: عن حاجة.",
+   "usage": "لو الرحلات اتأخرت أو اتقدمت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "My ticket has the wrong middle name on it.",
+   "ar": "في اسم أوسط غلط على التذكرة.",
+   "ipa": "/maɪ ˈtɪkɪt hæz ðə rɔŋ ˈmɪdəl neɪm ɑn ɪt/",
+   "pron": "middle name: الاسم الأوسط، وwrong: غلط.",
+   "grammar": "have + شيء + on it: عليه حاجة.",
+   "usage": "لازم تعدّله قبل السفر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Do I need a transit visa for a four-hour stop?",
+   "ar": "محتاج تأشيرة عبور لوقفة أربع ساعات؟",
+   "ipa": "/du aɪ nid ə ˈtrænzɪt ˈvizə fɔr ə fɔr ˈaʊɚ stɑp/",
+   "pron": "transit /ˈtrænzɪt/: عبور.",
+   "grammar": "for + مدة: لمدة.",
+   "usage": "لو الترانزيت طويل وجوازك محتاج تأشيرة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Could you stamp my tax refund form before I leave?",
+   "ar": "ممكن تختم ورقة استرداد الضريبة قبل ما أمشي؟",
+   "ipa": "/kʊd ju stæmp maɪ tæks ˈrifʌnd fɔrm bɪˈfɔr aɪ liv/",
+   "pron": "refund /ˈrifʌnd/ الضغط على ri، مش fund.",
+   "grammar": "before + جملة: قبل ما.",
+   "usage": "في الجمرك قبل صالة المغادرة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I would like to use my miles to upgrade this flight.",
+   "ar": "عايز أستخدم الأميال في ترقية الرحلة دي.",
+   "ipa": "/aɪ wʊd laɪk tu juz maɪ maɪlz tu ˈʌpɡreɪd ðɪs flaɪt/",
+   "pron": "upgrade /ˈʌpɡreɪd/ الضغط على up.",
+   "grammar": "use + شيء + to + فعل: يستخدم حاجة عشان يعمل حاجة.",
+   "usage": "في مكتب الشركة أو أونلاين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Is fast track security included with this ticket?",
+   "ar": "خدمة التفتيش السريع مشمولة في التذكرة دي؟",
+   "ipa": "/ɪz fæst træk sɪˈkjʊrəti ɪnˈkludɪd wɪð ðɪs ˈtɪkɪt/",
+   "pron": "security /sɪˈkjʊrəti/ الضغط على kjʊr.",
+   "grammar": "included with: مشمول مع.",
+   "usage": "قبل ما تدفع زيادة في المطار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Please page my name if the gate changes again.",
+   "ar": "نادوا على اسمي لو البوابة اتغيرت تاني.",
+   "ipa": "/pliz peɪdʒ maɪ neɪm ɪf ðə ɡeɪt ˈtʃeɪndʒɪz əˈɡɛn/",
+   "pron": "page /peɪdʒ/: ينادي على حد في المطار.",
+   "grammar": "if + مضارع: لو حصل كذا.",
+   "usage": "وانت بعيد عن البوابة.",
+   "level": "B1"
+  }
+ ]
+}
