@@ -4,7 +4,7 @@
 const LS = {
   fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
   srs: 'eng6k.srs', streak: 'eng6k.streak', interview: 'eng6k.interview',
-  grammar: 'eng6k.grammar', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge', stats: 'eng6k.stats', goal: 'eng6k.goal',
+  grammar: 'eng6k.grammar', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge', stats: 'eng6k.stats', goal: 'eng6k.goal', place: 'eng6k.place',
 };
 
 const state = {
@@ -38,6 +38,7 @@ const state = {
   challenge: { day: '', best: 0, last: null, history: [], week: { start: '', count: 0, goal: 30 } },
   stats: { modes: {}, days: {} },
   goal: { date: '', label: '', daily: 0 },
+  place: { done: false, level: '', score: 0, at: '', result: '' },
   expanded: new Set(),
 };
 
@@ -87,6 +88,7 @@ function loadStorage() {
     chLoad();
     stLoad();
     goalLoad();
+    plLoad();
     const errs = JSON.parse(localStorage.getItem(LS.errors) || '[]');
     if (Array.isArray(errs)) state.errors = errs.filter(e => e && typeof e === 'object' && typeof e.mode === 'string').slice(0, ERR_CAP);
     const pr = JSON.parse(localStorage.getItem(LS.pron) || '{}');
@@ -424,6 +426,7 @@ function render() {
   if (view === 'mistakes') return renderMistakes();
   if (view === 'challenge') return renderChallenge();
   if (view === 'stats') return renderStats();
+  if (view === 'place') return renderPlace();
   if (view === 'install') return renderInstall();
   return renderHome();
 }
@@ -2470,6 +2473,132 @@ function renderMistakes() {
     location.hash = '#/review';
   };
 }
+/* ---------- الاختبار المبدئي ---------- */
+const PL_LEVELS = ['A1', 'A2', 'B1', 'B2'];
+const PL_LEN = 20;
+function plSave() { localStorage.setItem(LS.place, JSON.stringify(state.place)); }
+function plLoad() {
+  try {
+    const d = JSON.parse(localStorage.getItem(LS.place) || '{}') || {};
+    state.place = { done: false, level: '', score: 0, at: typeof d.at === 'string' ? d.at : '', result: typeof d.result === 'string' ? d.result : '' };
+  } catch (e) { state.place = { done: false, level: '', score: 0, at: '', result: '' }; }
+}
+function plPool(level) {
+  const lv = PL_LEVELS.includes(level) ? level : 'A2';
+  let pool = allSentences().filter(s => s.level === lv && makeCloze(s));
+  if (pool.length < 4) pool = allSentences().filter(s => makeCloze(s));
+  return pool;
+}
+function plItem() {
+  const p = state.place;
+  const pool = plPool(p.level);
+  if (!pool.length) return null;
+  const s = pool[Math.floor(Math.random() * pool.length)];
+  const c = makeCloze(s);
+  return { id: s.id, level: s.level || '', cloze: c, choices: shuffle([c.word, ...clozeDistractors(c.norm)]), answered: false, chosen: null, correct: null };
+}
+function plStart() {
+  state.place = { done: false, level: 'A2', score: 0, at: '', result: '', i: 0, streak: 0, item: null, marks: [] };
+  plSave();
+  location.hash = '#/place';
+  render();
+}
+function renderPlace() {
+  setTab('');
+  const p = state.place;
+  if (p.done) {
+    setHeader('مستواك', 'نتيجة الاختبار المبدئي', true);
+    main.innerHTML = `<div class="ch-card">
+      <p class="ch-kicker">اختبار ${PL_LEN} سؤال</p>
+      <p class="ch-score">${esc(p.level || '—')}</p>
+      <p class="ch-acc">${esc(p.result || '')}</p>
+      <p class="hint">المستوى ده اتحسب من إجاباتك (بيصعّب ويسهّل على حسب جاوبت إيه). تقدر تعتمد عليه كفلتر، أو تعيد الاختبار في أي وقت.</p>
+      <div class="sheet-actions">
+        <button class="btn ghost" id="plApply">اعتمد المستوى ده</button>
+        <button class="btn" id="plAgain">أعد الاختبار</button>
+      </div>
+    </div>`;
+    const ap = $('#plApply');
+    if (ap) ap.onclick = () => {
+      state.settings.level = PL_LEVELS.includes(p.level) ? p.level : 'all';
+      saveSettings();
+      toast('المستوى اتفعّل');
+      location.hash = '#/';
+      render();
+    };
+    const ag = $('#plAgain');
+    if (ag) ag.onclick = plStart;
+    return;
+  }
+  if (!p.item) p.item = plItem();
+  if (!p.item) {
+    // لسه الجمل ما اتحمّلتش: نستنى لحظة ونجرب تاني
+    main.innerHTML = '<div class="empty"><span class="big">⏳</span>بحمّل الأسئلة…</div>';
+    setTimeout(() => { if (state.place && !state.place.done) renderPlace(); }, 700);
+    return;
+  }
+  const it = p.item;
+  let s = findSentence(it.id);
+  if (!s) {
+    // الجملة في موضوع لسه ما اتحمّلش: نحمّله وبعدين نكمل
+    main.innerHTML = '<div class="empty"><span class="big">⏳</span>بحمّل الأسئلة…</div>';
+    ensureTopicsFor([topicOfId(it.id)]).then(() => { if (state.place && !state.place.done) renderPlace(); });
+    return;
+  }
+  setHeader('اعرف مستواك', `سؤال ${(p.i || 0) + 1} من ${PL_LEN}`, true);
+  const optCls = (w) => 'option' + (it.answered && normWord(w) === it.cloze.norm ? ' correct' : '') + (it.answered && it.chosen === w && normWord(w) !== it.cloze.norm ? ' wrong' : '');
+  main.innerHTML = `
+    <div class="bar gram-bar"><i style="width:${Math.round(((p.i || 0) / PL_LEN) * 100)}%"></i></div>
+    <p class="sticky-note">اختار الكلمة اللي تكمّل الجملة. مفيش نتيجة بتتحسب على المراجعة هنا — ده بس عشان نعرف مستوىك.</p>
+    <p class="cloze-line" dir="ltr">${esc(it.cloze.gapped)}</p>
+    <p class="cloze-ar">${esc(s.ar)}</p>
+    <div class="options">${it.choices.map(w => `<button class="${optCls(w)}" data-pl-word="${esc(w)}" dir="ltr"${it.answered ? ' disabled' : ''}>${esc(w)}</button>`).join('')}</div>
+    ${it.answered ? `<div class="feedback ${it.correct ? 'ok' : 'bad'}">${it.correct ? 'صح ✓' : 'غلط ✗'} <span dir="ltr">${esc(s.en)}</span></div>
+      <button class="btn full" id="plNext">${(p.i || 0) + 1 >= PL_LEN ? 'شوف مستواك ›' : 'اللي بعده ›'}</button>` : ''}`;
+  document.querySelectorAll('[data-pl-word]').forEach(b => b.onclick = () => {
+    if (it.answered) return;
+    if (b.disabled) return;
+    it.chosen = b.dataset.plWord;
+    it.answered = true;
+    it.correct = normWord(it.chosen) === it.cloze.norm;
+    p.marks = p.marks || [];
+    p.marks.push({ level: it.level || p.level, ok: it.correct });
+    const idx = PL_LEVELS.indexOf(p.level);
+    if (it.correct) {
+      p.score = (p.score || 0) + 1;
+      p.streak = (p.streak || 0) + 1;
+      if (p.streak >= 2 && idx < PL_LEVELS.length - 1) { p.level = PL_LEVELS[idx + 1]; p.streak = 0; }
+    } else {
+      p.streak = 0;
+      if (idx > 0) p.level = PL_LEVELS[idx - 1];
+    }
+    plSave();
+    renderPlace();
+  });
+  const nx = $('#plNext');
+  if (nx) nx.onclick = () => {
+    p.i = (p.i || 0) + 1;
+    p.item = null;
+    if (p.i >= PL_LEN) {
+      const marks = p.marks || [];
+      let est = 'A1';
+      for (const lv of PL_LEVELS) {
+        const rows = marks.filter(m => m.level === lv);
+        if (!rows.length) continue;
+        const ok = rows.filter(m => m.ok).length;
+        if (ok / rows.length >= 0.7) est = lv;
+      }
+      const total = marks.length;
+      const right = marks.filter(m => m.ok).length;
+      p.done = true;
+      p.level = est;
+      p.at = new Date().toISOString();
+      p.result = `${right}/${total} صح — التقدير: ${est}`;
+      plSave();
+    }
+    render();
+  };
+}
 /* ---------- خطة الهدف ولوحة التقدّم ---------- */
 const ST_MODE_AR = { review: 'مراجعة', listen: 'سمع', order: 'ترتيب', write: 'كتابة', cloze: 'فراغ', pron: 'نطق', fast: 'سريع' };
 function stLoad() {
@@ -2588,6 +2717,8 @@ function renderStats() {
       <p class="today-line">النهارده: <b>${dueToday()}</b> مراجعة · <b>${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة · 🔥 <b>${state.streak.current || 0}</b> يوم</p>
     </div>
 
+    <h2 class="sec">مستواك</h2>
+    <p class="hint" style="margin:0 0 10px">${state.place.done ? `آخر اختبار: <b>${esc(state.place.level)}</b> · ${esc(state.place.result)}` : 'لسه معملتش الاختبار المبدئي (20 سؤال بيحددوا مستواك).'} <a class="lesson-link" href="#/place">${state.place.done ? 'أعد الاختبار ›' : 'ابدأ الاختبار ›'}</a></p>
     <h2 class="sec">خطة الهدف</h2>
     <div class="goal-box">
       ${g.date ? `<p class="goal-line">${esc(g.label || 'هدفك')} — <b dir="ltr">${esc(g.date)}</b> · فاضل <b>${daysLeft}</b> يوم</p>
@@ -3472,7 +3603,7 @@ async function renderPractice() {
       ? `<div class="ch-progress"><span>تحدي النهارده · سؤال ${p.challenge.i + 1} من ${p.challenge.ids.length}</span><span>${p.challenge.right} صح · ${p.challenge.wrong} غلط</span></div>
          <div class="bar gram-bar"><i style="width:${Math.round((p.challenge.i / p.challenge.ids.length) * 100)}%"></i></div>`
       : `<div class="chips">${modeChip('listen', 'اسمع واختار')}${modeChip('order', 'رتّب الكلمات')}${modeChip('write', 'اكتبها')}${modeChip('cloze', 'فراغ')}</div>
-    <div class="chips"><a class="chip pron-chip" href="#/pron">🎤 تدريب النطق</a><a class="chip pron-chip" href="#/fast">🏃 الكلام السريع</a></div>
+    <div class="chips"><a class="chip pron-chip" href="#/pron">🎤 تدريب النطق</a><a class="chip pron-chip" href="#/fast">🏃 الكلام السريع</a><a class="chip pron-chip" href="#/place">📊 اعرف مستواك</a></div>
     <div class="chips">${srcChip('review', 'من المراجعة')}${srcChip('fav', 'من المفضلة')}</div>`}
     ${body}
     <div id="practiceResult">${item.result || ''}</div>
