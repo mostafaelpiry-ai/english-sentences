@@ -1,0 +1,409 @@
+{
+ "id": "sports",
+ "topic": "sports",
+ "title": "رياضة",
+ "source": "agent",
+ "level": "A2",
+ "sentences": [
+  {
+   "id": "sp-1",
+   "en": "Do you play football on Fridays?",
+   "ar": "بتلعب كورة أيام الجمعة؟",
+   "ipa": "/du ju pleɪ ˈfʊtbɔl ɑn ˈfraɪdeɪz/",
+   "pron": "football /ˈfʊtbɔl/ الضغط على FOOT؛ Fridays بالجمع = كل جمعة.",
+   "grammar": "on + يوم بالجمع = كل يوم كذا.",
+   "usage": "لما تسأل صاحبك عن لعبه.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-2",
+   "en": "I go to the gym three times a week.",
+   "ar": "بروح الجيم تلات مرات في الأسبوع.",
+   "ipa": "/aɪ ɡoʊ tə ðə dʒɪm θri taɪmz ə wik/",
+   "pron": "gym /dʒɪm/ الـg بتتنطق /dʒ/؛ times /taɪmz/ فيها /aɪ/.",
+   "grammar": "three times a week = تلات مرات في الأسبوع.",
+   "usage": "وانت بتحكي عن روتينك.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-3",
+   "en": "Who is winning the match?",
+   "ar": "مين كسبان في الماتش؟",
+   "ipa": "/hu ɪz ˈwɪnɪŋ ðə mætʃ/",
+   "pron": "winning /ˈwɪnɪŋ/ فيها /ɪ/ قصيرة؛ match /mætʃ/ فيها /tʃ/.",
+   "grammar": "is + ing = بيحصل دلوقتي.",
+   "usage": "وانت بتتفرج مع حد.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-4",
+   "en": "What time does the game start?",
+   "ar": "الماتش بيبدأ الساعة كام؟",
+   "ipa": "/wʌt taɪm dʌz ðə ɡeɪm stɑrt/",
+   "pron": "game /ɡeɪm/ فيها /eɪ/؛ start /stɑrt/ فيها /ɑ/.",
+   "grammar": "does في السؤال مع he/she/it.",
+   "usage": "قبل ما تنزل تتفرج.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-5",
+   "en": "He scored in the last minute.",
+   "ar": "جاب جون في الدقيقة الأخيرة.",
+   "ipa": "/hi skɔrd ɪn ðə læst ˈmɪnɪt/",
+   "pron": "scored /skɔrd/ فيها /ɔ/؛ minute /ˈmɪnɪt/ آخرها /ɪt/.",
+   "grammar": "in + مدة = في خلال.",
+   "usage": "وانت بتحكي عن ماتش.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-6",
+   "en": "Our team lost again.",
+   "ar": "فريقنا خسر تاني.",
+   "ipa": "/ˈaʊɚ tim lɔst əˈɡɛn/",
+   "pron": "team /tim/ فيها /i/ طويلة؛ lost /lɔst/ فيها /ɔ/.",
+   "grammar": "lost ماضي lose، ومش محتاج مساعد.",
+   "usage": "بعد ماتش وحش.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-7",
+   "en": "I only watch the highlights.",
+   "ar": "أنا بتفرج على الأهداف بس.",
+   "ipa": "/aɪ ˈoʊnli wɑtʃ ðə ˈhaɪlaɪts/",
+   "pron": "highlights /ˈhaɪlaɪts/ الضغط على HAI.",
+   "grammar": "only قبل الفعل = بس.",
+   "usage": "لما مش عندك وقت للماتش كامل.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-8",
+   "en": "Are you coming to the match tonight?",
+   "ar": "جاي الماتش النهاردة بالليل؟",
+   "ipa": "/ɑr ju ˈkʌmɪŋ tə ðə mætʃ təˈnaɪt/",
+   "pron": "coming /ˈkʌmɪŋ/ فيها /ʌ/؛ tonight /təˈnaɪt/ الضغط على NIGHT.",
+   "grammar": "are + ing = سؤال عن خطة قريبة.",
+   "usage": "لما تعزم حد.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-9",
+   "en": "I need new running shoes.",
+   "ar": "محتاج جزمة جري جديدة.",
+   "ipa": "/aɪ nid nu ˈrʌnɪŋ ʃuz/",
+   "pron": "running /ˈrʌnɪŋ/ فيها /ʌ/؛ shoes /ʃuz/ فيها /ʃ/.",
+   "grammar": "اسم + ing قبله بيوصفه: running shoes.",
+   "usage": "قبل ما تنزل تجري.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-10",
+   "en": "Let's go for a walk before breakfast.",
+   "ar": "يلا نتمشى قبل الفطار.",
+   "ipa": "/lɛts ɡoʊ fɚ ə wɔk bɪˈfɔr ˈbrɛkfəst/",
+   "pron": "walk /wɔk/ الـl ساكنة؛ breakfast /ˈbrɛkfəst/.",
+   "grammar": "Let's + مصدر = يلا نعمل.",
+   "usage": "صباح الخير مع حد.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-11",
+   "en": "How long do you run every day?",
+   "ar": "بتجري قد إيه كل يوم؟",
+   "ipa": "/haʊ lɔŋ du ju rʌn ˈɛvri deɪ/",
+   "pron": "long /lɔŋ/ فيها /ɔ/ و/ŋ/؛ every /ˈɛvri/.",
+   "grammar": "How long للسؤال عن المدة.",
+   "usage": "وانت بتتكلم عن الرياضة.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-12",
+   "en": "I can't swim very well.",
+   "ar": "مش بعرف أعوم كويس.",
+   "ipa": "/aɪ kænt swɪm ˈvɛri wɛl/",
+   "pron": "swim /swɪm/ فيها /ɪ/ قصيرة.",
+   "grammar": "can't + مصدر = مش قادر/مش بعرف.",
+   "usage": "لما حد يعزمك على البحر.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-13",
+   "en": "She plays tennis better than me.",
+   "ar": "هي بتلعب تنس أحسن مني.",
+   "ipa": "/ʃi pleɪz ˈtɛnɪs ˈbɛtɚ ðən mi/",
+   "pron": "tennis /ˈtɛnɪs/ الضغط على TEN؛ better /ˈbɛtɚ/.",
+   "grammar": "better than = أحسن من.",
+   "usage": "وانت بتقارن مستواكم.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-14",
+   "en": "The referee gave him a red card.",
+   "ar": "الحكم أداله كارت أحمر.",
+   "ipa": "/ðə ˌrɛfəˈri ɡeɪv hɪm ə rɛd kɑrd/",
+   "pron": "referee /ˌrɛfəˈri/ الضغط على REE في الآخر.",
+   "grammar": "give + شخص + حاجة = يديه حاجة.",
+   "usage": "وانت بتتكلم عن ماتش.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-15",
+   "en": "We need one more player.",
+   "ar": "محتاجين لاعب كمان.",
+   "ipa": "/wi nid wʌn mɔr ˈpleɪɚ/",
+   "pron": "player /ˈpleɪɚ/ فيها /eɪ/ وآخرها /ɚ/.",
+   "grammar": "one more = واحد كمان.",
+   "usage": "قبل ماتش ناقص.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-16",
+   "en": "My knee hurts after training.",
+   "ar": "ركبتي بتوجعني بعد التمرين.",
+   "ipa": "/maɪ ni hɝts ˈæftɚ ˈtreɪnɪŋ/",
+   "pron": "knee /ni/ الـk ساكنة؛ hurts /hɝts/.",
+   "grammar": "my + جزء الجسم + hurts = بيوجعني.",
+   "usage": "لما تحس بألم.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-17",
+   "en": "Take a rest for two days.",
+   "ar": "ارتاح يومين.",
+   "ipa": "/teɪk ə rɛst fɚ tu deɪz/",
+   "pron": "rest /rɛst/ فيها /ɛ/؛ days /deɪz/.",
+   "grammar": "take a rest = يرتاح، تعبير ثابت.",
+   "usage": "نصيحة بعد إصابة.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-18",
+   "en": "The gym is closed on Sunday.",
+   "ar": "الجيم مقفول يوم الحد.",
+   "ipa": "/ðə dʒɪm ɪz kloʊzd ɑn ˈsʌndeɪ/",
+   "pron": "closed /kloʊzd/ آخرها /zd/؛ Sunday /ˈsʌndeɪ/.",
+   "grammar": "is closed = مقفول (مبني للمجهول).",
+   "usage": "لما تلاقي الباب مقفول.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-19",
+   "en": "How much is a monthly membership?",
+   "ar": "الاشتراك الشهري بكام؟",
+   "ipa": "/haʊ mʌtʃ ɪz ə ˈmʌnθli ˈmɛmbɚʃɪp/",
+   "pron": "monthly /ˈmʌnθli/ فيها /θ/؛ membership /ˈmɛmbɚʃɪp/.",
+   "grammar": "How much للسعر مع المفرد.",
+   "usage": "في استقبال الجيم.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-20",
+   "en": "I am not fit enough for that.",
+   "ar": "أنا مش ليّاق كفاية لكده.",
+   "ipa": "/aɪm nɑt fɪt ɪˈnʌf fɚ ðæt/",
+   "pron": "enough /ɪˈnʌf/ الـgh بتتنطق /f/؛ fit /fɪt/.",
+   "grammar": "صفة + enough = كفاية لدرجة.",
+   "usage": "لما حد يطلب منك مجهود كبير.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-21",
+   "en": "Do you support a team?",
+   "ar": "بتشجع فريق؟",
+   "ipa": "/du ju səˈpɔrt ə tim/",
+   "pron": "support /səˈpɔrt/ الضغط على PORT.",
+   "grammar": "support = يشجّع فريق.",
+   "usage": "في الكلام عن الكورة.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-22",
+   "en": "The match ended in a draw.",
+   "ar": "الماتش خلص بالتعادل.",
+   "ipa": "/ðə mætʃ ˈɛndɪd ɪn ə drɔ/",
+   "pron": "ended /ˈɛndɪd/ فيها /ɪd/؛ draw /drɔ/.",
+   "grammar": "end in + نتيجة = يخلص بكذا.",
+   "usage": "بعد ماتش متعادل.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-23",
+   "en": "He is the best player on the team.",
+   "ar": "هو أحسن لاعب في الفريق.",
+   "ipa": "/hi ɪz ðə bɛst ˈpleɪɚ ɑn ðə tim/",
+   "pron": "best /bɛst/ آخرها /st/؛ on the team = في الفريق.",
+   "grammar": "the best = الأحسن، صيغة تفضيل.",
+   "usage": "وانت بتتكلم عن لاعب.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-24",
+   "en": "I play basketball with my cousins on weekends.",
+   "ar": "بلعب باسكت مع ولاد عمي في الويكند.",
+   "ipa": "/aɪ pleɪ ˈbæskɪtbɔl wɪð maɪ ˈkʌzənz ɑn ˈwikɛndz/",
+   "pron": "basketball /ˈbæskɪtbɔl/ الضغط على BAS؛ cousins /ˈkʌzənz/.",
+   "grammar": "play + رياضة من غير the.",
+   "usage": "في الكلام عن الويكند.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-25",
+   "en": "Warm up before you start.",
+   "ar": "سخّن قبل ما تبدأ.",
+   "ipa": "/wɔrm ʌp bɪˈfɔr ju stɑrt/",
+   "pron": "warm up تعبير بمعنى يسخّن، الضغط على warm.",
+   "grammar": "before + جملة = قبل ما.",
+   "usage": "نصيحة قبل التمرين.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-26",
+   "en": "Stretch your legs after the run.",
+   "ar": "مدّد رجلك بعد الجري.",
+   "ipa": "/strɛtʃ jɔr lɛɡz ˈæftɚ ðə rʌn/",
+   "pron": "stretch /strɛtʃ/ فيها /ɛ/ و/tʃ/.",
+   "grammar": "فعل + جزء الجسم = أمر مباشر.",
+   "usage": "بعد الجري.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-27",
+   "en": "We won three games in a row.",
+   "ar": "كسبنا تلات ماتشات ورا بعض.",
+   "ipa": "/wi wʌn θri ɡeɪmz ɪn ə roʊ/",
+   "pron": "won /wʌn/ فيها /ʌ/؛ row /roʊ/ فيها /oʊ/.",
+   "grammar": "in a row = ورا بعض.",
+   "usage": "وانت بتفتخر بفريقك.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-28",
+   "en": "That was a great goal.",
+   "ar": "ده كان جون جامد.",
+   "ipa": "/ðæt wəz ə ɡreɪt ɡoʊl/",
+   "pron": "great /ɡreɪt/ فيها /eɪ/؛ goal /ɡoʊl/.",
+   "grammar": "was + صفة = وصف حاجة حصلت.",
+   "usage": "بعد جون حلو.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-29",
+   "en": "Can I join your team?",
+   "ar": "ممكن أنضم لفريقكم؟",
+   "ipa": "/kən aɪ dʒɔɪn jɔr tim/",
+   "pron": "join /dʒɔɪn/ فيها /ɔɪ/.",
+   "grammar": "join + فريق = ينضم ليه.",
+   "usage": "لما تحب تلعب معاهم.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-30",
+   "en": "The stadium is far from here.",
+   "ar": "الاستاد بعيد من هنا.",
+   "ipa": "/ðə ˈsteɪdiəm ɪz fɑr frəm hɪr/",
+   "pron": "stadium /ˈsteɪdiəm/ الضغط على STA.",
+   "grammar": "far from = بعيد عن.",
+   "usage": "قبل ما تنزل الماتش.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-31",
+   "en": "How much are the tickets?",
+   "ar": "التذاكر بكام؟",
+   "ipa": "/haʊ mʌtʃ ɑr ðə ˈtɪkɪts/",
+   "pron": "tickets /ˈtɪkɪts/ فيها /ɪ/ وآخرها /ts/.",
+   "grammar": "How much are + جمع = بكام للجمع.",
+   "usage": "قبل ما تحجز.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-32",
+   "en": "I fell and hurt my ankle.",
+   "ar": "وقعت ووجعت كاحلي.",
+   "ipa": "/aɪ fɛl ən hɝt maɪ ˈæŋkəl/",
+   "pron": "ankle /ˈæŋkəl/ الـk ساكنة.",
+   "grammar": "and تربط فعلين حصلوا ورا بعض.",
+   "usage": "وانت بتحكي عن إصابة.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-33",
+   "en": "Put some ice on it.",
+   "ar": "حطّ عليه تلج.",
+   "ipa": "/pʊt sʌm aɪs ɑn ɪt/",
+   "pron": "ice /aɪs/ فيها /aɪ/؛ put /pʊt/ فيها /ʊ/.",
+   "grammar": "put + حاجة + on = يحط حاجة على.",
+   "usage": "نصيحة أول إسعاف.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-34",
+   "en": "Do you want to play a quick game?",
+   "ar": "عايز تلعب ماتش سريع؟",
+   "ipa": "/du ju wɑnt tə pleɪ ə kwɪk ɡeɪm/",
+   "pron": "quick /kwɪk/ فيها /kw/ و/ɪ/.",
+   "grammar": "want to + مصدر = عايز يعمل.",
+   "usage": "لما تعزم حد.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-35",
+   "en": "I am too tired to play today.",
+   "ar": "أنا تعبان أوي مش هقدر ألعب النهاردة.",
+   "ipa": "/aɪm tu taɪɚd tə pleɪ təˈdeɪ/",
+   "pron": "tired /taɪɚd/ فيها /aɪ/؛ too /tu/.",
+   "grammar": "too + صفة + to = أوي لدرجة إنه ميعرفش.",
+   "usage": "لما تعتذر عن اللعب.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-36",
+   "en": "He trains every morning before work.",
+   "ar": "هو بيتمرن كل صباح قبل الشغل.",
+   "ipa": "/hi treɪnz ˈɛvri ˈmɔrnɪŋ bɪˈfɔr wɝk/",
+   "pron": "trains /treɪnz/ آخرها /nz/؛ work /wɝk/.",
+   "grammar": "المضارع مع he بياخد s.",
+   "usage": "في الكلام عن روتين حد.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-37",
+   "en": "Our coach is very strict.",
+   "ar": "المدرب بتاعنا صارم جدًا.",
+   "ipa": "/ˈaʊɚ koʊtʃ ɪz ˈvɛri strɪkt/",
+   "pron": "coach /koʊtʃ/ فيها /oʊ/ و/tʃ/؛ strict /strɪkt/.",
+   "grammar": "very + صفة = جدًا.",
+   "usage": "وانت بتتكلم عن التمرين.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-38",
+   "en": "Let's watch the final together.",
+   "ar": "يلا نتفرج على النهائي مع بعض.",
+   "ipa": "/lɛts wɑtʃ ðə ˈfaɪnəl təˈɡɛðɚ/",
+   "pron": "final /ˈfaɪnəl/ فيها /aɪ/؛ together /təˈɡɛðɚ/.",
+   "grammar": "Let's + مصدر = يلا نعمل حاجة سوا.",
+   "usage": "قبل ماتش النهائي.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-39",
+   "en": "He missed an easy chance.",
+   "ar": "ضيّع فرصة سهلة.",
+   "ipa": "/hi mɪst ən ˈizi tʃæns/",
+   "pron": "missed /mɪst/ آخرها /st/؛ chance /tʃæns/.",
+   "grammar": "miss + فرصة = يضيّع فرصة.",
+   "usage": "وانت بتعلّق على اللعب.",
+   "level": "A2"
+  },
+  {
+   "id": "sp-40",
+   "en": "My favorite sport is swimming.",
+   "ar": "رياضتي المفضلة هي العوم.",
+   "ipa": "/maɪ ˈfeɪvərɪt spɔrt ɪz ˈswɪmɪŋ/",
+   "pron": "favorite /ˈfeɪvərɪt/ الضغط على FA.",
+   "grammar": "My favorite + اسم = المفضل عندي.",
+   "usage": "لما حد يسألك عن رياضتك.",
+   "level": "A2"
+  }
+ ]
+}

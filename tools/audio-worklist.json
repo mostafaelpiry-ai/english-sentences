@@ -6550,6 +6550,206 @@
   "text": "See you tomorrow, take care."
  },
  {
+  "id": "sports-001",
+  "topic": "sports",
+  "text": "Do you play football on Fridays?"
+ },
+ {
+  "id": "sports-002",
+  "topic": "sports",
+  "text": "I go to the gym three times a week."
+ },
+ {
+  "id": "sports-003",
+  "topic": "sports",
+  "text": "Who is winning the match?"
+ },
+ {
+  "id": "sports-004",
+  "topic": "sports",
+  "text": "What time does the game start?"
+ },
+ {
+  "id": "sports-005",
+  "topic": "sports",
+  "text": "He scored in the last minute."
+ },
+ {
+  "id": "sports-006",
+  "topic": "sports",
+  "text": "Our team lost again."
+ },
+ {
+  "id": "sports-007",
+  "topic": "sports",
+  "text": "I only watch the highlights."
+ },
+ {
+  "id": "sports-008",
+  "topic": "sports",
+  "text": "Are you coming to the match tonight?"
+ },
+ {
+  "id": "sports-009",
+  "topic": "sports",
+  "text": "I need new running shoes."
+ },
+ {
+  "id": "sports-010",
+  "topic": "sports",
+  "text": "Let's go for a walk before breakfast."
+ },
+ {
+  "id": "sports-011",
+  "topic": "sports",
+  "text": "How long do you run every day?"
+ },
+ {
+  "id": "sports-012",
+  "topic": "sports",
+  "text": "I can't swim very well."
+ },
+ {
+  "id": "sports-013",
+  "topic": "sports",
+  "text": "She plays tennis better than me."
+ },
+ {
+  "id": "sports-014",
+  "topic": "sports",
+  "text": "The referee gave him a red card."
+ },
+ {
+  "id": "sports-015",
+  "topic": "sports",
+  "text": "We need one more player."
+ },
+ {
+  "id": "sports-016",
+  "topic": "sports",
+  "text": "My knee hurts after training."
+ },
+ {
+  "id": "sports-017",
+  "topic": "sports",
+  "text": "Take a rest for two days."
+ },
+ {
+  "id": "sports-018",
+  "topic": "sports",
+  "text": "The gym is closed on Sunday."
+ },
+ {
+  "id": "sports-019",
+  "topic": "sports",
+  "text": "How much is a monthly membership?"
+ },
+ {
+  "id": "sports-020",
+  "topic": "sports",
+  "text": "I am not fit enough for that."
+ },
+ {
+  "id": "sports-021",
+  "topic": "sports",
+  "text": "Do you support a team?"
+ },
+ {
+  "id": "sports-022",
+  "topic": "sports",
+  "text": "The match ended in a draw."
+ },
+ {
+  "id": "sports-023",
+  "topic": "sports",
+  "text": "He is the best player on the team."
+ },
+ {
+  "id": "sports-024",
+  "topic": "sports",
+  "text": "I play basketball with my cousins on weekends."
+ },
+ {
+  "id": "sports-025",
+  "topic": "sports",
+  "text": "Warm up before you start."
+ },
+ {
+  "id": "sports-026",
+  "topic": "sports",
+  "text": "Stretch your legs after the run."
+ },
+ {
+  "id": "sports-027",
+  "topic": "sports",
+  "text": "We won three games in a row."
+ },
+ {
+  "id": "sports-028",
+  "topic": "sports",
+  "text": "That was a great goal."
+ },
+ {
+  "id": "sports-029",
+  "topic": "sports",
+  "text": "Can I join your team?"
+ },
+ {
+  "id": "sports-030",
+  "topic": "sports",
+  "text": "The stadium is far from here."
+ },
+ {
+  "id": "sports-031",
+  "topic": "sports",
+  "text": "How much are the tickets?"
+ },
+ {
+  "id": "sports-032",
+  "topic": "sports",
+  "text": "I fell and hurt my ankle."
+ },
+ {
+  "id": "sports-033",
+  "topic": "sports",
+  "text": "Put some ice on it."
+ },
+ {
+  "id": "sports-034",
+  "topic": "sports",
+  "text": "Do you want to play a quick game?"
+ },
+ {
+  "id": "sports-035",
+  "topic": "sports",
+  "text": "I am too tired to play today."
+ },
+ {
+  "id": "sports-036",
+  "topic": "sports",
+  "text": "He trains every morning before work."
+ },
+ {
+  "id": "sports-037",
+  "topic": "sports",
+  "text": "Our coach is very strict."
+ },
+ {
+  "id": "sports-038",
+  "topic": "sports",
+  "text": "Let's watch the final together."
+ },
+ {
+  "id": "sports-039",
+  "topic": "sports",
+  "text": "He missed an easy chance."
+ },
+ {
+  "id": "sports-040",
+  "topic": "sports",
+  "text": "My favorite sport is swimming."
+ },
+ {
   "id": "time-001",
   "topic": "time",
   "text": "What time is it?"
