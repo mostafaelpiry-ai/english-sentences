@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1593,
+  "total": 1630,
   "topics": [
     {
       "id": "greetings",
@@ -242,9 +242,9 @@
       "titleEn": "Housing and renting",
       "icon": "🏠",
       "file": "data/housing.json",
-      "count": 36,
+      "count": 73,
       "levels": {
-        "A2": 19,
+        "A2": 56,
         "A1": 1,
         "B1": 16
       }

@@ -1,0 +1,408 @@
+{
+ "topic": "housing",
+ "level": "A2",
+ "source": "agent",
+ "model": "hand-written",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "How much is the rent per month?",
+   "ar": "الإيجار الشهري بكام؟",
+   "ipa": "/haʊ mʌtʃ ɪz ðə rɛnt pɚ mʌnθ/",
+   "pron": "rent /rɛnt/ فيها /ɛ/، ومش /rænt/.",
+   "grammar": "How much للسعر؛ per month = في الشهر.",
+   "usage": "أول سؤال لصاحب الشقة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Does the rent include water and electricity?",
+   "ar": "الإيجار شامل المية والكهربا؟",
+   "ipa": "/dʌz ðə rɛnt ɪnˈklud ˈwɔtɚ ən ɪˌlɛkˈtrɪsəti/",
+   "pron": "include /ɪnˈklud/ الضغط على CLUDE، وelectricity /ɪˌlɛkˈtrɪsəti/ الضغط على TRIS.",
+   "grammar": "include = يشمل؛ does في الأول للسؤال.",
+   "usage": "قبل ما تتفق على السعر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "The apartment has two bedrooms and a balcony.",
+   "ar": "الشقة فيها أوضتين نوم وبلكونة.",
+   "ipa": "/ði əˈpɑrtmənt hæz tu ˈbɛdrumz ən ə ˈbælkəni/",
+   "pron": "apartment /əˈpɑrtmənt/ الضغط على PART، وbalcony /ˈbælkəni/ الضغط على BAL.",
+   "grammar": "has = فيها؛ الجمع بسيط بـs.",
+   "usage": "وانت بتوصف الشقة لصاحبك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Does the building have a lift?",
+   "ar": "العمارة فيها أسانسير؟",
+   "ipa": "/dʌz ðə ˈbɪldɪŋ hæv ə lɪft/",
+   "pron": "lift /lɪft/ فيها /ɪ/ قصيرة، وآخرها /ft/.",
+   "grammar": "Does + فاعل + have = هل عنده/فيها؟",
+   "usage": "في العمارات العالية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I'd like to see the apartment tomorrow.",
+   "ar": "عايز أشوف الشقة بكرة.",
+   "ipa": "/aɪd laɪk tə si ði əˈpɑrtmənt təˈmɑroʊ/",
+   "pron": "I'd like = عايز بأدب؛ tomorrow /təˈmɑroʊ/.",
+   "grammar": "I'd like to + مصدر = عايز أعمل كذا.",
+   "usage": "لما تكلّم السمسار أو المالك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "The kitchen is small but clean.",
+   "ar": "المطبخ صغير بس نضيف.",
+   "ipa": "/ðə ˈkɪtʃɪn ɪz smɔl bʌt klin/",
+   "pron": "kitchen /ˈkɪtʃɪn/ فيها /tʃ/، وclean /klin/ بـi طويلة.",
+   "grammar": "but = بس أو لكن، بتربط صفتين.",
+   "usage": "وانت بتوصف الشقة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Can I pay the deposit in two parts?",
+   "ar": "ممكن أدفع التأمين على قسطين؟",
+   "ipa": "/kən aɪ peɪ ðə dɪˈpɑzɪt ɪn tu pɑrts/",
+   "pron": "deposit /dɪˈpɑzɪt/ الضغط على POS، وآخرها /ɪt/.",
+   "grammar": "in two parts = على جزئين.",
+   "usage": "لما التأمين تقيل عليك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "The landlord asked for three months in advance.",
+   "ar": "المالك طلب تلات شهور مقدمًا.",
+   "ipa": "/ðə ˈlændlɔrd æskt fɚ θri mʌnθs ɪn ədˈvæns/",
+   "pron": "landlord /ˈlændlɔrd/ كلمة واحدة الضغط على LAND.",
+   "grammar": "ask for = يطلب حاجة؛ in advance = مقدمًا.",
+   "usage": "وانت بتتفق على الشقة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "We need to sign the contract first.",
+   "ar": "لازم نوقّع العقد الأول.",
+   "ipa": "/wi nid tə saɪn ðə ˈkɑntrækt fɝst/",
+   "pron": "sign /saɪn/ الـg ساكنة، وcontract /ˈkɑntrækt/ الضغط على CON.",
+   "grammar": "need to + مصدر = لازم؛ first = الأول.",
+   "usage": "قبل ما تستلم المفاتيح.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "The water pressure is very low.",
+   "ar": "ضغط المية واطي أوي.",
+   "ipa": "/ðə ˈwɔtɚ ˈprɛʃɚ ɪz ˈvɛri loʊ/",
+   "pron": "pressure /ˈprɛʃɚ/ الضغط على PRESH، وآخرها /ɚ/.",
+   "grammar": "very + صفة = أوي، والصفة بعد الفعل is.",
+   "usage": "لما تشتكي للمالك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "The air conditioner is not working.",
+   "ar": "التكييف مش شغال.",
+   "ipa": "/ði ɛr kənˈdɪʃənɚ ɪz nɑt ˈwɝkɪŋ/",
+   "pron": "air conditioner /ɛr kənˈdɪʃənɚ/ الضغط على DISH.",
+   "grammar": "not working = مش شغال (فعل + ing).",
+   "usage": "أول حاجة بتقولها للمالك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Could you fix the bathroom tap?",
+   "ar": "ممكن تصلّح حنفية الحمام؟",
+   "ipa": "/kʊd ju fɪks ðə ˈbæθrum tæp/",
+   "pron": "bathroom /ˈbæθrum/ فيها /θ/، وtap /tæp/ بـa مفتوحة.",
+   "grammar": "Could you + مصدر = ممكن تعمل كذا (أدب).",
+   "usage": "لما الحنفية بتنقط.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "My neighbor plays loud music at night.",
+   "ar": "جاري بيشغّل موسيقى عالية بالليل.",
+   "ipa": "/maɪ ˈneɪbɚ pleɪz laʊd ˈmjuzɪk æt naɪt/",
+   "pron": "neighbor /ˈneɪbɚ/ الضغط على NEI، والـgh ساكنة.",
+   "grammar": "plays = بيشغّل (مضارع مع he).",
+   "usage": "لما تكلّم المالك أو البواب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "The power went out for two hours.",
+   "ar": "النور قطع ساعتين.",
+   "ipa": "/ðə ˈpaʊɚ wɛnt aʊt fɚ tu ˈaʊɚz/",
+   "pron": "power /ˈpaʊɚ/ فيها /aʊ/، وhour /ˈaʊɚ/ الـh ساكنة.",
+   "grammar": "go out = ينطفئ؛ went out ماضي.",
+   "usage": "لما الكهربا تقطع.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Is the building close to the metro?",
+   "ar": "العمارة قريبة من المترو؟",
+   "ipa": "/ɪz ðə ˈbɪldɪŋ kloʊs tə ðə ˈmɛtroʊ/",
+   "pron": "close (صفة) /kloʊs/ بـs مهموسة، عكس الفعل /kloʊz/.",
+   "grammar": "close to = قريب من.",
+   "usage": "وانت بتسأل عن المكان.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I'm moving in next Saturday.",
+   "ar": "هتنقل السبت الجاي.",
+   "ipa": "/aɪm ˈmuvɪŋ ɪn nɛkst ˈsætɚdeɪ/",
+   "pron": "moving /ˈmuvɪŋ/ فيها /u/، وSaturday /ˈsætɚdeɪ/.",
+   "grammar": "move in = يدخل يسكن؛ ing للمستقبل القريب.",
+   "usage": "لما تتفق مع المالك على الميعاد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Do you have any furniture in the flat?",
+   "ar": "فيه عفش في الشقة؟",
+   "ipa": "/du ju hæv ˈɛni ˈfɝnɪtʃɚ ɪn ðə flæt/",
+   "pron": "furniture /ˈfɝnɪtʃɚ/ غير معدود، الضغط على FIR.",
+   "grammar": "any في السؤال = أي؛ furniture مفيش جمع.",
+   "usage": "قبل ما تستأجر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "The rent is due on the first of every month.",
+   "ar": "الإيجار بيتدفع أول كل شهر.",
+   "ipa": "/ðə rɛnt ɪz du ɑn ðə fɝst əv ˈɛvri mʌnθ/",
+   "pron": "due /du/ فيها /u/ طويلة، ومش /dju/.",
+   "grammar": "due = مستحق الدفع؛ on + يوم.",
+   "usage": "في عقد الإيجار.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Can I paint the walls?",
+   "ar": "ممكن أدهن الحيطة؟",
+   "ipa": "/kən aɪ peɪnt ðə wɔlz/",
+   "pron": "paint /peɪnt/ فيها /eɪ/، وwalls /wɔlz/ مدوّرة.",
+   "grammar": "can I = ممكن أعمل كذا؟",
+   "usage": "قبل ما تعدّل في الشقة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "There's a lot of noise from the street.",
+   "ar": "فيه دوشة كتير من الشارع.",
+   "ipa": "/ðɛrz ə lɑt əv nɔɪz frəm ðə strit/",
+   "pron": "noise /nɔɪz/ فيها /ɔɪ/، وstreet /strit/ فيها /i/.",
+   "grammar": "a lot of + غير معدود = كتير.",
+   "usage": "لما تشتكي من المكان.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "The flat comes with a parking space.",
+   "ar": "الشقة معاها مكان باركينج.",
+   "ipa": "/ðə flæt kʌmz wɪð ə ˈpɑrkɪŋ speɪs/",
+   "pron": "comes with = بييجي معاها، تعبير ثابت.",
+   "grammar": "comes with = معاها أو بييجي معاه.",
+   "usage": "في وصف الشقة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I need a receipt for the rent.",
+   "ar": "محتاج إيصال بالإيجار.",
+   "ipa": "/aɪ nid ə rɪˈsit fɚ ðə rɛnt/",
+   "pron": "receipt /rɪˈsit/ الـp ساكنة خالص.",
+   "grammar": "need + اسم = محتاج حاجة.",
+   "usage": "لما المالك يستلم الفلوس.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "The window in the bedroom doesn't close.",
+   "ar": "شباك أوضة النوم مش بيتقفل.",
+   "ipa": "/ðə ˈwɪndoʊ ɪn ðə ˈbɛdrum ˈdʌznt kloʊz/",
+   "pron": "doesn't /ˈdʌznt/، وclose (فعل) /kloʊz/ بـz.",
+   "grammar": "doesn't + مصدر = نفي المضارع.",
+   "usage": "في قائمة الإصلاحات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "We share the kitchen with the other tenants.",
+   "ar": "بنتشارك المطبخ مع السكان التانيين.",
+   "ipa": "/wi ʃɛr ðə ˈkɪtʃɪn wɪð ði ˈʌðɚ ˈtɛnənts/",
+   "pron": "share /ʃɛr/ فيها /ʃ/، وtenants /ˈtɛnənts/.",
+   "grammar": "share + حاجة + with = يشارك حاجة مع.",
+   "usage": "في سكن مشترك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "The owner wants a one-year contract.",
+   "ar": "صاحب الشقة عايز عقد سنة.",
+   "ipa": "/ði ˈoʊnɚ wɑnts ə wʌn jɪr ˈkɑntrækt/",
+   "pron": "owner /ˈoʊnɚ/ الضغط على O، وyear /jɪr/.",
+   "grammar": "one-year صفة مركبة قبل الاسم ومفيش جمع.",
+   "usage": "وانت بتتفق على المدة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Is the gas included in the rent?",
+   "ar": "الغاز داخل في الإيجار؟",
+   "ipa": "/ɪz ðə ɡæs ɪnˈkludɪd ɪn ðə rɛnt/",
+   "pron": "gas /ɡæs/ بـa مفتوحة، وincluded /ɪnˈkludɪd/.",
+   "grammar": "included in = داخل في.",
+   "usage": "في اتفاق الإيجار.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "I'll pay the first month when I get the keys.",
+   "ar": "هدفع أول شهر لما أستلم المفاتيح.",
+   "ipa": "/aɪl peɪ ðə fɝst mʌnθ wɛn aɪ ɡɛt ðə kiz/",
+   "pron": "keys /kiz/ فيها /i/ طويلة، وwhen = لما.",
+   "grammar": "when + جملة = لما (مش if).",
+   "usage": "في اتفاق التسليم.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "The apartment was not clean when we moved in.",
+   "ar": "الشقة مكانتش نضيفة لما سكنا.",
+   "ipa": "/ði əˈpɑrtmənt wəz nɑt klin wɛn wi muvd ɪn/",
+   "pron": "was not بتتلزق في الكلام /wəzˈnɑt/.",
+   "grammar": "was not + صفة = مكنش (ماضي).",
+   "usage": "لما تشتكي بعد الاستلام.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Please call the plumber for the sink.",
+   "ar": "كلّم السباك عشان الحوض.",
+   "ipa": "/pliz kɔl ðə ˈplʌmɚ fɚ ðə sɪŋk/",
+   "pron": "plumber /ˈplʌmɚ/ الـb ساكنة، وsink /sɪŋk/ بـŋ.",
+   "grammar": "call + شخص = يكلّم حد؛ for + السبب.",
+   "usage": "لما الحوض يسدّ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The neighbors upstairs are very quiet.",
+   "ar": "الجيران اللي فوق هاديين جدًا.",
+   "ipa": "/ðə ˈneɪbɚz ʌpˈstɛrz ɑr ˈvɛri ˈkwaɪət/",
+   "pron": "upstairs /ʌpˈstɛrz/ الضغط على STAIRS، وquiet /ˈkwaɪət/.",
+   "grammar": "quiet = هادي، وquite كلمة تانية خالص.",
+   "usage": "وانت بتتكلم عن العمارة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "How much is the security deposit?",
+   "ar": "التأمين بكام؟",
+   "ipa": "/haʊ mʌtʃ ɪz ðə sɪˈkjʊrəti dɪˈpɑzɪt/",
+   "pron": "security /sɪˈkjʊrəti/ الضغط على CUR، وdeposit الضغط على POS.",
+   "grammar": "How much للسعر مع غير المعدود.",
+   "usage": "أول ما تسأل عن الشروط.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I'd like to renew the contract for another year.",
+   "ar": "عايز أجدّد العقد سنة كمان.",
+   "ipa": "/aɪd laɪk tə rɪˈnu ðə ˈkɑntrækt fɚ əˈnʌðɚ jɪr/",
+   "pron": "renew /rɪˈnu/ الضغط على NEW، وanother = كمان واحد.",
+   "grammar": "renew = يجدّد؛ another + مفرد.",
+   "usage": "قبل ما العقد يخلص.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "The electricity bill came higher this month.",
+   "ar": "فاتورة الكهربا جت أعلى الشهر ده.",
+   "ipa": "/ði ɪˌlɛkˈtrɪsəti bɪl keɪm ˈhaɪɚ ðɪs mʌnθ/",
+   "pron": "bill /bɪl/ فيها /ɪ/، وhigher /ˈhaɪɚ/ فيها /aɪ/.",
+   "grammar": "come higher = تيجي أعلى (مقارنة).",
+   "usage": "لما تشوف الفاتورة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Can we agree on a lower price?",
+   "ar": "ممكن نتفق على سعر أقل؟",
+   "ipa": "/kən wi əˈɡri ɑn ə ˈloʊɚ praɪs/",
+   "pron": "agree on = يتفق على (مش agree with هنا).",
+   "grammar": "agree on + موضوع = يتفق على حاجة.",
+   "usage": "في الفصال مع المالك.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "The door lock is broken; I can't open it.",
+   "ar": "كالون الباب مكسور؛ مش قادر أفتحه.",
+   "ipa": "/ðə dɔr lɑk ɪz ˈbroʊkən aɪ kænt ˈoʊpən ɪt/",
+   "pron": "broken /ˈbroʊkən/ الضغط على BRO، وlock /lɑk/.",
+   "grammar": "broken صفة من break؛ can't + مصدر.",
+   "usage": "لما تحتاج إصلاح مستعجل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "We live on the third floor.",
+   "ar": "إحنا ساكنين في الدور التالت.",
+   "ipa": "/wi lɪv ɑn ðə θɝd flɔr/",
+   "pron": "third /θɝd/ فيها /θ/، والـr هي الحرف المتحرك.",
+   "grammar": "on + دور = في الدور؛ floor للطابق.",
+   "usage": "لما حد يسألك ساكن فين.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Is there a guard at the entrance?",
+   "ar": "فيه بواب على البوابة؟",
+   "ipa": "/ɪz ðɛr ə ɡɑrd æt ði ˈɛntrəns/",
+   "pron": "guard /ɡɑrd/ فيها /ɑ/، وentrance /ˈɛntrəns/.",
+   "grammar": "at the entrance = عند المدخل.",
+   "usage": "في أسئلة الأمان.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I have to give one month's notice before I leave.",
+   "ar": "لازم أبلّغ قبل ما أمشي بشهر.",
+   "ipa": "/aɪ hæv tə ɡɪv wʌn mʌnθs ˈnoʊtɪs bɪˈfɔr aɪ liv/",
+   "pron": "notice /ˈnoʊtɪs/ الضغط على NO، وآخرها /tɪs/.",
+   "grammar": "give notice = يبلّغ رسميًا قبل الرحيل.",
+   "usage": "في عقد الإيجار.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "The keys are with the building guard.",
+   "ar": "المفاتيح مع بواب العمارة.",
+   "ipa": "/ðə kiz ɑr wɪð ðə ˈbɪldɪŋ ɡɑrd/",
+   "pron": "are with بتتلزق /ɑrˈwɪð/.",
+   "grammar": "with = مع (عند حد).",
+   "usage": "لما تستلم الشقة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "The water heater takes ten minutes to warm up.",
+   "ar": "السخان بياخد عشر دقايق يسخّن.",
+   "ipa": "/ðə ˈwɔtɚ ˈhitɚ teɪks tɛn ˈmɪnəts tə wɔrm ʌp/",
+   "pron": "heater /ˈhitɚ/ فيها /i/، وwarm /wɔrm/ مدوّرة.",
+   "grammar": "take + وقت = ياخد وقت؛ warm up = يسخّن.",
+   "usage": "في الشتا أول ما تدخل الحمام.",
+   "level": "A2"
+  }
+ ]
+}

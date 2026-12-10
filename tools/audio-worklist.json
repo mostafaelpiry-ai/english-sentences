@@ -3845,6 +3845,191 @@
   "text": "Who do I call if there is an emergency in the building?"
  },
  {
+  "id": "housing-037",
+  "topic": "housing",
+  "text": "Does the rent include water and electricity?"
+ },
+ {
+  "id": "housing-038",
+  "topic": "housing",
+  "text": "The apartment has two bedrooms and a balcony."
+ },
+ {
+  "id": "housing-039",
+  "topic": "housing",
+  "text": "Does the building have a lift?"
+ },
+ {
+  "id": "housing-040",
+  "topic": "housing",
+  "text": "I'd like to see the apartment tomorrow."
+ },
+ {
+  "id": "housing-041",
+  "topic": "housing",
+  "text": "The kitchen is small but clean."
+ },
+ {
+  "id": "housing-042",
+  "topic": "housing",
+  "text": "Can I pay the deposit in two parts?"
+ },
+ {
+  "id": "housing-043",
+  "topic": "housing",
+  "text": "The landlord asked for three months in advance."
+ },
+ {
+  "id": "housing-044",
+  "topic": "housing",
+  "text": "We need to sign the contract first."
+ },
+ {
+  "id": "housing-045",
+  "topic": "housing",
+  "text": "The air conditioner is not working."
+ },
+ {
+  "id": "housing-046",
+  "topic": "housing",
+  "text": "Could you fix the bathroom tap?"
+ },
+ {
+  "id": "housing-047",
+  "topic": "housing",
+  "text": "My neighbor plays loud music at night."
+ },
+ {
+  "id": "housing-048",
+  "topic": "housing",
+  "text": "The power went out for two hours."
+ },
+ {
+  "id": "housing-049",
+  "topic": "housing",
+  "text": "Is the building close to the metro?"
+ },
+ {
+  "id": "housing-050",
+  "topic": "housing",
+  "text": "I'm moving in next Saturday."
+ },
+ {
+  "id": "housing-051",
+  "topic": "housing",
+  "text": "Do you have any furniture in the flat?"
+ },
+ {
+  "id": "housing-052",
+  "topic": "housing",
+  "text": "The rent is due on the first of every month."
+ },
+ {
+  "id": "housing-053",
+  "topic": "housing",
+  "text": "There's a lot of noise from the street."
+ },
+ {
+  "id": "housing-054",
+  "topic": "housing",
+  "text": "The flat comes with a parking space."
+ },
+ {
+  "id": "housing-055",
+  "topic": "housing",
+  "text": "I need a receipt for the rent."
+ },
+ {
+  "id": "housing-056",
+  "topic": "housing",
+  "text": "The window in the bedroom doesn't close."
+ },
+ {
+  "id": "housing-057",
+  "topic": "housing",
+  "text": "We share the kitchen with the other tenants."
+ },
+ {
+  "id": "housing-058",
+  "topic": "housing",
+  "text": "The owner wants a one-year contract."
+ },
+ {
+  "id": "housing-059",
+  "topic": "housing",
+  "text": "Is the gas included in the rent?"
+ },
+ {
+  "id": "housing-060",
+  "topic": "housing",
+  "text": "I'll pay the first month when I get the keys."
+ },
+ {
+  "id": "housing-061",
+  "topic": "housing",
+  "text": "The apartment was not clean when we moved in."
+ },
+ {
+  "id": "housing-062",
+  "topic": "housing",
+  "text": "Please call the plumber for the sink."
+ },
+ {
+  "id": "housing-063",
+  "topic": "housing",
+  "text": "The neighbors upstairs are very quiet."
+ },
+ {
+  "id": "housing-064",
+  "topic": "housing",
+  "text": "How much is the security deposit?"
+ },
+ {
+  "id": "housing-065",
+  "topic": "housing",
+  "text": "I'd like to renew the contract for another year."
+ },
+ {
+  "id": "housing-066",
+  "topic": "housing",
+  "text": "The electricity bill came higher this month."
+ },
+ {
+  "id": "housing-067",
+  "topic": "housing",
+  "text": "Can we agree on a lower price?"
+ },
+ {
+  "id": "housing-068",
+  "topic": "housing",
+  "text": "The door lock is broken; I can't open it."
+ },
+ {
+  "id": "housing-069",
+  "topic": "housing",
+  "text": "We live on the third floor."
+ },
+ {
+  "id": "housing-070",
+  "topic": "housing",
+  "text": "Is there a guard at the entrance?"
+ },
+ {
+  "id": "housing-071",
+  "topic": "housing",
+  "text": "I have to give one month's notice before I leave."
+ },
+ {
+  "id": "housing-072",
+  "topic": "housing",
+  "text": "The keys are with the building guard."
+ },
+ {
+  "id": "housing-073",
+  "topic": "housing",
+  "text": "The water heater takes ten minutes to warm up."
+ },
+ {
   "id": "market-001",
   "topic": "market",
   "text": "How much is a kilo of tomatoes?"
