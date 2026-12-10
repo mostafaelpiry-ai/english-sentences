@@ -114,5 +114,21 @@
   "src": "image-8062a4e7.jpg",
   "mouth": null,
   "eyes": null
+ },
+ "mei": {
+  "base": "img/cast/mei.png",
+  "w": 385,
+  "h": 871,
+  "src": "image-e00a7d10.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "rami": {
+  "base": "img/cast/rami.png",
+  "w": 536,
+  "h": 873,
+  "src": "image-a52b79da.jpg",
+  "mouth": null,
+  "eyes": null
  }
 }
