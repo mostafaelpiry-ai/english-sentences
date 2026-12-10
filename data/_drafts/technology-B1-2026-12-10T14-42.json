@@ -1,0 +1,409 @@
+{
+ "id": "technology",
+ "topic": "technology",
+ "title": "تقنية وموبايل",
+ "source": "agent",
+ "level": "B1",
+ "sentences": [
+  {
+   "id": "te-b1-1",
+   "en": "My phone keeps freezing when I open this app.",
+   "ar": "تليفوني بيعلّق كل ما أفتح التطبيق ده.",
+   "ipa": "/maɪ foʊn kips ˈfrizɪŋ wɛn aɪ ˈoʊpən ðɪs æp/",
+   "pron": "freezing /ˈfrizɪŋ/؛ app /æp/.",
+   "grammar": "keep + ing = بيعمل كده باستمرار.",
+   "usage": "شكوى من الموبايل.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-2",
+   "en": "Did you back up your photos?",
+   "ar": "عملت باك أب لصورك؟",
+   "ipa": "/dɪd ju bæk ʌp jɚ ˈfoʊtoʊz/",
+   "pron": "back up بتتلزق /bækʌp/.",
+   "grammar": "did + فعل في المصدر.",
+   "usage": "سؤال عن الأمان.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-3",
+   "en": "The wifi is really slow tonight.",
+   "ar": "الواي فاي بطيء أوي النهارده.",
+   "ipa": "/ðə ˈwaɪfaɪ ɪz ˈrɪli sloʊ təˈnaɪt/",
+   "pron": "wifi /ˈwaɪfaɪ/؛ slow /sloʊ/.",
+   "grammar": "is + صفة.",
+   "usage": "مشكلة شبكة.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-4",
+   "en": "I had to reset my password.",
+   "ar": "اضطريت أعمل إعادة تعيين للباسورد.",
+   "ipa": "/aɪ hæd tə riˈsɛt maɪ ˈpæswɚd/",
+   "pron": "reset الضغط على SET؛ password /ˈpæswɚd/.",
+   "grammar": "have to = مضطر.",
+   "usage": "مشكلة حساب.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-5",
+   "en": "Could you email me the file instead?",
+   "ar": "ممكن تبعتلي الملف على الإيميل بدل كده؟",
+   "ipa": "/kʊd ju ˈimeɪl mi ðə faɪl ɪnˈstɛd/",
+   "pron": "instead الضغط على STEAD؛ file /faɪl/.",
+   "grammar": "could = طلب مؤدب.",
+   "usage": "طلب ملف.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-6",
+   "en": "My laptop is running slow.",
+   "ar": "اللابتوب بقى بطيء.",
+   "ipa": "/maɪ ˈlæptɑp ɪz ˈrʌnɪŋ sloʊ/",
+   "pron": "laptop الضغط على LAP؛ slow /sloʊ/.",
+   "grammar": "present continuous للحالة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-7",
+   "en": "The update takes about ten minutes.",
+   "ar": "التحديث بياخد حوالي عشر دقايق.",
+   "ipa": "/ði ˈʌpdeɪt teɪks əˈbaʊt tɛn ˈmɪnɪts/",
+   "pron": "update هنا اسم والضغط على UP.",
+   "grammar": "take + مدة.",
+   "usage": "بتطمن حد.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-8",
+   "en": "I need a new charger for my phone.",
+   "ar": "محتاج شاحن جديد للتليفون.",
+   "ipa": "/aɪ nid ə nu ˈtʃɑrdʒɚ fɚ maɪ foʊn/",
+   "pron": "charger /ˈtʃɑrdʒɚ/ فيها /tʃ/ زي تش.",
+   "grammar": "need + اسم.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-9",
+   "en": "The screen is cracked but still works.",
+   "ar": "الشاشة مشروخة بس لسه شغالة.",
+   "ipa": "/ðə skrin ɪz krækt bʌt stɪl wɜrks/",
+   "pron": "cracked /krækt/؛ works /wɜrks/.",
+   "grammar": "but للتناقض.",
+   "usage": "وصف جهاز.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-10",
+   "en": "Turn off the notifications before the meeting.",
+   "ar": "اقفل الإشعارات قبل الاجتماع.",
+   "ipa": "/tɚn ɔf ðə ˌnoʊtəfəˈkeɪʃənz bɪˈfɔr ðə ˈmitɪŋ/",
+   "pron": "notifications الضغط على KA.",
+   "grammar": "أمر + before.",
+   "usage": "آداب اجتماع.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-11",
+   "en": "My battery dies so fast.",
+   "ar": "البطارية بتفضى بسرعة رهيبة.",
+   "ipa": "/maɪ ˈbætɚi daɪz soʊ fæst/",
+   "pron": "battery الضغط على BA؛ dies /daɪz/.",
+   "grammar": "so + صفة = للدرجة دي.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-12",
+   "en": "He knows how to fix these things.",
+   "ar": "هو بيعرف يصلّح الحاجات دي.",
+   "ipa": "/hi noʊz haʊ tə fɪks ðiz θɪŋz/",
+   "pron": "knows /noʊz/؛ things فيها /θ/ زي ث.",
+   "grammar": "know how to + فعل.",
+   "usage": "مدح حد.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-13",
+   "en": "Save your work before you close it.",
+   "ar": "احفظ شغلك قبل ما تقفله.",
+   "ipa": "/seɪv jɚ wɜrk bɪˈfɔr ju kloʊz ɪt/",
+   "pron": "save /seɪv/؛ close /kloʊz/.",
+   "grammar": "أمر + before.",
+   "usage": "تحذير ودّي.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-14",
+   "en": "The app keeps asking me to log in.",
+   "ar": "التطبيق كل شوية يطلب مني أسجل دخول.",
+   "ipa": "/ði æp kips ˈæskɪŋ mi tə lɔɡ ɪn/",
+   "pron": "log in بتتلزق /lɔɡɪn/.",
+   "grammar": "ask someone to + فعل.",
+   "usage": "مشكلة تسجيل.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-15",
+   "en": "I can't connect to the printer.",
+   "ar": "مش قادر أوصل بالطابعة.",
+   "ipa": "/aɪ kænt kəˈnɛkt tə ðə ˈprɪntɚ/",
+   "pron": "connect /kəˈnɛkt/؛ printer /ˈprɪntɚ/.",
+   "grammar": "connect to = يتوصل بـ.",
+   "usage": "مشكلة مكتب.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-16",
+   "en": "Let's do the meeting online.",
+   "ar": "خلينا نعمل الاجتماع أونلاين.",
+   "ipa": "/lɛts du ðə ˈmitɪŋ ˈɑnlaɪn/",
+   "pron": "online الضغط على ON.",
+   "grammar": "let's + فعل.",
+   "usage": "اقتراح.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-17",
+   "en": "Your mic is muted.",
+   "ar": "المايك بتاعك مقفول.",
+   "ipa": "/jɚ maɪk ɪz ˈmjutɪd/",
+   "pron": "mic /maɪk/؛ muted /ˈmjutɪd/.",
+   "grammar": "is + صفة.",
+   "usage": "تنبيه في مكالمة.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-18",
+   "en": "I'll share my screen for a second.",
+   "ar": "هشارك الشاشة لحظة.",
+   "ipa": "/aɪl ʃɛr maɪ skrin fɚ ə ˈsɛkənd/",
+   "pron": "share /ʃɛr/؛ screen /skrin/.",
+   "grammar": "for a second = لحظة.",
+   "usage": "مكالمة.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-19",
+   "en": "Do you have a spare USB cable?",
+   "ar": "عندك كابل USB زيادة؟",
+   "ipa": "/du ju hæv ə spɛr ˌju ɛs ˈbi ˈkeɪbəl/",
+   "pron": "spare /spɛr/؛ cable /ˈkeɪbəl/.",
+   "grammar": "spare = احتياطي.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-20",
+   "en": "The download stopped halfway.",
+   "ar": "التحميل وقف في النص.",
+   "ipa": "/ðə ˈdaʊnloʊd stɑpt ˈhæfˌweɪ/",
+   "pron": "download الضغط على DOWN؛ halfway /ˈhæfˌweɪ/.",
+   "grammar": "past simple.",
+   "usage": "مشكلة نت.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-21",
+   "en": "Restart the router and try again.",
+   "ar": "اقفل الراوتر وشغّله وجرب تاني.",
+   "ipa": "/riˈstɑrt ðə ˈraʊtɚ ænd traɪ əˈɡɛn/",
+   "pron": "router /ˈraʊtɚ/؛ restart الضغط على START.",
+   "grammar": "أمر + and.",
+   "usage": "حل سريع.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-22",
+   "en": "My account got locked yesterday.",
+   "ar": "حسابي اتقفل امبارح.",
+   "ipa": "/maɪ əˈkaʊnt ɡɑt lɑkt ˈjɛstɚdeɪ/",
+   "pron": "account /əˈkaʊnt/؛ locked /lɑkt/.",
+   "grammar": "get + صفة = حصل له.",
+   "usage": "مشكلة حساب.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-23",
+   "en": "Two-factor authentication is on.",
+   "ar": "التحقق بخطوتين شغال.",
+   "ipa": "/tu ˈfæktɚ ɔˌθɛntɪˈkeɪʃən ɪz ɑn/",
+   "pron": "authentication الضغط على KA.",
+   "grammar": "is on = شغال.",
+   "usage": "أمان الحساب.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-24",
+   "en": "It's a small bug, they'll fix it soon.",
+   "ar": "دي مشكلة صغيرة وهيتصلح قريب.",
+   "ipa": "/ɪts ə smɔl bʌɡ ðeɪl fɪks ɪt sun/",
+   "pron": "bug /bʌɡ/؛ fix /fɪks/.",
+   "grammar": "will للمستقبل.",
+   "usage": "تطمين.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-25",
+   "en": "I switched to a new plan.",
+   "ar": "غيرت لباقة جديدة.",
+   "ipa": "/aɪ swɪtʃt tə ə nu plæn/",
+   "pron": "switched /swɪtʃt/ فيها /tʃ/.",
+   "grammar": "switch to = يحول لـ.",
+   "usage": "اشتراك.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-26",
+   "en": "This file is too big to send.",
+   "ar": "الملف ده كبير أوي على الإرسال.",
+   "ipa": "/ðɪs faɪl ɪz tu bɪɡ tə sɛnd/",
+   "pron": "too + صفة + to = أكبر من إنه.",
+   "grammar": "too ... to.",
+   "usage": "مشكلة إرسال.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-27",
+   "en": "The screen went black for no reason.",
+   "ar": "الشاشة بقت سودا من غير سبب.",
+   "ipa": "/ðə skrin wɛnt blæk fɚ noʊ ˈrizən/",
+   "pron": "went /wɛnt/؛ reason /ˈrizən/.",
+   "grammar": "go + صفة = يبقى.",
+   "usage": "مشكلة جهاز.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-28",
+   "en": "Have you tried turning it off and on?",
+   "ar": "جربت تقفله وتشغله تاني؟",
+   "ipa": "/hæv ju traɪd ˈtɚnɪŋ ɪt ɔf ænd ɑn/",
+   "pron": "tried /traɪd/؛ turning /ˈtɚnɪŋ/.",
+   "grammar": "have you + p.p.",
+   "usage": "نصيحة تقنية.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-29",
+   "en": "I need to free up some space.",
+   "ar": "محتاج أفضّي مساحة.",
+   "ipa": "/aɪ nid tə fri ʌp sʌm speɪs/",
+   "pron": "free up بتتلزق /friʌp/.",
+   "grammar": "free up = يفضّي.",
+   "usage": "مساحة التخزين.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-30",
+   "en": "Everything is saved in the cloud.",
+   "ar": "كل حاجة متحفظة على الكلاود.",
+   "ipa": "/ˈɛvriˌθɪŋ ɪz seɪvd ɪn ðə klaʊd/",
+   "pron": "saved /seɪvd/؛ cloud /klaʊd/.",
+   "grammar": "present simple passive.",
+   "usage": "تطمين.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-31",
+   "en": "My headphones won't pair with the laptop.",
+   "ar": "السماعة مش بتترابط باللابتوب.",
+   "ipa": "/maɪ ˈhɛdˌfoʊnz woʊnt pɛr wɪθ ðə ˈlæptɑp/",
+   "pron": "won't /woʊnt/؛ pair /pɛr/.",
+   "grammar": "won't = مش عايز/مش بيحصل.",
+   "usage": "مشكلة بلوتوث.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-32",
+   "en": "He sent the wrong attachment.",
+   "ar": "بعت المرفق الغلط.",
+   "ipa": "/hi sɛnt ðə rɔŋ əˈtætʃmənt/",
+   "pron": "sent /sɛnt/؛ attachment الضغط على TACH.",
+   "grammar": "past simple.",
+   "usage": "غلطة إيميل.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-33",
+   "en": "My video keeps freezing on calls.",
+   "ar": "مكالمة الفيديو بتقطع كل شوية.",
+   "ipa": "/maɪ ˈvɪdioʊ kips ˈfrizɪŋ ɑn kɔlz/",
+   "pron": "video الضغط على VI؛ freezing /ˈfrizɪŋ/.",
+   "grammar": "cut out = يقطع.",
+   "usage": "مشكلة نت.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-34",
+   "en": "I set a reminder on my calendar.",
+   "ar": "عملت تذكير على الكالندر.",
+   "ipa": "/aɪ sɛt ə rɪˈmaɪndɚ ɑn maɪ ˈkæləndɚ/",
+   "pron": "reminder الضغط على MAIN؛ calendar /ˈkæləndɚ/.",
+   "grammar": "set a reminder = يعمل تذكير.",
+   "usage": "تنظيم.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-35",
+   "en": "The keyboard isn't typing properly.",
+   "ar": "الكيبورد مش بيكتب مظبوط.",
+   "ipa": "/ðə ˈkibɔrd ˈɪzənt ˈtaɪpɪŋ ˈprɑpɚli/",
+   "pron": "keyboard الضغط على KEY؛ properly /ˈprɑpɚli/.",
+   "grammar": "isn't + ing.",
+   "usage": "مشكلة جهاز.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-36",
+   "en": "Use a password that's hard to guess.",
+   "ar": "استخدم باسورد صعب حد يخمّنه.",
+   "ipa": "/juz ə ˈpæswɚd ðæts hɑrd tə ɡɛs/",
+   "pron": "use /juz/ فيها /z/؛ guess /ɡɛs/.",
+   "grammar": "that يوصف الاسم.",
+   "usage": "نصيحة أمان.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-37",
+   "en": "I lost all my contacts.",
+   "ar": "ضاعوا كل الأرقام اللي عندي.",
+   "ipa": "/aɪ lɔst ɔl maɪ ˈkɑntækts/",
+   "pron": "lost /lɔst/؛ contacts الضغط على KON.",
+   "grammar": "past simple.",
+   "usage": "مشكلة موبايل.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-38",
+   "en": "The website is down right now.",
+   "ar": "الموقع واقف دلوقتي.",
+   "ipa": "/ðə ˈwɛbˌsaɪt ɪz daʊn raɪt naʊ/",
+   "pron": "website الضغط على WEB؛ down /daʊn/.",
+   "grammar": "is down = واقف.",
+   "usage": "مشكلة خدمة.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-39",
+   "en": "It works better on my phone.",
+   "ar": "بيشتغل أحسن على تليفوني.",
+   "ipa": "/ɪt wɜrks ˈbɛtɚ ɑn maɪ foʊn/",
+   "pron": "works /wɜrks/؛ better /ˈbɛtɚ/.",
+   "grammar": "مقارنة بـ er.",
+   "usage": "مقارنة أجهزة.",
+   "level": "B1"
+  },
+  {
+   "id": "te-b1-40",
+   "en": "Can you show me how to do that?",
+   "ar": "توريني أعمل ده إزاي؟",
+   "ipa": "/kæn ju ʃoʊ mi haʊ tə du ðæt/",
+   "pron": "show /ʃoʊ/؛ how /haʊ/.",
+   "grammar": "show someone how to.",
+   "usage": "طلب مساعدة.",
+   "level": "B1"
+  }
+ ]
+}

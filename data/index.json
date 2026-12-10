@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 1870,
+  "total": 1910,
   "topics": [
     {
       "id": "greetings",
@@ -292,9 +292,10 @@
       "titleEn": "Technology",
       "icon": "💻",
       "file": "data/technology.json",
-      "count": 40,
+      "count": 80,
       "levels": {
-        "A2": 40
+        "A2": 40,
+        "B1": 40
       }
     },
     {
