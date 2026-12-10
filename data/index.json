@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 2230,
+  "total": 2270,
   "topics": [
     {
       "id": "greetings",
@@ -162,11 +162,11 @@
       "titleEn": "Emergencies",
       "icon": "🚨",
       "file": "data/emergency.json",
-      "count": 69,
+      "count": 109,
       "levels": {
         "A1": 25,
         "A2": 22,
-        "B1": 22
+        "B1": 62
       }
     },
     {
