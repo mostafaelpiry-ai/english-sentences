@@ -4,7 +4,7 @@
 const LS = {
   fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
   srs: 'eng6k.srs', streak: 'eng6k.streak', interview: 'eng6k.interview',
-  grammar: 'eng6k.grammar', mine: 'eng6k.mine', pron: 'eng6k.pron',
+  grammar: 'eng6k.grammar', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors',
 };
 
 const state = {
@@ -32,6 +32,7 @@ const state = {
   pron: { index: null, progress: {}, loading: false },
   playRate: 1,        // سرعة النطق الحالية (0.7 / 1 / 1.25)
   red: null,          // قاموس الاختصارات
+  errors: [],         // دفتر الغلط: {id, mode, given, correct, at} — آخر 300
   review: { queue: [], i: 0, revealed: false },
   practice: { mode: 'listen', source: 'review', item: null },
   expanded: new Set(),
@@ -80,6 +81,8 @@ function loadStorage() {
     }
     const mine = JSON.parse(localStorage.getItem(LS.mine) || '[]');
     if (Array.isArray(mine)) state.mine = mine.filter(x => x && typeof x === 'object' && typeof x.en === 'string' && typeof x.ar === 'string' && typeof x.id === 'string').map(x => ({ ...x, source: 'mine' }));
+    const errs = JSON.parse(localStorage.getItem(LS.errors) || '[]');
+    if (Array.isArray(errs)) state.errors = errs.filter(e => e && typeof e === 'object' && typeof e.mode === 'string').slice(0, ERR_CAP);
     const pr = JSON.parse(localStorage.getItem(LS.pron) || '{}');
     if (pr && typeof pr === 'object' && !Array.isArray(pr)) state.pron.progress = pr;
     const gr = JSON.parse(localStorage.getItem(LS.grammar) || '{}');
@@ -412,6 +415,7 @@ function render() {
   if (view === 'mine') return renderMineRoute(parts.slice(1));
   if (view === 'pron') return renderPronRoute(parts.slice(1));
   if (view === 'fast') return renderFastRoute(parts.slice(1));
+  if (view === 'mistakes') return renderMistakes();
   if (view === 'install') return renderInstall();
   return renderHome();
 }
@@ -442,6 +446,7 @@ function renderHome() {
     <div class="topics" id="topicGrid">${visibleTopics().map(topicCard).join('')}</div>
     ${mineHomeCard()}
     ${grammarHomeCard()}
+    ${mistakesHomeCard()}
     <a class="gram-card" href="#/fast/glossary">
       <span class="gc-icon">🏃</span>
       <span class="gc-body">
@@ -510,7 +515,7 @@ async function renderTopic(id) {
 function sentenceCard(s, topicId) {
   const learned = state.learned.has(s.id);
   const fav = state.fav.has(s.id);
-  const open = state.expanded.has(s.id);
+  const open = state.expanded.has(s.id) || isLeech(s.id) || isSuspended(s.id);
   return `<article class="sent${learned ? ' learned' : ''}" data-id="${esc(s.id)}">
     <div class="sent-head">
       <div class="sent-txt" data-act="toggle">
@@ -539,6 +544,7 @@ function sentenceCard(s, topicId) {
       ${fastOf(s.en) ? `<div class="note fast-note"><h4>بسرعة</h4><p class="fast-en" dir="ltr">${esc(fastOf(s.en))}</p><button class="mini play" data-act="playfast" aria-label="اسمع بسرعة">🔊</button></div>` : ''}
       ${isMine(s) ? '' : `<span class="tag">${esc(topicTitle(topicId) || '')}</span>`}${s.level ? ` <span class="tag lvl">${esc(s.level)}</span>` : ''}${isMine(s) ? '<span class="tag mine">من عندك</span>' : ''}
       ${isMine(s) ? '' : `<a class="lesson-link copy-link" href="#/mine/new" data-act="copy">خدها من هنا وابدأ منها</a>`}
+      ${leechHTML(s.id)}
     </div>
   </article>`;
 }
@@ -568,6 +574,9 @@ function wireSentenceCards(root = document) {
         if (location.hash.startsWith('#/mine')) render();
         return;
       }
+      if (act === 'suspend') { suspendSentence(id); toast('شلناها من المراجعة'); render(); return; }
+      if (act === 'unsuspend') { unsuspendSentence(id); toast('رجّعناها للمراجعة'); render(); return; }
+      if (act === 'restart') { resetSentenceProgress(id); toast('هتبدأ من الأول'); render(); return; }
       if (act === 'mic') { startListen(card, sent, btn); return; }
       if (act === 'fav') {
         if (state.fav.has(id)) state.fav.delete(id); else state.fav.add(id);
@@ -764,7 +773,7 @@ function loadSrs() {
   }
   if (changed) saveSrs();
 }
-function rateSentence(id, kind) {
+function rateSentence(id, kind, logMode) {
   const t = todayKey();
   const prev = srsNormalize(state.srs[id]);
   const e = prev || { s: 0, d: 5, due: t, seen: 0, lapses: 0, last: null };
@@ -779,6 +788,7 @@ function rateSentence(id, kind) {
     // نسيتها: البطاقة ترجع بكرة تقريباً، حتى لو كانت قوية
     e.lapses = (e.lapses || 0) + 1;
     e.s = Math.max(0.4, Math.min(2, (e.s || 0) * 0.1));
+    if (logMode !== false && typeof logError === 'function') logError({ id, mode: logMode || 'review' });
   } else if (!(e.s > 0)) {
     e.s = SRS_START_S[kind];
   } else {
@@ -837,7 +847,7 @@ function newLeft() { return Math.max(0, totalCount() - Object.keys(state.srs).le
 async function buildReviewQueue() {
   const t = todayKey();
   // المستحق: بنحمّل بس المواضيع اللي فيها جمل مستحقة
-  const dueIds = Object.keys(state.srs).filter(id => (state.srs[id].due || t) <= t);
+  const dueIds = Object.keys(state.srs).filter(id => !state.srs[id].suspended && (state.srs[id].due || t) <= t);
   await ensureTopicsFor(dueIds.map(topicOfId));
   const due = dueIds.filter(id => { const s = findSentence(id); return s && levelMatch(s); });
   // الجديد: بنلف على المواضيع بالترتيب ونحمّل بس اللي محتاجينه لحد السقف اليومي
@@ -869,10 +879,11 @@ async function renderReview() {
   if (!s) { state.review.queue.shift(); return renderReview(); }
   const srsNow = srsNormalize(state.srs[id]);
   const strength = srsNow ? Math.round(srsNow.s) : 0;
-  const revealed = !!state.review.revealed;
+  const leechy = isLeech(id) || isSuspended(id);
+  const revealed = !!state.review.revealed || leechy;
   const reverse = !!state.settings.reverse;
   main.innerHTML = `
-    <p class="sticky-note">${state.review.queue.length} جملة في الطابور · ${dueToday()} مستحقة النهارده${strength ? ` · قوة الحفظ ${strength} يوم` : ' · أول مرة'}</p>
+    <p class="sticky-note">${state.review.queue.length} جملة في الطابور · ${dueToday()} مستحقة النهارده${strength ? ` · قوة الحفظ ${strength} يوم` : ' · أول مرة'}${state.errors.length ? ` · <a href="#/mistakes" class="err-badge">دفتر الغلط (${state.errors.length})</a>` : ''}</p>
     <article class="sent review-card" data-id="${esc(s.id)}">
       <div class="sent-head">
         <div class="sent-txt">
@@ -890,6 +901,7 @@ async function renderReview() {
         <div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>
         <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p>${lessonLinkHTML(s.en)}</div>
         <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
+        ${leechHTML(id)}
       </div>
     </article>
     ${revealed ? '' : '<button class="btn inst-btn" id="revealBtn">اظهر المعنى</button>'}
@@ -897,7 +909,8 @@ async function renderReview() {
       <button class="btn ghost" id="forgotBtn">نسيتها</button>
       <button class="btn ghost" id="hardBtn">صعبة</button>
       <button class="btn" id="knowBtn">عارفها ✓</button>
-    </div>`;
+    </div>
+    ${state.errors.length ? `<p class="hint" style="text-align:center"><a class="lesson-link" href="#/mistakes">افتح دفتر الغلط (${state.errors.length}) ›</a></p>` : ''}`;
   wireSentenceCards(main);
   const revealBtn = $('#revealBtn');
   if (revealBtn) revealBtn.onclick = () => { state.review.revealed = true; renderReview(); };
@@ -2045,7 +2058,8 @@ async function renderPronDrill(id) {
     b.onclick = () => {
       if (answered) return;
       st.chosen = Number(b.dataset.pick);
-      if (st.chosen === item.side) st.right++; else st.wrong++;
+      if (st.chosen === item.side) st.right++;
+      else { st.wrong++; logError({ id: null, mode: 'pron', given: st.chosen === 0 ? item.a : item.b, correct: target }); }
       renderPronDrill(id);
       setTimeout(() => { speak(item.a); setTimeout(() => speak(item.b), 900); }, 150);
     };
@@ -2331,6 +2345,119 @@ function fastFeedback(it, st) {
   const good = st.mode === 'pick' ? it.options[st.chosen] === it.slow : fastAnswerOk(st.typed, it);
   return `<p class="q-why ${good ? 'good' : 'bad-w'}">${good ? 'صح' : 'لأ'} — اللي سمعته هو <b dir="ltr">${esc(it.fast)}</b>${it.tag && it.tag !== 'من التطبيق' ? ` (<b dir="ltr">${esc(it.tag)}</b>)` : ''} يعني <b dir="ltr">${esc(it.slow)}</b> — ${esc(it.ar)}</p>`;
 }
+/* ---------- دفتر الغلط ---------- */
+const ERR_CAP = 300;
+const ERR_MODES = {
+  review: 'مراجعة', listen: 'سمع', order: 'ترتيب', write: 'كتابة',
+  pron: 'نطق', fast: 'كلام سريع', cloze: 'فراغات',
+};
+function saveErrors() { localStorage.setItem(LS.errors, JSON.stringify(state.errors)); }
+function logError(entry) {
+  if (!entry || (!entry.id && !entry.correct)) return;
+  state.errors.unshift({
+    id: entry.id || null,
+    mode: ERR_MODES[entry.mode] ? entry.mode : 'review',
+    given: String(entry.given == null ? '' : entry.given).slice(0, 160),
+    correct: String(entry.correct || '').slice(0, 160),
+    at: new Date().toISOString(),
+  });
+  if (state.errors.length > ERR_CAP) state.errors.length = ERR_CAP;
+  saveErrors();
+}
+function errorCountFor(id) { return state.errors.filter(e => e.id === id).length; }
+function errorsToday() {
+  const t = todayKey();
+  return state.errors.filter(e => String(e.at || '').slice(0, 10) === t).length;
+}
+function isLeech(id) { return errorCountFor(id) >= 3; }
+function isSuspended(id) { const e = state.srs[id]; return !!(e && e.suspended); }
+function suspendSentence(id) {
+  const e = srsNormalize(state.srs[id]) || { s: 0, d: 5, due: todayKey(), seen: 0, lapses: 0 };
+  e.suspended = true;
+  state.srs[id] = e;
+  saveSrs();
+}
+function unsuspendSentence(id) {
+  const e = state.srs[id];
+  if (!e) return;
+  delete e.suspended;
+  saveSrs();
+}
+function resetSentenceProgress(id) {
+  const e = srsNormalize(state.srs[id]) || {};
+  state.srs[id] = { ...e, s: 0.4, d: 5, due: todayKey(), suspended: false, lapses: 0 };
+  saveSrs();
+}
+function leechHTML(id) {
+  const n = errorCountFor(id);
+  if (n < 3 && !isSuspended(id)) return '';
+  return `<div class="leech">
+    <p class="leech-txt">${isSuspended(id) ? 'الجملة دي متشالة من المراجعة.' : `غلطت في الجملة دي <b>${n}</b> مرات.`} ${n >= 3 && !isSuspended(id) ? 'أنصحك تبدأها من الأول أو تشيلها من المراجعة.' : ''}</p>
+    <div class="leech-actions">
+      ${isSuspended(id)
+        ? `<button class="btn ghost" data-act="unsuspend">رجّعها للمراجعة</button>`
+        : `<button class="btn ghost" data-act="restart">ابدأها من الأول</button><button class="btn ghost" data-act="suspend">شيلها من المراجعة</button>`}
+    </div>
+  </div>`;
+}
+function toast(msg) {
+  let el = document.getElementById('toast');
+  if (!el) { el = document.createElement('div'); el.id = 'toast'; el.className = 'toast'; document.body.appendChild(el); }
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => el.classList.remove('show'), 1700);
+}
+function mistakesHomeCard() {
+  const n = state.errors.length, today = errorsToday();
+  const flagged = Object.keys(state.srs).filter(id => isLeech(id)).length;
+  return `<a class="gram-card" href="#/mistakes">
+    <span class="gc-icon">🧾</span>
+    <span class="gc-body">
+      <span class="gc-title">دفتر الغلط</span>
+      <span class="gc-sub">${n ? `${n} غلطة متسجلة${today ? ` · ${today} النهارده` : ''}${flagged ? ` · ${flagged} جملة محتاجة شغل` : ''}` : 'أي غلطة تغلط فيها تتسجل هنا لوحدها، وتقدر تدرسها لوحدها'}</span>
+    </span>
+    <span class="gc-arrow">›</span>
+  </a>`;
+}
+function renderMistakes() {
+  setTab('');
+  const list = state.errors;
+  setHeader('دفتر الغلط', list.length ? `${list.length} غلطة متسجلة` : 'لسه مفيش غلط', true);
+  if (!list.length) {
+    main.innerHTML = `<div class="empty"><span class="big">🧾</span>لسه مفيش غلط متسجل. أي حاجة تغلط فيها في المراجعة أو التمارين هتتسجل هنا لوحدها، وتقدر تدرسها لوحدها.</div>`;
+    return;
+  }
+  const byMode = {};
+  for (const e of list) (byMode[e.mode] = byMode[e.mode] || []).push(e);
+  const recent = list.slice(0, 20);
+  const drillIds = [...new Set(recent.map(e => e.id).filter(Boolean))];
+  const counts = {};
+  for (const e of list) if (e.id) counts[e.id] = (counts[e.id] || 0) + 1;
+  main.innerHTML = `
+    <div class="mine-actions">
+      <button class="btn" id="drillMistakes"${drillIds.length ? '' : ' disabled'}>ادرس غلطك (${drillIds.length})</button>
+    </div>
+    <p class="hint">آخر ${recent.length} غلطة، وكل نوع لوحده. «ادرس غلطك» بيفتح مراجعة بالجمل اللي غلطت فيها بس.</p>
+    ${Object.keys(byMode).map(mode => `<h2 class="sec">${esc(ERR_MODES[mode] || mode)} (${byMode[mode].length})</h2>
+      <div class="mist-list">${byMode[mode].slice(0, 20).map(e => {
+        const s = e.id ? findSentence(e.id) : null;
+        const flag = e.id && counts[e.id] >= 3 ? `<span class="mist-flag">غلطت فيها ${counts[e.id]} مرات</span>` : '';
+        return `<div class="mist-row">
+          <div class="mist-main" dir="ltr">${esc(s ? s.en : (e.correct || '—'))}</div>
+          ${s ? `<div class="mist-ar">${esc(s.ar)}</div>` : ''}
+          <div class="mist-meta">${e.given ? `<span>جاوبت: <b dir="auto">${esc(e.given)}</b></span>` : ''}<span>${esc(String(e.at || '').slice(0, 10))}</span>${flag}</div>
+        </div>`;
+      }).join('')}</div>`).join('')}
+    <p class="sticky-note">الجمل اللي بتغلط فيها 3 مرات بتتفتح لوحدها بالشرح كله، وبتقدر تشيلها من المراجعة لو مش نافعة معاك دلوقتي.</p>`;
+  const btn = $('#drillMistakes');
+  if (btn) btn.onclick = () => {
+    state.review.queue = drillIds;
+    state.review.revealed = false;
+    state.review.fromMistakes = true;
+    location.hash = '#/review';
+  };
+}
 /* ---------- دروس النحو ---------- */
 async function loadGrammarIndex() {
   if (state.gr.index) return state.gr.index;
@@ -2586,6 +2713,7 @@ function exportProgress() {
     grammar: state.gr.progress || {},
     mine: state.mine,
     pron: state.pron.progress || {},
+    errors: state.errors || [],
   };
 }
 function downloadProgress() {
@@ -2645,6 +2773,20 @@ function applyImport(d, mode) {
         state.streak.lastDay = s.lastDay;
       }
     }
+  }
+  if (Array.isArray(d.errors)) {
+    const incoming = d.errors.filter(e => e && typeof e === 'object' && typeof e.mode === 'string');
+    if (mode === 'replace') state.errors = incoming.slice(0, ERR_CAP);
+    else {
+      const seen = new Set(state.errors.map(e => `${e.at}|${e.mode}|${e.id || ''}`));
+      for (const e of incoming) {
+        const k = `${e.at}|${e.mode}|${e.id || ''}`;
+        if (!seen.has(k)) { state.errors.push(e); seen.add(k); }
+      }
+      state.errors.sort((a, b) => String(b.at || '').localeCompare(String(a.at || '')));
+      if (state.errors.length > ERR_CAP) state.errors.length = ERR_CAP;
+    }
+    saveErrors();
   }
   const iv = d.interview;
   if (iv && typeof iv === 'object') {
@@ -2856,7 +2998,8 @@ async function renderPractice() {
       if (item.answered) return;
       const picked = btn.dataset.choice;
       item.answered = true; item.chosen = picked; item.correct = picked === item.id;
-      rateSentence(item.id, item.correct ? 'know' : 'forgot');
+      rateSentence(item.id, item.correct ? 'know' : 'forgot', false);
+      if (!item.correct) logError({ id: item.id, mode: 'listen', given: (findSentence(picked) || {}).en || '', correct: s.en });
       renderPractice();
     });
   } else if (item.mode === 'order') {
@@ -2877,7 +3020,8 @@ async function renderPractice() {
       const attempt = item.chosen.map(w => w.split('§')[0]).join(' ');
       item.answered = true;
       item.correct = normSentence(attempt) === normSentence(s.en);
-      rateSentence(item.id, item.correct ? 'know' : 'forgot');
+      rateSentence(item.id, item.correct ? 'know' : 'forgot', false);
+      if (!item.correct) logError({ id: item.id, mode: 'order', given: attempt, correct: s.en });
       renderPractice();
     };
   } else {
@@ -2896,7 +3040,8 @@ async function renderPractice() {
       item.correct = pct >= 80;
       item.result = `<div class="words-check" dir="ltr">${target.map((w, i) => `<span class="${ok[i] ? 'w-ok' : 'w-bad'}">${esc(w)}</span>`).join(' ')}</div>
         <p class="hint">${pct}% من الكلمات صح.</p>`;
-      rateSentence(item.id, item.correct ? 'know' : 'forgot');
+      rateSentence(item.id, item.correct ? 'know' : 'forgot', false);
+      if (!item.correct) logError({ id: item.id, mode: 'write', given: item.typed || '', correct: s.en });
       renderPractice();
     };
   }
