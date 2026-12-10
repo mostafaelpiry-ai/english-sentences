@@ -670,7 +670,34 @@ function renderFav() {
 }
 
 /* ---------- التكرار المتباعد (لايتنر) ---------- */
-const SRS_INTERVALS = [0, 1, 3, 7, 14, 30];
+/* جدولة المراجعة: مبنية على فكرة FSRS (استقرار + صعوبة + احتمال التذكّر) من غير أي مكتبة.
+   s = الاستقرار بالأيام (تقريباً المدة اللي بعدها احتمال تذكّرك 90%)
+   d = صعوبة البطاقة من 1 لـ 10، بتزيد لما تنسى وبتقل لما تعرفها */
+const SRS_TARGET_R = 0.9;
+const SRS_FACTOR = 19 / 81;
+const SRS_DECAY = -0.5;
+const SRS_START_S = { forgot: 0.6, hard: 1.6, know: 3 };
+const SRS_LEGACY_INTERVALS = [0, 1, 3, 7, 14, 30];
+
+function srsRetrievability(elapsedDays, s) {
+  if (!(s > 0)) return 0;
+  return Math.pow(1 + SRS_FACTOR * (Math.max(0, elapsedDays) / s), SRS_DECAY);
+}
+function srsInterval(s) {
+  const i = (s / SRS_FACTOR) * (Math.pow(SRS_TARGET_R, 1 / SRS_DECAY) - 1);
+  return Math.max(1, Math.min(365, Math.round(i)));
+}
+function daysBetween(a, b) {
+  const [y1, m1, d1] = String(a).split('-').map(Number);
+  const [y2, m2, d2] = String(b).split('-').map(Number);
+  return Math.round((new Date(y2, m2 - 1, d2) - new Date(y1, m1 - 1, d1)) / 86400000);
+}
+function srsNormalize(e) {
+  if (!e || typeof e !== 'object') return null;
+  if (typeof e.s === 'number') return { ...e };
+  const s = Math.max(0.6, SRS_LEGACY_INTERVALS[e.box] || (e.box >= 5 ? 30 : 1));
+  return { s, d: 5, due: e.due, seen: e.seen || 0, lapses: e.lapses || 0, last: e.due || null, box: e.box };
+}
 function todayKey(d = new Date()) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
@@ -685,20 +712,38 @@ function loadSrs() {
   const t = todayKey();
   let changed = false;
   for (const id of state.learned) {
-    if (!state.srs[id]) { state.srs[id] = { box: 5, due: t, seen: 1, lapses: 0 }; changed = true; }
+    if (!state.srs[id]) { state.srs[id] = { s: 30, d: 5, due: t, seen: 1, lapses: 0, last: t }; changed = true; }
   }
   if (changed) saveSrs();
 }
 function rateSentence(id, kind) {
   const t = todayKey();
-  const e = state.srs[id] ? { ...state.srs[id] } : { box: 0, due: t, seen: 0, lapses: 0 };
+  const prev = srsNormalize(state.srs[id]);
+  const e = prev || { s: 0, d: 5, due: t, seen: 0, lapses: 0, last: null };
+  const grade = kind === 'forgot' ? 1 : kind === 'hard' ? 2 : 3;
+  const elapsed = e.last ? Math.max(0, daysBetween(e.last, t)) : 0;
+  const R = srsRetrievability(elapsed, e.s);
+
   e.seen = (e.seen || 0) + 1;
-  if (kind === 'forgot') { e.box = 1; e.lapses = (e.lapses || 0) + 1; }
-  else if (kind === 'know') { e.box = Math.min(5, (e.box || 0) + 1); }
-  e.due = addDays(t, SRS_INTERVALS[e.box] || 0);
+  e.d = Math.min(10, Math.max(1, (e.d || 5) + (grade === 1 ? 1.2 : grade === 2 ? 0.3 : -0.6)));
+
+  if (grade === 1) {
+    // نسيتها: البطاقة ترجع بكرة تقريباً، حتى لو كانت قوية
+    e.lapses = (e.lapses || 0) + 1;
+    e.s = Math.max(0.4, Math.min(2, (e.s || 0) * 0.1));
+  } else if (!(e.s > 0)) {
+    e.s = SRS_START_S[kind];
+  } else {
+    const easyBonus = 1 + (11 - e.d) / 20;
+    const recallBonus = 1 + Math.max(0, 1 - R) * 0.6;
+    const gain = (grade === 3 ? 2.0 : 1.2) * easyBonus * recallBonus;
+    e.s = Math.min(365, Math.max(1, e.s * gain));
+  }
+  e.due = addDays(t, srsInterval(e.s));
+  e.last = t;
   state.srs[id] = e;
   saveSrs();
-  if (e.box >= 5) { state.learned.add(id); saveLearned(); }
+  if (e.s >= 21) { state.learned.add(id); saveLearned(); }
   if (typeof bumpStreak === 'function') bumpStreak();
   return e;
 }
@@ -774,11 +819,12 @@ async function renderReview() {
   }
   const s = findSentence(id);
   if (!s) { state.review.queue.shift(); return renderReview(); }
-  const box = state.srs[id] ? state.srs[id].box : 0;
+  const srsNow = srsNormalize(state.srs[id]);
+  const strength = srsNow ? Math.round(srsNow.s) : 0;
   const revealed = !!state.review.revealed;
   const reverse = !!state.settings.reverse;
   main.innerHTML = `
-    <p class="sticky-note">${state.review.queue.length} جملة في الطابور · ${dueToday()} مستحقة النهارده · صندوق ${box}</p>
+    <p class="sticky-note">${state.review.queue.length} جملة في الطابور · ${dueToday()} مستحقة النهارده${strength ? ` · قوة الحفظ ${strength} يوم` : ' · أول مرة'}</p>
     <article class="sent review-card" data-id="${esc(s.id)}">
       <div class="sent-head">
         <div class="sent-txt">
@@ -1649,7 +1695,8 @@ function applyImport(d, mode) {
     for (const [id, e] of Object.entries(incomingSrs)) {
       const cur = state.srs[id];
       if (!e || typeof e !== 'object') continue;
-      if (!cur || (e.box || 0) > (cur.box || 0)) state.srs[id] = { ...e };
+      const a1 = srsNormalize(e), b1 = srsNormalize(cur);
+      if (!b1 || (a1 && (a1.due || '') > (b1.due || ''))) state.srs[id] = a1 || { ...e };
     }
     if (d.streak) {
       const s = d.streak;
