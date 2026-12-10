@@ -1,0 +1,81 @@
+{
+ "id": "S02",
+ "level": "A2",
+ "minutes": 6,
+ "title": "أول مقابلة شغل",
+ "titleEn": "The first job interview",
+ "topic": "work",
+ "paras": [
+  {
+   "en": "Mona had her first interview on a Sunday morning. She arrived fifteen minutes early and sat in the waiting room with her hands together, repeating one sentence in her head: \"I can do this job.\"",
+   "ar": "منى كان عندها أول مقابلة شغل صباح الأحد. وصلت قبل الميعاد بربع ساعة وقعدت في الأوضة تستنى وإيديها مع بعض، بتكرّر في دماغها جملة واحدة: «أنا أقدر على الشغل ده.»"
+  },
+  {
+   "en": "The manager asked about her last job. Mona answered with one clear example, not a long story. Then he asked about a mistake she had made.",
+   "ar": "المدير سألها عن شغلها اللي فات. منى ردت بمثال واحد واضح، مش حكاية طويلة. بعدها سألها عن غلطة عملتها."
+  },
+  {
+   "en": "She told the truth: she once sent a report with the wrong date. She said what she did next, and how she stopped it from happening again. The manager wrote something down and smiled.",
+   "ar": "قالت الحقيقة: مرة بعتت تقرير بتاريخ غلط. قالت عملت إيه بعدها، وإزاي منعته يتكرر. المدير كتب حاجة وابتسم."
+  },
+  {
+   "en": "At the end he asked if she had questions. She asked two: what a normal week looks like, and what success means in the first three months. He answered both slowly.",
+   "ar": "في الآخر سألها لو عندها أسئلة. سألت اتنين: الأسبوع العادي شكله إيه، والنجاح في أول تلات شهور معناه إيه. جاوب على الاتنين بهدوء."
+  },
+  {
+   "en": "She got the job. Later her manager told her why: \"You were the only one who told me about a mistake without hiding it. That is what I need in this team.\"",
+   "ar": "خدت الشغل. بعدها المدير قالها السبب: «انتي الوحيدة اللي حكيتلي عن غلطة من غير ما تخبيها. ده اللي محتاجه في الفريق ده.»"
+  }
+ ],
+ "words": [
+  {
+   "en": "interview",
+   "ar": "مقابلة"
+  },
+  {
+   "en": "report",
+   "ar": "تقرير"
+  },
+  {
+   "en": "hid",
+   "ar": "خبّى"
+  },
+  {
+   "en": "success",
+   "ar": "نجاح"
+  }
+ ],
+ "qs": [
+  {
+   "q": "How early did Mona arrive?",
+   "options": [
+    "Five minutes.",
+    "Fifteen minutes.",
+    "An hour."
+   ],
+   "a": 1,
+   "why": "وصلت قبل الميعاد بربع ساعة."
+  },
+  {
+   "q": "How did she answer the question about a mistake?",
+   "options": [
+    "She said she never made one.",
+    "She told the truth and what she did next.",
+    "She changed the subject."
+   ],
+   "a": 1,
+   "why": "قالت الحقيقة وشرحت عملت إيه بعدها."
+  },
+  {
+   "q": "Why did she get the job?",
+   "options": [
+    "She answered fast.",
+    "She was honest about her mistake.",
+    "She knew the manager."
+   ],
+   "a": 1,
+   "why": "المدير قال إنها الوحيدة اللي حكت عن غلطة من غير ما تخبيها."
+  }
+ ],
+ "tip": "في المقابلة، مثال واحد واضح أحسن من كلام كتير، والاعتراف بغلطة مع إيه عملته بعدها بيبني ثقة أسرع من الكمال المزيّف."
+}

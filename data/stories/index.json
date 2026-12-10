@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "total": 2,
+ "stories": [
+  {
+   "id": "S01",
+   "title": "الموبايل اللي نسيته في التاكسي",
+   "titleEn": "The phone left in the taxi",
+   "level": "A2",
+   "minutes": 6,
+   "qs": 3,
+   "file": "data/stories/S01.json"
+  },
+  {
+   "id": "S02",
+   "title": "أول مقابلة شغل",
+   "titleEn": "The first job interview",
+   "level": "A2",
+   "minutes": 6,
+   "qs": 3,
+   "file": "data/stories/S02.json"
+  }
+ ]
+}

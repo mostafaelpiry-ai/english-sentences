@@ -487,6 +487,7 @@ function render() {
   if (view === 'grammar') return renderGrammar(parts.slice(1));
   if (view === 'path') return renderPath();
   if (view === 'reading') return renderReadingRoute(parts.slice(1));
+  if (view === 'stories') return renderStoriesRoute(parts.slice(1));
   if (view === 'lesson' && parts[1]) return renderLessonRoute(decodeURIComponent(parts[1]));
   if (view === 'mine') return renderMineRoute(parts.slice(1));
   if (view === 'pron') return renderPronRoute(parts.slice(1));
@@ -526,6 +527,7 @@ function renderHome() {
     ${mineHomeCard()}
     ${lessonHomeCard()}
     ${readingHomeCard()}
+    ${storiesHomeCard()}
     ${grammarHomeCard()}
     ${goalHomeCard()}
     ${chHomeCard()}
@@ -4100,6 +4102,50 @@ function readingHomeCard() {
     <span class="gc-arrow">›</span>
   </a>`;
 }
+async function loadStoriesIndex() {
+  if (state.reading.sindex) return state.reading.sindex;
+  try { state.reading.sindex = await (await fetch('data/stories/index.json', { cache: 'no-cache' })).json(); } catch (e) { state.reading.sindex = null; }
+  return state.reading.sindex;
+}
+async function loadStory(id) {
+  if (state.reading.texts[id]) return state.reading.texts[id];
+  try { state.reading.texts[id] = await (await fetch('data/stories/' + encodeURIComponent(id) + '.json')).json(); } catch (e) { return null; }
+  return state.reading.texts[id];
+}
+function storiesHomeCard() {
+  const st = readingState();
+  const n = Object.keys(st.done || {}).filter(k => /^S/.test(k)).length;
+  return `<a class="gram-card" href="#/stories">
+    <span class="gc-icon">📚</span>
+    <span class="gc-body">
+      <span class="gc-title">قصص قصيرة</span>
+      <span class="gc-sub">حكايات من الحياة، فقرة فقرة، بصوت وترجمة وأسئلة${n ? ' · خلصت ' + n : ''}</span>
+    </span>
+    <span class="gc-arrow">›</span>
+  </a>`;
+}
+async function renderStoriesRoute(sub) {
+  const id = sub && sub[0];
+  if (id) return renderReadingText(decodeURIComponent(id), 'stories');
+  setTab('');
+  setHeader('قصص قصيرة', 'حكايات قصيرة بالصوت والترجمة وأسئلة فهم', true);
+  main.innerHTML = '<div class="empty">بحمّل…</div>';
+  const idx = await loadStoriesIndex();
+  if (!idx || !Array.isArray(idx.stories)) {
+    main.innerHTML = '<div class="empty"><span class="big">📚</span>مش قادر أحمّل القصص. اتأكد إنك على النت وافتح التطبيق تاني.</div>';
+    return;
+  }
+  const st = readingState();
+  main.innerHTML = idx.stories.map(t => {
+    const sc = st.done[t.id];
+    return `<a class="lesson-row${sc ? ' done' : ''}" href="#/stories/${encodeURIComponent(t.id)}">
+      <span class="lstate">${sc ? Math.round((sc.correct / sc.total) * 100) + '%' : '▶'}</span>
+      <span class="lbody"><b>${esc(t.title)}</b>
+        <span class="lsub">${esc(t.titleEn)} · ${t.level} · ${t.minutes} دقايق · ${t.qs} أسئلة</span></span>
+      <span class="larrow">›</span>
+    </a>`;
+  }).join('') + '<p class="sticky-note">القصة أسهل من النص العادي لأنها حكاية: اقرأ الفقرة، اسمعها، وبعدين جاوب.</p>';
+}
 async function renderReadingRoute(sub) {
   const id = sub && sub[0];
   if (id) return renderReadingText(decodeURIComponent(id));
@@ -4122,12 +4168,13 @@ async function renderReadingRoute(sub) {
     </a>`;
   }).join('') + '<p class="sticky-note">كل نص فيه ترجمة مصرية لكل فقرة، كلمات جديدة، وأسئلة بتصحح نفسها وتشرح ليه.</p>';
 }
-async function renderReadingText(id) {
+async function renderReadingText(id, kind) {
+  kind = kind === 'stories' ? 'stories' : 'reading';
   setTab('');
   main.innerHTML = '<div class="empty">بحمّل…</div>';
-  const t = await loadReadingText(id);
+  const t = kind === 'stories' ? await loadStory(id) : await loadReadingText(id);
   if (!t) {
-    setHeader('قراءة', '', true);
+    setHeader(kind === 'stories' ? 'قصة' : 'قراءة', '', true);
     main.innerHTML = '<div class="empty"><span class="big">📖</span>النص مش موجود.</div>';
     return;
   }
@@ -4172,7 +4219,7 @@ async function renderReadingText(id) {
     b.onclick = () => {
       const i = Number(b.getAttribute('data-play'));
       const v = state.settings.appVoice;
-      if (v) playClip(`audio/${v}/reading/${t.id}-${i + 1}.${state.audio.ext || 'm4a'}`, (t.paras[i] || {}).en, b);
+      if (v) playClip(`audio/${v}/${kind}/${t.id}-${i + 1}.${state.audio.ext || 'm4a'}`, (t.paras[i] || {}).en, b);
       else speakDevice((t.paras[i] || {}).en, b);
     };
   });
@@ -4194,7 +4241,7 @@ function renderReadingQuiz(t) {
     saveReading();
     box.innerHTML = `<div class="rule-box"><b>خلصت النص ✓</b>
       <p>${cur.correct} من ${qs.length} صح.</p>
-      <a class="rule-link" href="#/reading">ارجع لكل النصوص ←</a></div>`;
+      <a class="rule-link" href="${kind === 'stories' ? '#/stories' : '#/reading'}">${kind === 'stories' ? 'ارجع لكل القصص' : 'ارجع لكل النصوص'} ←</a></div>`;
     return;
   }
   const q = qs[cur.i];

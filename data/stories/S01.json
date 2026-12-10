@@ -1,0 +1,81 @@
+{
+ "id": "S01",
+ "level": "A2",
+ "minutes": 6,
+ "title": "الموبايل اللي نسيته في التاكسي",
+ "titleEn": "The phone left in the taxi",
+ "topic": "emergency",
+ "paras": [
+  {
+   "en": "Karim took a taxi home after a long day. He paid, said thank you, and closed the door. Ten minutes later, in front of his building, he put his hand in his pocket and found nothing.",
+   "ar": "كريم خد تاكسي وهو راجع البيت بعد يوم طويل. دفع، شكر، وقفل الباب. بعد عشر دقايق، قدام العمارة، حطّ إيده في جيبه وما لقى حاجة."
+  },
+  {
+   "en": "His phone was in the back seat. He did not know the driver's name and had no receipt. For a minute he just stood there, angry with himself.",
+   "ar": "الموبايل كان في الكنبة اللي ورا. ماكانش يعرف اسم السواق ومعاهوش إيصال. دقيقة كاملة وقف مكانه، زعلان من نفسه."
+  },
+  {
+   "en": "Then he borrowed a phone from the doorman and called his own number. It rang four times. A man answered: \"I am the driver. I found it. Where are you?\"",
+   "ar": "بعدها استلف تليفون من البواب واتصل برقمه. رنّ أربع مرات. راجل رد: «أنا السواق. لقيت الموبايل. انت فين؟»"
+  },
+  {
+   "en": "The driver came back in twenty minutes. Karim offered him money, but he refused twice and took only ten pounds for the petrol. \"Write my number down,\" he said. \"Next time, call before you get out.\"",
+   "ar": "السواق رجع بعد عشرين دقيقة. كريم عرض عليه فلوس، بس رفض مرتين وخد عشرة جنيه بس للبنزين. قال: «اكتب رقمي. المرة الجاية اتصل قبل ما تنزل.»"
+  },
+  {
+   "en": "That night Karim wrote the number on a piece of paper and put it in his wallet. He also started checking the seat before closing the door. Small habits, he says, are cheaper than new phones.",
+   "ar": "بالليل كريم كتب الرقم في ورقة وحطها في محفظته. وكمان بقى يتأكد من الكنبة قبل ما يقفل الباب. العادات الصغيرة، زي ما بيقول، أرخص من موبايل جديد."
+  }
+ ],
+ "words": [
+  {
+   "en": "doorman",
+   "ar": "بواب"
+  },
+  {
+   "en": "receipt",
+   "ar": "إيصال"
+  },
+  {
+   "en": "refused",
+   "ar": "رفض"
+  },
+  {
+   "en": "petrol",
+   "ar": "بنزين"
+  }
+ ],
+ "qs": [
+  {
+   "q": "Where did Karim leave his phone?",
+   "options": [
+    "At home.",
+    "In the taxi back seat.",
+    "At the doorman desk."
+   ],
+   "a": 1,
+   "why": "نساه في الكنبة اللي ورا في التاكسي."
+  },
+  {
+   "q": "How did he call his own number?",
+   "options": [
+    "He used the doorman phone.",
+    "He bought a new phone.",
+    "He asked a friend."
+   ],
+   "a": 0,
+   "why": "استلف تليفون من البواب."
+  },
+  {
+   "q": "What did the driver take for the petrol?",
+   "options": [
+    "Nothing at all.",
+    "Ten pounds.",
+    "A hundred pounds."
+   ],
+   "a": 1,
+   "why": "رفض الفلوس مرتين وخد عشرة جنيه بس."
+  }
+ ],
+ "tip": "الحكاية درسها عملي: سجّل رقم السواق أو خد إيصال، واتأكد من الكنبة قبل ما تقفل الباب."
+}
