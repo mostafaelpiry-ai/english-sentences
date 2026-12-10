@@ -82,6 +82,8 @@ h2.sec{font-size:14px;color:var(--muted);font-weight:600;margin:18px 4px 8px}
   width:34px;height:34px;font-size:15px;display:grid;place-items:center;cursor:pointer;padding:0;
 }
 .mini.on{background:#12352a;border-color:#1d8f6a;color:var(--accent)}
+.mini.txt{width:auto;height:auto;min-height:34px;padding:7px 14px;font-size:13.5px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;align-self:flex-start;max-width:100%}
+
 .mini.play{background:#0f2b3a;border-color:#1c4d66;color:#6fd3ff}
 .mini:disabled{opacity:.35}
 .detail{padding:0 12px 12px;border-top:1px dashed var(--line);margin-top:2px}

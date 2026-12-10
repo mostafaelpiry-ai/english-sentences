@@ -4690,8 +4690,8 @@ async function renderReadingText(id, kind) {
           <div class="para-en" dir="ltr">${esc(p.en)}</div>
           <div class="para-ar" id="paraAr${i}" hidden>${esc(p.ar)}</div>
           <div class="para-acts">
-            <button class="mini" data-play="${i}">اسمع</button>
-            <button class="mini" data-tr="${i}">الترجمة</button>
+            <button class="mini txt" data-play="${i}">اسمع</button>
+            <button class="mini txt" data-tr="${i}">الترجمة</button>
           </div>
         </div>`).join('')}
     </div>
@@ -4752,7 +4752,7 @@ function renderReadingQuiz(t) {
         return `<button class="${cls}" data-k="${k}" dir="ltr">${esc(o)}</button>`;
       }).join('')}</div>
       ${cur.answered ? `<p class="q-why">${bidiText(q.why)}</p>
-        <button class="mini" id="qNext">${cur.i + 1 === qs.length ? 'شوف النتيجة' : 'السؤال اللي بعده ›'}</button>` : ''}
+        <button class="mini txt" id="qNext">${cur.i + 1 === qs.length ? 'شوف النتيجة' : 'السؤال اللي بعده ›'}</button>` : ''}
       <p class="hint">سؤال ${cur.i + 1} من ${qs.length} · صح ${cur.correct}</p>
     </div>`;
   box.querySelectorAll('.q-opt').forEach(b => {
@@ -4813,7 +4813,7 @@ function renderLessonTest(les, sents) {
     const pct = Math.round((st.correct / items.length) * 100);
     box.innerHTML = `<div class="rule-box"><b>${st.correct} من ${items.length} صح (${pct}%)</b>
       <p>${pct >= 80 ? 'تمام كده. الدرس ده قعد في دماغك.' : 'مش وحش. راجع الجمل تاني وبعدها جرّب الاختبار مرة كمان.'}</p>
-      <button class="mini" id="ltAgain">جرّب تاني</button></div>`;
+      <button class="mini txt" id="ltAgain">جرّب تاني</button></div>`;
     const again = $('#ltAgain');
     if (again) again.onclick = () => { state.lessonTest = null; renderLessonTest(les, sents); };
     return;
@@ -4837,7 +4837,7 @@ function renderLessonTest(les, sents) {
   box.innerHTML = `<div class="rule-box">
       ${body}
       ${st.answered ? `<p class="q-why">${st.ok ? mascotSVG('happy small') + ' صح' : catSVG('sad', 'small') + ' الصح: <bdi>' + esc(it.answer) + '</bdi>'}</p>
-        <button class="mini" id="ltNext">${st.i + 1 === items.length ? 'شوف النتيجة' : 'اللي بعده ›'}</button>` : '<button class="mini" id="ltCheck">تحقّق</button>'}
+        <button class="mini txt" id="ltNext">${st.i + 1 === items.length ? 'شوف النتيجة' : 'اللي بعده ›'}</button>` : '<button class="mini txt" id="ltCheck">تحقّق</button>'}
       <p class="hint">سؤال ${st.i + 1} من ${items.length} · صح ${st.correct}</p>
     </div>`;
   const inp = $('#ltInput');
