@@ -1,0 +1,129 @@
+{
+ "id": "modals",
+ "title": "Modals: can, should, must, have to, might",
+ "titleAr": "الأفعال الناقصة",
+ "level": "A2",
+ "icon": "🧰",
+ "what": "الأفعال الناقصة (can, could, should, must, have to, may, might) بتضيف معنى للفعل: قدرة، نصيحة، إلزام، احتمال.",
+ "when": "بعدها الفعل أصلي دايمًا من غير to (ما عدا have to). can/could للقدرة والطلب، should للنصيحة، must/have to للإلزام، may/might للاحتمال.",
+ "patterns": [
+  {
+   "label": "قدرة",
+   "form": "can / can't + فعل أصلي",
+   "note": "I can swim."
+  },
+  {
+   "label": "نصيحة",
+   "form": "should / shouldn't + فعل أصلي",
+   "note": "You should rest."
+  },
+  {
+   "label": "إلزام",
+   "form": "must / have to + فعل أصلي",
+   "note": "I have to go."
+  },
+  {
+   "label": "احتمال",
+   "form": "may / might + فعل أصلي",
+   "note": "It might rain."
+  }
+ ],
+ "examples": [
+  {
+   "en": "Can you send me the file?",
+   "ar": "تقدر تبعتلي الملف؟",
+   "ipa": "/kæn juː sɛnd miː ðə faɪl/"
+  },
+  {
+   "en": "You should check the numbers again.",
+   "ar": "لازم تراجع الأرقام تاني.",
+   "ipa": "/juː ʃʊd tʃɛk ðə ˈnʌmbərz əˈɡɛn/"
+  },
+  {
+   "en": "I have to finish this today.",
+   "ar": "لازم أخلص ده النهارده.",
+   "ipa": "/aɪ hæv tə ˈfɪnɪʃ ðɪs təˈdeɪ/"
+  },
+  {
+   "en": "It might rain later.",
+   "ar": "ممكن تمطر بعدين.",
+   "ipa": "/ɪt maɪt reɪn ˈleɪtər/"
+  },
+  {
+   "en": "You must wear a seatbelt.",
+   "ar": "لازم تلبس حزام الأمان.",
+   "ipa": "/juː mʌst wɛr ə ˈsiːtbɛlt/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "She can to swim.",
+   "right": "She can swim.",
+   "why": "بعد can الفعل أصلي من غير to."
+  },
+  {
+   "wrong": "He shoulds go.",
+   "right": "He should go.",
+   "why": "الأفعال الناقصة مش بتاخد s مع he/she."
+  },
+  {
+   "wrong": "I must to go now.",
+   "right": "I must go now.",
+   "why": "must + فعل أصلي. الـ to بتيجي مع have to بس."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "You ___ see a doctor.",
+   "options": [
+    "should",
+    "should to",
+    "are should"
+   ],
+   "answer": 0,
+   "why": "النصيحة = should + فعل أصلي."
+  },
+  {
+   "q": "She ___ speak three languages.",
+   "options": [
+    "can",
+    "cans",
+    "can to"
+   ],
+   "answer": 0,
+   "why": "can مش بتاخد s ولا to."
+  },
+  {
+   "q": "I ___ work tomorrow, it's my day off.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "shouldn't"
+   ],
+   "answer": 0,
+   "why": "مش لازم = don't have to (مش ممنوع)."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "He must to study.",
+    "He must study.",
+    "He musts study."
+   ],
+   "answer": 1,
+   "why": "must + فعل أصلي."
+  },
+  {
+   "q": "It ___ be true, but I'm not sure.",
+   "options": [
+    "might",
+    "must",
+    "can"
+   ],
+   "answer": 0,
+   "why": "احتمال مش متأكد منه = might."
+  }
+ ],
+ "match": "\\b(can|could|should|must|might|may|have to|has to)\\b",
+ "link": true
+}

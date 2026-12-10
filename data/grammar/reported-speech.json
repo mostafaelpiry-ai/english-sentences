@@ -1,0 +1,124 @@
+{
+ "id": "reported-speech",
+ "title": "Reported speech",
+ "titleAr": "الكلام المنقول",
+ "level": "B1",
+ "icon": "💬",
+ "what": "الكلام المنقول: بتحكي اللي حد قاله من غير ما تنقله حرفيًا، والأزمنة بترجع خطوة لورا.",
+ "when": "he said (that)… / she told me (that)… . المضارع بيرجع ماضي، والماضي بيرجع ماضي تام، وwill بترجع would. الأوقات والأماكن بتتغير كمان.",
+ "patterns": [
+  {
+   "label": "تراجع الزمن",
+   "form": "present → past · past → past perfect · will → would",
+   "note": "I am → he was · I will → he would"
+  },
+  {
+   "label": "said / told",
+   "form": "said + (that) · told + الشخص + (that)",
+   "note": "He told me he was tired."
+  },
+  {
+   "label": "تغيير الوقت والمكان",
+   "form": "today → that day · tomorrow → the next day · here → there",
+   "note": "زي ما الحكاية اتنقلت"
+  }
+ ],
+ "examples": [
+  {
+   "en": "He said he was tired.",
+   "ar": "قال إنه كان تعبان.",
+   "ipa": "/hiː sɛd hiː wəz ˈtaɪərd/"
+  },
+  {
+   "en": "She told me she would call later.",
+   "ar": "قالتلي إنها هتكلمني بعدين.",
+   "ipa": "/ʃiː toʊld miː ʃiː wʊd kɔl ˈleɪtər/"
+  },
+  {
+   "en": "They said they had finished the work.",
+   "ar": "قالوا إنهم خلصوا الشغل.",
+   "ipa": "/ðeɪ sɛd ðeɪ hæd ˈfɪnɪʃt ðə wɜrk/"
+  },
+  {
+   "en": "He asked if I had time.",
+   "ar": "سألني لو عندي وقت.",
+   "ipa": "/hiː æskt ɪf aɪ hæd taɪm/"
+  },
+  {
+   "en": "She said she was coming the next day.",
+   "ar": "قالت إنها جاية اليوم اللي بعده.",
+   "ipa": "/ʃiː sɛd ʃiː wəz ˈkʌmɪŋ ðə nɛkst deɪ/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "He said me he was tired.",
+   "right": "He told me he was tired.",
+   "why": "said مش بتاخد مفعول شخص. الصح told + الشخص."
+  },
+  {
+   "wrong": "She said she will come.",
+   "right": "She said she would come.",
+   "why": "will بترجع would في الكلام المنقول."
+  },
+  {
+   "wrong": "He asked me where do I live.",
+   "right": "He asked me where I lived.",
+   "why": "في السؤال المنقول الترتيب عادي، ومن غير do."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "She said she ___ busy.",
+   "options": [
+    "was",
+    "is",
+    "will be"
+   ],
+   "answer": 0,
+   "why": "المضارع بيرجع ماضي: was."
+  },
+  {
+   "q": "He told me he ___ the email.",
+   "options": [
+    "had sent",
+    "has sent",
+    "sends"
+   ],
+   "answer": 0,
+   "why": "الماضي بيرجع ماضي تام: had sent."
+  },
+  {
+   "q": "They said they ___ visit us.",
+   "options": [
+    "would",
+    "will",
+    "are"
+   ],
+   "answer": 0,
+   "why": "will بترجع would في الكلام المنقول."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "He said me to wait.",
+    "He told me to wait.",
+    "He said me wait."
+   ],
+   "answer": 1,
+   "why": "الأمر المنقول: told + الشخص + to + فعل."
+  },
+  {
+   "q": "She asked ___ I was ready.",
+   "options": [
+    "if",
+    "that",
+    "what"
+   ],
+   "answer": 0,
+   "why": "سؤال بنعم أو لا في الكلام المنقول: if."
+  }
+ ],
+ "match": "\\b(said|told)\\b",
+ "link": true
+}

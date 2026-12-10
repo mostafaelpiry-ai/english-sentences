@@ -1,0 +1,124 @@
+{
+ "id": "past-simple",
+ "title": "Past simple",
+ "titleAr": "الماضي البسيط",
+ "level": "A1",
+ "icon": "⏪",
+ "what": "الماضي البسيط لحاجة خلصت في وقت معيّن في الماضي.",
+ "when": "لحدث انتهى ومش مستمر: yesterday, last week, two years ago, in 2020. الأفعال المنتظمة بتاخد ed، والشاذة بتتغير (go → went).",
+ "patterns": [
+  {
+   "label": "إثبات",
+   "form": "فعل + ed · أو التصريف التاني للشاذ",
+   "note": "work → worked · go → went · buy → bought"
+  },
+  {
+   "label": "نفي",
+   "form": "didn't + الفعل الأصلي",
+   "note": "I didn't go"
+  },
+  {
+   "label": "سؤال",
+   "form": "Did + الفاعل + الفعل الأصلي؟",
+   "note": "Did you go?"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I finished the report last night.",
+   "ar": "خلصت التقرير امبارح بالليل.",
+   "ipa": "/aɪ ˈfɪnɪʃt ðə rɪˈpɔrt læst naɪt/"
+  },
+  {
+   "en": "We went to Alexandria last summer.",
+   "ar": "رُحنا إسكندرية الصيف اللي فات.",
+   "ipa": "/wiː wɛnt tə ˌælɪɡˈzændriə læst ˈsʌmər/"
+  },
+  {
+   "en": "He didn't call me.",
+   "ar": "هو ماكلّمنيش.",
+   "ipa": "/hiː ˈdɪdənt kɔl miː/"
+  },
+  {
+   "en": "Did you see the email?",
+   "ar": "شفت الإيميل؟",
+   "ipa": "/dɪd juː siː ði ˈiːmeɪl/"
+  },
+  {
+   "en": "She started her new job in March.",
+   "ar": "هي بدأت شغلها الجديد في مارس.",
+   "ipa": "/ʃiː ˈstɑrtɪd hər nuː dʒɑb ɪn mɑrtʃ/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I didn't went.",
+   "right": "I didn't go.",
+   "why": "بعد didn't الفعل بيرجع لأصله."
+  },
+  {
+   "wrong": "Did you finished?",
+   "right": "Did you finish?",
+   "why": "نفس القاعدة: بعد did الفعل أصلي."
+  },
+  {
+   "wrong": "He goed to school.",
+   "right": "He went to school.",
+   "why": "go فعل شاذ، تصريفه went مش goed."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "I ___ him yesterday.",
+   "options": [
+    "saw",
+    "seen",
+    "see"
+   ],
+   "answer": 0,
+   "why": "yesterday = ماضي بسيط، وsee شاذة: saw."
+  },
+  {
+   "q": "She ___ come to the party.",
+   "options": [
+    "didn't",
+    "doesn't",
+    "wasn't"
+   ],
+   "answer": 0,
+   "why": "نفي الماضي: didn't + فعل أصلي."
+  },
+  {
+   "q": "___ you finish the exam?",
+   "options": [
+    "Did",
+    "Do",
+    "Were"
+   ],
+   "answer": 0,
+   "why": "سؤال الماضي بيبدأ بـ Did."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "We was late.",
+    "We were late.",
+    "We been late."
+   ],
+   "answer": 1,
+   "why": "مع we بنستخدم were."
+  },
+  {
+   "q": "They ___ the bill last week.",
+   "options": [
+    "paid",
+    "pay",
+    "payed"
+   ],
+   "answer": 0,
+   "why": "pay شاذة: paid."
+  }
+ ],
+ "match": "\\b(did|didn't|didnt)\\b|\\b\\w+ed\\b",
+ "link": false
+}

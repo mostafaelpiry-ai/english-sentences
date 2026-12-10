@@ -1,0 +1,129 @@
+{
+ "id": "negatives",
+ "title": "Negatives",
+ "titleAr": "النفي",
+ "level": "A1",
+ "icon": "🚫",
+ "what": "النفي في الإنجليزي مش بتحط no قبل الفعل؛ بتحط not بعد الفعل المساعد.",
+ "when": "be → isn't / aren't. فعل عادي → don't / doesn't / didn't + فعل أصلي. مع will / can / have → won't / can't / haven't. وقبل الاسم بنستخدم no.",
+ "patterns": [
+  {
+   "label": "مع be",
+   "form": "am / is / are + not",
+   "note": "She isn't here."
+  },
+  {
+   "label": "مع فعل عادي",
+   "form": "don't / doesn't / didn't + الفعل الأصلي",
+   "note": "I don't know. · He didn't call."
+  },
+  {
+   "label": "مع المساعدات",
+   "form": "can't · won't · haven't",
+   "note": "I can't come."
+  },
+  {
+   "label": "قبل اسم",
+   "form": "no + اسم",
+   "note": "There's no milk."
+  }
+ ],
+ "examples": [
+  {
+   "en": "I don't have time today.",
+   "ar": "معنديش وقت النهارده.",
+   "ipa": "/aɪ doʊnt hæv taɪm təˈdeɪ/"
+  },
+  {
+   "en": "She isn't at home.",
+   "ar": "هي مش في البيت.",
+   "ipa": "/ʃiː ˈɪzənt ət hoʊm/"
+  },
+  {
+   "en": "We didn't order this.",
+   "ar": "إحنا مطلبنا ده.",
+   "ipa": "/wiː ˈdɪdənt ˈɔrdər ðɪs/"
+  },
+  {
+   "en": "There's no milk in the fridge.",
+   "ar": "مفيش لبن في التلاجة.",
+   "ipa": "/ðɛrz noʊ mɪlk ɪn ðə frɪdʒ/"
+  },
+  {
+   "en": "He can't come tonight.",
+   "ar": "هو مش هيقدر ييجي الليلة.",
+   "ipa": "/hiː kænt kʌm təˈnaɪt/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I no have money.",
+   "right": "I don't have money.",
+   "why": "no مش بتحل محل not مع الفعل."
+  },
+  {
+   "wrong": "She not works here.",
+   "right": "She doesn't work here.",
+   "why": "مع الفعل العادي: doesn't + فعل أصلي."
+  },
+  {
+   "wrong": "I didn't ate.",
+   "right": "I didn't eat.",
+   "why": "بعد didn't الفعل بيرجع لأصله."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "I ___ understand.",
+   "options": [
+    "don't",
+    "no",
+    "not"
+   ],
+   "answer": 0,
+   "why": "مع فعل عادي بنستخدم don't."
+  },
+  {
+   "q": "He ___ like fish.",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": 0,
+   "why": "مع he: doesn't."
+  },
+  {
+   "q": "There is ___ water.",
+   "options": [
+    "no",
+    "not",
+    "none"
+   ],
+   "answer": 0,
+   "why": "قبل الاسم بنستخدم no."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "We not went.",
+    "We didn't go.",
+    "We no go."
+   ],
+   "answer": 1,
+   "why": "didn't + فعل أصلي."
+  },
+  {
+   "q": "She ___ finished yet.",
+   "options": [
+    "hasn't",
+    "doesn't",
+    "isn't"
+   ],
+   "answer": 0,
+   "why": "yet مع المضارع التام المنفي: hasn't."
+  }
+ ],
+ "match": "\\b(not|no|never|nothing)\\b",
+ "link": false
+}

@@ -1,0 +1,124 @@
+{
+ "id": "verb-to-be",
+ "title": "Verb to be",
+ "titleAr": "فعل be: am / is / are",
+ "level": "A1",
+ "icon": "🟢",
+ "what": "فعل be معناه «يكون»، وبيوصل بين حاجة ووصفها: أنا تعبان، هي مدرّسة، إحنا في البيت.",
+ "when": "بتستخدمه مع الاسم والصفة والمكان والسن. مش بيجي مع الأفعال العادية. في العربي بنسيب الفعل ده غالبًا، وده اللي بيخلّي الناس تنساه في الإنجليزي.",
+ "patterns": [
+  {
+   "label": "إثبات",
+   "form": "I am · you/we/they are · he/she/it is",
+   "note": "الاختصار: I'm, you're, he's, they're"
+  },
+  {
+   "label": "نفي",
+   "form": "I'm not · you aren't · he isn't",
+   "note": "مفيش don't مع be خالص"
+  },
+  {
+   "label": "سؤال",
+   "form": "Am I…? · Are you…? · Is he…?",
+   "note": "be بيطلع أول الجملة"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I am a junior accountant.",
+   "ar": "أنا محاسب مبتدئ.",
+   "ipa": "/aɪ əm ə ˈdʒuːniər əˈkaʊntənt/"
+  },
+  {
+   "en": "She is not here today.",
+   "ar": "هي مش هنا النهارده.",
+   "ipa": "/ʃiː ɪz nɑt hɪr təˈdeɪ/"
+  },
+  {
+   "en": "Are you ready?",
+   "ar": "إنت جاهز؟",
+   "ipa": "/ɑr juː ˈrɛdi/"
+  },
+  {
+   "en": "They are very busy this week.",
+   "ar": "هما مشغولين جدًا الأسبوع ده.",
+   "ipa": "/ðeɪ ər ˈvɛri ˈbɪzi ðɪs wiːk/"
+  },
+  {
+   "en": "It is cold outside.",
+   "ar": "الجو بارد برّه.",
+   "ipa": "/ɪt ɪz koʊld ˌaʊtˈsaɪd/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I am work here.",
+   "right": "I work here.",
+   "why": "لو فيه فعل عادي، be مش بيجي معاه. الجملة بتاخد فعل واحد بس."
+  },
+  {
+   "wrong": "He no is a doctor.",
+   "right": "He is not a doctor.",
+   "why": "النفي بيتحط بعد be مباشرة: isn't / aren't."
+  },
+  {
+   "wrong": "You are go to school?",
+   "right": "Are you going to school?",
+   "why": "السؤال بيرفع be، والفعل بياخد ing."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "___ a nurse.",
+   "options": [
+    "She is",
+    "She are",
+    "She am"
+   ],
+   "answer": 0,
+   "why": "مع she/it بنستخدم is."
+  },
+  {
+   "q": "I ___ not tired.",
+   "options": [
+    "am",
+    "is",
+    "are"
+   ],
+   "answer": 0,
+   "why": "مع I دايمًا am."
+  },
+  {
+   "q": "___ they from Egypt?",
+   "options": [
+    "Are",
+    "Is",
+    "Am"
+   ],
+   "answer": 0,
+   "why": "مع they بنستخدم are في السؤال."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "He is work in a bank.",
+    "He works in a bank.",
+    "He is works in a bank."
+   ],
+   "answer": 1,
+   "why": "فعل واحد بس: works، من غير is."
+  },
+  {
+   "q": "We ___ at home now.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "answer": 0,
+   "why": "مع we بنستخدم are."
+  }
+ ],
+ "match": "\\b(am|is|are|was|were)\\b",
+ "link": false
+}

@@ -1,0 +1,124 @@
+{
+ "id": "present-simple",
+ "title": "Present simple",
+ "titleAr": "المضارع البسيط",
+ "level": "A1",
+ "icon": "🔁",
+ "what": "المضارع البسيط للحاجات اللي بتتعمل كل يوم أو دايمًا، وللحقايق الثابتة.",
+ "when": "للعادات والروتين والحقايق والمواعيد الثابتة. أهم حاجة: مع he / she / it الفعل بياخد s.",
+ "patterns": [
+  {
+   "label": "إثبات",
+   "form": "I/you/we/they + الفعل · he/she/it + الفعل + s",
+   "note": "work → works · study → studies · watch → watches"
+  },
+  {
+   "label": "نفي",
+   "form": "don't / doesn't + الفعل الأصلي",
+   "note": "doesn't بيرجّع الفعل لأصله"
+  },
+  {
+   "label": "سؤال",
+   "form": "Do / Does + الفاعل + الفعل الأصلي؟",
+   "note": "Does he work…? مش Does he works"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I work from nine to five.",
+   "ar": "بشتغل من تسعة لخمسة.",
+   "ipa": "/aɪ wɜrk frəm naɪn tə faɪv/"
+  },
+  {
+   "en": "She studies accounting at Cairo University.",
+   "ar": "هي بتدرس محاسبة في جامعة القاهرة.",
+   "ipa": "/ʃiː ˈstʌdiz əˈkaʊntɪŋ ət ˈkaɪroʊ ˌjuːnɪˈvɜrsəti/"
+  },
+  {
+   "en": "He doesn't like coffee.",
+   "ar": "هو مش بيحب القهوة.",
+   "ipa": "/hiː ˈdʌzənt laɪk ˈkɔfi/"
+  },
+  {
+   "en": "Do you speak English?",
+   "ar": "إنت بتتكلم إنجليزي؟",
+   "ipa": "/duː juː spiːk ˈɪŋɡlɪʃ/"
+  },
+  {
+   "en": "The bank opens at eight.",
+   "ar": "البنك بيفتح الساعة تمانية.",
+   "ipa": "/ðə bæŋk ˈoʊpənz ət eɪt/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "She work in a bank.",
+   "right": "She works in a bank.",
+   "why": "مع she/it لازم s على الفعل."
+  },
+  {
+   "wrong": "He don't know.",
+   "right": "He doesn't know.",
+   "why": "مع he/she/it بنستخدم doesn't."
+  },
+  {
+   "wrong": "Does he works here?",
+   "right": "Does he work here?",
+   "why": "بعد does الفعل بيرجع لأصله من غير s."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "He ___ to work by bus.",
+   "options": [
+    "goes",
+    "go",
+    "going"
+   ],
+   "answer": 0,
+   "why": "مع he الفعل بياخد es: goes."
+  },
+  {
+   "q": "They ___ like fish.",
+   "options": [
+    "don't",
+    "doesn't",
+    "not"
+   ],
+   "answer": 0,
+   "why": "مع they بنستخدم don't."
+  },
+  {
+   "q": "___ she live in Cairo?",
+   "options": [
+    "Does",
+    "Do",
+    "Is"
+   ],
+   "answer": 0,
+   "why": "مع she السؤال بيبدأ بـ Does."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "My brother watch TV every night.",
+    "My brother watches TV every night.",
+    "My brother watching TV every night."
+   ],
+   "answer": 1,
+   "why": "مع my brother (= he) الفعل بياخد es."
+  },
+  {
+   "q": "I ___ English every day.",
+   "options": [
+    "study",
+    "studies",
+    "studying"
+   ],
+   "answer": 0,
+   "why": "مع I الفعل بيبقى أصلي."
+  }
+ ],
+ "match": "\\b(do|does|don't|doesn't)\\b",
+ "link": false
+}

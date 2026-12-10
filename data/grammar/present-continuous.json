@@ -1,0 +1,124 @@
+{
+ "id": "present-continuous",
+ "title": "Present continuous",
+ "titleAr": "المضارع المستمر",
+ "level": "A1",
+ "icon": "▶️",
+ "what": "المضارع المستمر للحاجة اللي بتحصل دلوقتي بالظبط، أو قريب جدًا من دلوقتي.",
+ "when": "لحظة الكلام، أو ترتيب مؤكد في المستقبل القريب. علاماته في الجملة: now, right now, at the moment, look!",
+ "patterns": [
+  {
+   "label": "إثبات",
+   "form": "am / is / are + فعل + ing",
+   "note": "I'm working · she's working"
+  },
+  {
+   "label": "نفي",
+   "form": "am / is / are + not + فعل + ing",
+   "note": "I'm not working · they aren't working"
+  },
+  {
+   "label": "سؤال",
+   "form": "Am/Is/Are + الفاعل + فعل + ing؟",
+   "note": "Are you listening?"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I'm waiting for the bus.",
+   "ar": "مستني الأتوبيس.",
+   "ipa": "/aɪm ˈweɪtɪŋ fər ðə bʌs/"
+  },
+  {
+   "en": "She is talking on the phone now.",
+   "ar": "هي بتتكلم في التليفون دلوقتي.",
+   "ipa": "/ʃiː ɪz ˈtɔkɪŋ ɑn ðə foʊn naʊ/"
+  },
+  {
+   "en": "They aren't working today.",
+   "ar": "هما مش شغالين النهارده.",
+   "ipa": "/ðeɪ ˈɑrənt ˈwɜrkɪŋ təˈdeɪ/"
+  },
+  {
+   "en": "What are you doing?",
+   "ar": "إنت بتعمل إيه؟",
+   "ipa": "/wʌt ər juː ˈduːɪŋ/"
+  },
+  {
+   "en": "We're meeting the manager tomorrow.",
+   "ar": "إحنا قابلين المدير بكرة.",
+   "ipa": "/wɪr ˈmiːtɪŋ ðə ˈmænɪdʒər təˈmɑroʊ/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I am work now.",
+   "right": "I am working now.",
+   "why": "بعد be الفعل لازم ياخد ing."
+  },
+  {
+   "wrong": "She is knowing the answer.",
+   "right": "She knows the answer.",
+   "why": "أفعال زي know وlike وwant مش بتاخد ing، بتفضل مضارع بسيط."
+  },
+  {
+   "wrong": "Are you go to the office?",
+   "right": "Are you going to the office?",
+   "why": "السؤال المستمر محتاج ing."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Look! It ___ .",
+   "options": [
+    "is raining",
+    "rains",
+    "rain"
+   ],
+   "answer": 0,
+   "why": "Look معناها دلوقتي، فالمستمر."
+  },
+  {
+   "q": "I ___ TV right now.",
+   "options": [
+    "am watching",
+    "watch",
+    "watches"
+   ],
+   "answer": 0,
+   "why": "right now = مستمر."
+  },
+  {
+   "q": "أي جملة غلط؟",
+   "options": [
+    "He is sleeping.",
+    "He sleeping.",
+    "He is not sleeping."
+   ],
+   "answer": 1,
+   "why": "من غير is الجملة ناقصة."
+  },
+  {
+   "q": "___ they studying?",
+   "options": [
+    "Are",
+    "Do",
+    "Is"
+   ],
+   "answer": 0,
+   "why": "مع they في السؤال بنستخدم Are."
+  },
+  {
+   "q": "She ___ dinner at the moment.",
+   "options": [
+    "is cooking",
+    "cooks",
+    "cook"
+   ],
+   "answer": 0,
+   "why": "at the moment = دلوقتي، فالمستمر."
+  }
+ ],
+ "match": "\\b(am|is|are)\\s+\\w+ing\\b",
+ "link": true
+}

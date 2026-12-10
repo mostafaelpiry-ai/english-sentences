@@ -1,0 +1,124 @@
+{
+ "id": "gerunds-infinitives",
+ "title": "Gerunds and infinitives",
+ "titleAr": "الفعل + ing والفعل + to",
+ "level": "A2",
+ "icon": "🧩",
+ "what": "بعض الأفعال بعدها فعل + ing، وبعضها بعدها to + فعل، وفيه أفعال بتنفع مع الاتنين بمعنى مختلف.",
+ "when": "enjoy / finish / avoid / mind / suggest + ing. want / need / decide / hope / plan / promise + to. وبعد أي حرف جر بنستخدم ing.",
+ "patterns": [
+  {
+   "label": "+ ing",
+   "form": "enjoy / finish / avoid / mind / keep + فعل + ing",
+   "note": "I enjoy reading."
+  },
+  {
+   "label": "+ to",
+   "form": "want / need / decide / hope / plan / promise + to + فعل",
+   "note": "I decided to apply."
+  },
+  {
+   "label": "بعد حرف جر",
+   "form": "good at / interested in / before / after + ing",
+   "note": "good at solving problems"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I enjoy working with numbers.",
+   "ar": "بحب أشتغل بالأرقام.",
+   "ipa": "/aɪ ɛnˈdʒɔɪ ˈwɜrkɪŋ wɪð ˈnʌmbərz/"
+  },
+  {
+   "en": "She decided to apply for the job.",
+   "ar": "قررت تقدم على الوظيفة.",
+   "ipa": "/ʃiː dɪˈsaɪdɪd tə əˈplaɪ fər ðə dʒɑb/"
+  },
+  {
+   "en": "Would you mind opening the window?",
+   "ar": "ممكن تفتح الشباك؟",
+   "ipa": "/wʊd juː maɪnd ˈoʊpənɪŋ ðə ˈwɪndoʊ/"
+  },
+  {
+   "en": "I'm interested in learning accounting.",
+   "ar": "أنا مهتم أتعلم محاسبة.",
+   "ipa": "/aɪm ˈɪntrəstɪd ɪn ˈlɜrnɪŋ əˈkaʊntɪŋ/"
+  },
+  {
+   "en": "Don't forget to send the file.",
+   "ar": "ماتنساش تبعت الملف.",
+   "ipa": "/doʊnt fərˈɡɛt tə sɛnd ðə faɪl/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I enjoy to read.",
+   "right": "I enjoy reading.",
+   "why": "enjoy بعدها ing دايمًا."
+  },
+  {
+   "wrong": "She wants going home.",
+   "right": "She wants to go home.",
+   "why": "want بعدها to + فعل."
+  },
+  {
+   "wrong": "I'm good at play football.",
+   "right": "I'm good at playing football.",
+   "why": "بعد حرف الجر بنستخدم ing."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "I finished ___ the report.",
+   "options": [
+    "writing",
+    "to write",
+    "write"
+   ],
+   "answer": 0,
+   "why": "بعد finish بنستخدم ing دايمًا."
+  },
+  {
+   "q": "He wants ___ a new job.",
+   "options": [
+    "to find",
+    "finding",
+    "find"
+   ],
+   "answer": 0,
+   "why": "want + to + فعل."
+  },
+  {
+   "q": "She's good at ___ problems.",
+   "options": [
+    "solving",
+    "solve",
+    "to solve"
+   ],
+   "answer": 0,
+   "why": "بعد at بنستخدم ing."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "I enjoy to travel.",
+    "I enjoy traveling.",
+    "I enjoy travel."
+   ],
+   "answer": 1,
+   "why": "بعد enjoy بنستخدم ing دايمًا."
+  },
+  {
+   "q": "We decided ___ early.",
+   "options": [
+    "to leave",
+    "leaving",
+    "leave"
+   ],
+   "answer": 0,
+   "why": "decide + to + فعل."
+  }
+ ],
+ "match": "\\b(enjoy|finish|mind|avoid|decide|want|need|hope|plan)\\b",
+ "link": true
+}

@@ -1,0 +1,124 @@
+{
+ "id": "comparatives-superlatives",
+ "title": "Comparatives and superlatives",
+ "titleAr": "المقارنة والتفضيل",
+ "level": "A1",
+ "icon": "📈",
+ "what": "المقارنة: الكلمات القصيرة بتاخد er/est، والطويلة بتاخد more/most، وفيه شواذ لازم تحفظها.",
+ "when": "لما تقارن حاجتين: comparative + than. ولما تقول الأفضل في مجموعة: the + superlative.",
+ "patterns": [
+  {
+   "label": "قصير",
+   "form": "cheap → cheaper → the cheapest",
+   "note": "كلمة من مقطع واحد: + er / est"
+  },
+  {
+   "label": "طويل",
+   "form": "expensive → more expensive → the most expensive",
+   "note": "تلات مقاطع أو أكتر: more / most"
+  },
+  {
+   "label": "شواذ",
+   "form": "good → better → the best · bad → worse → the worst",
+   "note": "بحفظها"
+  }
+ ],
+ "examples": [
+  {
+   "en": "This one is cheaper than that one.",
+   "ar": "ده أرخص من ده.",
+   "ipa": "/ðɪs wʌn ɪz ˈtʃiːpər ðæn ðæt wʌn/"
+  },
+  {
+   "en": "Cairo is bigger than Alexandria.",
+   "ar": "القاهرة أكبر من إسكندرية.",
+   "ipa": "/ˈkaɪroʊ ɪz ˈbɪɡər ðæn ˌælɪɡˈzændriə/"
+  },
+  {
+   "en": "This is the best option we have.",
+   "ar": "ده أحسن اختيار عندنا.",
+   "ipa": "/ðɪs ɪz ðə bɛst ˈɑpʃən wiː hæv/"
+  },
+  {
+   "en": "She is more experienced than me.",
+   "ar": "هي أخبر مني.",
+   "ipa": "/ʃiː ɪz mɔr ɪkˈspɪriənst ðæn miː/"
+  },
+  {
+   "en": "The traffic is worse in the morning.",
+   "ar": "الزحمة أوحش الصبح.",
+   "ipa": "/ðə ˈtræfɪk ɪz wɜrs ɪn ðə ˈmɔrnɪŋ/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "He is more taller than me.",
+   "right": "He is taller than me.",
+   "why": "مش بنجمع more مع er. واحد منهم بس."
+  },
+  {
+   "wrong": "This is the most cheap one.",
+   "right": "This is the cheapest one.",
+   "why": "الكلمة القصيرة بتاخد est."
+  },
+  {
+   "wrong": "She is gooder than me.",
+   "right": "She is better than me.",
+   "why": "good شاذة: better / best."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "This bag is ___ than that one.",
+   "options": [
+    "cheaper",
+    "cheap",
+    "cheapest"
+   ],
+   "answer": 0,
+   "why": "مقارنة بين اتنين: cheaper + than."
+  },
+  {
+   "q": "It's ___ film I've ever seen.",
+   "options": [
+    "the best",
+    "the better",
+    "best"
+   ],
+   "answer": 0,
+   "why": "تفضيل: the best."
+  },
+  {
+   "q": "My new phone is ___ than the old one.",
+   "options": [
+    "faster",
+    "fastest",
+    "more fast"
+   ],
+   "answer": 0,
+   "why": "fast قصيرة: faster."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "She is more tall than me.",
+    "She is taller than me.",
+    "She is tallest than me."
+   ],
+   "answer": 1,
+   "why": "tall قصيرة: taller."
+  },
+  {
+   "q": "Today is ___ than yesterday.",
+   "options": [
+    "hotter",
+    "more hot",
+    "hottest"
+   ],
+   "answer": 0,
+   "why": "الحرف الأخير ساكن: بنضاعفه hotter."
+  }
+ ],
+ "match": "\\b\\w+(er|est)\\b|\\bthe\\s+\\w+est\\b",
+ "link": true
+}

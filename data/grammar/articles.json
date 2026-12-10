@@ -1,0 +1,124 @@
+{
+ "id": "articles",
+ "title": "Articles: a / an / the",
+ "titleAr": "أدوات التعريف والتنكير",
+ "level": "A1",
+ "icon": "🔤",
+ "what": "a/an مع حاجة واحدة مش محددة، the مع الحاجة المعروفة، وساعات مفيش أداة خالص.",
+ "when": "a قبل صوت ساكن، an قبل صوت متحرك. the لما إنت واللي بتكلمه عارفين الحاجة. بنسيبها فاضية مع الجمع العام والأسماء غير المعدودة.",
+ "patterns": [
+  {
+   "label": "a / an",
+   "form": "a book · an hour · a university",
+   "note": "المهم الصوت مش الحرف: an hour، a university"
+  },
+  {
+   "label": "the",
+   "form": "the report you sent · the sun",
+   "note": "حاجة معروفة أو وحيدة"
+  },
+  {
+   "label": "بدون أداة",
+   "form": "I like coffee. · Books are expensive.",
+   "note": "كلام عام أو جمع"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I need a pen.",
+   "ar": "محتاج قلم.",
+   "ipa": "/aɪ niːd ə pɛn/"
+  },
+  {
+   "en": "She's an accountant.",
+   "ar": "هي محاسبة.",
+   "ipa": "/ʃiːz ən əˈkaʊntənt/"
+  },
+  {
+   "en": "The report you sent is great.",
+   "ar": "التقرير اللي بعتّه ممتاز.",
+   "ipa": "/ðə rɪˈpɔrt juː sɛnt ɪz ɡreɪt/"
+  },
+  {
+   "en": "I like coffee, not tea.",
+   "ar": "بحب القهوة مش الشاي.",
+   "ipa": "/aɪ laɪk ˈkɔfi nɑt tiː/"
+  },
+  {
+   "en": "He works at a bank in the city center.",
+   "ar": "بيشتغل في بنك في وسط البلد.",
+   "ipa": "/hiː wɜrks ət ə bæŋk ɪn ðə ˈsɪti ˈsɛntər/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I am accountant.",
+   "right": "I am an accountant.",
+   "why": "الوظيفة المفرد محتاجة a/an."
+  },
+  {
+   "wrong": "I need a information.",
+   "right": "I need some information.",
+   "why": "information غير معدودة، مش بتاخد a."
+  },
+  {
+   "wrong": "I go to the work by bus.",
+   "right": "I go to work by bus.",
+   "why": "work وhome وschool من غير the لما تكون نشاط عادي."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "She is ___ engineer.",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": 0,
+   "why": "engineer بتبدأ بصوت متحرك: an."
+  },
+  {
+   "q": "I bought ___ umbrella.",
+   "options": [
+    "an",
+    "a",
+    "—"
+   ],
+   "answer": 0,
+   "why": "umbrella بتبدأ بصوت /ʌ/: an."
+  },
+  {
+   "q": "___ money is on the table.",
+   "options": [
+    "The",
+    "A",
+    "An"
+   ],
+   "answer": 0,
+   "why": "حاجة معروفة بينا: the."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "I like the music.",
+    "I like music.",
+    "I like a music."
+   ],
+   "answer": 1,
+   "why": "كلام عام عن الموسيقى من غير أداة."
+  },
+  {
+   "q": "He is ___ honest man.",
+   "options": [
+    "an",
+    "a",
+    "the"
+   ],
+   "answer": 0,
+   "why": "honest بتبدأ بصوت متحرك (h ساكتة): an."
+  }
+ ],
+ "match": "\\b(a|an|the)\\b",
+ "link": false
+}

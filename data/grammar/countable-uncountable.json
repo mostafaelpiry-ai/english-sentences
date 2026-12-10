@@ -1,0 +1,124 @@
+{
+ "id": "countable-uncountable",
+ "title": "Countable and uncountable: some / any / much / many",
+ "titleAr": "المعدود وغير المعدود",
+ "level": "A2",
+ "icon": "🧮",
+ "what": "الأسماء المعدودة بتتعد (book / books)، وغير المعدودة مش بتتعد (water, money, information)، وكل نوع بياخد كلمات كمية مختلفة.",
+ "when": "many / a few مع المعدود، much / a little مع غير المعدود، some في الإثبات والطلب، any في النفي والسؤال، a lot of تنفع مع الكل.",
+ "patterns": [
+  {
+   "label": "معدود",
+   "form": "many books · a few days · How many…?",
+   "note": "بنسأل How many people"
+  },
+  {
+   "label": "غير معدود",
+   "form": "much time · a little water · How much…?",
+   "note": "بنسأل How much money"
+  },
+  {
+   "label": "some / any",
+   "form": "some في الإثبات · any في النفي والسؤال",
+   "note": "I have some cash. · I don't have any cash."
+  }
+ ],
+ "examples": [
+  {
+   "en": "How many people are coming?",
+   "ar": "كام واحد جاي؟",
+   "ipa": "/haʊ ˈmɛni ˈpiːpəl ər ˈkʌmɪŋ/"
+  },
+  {
+   "en": "How much time do we have?",
+   "ar": "عندنا وقت قد إيه؟",
+   "ipa": "/haʊ mʌtʃ taɪm duː wiː hæv/"
+  },
+  {
+   "en": "I don't have any cash.",
+   "ar": "معنديش كاش.",
+   "ipa": "/aɪ doʊnt hæv ˈɛni kæʃ/"
+  },
+  {
+   "en": "Can I have some water, please?",
+   "ar": "ممكن مية لو سمحت؟",
+   "ipa": "/kæn aɪ hæv səm ˈwɔtər pliːz/"
+  },
+  {
+   "en": "There isn't much time left.",
+   "ar": "مفيش وقت كتير فاضل.",
+   "ipa": "/ðɛr ˈɪzənt mʌtʃ taɪm lɛft/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "How much people?",
+   "right": "How many people?",
+   "why": "people معدود، فبنستخدم many."
+  },
+  {
+   "wrong": "I have many money.",
+   "right": "I have a lot of money.",
+   "why": "money غير معدودة، many مش بتنفع معاها."
+  },
+  {
+   "wrong": "I don't have some time.",
+   "right": "I don't have any time.",
+   "why": "في النفي بنستخدم any."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How ___ sugar do you want?",
+   "options": [
+    "much",
+    "many",
+    "few"
+   ],
+   "answer": 0,
+   "why": "sugar غير معدودة: much."
+  },
+  {
+   "q": "How ___ students are in the class?",
+   "options": [
+    "many",
+    "much",
+    "a little"
+   ],
+   "answer": 0,
+   "why": "students معدود: many."
+  },
+  {
+   "q": "I need ___ help.",
+   "options": [
+    "some",
+    "any",
+    "many"
+   ],
+   "answer": 0,
+   "why": "طلب مؤدب = some."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "I have a few money.",
+    "I have a little money.",
+    "I have a little coins."
+   ],
+   "answer": 1,
+   "why": "غير معدود + a little."
+  },
+  {
+   "q": "We don't have ___ bread.",
+   "options": [
+    "any",
+    "some",
+    "many of"
+   ],
+   "answer": 0,
+   "why": "نفي = any."
+  }
+ ],
+ "match": "\\b(some|any|much|many|few|little|a lot of)\\b",
+ "link": false
+}

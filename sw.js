@@ -1,5 +1,5 @@
-const CACHE = 'eng6k-v11';
-const SHELL = ['./', './index.html', './styles.css?v=20261210i', './app.js?v=20261210i', './manifest.webmanifest', './data/index.json', './data/search.json',
+const CACHE = 'eng6k-v12';
+const SHELL = ['./', './index.html', './styles.css?v=20261210j', './app.js?v=20261210j', './manifest.webmanifest', './data/index.json', './data/search.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
@@ -20,6 +20,13 @@ self.addEventListener('install', (e) => {
       const ivFiles = ['./data/interview/index.json', ...(ivIdx.categories || []).map(c => './' + c.file)];
       await Promise.all(ivFiles.map(f => cache.add(f).catch(() => {})));
     } catch (err) { /* نفس الكلام: نكمّل باللي اتخزن */ }
+    // دروس النحو زي المواضيع: تتخزن كلها من أول تشغيل
+    try {
+      const res = await fetch('./data/grammar/index.json', { cache: 'no-cache' });
+      const gIdx = await res.json();
+      const gFiles = ['./data/grammar/index.json', ...(gIdx.lessons || []).map(l => './' + l.file)];
+      await Promise.all(gFiles.map(f => cache.add(f).catch(() => {})));
+    } catch (err) { /* نكمّل باللي اتخزن */ }
     await self.skipWaiting();
   })());
 });

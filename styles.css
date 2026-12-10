@@ -316,3 +316,73 @@ input[type=range]{accent-color:var(--accent)}
 .iv-sessions{display:flex;flex-direction:column;gap:6px}
 .iv-session{display:flex;justify-content:space-between;gap:8px;font-size:12.5px;color:var(--muted);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
 .iv-session b{color:var(--txt)}
+
+/* ---------- دروس النحو ---------- */
+.gram-card{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;text-decoration:none;color:var(--txt)}
+.gram-card:active{transform:scale(.99)}
+.gc-icon{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:22px;background:linear-gradient(160deg,#2b3f57,#1b2531);border:1px solid var(--line);flex:0 0 auto}
+.gc-body{display:flex;flex-direction:column;gap:3px;flex:1;min-width:0}
+.gc-title{font-size:14.5px;font-weight:700}
+.gc-sub{font-size:12px;color:var(--muted);line-height:1.5}
+.gc-arrow{color:var(--muted);font-size:20px}
+.gram-next{display:block;background:linear-gradient(160deg,#123a2e,#151d26);border:1px solid #1d8f6a;border-radius:var(--radius);padding:15px;text-decoration:none;color:var(--txt);margin-bottom:10px}
+.gn-k{display:inline-block;font-size:11.5px;color:#8ff0c4;background:#12352a;border:1px solid #1d8f6a;border-radius:99px;padding:3px 9px;margin-bottom:8px}
+.gn-t{display:block;font-size:17px;font-weight:700;margin-bottom:4px}
+.gn-s{display:block;font-size:13px;color:#cbd8e5;line-height:1.6}
+.gn-m{display:block;font-size:12px;color:var(--muted);margin-top:9px}
+.gn-m i{font-style:normal}
+.gram-bar{height:6px;margin-bottom:6px}
+.gram-list{display:flex;flex-direction:column;gap:7px}
+.gram-item{display:flex;align-items:center;gap:11px;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-decoration:none;color:var(--txt)}
+.gram-item.done{border-color:#1d8f6a;background:#10231c}
+.gi-num{width:27px;height:27px;border-radius:9px;display:grid;place-items:center;font-size:12.5px;font-weight:700;background:#0a1016;border:1px solid var(--line);color:var(--muted);flex:0 0 auto}
+.gram-item.done .gi-num{background:#1d8f6a;border-color:#1d8f6a;color:#04221a}
+.gi-body{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.gi-title{font-size:14.5px;font-weight:600}
+.gi-sub{font-size:11.5px;color:var(--muted);direction:ltr;text-align:right}
+.gi-score{font-size:12px;color:var(--accent)}
+.lesson-hero{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px}
+.lh-icon{font-size:26px;line-height:1.1}
+.lh-what{margin:0;font-size:15px;line-height:1.65}
+.lesson-when{background:#12202b;border:1px solid var(--line);border-radius:14px;padding:13px 14px;margin-top:10px}
+.lesson-when h4{margin:0 0 5px;font-size:12.5px;color:var(--accent)}
+.lesson-when p{margin:0;font-size:13.5px;line-height:1.7;color:#cbd8e5}
+.pats{display:flex;flex-direction:column;gap:8px}
+.pat{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px 13px;display:flex;flex-direction:column;gap:6px}
+.pat-label{align-self:flex-start;font-size:11.5px;color:#8ff0c4;background:#12352a;border:1px solid #1d8f6a;border-radius:99px;padding:2px 9px}
+.pat-form{font-size:14px;color:var(--txt);font-weight:600;letter-spacing:.1px;direction:ltr;text-align:left}
+.pat-note{font-size:12.5px;color:var(--muted);line-height:1.6}
+.exs{display:flex;flex-direction:column;gap:9px}
+.ex{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px 13px}
+.ex-row{display:flex;align-items:center;gap:8px}
+.ex-en{flex:1;font-size:15px;line-height:1.5;direction:ltr;text-align:left}
+.ex-ipa{font-size:12.5px;color:var(--accent);direction:ltr;text-align:left;margin-top:3px}
+.ex-ar{font-size:13px;color:var(--muted);margin-top:4px}
+.mists{display:flex;flex-direction:column;gap:9px}
+.mist{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px 13px}
+.mist-wrong{font-size:13.5px;color:#ff9a76;text-decoration:line-through;text-decoration-color:#7a2626;direction:ltr;text-align:left}
+.mist-right{font-size:14px;color:#8ff0c4;margin-top:3px;direction:ltr;text-align:left}
+.mist-why{font-size:12.5px;color:var(--muted);margin-top:6px;line-height:1.6}
+.quiz-q{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:12px 13px;margin-bottom:9px}
+.q-text{margin:0 0 9px;font-size:14px;line-height:1.6}
+.q-opts{display:flex;flex-direction:column;gap:7px}
+.opt{text-align:left;font-family:inherit;font-size:13.5px;background:#0a1016;border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:10px 12px;cursor:pointer;direction:ltr}
+.opt:disabled{cursor:default;opacity:1}
+.opt.ok{border-color:#1d8f6a;background:#12352a;color:#8ff0c4}
+.opt.bad{border-color:#7a2626;background:#2a1515;color:#ff9a76}
+.q-why{margin:9px 0 0;font-size:12.5px;line-height:1.65;padding:9px 11px;border-radius:10px}
+.q-why.good{background:#12352a;color:#8ff0c4}
+.q-why.bad-w{background:#2a1515;color:#ffd0c2}
+.quiz-result{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:15px;text-align:center}
+.qr-score{font-size:30px;font-weight:800;color:var(--accent)}
+.qr-msg{margin:6px 0 12px;font-size:13px;color:#cbd8e5;line-height:1.6}
+.quiz-result .btn{width:100%}
+.lesson-link{display:inline-block;margin-top:7px;font-size:12.5px;color:var(--accent);text-decoration:none;border-bottom:1px dashed #1d8f6a}
+.rel-list{display:flex;flex-direction:column;gap:8px}
+.rel-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+.rel-en{font-size:14px;direction:ltr;text-align:left}
+.rel-ar{font-size:12.5px;color:var(--muted);margin-top:3px}
+.rel-go{display:inline-block;margin-top:6px;font-size:11.5px;color:var(--accent);text-decoration:none}
+.lesson-nav{display:flex;gap:8px;margin-top:18px}
+.lesson-nav .btn{flex:1;font-size:13px}
+.q-n{display:inline-block;min-width:19px;height:19px;line-height:19px;text-align:center;border-radius:7px;background:#0a1016;border:1px solid var(--line);color:var(--muted);font-size:11px;margin-inline-end:6px;vertical-align:1px}

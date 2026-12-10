@@ -1,0 +1,124 @@
+{
+ "id": "phrasal-verbs",
+ "title": "Phrasal verbs",
+ "titleAr": "الأفعال المركبة",
+ "level": "A2",
+ "icon": "🧷",
+ "what": "الفعل المركب = فعل + كلمة صغيرة، والمعنى بيتغير تمامًا: pick up مش معناها «يلقط فوق».",
+ "when": "في الكلام اليومي والشغل. المعنى بيتحفظ كوحدة واحدة. بعضها بيتفصل (turn the light off = turn off the light) وبعضها لأ (look after).",
+ "patterns": [
+  {
+   "label": "بيتفصل",
+   "form": "turn off the light = turn the light off",
+   "note": "ولو المفعول ضمير: turn it off"
+  },
+  {
+   "label": "مش بيتفصل",
+   "form": "look after the kids",
+   "note": "مش look the kids after"
+  },
+  {
+   "label": "أشهرها في الشغل",
+   "form": "find out · deal with · follow up · put off · give up",
+   "note": "كل واحدة معناها بيتحفظ لوحده"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I'll pick you up at eight.",
+   "ar": "هجيبك الساعة تمانية.",
+   "ipa": "/aɪl pɪk juː ʌp ət eɪt/"
+  },
+  {
+   "en": "Can you turn the music down?",
+   "ar": "ممكن توطي الموسيقى؟",
+   "ipa": "/kæn juː tɜrn ðə ˈmjuːzɪk daʊn/"
+  },
+  {
+   "en": "We need to find out what happened.",
+   "ar": "لازم نعرف إيه اللي حصل.",
+   "ipa": "/wiː niːd tə faɪnd aʊt wʌt ˈhæpənd/"
+  },
+  {
+   "en": "I can't deal with this right now.",
+   "ar": "مش قادر أتعامل مع ده دلوقتي.",
+   "ipa": "/aɪ kænt diːl wɪð ðɪs raɪt naʊ/"
+  },
+  {
+   "en": "Don't give up, you're almost there.",
+   "ar": "ماتستسلمش، إنت قريب خلاص.",
+   "ipa": "/doʊnt ɡɪv ʌp jʊr ˈɔlmoʊst ðɛr/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I will pick up you.",
+   "right": "I will pick you up.",
+   "why": "لو المفعول ضمير (me/you/him/it)، بييجي في النص."
+  },
+  {
+   "wrong": "Look the kids after.",
+   "right": "Look after the kids.",
+   "why": "look after مش بتتفصل."
+  },
+  {
+   "wrong": "I need to find the answer out.",
+   "right": "I need to find out the answer.",
+   "why": "مع find out الترتيب الطبيعي: find out + الحاجة."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Can you ___ the light? It's very bright.",
+   "options": [
+    "turn off",
+    "turn on",
+    "turn up"
+   ],
+   "answer": 0,
+   "why": "turn off = يقفل."
+  },
+  {
+   "q": "I'll ___ at the airport at seven.",
+   "options": [
+    "pick you up",
+    "pick up you",
+    "up pick you"
+   ],
+   "answer": 0,
+   "why": "الضمير في النص."
+  },
+  {
+   "q": "We need to ___ why the numbers don't match.",
+   "options": [
+    "find out",
+    "find",
+    "look out"
+   ],
+   "answer": 0,
+   "why": "find out = يعرف/يكتشف."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "She looks after her mother.",
+    "She looks her mother after.",
+    "She after looks her mother."
+   ],
+   "answer": 0,
+   "why": "look after مش بتتفصل."
+  },
+  {
+   "q": "Don't ___ , you're almost done.",
+   "options": [
+    "give up",
+    "give away",
+    "give off"
+   ],
+   "answer": 0,
+   "why": "give up = يستسلم."
+  }
+ ],
+ "match": "\\b(pick up|turn off|turn on|find out|deal with|give up|look after|put off|follow up)\\b",
+ "link": true
+}

@@ -1,0 +1,124 @@
+{
+ "id": "questions",
+ "title": "Question forms",
+ "titleAr": "صيغة السؤال",
+ "level": "A1",
+ "icon": "❓",
+ "what": "السؤال في الإنجليزي بيبدأ بكلمة استفهام أو بفعل مساعد، وترتيب الكلام بيتقلب: الفعل المساعد قبل الفاعل.",
+ "when": "لما تسأل: بنحط الفعل المساعد (do / does / did / is / are / can / have) قبل الفاعل. لو فيه كلمة استفهام (what / where / why / how) بتبقى هي أول كلمة.",
+ "patterns": [
+  {
+   "label": "سؤال بنعم أو لا",
+   "form": "Do/Does/Did/Is/Are/Can + الفاعل + الفعل؟",
+   "note": "Do you work here? · Is she ready?"
+  },
+  {
+   "label": "سؤال بكلمة استفهام",
+   "form": "Wh-word + do/does/did + subject + verb",
+   "note": "Where do you work?"
+  },
+  {
+   "label": "مع be",
+   "form": "Are you…? · Where is he?",
+   "note": "be بيتقدم من غير do"
+  }
+ ],
+ "examples": [
+  {
+   "en": "Where do you work?",
+   "ar": "بتشتغل فين؟",
+   "ipa": "/wɛr duː juː wɜrk/"
+  },
+  {
+   "en": "Why did you leave your last job?",
+   "ar": "ليه سيبت شغلك اللي فات؟",
+   "ipa": "/waɪ dɪd juː liːv jər læst dʒɑb/"
+  },
+  {
+   "en": "How much does it cost?",
+   "ar": "بكام ده؟",
+   "ipa": "/haʊ mʌtʃ dʌz ɪt kɔst/"
+  },
+  {
+   "en": "Can you help me, please?",
+   "ar": "تقدر تساعدني لو سمحت؟",
+   "ipa": "/kæn juː hɛlp miː pliːz/"
+  },
+  {
+   "en": "What time is the meeting?",
+   "ar": "الاجتماع الساعة كام؟",
+   "ipa": "/wʌt taɪm ɪz ðə ˈmiːtɪŋ/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "Where you work?",
+   "right": "Where do you work?",
+   "why": "السؤال محتاج فعل مساعد do قبل الفاعل."
+  },
+  {
+   "wrong": "Why you did leave?",
+   "right": "Why did you leave?",
+   "why": "المساعد بييجي قبل الفاعل، والفعل بيرجع أصلي."
+  },
+  {
+   "wrong": "What means this word?",
+   "right": "What does this word mean?",
+   "why": "الترتيب: كلمة سؤال + does + فاعل + فعل أصلي."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "___ you like tea?",
+   "options": [
+    "Do",
+    "Are",
+    "Does"
+   ],
+   "answer": 0,
+   "why": "فعل عادي مع you: Do."
+  },
+  {
+   "q": "Where ___ she live?",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "answer": 0,
+   "why": "مع she: does + فعل أصلي."
+  },
+  {
+   "q": "___ is your birthday?",
+   "options": [
+    "When",
+    "Who",
+    "Why"
+   ],
+   "answer": 0,
+   "why": "السؤال عن وقت = When."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "How much it costs?",
+    "How much does it cost?",
+    "How much cost it?"
+   ],
+   "answer": 1,
+   "why": "does قبل الفاعل، والفعل أصلي."
+  },
+  {
+   "q": "___ you speak French?",
+   "options": [
+    "Can",
+    "Are",
+    "Do can"
+   ],
+   "answer": 0,
+   "why": "القدرة = can + فعل أصلي."
+  }
+ ],
+ "match": "\\b(what|where|when|why|how|who|which)\\b\\s+(do|does|did|is|are|can|have|was|were)\\b",
+ "link": false
+}

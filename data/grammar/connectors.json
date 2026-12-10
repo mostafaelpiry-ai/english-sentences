@@ -1,0 +1,124 @@
+{
+ "id": "connectors",
+ "title": "Connectors",
+ "titleAr": "أدوات الربط",
+ "level": "B1",
+ "icon": "🪢",
+ "what": "أدوات الربط بتوصل الأفكار وبتوضح العلاقة بينهم: سبب، نتيجة، تناقض، إضافة، ترتيب.",
+ "when": "because / since للسبب، so / therefore للنتيجة، but / although / however للتناقض، also / in addition للإضافة، first / then / finally للترتيب.",
+ "patterns": [
+  {
+   "label": "سبب ونتيجة",
+   "form": "because / so",
+   "note": "I was late because the metro stopped."
+  },
+  {
+   "label": "تناقض",
+   "form": "but / although / however",
+   "note": "Although it was late, we continued."
+  },
+  {
+   "label": "إضافة وترتيب",
+   "form": "also / in addition / first / then / finally",
+   "note": "First… Then… Finally…"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I was late because the metro stopped.",
+   "ar": "اتأخرت عشان المترو وقف.",
+   "ipa": "/aɪ wəz leɪt bɪˈkɔz ðə ˈmɛtroʊ stɑpt/"
+  },
+  {
+   "en": "It was raining, so we stayed home.",
+   "ar": "كانت بتشتي، فقعدنا في البيت.",
+   "ipa": "/ɪt wəz ˈreɪnɪŋ soʊ wiː steɪd hoʊm/"
+  },
+  {
+   "en": "Although the job is hard, I like it.",
+   "ar": "مع إن الشغل صعب، أنا بحبه.",
+   "ipa": "/ɔlˈðoʊ ðə dʒɑb ɪz hɑrd aɪ laɪk ɪt/"
+  },
+  {
+   "en": "First, check the numbers. Then, send the report.",
+   "ar": "الأول راجع الأرقام، وبعدين ابعت التقرير.",
+   "ipa": "/fɜrst tʃɛk ðə ˈnʌmbərz ðɛn sɛnd ðə rɪˈpɔrt/"
+  },
+  {
+   "en": "The salary is good. However, the hours are long.",
+   "ar": "المرتب كويس، بس الساعات طويلة.",
+   "ipa": "/ðə ˈsæləri ɪz ɡʊd ˌhaʊˈɛvər ði ˈaʊərz ər lɔŋ/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "Although it was raining, but we went out.",
+   "right": "Although it was raining, we went out.",
+   "why": "although وbut مش بيجوا مع بعض في نفس الجملة."
+  },
+  {
+   "wrong": "Because I was tired, so I slept.",
+   "right": "I was tired, so I slept.",
+   "why": "because مع so مش بيتجمعوا كده. واحد يكفي."
+  },
+  {
+   "wrong": "He is good at English. However he is shy.",
+   "right": "He is good at English. However, he is shy.",
+   "why": "however بعدها فاصلة، وبتيجي في أول الجملة."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "I stayed home ___ I was sick.",
+   "options": [
+    "because",
+    "so",
+    "although"
+   ],
+   "answer": 0,
+   "why": "السبب = because."
+  },
+  {
+   "q": "It was late, ___ we took a taxi.",
+   "options": [
+    "so",
+    "because",
+    "but"
+   ],
+   "answer": 0,
+   "why": "النتيجة = so."
+  },
+  {
+   "q": "___ it was expensive, I bought it.",
+   "options": [
+    "Although",
+    "Because",
+    "So"
+   ],
+   "answer": 0,
+   "why": "التناقض في أول الجملة = Although."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "Although he is young, but he is smart.",
+    "Although he is young, he is smart.",
+    "He is young although but smart."
+   ],
+   "answer": 1,
+   "why": "although لوحدها، من غير but."
+  },
+  {
+   "q": "First, read the question. ___ answer it.",
+   "options": [
+    "Then",
+    "Because",
+    "However"
+   ],
+   "answer": 0,
+   "why": "الترتيب = Then."
+  }
+ ],
+ "match": "\\b(because|although|however|so|therefore|but)\\b",
+ "link": true
+}

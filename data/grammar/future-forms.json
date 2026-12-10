@@ -1,0 +1,124 @@
+{
+ "id": "future-forms",
+ "title": "Future: will / going to / present continuous",
+ "titleAr": "المستقبل: will و going to والمستمر",
+ "level": "A1",
+ "icon": "⏭️",
+ "what": "ثلاث طرق للمستقبل: will للقرار اللحظي، going to للنية اللي قررتها قبل كده، والمضارع المستمر للترتيب المؤكد.",
+ "when": "will: قرار في نفس اللحظة، أو وعد، أو توقع. going to: خطة قررتها قبل كده، أو حاجة الدليل عليها قدامك. المضارع المستمر: موعد متفق عليه مع حد.",
+ "patterns": [
+  {
+   "label": "will",
+   "form": "will + الفعل الأصلي",
+   "note": "I'll call you · it won't work"
+  },
+  {
+   "label": "going to",
+   "form": "am/is/are going to + الفعل الأصلي",
+   "note": "We're going to move"
+  },
+  {
+   "label": "ترتيب مؤكد",
+   "form": "am/is/are + فعل + ing + وقت",
+   "note": "I'm seeing him at four"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I'll call you back.",
+   "ar": "هكلّمك تاني.",
+   "ipa": "/aɪl kɔl juː bæk/"
+  },
+  {
+   "en": "We're going to move next month.",
+   "ar": "إحنا هننقل الشهر الجاي.",
+   "ipa": "/wɪr ˈɡoʊɪŋ tə muːv nɛkst mʌnθ/"
+  },
+  {
+   "en": "She is meeting the client at four.",
+   "ar": "هي قابلة العميل الساعة أربعة.",
+   "ipa": "/ʃiː ɪz ˈmiːtɪŋ ðə ˈklaɪənt ət fɔr/"
+  },
+  {
+   "en": "It's going to rain.",
+   "ar": "الدنيا هتمطر.",
+   "ipa": "/ɪts ˈɡoʊɪŋ tə reɪn/"
+  },
+  {
+   "en": "I won't be late.",
+   "ar": "مش هتأخر.",
+   "ipa": "/aɪ woʊnt biː leɪt/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I will going to travel.",
+   "right": "I'm going to travel.",
+   "why": "will وgoing to مش بيجوا مع بعض. اختار واحد."
+  },
+  {
+   "wrong": "Look at those clouds! It will rain.",
+   "right": "It's going to rain.",
+   "why": "لو فيه دليل قدام عينك، going to أنسب من will."
+  },
+  {
+   "wrong": "I'm go to travel tomorrow.",
+   "right": "I'm going to travel tomorrow.",
+   "why": "التركيب going to، مش go to."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The phone is ringing. I ___ answer it.",
+   "options": [
+    "'ll",
+    "'m going to",
+    "am"
+   ],
+   "answer": 0,
+   "why": "قرار في نفس اللحظة = will."
+  },
+  {
+   "q": "We ___ visit my uncle next Friday. We planned it.",
+   "options": [
+    "are going to",
+    "will",
+    "would"
+   ],
+   "answer": 0,
+   "why": "خطة متقررة قبل كده = going to."
+  },
+  {
+   "q": "I ___ the dentist at 5 tomorrow.",
+   "options": [
+    "'m seeing",
+    "see",
+    "will seen"
+   ],
+   "answer": 0,
+   "why": "موعد متفق عليه = مضارع مستمر."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "She will goes.",
+    "She will go.",
+    "She will going."
+   ],
+   "answer": 1,
+   "why": "بعد will الفعل أصلي."
+  },
+  {
+   "q": "Don't worry, I ___ forget.",
+   "options": [
+    "won't",
+    "don't",
+    "am not"
+   ],
+   "answer": 0,
+   "why": "وعد بالنفي = won't."
+  }
+ ],
+ "match": "\\b(will|won't|going to)\\b",
+ "link": true
+}

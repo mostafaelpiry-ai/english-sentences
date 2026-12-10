@@ -4,6 +4,7 @@
 const LS = {
   fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
   srs: 'eng6k.srs', streak: 'eng6k.streak', interview: 'eng6k.interview',
+  grammar: 'eng6k.grammar',
 };
 
 const state = {
@@ -26,6 +27,7 @@ const state = {
   ivMock: null,          // جلسة المقابلة التجريبية الجارية (في الذاكرة بس)
   ivSetup: { count: 5, seconds: 90 },
   interview: { track: 'general', answers: {}, ready: [], fav: [], sessions: [] },
+  gr: { index: null, lessons: {}, progress: {}, loading: false },
   review: { queue: [], i: 0, revealed: false },
   practice: { mode: 'listen', source: 'review', item: null },
   expanded: new Set(),
@@ -72,12 +74,15 @@ function loadStorage() {
       if (Array.isArray(iv.fav)) state.interview.fav = iv.fav;
       if (Array.isArray(iv.sessions)) state.interview.sessions = iv.sessions;
     }
+    const gr = JSON.parse(localStorage.getItem(LS.grammar) || '{}');
+    if (gr && typeof gr === 'object' && !Array.isArray(gr)) state.gr.progress = gr;
   } catch (e) { /* ignore corrupt storage */ }
 }
 function saveFav() { localStorage.setItem(LS.fav, JSON.stringify([...state.fav])); }
 function saveLearned() { localStorage.setItem(LS.learned, JSON.stringify([...state.learned])); }
 function saveSettings() { localStorage.setItem(LS.settings, JSON.stringify(state.settings)); }
 function saveInterview() { localStorage.setItem(LS.interview, JSON.stringify(state.interview)); }
+function saveGrammar() { localStorage.setItem(LS.grammar, JSON.stringify(state.gr.progress)); }
 
 /* ---------- قسم المقابلات ---------- */
 const IV_TRACKS = [
@@ -278,6 +283,7 @@ async function boot() {
       if (!Array.isArray(state.searchIdx)) state.searchIdx = [];
       state.topicMap = new Map(state.searchIdx.map(r => [r[0], r[1]]));
     } catch (e) { state.searchIdx = []; }
+    await loadGrammarIndex();
   } catch (e) {
     main.innerHTML = '<div class="empty"><span class="big">⚠️</span>مش قادر أحمّل البيانات. اتأكد إن النت شغال وافتح التطبيق تاني.</div>';
     return;
@@ -392,6 +398,7 @@ function render() {
   if (view === 'review') return renderReview();
   if (view === 'practice') return renderPractice();
   if (view === 'interview') return renderInterview(parts.slice(1).join('/'));
+  if (view === 'grammar') return renderGrammar(parts.slice(1));
   if (view === 'install') return renderInstall();
   return renderHome();
 }
@@ -420,6 +427,7 @@ function renderHome() {
     </div>
     <h2 class="sec">المواضيع (${visibleTopics().length})</h2>
     <div class="topics" id="topicGrid">${visibleTopics().map(topicCard).join('')}</div>
+    ${grammarHomeCard()}
     <p class="sticky-note">اضغط على أي موضوع تشوف جمله. علامة ✓ معناها اتعلمتها، والنجمة تحفظها في المفضلة.</p>
   `;
   const s = $('#homeSearch');
@@ -496,7 +504,7 @@ function sentenceCard(s, topicId) {
     <div class="detail" ${open ? '' : 'hidden'}>
       <div class="note"><h4>النطق</h4><p class="ipa" dir="ltr">${esc(s.ipa)}</p></div>
       <div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>
-      <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p></div>
+      <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p>${lessonLinkHTML(s.en)}</div>
       <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
       ${SR ? `<div class="mic-row">
         <button class="mini mic" data-act="mic" aria-label="جرّب نطقك">🎤</button>
@@ -840,7 +848,7 @@ async function renderReview() {
           <p class="${reverse ? 'en-answer' : ''}" dir="${reverse ? 'ltr' : 'rtl'}">${esc(reverse ? s.en : s.ar)}</p></div>
         <div class="note"><h4>النطق</h4><p class="ipa" dir="ltr">${esc(s.ipa)}</p></div>
         <div class="note"><h4>كلمات صعبة</h4><p>${esc(s.pron)}</p></div>
-        <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p></div>
+        <div class="note"><h4>القاعدة</h4><p>${esc(s.grammar)}</p>${lessonLinkHTML(s.en)}</div>
         <div class="note"><h4>امتى تقولها</h4><p>${esc(s.usage)}</p></div>
       </div>
     </article>
@@ -1637,6 +1645,246 @@ function renderInstall() {
   }
 }
 
+/* ---------- دروس النحو ---------- */
+async function loadGrammarIndex() {
+  if (state.gr.index) return state.gr.index;
+  if (!state.gr.loading) {
+    state.gr.loading = true;
+    try {
+      const res = await fetch('data/grammar/index.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error('grammar index');
+      state.gr.index = await res.json();
+    } catch (e) {
+      state.gr.index = { lessons: [], total: 0 };
+    } finally {
+      state.gr.loading = false;
+    }
+  }
+  return state.gr.index;
+}
+async function loadLesson(id) {
+  if (state.gr.lessons[id]) return state.gr.lessons[id];
+  const res = await fetch(`data/grammar/${encodeURIComponent(id)}.json`);
+  if (!res.ok) throw new Error('lesson ' + id);
+  const data = await res.json();
+  state.gr.lessons[id] = data;
+  return data;
+}
+function saveGrammar() { localStorage.setItem(LS.grammar, JSON.stringify(state.gr.progress)); }
+function grDone(id) { const p = state.gr.progress[id]; return !!(p && p.done); }
+function grDoneCount() {
+  const list = (state.gr.index && state.gr.index.lessons) || [];
+  return list.filter(l => grDone(l.id)).length;
+}
+const grRegexCache = new Map();
+function grRegex(src) {
+  if (!src) return null;
+  if (!grRegexCache.has(src)) {
+    let re = null;
+    try { re = new RegExp(src, 'gi'); } catch (e) { re = null; }
+    grRegexCache.set(src, re);
+  }
+  return grRegexCache.get(src);
+}
+// أقرب درس بيوصف الجملة دي — بيستخدم في لينك الدرس جوه ملاحظة القاعدة
+function lessonForSentence(en) {
+  const list = (state.gr.index && state.gr.index.lessons) || [];
+  let best = null, bestN = 0;
+  for (const l of list) {
+    if (l.link === false) continue;
+    const re = grRegex(l.match);
+    if (!re) continue;
+    re.lastIndex = 0;
+    const hits = String(en || '').match(re);
+    const n = hits ? hits.length : 0;
+    if (n > bestN) { bestN = n; best = l; }
+  }
+  return best;
+}
+function lessonLinkHTML(en) {
+  const l = lessonForSentence(en);
+  if (!l) return '';
+  return `<a class="lesson-link" href="#/grammar/${encodeURIComponent(l.id)}">الدرس الكامل: ${esc(l.titleAr)}</a>`;
+}
+function grammarHomeCard() {
+  const list = (state.gr.index && state.gr.index.lessons) || [];
+  if (!list.length) return '';
+  const done = grDoneCount();
+  const next = list.find(l => !grDone(l.id));
+  return `<h2 class="sec">دروس النحو (${done}/${list.length})</h2>
+  <a class="gram-card" href="#/grammar">
+    <span class="gc-icon">📘</span>
+    <span class="gc-body">
+      <span class="gc-title">${next ? 'الدرس الجاي: ' + esc(next.titleAr) : 'خلصت كل الدروس'}</span>
+      <span class="gc-sub">${list.length} درس، من فعل be لحد أدوات الربط · أمثلة بصوت ونطق و5 أسئلة لكل درس</span>
+    </span>
+    <span class="gc-arrow">›</span>
+  </a>`;
+}
+async function renderGrammar(sub) {
+  await loadGrammarIndex();
+  if (sub && sub[0]) return renderLesson(decodeURIComponent(sub[0]));
+  setTab('');
+  const list = (state.gr.index && state.gr.index.lessons) || [];
+  if (!list.length) {
+    setHeader('دروس النحو', '', true);
+    main.innerHTML = '<div class="empty"><span class="big">📘</span>دروس النحو مش متاحة دلوقتي. جرّب تفتح التطبيق تاني.</div>';
+    return;
+  }
+  const done = grDoneCount();
+  setHeader('دروس النحو', `${list.length} درس · خلّصت ${done}`, true);
+  const next = list.find(l => !grDone(l.id)) || list[0];
+  main.innerHTML = `
+    <a class="gram-next" href="#/grammar/${encodeURIComponent(next.id)}">
+      <span class="gn-k">${done ? 'الدرس الجاي' : 'ابدأ من هنا'}</span>
+      <span class="gn-t">${esc(next.titleAr)}</span>
+      <span class="gn-s">${esc(next.what)}</span>
+      <span class="gn-m">الدرس ${next.order} · ${esc(next.level)} <i>›</i></span>
+    </a>
+    <div class="bar gram-bar"><i style="width:${Math.round((done / list.length) * 100)}%"></i></div>
+    <h2 class="sec">المنهج بالترتيب</h2>
+    <div class="gram-list">${list.map(lessonRow).join('')}</div>
+    <p class="sticky-note">كل درس: الشرح، التركيب، أمثلة بصوت ونطق، أخطاء شائعة، و5 أسئلة. تقدّمك بيتحفظ لوحده على الجهاز.</p>`;
+}
+function lessonRow(l) {
+  const p = state.gr.progress[l.id];
+  const done = !!(p && p.done);
+  const score = p && typeof p.best === 'number' ? `${p.best}/${p.total || 5}` : '';
+  return `<a class="gram-item${done ? ' done' : ''}" href="#/grammar/${encodeURIComponent(l.id)}">
+    <span class="gi-num">${done ? '✓' : l.order}</span>
+    <span class="gi-body">
+      <span class="gi-title">${esc(l.titleAr)}</span>
+      <span class="gi-sub">${esc(l.title)} · ${esc(l.level)}</span>
+    </span>
+    <span class="gi-score">${score}</span>
+  </a>`;
+}
+async function renderLesson(id) {
+  let l = null;
+  try { l = await loadLesson(id); } catch (e) { l = null; }
+  if (!l) {
+    setHeader('دروس النحو', '', true);
+    main.innerHTML = '<div class="empty"><span class="big">📘</span>الدرس ده مش موجود. ارجع للمنهج واختار درس تاني.</div>';
+    return;
+  }
+  setTab('');
+  const list = (state.gr.index && state.gr.index.lessons) || [];
+  const idx = list.findIndex(x => x.id === id);
+  const prev = idx > 0 ? list[idx - 1] : null;
+  const next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
+  setHeader(l.titleAr, `${l.title} · ${l.level}`, true);
+  main.innerHTML = `
+    <div class="lesson-hero">
+      <span class="lh-icon">${esc(l.icon || '📘')}</span>
+      <p class="lh-what">${esc(l.what)}</p>
+    </div>
+    <div class="lesson-when"><h4>امتى تستخدمها</h4><p>${esc(l.when)}</p></div>
+    <h2 class="sec">التركيب</h2>
+    <div class="pats">${(l.patterns || []).map(p => `<div class="pat">
+      <span class="pat-label">${esc(p.label)}</span>
+      <span class="pat-form" dir="ltr">${esc(p.form)}</span>
+      <span class="pat-note">${esc(p.note)}</span>
+    </div>`).join('')}</div>
+    <h2 class="sec">أمثلة</h2>
+    <div class="exs">${(l.examples || []).map((e, i) => `<div class="ex">
+      <div class="ex-row">
+        <span class="ex-en" dir="ltr">${esc(e.en)}</span>
+        <button class="mini play" data-ex="${i}" aria-label="اسمع النطق" ${state.englishVoice ? '' : 'disabled'}>🔊</button>
+      </div>
+      <div class="ex-ipa" dir="ltr">${esc(e.ipa)}</div>
+      <div class="ex-ar">${esc(e.ar)}</div>
+    </div>`).join('')}</div>
+    <h2 class="sec">أخطاء شائعة</h2>
+    <div class="mists">${(l.mistakes || []).map(m => `<div class="mist">
+      <div class="mist-wrong" dir="ltr">✗ ${esc(m.wrong)}</div>
+      <div class="mist-right" dir="ltr">✓ ${esc(m.right)}</div>
+      <div class="mist-why">${esc(m.why)}</div>
+    </div>`).join('')}</div>
+    <h2 class="sec">جرّب نفسك · ${(l.quiz || []).length} أسئلة</h2>
+    <div id="quiz"></div>
+    <div id="grRelated"></div>
+    <div class="lesson-nav">
+      ${prev ? `<a class="btn ghost" href="#/grammar/${encodeURIComponent(prev.id)}">‹ ${esc(prev.titleAr)}</a>` : ''}
+      ${next ? `<a class="btn" href="#/grammar/${encodeURIComponent(next.id)}">${esc(next.titleAr)} ›</a>` : ''}
+    </div>`;
+  main.querySelectorAll('.ex .play').forEach(b => {
+    b.onclick = () => speak(l.examples[Number(b.dataset.ex)].en, b);
+  });
+  renderQuiz(l);
+  renderRelated(l);
+}
+let grAnswers = {};   // lessonId -> [index|null] — في الذاكرة بس، مش بيتحفظ
+function renderQuiz(l) {
+  const box = $('#quiz');
+  if (!box) return;
+  const quiz = l.quiz || [];
+  const ans = grAnswers[l.id] || (grAnswers[l.id] = quiz.map(() => null));
+  const answered = ans.filter(a => a !== null).length;
+  const score = ans.reduce((n, a, i) => n + (a === quiz[i].answer ? 1 : 0), 0);
+  box.innerHTML = quiz.map((q, qi) => {
+    const chosen = ans[qi];
+    return `<div class="quiz-q">
+      <p class="q-text" dir="auto"><span class="q-n">${qi + 1}</span>${esc(q.q)}</p>
+      <div class="q-opts">${q.options.map((o, oi) => {
+        let cls = 'opt';
+        if (chosen !== null) {
+          if (oi === q.answer) cls += ' ok';
+          else if (oi === chosen) cls += ' bad';
+        }
+        return `<button class="${cls}" data-q="${qi}" data-o="${oi}" dir="ltr"${chosen !== null ? ' disabled' : ''}>${esc(o)}</button>`;
+      }).join('')}</div>
+      ${chosen !== null ? `<p class="q-why${chosen === q.answer ? ' good' : ' bad-w'}">${chosen === q.answer ? 'صح' : 'اللي بعده'} — ${esc(q.why)}</p>` : ''}
+    </div>`;
+  }).join('') + (answered === quiz.length && answered
+    ? `<div class="quiz-result">
+        <div class="qr-score">${score}/${quiz.length}</div>
+        <p class="qr-msg">${score === quiz.length ? 'كامل، مفيش غلطة.' : score >= Math.ceil(quiz.length * 0.6) ? 'تمام، راجع الغلطات اللي فوق ويثبت.' : 'الدرس ده محتاج قراية تانية. اقرأ الأمثلة تاني وجرّب.'}</p>
+        <button class="btn ghost" id="grRetry">جرّب تاني</button>
+      </div>`
+    : `<p class="hint">جاوب الأسئلة وهتلاقي نتيجتك هنا.</p>`);
+  box.querySelectorAll('.opt').forEach(b => {
+    b.onclick = () => {
+      const qi = Number(b.dataset.q), oi = Number(b.dataset.o);
+      if (ans[qi] !== null) return;
+      ans[qi] = oi;
+      if (ans.every(a => a !== null)) {
+        const final = ans.reduce((n, a, i) => n + (a === quiz[i].answer ? 1 : 0), 0);
+        const prev = state.gr.progress[l.id] || {};
+        state.gr.progress[l.id] = {
+          done: true,
+          best: Math.max(prev.best || 0, final),
+          total: quiz.length,
+          at: new Date().toISOString().slice(0, 10),
+        };
+        saveGrammar();
+      }
+      renderQuiz(l);
+    };
+  });
+  const retry = $('#grRetry');
+  if (retry) retry.onclick = () => { grAnswers[l.id] = quiz.map(() => null); renderQuiz(l); };
+}
+async function renderRelated(l) {
+  const box = $('#grRelated');
+  if (!box || !l.match) return;
+  const re = grRegex(l.match);
+  if (!re) return;
+  const rows = (state.searchIdx || []).filter(r => {
+    re.lastIndex = 0;
+    return re.test(String(r[2] || ''));
+  }).slice(0, 5);
+  if (!rows.length) return;
+  await ensureTopicsFor(rows.map(r => r[1]));
+  const items = rows.map(r => findSentence(r[0])).filter(Boolean);
+  if (!items.length || !$('#grRelated')) return;
+  $('#grRelated').innerHTML = `<h2 class="sec">جمل من التطبيق فيها القاعدة دي</h2>
+    <div class="rel-list">${items.map(s => `<div class="rel-item">
+      <div class="rel-en" dir="ltr">${esc(s.en)}</div>
+      <div class="rel-ar">${esc(s.ar)}</div>
+      <a class="rel-go" href="#/topic/${encodeURIComponent(s.topic)}">الموضوع: ${esc(topicTitle(s.topic) || s.topic)}</a>
+    </div>`).join('')}</div>`;
+}
+
 /* ---------- تصدير واستيراد التقدّم ---------- */
 let importData = null;
 
@@ -1650,6 +1898,7 @@ function exportProgress() {
     settings: state.settings,
     streak: state.streak || {},
     interview: state.interview,
+    grammar: state.gr.progress || {},
   };
 }
 function downloadProgress() {
@@ -1672,6 +1921,7 @@ function checkImportShape(d) {
   if (d.settings !== undefined && (typeof d.settings !== 'object' || d.settings === null)) return 'الملف فيه جزء الإعدادات بشكل غلط.';
   if (d.streak !== undefined && (typeof d.streak !== 'object' || d.streak === null)) return 'الملف فيه جزء السلسلة بشكل غلط.';
   if (d.interview !== undefined && (typeof d.interview !== 'object' || d.interview === null || Array.isArray(d.interview))) return 'الملف فيه جزء المقابلات بشكل غلط.';
+  if (d.grammar !== undefined && (typeof d.grammar !== 'object' || d.grammar === null || Array.isArray(d.grammar))) return 'الملف فيه جزء دروس النحو بشكل غلط.';
   return '';
 }
 function applyImport(d, mode) {
@@ -1731,6 +1981,20 @@ function applyImport(d, mode) {
     }
     saveInterview();
   }
+  const gr = d.grammar;
+  if (gr && typeof gr === 'object' && !Array.isArray(gr)) {
+    if (mode === 'replace') state.gr.progress = { ...gr };
+    else for (const [lid, p] of Object.entries(gr)) {
+      if (!p || typeof p !== 'object') continue;
+      const cur = state.gr.progress[lid] || {};
+      state.gr.progress[lid] = {
+        ...cur, ...p,
+        done: !!(p.done || cur.done),
+        best: Math.max(cur.best || 0, p.best || 0),
+      };
+    }
+    saveGrammar();
+  }
   saveFav(); saveLearned();
   if (typeof saveSrs === 'function') saveSrs();
   if (typeof saveStreak === 'function') saveStreak();
@@ -1753,6 +2017,7 @@ function wireImport() {
     $('#importInfo').textContent =
       `الملف فيه ${parsed.fav.length} مفضلة و${parsed.learned.length} جملة متعلمة` +
       (parsed.interview ? ` و${Object.keys(parsed.interview.answers || {}).length} إجابة مقابلة` : '') +
+      (parsed.grammar ? ` و${Object.keys(parsed.grammar).length} درس نحو` : '') +
       (parsed.exportedAt ? ` · اتصدّر في ${new Date(parsed.exportedAt).toLocaleDateString('ar-EG')}` : '');
     $('#importSheet').hidden = false;
   };
@@ -1966,8 +2231,8 @@ function wireSettings() {
     saveSettings();
   };
   $('#resetProgress').onclick = () => {
-    if (!confirm('هتمسح كل علامات «اتعلمتها» والمفضلة. متأكد؟')) return;
-    state.learned.clear(); state.fav.clear(); saveLearned(); saveFav();
+    if (!confirm('هتمسح كل علامات «اتعلمتها» والمفضلة وتقدّم دروس النحو. متأكد؟')) return;
+    state.learned.clear(); state.fav.clear(); state.gr.progress = {}; saveGrammar(); saveLearned(); saveFav();
     $('#settingsSheet').hidden = true;
     render();
   };

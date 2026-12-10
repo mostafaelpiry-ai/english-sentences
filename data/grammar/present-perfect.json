@@ -1,0 +1,129 @@
+{
+ "id": "present-perfect",
+ "title": "Present perfect",
+ "titleAr": "المضارع التام",
+ "level": "A2",
+ "icon": "🔗",
+ "what": "المضارع التام بيربط الماضي بالحاضر: حاجة حصلت ومش مهم امتى بالظبط، أو بدأت في الماضي ولسه مستمرة.",
+ "when": "مع ever / never / just / already / yet / for / since. مش بنستخدمه مع وقت محدد زي yesterday — الوقت المحدد بيروح للماضي البسيط.",
+ "patterns": [
+  {
+   "label": "إثبات",
+   "form": "have / has + التصريف التالت (V3)",
+   "note": "I have finished · she has finished"
+  },
+  {
+   "label": "نفي",
+   "form": "haven't / hasn't + V3",
+   "note": "I haven't finished"
+  },
+  {
+   "label": "سؤال",
+   "form": "Have / Has + الفاعل + V3؟",
+   "note": "Have you finished?"
+  },
+  {
+   "label": "for / since",
+   "form": "for + مدة · since + نقطة بداية",
+   "note": "for three years · since 2020"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I have finished the report.",
+   "ar": "خلصت التقرير (وخلاص).",
+   "ipa": "/aɪ həv ˈfɪnɪʃt ðə rɪˈpɔrt/"
+  },
+  {
+   "en": "She has never been to London.",
+   "ar": "هي عمرها ما راحت لندن.",
+   "ipa": "/ʃiː həz ˈnɛvər bɪn tə ˈlʌndən/"
+  },
+  {
+   "en": "Have you eaten yet?",
+   "ar": "أكلت لسه؟",
+   "ipa": "/həv juː ˈiːtən jɛt/"
+  },
+  {
+   "en": "We've lived here for five years.",
+   "ar": "إحنا ساكنين هنا من خمس سنين.",
+   "ipa": "/wɪv lɪvd hɪr fər faɪv jɪrz/"
+  },
+  {
+   "en": "He has just left.",
+   "ar": "هو لسه ماشي دلوقتي.",
+   "ipa": "/hiː həz dʒʌst lɛft/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I have seen him yesterday.",
+   "right": "I saw him yesterday.",
+   "why": "مع وقت محدد (yesterday) بنستخدم الماضي البسيط."
+  },
+  {
+   "wrong": "She have finished.",
+   "right": "She has finished.",
+   "why": "مع she/it بنستخدم has."
+  },
+  {
+   "wrong": "I am living here since 2020.",
+   "right": "I have lived here since 2020.",
+   "why": "حاجة بدأت في الماضي ولسه مستمرة = مضارع تام، مش مستمر."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "I ___ my keys, so I can't open the door.",
+   "options": [
+    "have lost",
+    "lose",
+    "losing"
+   ],
+   "answer": 0,
+   "why": "النتيجة موجودة دلوقتي، فالمضارع التام."
+  },
+  {
+   "q": "She ___ in Cairo since 2019.",
+   "options": [
+    "has lived",
+    "lives",
+    "lived"
+   ],
+   "answer": 0,
+   "why": "since + نقطة بداية = مضارع تام."
+  },
+  {
+   "q": "___ you ever been to Dubai?",
+   "options": [
+    "Have",
+    "Did",
+    "Are"
+   ],
+   "answer": 0,
+   "why": "ever مع التجارب = Have you ever…"
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "I have finished it yesterday.",
+    "I finished it yesterday.",
+    "I have finish it."
+   ],
+   "answer": 1,
+   "why": "yesterday مع الماضي البسيط."
+  },
+  {
+   "q": "They ___ arrived yet.",
+   "options": [
+    "haven't",
+    "didn't",
+    "don't"
+   ],
+   "answer": 0,
+   "why": "yet بتجي مع المضارع التام المنفي."
+  }
+ ],
+ "match": "\\b(have|has|haven't|hasn't)\\s+\\w+",
+ "link": true
+}

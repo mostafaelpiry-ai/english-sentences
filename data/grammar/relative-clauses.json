@@ -1,0 +1,124 @@
+{
+ "id": "relative-clauses",
+ "title": "Relative clauses",
+ "titleAr": "جمل الوصل",
+ "level": "B1",
+ "icon": "🔗",
+ "what": "جمل الوصل بتوصف الاسم من غير ما تعمل جملة جديدة: «الراجل اللي كلمك» بدل «الراجل. هو كلمك».",
+ "when": "who للناس، which / that للأشياء، where للمكان، whose للملكية. that بتحل محل who/which في الكلام العادي.",
+ "patterns": [
+  {
+   "label": "للناس",
+   "form": "الشخص + who / that + جملة",
+   "note": "the man who called"
+  },
+  {
+   "label": "للأشياء",
+   "form": "الشيء + which / that + جملة",
+   "note": "the report that you sent"
+  },
+  {
+   "label": "مكان وملكية",
+   "form": "where / whose",
+   "note": "the city where I was born · the man whose car"
+  }
+ ],
+ "examples": [
+  {
+   "en": "The man who called you is my manager.",
+   "ar": "الراجل اللي كلمك هو مديري.",
+   "ipa": "/ðə mæn huː kɔld juː ɪz maɪ ˈmænɪdʒər/"
+  },
+  {
+   "en": "This is the report that I sent.",
+   "ar": "ده التقرير اللي بعتّه.",
+   "ipa": "/ðɪs ɪz ðə rɪˈpɔrt ðæt aɪ sɛnt/"
+  },
+  {
+   "en": "She works in a company which makes software.",
+   "ar": "هي بتشتغل في شركة بتعمل برامج.",
+   "ipa": "/ʃiː wɜrks ɪn ə ˈkʌmpəni wɪtʃ meɪks ˈsɔftwɛr/"
+  },
+  {
+   "en": "That's the café where we met.",
+   "ar": "ده الكافيه اللي اتقابلنا فيه.",
+   "ipa": "/ðæts ðə kæˈfeɪ wɛr wiː mɛt/"
+  },
+  {
+   "en": "I have a friend whose father is an accountant.",
+   "ar": "عندي صاحب أبوه محاسب.",
+   "ipa": "/aɪ hæv ə frɛnd huːz ˈfɑðər ɪz ən əˈkaʊntənt/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "The man which called me was angry.",
+   "right": "The man who called me was angry.",
+   "why": "للعاقل بنستخدم who، مش which."
+  },
+  {
+   "wrong": "The report who you sent is late.",
+   "right": "The report that you sent is late.",
+   "why": "لغير العاقل: that / which."
+  },
+  {
+   "wrong": "This is the man who he helped me.",
+   "right": "This is the man who helped me.",
+   "why": "مش بنكرر الفاعل بعد who."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The girl ___ won the prize is my sister.",
+   "options": [
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": 0,
+   "why": "بنت عاقلة: who."
+  },
+  {
+   "q": "This is the book ___ I told you about.",
+   "options": [
+    "that",
+    "who",
+    "whose"
+   ],
+   "answer": 0,
+   "why": "كتاب = شيء: that."
+  },
+  {
+   "q": "The house ___ we live is old.",
+   "options": [
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": 0,
+   "why": "مكان: where."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "The man which is talking is my boss.",
+    "The man who is talking is my boss.",
+    "The man who he is talking is my boss."
+   ],
+   "answer": 1,
+   "why": "who + فعل، من غير ضمير زيادة."
+  },
+  {
+   "q": "I know a boy ___ father works here.",
+   "options": [
+    "whose",
+    "who",
+    "which"
+   ],
+   "answer": 0,
+   "why": "الملكية: whose."
+  }
+ ],
+ "match": "\\b(who|which|whose|where|that)\\s+\\w+",
+ "link": true
+}

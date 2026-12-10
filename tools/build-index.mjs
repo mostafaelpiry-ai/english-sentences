@@ -80,3 +80,43 @@ writeFileSync(join(ivDir, 'index.json'), JSON.stringify({
   categories: ivCats,
 }, null, 2) + '\n');
 console.log(`interview/index.json: ${ivCats.length} categories, ${ivTotal} items`);
+
+// فهرس دروس النحو: الترتيب هو ترتيب المنهج
+const GRAMMAR_ORDER = [
+  'verb-to-be', 'present-simple', 'present-continuous', 'past-simple', 'past-continuous',
+  'present-perfect', 'past-perfect', 'future-forms', 'questions', 'negatives', 'articles',
+  'countable-uncountable', 'prepositions', 'comparatives-superlatives', 'modals',
+  'conditionals', 'passive', 'relative-clauses', 'reported-speech', 'gerunds-infinitives',
+  'phrasal-verbs', 'adverbs', 'connectors',
+];
+const gDir = join(dataDir, 'grammar');
+const gFiles = readdirSync(gDir).filter(f => f.endsWith('.json') && f !== 'index.json');
+const gById = new Map();
+for (const file of gFiles) {
+  const l = JSON.parse(readFileSync(join(gDir, file), 'utf8'));
+  gById.set(l.id, l);
+}
+const gLessons = [];
+for (const id of GRAMMAR_ORDER) {
+  const l = gById.get(id);
+  if (!l) continue;
+  gLessons.push({
+    id: l.id, title: l.title, titleAr: l.titleAr, level: l.level, icon: l.icon || '📘',
+    what: l.what, file: `data/grammar/${l.id}.json`,
+    examples: (l.examples || []).length, quiz: (l.quiz || []).length,
+    match: l.match || '', link: l.link !== false,
+  });
+}
+// أي درس موجود ومش في ترتيب المنهج بيتحط في الآخر بدل ما يختفي
+for (const [id, l] of gById) {
+  if (GRAMMAR_ORDER.includes(id)) continue;
+  gLessons.push({
+    id: l.id, title: l.title, titleAr: l.titleAr, level: l.level, icon: l.icon || '📘',
+    what: l.what, file: `data/grammar/${l.id}.json`,
+    examples: (l.examples || []).length, quiz: (l.quiz || []).length,
+    match: l.match || '', link: l.link !== false,
+  });
+}
+gLessons.forEach((l, i) => { l.order = i + 1; });
+writeFileSync(join(gDir, 'index.json'), JSON.stringify({ version: 1, total: gLessons.length, lessons: gLessons }, null, 2) + '\n');
+console.log(`grammar/index.json: ${gLessons.length} lessons`);

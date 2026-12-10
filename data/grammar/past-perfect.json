@@ -1,0 +1,124 @@
+{
+ "id": "past-perfect",
+ "title": "Past perfect",
+ "titleAr": "الماضي التام",
+ "level": "B1",
+ "icon": "⏮️",
+ "what": "الماضي التام بيحكي عن حاجة حصلت قبل حاجة تانية في الماضي.",
+ "when": "لما ترتّب حدثين في الماضي: الأقدم بـ had + V3، واللي بعده ماضي بسيط. مع before / after / by the time / already.",
+ "patterns": [
+  {
+   "label": "إثبات",
+   "form": "had + V3",
+   "note": "had left · had finished"
+  },
+  {
+   "label": "نفي",
+   "form": "hadn't + V3",
+   "note": "hadn't slept"
+  },
+  {
+   "label": "سؤال",
+   "form": "Had + الفاعل + V3؟",
+   "note": "Had you met him before?"
+  }
+ ],
+ "examples": [
+  {
+   "en": "The train had left before we arrived.",
+   "ar": "القطر كان مشي قبل ما نوصل.",
+   "ipa": "/ðə treɪn həd lɛft bɪˈfɔr wiː əˈraɪvd/"
+  },
+  {
+   "en": "I had never seen the sea before that day.",
+   "ar": "عمري ما شفت البحر قبل اليوم ده.",
+   "ipa": "/aɪ həd ˈnɛvər siːn ðə siː bɪˈfɔr ðæt deɪ/"
+  },
+  {
+   "en": "She had finished work by six.",
+   "ar": "هي كانت خلصت الشغل قبل ستة.",
+   "ipa": "/ʃiː həd ˈfɪnɪʃt wɜrk baɪ sɪks/"
+  },
+  {
+   "en": "Had you met him before?",
+   "ar": "كنت قابلته قبل كده؟",
+   "ipa": "/həd juː mɛt hɪm bɪˈfɔr/"
+  },
+  {
+   "en": "He was tired because he hadn't slept.",
+   "ar": "كان تعبان عشان مكانش نام.",
+   "ipa": "/hiː wəz ˈtaɪərd bɪˈkɔz hiː ˈhædənt slɛpt/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "When I arrived, he already left.",
+   "right": "When I arrived, he had already left.",
+   "why": "الحدث الأقدم ياخد had، وإلا الترتيب بيبقى ملخبط."
+  },
+  {
+   "wrong": "I had went.",
+   "right": "I had gone.",
+   "why": "بعد had بنستخدم التصريف التالت: gone مش went."
+  },
+  {
+   "wrong": "After I had ate, I went out.",
+   "right": "After I had eaten, I went out.",
+   "why": "نفس القاعدة: التصريف التالت eaten."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The film ___ when we got there.",
+   "options": [
+    "had started",
+    "has started",
+    "starts"
+   ],
+   "answer": 0,
+   "why": "الفيلم بدأ قبل ما نوصل = had started."
+  },
+  {
+   "q": "She ___ the email before the meeting.",
+   "options": [
+    "had sent",
+    "has sent",
+    "sends"
+   ],
+   "answer": 0,
+   "why": "حاجة حصلت قبل حاجة تانية في الماضي = had + V3."
+  },
+  {
+   "q": "I ___ him before that night.",
+   "options": [
+    "hadn't met",
+    "didn't met",
+    "haven't met"
+   ],
+   "answer": 0,
+   "why": "نفي الماضي التام: hadn't + V3."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "He had went home.",
+    "He had gone home.",
+    "He has went home."
+   ],
+   "answer": 1,
+   "why": "بعد had بنستخدم التصريف التالت gone، مش went."
+  },
+  {
+   "q": "By the time I called, they ___ .",
+   "options": [
+    "had left",
+    "have left",
+    "leave"
+   ],
+   "answer": 0,
+   "why": "by the time + ماضي = حاجة خلصت قبله: had left."
+  }
+ ],
+ "match": "\\bhad\\s+\\w+",
+ "link": true
+}

@@ -1,0 +1,124 @@
+{
+ "id": "prepositions",
+ "title": "Prepositions of time and place",
+ "titleAr": "حروف الجر: الوقت والمكان",
+ "level": "A1",
+ "icon": "📍",
+ "what": "حروف الجر بتحدد الوقت والمكان: in / on / at، وفوق وتحت وجنب.",
+ "when": "at للساعة والنقطة المحددة، on لليوم والتاريخ، in للشهر والسنة والفترة الطويلة. في المكان: in جوه، on على سطح، at نقطة معينة.",
+ "patterns": [
+  {
+   "label": "وقت",
+   "form": "at 7 o'clock · on Monday · in July / in 2026",
+   "note": "at → on → in: من الأصغر للأكبر"
+  },
+  {
+   "label": "تركيبات ثابتة",
+   "form": "at night · in the morning · on Friday morning",
+   "note": "بحفظها زي ما هي"
+  },
+  {
+   "label": "مكان",
+   "form": "in the room · on the table · at the bus stop",
+   "note": "in جوه · on على · at نقطة"
+  }
+ ],
+ "examples": [
+  {
+   "en": "The meeting is at nine on Monday.",
+   "ar": "الاجتماع الساعة تسعة يوم الاثنين.",
+   "ipa": "/ðə ˈmiːtɪŋ ɪz ət naɪn ɑn ˈmʌndeɪ/"
+  },
+  {
+   "en": "I was born in April.",
+   "ar": "أنا اتولدت في أبريل.",
+   "ipa": "/aɪ wəz bɔrn ɪn ˈeɪprəl/"
+  },
+  {
+   "en": "Your keys are on the table.",
+   "ar": "مفاتيحك على الترابيزة.",
+   "ipa": "/jər kiz ər ɑn ðə ˈteɪbəl/"
+  },
+  {
+   "en": "I'll wait for you at the bus stop.",
+   "ar": "هستناك عند موقف الأتوبيس.",
+   "ipa": "/aɪl weɪt fər juː ət ðə bʌs stɑp/"
+  },
+  {
+   "en": "She works in a small office.",
+   "ar": "هي بتشتغل في مكتب صغير.",
+   "ipa": "/ʃiː wɜrks ɪn ə smɔl ˈɔfɪs/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I will see you in Monday.",
+   "right": "I will see you on Monday.",
+   "why": "الأيام بتاخد on."
+  },
+  {
+   "wrong": "The meeting is in 9 o'clock.",
+   "right": "The meeting is at 9 o'clock.",
+   "why": "الساعة بتاخد at."
+  },
+  {
+   "wrong": "He is in the bus.",
+   "right": "He is on the bus.",
+   "why": "المواصلات بتاخد on: on the bus, on the train."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The class starts ___ 8 o'clock.",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": 0,
+   "why": "الساعة بتاخد at."
+  },
+  {
+   "q": "My birthday is ___ May.",
+   "options": [
+    "in",
+    "on",
+    "at"
+   ],
+   "answer": 0,
+   "why": "الشهر بياخد in."
+  },
+  {
+   "q": "The book is ___ the table.",
+   "options": [
+    "on",
+    "in",
+    "at"
+   ],
+   "answer": 0,
+   "why": "على سطح = on."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "I will call you in Friday.",
+    "I will call you on Friday.",
+    "I will call you at Friday."
+   ],
+   "answer": 1,
+   "why": "اليوم بياخد on."
+  },
+  {
+   "q": "She is waiting ___ the airport.",
+   "options": [
+    "at",
+    "on",
+    "of"
+   ],
+   "answer": 0,
+   "why": "نقطة معينة = at the airport."
+  }
+ ],
+ "match": "\\b(in|on|at)\\s+(the\\s+)?\\w+",
+ "link": true
+}

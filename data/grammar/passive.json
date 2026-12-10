@@ -1,0 +1,129 @@
+{
+ "id": "passive",
+ "title": "Passive voice",
+ "titleAr": "المبني للمجهول",
+ "level": "B1",
+ "icon": "🔄",
+ "what": "المبني للمجهول بيحوّل التركيز من اللي عمل الحاجة للحاجة نفسها: «التقرير اتكتب» مش «فلان كتب التقرير».",
+ "when": "لما اللي عمل الحاجة مش مهم أو مش معروف، أو لما الحاجة نفسها تكون الأهم. التركيب: be في نفس زمن الجملة + التصريف التالت.",
+ "patterns": [
+  {
+   "label": "مضارع بسيط",
+   "form": "am / is / are + V3",
+   "note": "The report is checked daily."
+  },
+  {
+   "label": "ماضي بسيط",
+   "form": "was / were + V3",
+   "note": "The email was sent."
+  },
+  {
+   "label": "مضارع تام",
+   "form": "has / have been + V3",
+   "note": "The problem has been fixed."
+  },
+  {
+   "label": "لو اللي عملها مهم",
+   "form": "by + الشخص",
+   "note": "written by the manager"
+  }
+ ],
+ "examples": [
+  {
+   "en": "The report is checked every week.",
+   "ar": "التقرير بيتراجع كل أسبوع.",
+   "ipa": "/ðə rɪˈpɔrt ɪz tʃɛkt ˈɛvri wiːk/"
+  },
+  {
+   "en": "The invoice was sent yesterday.",
+   "ar": "الفاتورة اتبعتت امبارح.",
+   "ipa": "/ði ˈɪnvɔɪs wəz sɛnt ˈjɛstərdeɪ/"
+  },
+  {
+   "en": "English is spoken all over the world.",
+   "ar": "الإنجليزي بيتكلم في كل حتة في العالم.",
+   "ipa": "/ˈɪŋɡlɪʃ ɪz ˈspoʊkən ɔl ˈoʊvər ðə wɜrld/"
+  },
+  {
+   "en": "The problem has been fixed.",
+   "ar": "المشكلة اتحلت.",
+   "ipa": "/ðə ˈprɑbləm həz bɪn fɪkst/"
+  },
+  {
+   "en": "This file was created by the manager.",
+   "ar": "الملف ده اتعمل بواسطة المدير.",
+   "ipa": "/ðɪs faɪl wəz kriˈeɪtɪd baɪ ðə ˈmænɪdʒər/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "The report was wrote.",
+   "right": "The report was written.",
+   "why": "بعد be بنستخدم التصريف التالت: written."
+  },
+  {
+   "wrong": "The invoice sent yesterday.",
+   "right": "The invoice was sent yesterday.",
+   "why": "المجهول محتاج be قبل V3، وإلا الجملة ناقصة."
+  },
+  {
+   "wrong": "It was happened last night.",
+   "right": "It happened last night.",
+   "why": "happen مفيش وراها مفعول، فمش بتتحول لمجهول."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The email ___ yesterday.",
+   "options": [
+    "was sent",
+    "sent",
+    "was send"
+   ],
+   "answer": 0,
+   "why": "مجهول في الماضي: was + V3."
+  },
+  {
+   "q": "Rice ___ in Egypt.",
+   "options": [
+    "is grown",
+    "grows",
+    "is grow"
+   ],
+   "answer": 0,
+   "why": "مجهول في المضارع: is + V3 (grown)."
+  },
+  {
+   "q": "The window ___ .",
+   "options": [
+    "has been broken",
+    "has broke",
+    "is break"
+   ],
+   "answer": 0,
+   "why": "مضارع تام مجهول: has been + V3."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "The car was stole.",
+    "The car was stolen.",
+    "The car stolen."
+   ],
+   "answer": 1,
+   "why": "steal تصريفها التالت stolen، مش stole."
+  },
+  {
+   "q": "This song ___ by a famous singer.",
+   "options": [
+    "was written",
+    "wrote",
+    "was wrote"
+   ],
+   "answer": 0,
+   "why": "write تصريفها التالت written، مش wrote."
+  }
+ ],
+ "match": "\\b(is|are|was|were|been)\\s+\\w+(ed|en|t|wn|ne)\\b",
+ "link": true
+}

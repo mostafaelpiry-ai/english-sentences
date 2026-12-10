@@ -1,0 +1,124 @@
+{
+ "id": "past-continuous",
+ "title": "Past continuous",
+ "titleAr": "الماضي المستمر",
+ "level": "A2",
+ "icon": "🎬",
+ "what": "الماضي المستمر لحاجة كانت شغالة في وقت معيّن في الماضي، وبينفع نحكي بيه إن حاجة قطعتها.",
+ "when": "لوصف المشهد أو الحاجة اللي كانت مستمرة: was/were + ing. مع when + ماضي بسيط بيبقى الحدث اللي قطع الحكاية.",
+ "patterns": [
+  {
+   "label": "إثبات",
+   "form": "was / were + فعل + ing",
+   "note": "I was working · they were working"
+  },
+  {
+   "label": "مع المقاطعة",
+   "form": "I was …ing when he called.",
+   "note": "اللي كان شغال = مستمر، اللي قطع = ماضي بسيط"
+  },
+  {
+   "label": "نفي وسؤال",
+   "form": "wasn't / weren't · Was he …ing?",
+   "note": "Were you sleeping?"
+  }
+ ],
+ "examples": [
+  {
+   "en": "I was studying when you called.",
+   "ar": "كنت بذاكر لما اتصلت.",
+   "ipa": "/aɪ wəz ˈstʌdiɪŋ wɛn juː kɔld/"
+  },
+  {
+   "en": "They were waiting outside.",
+   "ar": "كانوا مستنيين برّه.",
+   "ipa": "/ðeɪ wər ˈweɪtɪŋ ˌaʊtˈsaɪd/"
+  },
+  {
+   "en": "She wasn't listening.",
+   "ar": "هي مكانتش بتسمع.",
+   "ipa": "/ʃiː ˈwʌzənt ˈlɪsənɪŋ/"
+  },
+  {
+   "en": "What were you doing at ten?",
+   "ar": "كنت بتعمل إيه الساعة عشرة؟",
+   "ipa": "/wʌt wər juː ˈduːɪŋ ət tɛn/"
+  },
+  {
+   "en": "It was raining all night.",
+   "ar": "كانت بتشتي طول الليل.",
+   "ipa": "/ɪt wəz ˈreɪnɪŋ ɔl naɪt/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "I was study.",
+   "right": "I was studying.",
+   "why": "الماضي المستمر محتاج ing على الفعل."
+  },
+  {
+   "wrong": "They was playing.",
+   "right": "They were playing.",
+   "why": "مع they/we/you بنستخدم were."
+  },
+  {
+   "wrong": "When she was arriving, I cooked.",
+   "right": "When she arrived, I was cooking.",
+   "why": "الحاجة اللي قطعت الحكاية بتيجي ماضي بسيط، واللي كانت شغالة بتيجي مستمر."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "I ___ dinner when he arrived.",
+   "options": [
+    "was cooking",
+    "cooked",
+    "cook"
+   ],
+   "answer": 0,
+   "why": "كنت في وسط الطبخ لما وصل: مستمر."
+  },
+  {
+   "q": "They ___ football at five.",
+   "options": [
+    "were playing",
+    "was playing",
+    "played"
+   ],
+   "answer": 0,
+   "why": "مع they بنستخدم were + ing."
+  },
+  {
+   "q": "She ___ when the phone rang.",
+   "options": [
+    "was sleeping",
+    "slept",
+    "sleeps"
+   ],
+   "answer": 0,
+   "why": "اللي كان شغال وقت الرنة = مستمر."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "We was talking.",
+    "We were talking.",
+    "We talking."
+   ],
+   "answer": 1,
+   "why": "مع we: were."
+  },
+  {
+   "q": "It ___ when we left.",
+   "options": [
+    "was raining",
+    "rained",
+    "rains"
+   ],
+   "answer": 0,
+   "why": "المشهد اللي كان شغال = مستمر."
+  }
+ ],
+ "match": "\\b(was|were)\\s+\\w+ing\\b",
+ "link": true
+}

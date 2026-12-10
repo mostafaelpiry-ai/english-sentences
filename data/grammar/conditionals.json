@@ -1,0 +1,129 @@
+{
+ "id": "conditionals",
+ "title": "Conditionals 0-3",
+ "titleAr": "الجمل الشرطية 0-3",
+ "level": "B1",
+ "icon": "🔀",
+ "what": "الجمل الشرطية أربع أنواع، وكل نوع بيقول مدى واقعية الشرط: حقيقة، أو احتمال، أو خيال في الحاضر، أو كلام على الماضي.",
+ "when": "0: if + مضارع, مضارع (حقايق). 1: if + مضارع, will (احتمال حقيقي). 2: if + ماضي بسيط, would (خيال في الحاضر). 3: if + had + V3, would have + V3 (كلام على اللي فات).",
+ "patterns": [
+  {
+   "label": "صفر: حقيقة",
+   "form": "If + مضارع, مضارع",
+   "note": "If you heat water, it boils."
+  },
+  {
+   "label": "أول: احتمال حقيقي",
+   "form": "If + مضارع, will + فعل",
+   "note": "If it rains, I'll stay home."
+  },
+  {
+   "label": "تاني: خيال في الحاضر",
+   "form": "If + ماضي بسيط, would + فعل",
+   "note": "If I had time, I would travel."
+  },
+  {
+   "label": "تالت: كلام على الماضي",
+   "form": "If + had + V3, would have + V3",
+   "note": "If I had studied, I would have passed."
+  }
+ ],
+ "examples": [
+  {
+   "en": "If you press this button, the machine stops.",
+   "ar": "لو ضغطت الزرار ده، الماكينة تقف.",
+   "ipa": "/ɪf juː prɛs ðɪs ˈbʌtən ðə məˈʃiːn stɑps/"
+  },
+  {
+   "en": "If I get the job, I'll call you.",
+   "ar": "لو أخدت الوظيفة، هكلّمك.",
+   "ipa": "/ɪf aɪ ɡɛt ðə dʒɑb aɪl kɔl juː/"
+  },
+  {
+   "en": "If I had more time, I would study more.",
+   "ar": "لو كان عندي وقت أكتر، كنت ذاكرت أكتر.",
+   "ipa": "/ɪf aɪ hæd mɔr taɪm aɪ wʊd ˈstʌdi mɔr/"
+  },
+  {
+   "en": "If you had told me, I would have helped.",
+   "ar": "لو كنت قلتلي، كنت ساعدتك.",
+   "ipa": "/ɪf juː hæd toʊld miː aɪ wʊd həv hɛlpt/"
+  },
+  {
+   "en": "If I were you, I would ask for a raise.",
+   "ar": "لو كنت مكانك، كنت طلبت زيادة.",
+   "ipa": "/ɪf aɪ wər juː aɪ wʊd æsk fər ə reɪz/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "If it will rain, I will stay home.",
+   "right": "If it rains, I'll stay home.",
+   "why": "بعد if بنستخدم مضارع، مش will."
+  },
+  {
+   "wrong": "If I would have known, I would have come.",
+   "right": "If I had known, I would have come.",
+   "why": "الشرط التالت بيبدأ بـ had + V3، مش would have."
+  },
+  {
+   "wrong": "If I will be rich, I will travel.",
+   "right": "If I were rich, I would travel.",
+   "why": "الخيال في الحاضر: if + ماضي بسيط, would + فعل."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "If you heat ice, it ___ .",
+   "options": [
+    "melts",
+    "will melt",
+    "melted"
+   ],
+   "answer": 0,
+   "why": "حقيقة علمية = شرط صفر: مضارع في الجزئين."
+  },
+  {
+   "q": "If I ___ you, I would apologize.",
+   "options": [
+    "were",
+    "am",
+    "will be"
+   ],
+   "answer": 0,
+   "why": "النصيحة الخيالية: If I were you."
+  },
+  {
+   "q": "If it rains, we ___ at home.",
+   "options": [
+    "'ll stay",
+    "stayed",
+    "would stay"
+   ],
+   "answer": 0,
+   "why": "احتمال حقيقي = will."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "If I had known, I would have called.",
+    "If I would have known, I would call.",
+    "If I knew, I would have called."
+   ],
+   "answer": 0,
+   "why": "التالت: had + V3 مع would have + V3."
+  },
+  {
+   "q": "She would have passed if she ___ harder.",
+   "options": [
+    "had studied",
+    "studied",
+    "studies"
+   ],
+   "answer": 0,
+   "why": "الجزء التاني would have، فأول جزء had + V3."
+  }
+ ],
+ "match": "\\bif\\b",
+ "link": true
+}

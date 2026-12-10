@@ -1,0 +1,124 @@
+{
+ "id": "adverbs",
+ "title": "Adverbs",
+ "titleAr": "الظروف",
+ "level": "A2",
+ "icon": "🏃",
+ "what": "الظروف بتوصف الفعل: بيعمله إزاي، أو امتى، أو قد إيه: quickly, always, very.",
+ "when": "ظرف الطريقة بياخد ly (careful → carefully). ظروف التكرار (always / usually / never) بتيجي قبل الفعل الأساسي وبعد be. الترتيب الطبيعي: طريقة ← مكان ← وقت.",
+ "patterns": [
+  {
+   "label": "طريقة",
+   "form": "صفة + ly",
+   "note": "quick → quickly · careful → carefully · good → well"
+  },
+  {
+   "label": "تكرار",
+   "form": "always / usually / often / sometimes / never",
+   "note": "قبل الفعل، وبعد be"
+  },
+  {
+   "label": "الترتيب",
+   "form": "verb + how + where + when",
+   "note": "الفعل + الطريقة + المكان + الوقت"
+  }
+ ],
+ "examples": [
+  {
+   "en": "She speaks English very well.",
+   "ar": "هي بتتكلم إنجليزي كويس جدًا.",
+   "ipa": "/ʃiː spiːks ˈɪŋɡlɪʃ ˈvɛri wɛl/"
+  },
+  {
+   "en": "I usually check my email in the morning.",
+   "ar": "أنا عادةً براجع إيميلي الصبح.",
+   "ipa": "/aɪ ˈjuːʒuəli tʃɛk maɪ ˈiːmeɪl ɪn ðə ˈmɔrnɪŋ/"
+  },
+  {
+   "en": "He drives carefully.",
+   "ar": "هو بيسوق بحرص.",
+   "ipa": "/hiː draɪvz ˈkɛrfəli/"
+  },
+  {
+   "en": "She never eats breakfast.",
+   "ar": "هي عمرها ما بتفطر.",
+   "ipa": "/ʃiː ˈnɛvər iːts ˈbrɛkfəst/"
+  },
+  {
+   "en": "They finished the work quickly.",
+   "ar": "هما خلصوا الشغل بسرعة.",
+   "ipa": "/ðeɪ ˈfɪnɪʃt ðə wɜrk ˈkwɪkli/"
+  }
+ ],
+ "mistakes": [
+  {
+   "wrong": "He speaks English good.",
+   "right": "He speaks English well.",
+   "why": "بتوصف فعل، فبنستخدم well مش good."
+  },
+  {
+   "wrong": "She always is late.",
+   "right": "She is always late.",
+   "why": "ظرف التكرار بييجي بعد be."
+  },
+  {
+   "wrong": "He drives very careful.",
+   "right": "He drives very carefully.",
+   "why": "الظرف محتاج ly عشان يوصف الفعل."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "She sings ___ .",
+   "options": [
+    "beautifully",
+    "beautiful",
+    "beauty"
+   ],
+   "answer": 0,
+   "why": "بتوصف الفعل، فمحتاجة ly."
+  },
+  {
+   "q": "I ___ go to the gym on Fridays.",
+   "options": [
+    "usually",
+    "usual",
+    "usualy"
+   ],
+   "answer": 0,
+   "why": "usually ظرف تكرار."
+  },
+  {
+   "q": "He is ___ late for meetings.",
+   "options": [
+    "always",
+    "usual",
+    "never not"
+   ],
+   "answer": 0,
+   "why": "بعد be بنستخدم always."
+  },
+  {
+   "q": "أي جملة صح؟",
+   "options": [
+    "She speaks English very good.",
+    "She speaks English very well.",
+    "She speaks very well English."
+   ],
+   "answer": 1,
+   "why": "well تصف الفعل، وبعد المفعول."
+  },
+  {
+   "q": "He finished the report ___ .",
+   "options": [
+    "quickly",
+    "quick",
+    "quickness"
+   ],
+   "answer": 0,
+   "why": "ظرف طريقة: quickly."
+  }
+ ],
+ "match": "\\b\\w+ly\\b",
+ "link": true
+}
