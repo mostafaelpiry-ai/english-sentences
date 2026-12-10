@@ -256,3 +256,14 @@ input[type=range]{accent-color:var(--accent)}
 .tag.lvl{color:var(--accent);border-color:#1d8f6a;font-weight:700;direction:ltr}
 
 .batch-sentinel{height:1px}
+
+/* ---------- قسم المقابلات ---------- */
+.iv-card{margin-bottom:12px}
+.iv-start{width:100%;margin-bottom:6px;font-size:16px;padding:15px}
+.iv-topic .emoji{font-size:20px}
+.iv-list{display:flex;flex-direction:column;gap:8px}
+.iv-item{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;color:var(--txt);position:relative}
+.iv-item:active{background:var(--card2)}
+.iv-q{display:block;font-size:15px;font-weight:600;direction:ltr;text-align:left;line-height:1.4}
+.iv-ar{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.iv-ready{position:absolute;inset-inline-start:12px;top:12px;font-size:11px;color:var(--accent);border:1px solid #1d8f6a;border-radius:99px;padding:1px 7px}

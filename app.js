@@ -3,7 +3,7 @@
 
 const LS = {
   fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
-  srs: 'eng6k.srs', streak: 'eng6k.streak',
+  srs: 'eng6k.srs', streak: 'eng6k.streak', interview: 'eng6k.interview',
 };
 
 const state = {
@@ -22,6 +22,8 @@ const state = {
   searchQuery: '',
   searchIdx: [],     // [id, topic, enN, arN] من data/search.json
   topicMap: new Map(),
+  iv: { index: null, cats: {}, loading: false },
+  interview: { track: 'general', answers: {}, ready: [], fav: [], sessions: [] },
   review: { queue: [], i: 0, revealed: false },
   practice: { mode: 'listen', source: 'review', item: null },
   expanded: new Set(),
@@ -60,11 +62,74 @@ function loadStorage() {
       if (typeof s.reverse === 'boolean') state.settings.reverse = s.reverse;
       if (typeof s.level === 'string' && ['all', 'A1', 'A2', 'B1', 'B2'].includes(s.level)) state.settings.level = s.level;
     }
+    const iv = JSON.parse(localStorage.getItem(LS.interview) || '{}');
+    if (iv && typeof iv === 'object') {
+      if (typeof iv.track === 'string' && IV_TRACKS.some(t => t.id === iv.track)) state.interview.track = iv.track;
+      if (iv.answers && typeof iv.answers === 'object') state.interview.answers = iv.answers;
+      if (Array.isArray(iv.ready)) state.interview.ready = iv.ready;
+      if (Array.isArray(iv.fav)) state.interview.fav = iv.fav;
+      if (Array.isArray(iv.sessions)) state.interview.sessions = iv.sessions;
+    }
   } catch (e) { /* ignore corrupt storage */ }
 }
 function saveFav() { localStorage.setItem(LS.fav, JSON.stringify([...state.fav])); }
 function saveLearned() { localStorage.setItem(LS.learned, JSON.stringify([...state.learned])); }
 function saveSettings() { localStorage.setItem(LS.settings, JSON.stringify(state.settings)); }
+function saveInterview() { localStorage.setItem(LS.interview, JSON.stringify(state.interview)); }
+
+/* ---------- قسم المقابلات ---------- */
+const IV_TRACKS = [
+  { id: 'general', title: 'عام' },
+  { id: 'accounting', title: 'محاسبة' },
+  { id: 'developer', title: 'مبرمج' },
+  { id: 'sales', title: 'مبيعات' },
+  { id: 'customer-service', title: 'خدمة عملاء' },
+];
+function ivTrackTitle(id) { const t = IV_TRACKS.find(x => x.id === id); return t ? t.title : id; }
+async function loadIvCategory(id) {
+  if (state.iv.cats[id]) return state.iv.cats[id];
+  const res = await fetch(`data/interview/${id}.json`);
+  if (!res.ok) throw new Error('interview ' + id);
+  const data = await res.json();
+  state.iv.cats[id] = data;
+  return data;
+}
+async function loadInterview() {
+  if (state.iv.index) return state.iv.index;
+  if (!state.iv.loading) {
+    state.iv.loading = true;
+    try {
+      const res = await fetch('data/interview/index.json');
+      if (!res.ok) throw new Error('interview index');
+      state.iv.index = await res.json();
+      await Promise.all(state.iv.index.categories.map(c => loadIvCategory(c.id).catch(() => null)));
+    } catch (e) {
+      state.iv.index = { categories: [], tracks: [], total: 0 };
+    } finally {
+      state.iv.loading = false;
+    }
+  }
+  return state.iv.index;
+}
+function ivCategoryItems(catId) {
+  const c = state.iv.cats[catId];
+  if (!c) return [];
+  return c.id === 'phrases' ? (c.phrases || []) : (c.questions || []);
+}
+function ivItemsForTrack(catId, track) {
+  const items = ivCategoryItems(catId);
+  if (catId === 'phrases') return items;
+  return items.filter(q => (q.tracks || []).includes(track));
+}
+function ivReadyIn(catId, track) {
+  const ready = new Set(state.interview.ready);
+  return ivItemsForTrack(catId, track).filter(q => ready.has(q.id)).length;
+}
+function ivTotalForTrack(track) {
+  const idx = state.iv.index;
+  if (!idx) return 0;
+  return idx.categories.reduce((n, c) => n + ivItemsForTrack(c.id, track).length, 0);
+}
 
 /* ---------- helpers ---------- */
 function esc(s) {
@@ -323,6 +388,7 @@ function render() {
   if (view === 'fav') return renderFav();
   if (view === 'review') return renderReview();
   if (view === 'practice') return renderPractice();
+  if (view === 'interview') return renderInterview(parts[1] || '');
   if (view === 'install') return renderInstall();
   return renderHome();
 }
@@ -772,6 +838,92 @@ function shuffle(a) {
   return arr;
 }
 
+/* ---------- قسم المقابلات ---------- */
+function renderInterview(sub) {
+  setTab('interview');
+  if (sub === 'c' || sub.startsWith('c/')) { /* بيتغطى تحت */ }
+  const idx = state.iv.index;
+  if (!idx) {
+    setHeader('المقابلات', 'أسئلة وأجوبة بالإنجليزي', false);
+    main.innerHTML = '<div class="empty"><span class="big">💼</span>بنجهّز أسئلة المقابلات…</div>';
+    loadInterview().then(() => { if (location.hash.startsWith('#/interview')) renderInterview(location.hash.split('/')[2] || ''); });
+    return;
+  }
+  if (sub === 'c') { /* مسار قديم */ }
+  const rest = sub.split('/');
+  if (rest[0] === 'c' && rest[1]) return renderInterviewCategory(decodeURIComponent(rest[1]));
+  renderInterviewHome();
+}
+
+function renderInterviewHome() {
+  setHeader('المقابلات', 'أسئلة وأجوبة بالإنجليزي', false);
+  setTab('interview');
+  const track = state.interview.track;
+  const cats = state.iv.index.categories.filter(c => ivItemsForTrack(c.id, track).length > 0);
+  const total = ivTotalForTrack(track);
+  const ready = new Set(state.interview.ready);
+  const readyN = cats.reduce((n, c) => n + ivReadyIn(c.id, track), 0);
+  const pct = total ? Math.round((readyN / total) * 100) : 0;
+
+  main.innerHTML = `
+    <div class="progress-card iv-card">
+      <div class="row"><span>جاهز <b>${readyN}</b> من <b>${total}</b> سؤال</span><span>${pct}%</span></div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <p class="batch-note">المقابلات قسم لوحده، مش من المواضيع. كل سؤال فيه إجابة بسيطة وإجابة أقوى وليه بيسألوه.</p>
+    </div>
+    <button class="btn iv-start" id="ivStart">🎬 ابدأ مقابلة تجريبية</button>
+    <h2 class="sec">اختار المسار</h2>
+    <div class="chips" id="ivTracks">
+      ${IV_TRACKS.map(t => `<button class="chip${t.id === track ? ' on' : ''}" data-iv-track="${t.id}">${esc(t.title)}</button>`).join('')}
+    </div>
+    <h2 class="sec">الأقسام (${cats.length})</h2>
+    ${total ? `<div class="topics">${cats.map(c => ivCategoryCard(c, track)).join('')}</div>`
+      : `<div class="empty"><span class="big">💼</span>أسئلة المسار ده لسه بتتجهز. جرّب مسار تاني.</div>`}
+    <p class="sticky-note">كل قسم فيه أسئلة بالإنجليزي والعربي، ونطق، وإجابة نموذجية، وأخطاء شائعة.</p>`;
+
+  $('#ivTracks').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-iv-track]');
+    if (!b) return;
+    state.interview.track = b.dataset.ivTrack;
+    saveInterview();
+    renderInterviewHome();
+  });
+  $('#ivStart').onclick = () => { location.hash = '#/interview/mock'; };
+}
+
+function ivCategoryCard(c, track) {
+  const items = ivItemsForTrack(c.id, track);
+  const n = items.length;
+  const done = ivReadyIn(c.id, track);
+  const pct = n ? Math.round((done / n) * 100) : 0;
+  const icon = c.id === 'phrases' ? '💬' : '❓';
+  return `<a class="topic iv-topic" href="#/interview/c/${encodeURIComponent(c.id)}">
+    <span class="ring" style="transform:scaleY(${pct / 100})"></span>
+    <span class="emoji">${icon}</span>
+    <span class="name">${esc(c.title)}</span>
+    <span class="count">${n} ${c.id === 'phrases' ? 'عبارة' : 'سؤال'}${done ? ` · <span class="done">جاهز ${done}</span>` : ''}</span>
+  </a>`;
+}
+
+function renderInterviewCategory(catId) {
+  const cat = state.iv.cats[catId];
+  const track = state.interview.track;
+  if (!cat) { location.hash = '#/interview'; return; }
+  const items = ivItemsForTrack(catId, track);
+  setHeader(cat.title, `${items.length} ${catId === 'phrases' ? 'عبارة' : 'سؤال'} · ${esc(ivTrackTitle(track))}`, true);
+  setTab('interview');
+  if (!items.length) {
+    main.innerHTML = '<div class="empty"><span class="big">💼</span>مفيش حاجة في القسم ده للمسار اللي مختاره.</div>';
+    return;
+  }
+  main.innerHTML = `<div class="iv-list">${items.map(it => `
+    <a class="iv-item" href="#/interview/q/${encodeURIComponent(it.id)}">
+      <span class="iv-q">${esc(it.q || it.en)}</span>
+      <span class="iv-ar">${esc(it.ar)}</span>
+      ${state.interview.ready.includes(it.id) ? '<span class="iv-ready">✓ جاهز</span>' : ''}
+    </a>`).join('')}</div>`;
+}
+
 /* ---------- install tab ---------- */
 function installSteps() {
   return `
@@ -803,8 +955,8 @@ function installSteps() {
 }
 
 function renderInstall() {
-  setHeader('تثبيت التطبيق', 'خليه على شاشتك زي أي أبليكشن', false);
-  setTab('install');
+  setHeader('تثبيت التطبيق', 'خليه على شاشتك زي أي أبليكشن', true);
+  setTab('');
   const standalone = isStandalone();
   const canPrompt = !!installPrompt && !standalone;
   main.innerHTML = `
@@ -1140,6 +1292,7 @@ function wireSettings() {
     $('#settingsSheet').hidden = true;
     render();
   };
+  $('#openInstall').onclick = () => { $('#settingsSheet').hidden = true; location.hash = '#/install'; };
   $('#backBtn').onclick = () => { history.length > 1 ? history.back() : (location.hash = '#/'); };
 }
 
