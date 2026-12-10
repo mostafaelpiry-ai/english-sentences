@@ -125,15 +125,22 @@
   }
  ],
  "presenter": {
-  "img": "img/videos/kyoko.png",
+  "base": "img/cast/mia.png",
+  "w": 441,
+  "h": 877,
+  "eyesImg": "img/cast/mia-eyes.png",
+  "name": "Mia"
+ },
+ "presenterOld": {
+  "base": "img/videos/kyoko.png",
   "w": 270,
   "h": 260,
-  "name": "Kyoko",
   "mouth": {
    "x": 131,
    "y": 97,
    "rx": 5.6,
    "ry": 3.1
-  }
+  },
+  "name": "Kyoko (شيت)"
  }
 }

@@ -1,0 +1,86 @@
+{
+ "mia": {
+  "base": "img/cast/mia.png",
+  "w": 441,
+  "h": 877,
+  "src": "image-247eec72.jpg",
+  "eyes": {
+   "l": [
+    0.0906884353741497,
+    0.10262257696693272
+   ],
+   "r": [
+    0.27668027210884344,
+    0.10145496009122007
+   ],
+   "rx": 0.04527891156462585,
+   "ry": 0.014244925883694413
+  },
+  "eyesImg": "img/cast/mia-eyes.png",
+  "mouth": null
+ },
+ "leo": {
+  "base": "img/cast/leo.png",
+  "w": 416,
+  "h": 873,
+  "src": "image-0d6647cb.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "salma": {
+  "base": "img/cast/salma.png",
+  "w": 493,
+  "h": 851,
+  "src": "image-ac36636c.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "tiago": {
+  "base": "img/cast/tiago.png",
+  "w": 625,
+  "h": 804,
+  "src": "image-3cb20ef6.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "hazem": {
+  "base": "img/cast/hazem.png",
+  "w": 401,
+  "h": 874,
+  "src": "image-c8868503.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "nadia": {
+  "base": "img/cast/nadia.png",
+  "w": 363,
+  "h": 863,
+  "src": "image-af17a43e.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "adam2": {
+  "base": "img/cast/adam2.png",
+  "w": 483,
+  "h": 848,
+  "src": "image-e1360f79.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "fatma": {
+  "base": "img/cast/fatma.png",
+  "w": 364,
+  "h": 863,
+  "src": "image-2f344dd8.jpg",
+  "mouth": null,
+  "eyes": null
+ },
+ "hassan": {
+  "base": "img/cast/hassan.png",
+  "w": 413,
+  "h": 859,
+  "src": "image-cb8ff7c7.jpg",
+  "mouth": null,
+  "eyes": null
+ }
+}

@@ -1,5 +1,5 @@
-const CACHE = 'eng6k-v125';
-const SHELL = ['./', './index.html', './styles.css?v=20261210f5', './video.js?v=20261210f5', './cast.js?v=20261210f5', './app.js?v=20261210f5', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './audio/manifest.json', './data/words.json', './data/videos/interview.json', './img/videos/kyoko.png',
+const CACHE = 'eng6k-v126';
+const SHELL = ['./', './index.html', './styles.css?v=20261210f6', './video.js?v=20261210f6', './cast.js?v=20261210f6', './app.js?v=20261210f6', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './audio/manifest.json', './data/words.json', './data/videos/interview.json', './img/videos/kyoko.png', './img/cast/mia.png', './img/cast/mia-eyes.png', './data/cast-assets.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

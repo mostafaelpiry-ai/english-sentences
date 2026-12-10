@@ -30,7 +30,8 @@
     box.innerHTML = `
       <div class="vid-stage">
         <div class="vid-glow"></div>
-        <div class="vid-top"><span class="vid-badge">${esc(data.title || '')}</span><span class="vid-step"></span></div>
+        <div class="vid-top"><span class="vid-badge">${esc(data.title || '')}</span>
+          <span class="vid-right">${data.presenterOld ? '<button class="vid-ab" id="vidAB">قديم / جديد</button>' : ''}<span class="vid-step"></span></span></div>
         <div class="vid-cast"></div>
         <div class="vid-caption">
           <p class="vid-en"></p>
@@ -54,20 +55,49 @@
     box.querySelector('#vidNext').onclick = () => go(idx + 1);
     box.querySelector('#vidPrev').onclick = () => go(idx - 1);
     box.querySelector('#vidClose').onclick = () => close();
+    const ab = box.querySelector('#vidAB');
+    if (ab) ab.onclick = () => {
+      oldLook = !oldLook;
+      ab.textContent = oldLook ? 'شكل قديم' : 'شكل جديد';
+      mountCast(data.cast);
+    };
     audio.onended = () => { if (!paused) go(idx + 1); };
   }
 
-  let mouthRaf = 0, actx = null, an = null, buf = null;
+  let mouthRaf = 0, actx = null, an = null, buf = null, oldLook = false;
+
+  let blinkTimer = null;
 
   function mountPortrait(pres) {
     const host = box.querySelector('.vid-cast');
     if (!host) return;
     host.classList.add('photo');
-    host.innerHTML = '<div class="vid-photo"><img src="' + pres.img + '" alt="">' +
-      '<svg class="vid-mouth-svg" viewBox="0 0 ' + pres.w + ' ' + pres.h + '">' +
-      '<ellipse class="vid-mouth" cx="' + pres.mouth.x + '" cy="' + pres.mouth.y +
-      '" rx="' + pres.mouth.rx + '" ry="' + pres.mouth.ry + '"/></svg></div>';
-    startMouth(pres.mouth.ry);
+    const src = pres.base || pres.img;
+    let html = '<div class="vid-photo"><img class="vp-base" src="' + src + '" alt="">';
+    if (pres.eyesImg) html += '<img class="vp-eyes" src="' + pres.eyesImg + '" alt="" aria-hidden="true">';
+    html += '</div>';
+    if (pres.mouth) {
+      html = '<div class="vid-photo"><img class="vp-base" src="' + src + '" alt="">' +
+        '<svg class="vid-mouth-svg" viewBox="0 0 ' + pres.w + ' ' + pres.h + '">' +
+        '<ellipse class="vid-mouth" cx="' + pres.mouth.x + '" cy="' + pres.mouth.y +
+        '" rx="' + pres.mouth.rx + '" ry="' + pres.mouth.ry + '"/></svg></div>';
+    }
+    host.innerHTML = html;
+    if (pres.mouth) startMouth(pres.mouth.ry);
+    if (pres.eyesImg) startBlink();
+  }
+
+  function startBlink() {
+    clearTimeout(blinkTimer);
+    const el = box && box.querySelector('.vp-eyes');
+    if (!el) return;
+    const loop = () => {
+      if (!box) return;
+      el.classList.add('on');
+      setTimeout(() => { if (el) el.classList.remove('on'); }, 130);
+      blinkTimer = setTimeout(loop, 2600 + Math.random() * 3200);
+    };
+    blinkTimer = setTimeout(loop, 1600 + Math.random() * 1800);
   }
 
   function startMouth(base) {
@@ -108,7 +138,9 @@
 
   function mountCast(id) {
     const host = box.querySelector('.vid-cast');
-    if (data && data.presenter) return mountPortrait(data.presenter);
+    if (data && (data.presenter || data.presenterOld)) {
+      return mountPortrait(oldLook && data.presenterOld ? data.presenterOld : data.presenter);
+    }
     if (!K || !host) return;
     const cid = id || data.cast || 'david';
     host.innerHTML = K.charSVG(cid, 'talk');
@@ -185,6 +217,7 @@
   function close() {
     clearTimeout(timer);
     cancelAnimationFrame(mouthRaf);
+    clearTimeout(blinkTimer);
     try { audio.pause(); } catch (e) {}
     if (lip && lip.stop) { try { lip.stop(); } catch (e) {} }
     if (box && box.parentNode) box.parentNode.removeChild(box);
