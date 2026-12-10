@@ -1,5 +1,5 @@
-const CACHE = 'eng6k-v129';
-const SHELL = ['./', './index.html', './styles.css?v=20261210f9', './video.js?v=20261210f9', './cast.js?v=20261210f9', './app.js?v=20261210f9', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './audio/manifest.json', './data/words.json', './data/videos/interview.json', './img/videos/kyoko.png', './img/cast/mia.png', './img/cast/mia-eyes.png', './img/cast/laila.png', './img/cast/fares.png', './img/cast/nagwa.png', './img/cast/tyrese.png', './img/cast/mei.png', './img/cast/rami.png', './img/cast/zoe.png', './img/cast/youssef.png', './data/cast-assets.json',
+const CACHE = 'eng6k-v130';
+const SHELL = ['./', './index.html', './styles.css?v=20261210fa', './video.js?v=20261210fa', './cast-photo.js?v=20261210fa', './app.js?v=20261210fa', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './audio/manifest.json', './data/words.json', './data/videos/interview.json', './img/cast/mia.png', './img/cast/mia-eyes.png', './img/cast/leo.png', './img/cast/salma.png', './img/cast/tiago.png', './img/cast/hazem.png', './img/cast/nadia.png', './img/cast/adam2.png', './img/cast/fatma.png', './img/cast/hassan.png', './img/cast/laila.png', './img/cast/fares.png', './img/cast/nagwa.png', './img/cast/tyrese.png', './img/cast/mei.png', './img/cast/rami.png', './img/cast/zoe.png', './img/cast/youssef.png', './data/cast-assets.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
@@ -54,7 +54,7 @@ self.addEventListener('install', (e) => {
 
 self.addEventListener('activate', (e) => {
   e.waitUntil(
-    caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    caches.keys().then(keys => Promise.all(keys.filter(k => /^eng6k-v\d+$/.test(k) && k !== CACHE).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });

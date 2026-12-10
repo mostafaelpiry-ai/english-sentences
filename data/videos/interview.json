@@ -1,7 +1,6 @@
 {
  "id": "interview",
  "title": "فيديو المقابلات",
- "cast": "david",
  "scenes": [
   {
    "type": "title",
@@ -129,17 +128,5 @@
   "w": 388,
   "h": 868,
   "name": "Laila"
- },
- "presenterOld": {
-  "base": "img/videos/kyoko.png",
-  "w": 270,
-  "h": 260,
-  "mouth": {
-   "x": 131,
-   "y": 97,
-   "rx": 5.6,
-   "ry": 3.1
-  },
-  "name": "Kyoko (شيت)"
  }
 }
