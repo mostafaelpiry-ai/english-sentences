@@ -10625,6 +10625,206 @@
   "text": "I come here every Friday."
  },
  {
+  "id": "restaurant-092",
+  "topic": "restaurant",
+  "text": "Could we get a table for four at around eight?"
+ },
+ {
+  "id": "restaurant-093",
+  "topic": "restaurant",
+  "text": "I'd like to change my reservation to nine."
+ },
+ {
+  "id": "restaurant-094",
+  "topic": "restaurant",
+  "text": "We booked a table under the name Hassan."
+ },
+ {
+  "id": "restaurant-095",
+  "topic": "restaurant",
+  "text": "Could we sit somewhere quieter?"
+ },
+ {
+  "id": "restaurant-096",
+  "topic": "restaurant",
+  "text": "Is the gratuity already included?"
+ },
+ {
+  "id": "restaurant-097",
+  "topic": "restaurant",
+  "text": "Could you ask the chef to leave out the garlic?"
+ },
+ {
+  "id": "restaurant-098",
+  "topic": "restaurant",
+  "text": "Does the sauce contain any dairy?"
+ },
+ {
+  "id": "restaurant-099",
+  "topic": "restaurant",
+  "text": "I asked for it well done, but it's still pink."
+ },
+ {
+  "id": "restaurant-100",
+  "topic": "restaurant",
+  "text": "Would it be possible to swap the fries for a salad?"
+ },
+ {
+  "id": "restaurant-101",
+  "topic": "restaurant",
+  "text": "We're still waiting for one main course."
+ },
+ {
+  "id": "restaurant-102",
+  "topic": "restaurant",
+  "text": "Could you check on our order, please?"
+ },
+ {
+  "id": "restaurant-103",
+  "topic": "restaurant",
+  "text": "This isn't fresh, could you replace it?"
+ },
+ {
+  "id": "restaurant-104",
+  "topic": "restaurant",
+  "text": "Could we speak to the manager, please?"
+ },
+ {
+  "id": "restaurant-105",
+  "topic": "restaurant",
+  "text": "The music is too loud for us to talk."
+ },
+ {
+  "id": "restaurant-106",
+  "topic": "restaurant",
+  "text": "Everything was fine apart from the wait."
+ },
+ {
+  "id": "restaurant-107",
+  "topic": "restaurant",
+  "text": "Could we have the bill split three ways?"
+ },
+ {
+  "id": "restaurant-108",
+  "topic": "restaurant",
+  "text": "I think there's a mistake on the bill."
+ },
+ {
+  "id": "restaurant-109",
+  "topic": "restaurant",
+  "text": "We didn't order this dessert."
+ },
+ {
+  "id": "restaurant-110",
+  "topic": "restaurant",
+  "text": "Could you pack the leftovers for us?"
+ },
+ {
+  "id": "restaurant-111",
+  "topic": "restaurant",
+  "text": "Do you have a high chair for a toddler?"
+ },
+ {
+  "id": "restaurant-112",
+  "topic": "restaurant",
+  "text": "Is there a set menu for lunch?"
+ },
+ {
+  "id": "restaurant-113",
+  "topic": "restaurant",
+  "text": "What's the soup of the day?"
+ },
+ {
+  "id": "restaurant-114",
+  "topic": "restaurant",
+  "text": "Could you recommend something light?"
+ },
+ {
+  "id": "restaurant-115",
+  "topic": "restaurant",
+  "text": "We'd like a bottle of still water."
+ },
+ {
+  "id": "restaurant-116",
+  "topic": "restaurant",
+  "text": "Could you bring the starters first?"
+ },
+ {
+  "id": "restaurant-117",
+  "topic": "restaurant",
+  "text": "Do you offer anything gluten free?"
+ },
+ {
+  "id": "restaurant-118",
+  "topic": "restaurant",
+  "text": "Is the meat halal?"
+ },
+ {
+  "id": "restaurant-119",
+  "topic": "restaurant",
+  "text": "I'll have the same as my friend."
+ },
+ {
+  "id": "restaurant-120",
+  "topic": "restaurant",
+  "text": "Could we get some more napkins?"
+ },
+ {
+  "id": "restaurant-121",
+  "topic": "restaurant",
+  "text": "The service has been really slow tonight."
+ },
+ {
+  "id": "restaurant-122",
+  "topic": "restaurant",
+  "text": "Could we move to that free table?"
+ },
+ {
+  "id": "restaurant-123",
+  "topic": "restaurant",
+  "text": "Is it possible to order half a portion?"
+ },
+ {
+  "id": "restaurant-124",
+  "topic": "restaurant",
+  "text": "We asked for no ice in the drinks."
+ },
+ {
+  "id": "restaurant-125",
+  "topic": "restaurant",
+  "text": "Could you warm the bread a little?"
+ },
+ {
+  "id": "restaurant-126",
+  "topic": "restaurant",
+  "text": "Do you have a table on the terrace?"
+ },
+ {
+  "id": "restaurant-127",
+  "topic": "restaurant",
+  "text": "We're celebrating a birthday tonight."
+ },
+ {
+  "id": "restaurant-128",
+  "topic": "restaurant",
+  "text": "Could you take a photo of us?"
+ },
+ {
+  "id": "restaurant-129",
+  "topic": "restaurant",
+  "text": "I'd rather have the dressing on the side."
+ },
+ {
+  "id": "restaurant-130",
+  "topic": "restaurant",
+  "text": "Could we settle the bill at the counter?"
+ },
+ {
+  "id": "restaurant-131",
+  "topic": "restaurant",
+  "text": "Thank you, we'll definitely come again."
+ },
+ {
   "id": "shopping-001",
   "topic": "shopping",
   "text": "How much is this?"
@@ -15933,5 +16133,205 @@
   "id": "work-097",
   "topic": "work",
   "text": "I want a better job."
+ },
+ {
+  "id": "work-098",
+  "topic": "work",
+  "text": "I'd like to apply for the marketing role."
+ },
+ {
+  "id": "work-099",
+  "topic": "work",
+  "text": "Could you tell me about the team I'd be joining?"
+ },
+ {
+  "id": "work-100",
+  "topic": "work",
+  "text": "I've been managing a small team for two years."
+ },
+ {
+  "id": "work-101",
+  "topic": "work",
+  "text": "My notice period is one month."
+ },
+ {
+  "id": "work-102",
+  "topic": "work",
+  "text": "I'm looking for a role with more responsibility."
+ },
+ {
+  "id": "work-103",
+  "topic": "work",
+  "text": "What would a typical day look like?"
+ },
+ {
+  "id": "work-104",
+  "topic": "work",
+  "text": "Is there room to grow in this position?"
+ },
+ {
+  "id": "work-105",
+  "topic": "work",
+  "text": "I'd need a bit of training on that system."
+ },
+ {
+  "id": "work-106",
+  "topic": "work",
+  "text": "Could I have a copy of the job description?"
+ },
+ {
+  "id": "work-107",
+  "topic": "work",
+  "text": "I'd be happy to start at the beginning of next month."
+ },
+ {
+  "id": "work-108",
+  "topic": "work",
+  "text": "Let me walk you through what I did last quarter."
+ },
+ {
+  "id": "work-109",
+  "topic": "work",
+  "text": "I'll send the minutes once the call ends."
+ },
+ {
+  "id": "work-110",
+  "topic": "work",
+  "text": "Could we push our one-to-one to tomorrow?"
+ },
+ {
+  "id": "work-111",
+  "topic": "work",
+  "text": "I've cc'd finance so they're aware."
+ },
+ {
+  "id": "work-112",
+  "topic": "work",
+  "text": "We're waiting on legal before we sign."
+ },
+ {
+  "id": "work-113",
+  "topic": "work",
+  "text": "Let me check my calendar and confirm."
+ },
+ {
+  "id": "work-114",
+  "topic": "work",
+  "text": "I'd like to take two days off next week."
+ },
+ {
+  "id": "work-115",
+  "topic": "work",
+  "text": "Could you hand that over before you leave?"
+ },
+ {
+  "id": "work-116",
+  "topic": "work",
+  "text": "I'll take the lead on the client side."
+ },
+ {
+  "id": "work-117",
+  "topic": "work",
+  "text": "Who's covering the support line this week?"
+ },
+ {
+  "id": "work-118",
+  "topic": "work",
+  "text": "I've flagged the risk in the tracker."
+ },
+ {
+  "id": "work-119",
+  "topic": "work",
+  "text": "Let's park that and come back to it later."
+ },
+ {
+  "id": "work-120",
+  "topic": "work",
+  "text": "We need to cut the scope to hit the date."
+ },
+ {
+  "id": "work-121",
+  "topic": "work",
+  "text": "I'll send a summary of what we agreed."
+ },
+ {
+  "id": "work-122",
+  "topic": "work",
+  "text": "Could you double-check the figures before we send?"
+ },
+ {
+  "id": "work-123",
+  "topic": "work",
+  "text": "I've asked IT to look into it."
+ },
+ {
+  "id": "work-124",
+  "topic": "work",
+  "text": "My manager is happy for me to work from home."
+ },
+ {
+  "id": "work-125",
+  "topic": "work",
+  "text": "We should rotate who runs the meeting."
+ },
+ {
+  "id": "work-126",
+  "topic": "work",
+  "text": "I'd rather not commit until I see the contract."
+ },
+ {
+  "id": "work-127",
+  "topic": "work",
+  "text": "Can you give me until noon to confirm?"
+ },
+ {
+  "id": "work-128",
+  "topic": "work",
+  "text": "That's a fair point, I hadn't thought of it."
+ },
+ {
+  "id": "work-129",
+  "topic": "work",
+  "text": "Let's agree on next steps before we close."
+ },
+ {
+  "id": "work-130",
+  "topic": "work",
+  "text": "I'll be on a course for the next three days."
+ },
+ {
+  "id": "work-131",
+  "topic": "work",
+  "text": "Could someone take notes for me?"
+ },
+ {
+  "id": "work-132",
+  "topic": "work",
+  "text": "The client wants the quote by Thursday."
+ },
+ {
+  "id": "work-133",
+  "topic": "work",
+  "text": "I think we should split this into two phases."
+ },
+ {
+  "id": "work-134",
+  "topic": "work",
+  "text": "Let me know if the deadline moves."
+ },
+ {
+  "id": "work-135",
+  "topic": "work",
+  "text": "I've been asked to present on Monday."
+ },
+ {
+  "id": "work-136",
+  "topic": "work",
+  "text": "Could we keep this between us for now?"
+ },
+ {
+  "id": "work-137",
+  "topic": "work",
+  "text": "I'll follow up if I don't hear back by Friday."
  }
 ]

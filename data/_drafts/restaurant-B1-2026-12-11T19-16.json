@@ -1,0 +1,407 @@
+{
+ "topic": "restaurant",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Could we get a table for four at around eight?",
+   "ar": "ممكن طربيزة لأربعة حوالي التمانية؟",
+   "ipa": "/kʊd wi gɛt ə ˈteɪbəl fər fɔr ət əˈraʊnd eɪt/",
+   "pron": "eight الـ gh ساكتة.",
+   "grammar": "Could we + مصدر = طلب مؤدب.",
+   "usage": "لما تحجز بالليل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "I'd like to change my reservation to nine.",
+   "ar": "عايز أغير الحجز للساعة تسعة.",
+   "ipa": "/aɪd laɪk tə tʃeɪndʒ maɪ ˌrɛzərˈveɪʃən tə naɪn/",
+   "pron": "reservation التشديد على veɪ.",
+   "grammar": "would like to + مصدر.",
+   "usage": "تغيير ميعاد حجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "We booked a table under the name Hassan.",
+   "ar": "حاجزين طربيزة باسم حسن.",
+   "ipa": "/wi bʊkt ə ˈteɪbəl ˈʌndər ðə neɪm ˈhæsən/",
+   "pron": "booked آخرها /kt/.",
+   "grammar": "under the name = باسم.",
+   "usage": "وأنت بتسأل الويتر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Could we sit somewhere quieter?",
+   "ar": "ممكن نقعد في مكان أهدى؟",
+   "ipa": "/kʊd wi sɪt ˈsʌmwɛr ˈkwaɪətər/",
+   "pron": "quieter فيها /kwaɪ/.",
+   "grammar": "comparative للمقارنة بين مكانين.",
+   "usage": "لما المكان عالي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Is the gratuity already included?",
+   "ar": "البقشيش داخل في الفاتورة؟",
+   "ipa": "/ɪz ðə grəˈtuɪti ɔlˈrɛdi ɪnˈkludɪd/",
+   "pron": "gratuity التشديد على tu.",
+   "grammar": "present simple للسؤال عن الوضع الحالي.",
+   "usage": "قبل الدفع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Could you ask the chef to leave out the garlic?",
+   "ar": "ممكن تقول للشيف ميحطش توم؟",
+   "ipa": "/kʊd ju æsk ðə ʃɛf tə liv aʊt ðə ˈgɑrlɪk/",
+   "pron": "garlic التشديد على gar.",
+   "grammar": "ask someone to + مصدر.",
+   "usage": "لو مش بتحب التوم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Does the sauce contain any dairy?",
+   "ar": "الصوص فيه ألبان؟",
+   "ipa": "/dʌz ðə sɔs kənˈteɪn ˈɛni ˈdɛri/",
+   "pron": "sauce فيها /ɔ/.",
+   "grammar": "Does + فعل + اسم في السؤال.",
+   "usage": "لما عندك حساسية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I asked for it well done, but it's still pink.",
+   "ar": "طلبتها مستوية كويس، بس لسه فيها وش ورد.",
+   "ipa": "/aɪ æskt fər ɪt wɛl dʌn bʌt ɪts stɪl pɪŋk/",
+   "pron": "asked آخرها /skt/.",
+   "grammar": "but للتناقض.",
+   "usage": "لما الأكل مش زي ما طلبت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Would it be possible to swap the fries for a salad?",
+   "ar": "ينفع أبدل البطاطس بسلطة؟",
+   "ipa": "/wʊd ɪt bi ˈpɑsəbəl tə swɑp ðə fraɪz fər ə ˈsæləd/",
+   "pron": "salad التشديد على sal.",
+   "grammar": "Would it be possible to + مصدر.",
+   "usage": "طلب تغيير الطبق الجانبي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "We're still waiting for one main course.",
+   "ar": "لسه مستنيين طبق أساسي.",
+   "ipa": "/wɪr stɪl ˈweɪtɪŋ fər wʌn meɪn kɔrs/",
+   "pron": "main فيها /eɪ/.",
+   "grammar": "present continuous للانتظار الحالي.",
+   "usage": "شكوى مهذبة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Could you check on our order, please?",
+   "ar": "ممكن تتطمن على طلبنا؟",
+   "ipa": "/kʊd ju tʃɛk ɑn ˈaʊər ˈɔrdər pliz/",
+   "pron": "order التشديد على or.",
+   "grammar": "check on = يتطمن على.",
+   "usage": "لما الأكل يتأخر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "This isn't fresh, could you replace it?",
+   "ar": "ده مش طازة، ممكن تبدله؟",
+   "ipa": "/ðɪs ˈɪzənt frɛʃ kʊd ju rɪˈpleɪs ɪt/",
+   "pron": "fresh فيها /ʃ/.",
+   "grammar": "isn't + صفة للنفي.",
+   "usage": "لما الأكل مش عاجبك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Could we speak to the manager, please?",
+   "ar": "ممكن نتكلم مع المدير؟",
+   "ipa": "/kʊd wi spik tə ðə ˈmænɪdʒər pliz/",
+   "pron": "manager آخرها /dʒər/.",
+   "grammar": "speak to + شخص.",
+   "usage": "لما المشكلة كبيرة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "The music is too loud for us to talk.",
+   "ar": "المزيكا عالية جداً ومش قادرين نتكلم.",
+   "ipa": "/ðə ˈmjuzɪk ɪz tu laʊd fər ʌs tə tɔk/",
+   "pron": "music فيها /z/.",
+   "grammar": "too + صفة + to + مصدر.",
+   "usage": "لما الجو مش مريح.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Everything was fine apart from the wait.",
+   "ar": "كل حاجة كانت تمام ما عدا الانتظار.",
+   "ipa": "/ˈɛvriθɪŋ wəz faɪn əˈpɑrt frəm ðə weɪt/",
+   "pron": "apart فيها /ɑr/.",
+   "grammar": "apart from = ما عدا.",
+   "usage": "تقييم هادي في آخر الأكل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Could we have the bill split three ways?",
+   "ar": "ممكن نقسم الحساب على تلاتة؟",
+   "ipa": "/kʊd wi hæv ðə bɪl splɪt θri weɪz/",
+   "pron": "split فيها /ɪ/ قصيرة.",
+   "grammar": "split + رقم + ways.",
+   "usage": "لما تكونوا مجموعة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I think there's a mistake on the bill.",
+   "ar": "أعتقد في غلط في الفاتورة.",
+   "ipa": "/aɪ θɪŋk ðɛrz ə mɪˈsteɪk ɑn ðə bɪl/",
+   "pron": "mistake التشديد على stake.",
+   "grammar": "there's + اسم للوجود.",
+   "usage": "لما تلاقي حساب زيادة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "We didn't order this dessert.",
+   "ar": "إحنا مطلبش الحلو ده.",
+   "ipa": "/wi ˈdɪdənt ˈɔrdər ðɪs dɪˈzɜrt/",
+   "pron": "dessert التشديد على sert.",
+   "grammar": "didn't + مصدر للنفي.",
+   "usage": "تصحيح الفاتورة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Could you pack the leftovers for us?",
+   "ar": "ممكن تعبوا لنا الباقي؟",
+   "ipa": "/kʊd ju pæk ðə ˈlɛftoʊvərz fər ʌs/",
+   "pron": "leftovers التشديد على left.",
+   "grammar": "pack + مفعول + for.",
+   "usage": "لما الأكل يفضل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Do you have a high chair for a toddler?",
+   "ar": "عندكم كرسي أطفال؟",
+   "ipa": "/du ju hæv ə haɪ tʃɛr fər ə ˈtɑdlər/",
+   "pron": "chair فيها /tʃ/.",
+   "grammar": "Do you have + اسم.",
+   "usage": "لما تيجي بعيلتك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Is there a set menu for lunch?",
+   "ar": "في منيو ثابت للغدا؟",
+   "ipa": "/ɪz ðɛr ə sɛt ˈmɛnju fər lʌntʃ/",
+   "pron": "menu التشديد على men.",
+   "grammar": "Is there + اسم للسؤال عن الوجود.",
+   "usage": "سؤال عن العروض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "What's the soup of the day?",
+   "ar": "شوربة اليوم إيه؟",
+   "ipa": "/wʌts ðə sup əv ðə deɪ/",
+   "pron": "soup فيها /u/ طويلة.",
+   "grammar": "of the day = بتاع اليوم.",
+   "usage": "سؤال عن الطازة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Could you recommend something light?",
+   "ar": "ممكن ترشحلي حاجة خفيفة؟",
+   "ipa": "/kʊd ju ˌrɛkəˈmɛnd ˈsʌmθɪŋ laɪt/",
+   "pron": "recommend التشديد على mend.",
+   "grammar": "recommend + مفعول مباشر.",
+   "usage": "لو مش جعان قوي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "We'd like a bottle of still water.",
+   "ar": "عايزين إزازة مية من غير غاز.",
+   "ipa": "/wid laɪk ə ˈbɑtəl əv stɪl ˈwɔtər/",
+   "pron": "bottle فيها /ɑ/.",
+   "grammar": "a bottle of + كمية.",
+   "usage": "وأنت بتطلب مشروب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Could you bring the starters first?",
+   "ar": "ممكن تجيب المقبلات الأول؟",
+   "ipa": "/kʊd ju brɪŋ ðə ˈstɑrtərz fɜrst/",
+   "pron": "starters التشديد على star.",
+   "grammar": "first للترتيب.",
+   "usage": "تنظيم ترتيب الأكل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Do you offer anything gluten free?",
+   "ar": "عندكم حاجة من غير جلوتين؟",
+   "ipa": "/du ju ˈɔfər ˈɛniθɪŋ ˈglutən fri/",
+   "pron": "gluten فيها /u/ طويلة.",
+   "grammar": "anything + صفة بعدها.",
+   "usage": "حساسية الجلوتين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Is the meat halal?",
+   "ar": "اللحمة حلال؟",
+   "ipa": "/ɪz ðə mit həˈlɑl/",
+   "pron": "halal التشديد على lal.",
+   "grammar": "Is + اسم + صفة للسؤال.",
+   "usage": "سؤال مهم قبل الطلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I'll have the same as my friend.",
+   "ar": "هاخد نفس طلب صاحبي.",
+   "ipa": "/aɪl hæv ðə seɪm əz maɪ frɛnd/",
+   "pron": "same فيها /eɪ/.",
+   "grammar": "the same as = زي.",
+   "usage": "لما تعجبك طلب حد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Could we get some more napkins?",
+   "ar": "ممكن مناديل زيادة؟",
+   "ipa": "/kʊd wi gɛt sʌm mɔr ˈnæpkɪnz/",
+   "pron": "napkins آخرها /nz/.",
+   "grammar": "some more + جمع.",
+   "usage": "وسط الأكل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The service has been really slow tonight.",
+   "ar": "الخدمة الليلة بطيئة جداً.",
+   "ipa": "/ðə ˈsɜrvɪs həz bɪn ˈrɪəli sloʊ təˈnaɪt/",
+   "pron": "service التشديد على ser.",
+   "grammar": "present perfect continuous لحالة مستمرة.",
+   "usage": "شكوى مهذبة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Could we move to that free table?",
+   "ar": "ممكن ننقل للطربيزة الفاضية دي؟",
+   "ipa": "/kʊd wi muv tə ðæt fri ˈteɪbəl/",
+   "pron": "move فيها /u/ طويلة.",
+   "grammar": "move to + مكان.",
+   "usage": "لما المكان مش مريح.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Is it possible to order half a portion?",
+   "ar": "ينفع أطلب نص طبق؟",
+   "ipa": "/ɪz ɪt ˈpɑsəbəl tə ˈɔrdər hæf ə ˈpɔrʃən/",
+   "pron": "half الـ l ساكتة.",
+   "grammar": "half a + اسم.",
+   "usage": "لو الأكل كتير.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "We asked for no ice in the drinks.",
+   "ar": "طلبنا من غير تلج في المشروبات.",
+   "ipa": "/wi æskt fər noʊ aɪs ɪn ðə drɪŋks/",
+   "pron": "ice فيها /aɪs/.",
+   "grammar": "asked for = طلب حاجة.",
+   "usage": "تصحيح الطلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Could you warm the bread a little?",
+   "ar": "ممكن تسخن العيش شوية؟",
+   "ipa": "/kʊd ju wɔrm ðə brɛd ə ˈlɪtəl/",
+   "pron": "bread فيها /ɛ/.",
+   "grammar": "a little = شوية.",
+   "usage": "طلب بسيط من الويتر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "Do you have a table on the terrace?",
+   "ar": "عندكم طربيزة في التراس؟",
+   "ipa": "/du ju hæv ə ˈteɪbəl ɑn ðə ˈtɛrəs/",
+   "pron": "terrace التشديد على ter.",
+   "grammar": "on + سطح = على التراس.",
+   "usage": "لما تحب تقعد برة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "We're celebrating a birthday tonight.",
+   "ar": "إحنا بنحتفل بعيد ميلاد الليلة.",
+   "ipa": "/wɪr ˈsɛləbreɪtɪŋ ə ˈbɜrθdeɪ təˈnaɪt/",
+   "pron": "birthday فيها /ɜrθ/.",
+   "grammar": "present continuous للمناسبة الحالية.",
+   "usage": "لما تحب المكان يهتم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Could you take a photo of us?",
+   "ar": "ممكن تصورنا؟",
+   "ipa": "/kʊd ju teɪk ə ˈfoʊtoʊ əv ʌs/",
+   "pron": "photo التشديد على fo.",
+   "grammar": "take a photo of + شخص.",
+   "usage": "في مناسبة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I'd rather have the dressing on the side.",
+   "ar": "أفضل الدريسنج جنب.",
+   "ipa": "/aɪd ˈræðər hæv ðə ˈdrɛsɪŋ ɑn ðə saɪd/",
+   "pron": "rather فيها /ð/.",
+   "grammar": "would rather + مصدر.",
+   "usage": "تحكم في الأكل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Could we settle the bill at the counter?",
+   "ar": "ممكن ندفع الحساب على الكاشير؟",
+   "ipa": "/kʊd wi ˈsɛtəl ðə bɪl ət ðə ˈkaʊntər/",
+   "pron": "counter فيها /aʊ/.",
+   "grammar": "settle the bill = يدفع الحساب.",
+   "usage": "قبل ما تمشي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thank you, we'll definitely come again.",
+   "ar": "شكراً، أكيد هنرجع تاني.",
+   "ipa": "/θæŋk ju wɪl ˈdɛfɪnətli kʌm əˈgɛn/",
+   "pron": "definitely التشديد على def.",
+   "grammar": "will + مصدر للوعد.",
+   "usage": "وأنت خارج.",
+   "level": "B1"
+  }
+ ]
+}
