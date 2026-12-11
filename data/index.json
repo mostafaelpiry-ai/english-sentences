@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 3347,
+  "total": 3427,
   "topics": [
     {
       "id": "greetings",
@@ -206,11 +206,11 @@
       "titleEn": "Time and appointments",
       "icon": "🕒",
       "file": "data/time.json",
-      "count": 109,
+      "count": 149,
       "levels": {
         "A1": 62,
         "A2": 35,
-        "B1": 12
+        "B1": 52
       }
     },
     {
@@ -232,11 +232,11 @@
       "titleEn": "Transport",
       "icon": "🚌",
       "file": "data/transport.json",
-      "count": 107,
+      "count": 147,
       "levels": {
         "A1": 40,
         "A2": 64,
-        "B1": 3
+        "B1": 43
       }
     },
     {

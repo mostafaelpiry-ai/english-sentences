@@ -14810,6 +14810,206 @@
   "text": "I will see you in an hour."
  },
  {
+  "id": "time-110",
+  "topic": "time",
+  "text": "Could you give me a call ten minutes before you arrive?"
+ },
+ {
+  "id": "time-111",
+  "topic": "time",
+  "text": "I've been meaning to call you since Monday."
+ },
+ {
+  "id": "time-112",
+  "topic": "time",
+  "text": "Let's set a time that suits everyone."
+ },
+ {
+  "id": "time-113",
+  "topic": "time",
+  "text": "The meeting ran over by twenty minutes."
+ },
+ {
+  "id": "time-114",
+  "topic": "time",
+  "text": "I'll be tied up until about four."
+ },
+ {
+  "id": "time-115",
+  "topic": "time",
+  "text": "Would tomorrow afternoon work for you?"
+ },
+ {
+  "id": "time-116",
+  "topic": "time",
+  "text": "We're cutting it close, let's leave now."
+ },
+ {
+  "id": "time-117",
+  "topic": "time",
+  "text": "It's been three weeks since we last met."
+ },
+ {
+  "id": "time-118",
+  "topic": "time",
+  "text": "I'd rather do it first thing in the morning."
+ },
+ {
+  "id": "time-119",
+  "topic": "time",
+  "text": "Could we push it back by half an hour?"
+ },
+ {
+  "id": "time-120",
+  "topic": "time",
+  "text": "The deadline falls on a public holiday."
+ },
+ {
+  "id": "time-121",
+  "topic": "time",
+  "text": "I'll need at least two working days for that."
+ },
+ {
+  "id": "time-122",
+  "topic": "time",
+  "text": "Are you still on for Friday evening?"
+ },
+ {
+  "id": "time-123",
+  "topic": "time",
+  "text": "The appointment has been moved to next Tuesday."
+ },
+ {
+  "id": "time-124",
+  "topic": "time",
+  "text": "I lost track of time and missed the call."
+ },
+ {
+  "id": "time-125",
+  "topic": "time",
+  "text": "Can we agree on a firm date today?"
+ },
+ {
+  "id": "time-126",
+  "topic": "time",
+  "text": "It usually takes me forty minutes to get ready."
+ },
+ {
+  "id": "time-127",
+  "topic": "time",
+  "text": "The shop stays open until ten on weekends."
+ },
+ {
+  "id": "time-128",
+  "topic": "time",
+  "text": "I'll let you know by the end of the day."
+ },
+ {
+  "id": "time-129",
+  "topic": "time",
+  "text": "We should plan backwards from the launch date."
+ },
+ {
+  "id": "time-130",
+  "topic": "time",
+  "text": "It's a quarter past, the bus has already gone."
+ },
+ {
+  "id": "time-131",
+  "topic": "time",
+  "text": "How much notice do you need for the meeting?"
+ },
+ {
+  "id": "time-132",
+  "topic": "time",
+  "text": "I've got a tight schedule this week."
+ },
+ {
+  "id": "time-133",
+  "topic": "time",
+  "text": "Shall we say eight o'clock at the cafe?"
+ },
+ {
+  "id": "time-134",
+  "topic": "time",
+  "text": "I was in the middle of something when you called."
+ },
+ {
+  "id": "time-135",
+  "topic": "time",
+  "text": "The event starts promptly, so don't be late."
+ },
+ {
+  "id": "time-136",
+  "topic": "time",
+  "text": "Could you remind me the day before?"
+ },
+ {
+  "id": "time-137",
+  "topic": "time",
+  "text": "I'd like to move my appointment forward an hour."
+ },
+ {
+  "id": "time-138",
+  "topic": "time",
+  "text": "It's already late; let's call it a day."
+ },
+ {
+  "id": "time-139",
+  "topic": "time",
+  "text": "The train leaves on the hour, every hour."
+ },
+ {
+  "id": "time-140",
+  "topic": "time",
+  "text": "We've had this booked for months."
+ },
+ {
+  "id": "time-141",
+  "topic": "time",
+  "text": "I'll be with you in just a moment."
+ },
+ {
+  "id": "time-142",
+  "topic": "time",
+  "text": "Is eleven too early for you?"
+ },
+ {
+  "id": "time-143",
+  "topic": "time",
+  "text": "The week after next suits me better."
+ },
+ {
+  "id": "time-144",
+  "topic": "time",
+  "text": "I've been working on this since early morning."
+ },
+ {
+  "id": "time-145",
+  "topic": "time",
+  "text": "Let's leave the details for another time."
+ },
+ {
+  "id": "time-146",
+  "topic": "time",
+  "text": "Do you mind if we start a little earlier?"
+ },
+ {
+  "id": "time-147",
+  "topic": "time",
+  "text": "The clock in the office is five minutes fast."
+ },
+ {
+  "id": "time-148",
+  "topic": "time",
+  "text": "I'll block out an hour for this tomorrow."
+ },
+ {
+  "id": "time-149",
+  "topic": "time",
+  "text": "Thanks for waiting, the traffic was awful."
+ },
+ {
   "id": "transport-001",
   "topic": "transport",
   "text": "Could you take me to this address, please?"
@@ -15343,6 +15543,206 @@
   "id": "transport-107",
   "topic": "transport",
   "text": "The taxi stops here."
+ },
+ {
+  "id": "transport-108",
+  "topic": "transport",
+  "text": "Could you drop me at the corner, not the station?"
+ },
+ {
+  "id": "transport-109",
+  "topic": "transport",
+  "text": "Is this line running to the airport today?"
+ },
+ {
+  "id": "transport-110",
+  "topic": "transport",
+  "text": "I'd rather take the train than sit in traffic."
+ },
+ {
+  "id": "transport-111",
+  "topic": "transport",
+  "text": "Does this bus go as far as the university?"
+ },
+ {
+  "id": "transport-112",
+  "topic": "transport",
+  "text": "How many stops are left before the museum?"
+ },
+ {
+  "id": "transport-113",
+  "topic": "transport",
+  "text": "The driver didn't turn on the meter."
+ },
+ {
+  "id": "transport-114",
+  "topic": "transport",
+  "text": "I'd like a return ticket to Alexandria, second class."
+ },
+ {
+  "id": "transport-115",
+  "topic": "transport",
+  "text": "Is there a cheaper fare after nine in the evening?"
+ },
+ {
+  "id": "transport-116",
+  "topic": "transport",
+  "text": "The metro was packed, so I walked instead."
+ },
+ {
+  "id": "transport-117",
+  "topic": "transport",
+  "text": "Could you tell me where to change for the ring road?"
+ },
+ {
+  "id": "transport-118",
+  "topic": "transport",
+  "text": "I left my umbrella in the back seat."
+ },
+ {
+  "id": "transport-119",
+  "topic": "transport",
+  "text": "Will the last bus still be running at midnight?"
+ },
+ {
+  "id": "transport-120",
+  "topic": "transport",
+  "text": "I've been waiting twenty minutes for a taxi."
+ },
+ {
+  "id": "transport-121",
+  "topic": "transport",
+  "text": "Could you drive a little faster? I'm late."
+ },
+ {
+  "id": "transport-122",
+  "topic": "transport",
+  "text": "Is the platform on this side or the other?"
+ },
+ {
+  "id": "transport-123",
+  "topic": "transport",
+  "text": "Do I need to validate the ticket before boarding?"
+ },
+ {
+  "id": "transport-124",
+  "topic": "transport",
+  "text": "The app says the next train is in four minutes."
+ },
+ {
+  "id": "transport-125",
+  "topic": "transport",
+  "text": "Could we share a taxi to save money?"
+ },
+ {
+  "id": "transport-126",
+  "topic": "transport",
+  "text": "I missed the stop because I was on the phone."
+ },
+ {
+  "id": "transport-127",
+  "topic": "transport",
+  "text": "Is there a bus that goes directly to the hospital?"
+ },
+ {
+  "id": "transport-128",
+  "topic": "transport",
+  "text": "The ticket machine only takes coins."
+ },
+ {
+  "id": "transport-129",
+  "topic": "transport",
+  "text": "Could you help me read this timetable?"
+ },
+ {
+  "id": "transport-130",
+  "topic": "transport",
+  "text": "We got stuck behind an accident on the bridge."
+ },
+ {
+  "id": "transport-131",
+  "topic": "transport",
+  "text": "Is the fare fixed or does it depend on distance?"
+ },
+ {
+  "id": "transport-132",
+  "topic": "transport",
+  "text": "I'd like to book a seat on the eight o'clock train."
+ },
+ {
+  "id": "transport-133",
+  "topic": "transport",
+  "text": "The bus stopped for ten minutes without any reason."
+ },
+ {
+  "id": "transport-134",
+  "topic": "transport",
+  "text": "Can I bring my bicycle on the metro at this hour?"
+ },
+ {
+  "id": "transport-135",
+  "topic": "transport",
+  "text": "Where do I collect my luggage after the trip?"
+ },
+ {
+  "id": "transport-136",
+  "topic": "transport",
+  "text": "The driver took a longer route than usual."
+ },
+ {
+  "id": "transport-137",
+  "topic": "transport",
+  "text": "Is there a night bus from the airport to the city?"
+ },
+ {
+  "id": "transport-138",
+  "topic": "transport",
+  "text": "Could you stop at the next pharmacy you see?"
+ },
+ {
+  "id": "transport-139",
+  "topic": "transport",
+  "text": "I've never taken this line before."
+ },
+ {
+  "id": "transport-140",
+  "topic": "transport",
+  "text": "The announcement was unclear, so I asked a guard."
+ },
+ {
+  "id": "transport-141",
+  "topic": "transport",
+  "text": "Do children pay the full fare on this bus?"
+ },
+ {
+  "id": "transport-142",
+  "topic": "transport",
+  "text": "I'll wait here until you finish your call."
+ },
+ {
+  "id": "transport-143",
+  "topic": "transport",
+  "text": "The taxi rank is just outside the main exit."
+ },
+ {
+  "id": "transport-144",
+  "topic": "transport",
+  "text": "Can I use the same card on the bus and the metro?"
+ },
+ {
+  "id": "transport-145",
+  "topic": "transport",
+  "text": "We should leave earlier to avoid the rush hour."
+ },
+ {
+  "id": "transport-146",
+  "topic": "transport",
+  "text": "Could you tell me the fare before we start?"
+ },
+ {
+  "id": "transport-147",
+  "topic": "transport",
+  "text": "Thanks, this is my stop. How much do I owe you?"
  },
  {
   "id": "travel-001",

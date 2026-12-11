@@ -1,0 +1,407 @@
+{
+ "topic": "time",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Could you give me a call ten minutes before you arrive?",
+   "ar": "ممكن تكلمني قبل ما توصل بعشر دقايق؟",
+   "ipa": "/kʊd ju gɪv mi ə kɔl tɛn ˈmɪnɪts bɪˈfɔr ju əˈraɪv/",
+   "pron": "arrive التشديد على rive.",
+   "grammar": "before + جملة.",
+   "usage": "تنسيق ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "I've been meaning to call you since Monday.",
+   "ar": "ناوي أكلمك من يوم الاثنين.",
+   "ipa": "/aɪv bɪn ˈminɪŋ tə kɔl ju sɪns ˈmʌndeɪ/",
+   "pron": "meaning فيها /min/ مش /miːnɪŋ/ طويلة أوي.",
+   "grammar": "present perfect continuous + since.",
+   "usage": "لما تتأخر في الرد على حد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Let's set a time that suits everyone.",
+   "ar": "خلينا نحدد وقت يناسب الكل.",
+   "ipa": "/lɛts sɛt ə taɪm ðæt suts ˈɛvriwʌn/",
+   "pron": "suits فيها /u/ طويلة.",
+   "grammar": "that + جملة وصفية.",
+   "usage": "تنسيق اجتماع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "The meeting ran over by twenty minutes.",
+   "ar": "الاجتماع طول عشرين دقيقة زيادة.",
+   "ipa": "/ðə ˈmitɪŋ ræn ˈoʊvər baɪ ˈtwɛnti ˈmɪnɪts/",
+   "pron": "ran فيها /æ/.",
+   "grammar": "run over = يطول عن الوقت.",
+   "usage": "بعد اجتماع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I'll be tied up until about four.",
+   "ar": "هكون مشغول لحد حوالي أربعة.",
+   "ipa": "/aɪl bi taɪd ʌp ənˈtɪl əˈbaʊt fɔr/",
+   "pron": "tied فيها /aɪ/.",
+   "grammar": "be tied up = يكون مشغول.",
+   "usage": "في الشغل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Would tomorrow afternoon work for you?",
+   "ar": "بكرة بعد الضهر يناسبك؟",
+   "ipa": "/wʊd təˈmɑroʊ ˈæftərnun wɜrk fər ju/",
+   "pron": "afternoon التشديد على noon.",
+   "grammar": "Would + فاعل + work = يناسب.",
+   "usage": "اقتراح ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "We're cutting it close, let's leave now.",
+   "ar": "الوقت ضيق، خلينا نمشي دلوقتي.",
+   "ipa": "/wɪr ˈkʌtɪŋ ɪt kloʊs lɛts liv naʊ/",
+   "pron": "close فيها /oʊ/.",
+   "grammar": "present continuous للحالة.",
+   "usage": "قبل موعد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "It's been three weeks since we last met.",
+   "ar": "بقالنا تلات أسابيع من آخر مرة اتقابلنا.",
+   "ipa": "/ɪts bɪn θri wiks sɪns wi læst mɛt/",
+   "pron": "weeks آخرها /ks/.",
+   "grammar": "It's been + مدة + since.",
+   "usage": "لما تقابل حد قديم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I'd rather do it first thing in the morning.",
+   "ar": "أفضل أعملها أول حاجة الصبح.",
+   "ipa": "/aɪd ˈræðər du ɪt fɜrst θɪŋ ɪn ðə ˈmɔrnɪŋ/",
+   "pron": "first فيها /ɜr/.",
+   "grammar": "would rather + مصدر.",
+   "usage": "تحديد وقت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Could we push it back by half an hour?",
+   "ar": "ممكن نأجلها نص ساعة؟",
+   "ipa": "/kʊd wi pʊʃ ɪt bæk baɪ hæf ən ˈaʊər/",
+   "pron": "half الـ l ساكتة.",
+   "grammar": "push back = يأجل.",
+   "usage": "تعديل ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "The deadline falls on a public holiday.",
+   "ar": "آخر ميعاد بيقع في أجازة رسمية.",
+   "ipa": "/ðə ˈdɛdlaɪn fɔlz ɑn ə ˈpʌblɪk ˈhɑlɪdeɪ/",
+   "pron": "holiday التشديد على hol.",
+   "grammar": "fall on + يوم.",
+   "usage": "في العمل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I'll need at least two working days for that.",
+   "ar": "هحتاج يومين عمل على الأقل للحاجة دي.",
+   "ipa": "/aɪl nid ət list tu ˈwɜrkɪŋ deɪz fər ðæt/",
+   "pron": "least فيها /i/ طويلة.",
+   "grammar": "at least = على الأقل.",
+   "usage": "تقدير وقت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Are you still on for Friday evening?",
+   "ar": "لسه معادنا الجمعة بالليل؟",
+   "ipa": "/ɑr ju stɪl ɑn fər ˈfraɪdeɪ ˈivnɪŋ/",
+   "pron": "Friday التشديد على Fri.",
+   "grammar": "be on for = متفق على.",
+   "usage": "تأكيد ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "The appointment has been moved to next Tuesday.",
+   "ar": "الميعاد اتنقل للثلاث الجاي.",
+   "ipa": "/ði əˈpɔɪntmənt həz bɪn muvd tə nɛkst ˈtuzdeɪ/",
+   "pron": "Tuesday التشديد على Tues.",
+   "grammar": "present perfect passive.",
+   "usage": "تغيير ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I lost track of time and missed the call.",
+   "ar": "الوقت جري مني وفاتتني المكالمة.",
+   "ipa": "/aɪ lɔst træk əv taɪm ænd mɪst ðə kɔl/",
+   "pron": "track فيها /æ/.",
+   "grammar": "lose track of time تعبير ثابت.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Can we agree on a firm date today?",
+   "ar": "ينفع نتفق على تاريخ نهائي النهاردة؟",
+   "ipa": "/kæn wi əˈgri ɑn ə fɜrm deɪt təˈdeɪ/",
+   "pron": "firm فيها /ɜr/.",
+   "grammar": "agree on + موضوع.",
+   "usage": "في اجتماع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "It usually takes me forty minutes to get ready.",
+   "ar": "عادةً بياخد مني أربعين دقيقة أجهز.",
+   "ipa": "/ɪt ˈjuʒuəli teɪks mi ˈfɔrti ˈmɪnɪts tə gɛt ˈrɛdi/",
+   "pron": "usually فيها /ʒ/.",
+   "grammar": "take + شخص + وقت.",
+   "usage": "بتحكي عن روتينك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "The shop stays open until ten on weekends.",
+   "ar": "المحل بيفضل فاتح لحد عشرة في الويك إند.",
+   "ipa": "/ðə ʃɑp steɪz ˈoʊpən ənˈtɪl tɛn ɑn ˈwikɛndz/",
+   "pron": "stays فيها /eɪ/.",
+   "grammar": "stay open = يفضل فاتح.",
+   "usage": "سؤال عن المواعيد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I'll let you know by the end of the day.",
+   "ar": "هقولك آخر اليوم.",
+   "ipa": "/aɪl lɛt ju noʊ baɪ ði ɛnd əv ðə deɪ/",
+   "pron": "end فيها /ɛ/.",
+   "grammar": "by the end of = آخر.",
+   "usage": "وعد في العمل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "We should plan backwards from the launch date.",
+   "ar": "لازم نخطط بالعكس من تاريخ الإطلاق.",
+   "ipa": "/wi ʃʊd plæn ˈbækwərdz frəm ðə lɔntʃ deɪt/",
+   "pron": "launch فيها /ɔ/.",
+   "grammar": "plan from + نقطة البداية.",
+   "usage": "تخطيط مشروع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "It's a quarter past, the bus has already gone.",
+   "ar": "الساعة بقت ربع، الباص مشي خلاص.",
+   "ipa": "/ɪts ə ˈkwɔrtər pæst ðə bʌs həz ɔlˈrɛdi gɔn/",
+   "pron": "quarter فيها /kw/.",
+   "grammar": "present perfect مع already.",
+   "usage": "لما تتأخر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "How much notice do you need for the meeting?",
+   "ar": "محتاج تحضير قد إيه قبل الاجتماع؟",
+   "ipa": "/haʊ mʌtʃ ˈnoʊtɪs du ju nid fər ðə ˈmitɪŋ/",
+   "pron": "notice فيها /oʊ/.",
+   "grammar": "how much + اسم.",
+   "usage": "تنسيق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I've got a tight schedule this week.",
+   "ar": "جدولي مضغوط الأسبوع ده.",
+   "ipa": "/aɪv gɑt ə taɪt ˈskɛdʒul ðɪs wik/",
+   "pron": "schedule فيها /skɛdʒ/.",
+   "grammar": "have got = عندي.",
+   "usage": "اعتذار عن ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Shall we say eight o'clock at the cafe?",
+   "ar": "نقول تمانية في الكافيه؟",
+   "ipa": "/ʃæl wi seɪ eɪt əˈklɑk ət ðə kæˈfeɪ/",
+   "pron": "shall فيها /ʃ/.",
+   "grammar": "Shall we + مصدر للاقتراح.",
+   "usage": "اقتراح ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I was in the middle of something when you called.",
+   "ar": "كنت في نص حاجة لما كلمتني.",
+   "ipa": "/aɪ wəz ɪn ðə ˈmɪdəl əv ˈsʌmθɪŋ wɛn ju kɔld/",
+   "pron": "middle فيها /mɪd/.",
+   "grammar": "past continuous + when.",
+   "usage": "تفسير عدم الرد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "The event starts promptly, so don't be late.",
+   "ar": "الحفلة بتبدأ في ميعادها، فمتتأخرش.",
+   "ipa": "/ði ɪˈvɛnt stɑrts ˈprɑmptli soʊ doʊnt bi leɪt/",
+   "pron": "promptly فيها /prɑmpt/.",
+   "grammar": "so + نتيجة.",
+   "usage": "تنبيه ودّي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Could you remind me the day before?",
+   "ar": "ممكن تفكرني اليوم اللي قبله؟",
+   "ipa": "/kʊd ju rɪˈmaɪnd mi ðə deɪ bɪˈfɔr/",
+   "pron": "remind التشديد على mind.",
+   "grammar": "remind + شخص + مفعول.",
+   "usage": "طلب تذكير.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I'd like to move my appointment forward an hour.",
+   "ar": "عايز أقدم ميعادي ساعة.",
+   "ipa": "/aɪd laɪk tə muv maɪ əˈpɔɪntmənt ˈfɔrwərd ən ˈaʊər/",
+   "pron": "forward فيها /fɔrwərd/.",
+   "grammar": "move forward = يقدم.",
+   "usage": "تعديل ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "It's already late; let's call it a day.",
+   "ar": "الوقت اتأخر، خلينا نقفل على كده.",
+   "ipa": "/ɪts ɔlˈrɛdi leɪt lɛts kɔl ɪt ə deɪ/",
+   "pron": "already التشديد على rea.",
+   "grammar": "call it a day تعبير ثابت.",
+   "usage": "آخر يوم شغل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The train leaves on the hour, every hour.",
+   "ar": "القطر بيقوم كل ساعة بالظبط.",
+   "ipa": "/ðə treɪn livz ɑn ði ˈaʊər ˈɛvri ˈaʊər/",
+   "pron": "hour الـ h ساكتة.",
+   "grammar": "on the hour = بالظبط.",
+   "usage": "مواعيد القطر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "We've had this booked for months.",
+   "ar": "الحجز ده من شهور.",
+   "ipa": "/wiv hæd ðɪs bʊkt fər mʌnθs/",
+   "pron": "months آخرها /θs/.",
+   "grammar": "present perfect مع for.",
+   "usage": "تأكيد حجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I'll be with you in just a moment.",
+   "ar": "هكون معاك بعد لحظة.",
+   "ipa": "/aɪl bi wɪð ju ɪn dʒʌst ə ˈmoʊmənt/",
+   "pron": "moment فيها /oʊ/.",
+   "grammar": "in a moment = بعد لحظة.",
+   "usage": "في مكتب أو مكالمة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Is eleven too early for you?",
+   "ar": "الحداشر بدري عليك؟",
+   "ipa": "/ɪz ɪˈlɛvən tu ˈɜrli fər ju/",
+   "pron": "eleven التشديد على lev.",
+   "grammar": "too + صفة في السؤال.",
+   "usage": "اقتراح ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "The week after next suits me better.",
+   "ar": "الأسبوع اللي بعد الجاي يناسبني أكتر.",
+   "ipa": "/ðə wik ˈæftər nɛkst suts mi ˈbɛtər/",
+   "pron": "suits فيها /suts/.",
+   "grammar": "suit = يناسب.",
+   "usage": "تنسيق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I've been working on this since early morning.",
+   "ar": "شغال على ده من الصبح بدري.",
+   "ipa": "/aɪv bɪn ˈwɜrkɪŋ ɑn ðɪs sɪns ˈɜrli ˈmɔrnɪŋ/",
+   "pron": "since فيها /sɪns/.",
+   "grammar": "present perfect continuous + since.",
+   "usage": "بتشرح شغلك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Let's leave the details for another time.",
+   "ar": "خلينا نسيب التفاصيل لوقت تاني.",
+   "ipa": "/lɛts liv ðə ˈditeɪlz fər əˈnʌðər taɪm/",
+   "pron": "details التشديد على de.",
+   "grammar": "leave for = يسيب لـ.",
+   "usage": "في اجتماع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Do you mind if we start a little earlier?",
+   "ar": "تزعل لو بدأنا أبدر شوية؟",
+   "ipa": "/du ju maɪnd ɪf wi stɑrt ə ˈlɪtəl ˈɜrliər/",
+   "pron": "earlier فيها /ɜr/.",
+   "grammar": "Do you mind if + جملة.",
+   "usage": "طلب تغيير ميعاد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "The clock in the office is five minutes fast.",
+   "ar": "ساعة المكتب مقدمة خمس دقايق.",
+   "ipa": "/ðə klɑk ɪn ði ˈɔfɪs ɪz faɪv ˈmɪnɪts fæst/",
+   "pron": "fast فيها /æ/.",
+   "grammar": "be fast = مقدمة.",
+   "usage": "ملاحظة عن الوقت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "I'll block out an hour for this tomorrow.",
+   "ar": "هخصص ساعة للحاجة دي بكرة.",
+   "ipa": "/aɪl blɑk aʊt ən ˈaʊər fər ðɪs təˈmɑroʊ/",
+   "pron": "block فيها /ɑ/.",
+   "grammar": "block out = يخصص وقت.",
+   "usage": "تنظيم اليوم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thanks for waiting, the traffic was awful.",
+   "ar": "شكراً إنك استنيت، الزحمة كانت صعبة.",
+   "ipa": "/θæŋks fər ˈweɪtɪŋ ðə ˈtræfɪk wəz ˈɔfəl/",
+   "pron": "awful فيها /ɔ/.",
+   "grammar": "was + صفة للوصف.",
+   "usage": "لما توصل متأخر.",
+   "level": "B1"
+  }
+ ]
+}

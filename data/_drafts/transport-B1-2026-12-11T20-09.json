@@ -1,0 +1,407 @@
+{
+ "topic": "transport",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Could you drop me at the corner, not the station?",
+   "ar": "ممكن تنزلني عند الناصية مش عند المحطة؟",
+   "ipa": "/kʊd ju drɑp mi ət ðə ˈkɔrnər nɑt ðə ˈsteɪʃən/",
+   "pron": "corner التشديد على cor.",
+   "grammar": "not + اسم للتصحيح.",
+   "usage": "في التاكسي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Is this line running to the airport today?",
+   "ar": "الخط ده بيوصل للمطار النهاردة؟",
+   "ipa": "/ɪz ðɪs laɪn ˈrʌnɪŋ tə ði ˈɛrpɔrt təˈdeɪ/",
+   "pron": "line فيها /aɪ/.",
+   "grammar": "present continuous للخط الحالي.",
+   "usage": "في المترو.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I'd rather take the train than sit in traffic.",
+   "ar": "أفضل القطر على ما أقعد في الزحمة.",
+   "ipa": "/aɪd ˈræðər teɪk ðə treɪn ðæn sɪt ɪn ˈtræfɪk/",
+   "pron": "rather فيها /ð/.",
+   "grammar": "would rather + مصدر + than.",
+   "usage": "اختيار وسيلة مواصلات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Does this bus go as far as the university?",
+   "ar": "الباص ده بيروح لحد الجامعة؟",
+   "ipa": "/dʌz ðɪs bʌs goʊ əz fɑr əz ðə ˌjunɪˈvɜrsɪti/",
+   "pron": "university التشديد على ver.",
+   "grammar": "as far as = لحد.",
+   "usage": "في الباص.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "How many stops are left before the museum?",
+   "ar": "فاضل كام محطة للمتحف؟",
+   "ipa": "/haʊ ˈmɛni stɑps ɑr lɛft bɪˈfɔr ðə mjuˈziəm/",
+   "pron": "stops فيها /ɑ/.",
+   "grammar": "how many + جمع في السؤال.",
+   "usage": "وأنت في الباص.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "The driver didn't turn on the meter.",
+   "ar": "السواق مفتحش العداد.",
+   "ipa": "/ðə ˈdraɪvər ˈdɪdənt tɜrn ɑn ðə ˈmitər/",
+   "pron": "meter فيها /i/ طويلة.",
+   "grammar": "didn't + مصدر للنفي.",
+   "usage": "لما تركب تاكسي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I'd like a return ticket to Alexandria, second class.",
+   "ar": "عايز تذكرة رايح جاي للإسكندرية درجة تانية.",
+   "ipa": "/aɪd laɪk ə rɪˈtɜrn ˈtɪkɪt tə ˌælɪgˈzændriə ˈsɛkənd klæs/",
+   "pron": "return التشديد على turn.",
+   "grammar": "a return ticket = رايح جاي.",
+   "usage": "في شباك التذاكر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Is there a cheaper fare after nine in the evening?",
+   "ar": "في سعر أرخص بعد تسعة بالليل؟",
+   "ipa": "/ɪz ðɛr ə ˈtʃipər fɛr ˈæftər naɪn ɪn ði ˈivnɪŋ/",
+   "pron": "fare فيها /ɛr/.",
+   "grammar": "comparative + after + وقت.",
+   "usage": "سؤال عن التعريفة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "The metro was packed, so I walked instead.",
+   "ar": "المترو كان زحمة، فمشيت بداله.",
+   "ipa": "/ðə ˈmɛtroʊ wəz pækt soʊ aɪ wɔkt ɪnˈstɛd/",
+   "pron": "packed آخرها /kt/.",
+   "grammar": "so + نتيجة.",
+   "usage": "بتحكي عن رحلتك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Could you tell me where to change for the ring road?",
+   "ar": "ممكن تقولي أغير فين للدائري؟",
+   "ipa": "/kʊd ju tɛl mi wɛr tə tʃeɪndʒ fər ðə rɪŋ roʊd/",
+   "pron": "change فيها /tʃ/.",
+   "grammar": "where to + مصدر.",
+   "usage": "في المترو.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I left my umbrella in the back seat.",
+   "ar": "سيبت الشمسية على الكرسي اللي ورا.",
+   "ipa": "/aɪ lɛft maɪ ʌmˈbrɛlə ɪn ðə bæk sit/",
+   "pron": "umbrella التشديد على brel.",
+   "grammar": "past simple لحدث منتهي.",
+   "usage": "بعد نزولك من التاكسي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Will the last bus still be running at midnight?",
+   "ar": "آخر باص بيكون شغال نص الليل؟",
+   "ipa": "/wɪl ðə læst bʌs stɪl bi ˈrʌnɪŋ ət ˈmɪdnaɪt/",
+   "pron": "midnight التشديد على mid.",
+   "grammar": "will + ing للسؤال عن المستقبل.",
+   "usage": "قبل ما تتأخر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I've been waiting twenty minutes for a taxi.",
+   "ar": "بقالي عشرين دقيقة مستني تاكسي.",
+   "ipa": "/aɪv bɪn ˈweɪtɪŋ ˈtwɛnti ˈmɪnɪts fər ə ˈtæksi/",
+   "pron": "twenty فيها /tw/.",
+   "grammar": "present perfect continuous.",
+   "usage": "شكوى بسيطة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Could you drive a little faster? I'm late.",
+   "ar": "ممكن تسرع شوية؟ أنا متأخر.",
+   "ipa": "/kʊd ju draɪv ə ˈlɪtəl ˈfæstər aɪm leɪt/",
+   "pron": "faster فيها /æ/.",
+   "grammar": "comparative في الطلب.",
+   "usage": "في التاكسي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Is the platform on this side or the other?",
+   "ar": "الرصيف في الناحية دي ولا التانية؟",
+   "ipa": "/ɪz ðə ˈplætfɔrm ɑn ðɪs saɪd ɔr ði ˈʌðər/",
+   "pron": "platform التشديد على plat.",
+   "grammar": "or للسؤال بين اختيارين.",
+   "usage": "في المحطة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Do I need to validate the ticket before boarding?",
+   "ar": "لازم أختم التذكرة قبل الركوب؟",
+   "ipa": "/du aɪ nid tə ˈvælɪdeɪt ðə ˈtɪkɪt bɪˈfɔr ˈbɔrdɪŋ/",
+   "pron": "validate التشديد على val.",
+   "grammar": "need to + مصدر.",
+   "usage": "في الترام أو المترو.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "The app says the next train is in four minutes.",
+   "ar": "التطبيق بيقول القطر الجاي بعد أربع دقايق.",
+   "ipa": "/ði æp sɛz ðə nɛkst treɪn ɪz ɪn fɔr ˈmɪnɪts/",
+   "pron": "says بتتقال /sɛz/.",
+   "grammar": "is in + مدة للمستقبل.",
+   "usage": "وأنت بتستنى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Could we share a taxi to save money?",
+   "ar": "ينفع نتشارك تاكسي نوفر فلوس؟",
+   "ipa": "/kʊd wi ʃɛr ə ˈtæksi tə seɪv ˈmʌni/",
+   "pron": "share فيها /ʃɛr/.",
+   "grammar": "to + مصدر للهدف.",
+   "usage": "مع زميل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I missed the stop because I was on the phone.",
+   "ar": "فاتتني المحطة عشان كنت في التليفون.",
+   "ipa": "/aɪ mɪst ðə stɑp bɪˈkɔz aɪ wəz ɑn ðə foʊn/",
+   "pron": "because التشديد على cause.",
+   "grammar": "because + سبب.",
+   "usage": "بتحكي موقف.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Is there a bus that goes directly to the hospital?",
+   "ar": "في باص بيروح المستشفى على طول؟",
+   "ipa": "/ɪz ðɛr ə bʌs ðæt goʊz dəˈrɛktli tə ðə ˈhɑspɪtəl/",
+   "pron": "hospital التشديد على hos.",
+   "grammar": "that + جملة وصفية.",
+   "usage": "سؤال عن الخط.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "The ticket machine only takes coins.",
+   "ar": "ماكينة التذاكر بتاخد فكة بس.",
+   "ipa": "/ðə ˈtɪkɪt məˈʃin ˈoʊnli teɪks kɔɪnz/",
+   "pron": "coins فيها /ɔɪ/.",
+   "grammar": "only + فعل للحصر.",
+   "usage": "في المحطة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Could you help me read this timetable?",
+   "ar": "ممكن تساعدني أقرا الجدول ده؟",
+   "ipa": "/kʊd ju hɛlp mi rid ðɪs ˈtaɪmteɪbəl/",
+   "pron": "timetable التشديد على time.",
+   "grammar": "help + شخص + مصدر.",
+   "usage": "في المحطة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "We got stuck behind an accident on the bridge.",
+   "ar": "اتزنقنا ورا حادثة على الكوبري.",
+   "ipa": "/wi gɑt stʌk bɪˈhaɪnd ən ˈæksɪdənt ɑn ðə brɪdʒ/",
+   "pron": "stuck فيها /ʌ/.",
+   "grammar": "get stuck = يتزنق.",
+   "usage": "بتشرح التأخير.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Is the fare fixed or does it depend on distance?",
+   "ar": "التعريفة ثابتة ولا بتختلف حسب المسافة؟",
+   "ipa": "/ɪz ðə fɛr fɪkst ɔr dʌz ɪt dɪˈpɛnd ɑn ˈdɪstəns/",
+   "pron": "distance التشديد على dis.",
+   "grammar": "depend on + اسم.",
+   "usage": "في التاكسي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I'd like to book a seat on the eight o'clock train.",
+   "ar": "عايز أحجز كرسي على قطر التمانية.",
+   "ipa": "/aɪd laɪk tə bʊk ə sit ɑn ði eɪt əˈklɑk treɪn/",
+   "pron": "o'clock فيها /əˈklɑk/.",
+   "grammar": "on + وسيلة النقل.",
+   "usage": "في الحجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "The bus stopped for ten minutes without any reason.",
+   "ar": "الباص وقف عشر دقايق من غير سبب.",
+   "ipa": "/ðə bʌs stɑpt fər tɛn ˈmɪnɪts wɪˈðaʊt ˈɛni ˈrizən/",
+   "pron": "stopped آخرها /pt/.",
+   "grammar": "without + اسم.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Can I bring my bicycle on the metro at this hour?",
+   "ar": "ينفع أدخل عجلي المترو في الوقت ده؟",
+   "ipa": "/kæn aɪ brɪŋ maɪ ˈbaɪsɪkəl ɑn ðə ˈmɛtroʊ ət ðɪs ˈaʊər/",
+   "pron": "bicycle التشديد على bi.",
+   "grammar": "at this hour = في الوقت ده.",
+   "usage": "سؤال عن القواعد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Where do I collect my luggage after the trip?",
+   "ar": "أستلم شنطي فين بعد الرحلة؟",
+   "ipa": "/wɛr du aɪ kəˈlɛkt maɪ ˈlʌgɪdʒ ˈæftər ðə trɪp/",
+   "pron": "luggage التشديد على lug.",
+   "grammar": "Where do I + مصدر.",
+   "usage": "في المحطة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "The driver took a longer route than usual.",
+   "ar": "السواق خد طريق أطول من المعتاد.",
+   "ipa": "/ðə ˈdraɪvər tʊk ə ˈlɔŋər rut ðæn ˈjuʒuəl/",
+   "pron": "route بتتقال /rut/.",
+   "grammar": "comparative + than.",
+   "usage": "اعتراض على الطريق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Is there a night bus from the airport to the city?",
+   "ar": "في باص ليلي من المطار للمدينة؟",
+   "ipa": "/ɪz ðɛr ə naɪt bʌs frəm ði ˈɛrpɔrt tə ðə ˈsɪti/",
+   "pron": "night فيها /aɪ/.",
+   "grammar": "from ... to ... للاتجاه.",
+   "usage": "سؤال عن المواصلات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Could you stop at the next pharmacy you see?",
+   "ar": "ممكن تقف عند أول صيدلية تشوفها؟",
+   "ipa": "/kʊd ju stɑp ət ðə nɛkst ˈfɑrməsi ju si/",
+   "pron": "pharmacy التشديد على phar.",
+   "grammar": "the next + اسم.",
+   "usage": "في التاكسي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I've never taken this line before.",
+   "ar": "عمري ما ركبت الخط ده قبل كده.",
+   "ipa": "/aɪv ˈnɛvər ˈteɪkən ðɪs laɪn bɪˈfɔr/",
+   "pron": "never التشديد على nev.",
+   "grammar": "present perfect مع never.",
+   "usage": "في المترو.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "The announcement was unclear, so I asked a guard.",
+   "ar": "الإعلان كان مش واضح، فسألت الأمن.",
+   "ipa": "/ði əˈnaʊnsmənt wəz ʌnˈklɪr soʊ aɪ æskt ə gɑrd/",
+   "pron": "unclear التشديد على clear.",
+   "grammar": "so + نتيجة.",
+   "usage": "في المحطة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Do children pay the full fare on this bus?",
+   "ar": "الأطفال بيدفعوا التذكرة كاملة في الباص ده؟",
+   "ipa": "/du ˈtʃɪldrən peɪ ðə fʊl fɛr ɑn ðɪs bʌs/",
+   "pron": "children آخرها /drən/.",
+   "grammar": "Do + جمع في السؤال.",
+   "usage": "سؤال عن التعريفة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I'll wait here until you finish your call.",
+   "ar": "هستنى هنا لحد ما تخلص مكالمتك.",
+   "ipa": "/aɪl weɪt hɪr ənˈtɪl ju ˈfɪnɪʃ jər kɔl/",
+   "pron": "until التشديد على til.",
+   "grammar": "until + جملة.",
+   "usage": "وأنت مستني حد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "The taxi rank is just outside the main exit.",
+   "ar": "موقف التاكسي برة البوابة الرئيسية على طول.",
+   "ipa": "/ðə ˈtæksi ræŋk ɪz dʒʌst aʊtˈsaɪd ðə meɪn ˈɛgzɪt/",
+   "pron": "exit فيها /ɛg/.",
+   "grammar": "just outside = على طول برة.",
+   "usage": "في المحطة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Can I use the same card on the bus and the metro?",
+   "ar": "ينفع أستخدم نفس الكارت في الباص والمترو؟",
+   "ipa": "/kæn aɪ juz ðə seɪm kɑrd ɑn ðə bʌs ænd ðə ˈmɛtroʊ/",
+   "pron": "use بتتقال /juz/.",
+   "grammar": "the same + اسم.",
+   "usage": "سؤال عن الكارت الموحد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "We should leave earlier to avoid the rush hour.",
+   "ar": "لازم نمشي أبدر نتجنب وقت الزحمة.",
+   "ipa": "/wi ʃʊd liv ˈɜrliər tə əˈvɔɪd ðə rʌʃ ˈaʊər/",
+   "pron": "avoid التشديد على void.",
+   "grammar": "to + مصدر للهدف.",
+   "usage": "تخطيط سفر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Could you tell me the fare before we start?",
+   "ar": "ممكن تقولي الأجرة قبل ما نمشي؟",
+   "ipa": "/kʊd ju tɛl mi ðə fɛr bɪˈfɔr wi stɑrt/",
+   "pron": "start فيها /ɑr/.",
+   "grammar": "before + جملة.",
+   "usage": "في التاكسي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thanks, this is my stop. How much do I owe you?",
+   "ar": "شكراً، دي محطتي. أدفعلك كام؟",
+   "ipa": "/θæŋks ðɪs ɪz maɪ stɑp haʊ mʌtʃ du aɪ oʊ ju/",
+   "pron": "owe فيها /oʊ/.",
+   "grammar": "How much do I owe you? سؤال عن الحساب.",
+   "usage": "آخر الرحلة.",
+   "level": "B1"
+  }
+ ]
+}
