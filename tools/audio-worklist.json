@@ -17933,5 +17933,405 @@
   "id": "email-154",
   "topic": "email",
   "text": "Best regards, and thanks again for your help."
+ },
+ {
+  "id": "smalltalk-120",
+  "topic": "smalltalk",
+  "text": "How's your week been so far?"
+ },
+ {
+  "id": "smalltalk-121",
+  "topic": "smalltalk",
+  "text": "Anything interesting happen since we last spoke?"
+ },
+ {
+  "id": "smalltalk-122",
+  "topic": "smalltalk",
+  "text": "I've been meaning to ask how your new job is going."
+ },
+ {
+  "id": "smalltalk-123",
+  "topic": "smalltalk",
+  "text": "That sounds like a lot to deal with."
+ },
+ {
+  "id": "smalltalk-124",
+  "topic": "smalltalk",
+  "text": "I can't believe it's already December."
+ },
+ {
+  "id": "smalltalk-125",
+  "topic": "smalltalk",
+  "text": "What have you been doing these days?"
+ },
+ {
+  "id": "smalltalk-126",
+  "topic": "smalltalk",
+  "text": "Do you get much time off over the holidays?"
+ },
+ {
+  "id": "smalltalk-127",
+  "topic": "smalltalk",
+  "text": "I heard you moved to a new place, how is it?"
+ },
+ {
+  "id": "smalltalk-128",
+  "topic": "smalltalk",
+  "text": "Speaking of work, did you finish that project?"
+ },
+ {
+  "id": "smalltalk-129",
+  "topic": "smalltalk",
+  "text": "Anyway, I should probably let you go."
+ },
+ {
+  "id": "smalltalk-130",
+  "topic": "smalltalk",
+  "text": "Let's catch up properly over coffee sometime."
+ },
+ {
+  "id": "smalltalk-131",
+  "topic": "smalltalk",
+  "text": "I'm not sure I follow, could you explain again?"
+ },
+ {
+  "id": "smalltalk-132",
+  "topic": "smalltalk",
+  "text": "That reminds me, I still owe you an answer."
+ },
+ {
+  "id": "smalltalk-133",
+  "topic": "smalltalk",
+  "text": "To be honest, I haven't decided yet."
+ },
+ {
+  "id": "smalltalk-134",
+  "topic": "smalltalk",
+  "text": "It's not really my kind of thing, but thanks."
+ },
+ {
+  "id": "smalltalk-135",
+  "topic": "smalltalk",
+  "text": "I'd say it's worth a try."
+ },
+ {
+  "id": "smalltalk-136",
+  "topic": "smalltalk",
+  "text": "We should probably head back before it gets dark."
+ },
+ {
+  "id": "smalltalk-137",
+  "topic": "smalltalk",
+  "text": "Do you see your family often these days?"
+ },
+ {
+  "id": "smalltalk-138",
+  "topic": "smalltalk",
+  "text": "Did you end up getting that job?"
+ },
+ {
+  "id": "smalltalk-139",
+  "topic": "smalltalk",
+  "text": "I meant to call you yesterday but it got late."
+ },
+ {
+  "id": "smalltalk-140",
+  "topic": "smalltalk",
+  "text": "Have you seen the new café that opened downstairs?"
+ },
+ {
+  "id": "smalltalk-141",
+  "topic": "smalltalk",
+  "text": "I'm not really in the mood for a big night out."
+ },
+ {
+  "id": "smalltalk-142",
+  "topic": "smalltalk",
+  "text": "Shall we say seven at the usual place?"
+ },
+ {
+  "id": "smalltalk-143",
+  "topic": "smalltalk",
+  "text": "You've got a point there, I missed that."
+ },
+ {
+  "id": "smalltalk-144",
+  "topic": "smalltalk",
+  "text": "I'll let you know as soon as I hear anything."
+ },
+ {
+  "id": "smalltalk-145",
+  "topic": "smalltalk",
+  "text": "It was good seeing you after so long."
+ },
+ {
+  "id": "smalltalk-146",
+  "topic": "smalltalk",
+  "text": "How long have you been learning English?"
+ },
+ {
+  "id": "smalltalk-147",
+  "topic": "smalltalk",
+  "text": "Do you mind if we talk about this later?"
+ },
+ {
+  "id": "smalltalk-148",
+  "topic": "smalltalk",
+  "text": "I'd rather hear your side of the story."
+ },
+ {
+  "id": "smalltalk-149",
+  "topic": "smalltalk",
+  "text": "Mind if I join you for a minute?"
+ },
+ {
+  "id": "smalltalk-150",
+  "topic": "smalltalk",
+  "text": "I'm terrible with names, remind me again."
+ },
+ {
+  "id": "smalltalk-151",
+  "topic": "smalltalk",
+  "text": "We ended up staying much longer than planned."
+ },
+ {
+  "id": "smalltalk-152",
+  "topic": "smalltalk",
+  "text": "It's been one of those weeks, honestly."
+ },
+ {
+  "id": "smalltalk-153",
+  "topic": "smalltalk",
+  "text": "Would you be up for a walk after lunch?"
+ },
+ {
+  "id": "smalltalk-154",
+  "topic": "smalltalk",
+  "text": "Tell me if I'm talking too much."
+ },
+ {
+  "id": "smalltalk-155",
+  "topic": "smalltalk",
+  "text": "I didn't catch that, the line was bad."
+ },
+ {
+  "id": "smalltalk-156",
+  "topic": "smalltalk",
+  "text": "Long time no see, you look well."
+ },
+ {
+  "id": "smalltalk-157",
+  "topic": "smalltalk",
+  "text": "Say hello to your brother for me."
+ },
+ {
+  "id": "smalltalk-158",
+  "topic": "smalltalk",
+  "text": "I'll drop you a message when I get home."
+ },
+ {
+  "id": "smalltalk-159",
+  "topic": "smalltalk",
+  "text": "It's getting late, I'd better be off."
+ },
+ {
+  "id": "social-121",
+  "topic": "social",
+  "text": "Thanks for inviting me, I'd love to come."
+ },
+ {
+  "id": "social-122",
+  "topic": "social",
+  "text": "Sorry I couldn't make it to the party."
+ },
+ {
+  "id": "social-123",
+  "topic": "social",
+  "text": "What time should I arrive on Saturday?"
+ },
+ {
+  "id": "social-124",
+  "topic": "social",
+  "text": "Can I bring a friend along with me?"
+ },
+ {
+  "id": "social-125",
+  "topic": "social",
+  "text": "We're celebrating my sister's engagement next week."
+ },
+ {
+  "id": "social-126",
+  "topic": "social",
+  "text": "The wedding is at the family home in June."
+ },
+ {
+  "id": "social-127",
+  "topic": "social",
+  "text": "I've been invited to a dinner at my neighbour's."
+ },
+ {
+  "id": "social-128",
+  "topic": "social",
+  "text": "Would you like to join us for lunch on Friday?"
+ },
+ {
+  "id": "social-129",
+  "topic": "social",
+  "text": "I'm afraid I have another commitment that evening."
+ },
+ {
+  "id": "social-130",
+  "topic": "social",
+  "text": "Let's meet a bit earlier to help with the setup."
+ },
+ {
+  "id": "social-131",
+  "topic": "social",
+  "text": "Do you know many people at this gathering?"
+ },
+ {
+  "id": "social-132",
+  "topic": "social",
+  "text": "I only know the host, so I'll stay close to you."
+ },
+ {
+  "id": "social-133",
+  "topic": "social",
+  "text": "It's polite to arrive on time in this country."
+ },
+ {
+  "id": "social-134",
+  "topic": "social",
+  "text": "We bought them a small gift from all of us."
+ },
+ {
+  "id": "social-135",
+  "topic": "social",
+  "text": "The food was lovely, please thank your mother."
+ },
+ {
+  "id": "social-136",
+  "topic": "social",
+  "text": "Well done on passing your driving test!"
+ },
+ {
+  "id": "social-137",
+  "topic": "social",
+  "text": "I heard the good news, well done."
+ },
+ {
+  "id": "social-138",
+  "topic": "social",
+  "text": "Thanks for having us, we had a great time."
+ },
+ {
+  "id": "social-139",
+  "topic": "social",
+  "text": "Shall I take a photo of everyone together?"
+ },
+ {
+  "id": "social-140",
+  "topic": "social",
+  "text": "I'll introduce you to my cousins when they arrive."
+ },
+ {
+  "id": "social-141",
+  "topic": "social",
+  "text": "The party finished much later than we expected."
+ },
+ {
+  "id": "social-142",
+  "topic": "social",
+  "text": "Would you mind if I left a little early?"
+ },
+ {
+  "id": "social-143",
+  "topic": "social",
+  "text": "I'm sorry, I have to leave before the speeches."
+ },
+ {
+  "id": "social-144",
+  "topic": "social",
+  "text": "Let's do something quieter next weekend."
+ },
+ {
+  "id": "social-145",
+  "topic": "social",
+  "text": "It was nice meeting your friends last night."
+ },
+ {
+  "id": "social-146",
+  "topic": "social",
+  "text": "I've sent you the photos from the dinner."
+ },
+ {
+  "id": "social-147",
+  "topic": "social",
+  "text": "We're planning a small gathering at home."
+ },
+ {
+  "id": "social-148",
+  "topic": "social",
+  "text": "Do you usually celebrate this holiday with family?"
+ },
+ {
+  "id": "social-149",
+  "topic": "social",
+  "text": "I'll pick you up at eight so we arrive together."
+ },
+ {
+  "id": "social-150",
+  "topic": "social",
+  "text": "The invitation says smart casual, so no tie."
+ },
+ {
+  "id": "social-151",
+  "topic": "social",
+  "text": "I'd like to thank everyone for coming tonight."
+ },
+ {
+  "id": "social-152",
+  "topic": "social",
+  "text": "It means a lot that you made the effort."
+ },
+ {
+  "id": "social-153",
+  "topic": "social",
+  "text": "Shall we split the bill between the four of us?"
+ },
+ {
+  "id": "social-154",
+  "topic": "social",
+  "text": "I didn't want to leave without saying goodbye."
+ },
+ {
+  "id": "social-155",
+  "topic": "social",
+  "text": "Next time it's my turn to host."
+ },
+ {
+  "id": "social-156",
+  "topic": "social",
+  "text": "Would you like me to save you a seat?"
+ },
+ {
+  "id": "social-157",
+  "topic": "social",
+  "text": "We missed you at the gathering yesterday."
+ },
+ {
+  "id": "social-158",
+  "topic": "social",
+  "text": "I'm not sure what to wear to the reception."
+ },
+ {
+  "id": "social-159",
+  "topic": "social",
+  "text": "There were far more guests than we expected."
+ },
+ {
+  "id": "social-160",
+  "topic": "social",
+  "text": "Let me know when you get home safely."
  }
 ]

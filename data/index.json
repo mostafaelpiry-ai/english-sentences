@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 3587,
+  "total": 3667,
   "topics": [
     {
       "id": "greetings",
@@ -22,11 +22,11 @@
       "titleEn": "Small talk",
       "icon": "☕",
       "file": "data/smalltalk.json",
-      "count": 119,
+      "count": 159,
       "levels": {
         "A1": 30,
         "A2": 49,
-        "B1": 40
+        "B1": 80
       }
     },
     {
@@ -273,10 +273,10 @@
       "titleEn": "Social situations",
       "icon": "🎉",
       "file": "data/social.json",
-      "count": 120,
+      "count": 160,
       "levels": {
         "A2": 40,
-        "B1": 40,
+        "B1": 80,
         "A1": 40
       }
     },
