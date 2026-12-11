@@ -1,0 +1,407 @@
+{
+ "topic": "time",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I'd rather leave early than sit in traffic.",
+   "ar": "أفضل أمشي بدري عن إني أقعد في الزحمة.",
+   "ipa": "/aɪd ˈræðər liv ˈɜrli ðæn sɪt ɪn ˈtræfɪk/",
+   "pron": "early فيها /ɜr/.",
+   "grammar": "rather ... than.",
+   "usage": "تخطيط وقت.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Could we push the meeting back by half an hour?",
+   "ar": "ينفع نأخر الاجتماع نص ساعة؟",
+   "ipa": "/kʊd wi pʊʃ ðə ˈmitɪŋ bæk baɪ hæf ən ˈaʊər/",
+   "pron": "push فيها /pʊʃ/.",
+   "grammar": "by + مدة.",
+   "usage": "تغيير موعد.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I've been meaning to reply for days.",
+   "ar": "كنت ناوي أرد من أيام.",
+   "ipa": "/aɪv bɪn ˈminɪŋ tə rɪˈplaɪ fər deɪz/",
+   "pron": "meaning فيها /min/.",
+   "grammar": "have been meaning to.",
+   "usage": "اعتذار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "It's about time we sorted this out.",
+   "ar": "بقى وقتها نظبط الموضوع ده.",
+   "ipa": "/ɪts əˈbaʊt taɪm wi ˈsɔrtɪd ðɪs aʊt/",
+   "pron": "sorted آخرها /ɪd/.",
+   "grammar": "It's about time + ماضي.",
+   "usage": "مبادرة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "We've got plenty of time, so let's not rush.",
+   "ar": "عندنا وقت كتير، فخلينا مااستعجلش.",
+   "ipa": "/wiv gɑt ˈplɛnti əv taɪm soʊ lɛts nɑt rʌʃ/",
+   "pron": "plenty فيها /plɛn/.",
+   "grammar": "so + نتيجة.",
+   "usage": "تطمين.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Time ran away with me and I was late.",
+   "ar": "الوقت جري مني واتأخرت.",
+   "ipa": "/taɪm ræn əˈweɪ wɪð mi ənd aɪ wəz leɪt/",
+   "pron": "ran فيها /ræn/.",
+   "grammar": "run away with someone تعبير.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Could you give me until Thursday to decide?",
+   "ar": "ممكن تديني لحد الخميس أقرر؟",
+   "ipa": "/kʊd ju gɪv mi ənˈtɪl ˈθɜrzdeɪ tə dɪˈsaɪd/",
+   "pron": "decide التشديد على cide.",
+   "grammar": "until + وقت + to.",
+   "usage": "طلب مهلة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "It'll take longer than we thought.",
+   "ar": "هياخد وقت أطول من اللي فكرنا فيه.",
+   "ipa": "/ɪtl teɪk ˈlɔŋər ðæn wi θɔt/",
+   "pron": "thought فيها /θɔt/.",
+   "grammar": "longer than.",
+   "usage": "توقع وقت.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I'd rather get it done today than leave it till Monday.",
+   "ar": "أفضل أخلصه النهاردة عن إني أسيبه للاتنين.",
+   "ipa": "/aɪd ˈræðər gɛt ɪt dʌn təˈdeɪ ðæn liv ɪt tɪl ˈmʌndeɪ/",
+   "pron": "done فيها /dʌn/.",
+   "grammar": "rather ... than.",
+   "usage": "إدارة وقت.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Have you got a moment to go through this?",
+   "ar": "عندك لحظة نعدي على ده؟",
+   "ipa": "/hæv ju gɑt ə ˈmoʊmənt tə goʊ θru ðɪs/",
+   "pron": "moment التشديد على mo.",
+   "grammar": "go through = يعدي على.",
+   "usage": "في الشغل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "The deadline has been moved to the fifteenth.",
+   "ar": "الموعد النهائي اتنقل للخمستاشر.",
+   "ipa": "/ðə ˈdɛdlaɪn hæz bɪn muvd tə ðə ˈfɪftinθ/",
+   "pron": "deadline التشديد على dead.",
+   "grammar": "present perfect passive.",
+   "usage": "إعلان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "By the time we arrived, it had already started.",
+   "ar": "لما وصلنا كانت بدأت خلاص.",
+   "ipa": "/baɪ ðə taɪm wi əˈraɪvd ɪt hæd ɔlˈrɛdi ˈstɑrtɪd/",
+   "pron": "started آخرها /ɪd/.",
+   "grammar": "past perfect.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I'm running a bit late, could we start without me?",
+   "ar": "هتأخر شوية، ينفع تبدأوا من غيري؟",
+   "ipa": "/aɪm ˈrʌnɪŋ ə bɪt leɪt kʊd wi stɑrt wɪˈðaʊt mi/",
+   "pron": "late فيها /leɪt/.",
+   "grammar": "could we + مصدر.",
+   "usage": "اعتذار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "It's worth setting a reminder for the day before.",
+   "ar": "يستاهل تعمل تذكير قبلها بيوم.",
+   "ipa": "/ɪts wɜrθ ˈsɛtɪŋ ə rɪˈmaɪndər fər ðə deɪ bɪˈfɔr/",
+   "pron": "reminder التشديد على mind.",
+   "grammar": "worth + فعل + ing.",
+   "usage": "تنظيم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "We should have started earlier, honestly.",
+   "ar": "كان لازم نبدأ بدري بصراحة.",
+   "ipa": "/wi ʃʊd hæv ˈstɑrtɪd ˈɜrliər ˈɑnəstli/",
+   "pron": "honestly فيها /ɑn/.",
+   "grammar": "should have + p.p.",
+   "usage": "مراجعة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "How long do you think it'll take to finish?",
+   "ar": "متوقع ياخد وقت قد إيه يخلص؟",
+   "ipa": "/haʊ lɔŋ du ju θɪŋk ɪtl teɪk tə ˈfɪnɪʃ/",
+   "pron": "finish فيها /fɪn/.",
+   "grammar": "How long + do you think.",
+   "usage": "تخطيط.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Could we bring it forward to ten instead?",
+   "ar": "ينفع نقدمه للعشرة بدل كده؟",
+   "ipa": "/kʊd wi brɪŋ ɪt ˈfɔrwərd tə tɛn ɪnˈstɛd/",
+   "pron": "forward فيها /fɔr/.",
+   "grammar": "bring forward = يقدم.",
+   "usage": "تغيير موعد.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I've set aside two hours for this.",
+   "ar": "حجزت ساعتين للموضوع ده.",
+   "ipa": "/aɪv sɛt əˈsaɪd tu ˈaʊərz fər ðɪs/",
+   "pron": "aside فيها /saɪd/.",
+   "grammar": "set aside = يحجز.",
+   "usage": "تخطيط.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "It's the busiest time of the week for us.",
+   "ar": "ده أكتر وقت مشغول عندنا في الأسبوع.",
+   "ipa": "/ɪts ðə ˈbɪziəst taɪm əv ðə wik fər ʌs/",
+   "pron": "busiest فيها /bɪz/.",
+   "grammar": "superlative + time.",
+   "usage": "كلام عن الشغل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Would it be better to postpone until next week?",
+   "ar": "مش أحسن نأجل للأسبوع الجاي؟",
+   "ipa": "/wʊd ɪt bi ˈbɛtər tə poʊstˈpoʊn ənˈtɪl nɛkst wik/",
+   "pron": "postpone التشديد على spone.",
+   "grammar": "until + وقت.",
+   "usage": "اقتراح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I've had this in my diary for a month.",
+   "ar": "الموضوع ده في أجندتي من شهر.",
+   "ipa": "/aɪv hæd ðɪs ɪn maɪ ˈdaɪəri fər ə mʌnθ/",
+   "pron": "diary فيها /daɪ/.",
+   "grammar": "present perfect + for.",
+   "usage": "تنظيم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Let's aim to finish by four at the latest.",
+   "ar": "خلينا نستهدف نخلص أربعة بالكتير.",
+   "ipa": "/lɛts eɪm tə ˈfɪnɪʃ baɪ fɔr ət ðə ˈleɪtəst/",
+   "pron": "aim فيها /eɪm/.",
+   "grammar": "at the latest = بالكتير.",
+   "usage": "تخطيط.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I didn't have time to look at it properly.",
+   "ar": "مكانش عندي وقت أبص عليه كويس.",
+   "ipa": "/aɪ ˈdɪdənt hæv taɪm tə lʊk ət ɪt ˈprɑpərli/",
+   "pron": "properly التشديد على prop.",
+   "grammar": "have time to + مصدر.",
+   "usage": "اعتذار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Give me a nudge the night before, please.",
+   "ar": "نبهني الليلة اللي قبلها لو سمحت.",
+   "ipa": "/gɪv mi ə nʌdʒ ðə naɪt bɪˈfɔr pliz/",
+   "pron": "nudge فيها /nʌdʒ/.",
+   "grammar": "give someone a nudge تعبير.",
+   "usage": "طلب تذكير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "It took me twice as long as I planned.",
+   "ar": "خد ضعف الوقت اللي خططته.",
+   "ipa": "/ɪt tʊk mi twaɪs əz lɔŋ əz aɪ plænd/",
+   "pron": "twice فيها /twaɪs/.",
+   "grammar": "twice as long as.",
+   "usage": "مراجعة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "We're cutting it fine, so let's go now.",
+   "ar": "الوقت ضيق أوي، فخلينا نمشي دلوقتي.",
+   "ipa": "/wɪr ˈkʌtɪŋ ɪt faɪn soʊ lɛts goʊ naʊ/",
+   "pron": "cutting فيها /kʌt/.",
+   "grammar": "cut it fine تعبير.",
+   "usage": "استعجال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "I'd rather have too much time than too little.",
+   "ar": "أفضل يكون معايا وقت زيادة عن وقت قليل.",
+   "ipa": "/aɪd ˈræðər hæv tu mʌtʃ taɪm ðæn tu ˈlɪtəl/",
+   "pron": "little فيها /lɪt/.",
+   "grammar": "rather ... than.",
+   "usage": "رأي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "The meeting overran by about twenty minutes.",
+   "ar": "الاجتماع طول حوالي عشرين دقيقة.",
+   "ipa": "/ðə ˈmitɪŋ ˌoʊvərˈræn baɪ əˈbaʊt ˈtwɛnti ˈmɪnɪts/",
+   "pron": "overran التشديد على ran.",
+   "grammar": "by + مقدار.",
+   "usage": "في الشغل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Is Friday still convenient for you?",
+   "ar": "الجمعة لسه مناسبالك؟",
+   "ipa": "/ɪz ˈfraɪdeɪ stɪl kənˈvinyənt fər ju/",
+   "pron": "convenient التشديد على ven.",
+   "grammar": "still = لسه.",
+   "usage": "تأكيد موعد.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "I'll need at least a week's notice.",
+   "ar": "محتاج إشعار قبلها بأسبوع على الأقل.",
+   "ipa": "/aɪl nid ət list ə wiks ˈnoʊtɪs/",
+   "pron": "notice التشديد على no.",
+   "grammar": "at least = على الأقل.",
+   "usage": "شرط.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Let's leave that for another time.",
+   "ar": "خلينا نسيب ده لوقت تاني.",
+   "ipa": "/lɛts liv ðæt fər əˈnʌðər taɪm/",
+   "pron": "leave فيها /liv/.",
+   "grammar": "leave for another time.",
+   "usage": "تأجيل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "It's already half past, we should start.",
+   "ar": "بقت ونص، لازم نبدأ.",
+   "ipa": "/ɪts ɔlˈrɛdi hæf pæst wi ʃʊd stɑrt/",
+   "pron": "past فيها /pæst/.",
+   "grammar": "should + مصدر.",
+   "usage": "في اجتماع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "I've been putting this off for too long.",
+   "ar": "بأجل الموضوع ده من وقت طويل.",
+   "ipa": "/aɪv bɪn ˈpʊtɪŋ ðɪs ɔf fər tu lɔŋ/",
+   "pron": "putting فيها /pʊt/.",
+   "grammar": "put off + اسم.",
+   "usage": "اعتراف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Could we agree on a realistic date?",
+   "ar": "ينفع نتفق على ميعاد واقعي؟",
+   "ipa": "/kʊd wi əˈgri ɑn ə ˌriəˈlɪstɪk deɪt/",
+   "pron": "realistic التشديد على lis.",
+   "grammar": "agree on + اسم.",
+   "usage": "تخطيط.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "The earlier we start, the sooner we finish.",
+   "ar": "كل ما نبدأ بدري نخلص بدري.",
+   "ipa": "/ði ˈɜrliər wi stɑrt ðə ˈsunər wi ˈfɪnɪʃ/",
+   "pron": "sooner فيها /sun/.",
+   "grammar": "the + comparative.",
+   "usage": "تحفيز.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I didn't realise it was that late.",
+   "ar": "مكانش في بالي إن الوقت اتأخر للدرجة دي.",
+   "ipa": "/aɪ ˈdɪdənt ˈrɪəlaɪz ɪt wəz ðæt leɪt/",
+   "pron": "realise فيها /rɪə/.",
+   "grammar": "that + صفة للتأكيد.",
+   "usage": "مفاجأة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Let me check my calendar and get back to you.",
+   "ar": "خليني أبص على الأجندة وأرد عليك.",
+   "ipa": "/lɛt mi tʃɛk maɪ ˈkæləndər ənd gɛt bæk tə ju/",
+   "pron": "calendar التشديد على cal.",
+   "grammar": "let me + مصدر.",
+   "usage": "في الشغل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "We're slightly behind schedule but still on track.",
+   "ar": "احنا متأخرين شوية بس لسه في الخطة.",
+   "ipa": "/wɪr ˈslaɪtli bɪˈhaɪnd ˈskɛdʒul bʌt stɪl ɑn træk/",
+   "pron": "schedule التشديد على sched.",
+   "grammar": "but للاستدراك.",
+   "usage": "متابعة مشروع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Could you give me five more minutes?",
+   "ar": "ممكن تديني خمس دقايق كمان؟",
+   "ipa": "/kʊd ju gɪv mi faɪv mɔr ˈmɪnɪts/",
+   "pron": "minutes فيها /mɪn/.",
+   "grammar": "more + وقت.",
+   "usage": "طلب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thanks for waiting, I know it took a while.",
+   "ar": "شكراً على الانتظار، عارف إنها خدت وقت.",
+   "ipa": "/θæŋks fər ˈweɪtɪŋ aɪ noʊ ɪt tʊk ə waɪl/",
+   "pron": "waiting فيها /weɪt/.",
+   "grammar": "thank for + فعل + ing.",
+   "usage": "اعتذار.",
+   "level": "B2"
+  }
+ ]
+}

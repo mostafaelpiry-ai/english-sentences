@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4560,
+  "total": 4640,
   "topics": [
     {
       "id": "greetings",
@@ -217,11 +217,12 @@
       "titleEn": "Time and appointments",
       "icon": "🕒",
       "file": "data/time.json",
-      "count": 149,
+      "count": 189,
       "levels": {
         "A1": 62,
         "A2": 35,
-        "B1": 52
+        "B1": 52,
+        "B2": 40
       }
     },
     {
@@ -369,11 +370,12 @@
       "titleEn": "At the market",
       "icon": "💬",
       "file": "data/market.json",
-      "count": 144,
+      "count": 184,
       "levels": {
         "A2": 64,
         "B1": 40,
-        "A1": 40
+        "A1": 40,
+        "B2": 40
       }
     }
   ]

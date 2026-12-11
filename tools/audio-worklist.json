@@ -22798,5 +22798,405 @@
   "id": "transport-187",
   "topic": "transport",
   "text": "Is the ticket office open on Sundays?"
+ },
+ {
+  "id": "time-150",
+  "topic": "time",
+  "text": "I'd rather leave early than sit in traffic."
+ },
+ {
+  "id": "time-151",
+  "topic": "time",
+  "text": "Could we push the meeting back by half an hour?"
+ },
+ {
+  "id": "time-152",
+  "topic": "time",
+  "text": "I've been meaning to reply for days."
+ },
+ {
+  "id": "time-153",
+  "topic": "time",
+  "text": "It's about time we sorted this out."
+ },
+ {
+  "id": "time-154",
+  "topic": "time",
+  "text": "We've got plenty of time, so let's not rush."
+ },
+ {
+  "id": "time-155",
+  "topic": "time",
+  "text": "Time ran away with me and I was late."
+ },
+ {
+  "id": "time-156",
+  "topic": "time",
+  "text": "Could you give me until Thursday to decide?"
+ },
+ {
+  "id": "time-157",
+  "topic": "time",
+  "text": "It'll take longer than we thought."
+ },
+ {
+  "id": "time-158",
+  "topic": "time",
+  "text": "I'd rather get it done today than leave it till Monday."
+ },
+ {
+  "id": "time-159",
+  "topic": "time",
+  "text": "Have you got a moment to go through this?"
+ },
+ {
+  "id": "time-160",
+  "topic": "time",
+  "text": "The deadline has been moved to the fifteenth."
+ },
+ {
+  "id": "time-161",
+  "topic": "time",
+  "text": "By the time we arrived, it had already started."
+ },
+ {
+  "id": "time-162",
+  "topic": "time",
+  "text": "I'm running a bit late, could we start without me?"
+ },
+ {
+  "id": "time-163",
+  "topic": "time",
+  "text": "It's worth setting a reminder for the day before."
+ },
+ {
+  "id": "time-164",
+  "topic": "time",
+  "text": "We should have started earlier, honestly."
+ },
+ {
+  "id": "time-165",
+  "topic": "time",
+  "text": "How long do you think it'll take to finish?"
+ },
+ {
+  "id": "time-166",
+  "topic": "time",
+  "text": "Could we bring it forward to ten instead?"
+ },
+ {
+  "id": "time-167",
+  "topic": "time",
+  "text": "I've set aside two hours for this."
+ },
+ {
+  "id": "time-168",
+  "topic": "time",
+  "text": "It's the busiest time of the week for us."
+ },
+ {
+  "id": "time-169",
+  "topic": "time",
+  "text": "Would it be better to postpone until next week?"
+ },
+ {
+  "id": "time-170",
+  "topic": "time",
+  "text": "I've had this in my diary for a month."
+ },
+ {
+  "id": "time-171",
+  "topic": "time",
+  "text": "Let's aim to finish by four at the latest."
+ },
+ {
+  "id": "time-172",
+  "topic": "time",
+  "text": "I didn't have time to look at it properly."
+ },
+ {
+  "id": "time-173",
+  "topic": "time",
+  "text": "Give me a nudge the night before, please."
+ },
+ {
+  "id": "time-174",
+  "topic": "time",
+  "text": "It took me twice as long as I planned."
+ },
+ {
+  "id": "time-175",
+  "topic": "time",
+  "text": "We're cutting it fine, so let's go now."
+ },
+ {
+  "id": "time-176",
+  "topic": "time",
+  "text": "I'd rather have too much time than too little."
+ },
+ {
+  "id": "time-177",
+  "topic": "time",
+  "text": "The meeting overran by about twenty minutes."
+ },
+ {
+  "id": "time-178",
+  "topic": "time",
+  "text": "Is Friday still convenient for you?"
+ },
+ {
+  "id": "time-179",
+  "topic": "time",
+  "text": "I'll need at least a week's notice."
+ },
+ {
+  "id": "time-180",
+  "topic": "time",
+  "text": "Let's leave that for another time."
+ },
+ {
+  "id": "time-181",
+  "topic": "time",
+  "text": "It's already half past, we should start."
+ },
+ {
+  "id": "time-182",
+  "topic": "time",
+  "text": "I've been putting this off for too long."
+ },
+ {
+  "id": "time-183",
+  "topic": "time",
+  "text": "Could we agree on a realistic date?"
+ },
+ {
+  "id": "time-184",
+  "topic": "time",
+  "text": "The earlier we start, the sooner we finish."
+ },
+ {
+  "id": "time-185",
+  "topic": "time",
+  "text": "I didn't realise it was that late."
+ },
+ {
+  "id": "time-186",
+  "topic": "time",
+  "text": "Let me check my calendar and get back to you."
+ },
+ {
+  "id": "time-187",
+  "topic": "time",
+  "text": "We're slightly behind schedule but still on track."
+ },
+ {
+  "id": "time-188",
+  "topic": "time",
+  "text": "Could you give me five more minutes?"
+ },
+ {
+  "id": "time-189",
+  "topic": "time",
+  "text": "Thanks for waiting, I know it took a while."
+ },
+ {
+  "id": "market-145",
+  "topic": "market",
+  "text": "I'd rather buy what's in season than pay extra."
+ },
+ {
+  "id": "market-146",
+  "topic": "market",
+  "text": "How much are the tomatoes today?"
+ },
+ {
+  "id": "market-147",
+  "topic": "market",
+  "text": "Could you give me a better price for the box?"
+ },
+ {
+  "id": "market-148",
+  "topic": "market",
+  "text": "These look fresher than the ones next door."
+ },
+ {
+  "id": "market-149",
+  "topic": "market",
+  "text": "I'll take two kilos, if it's the same price."
+ },
+ {
+  "id": "market-150",
+  "topic": "market",
+  "text": "Is the honey from around here?"
+ },
+ {
+  "id": "market-151",
+  "topic": "market",
+  "text": "Is it cheaper to buy a whole crate?"
+ },
+ {
+  "id": "market-152",
+  "topic": "market",
+  "text": "Could you weigh it again, please?"
+ },
+ {
+  "id": "market-153",
+  "topic": "market",
+  "text": "The fruit is sweeter at this time of year."
+ },
+ {
+  "id": "market-154",
+  "topic": "market",
+  "text": "I only need a small bunch of parsley."
+ },
+ {
+  "id": "market-155",
+  "topic": "market",
+  "text": "Do you have any of the ones from yesterday?"
+ },
+ {
+  "id": "market-156",
+  "topic": "market",
+  "text": "The prices have gone up since last week."
+ },
+ {
+  "id": "market-157",
+  "topic": "market",
+  "text": "I'd rather not buy more than I can carry."
+ },
+ {
+  "id": "market-158",
+  "topic": "market",
+  "text": "Could you put it in a separate bag?"
+ },
+ {
+  "id": "market-159",
+  "topic": "market",
+  "text": "Is this price for a kilo or for half?"
+ },
+ {
+  "id": "market-160",
+  "topic": "market",
+  "text": "We should have come earlier, the good ones are gone."
+ },
+ {
+  "id": "market-161",
+  "topic": "market",
+  "text": "Could I taste one before I buy?"
+ },
+ {
+  "id": "market-162",
+  "topic": "market",
+  "text": "The vegetables here are cheaper than in the supermarket."
+ },
+ {
+  "id": "market-163",
+  "topic": "market",
+  "text": "Have you got anything ripe for tomorrow?"
+ },
+ {
+  "id": "market-164",
+  "topic": "market",
+  "text": "I'll come back on Friday when it's quieter."
+ },
+ {
+  "id": "market-165",
+  "topic": "market",
+  "text": "Could you keep it aside for me until noon?"
+ },
+ {
+  "id": "market-166",
+  "topic": "market",
+  "text": "These are a bit too soft for what I need."
+ },
+ {
+  "id": "market-167",
+  "topic": "market",
+  "text": "I've been buying from him for years."
+ },
+ {
+  "id": "market-168",
+  "topic": "market",
+  "text": "Would you throw in a few lemons?"
+ },
+ {
+  "id": "market-169",
+  "topic": "market",
+  "text": "It's worth buying in bulk and freezing half."
+ },
+ {
+  "id": "market-170",
+  "topic": "market",
+  "text": "Could you tell me which ones are local?"
+ },
+ {
+  "id": "market-171",
+  "topic": "market",
+  "text": "The scale showed a little more than a kilo."
+ },
+ {
+  "id": "market-172",
+  "topic": "market",
+  "text": "Paying a bit more here is worth it."
+ },
+ {
+  "id": "market-173",
+  "topic": "market",
+  "text": "Could you change this note for smaller ones?"
+ },
+ {
+  "id": "market-174",
+  "topic": "market",
+  "text": "Everything is fresh from the market this morning."
+ },
+ {
+  "id": "market-175",
+  "topic": "market",
+  "text": "I didn't realise how much I'd spent until I got home."
+ },
+ {
+  "id": "market-176",
+  "topic": "market",
+  "text": "These prices are higher than last month."
+ },
+ {
+  "id": "market-177",
+  "topic": "market",
+  "text": "Could I have it delivered instead of carrying it?"
+ },
+ {
+  "id": "market-178",
+  "topic": "market",
+  "text": "It's better to go early before the crowd arrives."
+ },
+ {
+  "id": "market-179",
+  "topic": "market",
+  "text": "I've got enough for the week now."
+ },
+ {
+  "id": "market-180",
+  "topic": "market",
+  "text": "Do you sell the same thing in smaller packs?"
+ },
+ {
+  "id": "market-181",
+  "topic": "market",
+  "text": "Could you show me which one you'd choose?"
+ },
+ {
+  "id": "market-182",
+  "topic": "market",
+  "text": "The queue was longer than I expected."
+ },
+ {
+  "id": "market-183",
+  "topic": "market",
+  "text": "I'd rather support the small shops than the big ones."
+ },
+ {
+  "id": "market-184",
+  "topic": "market",
+  "text": "Thanks, that's exactly the amount I needed."
  }
 ]

@@ -1442,6 +1442,406 @@
       "grammar": "with a full bag = بشنطة مليانة.",
       "usage": "بعد السوق.",
       "level": "A1"
+    },
+    {
+      "id": "market-145",
+      "en": "I'd rather buy what's in season than pay extra.",
+      "ar": "أفضل أشتري اللي في موسمه عن إني أدفع زيادة.",
+      "ipa": "/aɪd ˈræðər baɪ wʌts ɪn ˈsizən ðæn peɪ ˈɛkstrə/",
+      "pron": "season فيها /siz/.",
+      "grammar": "rather ... than.",
+      "usage": "في السوق.",
+      "level": "B2"
+    },
+    {
+      "id": "market-146",
+      "en": "How much are the tomatoes today?",
+      "ar": "الطماطم بكام النهاردة؟",
+      "ipa": "/haʊ mʌtʃ ər ðə təˈmeɪtoʊz təˈdeɪ/",
+      "pron": "tomatoes التشديد على ma.",
+      "grammar": "How much are + جمع.",
+      "usage": "سؤال سعر.",
+      "level": "B2"
+    },
+    {
+      "id": "market-147",
+      "en": "Could you give me a better price for the box?",
+      "ar": "ممكن تعمللي سعر أحسن للكرتونة؟",
+      "ipa": "/kʊd ju gɪv mi ə ˈbɛtər praɪs fər ðə bɑks/",
+      "pron": "price فيها /praɪs/.",
+      "grammar": "for + الكمية.",
+      "usage": "تفاوض.",
+      "level": "B2"
+    },
+    {
+      "id": "market-148",
+      "en": "These look fresher than the ones next door.",
+      "ar": "دول شكلهم أطزج من اللي عند الجيران.",
+      "ipa": "/ðiz lʊk ˈfrɛʃər ðæn ðə wʌnz nɛkst dɔr/",
+      "pron": "fresher فيها /frɛʃ/.",
+      "grammar": "than + مقارنة.",
+      "usage": "مقارنة بضاعة.",
+      "level": "B2"
+    },
+    {
+      "id": "market-149",
+      "en": "I'll take two kilos, if it's the same price.",
+      "ar": "هاخد كيلوين لو نفس السعر.",
+      "ipa": "/aɪl teɪk tu ˈkiloʊz ɪf ɪts ðə seɪm praɪs/",
+      "pron": "kilos فيها /ki/.",
+      "grammar": "if + جملة.",
+      "usage": "عند الشراء.",
+      "level": "B2"
+    },
+    {
+      "id": "market-150",
+      "en": "Is the honey from around here?",
+      "ar": "العسل ده من المنطقة دي؟",
+      "ipa": "/ɪz ðə ˈhʌni frəm əˈraʊnd hɪr/",
+      "pron": "honey فيها /hʌn/.",
+      "grammar": "from around here = من هنا.",
+      "usage": "سؤال في السوق.",
+      "level": "B2"
+    },
+    {
+      "id": "market-151",
+      "en": "Is it cheaper to buy a whole crate?",
+      "ar": "أرخص لو اشتريت الصندوق كله؟",
+      "ipa": "/ɪz ɪt ˈtʃipər tə baɪ ə hoʊl kreɪt/",
+      "pron": "crate فيها /kreɪt/.",
+      "grammar": "It's cheaper to + مصدر.",
+      "usage": "سؤال.",
+      "level": "B2"
+    },
+    {
+      "id": "market-152",
+      "en": "Could you weigh it again, please?",
+      "ar": "ممكن توزنه تاني لو سمحت؟",
+      "ipa": "/kʊd ju weɪ ɪt əˈgɛn pliz/",
+      "pron": "weigh فيها /weɪ/.",
+      "grammar": "Could you + مصدر.",
+      "usage": "في السوق.",
+      "level": "B2"
+    },
+    {
+      "id": "market-153",
+      "en": "The fruit is sweeter at this time of year.",
+      "ar": "الفاكهة أحلى في الوقت ده من السنة.",
+      "ipa": "/ðə frut ɪz ˈswitər ət ðɪs taɪm əv yɪr/",
+      "pron": "sweeter فيها /swi/.",
+      "grammar": "at this time of year.",
+      "usage": "كلام عن الموسم.",
+      "level": "B2"
+    },
+    {
+      "id": "market-154",
+      "en": "I only need a small bunch of parsley.",
+      "ar": "محتاج باقة صغيرة بقدونس بس.",
+      "ipa": "/aɪ ˈoʊnli nid ə smɔl bʌntʃ əv ˈpɑrsli/",
+      "pron": "bunch فيها /bʌntʃ/.",
+      "grammar": "a bunch of + اسم.",
+      "usage": "عند الشراء.",
+      "level": "B2"
+    },
+    {
+      "id": "market-155",
+      "en": "Do you have any of the ones from yesterday?",
+      "ar": "عندك من اللي كان امبارح؟",
+      "ipa": "/du ju hæv ˈɛni əv ðə wʌnz frəm ˈjɛstərdeɪ/",
+      "pron": "yesterday فيها /jɛs/.",
+      "grammar": "any of the ones = أي من اللي.",
+      "usage": "سؤال.",
+      "level": "B2"
+    },
+    {
+      "id": "market-156",
+      "en": "The prices have gone up since last week.",
+      "ar": "الأسعار زادت من الأسبوع اللي فات.",
+      "ipa": "/ðə ˈpraɪsɪz hæv gɔn ʌp sɪns læst wik/",
+      "pron": "prices فيها /praɪ/.",
+      "grammar": "present perfect + since.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "market-157",
+      "en": "I'd rather not buy more than I can carry.",
+      "ar": "أفضل ماشتريش أكتر من اللي أقدر أشيله.",
+      "ipa": "/aɪd ˈræðər nɑt baɪ mɔr ðæn aɪ kæn ˈkæri/",
+      "pron": "carry فيها /kær/.",
+      "grammar": "more than + can.",
+      "usage": "قرار.",
+      "level": "B2"
+    },
+    {
+      "id": "market-158",
+      "en": "Could you put it in a separate bag?",
+      "ar": "ممكن تحطه في كيس لوحده؟",
+      "ipa": "/kʊd ju pʊt ɪt ɪn ə ˈsɛpərət bæg/",
+      "pron": "separate التشديد على sep.",
+      "grammar": "in + وعاء.",
+      "usage": "في السوق.",
+      "level": "B2"
+    },
+    {
+      "id": "market-159",
+      "en": "Is this price for a kilo or for half?",
+      "ar": "السعر ده للكيلو ولا للنص؟",
+      "ipa": "/ɪz ðɪs praɪs fər ə ˈkiloʊ ɔr fər hæf/",
+      "pron": "half فيها /hæf/.",
+      "grammar": "or في سؤال الاختيار.",
+      "usage": "سؤال مهم.",
+      "level": "B2"
+    },
+    {
+      "id": "market-160",
+      "en": "We should have come earlier, the good ones are gone.",
+      "ar": "كان لازم نيجي بدري، الحلو خلص.",
+      "ipa": "/wi ʃʊd hæv kʌm ˈɜrliər ðə gʊd wʌnz ər gɔn/",
+      "pron": "gone فيها /gɔn/.",
+      "grammar": "should have + p.p.",
+      "usage": "درس.",
+      "level": "B2"
+    },
+    {
+      "id": "market-161",
+      "en": "Could I taste one before I buy?",
+      "ar": "ينفع أدوق واحدة قبل ما أشتري؟",
+      "ipa": "/kʊd aɪ teɪst wʌn bɪˈfɔr aɪ baɪ/",
+      "pron": "taste فيها /teɪst/.",
+      "grammar": "before + جملة.",
+      "usage": "في السوق.",
+      "level": "B2"
+    },
+    {
+      "id": "market-162",
+      "en": "The vegetables here are cheaper than in the supermarket.",
+      "ar": "الخضار هنا أرخص من السوبر ماركت.",
+      "ipa": "/ðə ˈvɛdʒtəbəlz hɪr ər ˈtʃipər ðæn ɪn ðə ˈsupərmɑrkɪt/",
+      "pron": "vegetables فيها /vɛdʒ/.",
+      "grammar": "cheaper than.",
+      "usage": "مقارنة.",
+      "level": "B2"
+    },
+    {
+      "id": "market-163",
+      "en": "Have you got anything ripe for tomorrow?",
+      "ar": "عندك حاجة مستوية لبكرة؟",
+      "ipa": "/hæv ju gɑt ˈɛniθɪŋ raɪp fər təˈmɑroʊ/",
+      "pron": "ripe فيها /raɪp/.",
+      "grammar": "anything + صفة.",
+      "usage": "سؤال.",
+      "level": "B2"
+    },
+    {
+      "id": "market-164",
+      "en": "I'll come back on Friday when it's quieter.",
+      "ar": "هرجع الجمعة لما يبقى أهدى.",
+      "ipa": "/aɪl kʌm bæk ɑn ˈfraɪdeɪ wɛn ɪts ˈkwaɪətər/",
+      "pron": "quieter فيها /kwaɪ/.",
+      "grammar": "when + جملة.",
+      "usage": "قرار.",
+      "level": "B2"
+    },
+    {
+      "id": "market-165",
+      "en": "Could you keep it aside for me until noon?",
+      "ar": "ممكن تحجزهولي لحد الظهر؟",
+      "ipa": "/kʊd ju kip ɪt əˈsaɪd fər mi ənˈtɪl nun/",
+      "pron": "aside فيها /saɪd/.",
+      "grammar": "until + وقت.",
+      "usage": "طلب.",
+      "level": "B2"
+    },
+    {
+      "id": "market-166",
+      "en": "These are a bit too soft for what I need.",
+      "ar": "دول طريين شوية على اللي أنا محتاجه.",
+      "ipa": "/ðiz ər ə bɪt tu sɔft fər wʌt aɪ nid/",
+      "pron": "soft فيها /sɔft/.",
+      "grammar": "too + صفة.",
+      "usage": "رفض بضاعة.",
+      "level": "B2"
+    },
+    {
+      "id": "market-167",
+      "en": "I've been buying from him for years.",
+      "ar": "بشتري منه من سنين.",
+      "ipa": "/aɪv bɪn ˈbaɪɪŋ frəm hɪm fər yɪrz/",
+      "pron": "buying فيها /baɪ/.",
+      "grammar": "have been + ing + for.",
+      "usage": "كلام عن البائع.",
+      "level": "B2"
+    },
+    {
+      "id": "market-168",
+      "en": "Would you throw in a few lemons?",
+      "ar": "تحطلي كام لمونة زيادة؟",
+      "ipa": "/wʊd ju θroʊ ɪn ə fyu ˈlɛmənz/",
+      "pron": "lemons فيها /lɛm/.",
+      "grammar": "throw in = يزود حاجة.",
+      "usage": "تفاوض ودّي.",
+      "level": "B2"
+    },
+    {
+      "id": "market-169",
+      "en": "It's worth buying in bulk and freezing half.",
+      "ar": "يستاهل تشتري بكمية وتجمد النص.",
+      "ipa": "/ɪts wɜrθ ˈbaɪɪŋ ɪn bʌlk ənd ˈfrizɪŋ hæf/",
+      "pron": "bulk فيها /bʌlk/.",
+      "grammar": "worth + فعل + ing.",
+      "usage": "توفير.",
+      "level": "B2"
+    },
+    {
+      "id": "market-170",
+      "en": "Could you tell me which ones are local?",
+      "ar": "ممكن تقولي أنهي حاجة محلية؟",
+      "ipa": "/kʊd ju tɛl mi wɪtʃ wʌnz ər ˈloʊkəl/",
+      "pron": "local فيها /loʊ/.",
+      "grammar": "which ones = أنهي.",
+      "usage": "سؤال.",
+      "level": "B2"
+    },
+    {
+      "id": "market-171",
+      "en": "The scale showed a little more than a kilo.",
+      "ar": "الميزان طلع أكتر من كيلو شوية.",
+      "ipa": "/ðə skeɪl ʃoʊd ə ˈlɪtəl mɔr ðæn ə ˈkiloʊ/",
+      "pron": "scale فيها /skeɪl/.",
+      "grammar": "more than + كمية.",
+      "usage": "في السوق.",
+      "level": "B2"
+    },
+    {
+      "id": "market-172",
+      "en": "Paying a bit more here is worth it.",
+      "ar": "تدفع شوية زيادة هنا وتستاهل.",
+      "ipa": "/ˈpeɪɪŋ ə bɪt mɔr hɪr ɪz wɜrθ ɪt/",
+      "pron": "paying فيها /peɪ/.",
+      "grammar": "gerund كفاعل.",
+      "usage": "رأي في السوق.",
+      "level": "B2"
+    },
+    {
+      "id": "market-173",
+      "en": "Could you change this note for smaller ones?",
+      "ar": "ممكن تفككلي الورقة دي لفكة أصغر؟",
+      "ipa": "/kʊd ju tʃeɪndʒ ðɪs noʊt fər ˈsmɔlər wʌnz/",
+      "pron": "note فيها /noʊt/.",
+      "grammar": "change for = يفكك.",
+      "usage": "عند الدفع.",
+      "level": "B2"
+    },
+    {
+      "id": "market-174",
+      "en": "Everything is fresh from the market this morning.",
+      "ar": "كل حاجة طازة من السوق الصبح.",
+      "ipa": "/ˈɛvriθɪŋ ɪz frɛʃ frəm ðə ˈmɑrkɪt ðɪs ˈmɔrnɪŋ/",
+      "pron": "market فيها /mɑr/.",
+      "grammar": "from + مكان.",
+      "usage": "كلام مع البائع.",
+      "level": "B2"
+    },
+    {
+      "id": "market-175",
+      "en": "I didn't realise how much I'd spent until I got home.",
+      "ar": "مكانش في بالي صرفت قد إيه لحد ما وصلت البيت.",
+      "ipa": "/aɪ ˈdɪdənt ˈrɪəlaɪz haʊ mʌtʃ aɪd spɛnt ənˈtɪl aɪ gɑt hoʊm/",
+      "pron": "spent فيها /spɛnt/.",
+      "grammar": "until + جملة.",
+      "usage": "بعد الشراء.",
+      "level": "B2"
+    },
+    {
+      "id": "market-176",
+      "en": "These prices are higher than last month.",
+      "ar": "الأسعار دي أعلى من الشهر اللي فات.",
+      "ipa": "/ðiz ˈpraɪsɪz ər ˈhaɪər ðæn læst mʌnθ/",
+      "pron": "higher فيها /haɪ/.",
+      "grammar": "higher than.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "market-177",
+      "en": "Could I have it delivered instead of carrying it?",
+      "ar": "ينفع تتبعت بدل ما أشيلها؟",
+      "ipa": "/kʊd aɪ hæv ɪt dɪˈlɪvərd ɪnˈstɛd əv ˈkæriɪŋ ɪt/",
+      "pron": "delivered التشديد على liv.",
+      "grammar": "instead of + فعل + ing.",
+      "usage": "طلب.",
+      "level": "B2"
+    },
+    {
+      "id": "market-178",
+      "en": "It's better to go early before the crowd arrives.",
+      "ar": "أحسن تروح بدري قبل الزحمة.",
+      "ipa": "/ɪts ˈbɛtər tə goʊ ˈɜrli bɪˈfɔr ðə kraʊd əˈraɪvz/",
+      "pron": "crowd فيها /kraʊd/.",
+      "grammar": "It's better to + مصدر.",
+      "usage": "نصيحة.",
+      "level": "B2"
+    },
+    {
+      "id": "market-179",
+      "en": "I've got enough for the week now.",
+      "ar": "كفاية عليّا الأسبوع كده.",
+      "ipa": "/aɪv gɑt ɪˈnʌf fər ðə wik naʊ/",
+      "pron": "enough فيها /ɪˈnʌf/.",
+      "grammar": "enough for + مدة.",
+      "usage": "بعد الشراء.",
+      "level": "B2"
+    },
+    {
+      "id": "market-180",
+      "en": "Do you sell the same thing in smaller packs?",
+      "ar": "بتبيعوا نفس الحاجة في علب أصغر؟",
+      "ipa": "/du ju sɛl ðə seɪm θɪŋ ɪn ˈsmɔlər pæks/",
+      "pron": "packs فيها /pæks/.",
+      "grammar": "in + شكل التغليف.",
+      "usage": "سؤال.",
+      "level": "B2"
+    },
+    {
+      "id": "market-181",
+      "en": "Could you show me which one you'd choose?",
+      "ar": "ممكن توريني انت تختار أنهي واحدة؟",
+      "ipa": "/kʊd ju ʃoʊ mi wɪtʃ wʌn jud tʃuz/",
+      "pron": "choose فيها /tʃuz/.",
+      "grammar": "which one you'd choose.",
+      "usage": "طلب رأي.",
+      "level": "B2"
+    },
+    {
+      "id": "market-182",
+      "en": "The queue was longer than I expected.",
+      "ar": "الطابور كان أطول من اللي توقعت.",
+      "ipa": "/ðə kyu wəz ˈlɔŋər ðæn aɪ ɪkˈspɛktɪd/",
+      "pron": "queue فيها /kyu/.",
+      "grammar": "longer than.",
+      "usage": "حكاية.",
+      "level": "B2"
+    },
+    {
+      "id": "market-183",
+      "en": "I'd rather support the small shops than the big ones.",
+      "ar": "أفضل أسند المحلات الصغيرة عن الكبيرة.",
+      "ipa": "/aɪd ˈræðər səˈpɔrt ðə smɔl ʃɑps ðæn ðə bɪg wʌnz/",
+      "pron": "support التشديد على port.",
+      "grammar": "rather ... than.",
+      "usage": "رأي.",
+      "level": "B2"
+    },
+    {
+      "id": "market-184",
+      "en": "Thanks, that's exactly the amount I needed.",
+      "ar": "شكراً، ده بالظبط المقدار اللي كنت محتاجه.",
+      "ipa": "/θæŋks ðæts ɪgˈzæktli ði əˈmaʊnt aɪ ˈnidɪd/",
+      "pron": "amount فيها /maʊnt/.",
+      "grammar": "that's + اسم.",
+      "usage": "بعد الشراء.",
+      "level": "B2"
     }
   ]
 }
