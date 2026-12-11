@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 3107,
+  "total": 3187,
   "topics": [
     {
       "id": "greetings",
@@ -8,11 +8,11 @@
       "titleEn": "Greetings and introductions",
       "icon": "👋",
       "file": "data/greetings.json",
-      "count": 77,
+      "count": 117,
       "levels": {
         "A1": 43,
         "A2": 24,
-        "B1": 9,
+        "B1": 49,
         "B2": 1
       }
     },
@@ -111,11 +111,11 @@
       "titleEn": "Doctor and pharmacy",
       "icon": "🩺",
       "file": "data/doctor.json",
-      "count": 85,
+      "count": 125,
       "levels": {
         "A2": 31,
         "A1": 40,
-        "B1": 13,
+        "B1": 53,
         "B2": 1
       }
     },

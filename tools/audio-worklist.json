@@ -4160,6 +4160,206 @@
   "text": "My son is sick."
  },
  {
+  "id": "doctor-086",
+  "topic": "doctor",
+  "text": "My headache gets worse in the evening."
+ },
+ {
+  "id": "doctor-087",
+  "topic": "doctor",
+  "text": "The pain comes and goes."
+ },
+ {
+  "id": "doctor-088",
+  "topic": "doctor",
+  "text": "It's painful when I bend my knee."
+ },
+ {
+  "id": "doctor-089",
+  "topic": "doctor",
+  "text": "I've been taking painkillers, but they don't help."
+ },
+ {
+  "id": "doctor-090",
+  "topic": "doctor",
+  "text": "Should I stop taking these tablets?"
+ },
+ {
+  "id": "doctor-091",
+  "topic": "doctor",
+  "text": "How often should I take this medicine?"
+ },
+ {
+  "id": "doctor-092",
+  "topic": "doctor",
+  "text": "Are there any side effects I should know about?"
+ },
+ {
+  "id": "doctor-093",
+  "topic": "doctor",
+  "text": "Do I need to come back for another check-up?"
+ },
+ {
+  "id": "doctor-094",
+  "topic": "doctor",
+  "text": "I think I caught a cold from my son."
+ },
+ {
+  "id": "doctor-095",
+  "topic": "doctor",
+  "text": "I've been coughing at night."
+ },
+ {
+  "id": "doctor-096",
+  "topic": "doctor",
+  "text": "My ankle is swollen and I can't put weight on it."
+ },
+ {
+  "id": "doctor-097",
+  "topic": "doctor",
+  "text": "I twisted my knee while playing football."
+ },
+ {
+  "id": "doctor-098",
+  "topic": "doctor",
+  "text": "I think I've broken my wrist."
+ },
+ {
+  "id": "doctor-099",
+  "topic": "doctor",
+  "text": "I need a referral to a specialist."
+ },
+ {
+  "id": "doctor-100",
+  "topic": "doctor",
+  "text": "Could you repeat the dose more slowly?"
+ },
+ {
+  "id": "doctor-101",
+  "topic": "doctor",
+  "text": "I'm not sure I understood the dosage."
+ },
+ {
+  "id": "doctor-102",
+  "topic": "doctor",
+  "text": "Will the treatment take long?"
+ },
+ {
+  "id": "doctor-103",
+  "topic": "doctor",
+  "text": "How long will it take to recover?"
+ },
+ {
+  "id": "doctor-104",
+  "topic": "doctor",
+  "text": "I'd rather avoid antibiotics if possible."
+ },
+ {
+  "id": "doctor-105",
+  "topic": "doctor",
+  "text": "My insurance covers this visit."
+ },
+ {
+  "id": "doctor-106",
+  "topic": "doctor",
+  "text": "Can I get a receipt for the insurance?"
+ },
+ {
+  "id": "doctor-107",
+  "topic": "doctor",
+  "text": "I've been feeling short of breath."
+ },
+ {
+  "id": "doctor-108",
+  "topic": "doctor",
+  "text": "My stomach hurts after I eat."
+ },
+ {
+  "id": "doctor-109",
+  "topic": "doctor",
+  "text": "I've been having trouble sleeping."
+ },
+ {
+  "id": "doctor-110",
+  "topic": "doctor",
+  "text": "I feel dizzy when I stand up."
+ },
+ {
+  "id": "doctor-111",
+  "topic": "doctor",
+  "text": "My eyes are red and itchy."
+ },
+ {
+  "id": "doctor-112",
+  "topic": "doctor",
+  "text": "I've gained weight without changing my diet."
+ },
+ {
+  "id": "doctor-113",
+  "topic": "doctor",
+  "text": "I've been under a lot of stress lately."
+ },
+ {
+  "id": "doctor-114",
+  "topic": "doctor",
+  "text": "Does this run in families?"
+ },
+ {
+  "id": "doctor-115",
+  "topic": "doctor",
+  "text": "I had the same problem last winter."
+ },
+ {
+  "id": "doctor-116",
+  "topic": "doctor",
+  "text": "Please check my temperature again."
+ },
+ {
+  "id": "doctor-117",
+  "topic": "doctor",
+  "text": "Where do I go for the blood test?"
+ },
+ {
+  "id": "doctor-118",
+  "topic": "doctor",
+  "text": "Do I have to fast before the test?"
+ },
+ {
+  "id": "doctor-119",
+  "topic": "doctor",
+  "text": "The results should be ready tomorrow."
+ },
+ {
+  "id": "doctor-120",
+  "topic": "doctor",
+  "text": "I'm allergic to aspirin as well."
+ },
+ {
+  "id": "doctor-121",
+  "topic": "doctor",
+  "text": "Can I still exercise while I'm recovering?"
+ },
+ {
+  "id": "doctor-122",
+  "topic": "doctor",
+  "text": "Should I stay home from work?"
+ },
+ {
+  "id": "doctor-123",
+  "topic": "doctor",
+  "text": "My daughter keeps scratching her arm."
+ },
+ {
+  "id": "doctor-124",
+  "topic": "doctor",
+  "text": "He refuses to take his medicine."
+ },
+ {
+  "id": "doctor-125",
+  "topic": "doctor",
+  "text": "I'd like to discuss the test results with you."
+ },
+ {
   "id": "email-001",
   "topic": "email",
   "text": "I am writing about the invoice you sent last week."
@@ -6268,6 +6468,206 @@
   "id": "greetings-077",
   "topic": "greetings",
   "text": "Thanks for your time today."
+ },
+ {
+  "id": "greetings-078",
+  "topic": "greetings",
+  "text": "It's nice to finally meet you in person."
+ },
+ {
+  "id": "greetings-079",
+  "topic": "greetings",
+  "text": "I've been looking forward to this meeting."
+ },
+ {
+  "id": "greetings-080",
+  "topic": "greetings",
+  "text": "Sorry I'm late, the traffic was terrible."
+ },
+ {
+  "id": "greetings-081",
+  "topic": "greetings",
+  "text": "How was your trip?"
+ },
+ {
+  "id": "greetings-082",
+  "topic": "greetings",
+  "text": "Did you have any trouble finding the place?"
+ },
+ {
+  "id": "greetings-083",
+  "topic": "greetings",
+  "text": "I'm really pleased to meet you at last."
+ },
+ {
+  "id": "greetings-084",
+  "topic": "greetings",
+  "text": "Let me introduce you to my colleague."
+ },
+ {
+  "id": "greetings-085",
+  "topic": "greetings",
+  "text": "I don't think we've met before."
+ },
+ {
+  "id": "greetings-086",
+  "topic": "greetings",
+  "text": "We've spoken on the phone a few times."
+ },
+ {
+  "id": "greetings-087",
+  "topic": "greetings",
+  "text": "How long have you been working here?"
+ },
+ {
+  "id": "greetings-088",
+  "topic": "greetings",
+  "text": "What do you do, if you don't mind me asking?"
+ },
+ {
+  "id": "greetings-089",
+  "topic": "greetings",
+  "text": "I've heard great things about your work."
+ },
+ {
+  "id": "greetings-090",
+  "topic": "greetings",
+  "text": "Thank you for making the time to see me."
+ },
+ {
+  "id": "greetings-091",
+  "topic": "greetings",
+  "text": "It was lovely seeing you again."
+ },
+ {
+  "id": "greetings-092",
+  "topic": "greetings",
+  "text": "I hope your parents are doing well."
+ },
+ {
+  "id": "greetings-093",
+  "topic": "greetings",
+  "text": "I'll drop you a line next week."
+ },
+ {
+  "id": "greetings-094",
+  "topic": "greetings",
+  "text": "I'll send you my number."
+ },
+ {
+  "id": "greetings-095",
+  "topic": "greetings",
+  "text": "Thanks for inviting me."
+ },
+ {
+  "id": "greetings-096",
+  "topic": "greetings",
+  "text": "Sorry, your name has slipped my mind."
+ },
+ {
+  "id": "greetings-097",
+  "topic": "greetings",
+  "text": "Could you say that again, please?"
+ },
+ {
+  "id": "greetings-098",
+  "topic": "greetings",
+  "text": "You must be Ahmed's brother."
+ },
+ {
+  "id": "greetings-099",
+  "topic": "greetings",
+  "text": "I'm here for the interview at ten."
+ },
+ {
+  "id": "greetings-100",
+  "topic": "greetings",
+  "text": "Someone is expecting me upstairs."
+ },
+ {
+  "id": "greetings-101",
+  "topic": "greetings",
+  "text": "There's plenty of room, please sit with us."
+ },
+ {
+  "id": "greetings-102",
+  "topic": "greetings",
+  "text": "It's been a while since we last talked."
+ },
+ {
+  "id": "greetings-103",
+  "topic": "greetings",
+  "text": "Feel free to ask me anything."
+ },
+ {
+  "id": "greetings-104",
+  "topic": "greetings",
+  "text": "We should grab a coffee sometime."
+ },
+ {
+  "id": "greetings-105",
+  "topic": "greetings",
+  "text": "I'm afraid I have to go now."
+ },
+ {
+  "id": "greetings-106",
+  "topic": "greetings",
+  "text": "It was good to catch up after so long."
+ },
+ {
+  "id": "greetings-107",
+  "topic": "greetings",
+  "text": "Text me when you get home safely."
+ },
+ {
+  "id": "greetings-108",
+  "topic": "greetings",
+  "text": "Give me a call when you land."
+ },
+ {
+  "id": "greetings-109",
+  "topic": "greetings",
+  "text": "I'd like to thank everyone for coming."
+ },
+ {
+  "id": "greetings-110",
+  "topic": "greetings",
+  "text": "Please pass on my thanks to the team."
+ },
+ {
+  "id": "greetings-111",
+  "topic": "greetings",
+  "text": "Are you free for lunch tomorrow?"
+ },
+ {
+  "id": "greetings-112",
+  "topic": "greetings",
+  "text": "I'm not sure I follow, could you explain?"
+ },
+ {
+  "id": "greetings-113",
+  "topic": "greetings",
+  "text": "Do you need a hand with those bags?"
+ },
+ {
+  "id": "greetings-114",
+  "topic": "greetings",
+  "text": "I'll let you get back to work."
+ },
+ {
+  "id": "greetings-115",
+  "topic": "greetings",
+  "text": "We're glad to have you on the team."
+ },
+ {
+  "id": "greetings-116",
+  "topic": "greetings",
+  "text": "Sorry for the short notice."
+ },
+ {
+  "id": "greetings-117",
+  "topic": "greetings",
+  "text": "Let me give you my card."
  },
  {
   "id": "hotel-001",

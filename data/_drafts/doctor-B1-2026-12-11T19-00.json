@@ -1,0 +1,407 @@
+{
+ "topic": "doctor",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "My headache gets worse in the evening.",
+   "ar": "الصداع بيزيد بالليل.",
+   "ipa": "/maɪ ˈhɛdeɪk gɛts wɜrs ɪn ði ˈivnɪŋ/",
+   "pron": "worse فيها /wɜr/.",
+   "grammar": "get + صفة = يبقى.",
+   "usage": "وصف تغير العرض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "The pain comes and goes.",
+   "ar": "الألم بييجي ويروح.",
+   "ipa": "/ðə peɪn kʌmz ænd goʊz/",
+   "pron": "comes آخرها /mz/.",
+   "grammar": "comes and goes تعبير ثابت.",
+   "usage": "لما الألم مش مستمر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "It's painful when I bend my knee.",
+   "ar": "بيوجعني لما أثني ركبتي.",
+   "ipa": "/ɪts ˈpeɪnfəl wɛn aɪ bɛnd maɪ ni/",
+   "pron": "bend فيها /ɛ/.",
+   "grammar": "when + مضارع للعادة.",
+   "usage": "وأنت بتشرح الحركة اللي بتوجع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I've been taking painkillers, but they don't help.",
+   "ar": "باخد مسكنات بس مش بتنفع.",
+   "ipa": "/aɪv bɪn ˈteɪkɪŋ ˈpeɪnkɪlərz bʌt ðeɪ doʊnt hɛlp/",
+   "pron": "painkillers التشديد على pain.",
+   "grammar": "present perfect continuous + but.",
+   "usage": "بتقول للدكتور إيه اللي جربته.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Should I stop taking these tablets?",
+   "ar": "أوقف الحبوب دي؟",
+   "ipa": "/ʃʊd aɪ stɑp ˈteɪkɪŋ ðiz ˈtæbləts/",
+   "pron": "tablets آخرها /ts/.",
+   "grammar": "Should I + مصدر = طلب نصيحة.",
+   "usage": "سؤال عن الدوا.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "How often should I take this medicine?",
+   "ar": "آخد الدوا ده كل قد إيه؟",
+   "ipa": "/haʊ ˈɔfən ʃʊd aɪ teɪk ðɪs ˈmɛdəsɪn/",
+   "pron": "often الـ t مش بتتنطق.",
+   "grammar": "How often + should للجرعة.",
+   "usage": "سؤال عن الجرعة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Are there any side effects I should know about?",
+   "ar": "في أعراض جانبية لازم أعرفها؟",
+   "ipa": "/ɑr ðɛr ˈɛni saɪd ɪˈfɛkts aɪ ʃʊd noʊ əˈbaʊt/",
+   "pron": "side فيها /aɪ/.",
+   "grammar": "any + جمع في السؤال.",
+   "usage": "قبل ما تاخد دوا جديد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Do I need to come back for another check-up?",
+   "ar": "لازم أرجع لكشف تاني؟",
+   "ipa": "/du aɪ nid tə kʌm bæk fər əˈnʌðər ˈtʃɛkʌp/",
+   "pron": "check-up التشديد على check.",
+   "grammar": "need to + مصدر.",
+   "usage": "آخر الكشف.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I think I caught a cold from my son.",
+   "ar": "أعتقد إن ابني هو اللي عدّاني بالبرد.",
+   "ipa": "/aɪ θɪŋk aɪ kɔt ə koʊld frəm maɪ sʌn/",
+   "pron": "caught فيها /ɔ/ والحروف gh ساكتة.",
+   "grammar": "catch a cold = يبرد.",
+   "usage": "بتشرح مصدر المرض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I've been coughing at night.",
+   "ar": "بكح بالليل.",
+   "ipa": "/aɪv bɪn ˈkɔfɪŋ ət naɪt/",
+   "pron": "coughing الـ ou بتتقال /ɔ/ والـ gh /f/.",
+   "grammar": "present perfect continuous للمستمر.",
+   "usage": "وصف الأعراض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "My ankle is swollen and I can't put weight on it.",
+   "ar": "كاحلي وارم ومش قادر أحط عليه.",
+   "ipa": "/maɪ ˈæŋkəl ɪz ˈswoʊlən ænd aɪ kænt pʊt weɪt ɑn ɪt/",
+   "pron": "ankle الـ k ساكتة.",
+   "grammar": "can't + مصدر للنفي.",
+   "usage": "في الطوارئ.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I twisted my knee while playing football.",
+   "ar": "لخبطت ركبتي وأنا بلعب كورة.",
+   "ipa": "/aɪ ˈtwɪstɪd maɪ ni waɪl ˈpleɪɪŋ ˈfʊtbɔl/",
+   "pron": "knee الـ k ساكتة.",
+   "grammar": "while + فعل + ing.",
+   "usage": "شرح إصابة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I think I've broken my wrist.",
+   "ar": "أعتقد إني كسرت رسغي.",
+   "ipa": "/aɪ θɪŋk aɪv ˈbroʊkən maɪ rɪst/",
+   "pron": "wrist الـ w ساكتة.",
+   "grammar": "present perfect للنتيجة الحالية.",
+   "usage": "في الطوارئ.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I need a referral to a specialist.",
+   "ar": "محتاج تحويل لدكتور متخصص.",
+   "ipa": "/aɪ nid ə rɪˈfɜrəl tə ə ˈspɛʃəlɪst/",
+   "pron": "referral التشديد على fer.",
+   "grammar": "referral to + التخصص.",
+   "usage": "لما تحتاج دكتور متخصص.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Could you repeat the dose more slowly?",
+   "ar": "ممكن تعيد الجرعة أبطأ؟",
+   "ipa": "/kʊd ju rɪˈpit ðə doʊs mɔr ˈsloʊli/",
+   "pron": "dose فيها /oʊ/.",
+   "grammar": "more + صفة طويلة للمقارنة.",
+   "usage": "لما الجرعة مش واضحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I'm not sure I understood the dosage.",
+   "ar": "مش متأكد إني فهمت الجرعة.",
+   "ipa": "/aɪm nɑt ʃʊr aɪ ˌʌndərˈstʊd ðə ˈdoʊsɪdʒ/",
+   "pron": "dosage آخرها /dʒ/ زي الجيم.",
+   "grammar": "not sure + جملة كاملة.",
+   "usage": "تأكيد فهم الدوا.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Will the treatment take long?",
+   "ar": "العلاج هياخد وقت طويل؟",
+   "ipa": "/wɪl ðə ˈtritmənt teɪk lɔŋ/",
+   "pron": "treatment التشديد على treat.",
+   "grammar": "will + مصدر للسؤال عن المستقبل.",
+   "usage": "سؤال عن مدة العلاج.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "How long will it take to recover?",
+   "ar": "هاخد قد إيه لحد ما أتحسن؟",
+   "ipa": "/haʊ lɔŋ wɪl ɪt teɪk tə rɪˈkʌvər/",
+   "pron": "recover التشديد على co.",
+   "grammar": "How long will it take to + مصدر.",
+   "usage": "سؤال عن مدة الشفا.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I'd rather avoid antibiotics if possible.",
+   "ar": "أفضل أتجنب المضاد الحيوي لو ينفع.",
+   "ipa": "/aɪd ˈræðər əˈvɔɪd ˌæntibaɪˈɑtɪks ɪf ˈpɑsəbəl/",
+   "pron": "rather فيها /ð/ زي الذال.",
+   "grammar": "would rather + مصدر.",
+   "usage": "بتقول تفضيلك للدكتور.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "My insurance covers this visit.",
+   "ar": "التأمين بتاعي بيغطي الزيارة دي.",
+   "ipa": "/maɪ ɪnˈʃʊrəns ˈkʌvərz ðɪs ˈvɪzɪt/",
+   "pron": "insurance التشديد على sur.",
+   "grammar": "present simple لحقيقة ثابتة.",
+   "usage": "في استقبال العيادة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Can I get a receipt for the insurance?",
+   "ar": "ممكن فاتورة للتأمين؟",
+   "ipa": "/kæn aɪ gɛt ə rɪˈsit fər ði ɪnˈʃʊrəns/",
+   "pron": "receipt الـ p ساكتة.",
+   "grammar": "get + مفعول + for.",
+   "usage": "بعد الدفع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I've been feeling short of breath.",
+   "ar": "حاسس إني بتنهج.",
+   "ipa": "/aɪv bɪn ˈfilɪŋ ʃɔrt əv brɛθ/",
+   "pron": "breath الـ ea بتتقال /ɛ/.",
+   "grammar": "short of breath تعبير ثابت.",
+   "usage": "وصف ضيق النفس.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "My stomach hurts after I eat.",
+   "ar": "معدتي بتوجعني بعد الأكل.",
+   "ipa": "/maɪ ˈstʌmək hɜrts ˈæftər aɪ it/",
+   "pron": "stomach الـ ch بتتقال /k/.",
+   "grammar": "after + جملة كاملة.",
+   "usage": "وصف ألم المعدة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I've been having trouble sleeping.",
+   "ar": "بعاني من صعوبة في النوم.",
+   "ipa": "/aɪv bɪn ˈhævɪŋ ˈtrʌbəl ˈslipɪŋ/",
+   "pron": "sleeping فيها /i/ طويلة.",
+   "grammar": "have trouble + فعل + ing.",
+   "usage": "وصف مشكلة نوم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I feel dizzy when I stand up.",
+   "ar": "بحس بدوخة لما أقف.",
+   "ipa": "/aɪ fil ˈdɪzi wɛn aɪ stænd ʌp/",
+   "pron": "dizzy التشديد على diz.",
+   "grammar": "when + مضارع للعادة.",
+   "usage": "وصف دوخة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "My eyes are red and itchy.",
+   "ar": "عيني حمرا وبتهرش.",
+   "ipa": "/maɪ aɪz ɑr rɛd ænd ˈɪtʃi/",
+   "pron": "itchy فيها /tʃ/.",
+   "grammar": "are + صفتين مع and.",
+   "usage": "عند دكتور العيون.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "I've gained weight without changing my diet.",
+   "ar": "وزني زاد من غير ما أغيّر أكلي.",
+   "ipa": "/aɪv geɪnd weɪt wɪˈðaʊt ˈtʃeɪndʒɪŋ maɪ ˈdaɪət/",
+   "pron": "diet التشديد على daɪ.",
+   "grammar": "without + فعل + ing.",
+   "usage": "في متابعة الوزن.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I've been under a lot of stress lately.",
+   "ar": "مضغوط جداً الفترة الأخيرة.",
+   "ipa": "/aɪv bɪn ˈʌndər ə lɑt əv strɛs ˈleɪtli/",
+   "pron": "stress فيها /str/ في أولها.",
+   "grammar": "under stress تعبير ثابت.",
+   "usage": "لما الدكتور يسأل عن سبب الأعراض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Does this run in families?",
+   "ar": "الموضوع ده بييجي في العيلات؟",
+   "ipa": "/dʌz ðɪs rʌn ɪn ˈfæməliz/",
+   "pron": "families آخرها /z/ مش /s/.",
+   "grammar": "run in families تعبير ثابت.",
+   "usage": "سؤال عن التاريخ المرضي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "I had the same problem last winter.",
+   "ar": "كان عندي نفس المشكلة الشتا اللي فات.",
+   "ipa": "/aɪ hæd ðə seɪm ˈprɑbləm læst ˈwɪntər/",
+   "pron": "winter فيها /ɪ/ قصيرة.",
+   "grammar": "past simple لحدث منتهي.",
+   "usage": "بتدي الدكتور تاريخ الحالة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Please check my temperature again.",
+   "ar": "لو سمحت قيس حرارتي تاني.",
+   "ipa": "/pliz tʃɛk maɪ ˈtɛmprətʃər əˈgɛn/",
+   "pron": "temperature فيها أربع مقاطع.",
+   "grammar": "please + أمر مؤدب.",
+   "usage": "في الكشف.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Where do I go for the blood test?",
+   "ar": "أروح فين لتحليل الدم؟",
+   "ipa": "/wɛr du aɪ goʊ fər ðə blʌd tɛst/",
+   "pron": "blood فيها /ʌ/ مش /u/.",
+   "grammar": "Where do I + مصدر.",
+   "usage": "سؤال عن مكان التحليل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Do I have to fast before the test?",
+   "ar": "لازم أصوم قبل التحليل؟",
+   "ipa": "/du aɪ hæv tə fæst bɪˈfɔr ðə tɛst/",
+   "pron": "fast فيها /æ/.",
+   "grammar": "have to = لازم.",
+   "usage": "تعليمات التحاليل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "The results should be ready tomorrow.",
+   "ar": "النتايج المفروض تبقى جاهزة بكرة.",
+   "ipa": "/ðə rɪˈzʌlts ʃʊd bi ˈrɛdi təˈmɑroʊ/",
+   "pron": "results التشديد على zults.",
+   "grammar": "should be = متوقع.",
+   "usage": "لما تسأل عن النتايج.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I'm allergic to aspirin as well.",
+   "ar": "عندي حساسية من الأسبرين كمان.",
+   "ipa": "/aɪm əˈlɜrdʒɪk tə ˈæsprɪn əz wɛl/",
+   "pron": "allergic آخرها /dʒɪk/.",
+   "grammar": "allergic to + اسم.",
+   "usage": "قبل أي وصفة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Can I still exercise while I'm recovering?",
+   "ar": "أقدر أتمرن وأنا بتعافى؟",
+   "ipa": "/kæn aɪ stɪl ˈɛksərsaɪz waɪl aɪm rɪˈkʌvərɪŋ/",
+   "pron": "exercise التشديد على ex.",
+   "grammar": "while + جملة مستمرة.",
+   "usage": "سؤال عن النشاط.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Should I stay home from work?",
+   "ar": "أقعد في البيت من الشغل؟",
+   "ipa": "/ʃʊd aɪ steɪ hoʊm frəm wɜrk/",
+   "pron": "home الـ o طويلة /oʊ/.",
+   "grammar": "stay home من غير to.",
+   "usage": "سؤال عن الراحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "My daughter keeps scratching her arm.",
+   "ar": "بنتي بتحك في دراعها على طول.",
+   "ipa": "/maɪ ˈdɔtər kips ˈskrætʃɪŋ hər ɑrm/",
+   "pron": "scratching فيها /skr/.",
+   "grammar": "keep + فعل + ing = بيعمل باستمرار.",
+   "usage": "عند دكتور الأطفال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "He refuses to take his medicine.",
+   "ar": "بيرفض ياخد دواه.",
+   "ipa": "/hi rɪˈfjuzɪz tə teɪk hɪz ˈmɛdəsɪn/",
+   "pron": "refuses آخرها /zɪz/.",
+   "grammar": "refuse to + مصدر.",
+   "usage": "بيتكلم عن طفل مريض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I'd like to discuss the test results with you.",
+   "ar": "عايز أناقش نتايج التحاليل معاك.",
+   "ipa": "/aɪd laɪk tə dɪˈskʌs ðə tɛst rɪˈzʌlts wɪð ju/",
+   "pron": "discuss التشديد على scuss.",
+   "grammar": "discuss + مفعول مباشر بدون about.",
+   "usage": "في زيارة المتابعة.",
+   "level": "B1"
+  }
+ ]
+}

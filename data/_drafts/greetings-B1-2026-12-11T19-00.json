@@ -1,0 +1,407 @@
+{
+ "topic": "greetings",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "It's nice to finally meet you in person.",
+   "ar": "أهلاً بيك، أخيراً شوفتك وش لوش.",
+   "ipa": "/ɪts naɪs tə ˈfaɪnəli mit ju ɪn ˈpɜrsən/",
+   "pron": "finally التشديد على أول مقطع ˈfaɪ.",
+   "grammar": "finally بتتحط قبل الفعل وبتعني أخيراً بعد انتظار.",
+   "usage": "أول مقابلة بعد كلام على التليفون أو الإيميل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "I've been looking forward to this meeting.",
+   "ar": "كنت مستني الاجتماع ده على نار.",
+   "ipa": "/aɪv bɪn ˈlʊkɪŋ ˈfɔrwərd tə ðɪs ˈmitɪŋ/",
+   "pron": "forward بتتقال ˈfɔrwərd مش for-ward.",
+   "grammar": "look forward to + اسم أو فعل + ing.",
+   "usage": "قبل اجتماع مهم كنت مستنيه.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Sorry I'm late, the traffic was terrible.",
+   "ar": "معلش إني اتأخرت، الزحمة كانت بشعة.",
+   "ipa": "/ˈsɔri aɪm leɪt ðə ˈtræfɪk wəz ˈtɛrəbəl/",
+   "pron": "traffic فيها /æ/ قصيرة.",
+   "grammar": "was مع اسم مفرد في الماضي، والصفة بعدها.",
+   "usage": "لما توصل متأخر على حد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "How was your trip?",
+   "ar": "رحلتك كانت عاملة إزاي؟",
+   "ipa": "/haʊ wəz jʊr trɪp/",
+   "pron": "trip فيها /ɪ/ قصيرة ومشدودة.",
+   "grammar": "How was + اسم مفرد للسؤال عن الماضي.",
+   "usage": "بعد ما حد يوصل من سفر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Did you have any trouble finding the place?",
+   "ar": "لقيت المكان بسهولة ولا اتلخبطت؟",
+   "ipa": "/dɪd ju hæv ˈɛni ˈtrʌbəl ˈfaɪndɪŋ ðə pleɪs/",
+   "pron": "trouble الـ ou بتتقال /ʌ/.",
+   "grammar": "Did you have + اسم = سؤال في الماضي.",
+   "usage": "لما حد يزورك أول مرة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I'm really pleased to meet you at last.",
+   "ar": "أنا مبسوط جداً إني قابلتك أخيراً.",
+   "ipa": "/aɪm ˈrɪəli plizd tə mit ju ət læst/",
+   "pron": "pleased آخرها /zd/.",
+   "grammar": "pleased to + مصدر.",
+   "usage": "أول مقابلة بعد انتظار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Let me introduce you to my colleague.",
+   "ar": "خليني أعرّفك على زميلي.",
+   "ipa": "/lɛt mi ˌɪntrəˈdus ju tə maɪ ˈkɑliɡ/",
+   "pron": "introduce التشديد على dus.",
+   "grammar": "introduce someone to someone.",
+   "usage": "في مكتب أو مؤتمر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I don't think we've met before.",
+   "ar": "أعتقد إننا متقابلناش قبل كده.",
+   "ipa": "/aɪ doʊnt θɪŋk wiv mɛt bɪˈfɔr/",
+   "pron": "think فيها /θ/ زي حرف الثا.",
+   "grammar": "we've = present perfect للخبرة.",
+   "usage": "لما تبدأ كلام مع حد غريب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "We've spoken on the phone a few times.",
+   "ar": "اتكلمنا على التليفون كام مرة.",
+   "ipa": "/wiv ˈspoʊkən ɑn ðə foʊn ə fju taɪmz/",
+   "pron": "spoken الـ o طويلة /oʊ/.",
+   "grammar": "present perfect للخبرة اللي حصلت قبل كده.",
+   "usage": "قبل مقابلة شخص عرفته بالتليفون.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "How long have you been working here?",
+   "ar": "بقالك قد إيه بتشتغل هنا؟",
+   "ipa": "/haʊ lɔŋ hæv ju bɪn ˈwɜrkɪŋ hɪr/",
+   "pron": "working آخرها /ɪŋ/ من غير g واضحة.",
+   "grammar": "How long + present perfect continuous.",
+   "usage": "سؤال عن مدة العمل في مكان.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "What do you do, if you don't mind me asking?",
+   "ar": "بتشتغل إيه، لو مش هضايقك بالسؤال؟",
+   "ipa": "/wʌt du ju du ɪf ju doʊnt maɪnd mi ˈæskɪŋ/",
+   "pron": "mind فيها /aɪ/.",
+   "grammar": "if you don't mind me asking صيغة مؤدبة.",
+   "usage": "سؤال مؤدب عن شغل حد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I've heard great things about your work.",
+   "ar": "سمعت كلام حلو كتير عن شغلك.",
+   "ipa": "/aɪv hɜrd greɪt θɪŋz əˈbaʊt jər wɜrk/",
+   "pron": "heard فيها /ɜr/ مش /ir/.",
+   "grammar": "hear about + اسم.",
+   "usage": "مجاملة على شغل حد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Thank you for making the time to see me.",
+   "ar": "شكراً إنك لقيت وقت تقابلني.",
+   "ipa": "/θæŋk ju fər ˈmeɪkɪŋ ðə taɪm tə si mi/",
+   "pron": "making فيها /eɪ/.",
+   "grammar": "thank you for + فعل + ing.",
+   "usage": "قبل مقابلة رسمية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "It was lovely seeing you again.",
+   "ar": "كان يوم جميل إني شوفتك تاني.",
+   "ipa": "/ɪt wəz ˈlʌvli ˈsiɪŋ ju əˈgɛn/",
+   "pron": "lovely الـ o بتتقال /ʌ/.",
+   "grammar": "It was + صفة + فعل + ing.",
+   "usage": "آخر لقاء ودي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I hope your parents are doing well.",
+   "ar": "أتمنى والديك بخير.",
+   "ipa": "/aɪ hoʊp jər ˈpɛrənts ɑr ˈduɪŋ wɛl/",
+   "pron": "parents فيها /ɛ/ مش /eɪ/.",
+   "grammar": "hope + جملة كاملة.",
+   "usage": "لما تسأل عن عيلة حد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I'll drop you a line next week.",
+   "ar": "هبعتلك رسالة الأسبوع الجاي.",
+   "ipa": "/aɪl drɑp ju ə laɪn nɛkst wik/",
+   "pron": "line فيها /aɪ/.",
+   "grammar": "will + مصدر للوعد.",
+   "usage": "بعد ما تتعرف على حد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I'll send you my number.",
+   "ar": "هبعتلك رقمي.",
+   "ipa": "/aɪl sɛnd ju maɪ ˈnʌmbər/",
+   "pron": "number فيها /ʌ/ مش /u/.",
+   "grammar": "will + مصدر للمستقبل القريب.",
+   "usage": "لما تعرف حد جديد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Thanks for inviting me.",
+   "ar": "شكراً إنك عزمتني.",
+   "ipa": "/θæŋks fər ɪnˈvaɪtɪŋ mi/",
+   "pron": "inviting التشديد على vaɪ.",
+   "grammar": "thanks for + فعل + ing.",
+   "usage": "بعد ما حد يعزمك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Sorry, your name has slipped my mind.",
+   "ar": "معلش، اسمك طار من دماغي.",
+   "ipa": "/ˈsɔri jər neɪm həz slɪpt maɪ maɪnd/",
+   "pron": "slipped فيها /ɪ/ والحرف e ساكت.",
+   "grammar": "present perfect للنتيجة الحالية.",
+   "usage": "لما تنسى اسم حد بأدب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Could you say that again, please?",
+   "ar": "ممكن تقولها تاني، لو سمحت؟",
+   "ipa": "/kʊd ju seɪ ðæt əˈgɛn pliz/",
+   "pron": "could الـ l ساكتة.",
+   "grammar": "Could you + مصدر = طلب مؤدب.",
+   "usage": "لما مسمعتش حاجة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "You must be Ahmed's brother.",
+   "ar": "أكيد إنت أخو أحمد.",
+   "ipa": "/ju mʌst bi ˈɑmɛdz ˈbrʌðər/",
+   "pron": "brother فيها /ð/ زي حرف الذال.",
+   "grammar": "must be = استنتاج قوي.",
+   "usage": "لما تتوقع هوية حد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I'm here for the interview at ten.",
+   "ar": "أنا هنا للمقابلة الساعة عشرة.",
+   "ipa": "/aɪm hɪr fər ði ˈɪntərvju ət tɛn/",
+   "pron": "interview التشديد على in.",
+   "grammar": "for + سبب، at + وقت محدد.",
+   "usage": "في استقبال شركة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Someone is expecting me upstairs.",
+   "ar": "في حد مستنيني فوق.",
+   "ipa": "/ˈsʌmwʌn ɪz ɪkˈspɛktɪŋ mi ʌpˈstɛrz/",
+   "pron": "expecting التشديد على spect.",
+   "grammar": "present continuous للمستقبل القريب.",
+   "usage": "لما تسأل على مكتب في شركة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "There's plenty of room, please sit with us.",
+   "ar": "في مكان كتير، اتفضل اقعد معانا.",
+   "ipa": "/ðɛrz ˈplɛnti əv rum pliz sɪt wɪð ʌs/",
+   "pron": "room فيها /u/ طويلة.",
+   "grammar": "There's + اسم للوجود.",
+   "usage": "لما تعزم حد يقعد معاكم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "It's been a while since we last talked.",
+   "ar": "بقالنا فترة من آخر مرة اتكلمنا.",
+   "ipa": "/ɪts bɪn ə waɪl sɪns wi læst tɔkt/",
+   "pron": "talked فيها /ɔ/ والحرف k ساكت.",
+   "grammar": "It's been + مدة + since + ماضي.",
+   "usage": "لما تقابل حد قديم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Feel free to ask me anything.",
+   "ar": "اسألني في أي حاجة براحتك.",
+   "ipa": "/fil fri tə æsk mi ˈɛniθɪŋ/",
+   "pron": "free فيها /i/ طويلة.",
+   "grammar": "feel free to + مصدر.",
+   "usage": "لما تطمن حد جديد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "We should grab a coffee sometime.",
+   "ar": "لازم نشرب قهوة مع بعض في يوم.",
+   "ipa": "/wi ʃʊd græb ə ˈkɔfi ˈsʌmtaɪm/",
+   "pron": "coffee آخرها /i/ مش /eɪ/.",
+   "grammar": "should + مصدر للاقتراح.",
+   "usage": "اقتراح ودي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I'm afraid I have to go now.",
+   "ar": "للأسف لازم أمشي دلوقتي.",
+   "ipa": "/aɪm əˈfreɪd aɪ hæv tə goʊ naʊ/",
+   "pron": "afraid التشديد على fraid.",
+   "grammar": "I'm afraid = للأسف بأسلوب مؤدب.",
+   "usage": "لما تقطع كلام بأدب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "It was good to catch up after so long.",
+   "ar": "كان حلو إننا عرفنا أخبار بعض بعد غيبة.",
+   "ipa": "/ɪt wəz gʊd tə kætʃ ʌp ˈæftər soʊ lɔŋ/",
+   "pron": "catch فيها /æ/.",
+   "grammar": "catch up = يعرف الأخبار الجديدة.",
+   "usage": "بعد ما تقابل حد قديم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Text me when you get home safely.",
+   "ar": "ابعتلي رسالة لما توصل بالسلامة.",
+   "ipa": "/tɛkst mi wɛn ju gɛt hoʊm ˈseɪfli/",
+   "pron": "text آخرها /kst/.",
+   "grammar": "when + مضارع بمعنى المستقبل.",
+   "usage": "لما حد يمشي بالليل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Give me a call when you land.",
+   "ar": "كلمني لما توصل.",
+   "ipa": "/gɪv mi ə kɔl wɛn ju lænd/",
+   "pron": "land فيها /æ/ مش /eɪ/.",
+   "grammar": "when + مضارع بمعنى المستقبل.",
+   "usage": "قبل سفر بالطيارة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I'd like to thank everyone for coming.",
+   "ar": "عايز أشكر كل اللي جم.",
+   "ipa": "/aɪd laɪk tə θæŋk ˈɛvriwʌn fər ˈkʌmɪŋ/",
+   "pron": "everyone التشديد على ev.",
+   "grammar": "I'd like to + مصدر بأدب.",
+   "usage": "افتتاح كلمة في مناسبة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Please pass on my thanks to the team.",
+   "ar": "بلّغ شكري للفريق.",
+   "ipa": "/pliz pæs ɑn maɪ θæŋks tə ðə tim/",
+   "pron": "pass فيها /æ/ مش /ɑ/.",
+   "grammar": "pass on + مفعول + to + شخص.",
+   "usage": "لما تطلب من حد يوصل شكرك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Are you free for lunch tomorrow?",
+   "ar": "فاضي نتغدى مع بعض بكرة؟",
+   "ipa": "/ɑr ju fri fər lʌntʃ təˈmɑroʊ/",
+   "pron": "tomorrow التشديد على mor.",
+   "grammar": "free for + اسم.",
+   "usage": "دعوة غدا.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I'm not sure I follow, could you explain?",
+   "ar": "مش متأكد إني فهمت، ممكن توضح؟",
+   "ipa": "/aɪm nɑt ʃʊr aɪ ˈfɑloʊ kʊd ju ɪkˈspleɪn/",
+   "pron": "follow الـ ow بتتقال /ɑ/.",
+   "grammar": "I'm not sure + جملة كاملة.",
+   "usage": "في اجتماع لما حاجة مش واضحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Do you need a hand with those bags?",
+   "ar": "تحتاج مساعدة في الشنط دي؟",
+   "ipa": "/du ju nid ə hænd wɪð ðoʊz bægz/",
+   "pron": "bags آخرها /gz/.",
+   "grammar": "a hand = مساعدة.",
+   "usage": "لما تشوف حد شايل حاجات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I'll let you get back to work.",
+   "ar": "هسيبك ترجع لشغلك.",
+   "ipa": "/aɪl lɛt ju gɛt bæk tə wɜrk/",
+   "pron": "work فيها /ɜr/ مش /ɔr/.",
+   "grammar": "let someone do something.",
+   "usage": "لما تقفل مكالمة في وقت العمل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "We're glad to have you on the team.",
+   "ar": "إحنا مبسوطين إنك معانا في الفريق.",
+   "ipa": "/wɪr glæd tə hæv ju ɑn ðə tim/",
+   "pron": "glad فيها /æ/.",
+   "grammar": "glad to + مصدر.",
+   "usage": "ترحيب بزميل جديد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Sorry for the short notice.",
+   "ar": "معلش على الإشعار القصير.",
+   "ipa": "/ˈsɔri fər ðə ʃɔrt ˈnoʊtɪs/",
+   "pron": "notice فيها /oʊ/.",
+   "grammar": "sorry for + اسم.",
+   "usage": "لما تعزم حد بوقت قصير.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Let me give you my card.",
+   "ar": "خليني أديك الكارت بتاعي.",
+   "ipa": "/lɛt mi gɪv ju maɪ kɑrd/",
+   "pron": "card فيها /ɑr/.",
+   "grammar": "let me + مصدر.",
+   "usage": "في لقاء عمل.",
+   "level": "B1"
+  }
+ ]
+}
