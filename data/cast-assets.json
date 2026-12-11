@@ -10,16 +10,16 @@
   },
   "leo": {
     "base": "img/cast/leo.webp",
-    "w": 416,
-    "h": 873,
+    "w": 832,
+    "h": 1248,
     "src": "image-0d6647cb.jpg",
     "mouth": null,
     "eyes": null
   },
   "salma": {
     "base": "img/cast/salma.webp",
-    "w": 493,
-    "h": 851,
+    "w": 832,
+    "h": 1248,
     "src": "image-ac36636c.jpg",
     "mouth": null,
     "eyes": null
