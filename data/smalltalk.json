@@ -1,797 +1,1197 @@
 {
- "id": "smalltalk",
- "title": "كلام يومي",
- "titleEn": "Small talk",
- "sentences": [
-  {
-   "id": "smalltalk-001",
-   "en": "How is the weather today?",
-   "ar": "الجو النهاردة إيه؟",
-   "ipa": "/haʊ ɪz ðə ˈweðər təˈdeɪ/",
-   "pron": "weather الـ th /ð/ مجهورة، والـ ea /e/ قصيرة.",
-   "grammar": "How is = How's؛ weather اسم غير معدود فبياخد is مش are.",
-   "usage": "كلام خفيف مع أي حد، جار أو زميل في المصعد.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-002",
-   "en": "It is really hot today.",
-   "ar": "الجو حر أوي النهاردة.",
-   "ipa": "/ɪts ˈrɪəli hɑt təˈdeɪ/",
-   "pron": "hot /hɑt/ قصيرة، ومفيش /hoʊt/.",
-   "grammar": "It is + صفة: it للجو والطقس، مش بيشاور على حاجة.",
-   "usage": "آمن مع أي حد، وبيبدأ كلام من غير مناسبة.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-003",
-   "en": "It is freezing outside.",
-   "ar": "بره الجو ساقعة موت.",
-   "ipa": "/ɪts ˈfrizɪŋ aʊtˈsaɪd/",
-   "pron": "freezing الـ z /z/ مش /s/، والـ ng /ŋ/.",
-   "grammar": "Present continuous للتعبير عن حالة مستمرة؛ freezing صفة مش فعل.",
-   "usage": "في الشتا، عامية مقبولة بين الأصحاب والزمايل.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-004",
-   "en": "It looks like it is going to rain.",
-   "ar": "شكله هتمطر.",
-   "ipa": "/ɪt lʊks laɪk ɪts ˈɡoʊɪŋ tu reɪn/",
-   "pron": "looks الـ s /s/، و rain /reɪn/ بـ /eɪ/.",
-   "grammar": "looks like + جملة: توقع مبني على اللي شايفه.",
-   "usage": "مع أي حد، كلام خفيف وبيعدّي الوقت.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-005",
-   "en": "Did you have a good weekend?",
-   "ar": "عملت إيه في الويك إند؟",
-   "ipa": "/dɪd ju hæv ə ɡʊd ˈwikend/",
-   "pron": "weekend اسم مركب الضغط على week، والـ ee /i/.",
-   "grammar": "Did + مصدر: سؤال في الماضي؛ have هنا بمعنى «قضيت».",
-   "usage": "صباح أول يوم شغل مع الزمايل. مش أول حاجة تقولها لمدير.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-006",
-   "en": "I had a quiet weekend.",
-   "ar": "الويك إند كان هادي.",
-   "ipa": "/aɪ hæd ə ˈkwaɪət ˈwikend/",
-   "pron": "quiet فيها /kwaɪət/ تلات أصوات، مش /kit/.",
-   "grammar": "had + صفة: وصف تجربة كاملة في الماضي.",
-   "usage": "رد على السؤال اللي فوق لما محصلش حاجة كبيرة.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-007",
-   "en": "Any plans for the weekend?",
-   "ar": "عندك خطط للويك إند؟",
-   "ipa": "/ˈeni plænz fər ðə ˈwikend/",
-   "pron": "plans الـ s /z/ بعد /n/، و any /ˈeni/ مش /ˈæni/.",
-   "grammar": "سؤال بـ Any + اسم جمع، من غير Do you have في الكلام السريع.",
-   "usage": "خميس أو جمعة مع زمايل قريبين.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-008",
-   "en": "Not really, just relaxing at home.",
-   "ar": "لأ مش أوي، قاعدة في البيت بريّح.",
-   "ipa": "/nɑt ˈrɪəli dʒʌst rɪˈlæksɪŋ ət hoʊm/",
-   "pron": "just الـ j /dʒ/ والـ st /st/، و relaxing الضغط على lax.",
-   "grammar": "Not really = نفي ملطّف، أضعف من No.",
-   "usage": "رد طبيعي جداً، مش محتاج تفاصيل.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-009",
-   "en": "Where are you from?",
-   "ar": "انت منين؟",
-   "ipa": "/wer ɑr ju frɑm/",
-   "pron": "from في الآخر بتتقال /frəm/ خفيفة، والضغط على where و from.",
-   "grammar": "Where + be + فاعل: سؤال عن المكان.",
-   "usage": "تعارف أول مرة، عادي جداً مع أي حد.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-010",
-   "en": "I am from Egypt.",
-   "ar": "أنا من مصر.",
-   "ipa": "/aɪm frəm ˈidʒɪpt/",
-   "pron": "Egypt الـ e /i/ والـ g /dʒ/، والـ p في الآخر بتتقال.",
-   "grammar": "be + from + مكان: الأصل أو الجنسية.",
-   "usage": "رد مباشر. ضيف Cairo لو عايز توضيح أكتر.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-011",
-   "en": "How long have you been here?",
-   "ar": "بقالك قد إيه هنا؟",
-   "ipa": "/haʊ lɑŋ həv ju bin hɪr/",
-   "pron": "been /bin/، و here /hɪr/ فيها /ɪə/.",
-   "grammar": "Present perfect: have been + مدة، من الماضي لحد دلوقتي.",
-   "usage": "لحد غريب في بلدك أو في مدينة جديدة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-012",
-   "en": "I have been here for two years.",
-   "ar": "بقالي سنتين هنا.",
-   "ipa": "/aɪv bin hɪr fər tu jɪrz/",
-   "pron": "years الـ s /z/، والـ ea /ɪə/.",
-   "grammar": "for + مدة، مقابل since + نقطة بداية زي since 2024.",
-   "usage": "رد على السؤال اللي فوق، بيوضح المدة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-013",
-   "en": "Do you live around here?",
-   "ar": "ساكن هنا قريب؟",
-   "ipa": "/du ju lɪv əˈraʊnd hɪr/",
-   "pron": "live كفعل الـ i /ɪ/ مش /aɪ/، و around الضغط على round.",
-   "grammar": "Present simple للسؤال عن حقيقة ثابتة مش فعل لحظي.",
-   "usage": "كلام مع جار أو حد في نفس الحي.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-014",
-   "en": "What do you do for a living?",
-   "ar": "بتشتغل إيه؟",
-   "ipa": "/wɑt du ju du fər ə ˈlɪvɪŋ/",
-   "pron": "living الضغط على liv، والـ ng /ŋ/ من غير g.",
-   "grammar": "do for a living تعبير ثابت معناه «كسب العيش».",
-   "usage": "مقبول جداً في مصر. في الشغل الغربي ممكن يبان شخصي شوية.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-015",
-   "en": "I work in a bank.",
-   "ar": "بشتغل في بنك.",
-   "ipa": "/aɪ wɝk ɪn ə bæŋk/",
-   "pron": "work /wɝk/، و bank /bæŋk/ بـ /ŋk/ في الآخر.",
-   "grammar": "Present simple للوظيفة الثابتة، مش للفعل اللي بيحصل دلوقتي.",
-   "usage": "رد مختصر. متدخلش في تفاصيل مرتب أو شركة.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-016",
-   "en": "How is work these days?",
-   "ar": "الشغل عامل إيه اليومين دول؟",
-   "ipa": "/haʊ ɪz wɝk ðiz deɪz/",
-   "pron": "these فيها /ð/ و/i/، ومفيش /z/ في الأول.",
-   "grammar": "How is + اسم: سؤال عن الحالة، من غير فعل مساعد.",
-   "usage": "لزميل أو صاحب، بيبان مهتم من غير تدخل.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-017",
-   "en": "Same as always.",
-   "ar": "زي ما هو.",
-   "ipa": "/seɪm əz ˈɔlweɪz/",
-   "pron": "always الضغط على al، والـ s /z/ في الآخر.",
-   "grammar": "Same as + اسم؛ مقارنة مختصرة من غير فعل.",
-   "usage": "رد محايد لو مش عايز تدخل في تفاصيل.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-018",
-   "en": "Do you have any brothers or sisters?",
-   "ar": "عندك إخوات؟",
-   "ipa": "/du ju hæv ˈeni ˈbrʌðərz ɔr ˈsɪstərz/",
-   "pron": "brothers الـ th /ð/، والـ s /z/.",
-   "grammar": "Do you have: سؤال ملكية، والرد بـ have أو has.",
-   "usage": "سؤال عادي في مصر. بره مصر ممكن يبان شخصي شوية.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-019",
-   "en": "I have one brother and two sisters.",
-   "ar": "عندي أخ واحد وأختين.",
-   "ipa": "/aɪ hæv wʌn ˈbrʌðər ənd tu ˈsɪstərz/",
-   "pron": "one /wʌn/ بـ /w/ في الأول، حاجة غريبة عن الكتابة.",
-   "grammar": "have + عدد + اسم جمع؛ العدد بيوصف الكمية.",
-   "usage": "رد مباشر، وبيفتح كلام عن العيلة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-020",
-   "en": "Do you have any kids?",
-   "ar": "عندك عيال؟",
-   "ipa": "/du ju hæv ˈeni kɪdz/",
-   "pron": "kids الـ ds بتتقال /dz/، ومفيش /ts/.",
-   "grammar": "any في السؤال والرد المنفي، و some في الرد المثبت.",
-   "usage": "مقبول في مصر. في سياق شغل غربي ممكن يبان شخصي.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-021",
-   "en": "What do you like to do in your free time?",
-   "ar": "بتحب تعمل إيه في وقت فراغك؟",
-   "ipa": "/wɑt du ju laɪk tu du ɪn jɔr fri taɪm/",
-   "pron": "like /laɪk/، و free /fri/ فيها /fr/ ورا بعض.",
-   "grammar": "like + to + مصدر: التفضيل في صيغة الفعل.",
-   "usage": "تعارف ودّي، آمن مع أي حد.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-022",
-   "en": "I am into football.",
-   "ar": "أنا مهتم بالكورة.",
-   "ipa": "/aɪm ˈɪntu ˈfʊtbɔl/",
-   "pron": "football الضغط على foot، والـ oo /ʊ/ قصيرة.",
-   "grammar": "be into + اسم: اهتمام قوي، صيغة عامية.",
-   "usage": "مع الأصحاب والشباب. مش في مقابلة عمل.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-023",
-   "en": "Do you follow any sports?",
-   "ar": "بتتابع رياضة؟",
-   "ipa": "/du ju ˈfɑloʊ ˈeni spɔts/",
-   "pron": "follow الضغط على fol، والـ ow /oʊ/.",
-   "grammar": "follow هنا بمعنى «يتابع بانتظام»، فعل عادي مش phrasal verb.",
-   "usage": "سؤال خفيف في أي تجمع.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-024",
-   "en": "That sounds great.",
-   "ar": "ده يبان حلو.",
-   "ipa": "/ðæt saʊndz ɡreɪt/",
-   "pron": "sounds الـ ou /aʊ/ والـ s /z/، و great /ɡreɪt/.",
-   "grammar": "sound + صفة: فعل إحساس بمعنى «يبدو»، من غير to be.",
-   "usage": "رد إيجابي على اقتراح أو خبر.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-025",
-   "en": "I could not agree more.",
-   "ar": "متفق معاك تماماً.",
-   "ipa": "/aɪ kʊd nɑt əˈɡri mɔr/",
-   "pron": "could الـ l ساكتة، و agree الضغط على gree.",
-   "grammar": "could not + مصدر: النفي هنا بيقوّي المعنى مش بيضعفه.",
-   "usage": "في نقاش عمل أو رأي، رسمي شوية.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-026",
-   "en": "What do you think?",
-   "ar": "رأيك إيه؟",
-   "ipa": "/wɑt du ju θɪŋk/",
-   "pron": "think فيها /θ/ في الأول و/ŋk/ في الآخر.",
-   "grammar": "What + do + فاعل + think: سؤال عن الرأي.",
-   "usage": "قبل قرار، مع أي حد في الشغل أو البيت.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-027",
-   "en": "I think so too.",
-   "ar": "أنا كمان شايف كده.",
-   "ipa": "/aɪ θɪŋk soʊ tu/",
-   "pron": "so /soʊ/ مش /su/، و too /tu/.",
-   "grammar": "I think + so: so بتختصر الجملة كلها.",
-   "usage": "رد على رأي انت متفق معاه.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-028",
-   "en": "I am not sure about that.",
-   "ar": "مش متأكد من ده.",
-   "ipa": "/aɪm nɑt ʃɔr əˈbaʊt ðæt/",
-   "pron": "sure /ʃɔr/ فيها /ʃ/، ومفيش /s/.",
-   "grammar": "be + not + sure + about: نفي مؤدب للرأي.",
-   "usage": "اعتراض ناعم، أحسن بكتير من You are wrong.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-029",
-   "en": "Anyway, how about you?",
-   "ar": "المهم، وانت إيه أخبارك؟",
-   "ipa": "/ˈeniweɪ haʊ əˈbaʊt ju/",
-   "pron": "anyway الضغط على en، والـ y في النص /i/.",
-   "grammar": "Anyway بترجع الكلام للموضوع الأساسي بعد فرع.",
-   "usage": "لما الكلام يتوه وبترجع تسأل عن الطرف التاني.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-030",
-   "en": "Sorry, I have to go.",
-   "ar": "معلش، لازم أمشي.",
-   "ipa": "/ˈsɑri aɪ hæv tu ɡoʊ/",
-   "pron": "have to بتتقال /ˈhæftə/ في الكلام السريع.",
-   "grammar": "have to + مصدر: إلزام، أقوى من should.",
-   "usage": "قفل كلام بأدب في أي مكان.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-031",
-   "en": "Let us talk later.",
-   "ar": "نتكلم بعدين.",
-   "ipa": "/lets tɔk ˈleɪtər/",
-   "pron": "talk الـ al /ɔ/ والـ l ساكتة، فبتتقال /tɔk/.",
-   "grammar": "Let us + مصدر: اقتراح جماعي.",
-   "usage": "مع صاحب أو زميل. في الشغل الرسمي قول I will call you later.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-032",
-   "en": "That sounds good to me.",
-   "ar": "الفكرة عاجباني.",
-   "ipa": "/ðæt saʊndz ɡʊd tu mi/",
-   "pron": "good /ɡʊd/ قصيرة، و to me بتتوصل /təˈmi/.",
-   "grammar": "sound + صفة + to me: تقييم شخصي.",
-   "usage": "رد على اقتراح ميعاد أو خطة.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-033",
-   "en": "Same here.",
-   "ar": "وأنا كمان.",
-   "ipa": "/seɪm hɪr/",
-   "pron": "here /hɪr/ مش /hɝ/.",
-   "grammar": "Same + here: اختصار قوي لـ Me too.",
-   "usage": "كلام ودّي سريع مع الأصحاب.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-034",
-   "en": "Tell me more about that.",
-   "ar": "قولي أكتر عن ده.",
-   "ipa": "/tel mi mɔr əˈbaʊt ðæt/",
-   "pron": "tell me بتتوصل /ˈtelmi/ في الكلام السريع.",
-   "grammar": "Tell + مفعول + more about: طلب تفاصيل.",
-   "usage": "في محادثة مهتم بيها، شغل أو ودّي.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-035",
-   "en": "That is interesting.",
-   "ar": "ده مثير للاهتمام.",
-   "ipa": "/ðæts ˈɪntrəstɪŋ/",
-   "pron": "interesting بتتقال تلات مقاطع /ˈɪntrəstɪŋ/ مش أربعة.",
-   "grammar": "That is + صفة: تعليق على كلام الطرف التاني.",
-   "usage": "رد محايد. لو مش مهتم فعلاً بلاش تقولها.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-036",
-   "en": "I did not know that.",
-   "ar": "مكنتش أعرف ده.",
-   "ipa": "/aɪ dɪd nɑt noʊ ðæt/",
-   "pron": "know الـ k ساكتة، فبتتقال /noʊ/ زي no.",
-   "grammar": "did not + مصدر: نفي الماضي.",
-   "usage": "رد على معلومة جديدة، وبيشجّع الطرف التاني يكمل.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-037",
-   "en": "You are kidding!",
-   "ar": "بتهزر!",
-   "ipa": "/jɔr ˈkɪdɪŋ/",
-   "pron": "kidding الـ dd /d/ واحدة، والـ ng /ŋ/ من غير g.",
-   "grammar": "Present continuous هنا للتعجب، مش فعل بيحصل دلوقتي حرفياً.",
-   "usage": "مع الأصحاب بس. في الشغل قول Really?",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-038",
-   "en": "That is a good point.",
-   "ar": "دي نقطة مهمة.",
-   "ipa": "/ðæts ə ɡʊd pɔɪnt/",
-   "pron": "point /pɔɪnt/ بـ /ɔɪ/ زي boy.",
-   "grammar": "That is + صفة + اسم: تقييم فكرة.",
-   "usage": "في اجتماع أو نقاش، بأدب.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-039",
-   "en": "I see what you mean.",
-   "ar": "فاهم قصدك.",
-   "ipa": "/aɪ si wɑt ju min/",
-   "pron": "see /si/، و mean /min/، الاتنين /i/ طويلة.",
-   "grammar": "see هنا بمعنى «يفهم»، مش بالعين.",
-   "usage": "لما حد يوضح رأيه، حتى لو مش متفق معاه.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-040",
-   "en": "Catch you later.",
-   "ar": "هكلمك بعدين.",
-   "ipa": "/kætʃ ju ˈleɪtər/",
-   "pron": "catch الـ tch /tʃ/، و later الـ t خفيفة شبه d.",
-   "grammar": "تعبير عامي للوداع القريب، من غير معنى حرفي.",
-   "usage": "أصحاب بس، مش في الشغل.",
-   "level": "A1"
-  },
-  {
-   "id": "smalltalk-041",
-   "en": "How was your weekend?",
-   "ar": "إجازتك كانت إزاي؟",
-   "ipa": "/haʊ wəz jɔːr ˈwikɛnd/",
-   "pron": "weekend الضغط على week، والـ end خفيفة.",
-   "grammar": "How was + اسم: سؤال عن حاجة خلصت.",
-   "usage": "أول يوم شغل، مع زميل أو صاحب.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-042",
-   "en": "I stayed at home and watched a series.",
-   "ar": "قعدت في البيت واتفرجت على مسلسل.",
-   "ipa": "/aɪ steɪd æt hoʊm ænd wɑtʃt ə ˈsɪriz/",
-   "pron": "watched فيها /tʃt/، والـ series الضغط على se.",
-   "grammar": "ماضي بسيط: stayed و watched، والـ ed بتتنطق.",
-   "usage": "لما حد يسألك عملت إيه في الأجازة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-043",
-   "en": "The traffic was terrible this morning.",
-   "ar": "الزحمة كانت بشعة الصبح.",
-   "ipa": "/ðə ˈtræfɪk wəz ˈtɛrəbəl ðɪs ˈmɔrnɪŋ/",
-   "pron": "traffic الضغط على tra، والـ terrible الضغط على ter.",
-   "grammar": "was + صفة: وصف حاجة في الماضي.",
-   "usage": "وانت داخل الشغل متأخر أو بتشرح ليه اتأخرت.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-044",
-   "en": "I'm going to start going to the gym next week.",
-   "ar": "ناوي أبدأ أروح الجيم الأسبوع الجاي.",
-   "ipa": "/aɪm ˈɡoʊɪŋ tə stɑrt ˈɡoʊɪŋ tə ðə dʒɪm nɛkst wik/",
-   "pron": "gym فيها /dʒ/، والـ next فيها /ks/.",
-   "grammar": "going to + مصدر: خطة قريبة.",
-   "usage": "في كلام عادي عن خططك، مع صاحب أو زميل.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-045",
-   "en": "Did you see the match last night?",
-   "ar": "شفت الماتش امبارح بالليل؟",
-   "ipa": "/dɪd ju si ðə mætʃ læst naɪt/",
-   "pron": "match فيها /tʃ/، والـ night فيها /aɪ/.",
-   "grammar": "Did you + مصدر: سؤال في الماضي، الفعل مش بيتصرف.",
-   "usage": "مع أصحابك أو زمايلك اللي بيتابعوا الكورة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-046",
-   "en": "I couldn't sleep because of the noise.",
-   "ar": "مقدرتش أنام من الدوشة.",
-   "ipa": "/aɪ ˈkʊdənt slip bɪˈkɔz əv ðə nɔɪz/",
-   "pron": "couldn't فيها l ساكتة، والـ noise فيها /ɔɪ/.",
-   "grammar": "couldn't + مصدر: نفي للقدرة في الماضي.",
-   "usage": "لما حد يسألك شكلك تعبان ليه.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-047",
-   "en": "My phone died, so I couldn't call you.",
-   "ar": "موبايلي فصل، فمقدرتش أكلمك.",
-   "ipa": "/maɪ foʊn daɪd soʊ aɪ ˈkʊdənt kɔl ju/",
-   "pron": "died فيها /aɪ/، والـ phone فيها /oʊ/.",
-   "grammar": "so + نتيجة: تربط السبب بالنتيجة.",
-   "usage": "لما تعتذر لحد إنك مردتش عليه.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-048",
-   "en": "What are you doing this evening?",
-   "ar": "بتعمل إيه النهاردة بالليل؟",
-   "ipa": "/wʌt ɑr ju ˈduɪŋ ðɪs ˈivnɪŋ/",
-   "pron": "evening الضغط على eve، والـ ing خفيفة.",
-   "grammar": "are you + ing: سؤال عن حاجة دلوقتي أو قريبة.",
-   "usage": "مع صاحبك وانت بتخطط تخرجوا.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-049",
-   "en": "I'm thinking of changing my job.",
-   "ar": "بفكر أغير شغلي.",
-   "ipa": "/aɪm ˈθɪŋkɪŋ əv ˈtʃeɪndʒɪŋ maɪ dʒɑb/",
-   "pron": "thinking فيها /θ/، والـ job فيها /dʒ/.",
-   "grammar": "think of + ing: بتفكر في حاجة بجدية.",
-   "usage": "مع حد قريب منك بتثق فيه، مش في مقابلة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-050",
-   "en": "That sounds like a good idea.",
-   "ar": "دي فكرة كويسة.",
-   "ipa": "/ðæt saʊndz laɪk ə ɡʊd aɪˈdɪə/",
-   "pron": "sounds فيها /aʊ/، والـ idea الضغط على de.",
-   "grammar": "That sounds: تعليق على اقتراح حد.",
-   "usage": "لما حد يقترح حاجة وانت موافق.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-051",
-   "en": "I've been busy with work all week.",
-   "ar": "كنت مشغول بالشغل الأسبوع كله.",
-   "ipa": "/aɪv bɪn ˈbɪzi wɪð wɜrk ɔl wik/",
-   "pron": "busy فيها /z/، والـ work فيها /ɜr/.",
-   "grammar": "have been + صفة: حالة مستمرة لحد دلوقتي.",
-   "usage": "لما تعتذر إنك مختفي أو مردتش على حد.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-052",
-   "en": "Do you want to grab a coffee later?",
-   "ar": "تحب نشرب قهوة بعدين؟",
-   "ipa": "/du ju wɑnt tə ɡræb ə ˈkɔfi ˈleɪtər/",
-   "pron": "grab فيها /æ/، والـ coffee الضغط على cof.",
-   "grammar": "grab a coffee: تعبير عامي معناه نشرب قهوة سريعاً.",
-   "usage": "مع زميل في الشغل أو صاحب.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-053",
-   "en": "Sorry, I'm running late.",
-   "ar": "معلش، أنا هتأخر.",
-   "ipa": "/ˈsɑri aɪm ˈrʌnɪŋ leɪt/",
-   "pron": "running فيها /ʌ/، والـ late فيها /eɪ/.",
-   "grammar": "be running late: متأخر عن المعاد، بتعبير ثابت.",
-   "usage": "في رسالة أو مكالمة قبل ما توصل.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-054",
-   "en": "I'll call you back in ten minutes.",
-   "ar": "هكلمك تاني بعد عشر دقايق.",
-   "ipa": "/aɪl kɔl ju bæk ɪn tɛn ˈmɪnɪts/",
-   "pron": "back فيها /æ/، والـ minutes فيها /ɪ/.",
-   "grammar": "will + فعل: قرار لحظي، و in + مدة.",
-   "usage": "وانت في وسط حاجة ومش قادر تتكلم.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-055",
-   "en": "It's much colder than yesterday.",
-   "ar": "الجو أبرد بكتير من امبارح.",
-   "ipa": "/ɪts mʌtʃ ˈkoʊldər ðæn ˈjɛstərdeɪ/",
-   "pron": "colder فيها /oʊ/، والـ than فيها /ð/.",
-   "grammar": "much + مقارنة + than: فرق كبير في المقارنة.",
-   "usage": "في كلام عادي عن الجو، مع أي حد.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-056",
-   "en": "I forgot my umbrella and got wet.",
-   "ar": "نسيت الشمسية واتبلت.",
-   "ipa": "/aɪ fərˈɡɑt maɪ ʌmˈbrɛlə ænd ɡɑt wɛt/",
-   "pron": "forgot الضغط على got، والـ umbrella الضغط على brel.",
-   "grammar": "forgot: ماضي forget، و got wet تعبير ثابت.",
-   "usage": "لما تحكي عن يوم مطر حصل معاك.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-057",
-   "en": "My brother is getting married next month.",
-   "ar": "أخويا هيتجوز الشهر الجاي.",
-   "ipa": "/maɪ ˈbrʌðər ɪz ˈɡɛtɪŋ ˈmærid nɛkst mʌnθ/",
-   "pron": "brother فيها /ð/، والـ married الضغط على mar.",
-   "grammar": "is getting married: حدث قريب مرتب له.",
-   "usage": "في كلام عائلي مع زميل أو صاحب.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-058",
-   "en": "I'm not really into football, to be honest.",
-   "ar": "أنا مش متابع كورة بصراحة.",
-   "ipa": "/aɪm nɑt ˈrɪli ˈɪntu ˈfʊtbɔl tə bi ˈɑnəst/",
-   "pron": "into فيها /ɪ/، والـ football الضغط على foot.",
-   "grammar": "be into: مهتم بحاجة، تعبير عامي.",
-   "usage": "لما حد يسألك عن هواية مش بتحبها.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-059",
-   "en": "We should meet up sometime next week.",
-   "ar": "لازم نتقابل الأسبوع الجاي في وقت ما.",
-   "ipa": "/wi ʃʊd mit ʌp ˈsʌmtaɪm nɛkst wik/",
-   "pron": "meet up: الـ up خفيفة، والـ sometime فيها /ʌ/.",
-   "grammar": "meet up: فعل مركب معناه نتقابل.",
-   "usage": "مع صاحب بقالك فترة مشوفتوش.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-060",
-   "en": "Sorry for the late reply.",
-   "ar": "معلش على التأخير في الرد.",
-   "ipa": "/ˈsɑri fɔr ðə leɪt rɪˈplaɪ/",
-   "pron": "reply الضغط على ply، والـ late فيها /eɪ/.",
-   "grammar": "Sorry for + اسم: اعتذار عن حاجة حصلت.",
-   "usage": "في رسالة واتساب أو إيميل مردتش عليه بسرعة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-061",
-   "en": "I've got a lot on my plate this week.",
-   "ar": "عندي شغل كتير الأسبوع ده.",
-   "ipa": "/aɪv ɡɑt ə lɑt ɑn maɪ pleɪt ðɪs wik/",
-   "pron": "plate فيها /eɪ/، والـ lot فيها /ɑ/.",
-   "grammar": "have got: عندي، وأسلوب بريطاني شائع.",
-   "usage": "لما حد يطلب منك حاجة وانت مضغوط.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-062",
-   "en": "That's exactly what I thought.",
-   "ar": "ده بالظبط اللي أنا فكرت فيه.",
-   "ipa": "/ðæts ɪɡˈzæktli wʌt aɪ θɔt/",
-   "pron": "exactly الضغط على zact، والـ thought فيها /ɔ/.",
-   "grammar": "That's + جملة: تعليق بيأكد كلام اللي قدامك.",
-   "usage": "في كلام عادي لما حد يقول رأيك.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-063",
-   "en": "Let's take a short break.",
-   "ar": "خلينا ناخد بريك قصير.",
-   "ipa": "/lɛts teɪk ə ʃɔrt breɪk/",
-   "pron": "short فيها /ɔr/، والـ break فيها /eɪ/.",
-   "grammar": "Let's + مصدر: اقتراح مشترك.",
-   "usage": "في الشغل أو في أي جلسة طويلة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-064",
-   "en": "I didn't catch what you said.",
-   "ar": "مسمعتش اللي قلته.",
-   "ipa": "/aɪ ˈdɪdənt kætʃ wʌt ju sɛd/",
-   "pron": "catch فيها /æ/، والـ said فيها /ɛ/.",
-   "grammar": "didn't catch: مسمعتش، تعبير مهذب.",
-   "usage": "في مكالمة أو في مكان فيه دوشة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-065",
-   "en": "He's been working here for five years.",
-   "ar": "هو بيشتغل هنا من خمس سنين.",
-   "ipa": "/hiz bɪn ˈwɜrkɪŋ hɪr fɔr faɪv jɪrz/",
-   "pron": "years فيها /ɪr/، والـ working فيها /ɜr/.",
-   "grammar": "has been + ing + for: مدة مستمرة لحد دلوقتي.",
-   "usage": "وانت بتتكلم عن حد في الشغل.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-066",
-   "en": "I'd love to, but I'm busy that day.",
-   "ar": "نفسي، بس أنا مشغول اليوم ده.",
-   "ipa": "/aɪd lʌv tu bʌt aɪm ˈbɪzi ðæt deɪ/",
-   "pron": "love فيها /ʌ/، والـ busy فيها /z/.",
-   "grammar": "I'd love to, but: رفض مهذب مع سبب.",
-   "usage": "لما حد يعزمك ومش قادر تروح.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-067",
-   "en": "Can you give me a hand with this?",
-   "ar": "ممكن تساعدني في ده؟",
-   "ipa": "/kæn ju ɡɪv mi ə hænd wɪð ðɪs/",
-   "pron": "hand فيها /æ/، والـ with فيها /ð/.",
-   "grammar": "give me a hand: ساعدني، تعبير عامي.",
-   "usage": "في الشغل أو في البيت لما تحتاج مساعدة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-068",
-   "en": "I'll text you when I get there.",
-   "ar": "هبعتلك رسالة لما أوصل.",
-   "ipa": "/aɪl tɛkst ju wɛn aɪ ɡɛt ðɛr/",
-   "pron": "text فيها /ks/, والـ there فيها /ð/.",
-   "grammar": "when + مضارع: بعد لما، مش will.",
-   "usage": "قبل ما تخرج ومعاك حد مستني يعرف.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-069",
-   "en": "It's been a long day.",
-   "ar": "كان يوم طويل.",
-   "ipa": "/ɪts bɪn ə lɔŋ deɪ/",
-   "pron": "long فيها /ɔ/، والـ day فيها /eɪ/.",
-   "grammar": "It's been: كان ولسه أثره، مضارع تام.",
-   "usage": "وانت راجع البيت أو بتتكلم في آخر اليوم.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-070",
-   "en": "I'm not feeling well today.",
-   "ar": "مش حاسس نفسي كويس النهاردة.",
-   "ipa": "/aɪm nɑt ˈfilɪŋ wɛl təˈdeɪ/",
-   "pron": "feeling فيها /i/ طويلة، والـ well فيها /ɛ/.",
-   "grammar": "be feeling + صفة: حالتك دلوقتي.",
-   "usage": "لما تعتذر عن الشغل أو تشرح ليه مش مركز.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-071",
-   "en": "Do you mind if I join you?",
-   "ar": "تزعل لو قعدت معاك؟",
-   "ipa": "/du ju maɪnd ɪf aɪ dʒɔɪn ju/",
-   "pron": "join فيها /ɔɪ/، والـ mind فيها /aɪ/.",
-   "grammar": "Do you mind if: طلب إذن مؤدب.",
-   "usage": "في كافيه أو في أي مكان مزدحم.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-072",
-   "en": "I'll let you know by tomorrow.",
-   "ar": "هقولك بكرة بالكتير.",
-   "ipa": "/aɪl lɛt ju noʊ baɪ təˈmɑroʊ/",
-   "pron": "know فيها k ساكتة، والـ by فيها /aɪ/.",
-   "grammar": "let you know: هبلغك، تعبير مهني.",
-   "usage": "لما حد يسألك على قرار ولسه محتاج وقت.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-073",
-   "en": "We had a great time at the beach.",
-   "ar": "اتمتعنا جداً على البحر.",
-   "ipa": "/wi hæd ə ɡreɪt taɪm æt ðə bitʃ/",
-   "pron": "great فيها /eɪ/، والـ beach فيها /i/ طويلة.",
-   "grammar": "have a great time: تعبير ثابت معناه اتبسطنا.",
-   "usage": "لما تحكي عن أجازة أو نزهة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-074",
-   "en": "My mother called me three times today.",
-   "ar": "أمي كلمتني تلات مرات النهاردة.",
-   "ipa": "/maɪ ˈmʌðər kɔld mi θri taɪmz təˈdeɪ/",
-   "pron": "mother فيها /ð/، والـ times فيها /aɪ/.",
-   "grammar": "ماضي بسيط مع عدد مرات.",
-   "usage": "في كلام عائلي مع زميل.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-075",
-   "en": "I usually wake up at six, but not on Fridays.",
-   "ar": "عادة بصحى ستة، بس مش يوم الجمعة.",
-   "ipa": "/aɪ ˈjuʒuəli weɪk ʌp æt sɪks bʌt nɑt ɑn ˈfraɪdeɪz/",
-   "pron": "usually الضغط على u، والـ Fridays فيها /aɪ/.",
-   "grammar": "usually + مضارع: عادة، و but للاستثناء.",
-   "usage": "لما حد يسألك عن يومك أو مواعيدك.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-076",
-   "en": "What do you usually do after work?",
-   "ar": "بتعمل إيه عادة بعد الشغل؟",
-   "ipa": "/wʌt du ju ˈjuʒuəli du ˈæftər wɜrk/",
-   "pron": "after فيها /æ/، والـ work فيها /ɜr/.",
-   "grammar": "What do you usually do: سؤال عن الروتين.",
-   "usage": "في كلام عادي مع زميل أو صاحب.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-077",
-   "en": "I'm saving up for a new laptop.",
-   "ar": "بجمع فلوس للابتوب جديد.",
-   "ipa": "/aɪm ˈseɪvɪŋ ʌp fɔr ə nu ˈlæptɑp/",
-   "pron": "saving فيها /eɪ/، والـ laptop الضغط على lap.",
-   "grammar": "save up: يجمع فلوس، فعل مركب.",
-   "usage": "في كلام عن خططك أو مشترياتك.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-078",
-   "en": "I'd better get going, or I'll miss my bus.",
-   "ar": "لازم أمشي خلاص، وإلا هفوّت الأتوبيس.",
-   "ipa": "/aɪd ˈbɛtər ɡɛt ˈɡoʊɪŋ ɔr aɪl mɪs maɪ bʌs/",
-   "pron": "better فيها /t/ خفيفة، والـ going الضغط على go.",
-   "grammar": "had better + مصدر: الأفضل تعملها دلوقتي، و or بتحذر من نتيجة.",
-   "usage": "لما تستأذن من حد وانت مستعجل على مواصلة.",
-   "level": "A2"
-  },
-  {
-   "id": "smalltalk-079",
-   "en": "See you tomorrow, take care.",
-   "ar": "أشوفك بكرة، خلي بالك من نفسك.",
-   "ipa": "/si ju təˈmɑroʊ teɪk kɛr/",
-   "pron": "care فيها /ɛr/، والـ tomorrow الضغط على mor.",
-   "grammar": "See you + وقت: وداع قصير، و take care دعوة.",
-   "usage": "وانت بتسلم على حد في الشغل أو بره.",
-   "level": "A2"
-  }
- ]
+  "id": "smalltalk",
+  "title": "كلام يومي",
+  "titleEn": "Small talk",
+  "sentences": [
+    {
+      "id": "smalltalk-001",
+      "en": "How is the weather today?",
+      "ar": "الجو النهاردة إيه؟",
+      "ipa": "/haʊ ɪz ðə ˈweðər təˈdeɪ/",
+      "pron": "weather الـ th /ð/ مجهورة، والـ ea /e/ قصيرة.",
+      "grammar": "How is = How's؛ weather اسم غير معدود فبياخد is مش are.",
+      "usage": "كلام خفيف مع أي حد، جار أو زميل في المصعد.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-002",
+      "en": "It is really hot today.",
+      "ar": "الجو حر أوي النهاردة.",
+      "ipa": "/ɪts ˈrɪəli hɑt təˈdeɪ/",
+      "pron": "hot /hɑt/ قصيرة، ومفيش /hoʊt/.",
+      "grammar": "It is + صفة: it للجو والطقس، مش بيشاور على حاجة.",
+      "usage": "آمن مع أي حد، وبيبدأ كلام من غير مناسبة.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-003",
+      "en": "It is freezing outside.",
+      "ar": "بره الجو ساقعة موت.",
+      "ipa": "/ɪts ˈfrizɪŋ aʊtˈsaɪd/",
+      "pron": "freezing الـ z /z/ مش /s/، والـ ng /ŋ/.",
+      "grammar": "Present continuous للتعبير عن حالة مستمرة؛ freezing صفة مش فعل.",
+      "usage": "في الشتا، عامية مقبولة بين الأصحاب والزمايل.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-004",
+      "en": "It looks like it is going to rain.",
+      "ar": "شكله هتمطر.",
+      "ipa": "/ɪt lʊks laɪk ɪts ˈɡoʊɪŋ tu reɪn/",
+      "pron": "looks الـ s /s/، و rain /reɪn/ بـ /eɪ/.",
+      "grammar": "looks like + جملة: توقع مبني على اللي شايفه.",
+      "usage": "مع أي حد، كلام خفيف وبيعدّي الوقت.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-005",
+      "en": "Did you have a good weekend?",
+      "ar": "عملت إيه في الويك إند؟",
+      "ipa": "/dɪd ju hæv ə ɡʊd ˈwikend/",
+      "pron": "weekend اسم مركب الضغط على week، والـ ee /i/.",
+      "grammar": "Did + مصدر: سؤال في الماضي؛ have هنا بمعنى «قضيت».",
+      "usage": "صباح أول يوم شغل مع الزمايل. مش أول حاجة تقولها لمدير.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-006",
+      "en": "I had a quiet weekend.",
+      "ar": "الويك إند كان هادي.",
+      "ipa": "/aɪ hæd ə ˈkwaɪət ˈwikend/",
+      "pron": "quiet فيها /kwaɪət/ تلات أصوات، مش /kit/.",
+      "grammar": "had + صفة: وصف تجربة كاملة في الماضي.",
+      "usage": "رد على السؤال اللي فوق لما محصلش حاجة كبيرة.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-007",
+      "en": "Any plans for the weekend?",
+      "ar": "عندك خطط للويك إند؟",
+      "ipa": "/ˈeni plænz fər ðə ˈwikend/",
+      "pron": "plans الـ s /z/ بعد /n/، و any /ˈeni/ مش /ˈæni/.",
+      "grammar": "سؤال بـ Any + اسم جمع، من غير Do you have في الكلام السريع.",
+      "usage": "خميس أو جمعة مع زمايل قريبين.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-008",
+      "en": "Not really, just relaxing at home.",
+      "ar": "لأ مش أوي، قاعدة في البيت بريّح.",
+      "ipa": "/nɑt ˈrɪəli dʒʌst rɪˈlæksɪŋ ət hoʊm/",
+      "pron": "just الـ j /dʒ/ والـ st /st/، و relaxing الضغط على lax.",
+      "grammar": "Not really = نفي ملطّف، أضعف من No.",
+      "usage": "رد طبيعي جداً، مش محتاج تفاصيل.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-009",
+      "en": "Where are you from?",
+      "ar": "انت منين؟",
+      "ipa": "/wer ɑr ju frɑm/",
+      "pron": "from في الآخر بتتقال /frəm/ خفيفة، والضغط على where و from.",
+      "grammar": "Where + be + فاعل: سؤال عن المكان.",
+      "usage": "تعارف أول مرة، عادي جداً مع أي حد.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-010",
+      "en": "I am from Egypt.",
+      "ar": "أنا من مصر.",
+      "ipa": "/aɪm frəm ˈidʒɪpt/",
+      "pron": "Egypt الـ e /i/ والـ g /dʒ/، والـ p في الآخر بتتقال.",
+      "grammar": "be + from + مكان: الأصل أو الجنسية.",
+      "usage": "رد مباشر. ضيف Cairo لو عايز توضيح أكتر.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-011",
+      "en": "How long have you been here?",
+      "ar": "بقالك قد إيه هنا؟",
+      "ipa": "/haʊ lɑŋ həv ju bin hɪr/",
+      "pron": "been /bin/، و here /hɪr/ فيها /ɪə/.",
+      "grammar": "Present perfect: have been + مدة، من الماضي لحد دلوقتي.",
+      "usage": "لحد غريب في بلدك أو في مدينة جديدة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-012",
+      "en": "I have been here for two years.",
+      "ar": "بقالي سنتين هنا.",
+      "ipa": "/aɪv bin hɪr fər tu jɪrz/",
+      "pron": "years الـ s /z/، والـ ea /ɪə/.",
+      "grammar": "for + مدة، مقابل since + نقطة بداية زي since 2024.",
+      "usage": "رد على السؤال اللي فوق، بيوضح المدة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-013",
+      "en": "Do you live around here?",
+      "ar": "ساكن هنا قريب؟",
+      "ipa": "/du ju lɪv əˈraʊnd hɪr/",
+      "pron": "live كفعل الـ i /ɪ/ مش /aɪ/، و around الضغط على round.",
+      "grammar": "Present simple للسؤال عن حقيقة ثابتة مش فعل لحظي.",
+      "usage": "كلام مع جار أو حد في نفس الحي.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-014",
+      "en": "What do you do for a living?",
+      "ar": "بتشتغل إيه؟",
+      "ipa": "/wɑt du ju du fər ə ˈlɪvɪŋ/",
+      "pron": "living الضغط على liv، والـ ng /ŋ/ من غير g.",
+      "grammar": "do for a living تعبير ثابت معناه «كسب العيش».",
+      "usage": "مقبول جداً في مصر. في الشغل الغربي ممكن يبان شخصي شوية.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-015",
+      "en": "I work in a bank.",
+      "ar": "بشتغل في بنك.",
+      "ipa": "/aɪ wɝk ɪn ə bæŋk/",
+      "pron": "work /wɝk/، و bank /bæŋk/ بـ /ŋk/ في الآخر.",
+      "grammar": "Present simple للوظيفة الثابتة، مش للفعل اللي بيحصل دلوقتي.",
+      "usage": "رد مختصر. متدخلش في تفاصيل مرتب أو شركة.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-016",
+      "en": "How is work these days?",
+      "ar": "الشغل عامل إيه اليومين دول؟",
+      "ipa": "/haʊ ɪz wɝk ðiz deɪz/",
+      "pron": "these فيها /ð/ و/i/، ومفيش /z/ في الأول.",
+      "grammar": "How is + اسم: سؤال عن الحالة، من غير فعل مساعد.",
+      "usage": "لزميل أو صاحب، بيبان مهتم من غير تدخل.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-017",
+      "en": "Same as always.",
+      "ar": "زي ما هو.",
+      "ipa": "/seɪm əz ˈɔlweɪz/",
+      "pron": "always الضغط على al، والـ s /z/ في الآخر.",
+      "grammar": "Same as + اسم؛ مقارنة مختصرة من غير فعل.",
+      "usage": "رد محايد لو مش عايز تدخل في تفاصيل.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-018",
+      "en": "Do you have any brothers or sisters?",
+      "ar": "عندك إخوات؟",
+      "ipa": "/du ju hæv ˈeni ˈbrʌðərz ɔr ˈsɪstərz/",
+      "pron": "brothers الـ th /ð/، والـ s /z/.",
+      "grammar": "Do you have: سؤال ملكية، والرد بـ have أو has.",
+      "usage": "سؤال عادي في مصر. بره مصر ممكن يبان شخصي شوية.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-019",
+      "en": "I have one brother and two sisters.",
+      "ar": "عندي أخ واحد وأختين.",
+      "ipa": "/aɪ hæv wʌn ˈbrʌðər ənd tu ˈsɪstərz/",
+      "pron": "one /wʌn/ بـ /w/ في الأول، حاجة غريبة عن الكتابة.",
+      "grammar": "have + عدد + اسم جمع؛ العدد بيوصف الكمية.",
+      "usage": "رد مباشر، وبيفتح كلام عن العيلة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-020",
+      "en": "Do you have any kids?",
+      "ar": "عندك عيال؟",
+      "ipa": "/du ju hæv ˈeni kɪdz/",
+      "pron": "kids الـ ds بتتقال /dz/، ومفيش /ts/.",
+      "grammar": "any في السؤال والرد المنفي، و some في الرد المثبت.",
+      "usage": "مقبول في مصر. في سياق شغل غربي ممكن يبان شخصي.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-021",
+      "en": "What do you like to do in your free time?",
+      "ar": "بتحب تعمل إيه في وقت فراغك؟",
+      "ipa": "/wɑt du ju laɪk tu du ɪn jɔr fri taɪm/",
+      "pron": "like /laɪk/، و free /fri/ فيها /fr/ ورا بعض.",
+      "grammar": "like + to + مصدر: التفضيل في صيغة الفعل.",
+      "usage": "تعارف ودّي، آمن مع أي حد.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-022",
+      "en": "I am into football.",
+      "ar": "أنا مهتم بالكورة.",
+      "ipa": "/aɪm ˈɪntu ˈfʊtbɔl/",
+      "pron": "football الضغط على foot، والـ oo /ʊ/ قصيرة.",
+      "grammar": "be into + اسم: اهتمام قوي، صيغة عامية.",
+      "usage": "مع الأصحاب والشباب. مش في مقابلة عمل.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-023",
+      "en": "Do you follow any sports?",
+      "ar": "بتتابع رياضة؟",
+      "ipa": "/du ju ˈfɑloʊ ˈeni spɔts/",
+      "pron": "follow الضغط على fol، والـ ow /oʊ/.",
+      "grammar": "follow هنا بمعنى «يتابع بانتظام»، فعل عادي مش phrasal verb.",
+      "usage": "سؤال خفيف في أي تجمع.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-024",
+      "en": "That sounds great.",
+      "ar": "ده يبان حلو.",
+      "ipa": "/ðæt saʊndz ɡreɪt/",
+      "pron": "sounds الـ ou /aʊ/ والـ s /z/، و great /ɡreɪt/.",
+      "grammar": "sound + صفة: فعل إحساس بمعنى «يبدو»، من غير to be.",
+      "usage": "رد إيجابي على اقتراح أو خبر.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-025",
+      "en": "I could not agree more.",
+      "ar": "متفق معاك تماماً.",
+      "ipa": "/aɪ kʊd nɑt əˈɡri mɔr/",
+      "pron": "could الـ l ساكتة، و agree الضغط على gree.",
+      "grammar": "could not + مصدر: النفي هنا بيقوّي المعنى مش بيضعفه.",
+      "usage": "في نقاش عمل أو رأي، رسمي شوية.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-026",
+      "en": "What do you think?",
+      "ar": "رأيك إيه؟",
+      "ipa": "/wɑt du ju θɪŋk/",
+      "pron": "think فيها /θ/ في الأول و/ŋk/ في الآخر.",
+      "grammar": "What + do + فاعل + think: سؤال عن الرأي.",
+      "usage": "قبل قرار، مع أي حد في الشغل أو البيت.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-027",
+      "en": "I think so too.",
+      "ar": "أنا كمان شايف كده.",
+      "ipa": "/aɪ θɪŋk soʊ tu/",
+      "pron": "so /soʊ/ مش /su/، و too /tu/.",
+      "grammar": "I think + so: so بتختصر الجملة كلها.",
+      "usage": "رد على رأي انت متفق معاه.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-028",
+      "en": "I am not sure about that.",
+      "ar": "مش متأكد من ده.",
+      "ipa": "/aɪm nɑt ʃɔr əˈbaʊt ðæt/",
+      "pron": "sure /ʃɔr/ فيها /ʃ/، ومفيش /s/.",
+      "grammar": "be + not + sure + about: نفي مؤدب للرأي.",
+      "usage": "اعتراض ناعم، أحسن بكتير من You are wrong.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-029",
+      "en": "Anyway, how about you?",
+      "ar": "المهم، وانت إيه أخبارك؟",
+      "ipa": "/ˈeniweɪ haʊ əˈbaʊt ju/",
+      "pron": "anyway الضغط على en، والـ y في النص /i/.",
+      "grammar": "Anyway بترجع الكلام للموضوع الأساسي بعد فرع.",
+      "usage": "لما الكلام يتوه وبترجع تسأل عن الطرف التاني.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-030",
+      "en": "Sorry, I have to go.",
+      "ar": "معلش، لازم أمشي.",
+      "ipa": "/ˈsɑri aɪ hæv tu ɡoʊ/",
+      "pron": "have to بتتقال /ˈhæftə/ في الكلام السريع.",
+      "grammar": "have to + مصدر: إلزام، أقوى من should.",
+      "usage": "قفل كلام بأدب في أي مكان.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-031",
+      "en": "Let us talk later.",
+      "ar": "نتكلم بعدين.",
+      "ipa": "/lets tɔk ˈleɪtər/",
+      "pron": "talk الـ al /ɔ/ والـ l ساكتة، فبتتقال /tɔk/.",
+      "grammar": "Let us + مصدر: اقتراح جماعي.",
+      "usage": "مع صاحب أو زميل. في الشغل الرسمي قول I will call you later.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-032",
+      "en": "That sounds good to me.",
+      "ar": "الفكرة عاجباني.",
+      "ipa": "/ðæt saʊndz ɡʊd tu mi/",
+      "pron": "good /ɡʊd/ قصيرة، و to me بتتوصل /təˈmi/.",
+      "grammar": "sound + صفة + to me: تقييم شخصي.",
+      "usage": "رد على اقتراح ميعاد أو خطة.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-033",
+      "en": "Same here.",
+      "ar": "وأنا كمان.",
+      "ipa": "/seɪm hɪr/",
+      "pron": "here /hɪr/ مش /hɝ/.",
+      "grammar": "Same + here: اختصار قوي لـ Me too.",
+      "usage": "كلام ودّي سريع مع الأصحاب.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-034",
+      "en": "Tell me more about that.",
+      "ar": "قولي أكتر عن ده.",
+      "ipa": "/tel mi mɔr əˈbaʊt ðæt/",
+      "pron": "tell me بتتوصل /ˈtelmi/ في الكلام السريع.",
+      "grammar": "Tell + مفعول + more about: طلب تفاصيل.",
+      "usage": "في محادثة مهتم بيها، شغل أو ودّي.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-035",
+      "en": "That is interesting.",
+      "ar": "ده مثير للاهتمام.",
+      "ipa": "/ðæts ˈɪntrəstɪŋ/",
+      "pron": "interesting بتتقال تلات مقاطع /ˈɪntrəstɪŋ/ مش أربعة.",
+      "grammar": "That is + صفة: تعليق على كلام الطرف التاني.",
+      "usage": "رد محايد. لو مش مهتم فعلاً بلاش تقولها.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-036",
+      "en": "I did not know that.",
+      "ar": "مكنتش أعرف ده.",
+      "ipa": "/aɪ dɪd nɑt noʊ ðæt/",
+      "pron": "know الـ k ساكتة، فبتتقال /noʊ/ زي no.",
+      "grammar": "did not + مصدر: نفي الماضي.",
+      "usage": "رد على معلومة جديدة، وبيشجّع الطرف التاني يكمل.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-037",
+      "en": "You are kidding!",
+      "ar": "بتهزر!",
+      "ipa": "/jɔr ˈkɪdɪŋ/",
+      "pron": "kidding الـ dd /d/ واحدة، والـ ng /ŋ/ من غير g.",
+      "grammar": "Present continuous هنا للتعجب، مش فعل بيحصل دلوقتي حرفياً.",
+      "usage": "مع الأصحاب بس. في الشغل قول Really?",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-038",
+      "en": "That is a good point.",
+      "ar": "دي نقطة مهمة.",
+      "ipa": "/ðæts ə ɡʊd pɔɪnt/",
+      "pron": "point /pɔɪnt/ بـ /ɔɪ/ زي boy.",
+      "grammar": "That is + صفة + اسم: تقييم فكرة.",
+      "usage": "في اجتماع أو نقاش، بأدب.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-039",
+      "en": "I see what you mean.",
+      "ar": "فاهم قصدك.",
+      "ipa": "/aɪ si wɑt ju min/",
+      "pron": "see /si/، و mean /min/، الاتنين /i/ طويلة.",
+      "grammar": "see هنا بمعنى «يفهم»، مش بالعين.",
+      "usage": "لما حد يوضح رأيه، حتى لو مش متفق معاه.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-040",
+      "en": "Catch you later.",
+      "ar": "هكلمك بعدين.",
+      "ipa": "/kætʃ ju ˈleɪtər/",
+      "pron": "catch الـ tch /tʃ/، و later الـ t خفيفة شبه d.",
+      "grammar": "تعبير عامي للوداع القريب، من غير معنى حرفي.",
+      "usage": "أصحاب بس، مش في الشغل.",
+      "level": "A1"
+    },
+    {
+      "id": "smalltalk-041",
+      "en": "How was your weekend?",
+      "ar": "إجازتك كانت إزاي؟",
+      "ipa": "/haʊ wəz jɔːr ˈwikɛnd/",
+      "pron": "weekend الضغط على week، والـ end خفيفة.",
+      "grammar": "How was + اسم: سؤال عن حاجة خلصت.",
+      "usage": "أول يوم شغل، مع زميل أو صاحب.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-042",
+      "en": "I stayed at home and watched a series.",
+      "ar": "قعدت في البيت واتفرجت على مسلسل.",
+      "ipa": "/aɪ steɪd æt hoʊm ænd wɑtʃt ə ˈsɪriz/",
+      "pron": "watched فيها /tʃt/، والـ series الضغط على se.",
+      "grammar": "ماضي بسيط: stayed و watched، والـ ed بتتنطق.",
+      "usage": "لما حد يسألك عملت إيه في الأجازة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-043",
+      "en": "The traffic was terrible this morning.",
+      "ar": "الزحمة كانت بشعة الصبح.",
+      "ipa": "/ðə ˈtræfɪk wəz ˈtɛrəbəl ðɪs ˈmɔrnɪŋ/",
+      "pron": "traffic الضغط على tra، والـ terrible الضغط على ter.",
+      "grammar": "was + صفة: وصف حاجة في الماضي.",
+      "usage": "وانت داخل الشغل متأخر أو بتشرح ليه اتأخرت.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-044",
+      "en": "I'm going to start going to the gym next week.",
+      "ar": "ناوي أبدأ أروح الجيم الأسبوع الجاي.",
+      "ipa": "/aɪm ˈɡoʊɪŋ tə stɑrt ˈɡoʊɪŋ tə ðə dʒɪm nɛkst wik/",
+      "pron": "gym فيها /dʒ/، والـ next فيها /ks/.",
+      "grammar": "going to + مصدر: خطة قريبة.",
+      "usage": "في كلام عادي عن خططك، مع صاحب أو زميل.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-045",
+      "en": "Did you see the match last night?",
+      "ar": "شفت الماتش امبارح بالليل؟",
+      "ipa": "/dɪd ju si ðə mætʃ læst naɪt/",
+      "pron": "match فيها /tʃ/، والـ night فيها /aɪ/.",
+      "grammar": "Did you + مصدر: سؤال في الماضي، الفعل مش بيتصرف.",
+      "usage": "مع أصحابك أو زمايلك اللي بيتابعوا الكورة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-046",
+      "en": "I couldn't sleep because of the noise.",
+      "ar": "مقدرتش أنام من الدوشة.",
+      "ipa": "/aɪ ˈkʊdənt slip bɪˈkɔz əv ðə nɔɪz/",
+      "pron": "couldn't فيها l ساكتة، والـ noise فيها /ɔɪ/.",
+      "grammar": "couldn't + مصدر: نفي للقدرة في الماضي.",
+      "usage": "لما حد يسألك شكلك تعبان ليه.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-047",
+      "en": "My phone died, so I couldn't call you.",
+      "ar": "موبايلي فصل، فمقدرتش أكلمك.",
+      "ipa": "/maɪ foʊn daɪd soʊ aɪ ˈkʊdənt kɔl ju/",
+      "pron": "died فيها /aɪ/، والـ phone فيها /oʊ/.",
+      "grammar": "so + نتيجة: تربط السبب بالنتيجة.",
+      "usage": "لما تعتذر لحد إنك مردتش عليه.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-048",
+      "en": "What are you doing this evening?",
+      "ar": "بتعمل إيه النهاردة بالليل؟",
+      "ipa": "/wʌt ɑr ju ˈduɪŋ ðɪs ˈivnɪŋ/",
+      "pron": "evening الضغط على eve، والـ ing خفيفة.",
+      "grammar": "are you + ing: سؤال عن حاجة دلوقتي أو قريبة.",
+      "usage": "مع صاحبك وانت بتخطط تخرجوا.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-049",
+      "en": "I'm thinking of changing my job.",
+      "ar": "بفكر أغير شغلي.",
+      "ipa": "/aɪm ˈθɪŋkɪŋ əv ˈtʃeɪndʒɪŋ maɪ dʒɑb/",
+      "pron": "thinking فيها /θ/، والـ job فيها /dʒ/.",
+      "grammar": "think of + ing: بتفكر في حاجة بجدية.",
+      "usage": "مع حد قريب منك بتثق فيه، مش في مقابلة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-050",
+      "en": "That sounds like a good idea.",
+      "ar": "دي فكرة كويسة.",
+      "ipa": "/ðæt saʊndz laɪk ə ɡʊd aɪˈdɪə/",
+      "pron": "sounds فيها /aʊ/، والـ idea الضغط على de.",
+      "grammar": "That sounds: تعليق على اقتراح حد.",
+      "usage": "لما حد يقترح حاجة وانت موافق.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-051",
+      "en": "I've been busy with work all week.",
+      "ar": "كنت مشغول بالشغل الأسبوع كله.",
+      "ipa": "/aɪv bɪn ˈbɪzi wɪð wɜrk ɔl wik/",
+      "pron": "busy فيها /z/، والـ work فيها /ɜr/.",
+      "grammar": "have been + صفة: حالة مستمرة لحد دلوقتي.",
+      "usage": "لما تعتذر إنك مختفي أو مردتش على حد.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-052",
+      "en": "Do you want to grab a coffee later?",
+      "ar": "تحب نشرب قهوة بعدين؟",
+      "ipa": "/du ju wɑnt tə ɡræb ə ˈkɔfi ˈleɪtər/",
+      "pron": "grab فيها /æ/، والـ coffee الضغط على cof.",
+      "grammar": "grab a coffee: تعبير عامي معناه نشرب قهوة سريعاً.",
+      "usage": "مع زميل في الشغل أو صاحب.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-053",
+      "en": "Sorry, I'm running late.",
+      "ar": "معلش، أنا هتأخر.",
+      "ipa": "/ˈsɑri aɪm ˈrʌnɪŋ leɪt/",
+      "pron": "running فيها /ʌ/، والـ late فيها /eɪ/.",
+      "grammar": "be running late: متأخر عن المعاد، بتعبير ثابت.",
+      "usage": "في رسالة أو مكالمة قبل ما توصل.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-054",
+      "en": "I'll call you back in ten minutes.",
+      "ar": "هكلمك تاني بعد عشر دقايق.",
+      "ipa": "/aɪl kɔl ju bæk ɪn tɛn ˈmɪnɪts/",
+      "pron": "back فيها /æ/، والـ minutes فيها /ɪ/.",
+      "grammar": "will + فعل: قرار لحظي، و in + مدة.",
+      "usage": "وانت في وسط حاجة ومش قادر تتكلم.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-055",
+      "en": "It's much colder than yesterday.",
+      "ar": "الجو أبرد بكتير من امبارح.",
+      "ipa": "/ɪts mʌtʃ ˈkoʊldər ðæn ˈjɛstərdeɪ/",
+      "pron": "colder فيها /oʊ/، والـ than فيها /ð/.",
+      "grammar": "much + مقارنة + than: فرق كبير في المقارنة.",
+      "usage": "في كلام عادي عن الجو، مع أي حد.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-056",
+      "en": "I forgot my umbrella and got wet.",
+      "ar": "نسيت الشمسية واتبلت.",
+      "ipa": "/aɪ fərˈɡɑt maɪ ʌmˈbrɛlə ænd ɡɑt wɛt/",
+      "pron": "forgot الضغط على got، والـ umbrella الضغط على brel.",
+      "grammar": "forgot: ماضي forget، و got wet تعبير ثابت.",
+      "usage": "لما تحكي عن يوم مطر حصل معاك.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-057",
+      "en": "My brother is getting married next month.",
+      "ar": "أخويا هيتجوز الشهر الجاي.",
+      "ipa": "/maɪ ˈbrʌðər ɪz ˈɡɛtɪŋ ˈmærid nɛkst mʌnθ/",
+      "pron": "brother فيها /ð/، والـ married الضغط على mar.",
+      "grammar": "is getting married: حدث قريب مرتب له.",
+      "usage": "في كلام عائلي مع زميل أو صاحب.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-058",
+      "en": "I'm not really into football, to be honest.",
+      "ar": "أنا مش متابع كورة بصراحة.",
+      "ipa": "/aɪm nɑt ˈrɪli ˈɪntu ˈfʊtbɔl tə bi ˈɑnəst/",
+      "pron": "into فيها /ɪ/، والـ football الضغط على foot.",
+      "grammar": "be into: مهتم بحاجة، تعبير عامي.",
+      "usage": "لما حد يسألك عن هواية مش بتحبها.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-059",
+      "en": "We should meet up sometime next week.",
+      "ar": "لازم نتقابل الأسبوع الجاي في وقت ما.",
+      "ipa": "/wi ʃʊd mit ʌp ˈsʌmtaɪm nɛkst wik/",
+      "pron": "meet up: الـ up خفيفة، والـ sometime فيها /ʌ/.",
+      "grammar": "meet up: فعل مركب معناه نتقابل.",
+      "usage": "مع صاحب بقالك فترة مشوفتوش.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-060",
+      "en": "Sorry for the late reply.",
+      "ar": "معلش على التأخير في الرد.",
+      "ipa": "/ˈsɑri fɔr ðə leɪt rɪˈplaɪ/",
+      "pron": "reply الضغط على ply، والـ late فيها /eɪ/.",
+      "grammar": "Sorry for + اسم: اعتذار عن حاجة حصلت.",
+      "usage": "في رسالة واتساب أو إيميل مردتش عليه بسرعة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-061",
+      "en": "I've got a lot on my plate this week.",
+      "ar": "عندي شغل كتير الأسبوع ده.",
+      "ipa": "/aɪv ɡɑt ə lɑt ɑn maɪ pleɪt ðɪs wik/",
+      "pron": "plate فيها /eɪ/، والـ lot فيها /ɑ/.",
+      "grammar": "have got: عندي، وأسلوب بريطاني شائع.",
+      "usage": "لما حد يطلب منك حاجة وانت مضغوط.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-062",
+      "en": "That's exactly what I thought.",
+      "ar": "ده بالظبط اللي أنا فكرت فيه.",
+      "ipa": "/ðæts ɪɡˈzæktli wʌt aɪ θɔt/",
+      "pron": "exactly الضغط على zact، والـ thought فيها /ɔ/.",
+      "grammar": "That's + جملة: تعليق بيأكد كلام اللي قدامك.",
+      "usage": "في كلام عادي لما حد يقول رأيك.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-063",
+      "en": "Let's take a short break.",
+      "ar": "خلينا ناخد بريك قصير.",
+      "ipa": "/lɛts teɪk ə ʃɔrt breɪk/",
+      "pron": "short فيها /ɔr/، والـ break فيها /eɪ/.",
+      "grammar": "Let's + مصدر: اقتراح مشترك.",
+      "usage": "في الشغل أو في أي جلسة طويلة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-064",
+      "en": "I didn't catch what you said.",
+      "ar": "مسمعتش اللي قلته.",
+      "ipa": "/aɪ ˈdɪdənt kætʃ wʌt ju sɛd/",
+      "pron": "catch فيها /æ/، والـ said فيها /ɛ/.",
+      "grammar": "didn't catch: مسمعتش، تعبير مهذب.",
+      "usage": "في مكالمة أو في مكان فيه دوشة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-065",
+      "en": "He's been working here for five years.",
+      "ar": "هو بيشتغل هنا من خمس سنين.",
+      "ipa": "/hiz bɪn ˈwɜrkɪŋ hɪr fɔr faɪv jɪrz/",
+      "pron": "years فيها /ɪr/، والـ working فيها /ɜr/.",
+      "grammar": "has been + ing + for: مدة مستمرة لحد دلوقتي.",
+      "usage": "وانت بتتكلم عن حد في الشغل.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-066",
+      "en": "I'd love to, but I'm busy that day.",
+      "ar": "نفسي، بس أنا مشغول اليوم ده.",
+      "ipa": "/aɪd lʌv tu bʌt aɪm ˈbɪzi ðæt deɪ/",
+      "pron": "love فيها /ʌ/، والـ busy فيها /z/.",
+      "grammar": "I'd love to, but: رفض مهذب مع سبب.",
+      "usage": "لما حد يعزمك ومش قادر تروح.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-067",
+      "en": "Can you give me a hand with this?",
+      "ar": "ممكن تساعدني في ده؟",
+      "ipa": "/kæn ju ɡɪv mi ə hænd wɪð ðɪs/",
+      "pron": "hand فيها /æ/، والـ with فيها /ð/.",
+      "grammar": "give me a hand: ساعدني، تعبير عامي.",
+      "usage": "في الشغل أو في البيت لما تحتاج مساعدة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-068",
+      "en": "I'll text you when I get there.",
+      "ar": "هبعتلك رسالة لما أوصل.",
+      "ipa": "/aɪl tɛkst ju wɛn aɪ ɡɛt ðɛr/",
+      "pron": "text فيها /ks/, والـ there فيها /ð/.",
+      "grammar": "when + مضارع: بعد لما، مش will.",
+      "usage": "قبل ما تخرج ومعاك حد مستني يعرف.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-069",
+      "en": "It's been a long day.",
+      "ar": "كان يوم طويل.",
+      "ipa": "/ɪts bɪn ə lɔŋ deɪ/",
+      "pron": "long فيها /ɔ/، والـ day فيها /eɪ/.",
+      "grammar": "It's been: كان ولسه أثره، مضارع تام.",
+      "usage": "وانت راجع البيت أو بتتكلم في آخر اليوم.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-070",
+      "en": "I'm not feeling well today.",
+      "ar": "مش حاسس نفسي كويس النهاردة.",
+      "ipa": "/aɪm nɑt ˈfilɪŋ wɛl təˈdeɪ/",
+      "pron": "feeling فيها /i/ طويلة، والـ well فيها /ɛ/.",
+      "grammar": "be feeling + صفة: حالتك دلوقتي.",
+      "usage": "لما تعتذر عن الشغل أو تشرح ليه مش مركز.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-071",
+      "en": "Do you mind if I join you?",
+      "ar": "تزعل لو قعدت معاك؟",
+      "ipa": "/du ju maɪnd ɪf aɪ dʒɔɪn ju/",
+      "pron": "join فيها /ɔɪ/، والـ mind فيها /aɪ/.",
+      "grammar": "Do you mind if: طلب إذن مؤدب.",
+      "usage": "في كافيه أو في أي مكان مزدحم.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-072",
+      "en": "I'll let you know by tomorrow.",
+      "ar": "هقولك بكرة بالكتير.",
+      "ipa": "/aɪl lɛt ju noʊ baɪ təˈmɑroʊ/",
+      "pron": "know فيها k ساكتة، والـ by فيها /aɪ/.",
+      "grammar": "let you know: هبلغك، تعبير مهني.",
+      "usage": "لما حد يسألك على قرار ولسه محتاج وقت.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-073",
+      "en": "We had a great time at the beach.",
+      "ar": "اتمتعنا جداً على البحر.",
+      "ipa": "/wi hæd ə ɡreɪt taɪm æt ðə bitʃ/",
+      "pron": "great فيها /eɪ/، والـ beach فيها /i/ طويلة.",
+      "grammar": "have a great time: تعبير ثابت معناه اتبسطنا.",
+      "usage": "لما تحكي عن أجازة أو نزهة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-074",
+      "en": "My mother called me three times today.",
+      "ar": "أمي كلمتني تلات مرات النهاردة.",
+      "ipa": "/maɪ ˈmʌðər kɔld mi θri taɪmz təˈdeɪ/",
+      "pron": "mother فيها /ð/، والـ times فيها /aɪ/.",
+      "grammar": "ماضي بسيط مع عدد مرات.",
+      "usage": "في كلام عائلي مع زميل.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-075",
+      "en": "I usually wake up at six, but not on Fridays.",
+      "ar": "عادة بصحى ستة، بس مش يوم الجمعة.",
+      "ipa": "/aɪ ˈjuʒuəli weɪk ʌp æt sɪks bʌt nɑt ɑn ˈfraɪdeɪz/",
+      "pron": "usually الضغط على u، والـ Fridays فيها /aɪ/.",
+      "grammar": "usually + مضارع: عادة، و but للاستثناء.",
+      "usage": "لما حد يسألك عن يومك أو مواعيدك.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-076",
+      "en": "What do you usually do after work?",
+      "ar": "بتعمل إيه عادة بعد الشغل؟",
+      "ipa": "/wʌt du ju ˈjuʒuəli du ˈæftər wɜrk/",
+      "pron": "after فيها /æ/، والـ work فيها /ɜr/.",
+      "grammar": "What do you usually do: سؤال عن الروتين.",
+      "usage": "في كلام عادي مع زميل أو صاحب.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-077",
+      "en": "I'm saving up for a new laptop.",
+      "ar": "بجمع فلوس للابتوب جديد.",
+      "ipa": "/aɪm ˈseɪvɪŋ ʌp fɔr ə nu ˈlæptɑp/",
+      "pron": "saving فيها /eɪ/، والـ laptop الضغط على lap.",
+      "grammar": "save up: يجمع فلوس، فعل مركب.",
+      "usage": "في كلام عن خططك أو مشترياتك.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-078",
+      "en": "I'd better get going, or I'll miss my bus.",
+      "ar": "لازم أمشي خلاص، وإلا هفوّت الأتوبيس.",
+      "ipa": "/aɪd ˈbɛtər ɡɛt ˈɡoʊɪŋ ɔr aɪl mɪs maɪ bʌs/",
+      "pron": "better فيها /t/ خفيفة، والـ going الضغط على go.",
+      "grammar": "had better + مصدر: الأفضل تعملها دلوقتي، و or بتحذر من نتيجة.",
+      "usage": "لما تستأذن من حد وانت مستعجل على مواصلة.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-079",
+      "en": "See you tomorrow, take care.",
+      "ar": "أشوفك بكرة، خلي بالك من نفسك.",
+      "ipa": "/si ju təˈmɑroʊ teɪk kɛr/",
+      "pron": "care فيها /ɛr/، والـ tomorrow الضغط على mor.",
+      "grammar": "See you + وقت: وداع قصير، و take care دعوة.",
+      "usage": "وانت بتسلم على حد في الشغل أو بره.",
+      "level": "A2"
+    },
+    {
+      "id": "smalltalk-080",
+      "en": "I haven't seen you in ages.",
+      "ar": "بقالي دهر ماشفتكش.",
+      "ipa": "/aɪ ˈhævənt sin ju ɪn ˈeɪdʒɪz/",
+      "pron": "ages هنا معناها مدة طويلة.",
+      "grammar": "haven't + p.p. = النفي في المضارع التام.",
+      "usage": "لما تقابل حد قديم.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-081",
+      "en": "What have you been up to lately?",
+      "ar": "بتعمل إيه الفترة اللي فاتت؟",
+      "ipa": "/wʌt hæv ju bɪn ʌp tu ˈleɪtli/",
+      "pron": "lately فيها /leɪt/.",
+      "grammar": "have you been up to = كنت بتعمل إيه.",
+      "usage": "بعد غياب.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-082",
+      "en": "I've been meaning to call you.",
+      "ar": "كنت ناوي أكلمك.",
+      "ipa": "/aɪv bɪn ˈminɪŋ tu kɔl ju/",
+      "pron": "meaning to = ناوي.",
+      "grammar": "have been + ing = مستمر من فترة.",
+      "usage": "في أول مكالمة.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-083",
+      "en": "Work has been crazy this month.",
+      "ar": "الشغل كان مجنون الشهر ده.",
+      "ipa": "/wɜrk hæz bɪn ˈkreɪzi ðɪs mʌnθ/",
+      "pron": "crazy هنا معناها ضغط شديد.",
+      "grammar": "has been + صفة = فضل كذا.",
+      "usage": "في الكلام اليومي.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-084",
+      "en": "I'm trying to cut down on coffee.",
+      "ar": "بحاول أقلل القهوة.",
+      "ipa": "/aɪm ˈtraɪɪŋ tu kʌt daʊn ɑn ˈkɔfi/",
+      "pron": "cut down on = يقلل.",
+      "grammar": "try to + فعل = بحاول.",
+      "usage": "في الكلام عن عاداتك.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-085",
+      "en": "Have you heard about the new place downtown?",
+      "ar": "سمعت عن المكان الجديد في وسط البلد؟",
+      "ipa": "/hæv ju hɜrd əˈbaʊt ðə nu pleɪs ˈdaʊntaʊn/",
+      "pron": "downtown الضغط على daʊn.",
+      "grammar": "Have you + p.p. = سمعت؟",
+      "usage": "في الكلام العادي.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-086",
+      "en": "I'm not really in the mood for going out.",
+      "ar": "مش حاسس إني عايز أخرج.",
+      "ipa": "/aɪm nɑt ˈrɪəli ɪn ðə mud fər ˈɡoʊɪŋ aʊt/",
+      "pron": "mood فيها /u/ ممدودة.",
+      "grammar": "in the mood for + ing = نافسني.",
+      "usage": "لما ترفض خروج.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-087",
+      "en": "Let's grab lunch if you're free.",
+      "ar": "نتغدى مع بعض لو فاضي.",
+      "ipa": "/lɛts ɡræb lʌntʃ ɪf jʊr fri/",
+      "pron": "grab هنا معناها ناخد سريع.",
+      "grammar": "if + جملة = لو.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-088",
+      "en": "I'll let you know once I check my schedule.",
+      "ar": "هقولك أول ما أشوف جدولي.",
+      "ipa": "/aɪl lɛt ju noʊ wʌns aɪ tʃɛk maɪ ˈskɛdʒul/",
+      "pron": "once = أول ما.",
+      "grammar": "once + جملة = أول ما.",
+      "usage": "وانت بتحدد ميعاد.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-089",
+      "en": "It turned out better than I expected.",
+      "ar": "طلع أحسن مما توقعت.",
+      "ipa": "/ɪt tɜrnd aʊt ˈbɛtər ðæn aɪ ɪkˈspɛktɪd/",
+      "pron": "turned out = طلع.",
+      "grammar": "better than = أحسن من.",
+      "usage": "بعد أي تجربة.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-090",
+      "en": "I couldn't have said it better.",
+      "ar": "ماكنتش هقول أحسن من كده.",
+      "ipa": "/aɪ ˈkʊdənt hæv sɛd ɪt ˈbɛtər/",
+      "pron": "couldn't have + p.p. = ماكنتش هقدر.",
+      "grammar": "couldn't have + p.p. = ماكنتش هعمل.",
+      "usage": "لما حد يقول كلام يعجبك.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-091",
+      "en": "It's not as easy as it sounds.",
+      "ar": "مش سهل زي ما بيبان.",
+      "ipa": "/ɪts nɑt æz ˈizi æz ɪt saʊndz/",
+      "pron": "as ... as = زي.",
+      "grammar": "as + صفة + as = زي.",
+      "usage": "في الكلام عن أي شغل.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-092",
+      "en": "I'd rather stay in tonight, to be honest.",
+      "ar": "أفضل أقعد في البيت بالليل، بصراحة.",
+      "ipa": "/aɪd ˈræðər steɪ ɪn təˈnaɪt/",
+      "pron": "rather فيها /ræð/.",
+      "grammar": "I'd rather + فعل = أفضل.",
+      "usage": "لما ترفض خروج.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-093",
+      "en": "The weather's been all over the place.",
+      "ar": "الجو بيتقلب اليومين دول.",
+      "ipa": "/ðə ˈwɛðərz bɪn ɔl ˈoʊvər ðə pleɪs/",
+      "pron": "weather الضغط على wɛð.",
+      "grammar": "has been = فضل كذا.",
+      "usage": "في الكلام عن الجو.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-094",
+      "en": "I've got to run, but let's talk soon.",
+      "ar": "لازم أمشي، بس هنتكلم قريب.",
+      "ipa": "/aɪv ɡɑt tu rʌn bʌt lɛts tɔk sun/",
+      "pron": "got to = لازم.",
+      "grammar": "have got to = لازم.",
+      "usage": "آخر أي كلام.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-095",
+      "en": "How is everything going with you?",
+      "ar": "الدنيا ماشية معاك إزاي؟",
+      "ipa": "/haʊ ɪz ˈɛvriθɪŋ ˈɡoʊɪŋ wɪð ju/",
+      "pron": "everything فيها /ɛvri/.",
+      "grammar": "How is + اسم + ing = عامل إيه.",
+      "usage": "في أول الكلام.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-096",
+      "en": "Nothing much, just the usual.",
+      "ar": "مفيش جديد، زي كل مرة.",
+      "ipa": "/ˈnʌθɪŋ mʌtʃ dʒʌst ðə ˈjuʒuəl/",
+      "pron": "the usual = المعتاد.",
+      "grammar": "just = بس.",
+      "usage": "رد على السؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-097",
+      "en": "I heard you moved to a new flat.",
+      "ar": "سمعت إنك انتقلت لشقة جديدة.",
+      "ipa": "/aɪ hɜrd ju muvd tu ə nu flæt/",
+      "pron": "moved آخرها /vd/.",
+      "grammar": "past simple = حصل وانتهى.",
+      "usage": "في الكلام العادي.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-098",
+      "en": "How's the new job treating you?",
+      "ar": "الشغل الجديد عامل إيه معاك؟",
+      "ipa": "/haʊz ðə nu dʒɑb ˈtritɪŋ ju/",
+      "pron": "treating you = معاملك.",
+      "grammar": "How's + اسم + ing = عامل إيه.",
+      "usage": "لما حد يغير شغل.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-099",
+      "en": "It's going better than I thought.",
+      "ar": "ماشي أحسن مما كنت فاكر.",
+      "ipa": "/ɪts ˈɡoʊɪŋ ˈbɛtər ðæn aɪ θɔt/",
+      "pron": "going = ماشي.",
+      "grammar": "better than = أحسن من.",
+      "usage": "في الرد.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-100",
+      "en": "I'm still getting used to the early hours.",
+      "ar": "لسه بتعود على المواعيد البدري.",
+      "ipa": "/aɪm stɪl ˈɡɛtɪŋ juzd tu ði ˈɜrli ˈaʊərz/",
+      "pron": "getting used to = بتعود على.",
+      "grammar": "get used to = يتعود على.",
+      "usage": "في شغل جديد.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-101",
+      "en": "Do you reckon it'll rain later?",
+      "ar": "تتوقع الدنيا هتمطر بعدين؟",
+      "ipa": "/du ju ˈrɛkən ɪtl reɪn ˈleɪtər/",
+      "pron": "reckon فيها /rɛk/.",
+      "grammar": "Do you reckon = تتوقع.",
+      "usage": "في الكلام عن الجو.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-102",
+      "en": "I doubt it, the sky's clear.",
+      "ar": "أشك، السما صافية.",
+      "ipa": "/aɪ daʊt ɪt ðə skaɪz klɪr/",
+      "pron": "doubt فيها /aʊ/ والـb ساكتة.",
+      "grammar": "I doubt it = أشك.",
+      "usage": "في الرد.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-103",
+      "en": "Apparently they're opening a new metro line.",
+      "ar": "بيقولوا إنهم هيفتحوا خط مترو جديد.",
+      "ipa": "/əˈpɛrəntli ðeɪr ˈoʊpənɪŋ ə nu ˈmɛtroʊ laɪn/",
+      "pron": "apparently الضغط على pɛr.",
+      "grammar": "apparently = بيقولوا / على ما يبدو.",
+      "usage": "في الكلام العادي.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-104",
+      "en": "That reminds me, I need to call my sister.",
+      "ar": "ده فكرني، لازم أكلم أختي.",
+      "ipa": "/ðæt rɪˈmaɪndz mi aɪ nid tu kɔl maɪ ˈsɪstər/",
+      "pron": "reminds فيها /aɪ/.",
+      "grammar": "remind + حد = يفكر حد.",
+      "usage": "في نص الكلام.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-105",
+      "en": "Anyway, I should get back to work.",
+      "ar": "على العموم، لازم أرجع للشغل.",
+      "ipa": "/ˈɛniweɪ aɪ ʃʊd ɡɛt bæk tu wɜrk/",
+      "pron": "Anyway = على العموم.",
+      "grammar": "should + فعل = المفروض.",
+      "usage": "آخر البريك.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-106",
+      "en": "Let's catch up properly next week.",
+      "ar": "خلينا نتكلم بالراحة الأسبوع الجاي.",
+      "ipa": "/lɛts kætʃ ʌp ˈprɑpərli nɛkst wik/",
+      "pron": "catch up = نتكلم ونعرف الأخبار.",
+      "grammar": "Let's + فعل = خلينا.",
+      "usage": "لما الوقت يضيق.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-107",
+      "en": "I owe you a coffee after last time.",
+      "ar": "عليا قهوة بعد اللي حصل المرة اللي فاتت.",
+      "ipa": "/aɪ oʊ ju ə ˈkɔfi ˈæftər læst taɪm/",
+      "pron": "owe فيها /oʊ/.",
+      "grammar": "owe + حد = عليا حاجة لحد.",
+      "usage": "بين الأصحاب.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-108",
+      "en": "It's been one of those days.",
+      "ar": "يوم من الأيام اللي ملهاش طعم.",
+      "ipa": "/ɪts bɪn wʌn əv ðoʊz deɪz/",
+      "pron": "those فيها /oʊ/.",
+      "grammar": "one of those = واحد من النوع ده.",
+      "usage": "لما اليوم يتعبك.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-109",
+      "en": "You look like you could use a break.",
+      "ar": "شكلك محتاج بريك.",
+      "ipa": "/ju lʊk laɪk ju kʊd juz ə breɪk/",
+      "pron": "could use = محتاج.",
+      "grammar": "look like + جملة = شكلك.",
+      "usage": "لما صاحبك يبان تعبان.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-110",
+      "en": "I'll keep you posted on how it goes.",
+      "ar": "هخليك في الصورة باللي يحصل.",
+      "ipa": "/aɪl kip ju ˈpoʊstɪd ɑn haʊ ɪt ɡoʊz/",
+      "pron": "keep you posted = خليك في الصورة.",
+      "grammar": "keep + حد + posted = يعرف الجديد.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-111",
+      "en": "Honestly, I wasn't expecting that.",
+      "ar": "بصراحة، ماكنتش متوقع ده.",
+      "ipa": "/ˈɑnəstli aɪ ˈwʌzənt ɪkˈspɛktɪŋ ðæt/",
+      "pron": "Honestly الضغط على ɑn.",
+      "grammar": "wasn't + ing = ماكنتش.",
+      "usage": "لما تتفاجئ.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-112",
+      "en": "Fair enough, that makes sense.",
+      "ar": "كلامك مقبول، ده منطقي.",
+      "ipa": "/fɛr ɪˈnʌf ðæt meɪks sɛns/",
+      "pron": "Fair enough = كلامك مقبول.",
+      "grammar": "that makes sense = ده منطقي.",
+      "usage": "لما تقتنع بكلام حد.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-113",
+      "en": "I see your point, but I still disagree.",
+      "ar": "فاهم وجهة نظرك، بس لسه مش معاك.",
+      "ipa": "/aɪ si jʊr pɔɪnt bʌt aɪ stɪl ˌdɪsəˈɡri/",
+      "pron": "disagree الضغط على gri.",
+      "grammar": "but = بس.",
+      "usage": "في نقاش محترم.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-114",
+      "en": "Let's agree to disagree on that one.",
+      "ar": "خلينا نختلف في النقطة دي ونخلص.",
+      "ipa": "/lɛts əˈɡri tu ˌdɪsəˈɡri ɑn ðæt wʌn/",
+      "pron": "agree to disagree تعبير ثابت.",
+      "grammar": "تعبير ثابت للاتفاق على الاختلاف.",
+      "usage": "لما النقاش يطول.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-115",
+      "en": "Long time no see, how are things?",
+      "ar": "بقالي فترة ماشفتكش، الدنيا عاملة إيه؟",
+      "ipa": "/lɔŋ taɪm noʊ si haʊ ɑr θɪŋz/",
+      "pron": "Long time no see تعبير ثابت.",
+      "grammar": "تعبير ثابت للقاء بعد غيبة.",
+      "usage": "لما تقابل حد.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-116",
+      "en": "How did the interview go in the end?",
+      "ar": "المقابلة عملت إيه في الآخر؟",
+      "ipa": "/haʊ dɪd ði ˈɪntərvju ɡoʊ ɪn ði ɛnd/",
+      "pron": "interview الضغط على ɪn.",
+      "grammar": "did + فعل = سؤال عن الماضي.",
+      "usage": "لما صاحبك يعمل مقابلة.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-117",
+      "en": "It went well, they'll call me next week.",
+      "ar": "مشيت كويس، هيكلموني الأسبوع الجاي.",
+      "ipa": "/ɪt wɛnt wɛl ðeɪl kɔl mi nɛkst wik/",
+      "pron": "went = ماضي go.",
+      "grammar": "went well = مشى كويس.",
+      "usage": "في الرد.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-118",
+      "en": "Fingers crossed for you.",
+      "ar": "بتمنالك التوفيق.",
+      "ipa": "/ˈfɪŋɡərz krɔst fər ju/",
+      "pron": "Fingers crossed تعبير للتمني.",
+      "grammar": "تعبير ثابت للتمني.",
+      "usage": "قبل نتيجة.",
+      "level": "B1"
+    },
+    {
+      "id": "smalltalk-119",
+      "en": "Take it easy and don't work too late.",
+      "ar": "خد بالك من نفسك ومتشتغلش لوقت متأخر.",
+      "ipa": "/teɪk ɪt ˈizi ænd doʊnt wɜrk tu leɪt/",
+      "pron": "Take it easy = خد بالك من نفسك.",
+      "grammar": "don't + فعل = متعملش.",
+      "usage": "آخر أي كلام.",
+      "level": "B1"
+    }
+  ]
 }

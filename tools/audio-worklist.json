@@ -10670,6 +10670,206 @@
   "text": "The shop is in the next street."
  },
  {
+  "id": "shopping-090",
+  "topic": "shopping",
+  "text": "I'm looking for something under five hundred pounds."
+ },
+ {
+  "id": "shopping-091",
+  "topic": "shopping",
+  "text": "Could you recommend something in my budget?"
+ },
+ {
+  "id": "shopping-092",
+  "topic": "shopping",
+  "text": "Do you have this in a size that fits me?"
+ },
+ {
+  "id": "shopping-093",
+  "topic": "shopping",
+  "text": "The stitching came apart after one wash."
+ },
+ {
+  "id": "shopping-094",
+  "topic": "shopping",
+  "text": "I'd like to exchange this for a larger size."
+ },
+ {
+  "id": "shopping-095",
+  "topic": "shopping",
+  "text": "Would it be possible to get a refund without the receipt?"
+ },
+ {
+  "id": "shopping-096",
+  "topic": "shopping",
+  "text": "I bought it on sale, can I still return it?"
+ },
+ {
+  "id": "shopping-097",
+  "topic": "shopping",
+  "text": "The delivery arrived two days late."
+ },
+ {
+  "id": "shopping-098",
+  "topic": "shopping",
+  "text": "One item was missing from the order."
+ },
+ {
+  "id": "shopping-099",
+  "topic": "shopping",
+  "text": "I was charged twice for the same item."
+ },
+ {
+  "id": "shopping-100",
+  "topic": "shopping",
+  "text": "Could you check whether it's available online?"
+ },
+ {
+  "id": "shopping-101",
+  "topic": "shopping",
+  "text": "I'd rather not wait for the new stock."
+ },
+ {
+  "id": "shopping-102",
+  "topic": "shopping",
+  "text": "Is there any chance of a discount if I buy two?"
+ },
+ {
+  "id": "shopping-103",
+  "topic": "shopping",
+  "text": "The colour looks different from the photo."
+ },
+ {
+  "id": "shopping-104",
+  "topic": "shopping",
+  "text": "It doesn't fit as well as I hoped."
+ },
+ {
+  "id": "shopping-105",
+  "topic": "shopping",
+  "text": "I've been looking everywhere for this model."
+ },
+ {
+  "id": "shopping-106",
+  "topic": "shopping",
+  "text": "Would you mind ordering it from another branch?"
+ },
+ {
+  "id": "shopping-107",
+  "topic": "shopping",
+  "text": "Let me think it over and come back tomorrow."
+ },
+ {
+  "id": "shopping-108",
+  "topic": "shopping",
+  "text": "I'll pay the difference if I swap it."
+ },
+ {
+  "id": "shopping-109",
+  "topic": "shopping",
+  "text": "Could you put it aside until the end of the day?"
+ },
+ {
+  "id": "shopping-110",
+  "topic": "shopping",
+  "text": "The price on the shelf was lower."
+ },
+ {
+  "id": "shopping-111",
+  "topic": "shopping",
+  "text": "Do you price-match with other shops?"
+ },
+ {
+  "id": "shopping-112",
+  "topic": "shopping",
+  "text": "I need something that lasts, not the cheapest."
+ },
+ {
+  "id": "shopping-113",
+  "topic": "shopping",
+  "text": "The quality isn't what I expected for this price."
+ },
+ {
+  "id": "shopping-114",
+  "topic": "shopping",
+  "text": "Can I get a store credit instead of a refund?"
+ },
+ {
+  "id": "shopping-115",
+  "topic": "shopping",
+  "text": "How long does the refund usually take?"
+ },
+ {
+  "id": "shopping-116",
+  "topic": "shopping",
+  "text": "I'd like to speak to the manager about this."
+ },
+ {
+  "id": "shopping-117",
+  "topic": "shopping",
+  "text": "The assistant was very helpful with the sizes."
+ },
+ {
+  "id": "shopping-118",
+  "topic": "shopping",
+  "text": "I'm just comparing a few options first."
+ },
+ {
+  "id": "shopping-119",
+  "topic": "shopping",
+  "text": "Would this go with a dark blue shirt?"
+ },
+ {
+  "id": "shopping-120",
+  "topic": "shopping",
+  "text": "Is this machine washable?"
+ },
+ {
+  "id": "shopping-121",
+  "topic": "shopping",
+  "text": "I'd rather have the grey one than the black."
+ },
+ {
+  "id": "shopping-122",
+  "topic": "shopping",
+  "text": "Could you hold the last one for an hour?"
+ },
+ {
+  "id": "shopping-123",
+  "topic": "shopping",
+  "text": "The shop closes earlier on Fridays, doesn't it?"
+ },
+ {
+  "id": "shopping-124",
+  "topic": "shopping",
+  "text": "I'll take both if the second one is discounted."
+ },
+ {
+  "id": "shopping-125",
+  "topic": "shopping",
+  "text": "Do you offer free returns if it doesn't suit me?"
+ },
+ {
+  "id": "shopping-126",
+  "topic": "shopping",
+  "text": "I'd like to order it and collect it in store."
+ },
+ {
+  "id": "shopping-127",
+  "topic": "shopping",
+  "text": "The queue at the till is very long today."
+ },
+ {
+  "id": "shopping-128",
+  "topic": "shopping",
+  "text": "Thanks for your help, I'll take this one."
+ },
+ {
+  "id": "shopping-129",
+  "topic": "shopping",
+  "text": "I'll come back once the sale starts."
+ },
+ {
   "id": "smalltalk-001",
   "topic": "smalltalk",
   "text": "How is the weather today?"
@@ -11063,6 +11263,206 @@
   "id": "smalltalk-079",
   "topic": "smalltalk",
   "text": "See you tomorrow, take care."
+ },
+ {
+  "id": "smalltalk-080",
+  "topic": "smalltalk",
+  "text": "I haven't seen you in ages."
+ },
+ {
+  "id": "smalltalk-081",
+  "topic": "smalltalk",
+  "text": "What have you been up to lately?"
+ },
+ {
+  "id": "smalltalk-082",
+  "topic": "smalltalk",
+  "text": "I've been meaning to call you."
+ },
+ {
+  "id": "smalltalk-083",
+  "topic": "smalltalk",
+  "text": "Work has been crazy this month."
+ },
+ {
+  "id": "smalltalk-084",
+  "topic": "smalltalk",
+  "text": "I'm trying to cut down on coffee."
+ },
+ {
+  "id": "smalltalk-085",
+  "topic": "smalltalk",
+  "text": "Have you heard about the new place downtown?"
+ },
+ {
+  "id": "smalltalk-086",
+  "topic": "smalltalk",
+  "text": "I'm not really in the mood for going out."
+ },
+ {
+  "id": "smalltalk-087",
+  "topic": "smalltalk",
+  "text": "Let's grab lunch if you're free."
+ },
+ {
+  "id": "smalltalk-088",
+  "topic": "smalltalk",
+  "text": "I'll let you know once I check my schedule."
+ },
+ {
+  "id": "smalltalk-089",
+  "topic": "smalltalk",
+  "text": "It turned out better than I expected."
+ },
+ {
+  "id": "smalltalk-090",
+  "topic": "smalltalk",
+  "text": "I couldn't have said it better."
+ },
+ {
+  "id": "smalltalk-091",
+  "topic": "smalltalk",
+  "text": "It's not as easy as it sounds."
+ },
+ {
+  "id": "smalltalk-092",
+  "topic": "smalltalk",
+  "text": "I'd rather stay in tonight, to be honest."
+ },
+ {
+  "id": "smalltalk-093",
+  "topic": "smalltalk",
+  "text": "The weather's been all over the place."
+ },
+ {
+  "id": "smalltalk-094",
+  "topic": "smalltalk",
+  "text": "I've got to run, but let's talk soon."
+ },
+ {
+  "id": "smalltalk-095",
+  "topic": "smalltalk",
+  "text": "How is everything going with you?"
+ },
+ {
+  "id": "smalltalk-096",
+  "topic": "smalltalk",
+  "text": "Nothing much, just the usual."
+ },
+ {
+  "id": "smalltalk-097",
+  "topic": "smalltalk",
+  "text": "I heard you moved to a new flat."
+ },
+ {
+  "id": "smalltalk-098",
+  "topic": "smalltalk",
+  "text": "How's the new job treating you?"
+ },
+ {
+  "id": "smalltalk-099",
+  "topic": "smalltalk",
+  "text": "It's going better than I thought."
+ },
+ {
+  "id": "smalltalk-100",
+  "topic": "smalltalk",
+  "text": "I'm still getting used to the early hours."
+ },
+ {
+  "id": "smalltalk-101",
+  "topic": "smalltalk",
+  "text": "Do you reckon it'll rain later?"
+ },
+ {
+  "id": "smalltalk-102",
+  "topic": "smalltalk",
+  "text": "I doubt it, the sky's clear."
+ },
+ {
+  "id": "smalltalk-103",
+  "topic": "smalltalk",
+  "text": "Apparently they're opening a new metro line."
+ },
+ {
+  "id": "smalltalk-104",
+  "topic": "smalltalk",
+  "text": "That reminds me, I need to call my sister."
+ },
+ {
+  "id": "smalltalk-105",
+  "topic": "smalltalk",
+  "text": "Anyway, I should get back to work."
+ },
+ {
+  "id": "smalltalk-106",
+  "topic": "smalltalk",
+  "text": "Let's catch up properly next week."
+ },
+ {
+  "id": "smalltalk-107",
+  "topic": "smalltalk",
+  "text": "I owe you a coffee after last time."
+ },
+ {
+  "id": "smalltalk-108",
+  "topic": "smalltalk",
+  "text": "It's been one of those days."
+ },
+ {
+  "id": "smalltalk-109",
+  "topic": "smalltalk",
+  "text": "You look like you could use a break."
+ },
+ {
+  "id": "smalltalk-110",
+  "topic": "smalltalk",
+  "text": "I'll keep you posted on how it goes."
+ },
+ {
+  "id": "smalltalk-111",
+  "topic": "smalltalk",
+  "text": "Honestly, I wasn't expecting that."
+ },
+ {
+  "id": "smalltalk-112",
+  "topic": "smalltalk",
+  "text": "Fair enough, that makes sense."
+ },
+ {
+  "id": "smalltalk-113",
+  "topic": "smalltalk",
+  "text": "I see your point, but I still disagree."
+ },
+ {
+  "id": "smalltalk-114",
+  "topic": "smalltalk",
+  "text": "Let's agree to disagree on that one."
+ },
+ {
+  "id": "smalltalk-115",
+  "topic": "smalltalk",
+  "text": "Long time no see, how are things?"
+ },
+ {
+  "id": "smalltalk-116",
+  "topic": "smalltalk",
+  "text": "How did the interview go in the end?"
+ },
+ {
+  "id": "smalltalk-117",
+  "topic": "smalltalk",
+  "text": "It went well, they'll call me next week."
+ },
+ {
+  "id": "smalltalk-118",
+  "topic": "smalltalk",
+  "text": "Fingers crossed for you."
+ },
+ {
+  "id": "smalltalk-119",
+  "topic": "smalltalk",
+  "text": "Take it easy and don't work too late."
  },
  {
   "id": "social-001",

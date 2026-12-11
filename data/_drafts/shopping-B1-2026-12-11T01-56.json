@@ -1,0 +1,407 @@
+{
+ "topic": "shopping",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I'm looking for something under five hundred pounds.",
+   "ar": "بدور على حاجة أقل من خمسمية جنيه.",
+   "ipa": "/aɪm ˈlʊkɪŋ fər ˈsʌmθɪŋ ˈʌndər faɪv ˈhʌndrəd paʊndz/",
+   "pron": "under = أقل من.",
+   "grammar": "under + رقم = أقل من.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Could you recommend something in my budget?",
+   "ar": "ممكن ترشحلي حاجة في حدود ميزانيتي؟",
+   "ipa": "/kʊd ju ˌrɛkəˈmɛnd ˈsʌmθɪŋ ɪn maɪ ˈbʌdʒɪt/",
+   "pron": "budget الضغط على bʌdʒ.",
+   "grammar": "Could you + فعل = ممكن.",
+   "usage": "لما تحتاج مساعدة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Do you have this in a size that fits me?",
+   "ar": "فيه منه مقاس على قدي؟",
+   "ipa": "/du ju hæv ðɪs ɪn ə saɪz ðæt fɪts mi/",
+   "pron": "fits آخرها /ts/.",
+   "grammar": "that + جملة = اللي.",
+   "usage": "في محل الهدوم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "The stitching came apart after one wash.",
+   "ar": "الخياطة فتحت بعد غسلة واحدة.",
+   "ipa": "/ðə ˈstɪtʃɪŋ keɪm əˈpɑrt ˈæftər wʌn wɑʃ/",
+   "pron": "stitching فيها /tʃ/.",
+   "grammar": "came apart = فتح.",
+   "usage": "لما ترجع حاجة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I'd like to exchange this for a larger size.",
+   "ar": "عايز أبدل ده بمقاس أكبر.",
+   "ipa": "/aɪd laɪk tu ɪksˈtʃeɪndʒ ðɪs fər ə ˈlɑrdʒər saɪz/",
+   "pron": "exchange الضغط على tʃeɪndʒ.",
+   "grammar": "I'd like to + فعل = عايز.",
+   "usage": "في الاستبدال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Would it be possible to get a refund without the receipt?",
+   "ar": "ممكن أسترد الفلوس من غير الفاتورة؟",
+   "ipa": "/wʊd ɪt bi ˈpɑsəbəl tu ɡɛt ə ˈrifʌnd wɪðˈaʊt ðə rɪˈsit/",
+   "pron": "refund الضغط على ri.",
+   "grammar": "Would it be possible = ممكن؟",
+   "usage": "لما الفاتورة تضع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I bought it on sale, can I still return it?",
+   "ar": "اشتريته في الأوكازيون، ينفع أرجعه؟",
+   "ipa": "/aɪ bɔt ɪt ɑn seɪl kæn aɪ stɪl rɪˈtɜrn ɪt/",
+   "pron": "on sale = في الأوكازيون.",
+   "grammar": "bought = ماضي buy.",
+   "usage": "في الاسترجاع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "The delivery arrived two days late.",
+   "ar": "التوصيل وصل متأخر يومين.",
+   "ipa": "/ðə dɪˈlɪvəri əˈraɪvd tu deɪz leɪt/",
+   "pron": "arrived آخرها /vd/.",
+   "grammar": "arrived late = وصل متأخر.",
+   "usage": "في الشكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "One item was missing from the order.",
+   "ar": "حاجة واحدة كانت ناقصة من الأوردر.",
+   "ipa": "/wʌn ˈaɪtəm wʌz ˈmɪsɪŋ frəm ði ˈɔrdər/",
+   "pron": "missing فيها /mɪs/.",
+   "grammar": "was missing = كانت ناقصة.",
+   "usage": "في الشكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I was charged twice for the same item.",
+   "ar": "اتخصم مني مرتين على نفس الحاجة.",
+   "ipa": "/aɪ wʌz tʃɑrdʒd twaɪs fər ðə seɪm ˈaɪtəm/",
+   "pron": "charged آخرها /dʒd/.",
+   "grammar": "was + p.p. = اتعمل عليّ.",
+   "usage": "في الشكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Could you check whether it's available online?",
+   "ar": "ممكن تتأكد إذا كان متاح أونلاين؟",
+   "ipa": "/kʊd ju tʃɛk ˈwɛðər ɪts əˈveɪləbəl ˈɑnlaɪn/",
+   "pron": "whether = إذا كان.",
+   "grammar": "whether + جملة = إذا كان.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I'd rather not wait for the new stock.",
+   "ar": "أفضل ماستناش البضاعة الجديدة.",
+   "ipa": "/aɪd ˈræðər nɑt weɪt fər ðə nu stɑk/",
+   "pron": "stock = البضاعة.",
+   "grammar": "I'd rather not + فعل = أفضل مـ.",
+   "usage": "لما تكون مستعجل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Is there any chance of a discount if I buy two?",
+   "ar": "فيه إمكانية خصم لو اشتريت اتنين؟",
+   "ipa": "/ɪz ðɛr ˈɛni tʃæns əv ə ˈdɪskaʊnt ɪf aɪ baɪ tu/",
+   "pron": "chance فيها /tʃæns/.",
+   "grammar": "if + جملة = لو.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "The colour looks different from the photo.",
+   "ar": "اللون شكله غير عن الصورة.",
+   "ipa": "/ðə ˈkʌlər lʊks ˈdɪfərənt frəm ðə ˈfoʊtoʊ/",
+   "pron": "different الضغط على dɪf.",
+   "grammar": "different from = مختلف عن.",
+   "usage": "لما ترجع حاجة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "It doesn't fit as well as I hoped.",
+   "ar": "مقاسه مش زي ما كنت أمل.",
+   "ipa": "/ɪt ˈdʌzənt fɪt æz wɛl æz aɪ hoʊpt/",
+   "pron": "as well as = زي ما.",
+   "grammar": "doesn't + فعل = مش بيعمل.",
+   "usage": "بعد التجربة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I've been looking everywhere for this model.",
+   "ar": "بدور على الموديل ده في كل حتة.",
+   "ipa": "/aɪv bɪn ˈlʊkɪŋ ˈɛvriwɛr fər ðɪs ˈmɑdəl/",
+   "pron": "everywhere فيها /ɛvri/.",
+   "grammar": "have been + ing = من فترة.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Would you mind ordering it from another branch?",
+   "ar": "ممكن تطلبه من فرع تاني؟",
+   "ipa": "/wʊd ju maɪnd ˈɔrdərɪŋ ɪt frəm əˈnʌðər bræntʃ/",
+   "pron": "branch آخرها /tʃ/.",
+   "grammar": "Would you mind + ing = ممكن.",
+   "usage": "لما الحاجة تخلص.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Let me think it over and come back tomorrow.",
+   "ar": "خليني أفكر وأرجع بكرة.",
+   "ipa": "/lɛt mi θɪŋk ɪt ˈoʊvər ænd kʌm bæk təˈmɑroʊ/",
+   "pron": "think over = يفكر براحته.",
+   "grammar": "Let me + فعل = خليني.",
+   "usage": "لما متردد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I'll pay the difference if I swap it.",
+   "ar": "هستحمل الفرق لو بدلتها.",
+   "ipa": "/aɪl peɪ ðə ˈdɪfərəns ɪf aɪ swɑp ɪt/",
+   "pron": "difference الضغط على dɪf.",
+   "grammar": "if + جملة = لو.",
+   "usage": "في الاستبدال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Could you put it aside until the end of the day?",
+   "ar": "ممكن تحجزها لآخر اليوم؟",
+   "ipa": "/kʊd ju pʊt ɪt əˈsaɪd ʌnˈtɪl ði ɛnd əv ðə deɪ/",
+   "pron": "put aside = يحجز.",
+   "grammar": "until = لحد.",
+   "usage": "لما تحتاج وقت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "The price on the shelf was lower.",
+   "ar": "السعر على الرف كان أقل.",
+   "ipa": "/ðə praɪs ɑn ðə ʃɛlf wʌz ˈloʊər/",
+   "pron": "shelf فيها /ʃɛlf/.",
+   "grammar": "was + صفة = كان.",
+   "usage": "في الشكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Do you price-match with other shops?",
+   "ar": "بتساووا السعر مع المحلات التانية؟",
+   "ipa": "/du ju praɪs mætʃ wɪð ˈʌðər ʃɑps/",
+   "pron": "price-match تعبير تجاري.",
+   "grammar": "price-match = يساوي السعر.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I need something that lasts, not the cheapest.",
+   "ar": "محتاج حاجة تعيش، مش الأرخص.",
+   "ipa": "/aɪ nid ˈsʌmθɪŋ ðæt læsts nɑt ðə ˈtʃipəst/",
+   "pron": "lasts آخرها /sts/.",
+   "grammar": "that + فعل = اللي.",
+   "usage": "وانت بتشتري.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "The quality isn't what I expected for this price.",
+   "ar": "الجودة مش زي ما توقعت بالسعر ده.",
+   "ipa": "/ðə ˈkwɑləti ˈɪzənt wʌt aɪ ɪkˈspɛktɪd fər ðɪs praɪs/",
+   "pron": "quality الضغط على kwɑ.",
+   "grammar": "isn't what = مش زي اللي.",
+   "usage": "في الشكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Can I get a store credit instead of a refund?",
+   "ar": "ينفع رصيد في المحل بدل استرداد الفلوس؟",
+   "ipa": "/kæn aɪ ɡɛt ə stɔr ˈkrɛdɪt ɪnˈstɛd əv ə ˈrifʌnd/",
+   "pron": "instead of = بدل.",
+   "grammar": "instead of = بدل.",
+   "usage": "في الاسترجاع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "How long does the refund usually take?",
+   "ar": "الاسترداد بياخد قد إيه عادة؟",
+   "ipa": "/haʊ lɔŋ dʌz ðə ˈrifʌnd ˈjuʒuəli teɪk/",
+   "pron": "usually فيها /juʒ/.",
+   "grammar": "How long does = بياخد قد إيه.",
+   "usage": "في الاسترجاع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "I'd like to speak to the manager about this.",
+   "ar": "عايز أكلم المدير بخصوص ده.",
+   "ipa": "/aɪd laɪk tu spik tu ðə ˈmænɪdʒər əˈbaʊt ðɪs/",
+   "pron": "manager فيها /dʒ/.",
+   "grammar": "about this = بخصوص ده.",
+   "usage": "لما المشكلة تكبر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "The assistant was very helpful with the sizes.",
+   "ar": "الموظف ساعدني أوي في المقاسات.",
+   "ipa": "/ði əˈsɪstənt wʌz ˈvɛri ˈhɛlpfəl wɪð ðə saɪzɪz/",
+   "pron": "assistant الضغط على sɪs.",
+   "grammar": "helpful with = بيساعد في.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I'm just comparing a few options first.",
+   "ar": "بس بقارن كام اختيار الأول.",
+   "ipa": "/aɪm dʒʌst kəmˈpɛrɪŋ ə fju ˈɑpʃənz fɜrst/",
+   "pron": "comparing الضغط على pɛr.",
+   "grammar": "just = بس.",
+   "usage": "لما البياع يزنقك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Would this go with a dark blue shirt?",
+   "ar": "ده يمشي مع قميص كحلي؟",
+   "ipa": "/wʊd ðɪs ɡoʊ wɪð ə dɑrk blu ʃɜrt/",
+   "pron": "go with = يمشي مع.",
+   "grammar": "go with = يمشي مع.",
+   "usage": "وانت بتختار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Is this machine washable?",
+   "ar": "ينفع يتغسل في الغسالة؟",
+   "ipa": "/ɪz ðɪs məˈʃin ˈwɑʃəbəl/",
+   "pron": "washable آخرها /əbəl/.",
+   "grammar": "Is this + صفة = هل ده.",
+   "usage": "على لافتة الهدوم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I'd rather have the grey one than the black.",
+   "ar": "أفضل الرمادي عن الأسود.",
+   "ipa": "/aɪd ˈræðər hæv ðə ɡreɪ wʌn ðæn ðə blæk/",
+   "pron": "rather ... than = أفضل من.",
+   "grammar": "I'd rather + اسم + than.",
+   "usage": "وانت بتختار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Could you hold the last one for an hour?",
+   "ar": "ممكن تحجز آخر واحدة لمدة ساعة؟",
+   "ipa": "/kʊd ju hoʊld ðə læst wʌn fər ən ˈaʊər/",
+   "pron": "hold = يحجز.",
+   "grammar": "hold + حاجة = يحجزها.",
+   "usage": "لما تروح تجيب فلوس.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "The shop closes earlier on Fridays, doesn't it?",
+   "ar": "المحل بيقفل بدري يوم الجمعة، صح؟",
+   "ipa": "/ðə ʃɑp ˈkloʊzɪz ˈɜrliər ɑn ˈfraɪdeɪz/",
+   "pron": "earlier = بدري أكتر.",
+   "grammar": "doesn't it = مش كده؟",
+   "usage": "قبل ما تروح.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I'll take both if the second one is discounted.",
+   "ar": "هاخد الاتنين لو التاني عليه خصم.",
+   "ipa": "/aɪl teɪk boʊθ ɪf ðə ˈsɛkənd wʌn ɪz ˈdɪskaʊntɪd/",
+   "pron": "both فيها /oʊ/.",
+   "grammar": "if + جملة = لو.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Do you offer free returns if it doesn't suit me?",
+   "ar": "فيه استرجاع مجاني لو مش عاجبني؟",
+   "ipa": "/du ju ˈɔfər fri rɪˈtɜrnz ɪf ɪt ˈdʌzənt sut mi/",
+   "pron": "suit = يناسب.",
+   "grammar": "if + جملة = لو.",
+   "usage": "قبل ما تشتري.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I'd like to order it and collect it in store.",
+   "ar": "عايز أطلبه وأستلمه من المحل.",
+   "ipa": "/aɪd laɪk tu ˈɔrdər ɪt ænd kəˈlɛkt ɪt ɪn stɔr/",
+   "pron": "collect = يستلم.",
+   "grammar": "and = و.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "The queue at the till is very long today.",
+   "ar": "الطابور عند الكاشير طويل أوي النهاردة.",
+   "ipa": "/ðə kju ət ðə tɪl ɪz ˈvɛri lɔŋ təˈdeɪ/",
+   "pron": "queue فيها /kju/.",
+   "grammar": "at the till = عند الكاشير.",
+   "usage": "في المحل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Thanks for your help, I'll take this one.",
+   "ar": "شكراً على مساعدتك، هاخد ده.",
+   "ipa": "/θæŋks fər jʊr hɛlp aɪl teɪk ðɪs wʌn/",
+   "pron": "Thanks فيها /θ/.",
+   "grammar": "I'll take = هاخد.",
+   "usage": "آخر الشراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I'll come back once the sale starts.",
+   "ar": "هرجع أول ما الأوكازيون يبدأ.",
+   "ipa": "/aɪl kʌm bæk wʌns ðə seɪl stɑrts/",
+   "pron": "once = أول ما.",
+   "grammar": "once + جملة = أول ما.",
+   "usage": "وانت ماشي.",
+   "level": "B1"
+  }
+ ]
+}
