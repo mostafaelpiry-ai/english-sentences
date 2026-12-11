@@ -114,11 +114,12 @@
   },
   "rami": {
     "base": "img/cast/rami.webp",
-    "w": 536,
-    "h": 873,
+    "w": 832,
+    "h": 1248,
     "src": "image-a52b79da.jpg",
     "mouth": null,
-    "eyes": null
+    "eyes": null,
+    "eyesImg": null
   },
   "zoe": {
     "base": "img/cast/zoe.webp",
