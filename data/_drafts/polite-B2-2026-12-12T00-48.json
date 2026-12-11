@@ -1,0 +1,407 @@
+{
+ "topic": "polite",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Would you mind giving me a moment of your time?",
+   "ar": "تزعل لو خدت من وقتك لحظة؟",
+   "ipa": "/wʊd ju maɪnd ˈgɪvɪŋ mi ə ˈmoʊmənt əv jər taɪm/",
+   "pron": "moment التشديد على mo.",
+   "grammar": "Would you mind + فعل + ing.",
+   "usage": "طلب مؤدب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "I'd be grateful if you could keep this between us.",
+   "ar": "أكون شاكر لو خليت الموضوع بينا.",
+   "ipa": "/aɪd bi ˈgreɪtfəl ɪf ju kʊd kip ðɪs bɪˈtwin ʌs/",
+   "pron": "grateful التشديد على grate.",
+   "grammar": "I'd be grateful if + could.",
+   "usage": "طلب سرية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I'm afraid that won't be possible, unfortunately.",
+   "ar": "للأسف ده مش هينفع.",
+   "ipa": "/aɪm əˈfreɪd ðæt woʊnt bi ˈpɑsəbəl ənˈfɔrtʃənətli/",
+   "pron": "unfortunately التشديد على for.",
+   "grammar": "I'm afraid + نفي مؤدب.",
+   "usage": "رفض.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Would it be alright if I asked a small favour?",
+   "ar": "ينفع أطلب منك خدمة صغيرة؟",
+   "ipa": "/wʊd ɪt bi ɔlˈraɪt ɪf aɪ æskt ə smɔl ˈfeɪvər/",
+   "pron": "favour التشديد على fa.",
+   "grammar": "Would it be alright if + ماضي.",
+   "usage": "طلب خدمة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I hope you don't mind me asking.",
+   "ar": "أتمنى ماتزعلش من سؤالي.",
+   "ipa": "/aɪ hoʊp ju doʊnt maɪnd mi ˈæskɪŋ/",
+   "pron": "mind فيها /aɪ/.",
+   "grammar": "mind + فعل + ing.",
+   "usage": "سؤال حساس.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Please don't go to any trouble on my account.",
+   "ar": "متعملش أي مجهود عشاني.",
+   "ipa": "/pliz doʊnt goʊ tə ˈɛni ˈtrʌbəl ɑn maɪ əˈkaʊnt/",
+   "pron": "trouble فيها /trʌb/.",
+   "grammar": "on my account = عشاني.",
+   "usage": "ضيافة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I'd rather you didn't mention it to anyone.",
+   "ar": "أفضل إنك ماتقولهاش لحد.",
+   "ipa": "/aɪd ˈræðər ju ˈdɪdənt ˈmɛnʃən ɪt tə ˈɛniwʌn/",
+   "pron": "mention التشديد على men.",
+   "grammar": "I'd rather you didn't.",
+   "usage": "طلب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Could I trouble you for a glass of water?",
+   "ar": "ينفع أزعجك وتجيبلي كوباية مية؟",
+   "ipa": "/kʊd aɪ ˈtrʌbəl ju fər ə glæs əv ˈwɔtər/",
+   "pron": "glass فيها /æ/.",
+   "grammar": "trouble someone for.",
+   "usage": "ضيافة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Thanks for flagging that, I'll look into it.",
+   "ar": "شكراً إنك نبهتني، هبص على الموضوع.",
+   "ipa": "/θæŋks fər ˈflægɪŋ ðæt aɪl lʊk ˈɪntu ɪt/",
+   "pron": "flagging فيها /flæg/.",
+   "grammar": "will + مصدر للوعد.",
+   "usage": "رد على ملاحظة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I'm sorry to keep bothering you about this.",
+   "ar": "معلش إني بزعجك في الموضوع ده.",
+   "ipa": "/aɪm ˈsɔri tə kip ˈbɑðərɪŋ ju əˈbaʊt ðɪs/",
+   "pron": "bothering فيها /bɑð/.",
+   "grammar": "keep + فعل + ing.",
+   "usage": "متابعة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Would you be so kind as to send it again?",
+   "ar": "لو تكرمت تبعتلي تاني؟",
+   "ipa": "/wʊd ju bi soʊ kaɪnd əz tə sɛnd ɪt əˈgɛn/",
+   "pron": "kind فيها /aɪ/.",
+   "grammar": "would you be so kind as to.",
+   "usage": "إيميل رسمي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I appreciate you taking the time to explain.",
+   "ar": "شاكر إنك خدت وقت تشرح.",
+   "ipa": "/aɪ əˈpriʃieɪt ju ˈteɪkɪŋ ðə taɪm tə ɪkˈspleɪn/",
+   "pron": "appreciate التشديد على pre.",
+   "grammar": "appreciate + فعل + ing.",
+   "usage": "بعد شرح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Please accept my apologies for the delay.",
+   "ar": "أعتذر عن التأخير.",
+   "ipa": "/pliz əkˈsɛpt maɪ əˈpɑlədʒiz fər ðə dɪˈleɪ/",
+   "pron": "accept فيها /sɛpt/.",
+   "grammar": "apologies for + اسم.",
+   "usage": "إيميل رسمي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "If it's not too much trouble, could we meet earlier?",
+   "ar": "لو مش هيعطلك، ينفع نتقابل بدري؟",
+   "ipa": "/ɪf ɪts nɑt tu mʌtʃ ˈtrʌbəl kʊd wi mit ˈɜrliər/",
+   "pron": "earlier فيها /ɜr/.",
+   "grammar": "If + جملة شرط.",
+   "usage": "تغيير موعد.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I'd like to apologise for the confusion earlier.",
+   "ar": "عايز أعتذر عن اللبس اللي حصل قبل كده.",
+   "ipa": "/aɪd laɪk tə əˈpɑlədʒaɪz fər ðə kənˈfjuʒən ˈɜrliər/",
+   "pron": "confusion التشديد على fu.",
+   "grammar": "apologise for + اسم.",
+   "usage": "في الشغل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Would you mind keeping an eye on my bag for a moment?",
+   "ar": "تزعل لو بتبص على شنطتي لحظة؟",
+   "ipa": "/wʊd ju maɪnd ˈkipɪŋ ən aɪ ɑn maɪ bæg fər ə ˈmoʊmənt/",
+   "pron": "keeping فيها /kip/.",
+   "grammar": "keep an eye on = يبص على.",
+   "usage": "في مكان عام.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Would you mind speaking a little slower?",
+   "ar": "تزعل لو تتكلم أبطأ شوية؟",
+   "ipa": "/wʊd ju maɪnd ˈspikɪŋ ə ˈlɪtəl ˈsloʊər/",
+   "pron": "slower فيها /sloʊ/.",
+   "grammar": "Would you mind + فعل + ing.",
+   "usage": "في مكالمة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I'd rather not go into detail, if that's alright.",
+   "ar": "أفضل مدخلش في التفاصيل لو ينفع.",
+   "ipa": "/aɪd ˈræðər nɑt goʊ ˈɪntu ˈditeɪl ɪf ðæts ɔlˈraɪt/",
+   "pron": "detail التشديد على de.",
+   "grammar": "would rather not + مصدر.",
+   "usage": "حدود شخصية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Could you let me know either way by tomorrow?",
+   "ar": "ممكن تقولي أي حاجة بكرة؟",
+   "ipa": "/kʊd ju lɛt mi noʊ ˈaɪðər weɪ baɪ təˈmɑroʊ/",
+   "pron": "either فيها /aɪ/.",
+   "grammar": "either way = في الحالتين.",
+   "usage": "متابعة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "That's very thoughtful of you, thank you.",
+   "ar": "ده لطف كبير منك، شكراً.",
+   "ipa": "/ðæts ˈvɛri ˈθɔtfəl əv ju θæŋk ju/",
+   "pron": "thoughtful فيها /θɔt/.",
+   "grammar": "very + صفة + of you.",
+   "usage": "بعد لطف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I'm afraid I have to decline, but thank you.",
+   "ar": "للأسف لازم أعتذر، بس شكراً.",
+   "ipa": "/aɪm əˈfreɪd aɪ hæv tə dɪˈklaɪn bʌt θæŋk ju/",
+   "pron": "decline التشديد على cline.",
+   "grammar": "have to + مصدر.",
+   "usage": "رفض دعوة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Would it bother you if I opened the window?",
+   "ar": "هيزعجك لو فتحت الشباك؟",
+   "ipa": "/wʊd ɪt ˈbɑðər ju ɪf aɪ ˈoʊpənd ðə ˈwɪndoʊ/",
+   "pron": "bother فيها /bɑð/.",
+   "grammar": "Would it bother you if + ماضي.",
+   "usage": "في مكان مشترك.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Please make yourself comfortable while you wait.",
+   "ar": "اتفضل ارتاح وانت مستني.",
+   "ipa": "/pliz meɪk jərˈsɛlf ˈkʌmfərtəbəl waɪl ju weɪt/",
+   "pron": "comfortable فيها /kʌmf/.",
+   "grammar": "while + جملة.",
+   "usage": "في استقبال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I owe you an apology for what I said.",
+   "ar": "أنا مدينلك باعتذار على اللي قلته.",
+   "ipa": "/aɪ oʊ ju ən əˈpɑlədʒi fər wʌt aɪ sɛd/",
+   "pron": "owe فيها /oʊ/.",
+   "grammar": "owe someone an apology.",
+   "usage": "بعد خلاف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Could I ask you to keep the noise down?",
+   "ar": "ممكن أطلب منك تخفف الصوت؟",
+   "ipa": "/kʊd aɪ æsk ju tə kip ðə nɔɪz daʊn/",
+   "pron": "noise فيها /nɔɪz/.",
+   "grammar": "ask someone to + مصدر.",
+   "usage": "طلب هادي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "I'm not sure that's quite right, if I may say so.",
+   "ar": "مش متأكد إن ده مظبوط، لو تسمح لي.",
+   "ipa": "/aɪm nɑt ʃʊr ðæts kwaɪt raɪt ɪf aɪ meɪ seɪ soʊ/",
+   "pron": "quite فيها /kwaɪt/.",
+   "grammar": "if I may say so.",
+   "usage": "اعتراض مؤدب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Thank you for being so patient with me.",
+   "ar": "شكراً على صبرك معايا.",
+   "ipa": "/θæŋk ju fər ˈbiɪŋ soʊ ˈpeɪʃənt wɪð mi/",
+   "pron": "patient فيها /peɪ/.",
+   "grammar": "thank you for + فعل + ing.",
+   "usage": "بعد انتظار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Would you mind terribly if we postponed?",
+   "ar": "تزعل خالص لو أجلنا؟",
+   "ipa": "/wʊd ju maɪnd ˈtɛrəbli ɪf wi poʊstˈpoʊnd/",
+   "pron": "postponed التشديد على sponed.",
+   "grammar": "Would you mind if + ماضي.",
+   "usage": "تأجيل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I'd be happy to help if you need a hand.",
+   "ar": "مبسوط أساعد لو محتاج إيد.",
+   "ipa": "/aɪd bi ˈhæpi tə hɛlp ɪf ju nid ə hænd/",
+   "pron": "happy فيها /hæp/.",
+   "grammar": "if + جملة.",
+   "usage": "عرض مساعدة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Sorry to jump in, but I have one quick point.",
+   "ar": "آسف إني دخلت في الكلام، بس عندي نقطة سريعة.",
+   "ipa": "/ˈsɔri tə dʒʌmp ɪn bʌt aɪ hæv wʌn kwɪk pɔɪnt/",
+   "pron": "quick فيها /kw/.",
+   "grammar": "but للاستدراك.",
+   "usage": "في اجتماع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Thanks for your understanding, it means a lot.",
+   "ar": "شكراً على تفهمك، ده يعنيلي كتير.",
+   "ipa": "/θæŋks fər jər ˌʌndərˈstændɪŋ ɪt minz ə lɑt/",
+   "pron": "understanding التشديد على stand.",
+   "grammar": "it means a lot.",
+   "usage": "بعد اعتذار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Could you do me a small favour tomorrow?",
+   "ar": "ممكن تعمللي خدمة صغيرة بكرة؟",
+   "ipa": "/kʊd ju du mi ə smɔl ˈfeɪvər təˈmɑroʊ/",
+   "pron": "favour التشديد على fa.",
+   "grammar": "do someone a favour.",
+   "usage": "طلب خدمة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "I'd rather you asked before you borrow it.",
+   "ar": "أفضل تسأل قبل ما تستلفه.",
+   "ipa": "/aɪd ˈræðər ju æskt bɪˈfɔr ju ˈbɑroʊ ɪt/",
+   "pron": "borrow فيها /bɑr/.",
+   "grammar": "I'd rather + ماضي.",
+   "usage": "طلب واضح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Please don't hesitate to ask if anything is unclear.",
+   "ar": "لو في حاجة مش واضحة اسأل على طول.",
+   "ipa": "/pliz doʊnt ˈhɛzɪteɪt tə æsk ɪf ˈɛniθɪŋ ɪz ʌnˈklɪr/",
+   "pron": "hesitate التشديد على hes.",
+   "grammar": "if + جملة.",
+   "usage": "نهاية إيميل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I'm grateful for everything you've done.",
+   "ar": "أنا ممتن لكل حاجة عملتها.",
+   "ipa": "/aɪm ˈgreɪtfəl fər ˈɛvriθɪŋ juv dʌn/",
+   "pron": "grateful التشديد على grate.",
+   "grammar": "grateful for + اسم.",
+   "usage": "شكر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Would you mind if I left this with you?",
+   "ar": "تزعل لو سبت ده معاك؟",
+   "ipa": "/wʊd ju maɪnd ɪf aɪ lɛft ðɪs wɪð ju/",
+   "pron": "left فيها /ɛ/.",
+   "grammar": "Would you mind if + ماضي.",
+   "usage": "تسليم حاجة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I'm sorry, I didn't mean to interrupt.",
+   "ar": "آسف، مقصدتش أقطع كلامك.",
+   "ipa": "/aɪm ˈsɔri aɪ ˈdɪdənt min tə ˌɪntəˈrʌpt/",
+   "pron": "interrupt التشديد على rupt.",
+   "grammar": "mean to + مصدر.",
+   "usage": "لما تقطع حد.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "That's very kind, but I couldn't possibly accept.",
+   "ar": "ده لطف كبير، بس مش ممكن أقبل.",
+   "ipa": "/ðæts ˈvɛri kaɪnd bʌt aɪ ˈkʊdənt ˈpɑsəbli əkˈsɛpt/",
+   "pron": "possibly التشديد على pos.",
+   "grammar": "couldn't possibly.",
+   "usage": "رفض لطف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Thanks for making the effort to come.",
+   "ar": "شكراً إنك تعبت وجيت.",
+   "ipa": "/θæŋks fər ˈmeɪkɪŋ ði ˈɛfərt tə kʌm/",
+   "pron": "effort فيها /ɛf/.",
+   "grammar": "thank for + فعل + ing.",
+   "usage": "بعد حضور.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I'll let you get back to what you were doing.",
+   "ar": "هسيبك تكمل اللي كنت بتعمله.",
+   "ipa": "/aɪl lɛt ju gɛt bæk tə wʌt ju wər ˈduɪŋ/",
+   "pron": "doing فيها /du/.",
+   "grammar": "let someone + مصدر.",
+   "usage": "نهاية كلام.",
+   "level": "B2"
+  }
+ ]
+}

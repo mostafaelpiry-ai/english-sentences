@@ -23598,5 +23598,405 @@
   "id": "email-194",
   "topic": "email",
   "text": "All the best, and thank you again."
+ },
+ {
+  "id": "polite-151",
+  "topic": "polite",
+  "text": "I wonder if you could help me with something."
+ },
+ {
+  "id": "polite-152",
+  "topic": "polite",
+  "text": "Would you be so kind as to keep it brief?"
+ },
+ {
+  "id": "polite-153",
+  "topic": "polite",
+  "text": "I hope this doesn't come across the wrong way."
+ },
+ {
+  "id": "polite-154",
+  "topic": "polite",
+  "text": "Forgive me for asking, but is that accurate?"
+ },
+ {
+  "id": "polite-155",
+  "topic": "polite",
+  "text": "I'd be most grateful if you could reconsider."
+ },
+ {
+  "id": "polite-156",
+  "topic": "polite",
+  "text": "Might I suggest a slightly different approach?"
+ },
+ {
+  "id": "polite-157",
+  "topic": "polite",
+  "text": "I'm afraid I must insist on this point."
+ },
+ {
+  "id": "polite-158",
+  "topic": "polite",
+  "text": "Would it be too much to ask for an extension?"
+ },
+ {
+  "id": "polite-159",
+  "topic": "polite",
+  "text": "Please accept my sincere apologies for the mix-up."
+ },
+ {
+  "id": "polite-160",
+  "topic": "polite",
+  "text": "I trust you'll understand my position."
+ },
+ {
+  "id": "polite-161",
+  "topic": "polite",
+  "text": "If I might make one small observation."
+ },
+ {
+  "id": "polite-162",
+  "topic": "polite",
+  "text": "I'd rather you didn't share that just yet."
+ },
+ {
+  "id": "polite-163",
+  "topic": "polite",
+  "text": "Would you mind terribly giving us a little more time?"
+ },
+ {
+  "id": "polite-164",
+  "topic": "polite",
+  "text": "I don't wish to be difficult, but I can't agree."
+ },
+ {
+  "id": "polite-165",
+  "topic": "polite",
+  "text": "Thank you for bringing this to my attention."
+ },
+ {
+  "id": "polite-166",
+  "topic": "polite",
+  "text": "I'd be grateful for a prompt reply."
+ },
+ {
+  "id": "polite-167",
+  "topic": "polite",
+  "text": "Kindly refrain from discussing this with others."
+ },
+ {
+  "id": "polite-168",
+  "topic": "polite",
+  "text": "I would have thought a discount was fair."
+ },
+ {
+  "id": "polite-169",
+  "topic": "polite",
+  "text": "Might we agree to disagree on this one?"
+ },
+ {
+  "id": "polite-170",
+  "topic": "polite",
+  "text": "I appreciate your flexibility on the timing."
+ },
+ {
+  "id": "polite-171",
+  "topic": "polite",
+  "text": "Please don't feel obliged to answer straight away."
+ },
+ {
+  "id": "polite-172",
+  "topic": "polite",
+  "text": "I'd rather we kept this between the two of us."
+ },
+ {
+  "id": "polite-173",
+  "topic": "polite",
+  "text": "Would it inconvenience you if we moved it to Monday?"
+ },
+ {
+  "id": "polite-174",
+  "topic": "polite",
+  "text": "I must apologise for the short notice."
+ },
+ {
+  "id": "polite-175",
+  "topic": "polite",
+  "text": "I'd like to think we've been reasonable."
+ },
+ {
+  "id": "polite-176",
+  "topic": "polite",
+  "text": "May I ask what led to that decision?"
+ },
+ {
+  "id": "polite-177",
+  "topic": "polite",
+  "text": "I'm not in a position to agree to that today."
+ },
+ {
+  "id": "polite-178",
+  "topic": "polite",
+  "text": "Should you need anything else, please let me know."
+ },
+ {
+  "id": "polite-179",
+  "topic": "polite",
+  "text": "It would be helpful to have your thoughts by Friday."
+ },
+ {
+  "id": "polite-180",
+  "topic": "polite",
+  "text": "I'd rather be direct than leave things unclear."
+ },
+ {
+  "id": "polite-181",
+  "topic": "polite",
+  "text": "I do hope you'll forgive the inconvenience."
+ },
+ {
+  "id": "polite-182",
+  "topic": "polite",
+  "text": "Could I trouble you to send it once more?"
+ },
+ {
+  "id": "polite-183",
+  "topic": "polite",
+  "text": "I'd appreciate it if we could keep to the agenda."
+ },
+ {
+  "id": "polite-184",
+  "topic": "polite",
+  "text": "That's very generous of you, thank you."
+ },
+ {
+  "id": "polite-185",
+  "topic": "polite",
+  "text": "Would you kindly confirm by return email?"
+ },
+ {
+  "id": "polite-186",
+  "topic": "polite",
+  "text": "I trust the matter is now closed."
+ },
+ {
+  "id": "polite-187",
+  "topic": "polite",
+  "text": "If I've understood correctly, the deadline is Friday."
+ },
+ {
+  "id": "polite-188",
+  "topic": "polite",
+  "text": "I'd be glad to discuss this further at your convenience."
+ },
+ {
+  "id": "polite-189",
+  "topic": "polite",
+  "text": "Please don't hesitate to correct me if I'm wrong."
+ },
+ {
+  "id": "polite-190",
+  "topic": "polite",
+  "text": "Thank you for your patience and understanding."
+ },
+ {
+  "id": "airport-147",
+  "topic": "airport",
+  "text": "I'd rather arrive early than risk missing the flight."
+ },
+ {
+  "id": "airport-148",
+  "topic": "airport",
+  "text": "Has the gate changed since we checked in?"
+ },
+ {
+  "id": "airport-149",
+  "topic": "airport",
+  "text": "My luggage hasn't arrived with the flight."
+ },
+ {
+  "id": "airport-150",
+  "topic": "airport",
+  "text": "Could you check whether the flight is delayed?"
+ },
+ {
+  "id": "airport-151",
+  "topic": "airport",
+  "text": "I've been waiting at the carousel for half an hour."
+ },
+ {
+  "id": "airport-152",
+  "topic": "airport",
+  "text": "Would it be possible to sit together?"
+ },
+ {
+  "id": "airport-153",
+  "topic": "airport",
+  "text": "I'd like to report a missing bag."
+ },
+ {
+  "id": "airport-154",
+  "topic": "airport",
+  "text": "How long is the connection in Istanbul?"
+ },
+ {
+  "id": "airport-155",
+  "topic": "airport",
+  "text": "The boarding pass says we board at four."
+ },
+ {
+  "id": "airport-156",
+  "topic": "airport",
+  "text": "Is there a shuttle between the terminals?"
+ },
+ {
+  "id": "airport-157",
+  "topic": "airport",
+  "text": "I'd rather pay for extra baggage than leave things behind."
+ },
+ {
+  "id": "airport-158",
+  "topic": "airport",
+  "text": "Could you tell me where the transfer desk is?"
+ },
+ {
+  "id": "airport-159",
+  "topic": "airport",
+  "text": "We were rebooked onto the next available flight."
+ },
+ {
+  "id": "airport-160",
+  "topic": "airport",
+  "text": "The security queue was longer than expected."
+ },
+ {
+  "id": "airport-161",
+  "topic": "airport",
+  "text": "Do I need to collect my bags and check in again?"
+ },
+ {
+  "id": "airport-162",
+  "topic": "airport",
+  "text": "The flight was overbooked, so they offered a voucher."
+ },
+ {
+  "id": "airport-163",
+  "topic": "airport",
+  "text": "Could we get seats near the emergency exit?"
+ },
+ {
+  "id": "airport-164",
+  "topic": "airport",
+  "text": "I've checked in online, so I only need to drop my bag."
+ },
+ {
+  "id": "airport-165",
+  "topic": "airport",
+  "text": "Is the lounge open to all passengers?"
+ },
+ {
+  "id": "airport-166",
+  "topic": "airport",
+  "text": "They announced a gate change ten minutes before boarding."
+ },
+ {
+  "id": "airport-167",
+  "topic": "airport",
+  "text": "I'd like to change my return date, if that's possible."
+ },
+ {
+  "id": "airport-168",
+  "topic": "airport",
+  "text": "Could you confirm the baggage allowance for this fare?"
+ },
+ {
+  "id": "airport-169",
+  "topic": "airport",
+  "text": "The passport control took almost an hour."
+ },
+ {
+  "id": "airport-170",
+  "topic": "airport",
+  "text": "I was asked to open my suitcase at security."
+ },
+ {
+  "id": "airport-171",
+  "topic": "airport",
+  "text": "Is it worth upgrading to extra legroom?"
+ },
+ {
+  "id": "airport-172",
+  "topic": "airport",
+  "text": "We had to run to catch the connection."
+ },
+ {
+  "id": "airport-173",
+  "topic": "airport",
+  "text": "Could you page my travelling companion, please?"
+ },
+ {
+  "id": "airport-174",
+  "topic": "airport",
+  "text": "The airline has offered to put us in a hotel overnight."
+ },
+ {
+  "id": "airport-175",
+  "topic": "airport",
+  "text": "I'd rather take a later flight than a different airline."
+ },
+ {
+  "id": "airport-176",
+  "topic": "airport",
+  "text": "Do you know if there's a pharmacy past security?"
+ },
+ {
+  "id": "airport-177",
+  "topic": "airport",
+  "text": "My seat was changed without anyone telling me."
+ },
+ {
+  "id": "airport-178",
+  "topic": "airport",
+  "text": "Could I have a receipt for the excess baggage?"
+ },
+ {
+  "id": "airport-179",
+  "topic": "airport",
+  "text": "The plane was held on the runway for forty minutes."
+ },
+ {
+  "id": "airport-180",
+  "topic": "airport",
+  "text": "I've never had a bag lost in twenty years of flying."
+ },
+ {
+  "id": "airport-181",
+  "topic": "airport",
+  "text": "Would you mind watching my bags for a moment?"
+ },
+ {
+  "id": "airport-182",
+  "topic": "airport",
+  "text": "Is there a direct train from the airport to the city?"
+ },
+ {
+  "id": "airport-183",
+  "topic": "airport",
+  "text": "I'd appreciate a window seat if one is free."
+ },
+ {
+  "id": "airport-184",
+  "topic": "airport",
+  "text": "The announcement was hard to hear from this side."
+ },
+ {
+  "id": "airport-185",
+  "topic": "airport",
+  "text": "Thanks for helping me sort out the paperwork."
+ },
+ {
+  "id": "airport-186",
+  "topic": "airport",
+  "text": "We finally boarded two hours late."
  }
 ]

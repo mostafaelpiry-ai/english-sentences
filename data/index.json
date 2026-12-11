@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4720,
+  "total": 4800,
   "topics": [
     {
       "id": "greetings",
@@ -36,11 +36,12 @@
       "titleEn": "Polite requests and thanks",
       "icon": "🙏",
       "file": "data/polite.json",
-      "count": 150,
+      "count": 190,
       "levels": {
         "A1": 66,
         "A2": 44,
-        "B1": 40
+        "B1": 40,
+        "B2": 40
       }
     },
     {
@@ -231,11 +232,12 @@
       "titleEn": "At the airport",
       "icon": "🛫",
       "file": "data/airport.json",
-      "count": 146,
+      "count": 186,
       "levels": {
         "A2": 41,
         "A1": 40,
-        "B1": 65
+        "B1": 65,
+        "B2": 40
       }
     },
     {

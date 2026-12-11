@@ -1502,6 +1502,406 @@
       "grammar": "do للتأكيد.",
       "usage": "آخر كلام.",
       "level": "B1"
+    },
+    {
+      "id": "polite-151",
+      "en": "I wonder if you could help me with something.",
+      "ar": "كنت بأتساءل لو ينفع تساعدني في حاجة.",
+      "ipa": "/aɪ ˈwʌndər ɪf ju kʊd hɛlp mi wɪð ˈsʌmθɪŋ/",
+      "pron": "wonder فيها /wʌn/.",
+      "grammar": "I wonder if + could.",
+      "usage": "طلب مؤدب.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-152",
+      "en": "Would you be so kind as to keep it brief?",
+      "ar": "لو تكرمت تختصر؟",
+      "ipa": "/wʊd ju bi soʊ kaɪnd əz tə kip ɪt brif/",
+      "pron": "brief فيها /brif/.",
+      "grammar": "would you be so kind as to.",
+      "usage": "اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-153",
+      "en": "I hope this doesn't come across the wrong way.",
+      "ar": "أتمنى الكلام ده مايتفهمش غلط.",
+      "ipa": "/aɪ hoʊp ðɪs ˈdʌzənt kʌm əˈkrɔs ðə rɔŋ weɪ/",
+      "pron": "across فيها /krɔs/.",
+      "grammar": "come across = يوصل الانطباع.",
+      "usage": "قبل ملاحظة.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-154",
+      "en": "Forgive me for asking, but is that accurate?",
+      "ar": "سامحني على السؤال، بس ده مظبوط؟",
+      "ipa": "/fərˈgɪv mi fər ˈæskɪŋ bʌt ɪz ðæt ˈækyərət/",
+      "pron": "accurate التشديد على ac.",
+      "grammar": "Forgive me for + فعل + ing.",
+      "usage": "تحقق مؤدب.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-155",
+      "en": "I'd be most grateful if you could reconsider.",
+      "ar": "أكون ممتن جداً لو راجعت القرار.",
+      "ipa": "/aɪd bi moʊst ˈgreɪtfəl ɪf ju kʊd ˌrikənˈsɪdər/",
+      "pron": "reconsider التشديد على sid.",
+      "grammar": "I'd be grateful if + could.",
+      "usage": "طلب مراجعة.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-156",
+      "en": "Might I suggest a slightly different approach?",
+      "ar": "ينفع أقترح طريقة مختلفة شوية؟",
+      "ipa": "/maɪt aɪ səˈdʒɛst ə ˈslaɪtli ˈdɪfərənt əˈproʊtʃ/",
+      "pron": "approach فيها /proʊtʃ/.",
+      "grammar": "Might I + مصدر (رسمي جداً).",
+      "usage": "في اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-157",
+      "en": "I'm afraid I must insist on this point.",
+      "ar": "للأسف لازم أصر على النقطة دي.",
+      "ipa": "/aɪm əˈfreɪd aɪ mʌst ɪnˈsɪst ɑn ðɪs pɔɪnt/",
+      "pron": "insist التشديد على sist.",
+      "grammar": "insist on + اسم.",
+      "usage": "تفاوض.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-158",
+      "en": "Would it be too much to ask for an extension?",
+      "ar": "هيبقى طلب كبير لو طلبت مهلة؟",
+      "ipa": "/wʊd ɪt bi tu mʌtʃ tə æsk fər ən ɪkˈstɛnʃən/",
+      "pron": "extension التشديد على ten.",
+      "grammar": "Would it be too much to ask.",
+      "usage": "طلب مهلة.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-159",
+      "en": "Please accept my sincere apologies for the mix-up.",
+      "ar": "من فضلك اقبل اعتذاري الصادق على اللبس.",
+      "ipa": "/pliz əkˈsɛpt maɪ sɪnˈsɪr əˈpɑlədʒiz fər ðə ˈmɪksʌp/",
+      "pron": "sincere التشديد على cere.",
+      "grammar": "apologies for + اسم.",
+      "usage": "اعتذار رسمي.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-160",
+      "en": "I trust you'll understand my position.",
+      "ar": "أثق إنك هتفهم موقفي.",
+      "ipa": "/aɪ trʌst jul ˌʌndərˈstænd maɪ pəˈzɪʃən/",
+      "pron": "trust فيها /trʌst/.",
+      "grammar": "will للاحتمال المؤكد.",
+      "usage": "تفاوض.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-161",
+      "en": "If I might make one small observation.",
+      "ar": "لو ينفع أقول ملاحظة صغيرة.",
+      "ipa": "/ɪf aɪ maɪt meɪk wʌn smɔl ˌɑbzərˈveɪʃən/",
+      "pron": "observation التشديد على va.",
+      "grammar": "If I might + مصدر.",
+      "usage": "في اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-162",
+      "en": "I'd rather you didn't share that just yet.",
+      "ar": "أفضل إنك ماتشاركش ده دلوقتي.",
+      "ipa": "/aɪd ˈræðər ju ˈdɪdənt ʃɛr ðæt dʒʌst yɛt/",
+      "pron": "share فيها /ʃɛr/.",
+      "grammar": "I'd rather you didn't.",
+      "usage": "طلب سرية.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-163",
+      "en": "Would you mind terribly giving us a little more time?",
+      "ar": "تزعل خالص لو ديتنا وقت شوية زيادة؟",
+      "ipa": "/wʊd ju maɪnd ˈtɛrəbli ˈgɪvɪŋ ʌs ə ˈlɪtəl mɔr taɪm/",
+      "pron": "terribly التشديد على ter.",
+      "grammar": "Would you mind + فعل + ing.",
+      "usage": "طلب مهلة.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-164",
+      "en": "I don't wish to be difficult, but I can't agree.",
+      "ar": "مش عايز أكون صعب، بس مش قادر أوافق.",
+      "ipa": "/aɪ doʊnt wɪʃ tə bi ˈdɪfɪkəlt bʌt aɪ kænt əˈgri/",
+      "pron": "difficult التشديد على dif.",
+      "grammar": "but للاستدراك.",
+      "usage": "اعتراض مؤدب.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-165",
+      "en": "Thank you for bringing this to my attention.",
+      "ar": "شكراً إنك نبهتني للموضوع ده.",
+      "ipa": "/θæŋk ju fər ˈbrɪŋɪŋ ðɪs tə maɪ əˈtɛnʃən/",
+      "pron": "attention التشديد على ten.",
+      "grammar": "bring to someone's attention.",
+      "usage": "بعد ملاحظة.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-166",
+      "en": "I'd be grateful for a prompt reply.",
+      "ar": "أكون شاكر لو الرد جه بسرعة.",
+      "ipa": "/aɪd bi ˈgreɪtfəl fər ə prɑmpt rɪˈplaɪ/",
+      "pron": "prompt فيها /prɑmpt/.",
+      "grammar": "grateful for + اسم.",
+      "usage": "إيميل رسمي.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-167",
+      "en": "Kindly refrain from discussing this with others.",
+      "ar": "برجاء الامتناع عن مناقشة ده مع حد تاني.",
+      "ipa": "/ˈkaɪndli rɪˈfreɪn frəm dɪˈskʌsɪŋ ðɪs wɪð ˈʌðərz/",
+      "pron": "refrain التشديد على frain.",
+      "grammar": "refrain from + فعل + ing.",
+      "usage": "طلب رسمي.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-168",
+      "en": "I would have thought a discount was fair.",
+      "ar": "كنت متوقع إن الخصم يكون عادل.",
+      "ipa": "/aɪ wʊd hæv θɔt ə ˈdɪskaʊnt wəz fɛr/",
+      "pron": "thought فيها /θɔt/.",
+      "grammar": "would have thought.",
+      "usage": "تفاوض.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-169",
+      "en": "Might we agree to disagree on this one?",
+      "ar": "ينفع نتفق إننا مختلفين في النقطة دي؟",
+      "ipa": "/maɪt wi əˈgri tə ˌdɪsəˈgri ɑn ðɪs wʌn/",
+      "pron": "disagree التشديد على gree.",
+      "grammar": "agree to disagree تعبير.",
+      "usage": "إنهاء خلاف.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-170",
+      "en": "I appreciate your flexibility on the timing.",
+      "ar": "شاكر مرونتك في التوقيت.",
+      "ipa": "/aɪ əˈpriʃieɪt jər ˌflɛksəˈbɪləti ɑn ðə ˈtaɪmɪŋ/",
+      "pron": "flexibility التشديد على bil.",
+      "grammar": "appreciate + اسم.",
+      "usage": "بعد اتفاق.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-171",
+      "en": "Please don't feel obliged to answer straight away.",
+      "ar": "متخلّيش نفسك مجبر ترد على طول.",
+      "ipa": "/pliz doʊnt fil əˈblaɪdʒd tə ˈænsər streɪt əˈweɪ/",
+      "pron": "obliged فيها /blaɪdʒd/.",
+      "grammar": "feel obliged to + مصدر.",
+      "usage": "طلب مريح.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-172",
+      "en": "I'd rather we kept this between the two of us.",
+      "ar": "أفضل نخلي الموضوع بيني وبينك.",
+      "ipa": "/aɪd ˈræðər wi kɛpt ðɪs bɪˈtwin ðə tu əv ʌs/",
+      "pron": "between فيها /twin/.",
+      "grammar": "I'd rather + ماضي.",
+      "usage": "طلب سرية.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-173",
+      "en": "Would it inconvenience you if we moved it to Monday?",
+      "ar": "هيعطلك لو نقلناها للاتنين؟",
+      "ipa": "/wʊd ɪt ˌɪnkənˈvinyəns ju ɪf wi muvd ɪt tə ˈmʌndeɪ/",
+      "pron": "inconvenience التشديد على ve.",
+      "grammar": "if + جملة.",
+      "usage": "تغيير موعد.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-174",
+      "en": "I must apologise for the short notice.",
+      "ar": "لازم أعتذر على الإشعار المتأخر.",
+      "ipa": "/aɪ mʌst əˈpɑlədʒaɪz fər ðə ʃɔrt ˈnoʊtɪs/",
+      "pron": "notice التشديد على no.",
+      "grammar": "apologise for + اسم.",
+      "usage": "اعتذار.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-175",
+      "en": "I'd like to think we've been reasonable.",
+      "ar": "أحب أفتكر إننا كنا منطقيين.",
+      "ipa": "/aɪd laɪk tə θɪŋk wiv bɪn ˈrizənəbəl/",
+      "pron": "reasonable التشديد على rea.",
+      "grammar": "present perfect بعد think.",
+      "usage": "تفاوض.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-176",
+      "en": "May I ask what led to that decision?",
+      "ar": "ينفع أسأل إيه اللي أدى للقرار ده؟",
+      "ipa": "/meɪ aɪ æsk wʌt lɛd tə ðæt dɪˈsɪʒən/",
+      "pron": "decision التشديد على ci.",
+      "grammar": "May I ask + جملة.",
+      "usage": "سؤال رسمي.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-177",
+      "en": "I'm not in a position to agree to that today.",
+      "ar": "مش في موقف يخليني أوافق على ده النهاردة.",
+      "ipa": "/aɪm nɑt ɪn ə pəˈzɪʃən tə əˈgri tə ðæt təˈdeɪ/",
+      "pron": "position التشديد على si.",
+      "grammar": "be in a position to + مصدر.",
+      "usage": "رفض مؤدب.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-178",
+      "en": "Should you need anything else, please let me know.",
+      "ar": "لو احتجت أي حاجة تانية قولي.",
+      "ipa": "/ʃʊd ju nid ˈɛniθɪŋ ɛls pliz lɛt mi noʊ/",
+      "pron": "should فيها /ʃʊd/.",
+      "grammar": "Should you = لو (رسمي).",
+      "usage": "نهاية إيميل.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-179",
+      "en": "It would be helpful to have your thoughts by Friday.",
+      "ar": "هيساعد لو عندي رأيك قبل الجمعة.",
+      "ipa": "/ɪt wʊd bi ˈhɛlpfəl tə hæv jər θɔts baɪ ˈfraɪdeɪ/",
+      "pron": "thoughts فيها /θɔts/.",
+      "grammar": "It would be helpful to + مصدر.",
+      "usage": "طلب رأي.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-180",
+      "en": "I'd rather be direct than leave things unclear.",
+      "ar": "أفضل أكون مباشر عن إني أسيب الحاجات مش واضحة.",
+      "ipa": "/aɪd ˈræðər bi dəˈrɛkt ðæn liv θɪŋz ʌnˈklɪr/",
+      "pron": "direct فيها /rɛkt/.",
+      "grammar": "rather ... than.",
+      "usage": "صراحة.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-181",
+      "en": "I do hope you'll forgive the inconvenience.",
+      "ar": "أتمنى بجد تسامحنا على الإزعاج.",
+      "ipa": "/aɪ du hoʊp jul fərˈgɪv ði ˌɪnkənˈvinyəns/",
+      "pron": "forgive التشديد على give.",
+      "grammar": "do للتأكيد.",
+      "usage": "اعتذار.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-182",
+      "en": "Could I trouble you to send it once more?",
+      "ar": "ينفع أزعجك وتبعتة تاني مرة؟",
+      "ipa": "/kʊd aɪ ˈtrʌbəl ju tə sɛnd ɪt wʌns mɔr/",
+      "pron": "trouble فيها /trʌb/.",
+      "grammar": "trouble someone to + مصدر.",
+      "usage": "طلب.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-183",
+      "en": "I'd appreciate it if we could keep to the agenda.",
+      "ar": "أكون شاكر لو التزمنا بجدول الأعمال.",
+      "ipa": "/aɪd əˈpriʃieɪt ɪt ɪf wi kʊd kip tə ði əˈdʒɛndə/",
+      "pron": "agenda التشديد على gen.",
+      "grammar": "keep to + اسم.",
+      "usage": "اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-184",
+      "en": "That's very generous of you, thank you.",
+      "ar": "ده كرم كبير منك، شكراً.",
+      "ipa": "/ðæts ˈvɛri ˈdʒɛnərəs əv ju θæŋk ju/",
+      "pron": "generous التشديد على gen.",
+      "grammar": "very + صفة + of you.",
+      "usage": "شكر.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-185",
+      "en": "Would you kindly confirm by return email?",
+      "ar": "لو تكرمت تأكد بالرد على الإيميل؟",
+      "ipa": "/wʊd ju ˈkaɪndli kənˈfɜrm baɪ rɪˈtɜrn ˈimeɪl/",
+      "pron": "confirm التشديد على firm.",
+      "grammar": "by + وسيلة.",
+      "usage": "إيميل رسمي.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-186",
+      "en": "I trust the matter is now closed.",
+      "ar": "أثق إن الموضوع خلص خلاص.",
+      "ipa": "/aɪ trʌst ðə ˈmætər ɪz naʊ kloʊzd/",
+      "pron": "matter فيها /mæt/.",
+      "grammar": "passive + now.",
+      "usage": "إغلاق موضوع.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-187",
+      "en": "If I've understood correctly, the deadline is Friday.",
+      "ar": "لو فهمت صح، الموعد النهائي الجمعة.",
+      "ipa": "/ɪf aɪv ˌʌndərˈstʊd kəˈrɛktli ðə ˈdɛdlaɪn ɪz ˈfraɪdeɪ/",
+      "pron": "understood التشديد على stood.",
+      "grammar": "If + present perfect.",
+      "usage": "تحقق.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-188",
+      "en": "I'd be glad to discuss this further at your convenience.",
+      "ar": "يسعدني نتكلم في ده أكتر في الوقت اللي يناسبك.",
+      "ipa": "/aɪd bi glæd tə dɪˈskʌs ðɪs ˈfɜrðər ət jər kənˈvinyəns/",
+      "pron": "convenience التشديد على ve.",
+      "grammar": "at your convenience.",
+      "usage": "نهاية إيميل.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-189",
+      "en": "Please don't hesitate to correct me if I'm wrong.",
+      "ar": "لو أنا غلطان صححلي على طول.",
+      "ipa": "/pliz doʊnt ˈhɛzɪteɪt tə kəˈrɛkt mi ɪf aɪm rɔŋ/",
+      "pron": "hesitate التشديد على hes.",
+      "grammar": "if + جملة.",
+      "usage": "تواضع.",
+      "level": "B2"
+    },
+    {
+      "id": "polite-190",
+      "en": "Thank you for your patience and understanding.",
+      "ar": "شكراً على صبرك وتفهمك.",
+      "ipa": "/θæŋk ju fər jər ˈpeɪʃəns ənd ˌʌndərˈstændɪŋ/",
+      "pron": "patience فيها /peɪ/.",
+      "grammar": "thank for + اسم.",
+      "usage": "بعد اعتذار.",
+      "level": "B2"
     }
   ]
 }
