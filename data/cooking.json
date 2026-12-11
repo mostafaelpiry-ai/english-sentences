@@ -1202,6 +1202,406 @@
       "grammar": "at home = في البيت.",
       "usage": "في الكلام عن يومك.",
       "level": "A1"
+    },
+    {
+      "id": "cooking-121",
+      "en": "Start by chopping the onions really small.",
+      "ar": "ابدأ بتقطيع البصل صغير خالص.",
+      "ipa": "/stɑrt baɪ ˈtʃɑpɪŋ ði ˈʌnyənz ˈrɪəli smɔl/",
+      "pron": "chopping فيها /tʃɑp/.",
+      "grammar": "by + فعل + ing = بطريقة.",
+      "usage": "أول خطوة في الوصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-122",
+      "en": "Let the water boil before you add the pasta.",
+      "ar": "سيب المية تغلي قبل ما تحط المكرونة.",
+      "ipa": "/lɛt ðə ˈwɔtər bɔɪl bɪˈfɔr ju æd ðə ˈpɑstə/",
+      "pron": "boil فيها /bɔɪl/.",
+      "grammar": "let + مفعول + مصدر.",
+      "usage": "وصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-123",
+      "en": "I usually cook enough for two days.",
+      "ar": "أنا عادة بطبخ كفاية ليومين.",
+      "ipa": "/aɪ ˈyuʒuəli kʊk ɪˈnʌf fər tu deɪz/",
+      "pron": "enough فيها /ɪˈnʌf/.",
+      "grammar": "enough for + مدة.",
+      "usage": "تنظيم الأكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-124",
+      "en": "Stir it slowly so it doesn't stick.",
+      "ar": "حركه بهدوء عشان مايلزقش.",
+      "ipa": "/stɜr ɪt ˈsloʊli soʊ ɪt ˈdʌzənt stɪk/",
+      "pron": "stir فيها /stɜr/.",
+      "grammar": "so + نتيجة.",
+      "usage": "أثناء الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-125",
+      "en": "How long should I leave it in the oven?",
+      "ar": "أسيبها في الفرن قد إيه؟",
+      "ipa": "/haʊ lɔŋ ʃʊd aɪ liv ɪt ɪn ði ˈʌvən/",
+      "pron": "oven فيها /ʌv/.",
+      "grammar": "How long + should I.",
+      "usage": "سؤال عن الوقت.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-126",
+      "en": "Add a little salt and taste it again.",
+      "ar": "حط شوية ملح ودوقه تاني.",
+      "ipa": "/æd ə ˈlɪtəl sɔlt ənd teɪst ɪt əˈgɛn/",
+      "pron": "salt فيها /ɔ/.",
+      "grammar": "and لربط خطوتين.",
+      "usage": "تظبيط الطعم.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-127",
+      "en": "The rice came out a bit dry this time.",
+      "ar": "الرز طلع ناشف شوية المرة دي.",
+      "ipa": "/ðə raɪs keɪm aʊt ə bɪt draɪ ðɪs taɪm/",
+      "pron": "rice فيها /aɪ/.",
+      "grammar": "come out = يطلع بالنتيجة.",
+      "usage": "تقييم الأكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-128",
+      "en": "I've never made bread before, is it difficult?",
+      "ar": "عمري ما عملت عيش، صعب؟",
+      "ipa": "/aɪv ˈnɛvər meɪd brɛd bɪˈfɔr ɪz ɪt ˈdɪfɪkəlt/",
+      "pron": "bread فيها /ɛ/.",
+      "grammar": "never مع المضارع التام.",
+      "usage": "سؤال عن وصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-129",
+      "en": "Fry the garlic for a minute, then add the tomatoes.",
+      "ar": "شوح الثوم دقيقة، وبعدين حط الطماطم.",
+      "ipa": "/fraɪ ðə ˈgɑrlɪk fər ə ˈmɪnɪt ðɛn æd ðə təˈmeɪtoʊz/",
+      "pron": "garlic التشديد على gar.",
+      "grammar": "then لترتيب الخطوات.",
+      "usage": "وصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-130",
+      "en": "Cover the pan and lower the heat.",
+      "ar": "غطي الطاسة ووطّي النار.",
+      "ipa": "/ˈkʌvər ðə pæn ənd ˈloʊər ðə hit/",
+      "pron": "cover فيها /kʌv/.",
+      "grammar": "أمرين متتاليين بـ and.",
+      "usage": "أثناء الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-131",
+      "en": "Could you pass me the wooden spoon?",
+      "ar": "ممكن تديني المعلقة الخشب؟",
+      "ipa": "/kʊd ju pæs mi ðə ˈwʊdən spun/",
+      "pron": "wooden فيها /wʊd/.",
+      "grammar": "Could you + مصدر للطلب.",
+      "usage": "في المطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-132",
+      "en": "I forgot to buy the milk on the way home.",
+      "ar": "نسيت أشتري اللبن وأنا راجع.",
+      "ipa": "/aɪ fərˈgɑt tə baɪ ðə mɪlk ɑn ðə weɪ hoʊm/",
+      "pron": "forgot التشديد على got.",
+      "grammar": "forget to + مصدر.",
+      "usage": "مشكلة صغيرة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-133",
+      "en": "This needs another ten minutes on the stove.",
+      "ar": "ده محتاج عشر دقايق كمان على البوتاجاز.",
+      "ipa": "/ðɪs nidz əˈnʌðər tɛn ˈmɪnɪts ɑn ðə stoʊv/",
+      "pron": "stove فيها /stoʊv/.",
+      "grammar": "another + وقت = وقت إضافي.",
+      "usage": "أثناء الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-134",
+      "en": "Do you want it spicy or mild?",
+      "ar": "تحبها حارة ولا هادية؟",
+      "ipa": "/du ju wɑnt ɪt ˈspaɪsi ɔr maɪld/",
+      "pron": "spicy فيها /spaɪ/.",
+      "grammar": "or في سؤال الاختيار.",
+      "usage": "قبل الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-135",
+      "en": "Cut the chicken into cubes before you marinate it.",
+      "ar": "قطع الفراخ مكعبات قبل ما تتبلها.",
+      "ipa": "/kʌt ðə ˈtʃɪkɪn ˈɪntu kyubz bɪˈfɔr ju ˈmɛrəneɪt ɪt/",
+      "pron": "marinate التشديد على mar.",
+      "grammar": "before + جملة.",
+      "usage": "تحضير اللحمة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-136",
+      "en": "I prefer to grill it instead of frying.",
+      "ar": "أفضل أشويها بدل ما أقليها.",
+      "ipa": "/aɪ prɪˈfɜr tə grɪl ɪt ɪnˈstɛd əv ˈfraɪɪŋ/",
+      "pron": "grill فيها /grɪl/.",
+      "grammar": "instead of + فعل + ing.",
+      "usage": "اختيار طريقة الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-137",
+      "en": "We're out of flour, can I use something else?",
+      "ar": "الدقيق خلص، ينفع أستخدم حاجة تانية؟",
+      "ipa": "/wɪr aʊt əv flaʊər kæn aɪ yuz ˈsʌmθɪŋ ɛls/",
+      "pron": "flour فيها /aʊ/.",
+      "grammar": "be out of = خلص عنده.",
+      "usage": "نقص مكوّن.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-138",
+      "en": "Mix the eggs and sugar until they're smooth.",
+      "ar": "اخفق البيض والسكر لحد ما يبقوا ناعمين.",
+      "ipa": "/mɪks ði ɛgz ənd ˈʃʊgər ənˈtɪl ðɛr smuð/",
+      "pron": "smooth فيها /smuð/.",
+      "grammar": "until + جملة.",
+      "usage": "في الحلويات.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-139",
+      "en": "Leave the dough to rest for an hour.",
+      "ar": "سيب العجين يرتاح ساعة.",
+      "ipa": "/liv ðə doʊ tə rɛst fər ən ˈaʊər/",
+      "pron": "dough فيها /doʊ/.",
+      "grammar": "leave + مفعول + مصدر.",
+      "usage": "في العجين.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-140",
+      "en": "The sauce tastes better the next day.",
+      "ar": "الصوص طعمه أحلى تاني يوم.",
+      "ipa": "/ðə sɔs teɪsts ˈbɛtər ðə nɛkst deɪ/",
+      "pron": "sauce فيها /sɔs/.",
+      "grammar": "comparative + the next day.",
+      "usage": "كلام عن الأكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-141",
+      "en": "I burned the first batch, so I started again.",
+      "ar": "حرقت أول دفعة، فبدأت من الأول.",
+      "ipa": "/aɪ bɜrnd ðə fɜrst bætʃ soʊ aɪ ˈstɑrtɪd əˈgɛn/",
+      "pron": "burned فيها /bɜrn/.",
+      "grammar": "so + نتيجة.",
+      "usage": "حكاية من المطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-142",
+      "en": "Wash the vegetables well before you cut them.",
+      "ar": "اغسل الخضار كويس قبل ما تقطعه.",
+      "ipa": "/wɑʃ ðə ˈvɛdʒtəbəlz wɛl bɪˈfɔr ju kʌt ðɛm/",
+      "pron": "vegetables فيها /vɛdʒ/.",
+      "grammar": "before + جملة.",
+      "usage": "تحضير الأكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-143",
+      "en": "Put the leftovers in the fridge tonight.",
+      "ar": "حط البواقي في التلاجة الليلة.",
+      "ipa": "/pʊt ðə ˈlɛftoʊvərz ɪn ðə frɪdʒ təˈnaɪt/",
+      "pron": "leftovers التشديد على left.",
+      "grammar": "in the fridge = في التلاجة.",
+      "usage": "بعد الأكل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-144",
+      "en": "How much oil should I put in the pan?",
+      "ar": "أحط زيت قد إيه في الطاسة؟",
+      "ipa": "/haʊ mʌtʃ ɔɪl ʃʊd aɪ pʊt ɪn ðə pæn/",
+      "pron": "oil فيها /ɔɪl/.",
+      "grammar": "How much + اسم غير معدود.",
+      "usage": "سؤال عن المقدار.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-145",
+      "en": "Let me look up a recipe on my phone.",
+      "ar": "خليني أدور على وصفة على تليفوني.",
+      "ipa": "/lɛt mi lʊk ʌp ə ˈrɛsəpi ɑn maɪ foʊn/",
+      "pron": "recipe التشديد على res.",
+      "grammar": "look up = يدور على معلومة.",
+      "usage": "قبل الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-146",
+      "en": "Serve it hot with bread on the side.",
+      "ar": "قدمها سخنة مع عيش جانبها.",
+      "ipa": "/sɜrv ɪt hɑt wɪð brɛd ɑn ðə saɪd/",
+      "pron": "serve فيها /sɜrv/.",
+      "grammar": "on the side = على الجنب.",
+      "usage": "عند التقديم.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-147",
+      "en": "I've doubled the recipe because we have guests.",
+      "ar": "ضاعفت الوصفة عشان عندنا ضيوف.",
+      "ipa": "/aɪv ˈdʌbəld ðə ˈrɛsəpi bɪˈkɔz wi hæv gɛsts/",
+      "pron": "doubled فيها /dʌb/.",
+      "grammar": "present perfect + because.",
+      "usage": "عزومة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-148",
+      "en": "Peel the potatoes, then boil them for twenty minutes.",
+      "ar": "قشر البطاطس وبعدين اسلقها عشرين دقيقة.",
+      "ipa": "/pil ðə pəˈteɪtoʊz ðɛn bɔɪl ðɛm fər ˈtwɛnti ˈmɪnɪts/",
+      "pron": "peel فيها /pi/.",
+      "grammar": "then لترتيب الخطوات.",
+      "usage": "وصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-149",
+      "en": "Taste it and tell me if it needs more salt.",
+      "ar": "دوقه وقولي لو محتاج ملح أكتر.",
+      "ipa": "/teɪst ɪt ənd tɛl mi ɪf ɪt nidz mɔr sɔlt/",
+      "pron": "taste فيها /teɪst/.",
+      "grammar": "if + جملة.",
+      "usage": "في المطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-150",
+      "en": "It's easier to bake it in a small tin.",
+      "ar": "أسهل إنك تعجنها في صينية صغيرة.",
+      "ipa": "/ɪts ˈiziər tə beɪk ɪt ɪn ə smɔl tɪn/",
+      "pron": "bake فيها /beɪk/.",
+      "grammar": "It's easier to + مصدر.",
+      "usage": "نصيحة في الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-151",
+      "en": "I'll prepare the salad while you finish the meat.",
+      "ar": "هجهز السلطة وانت تخلص اللحمة.",
+      "ipa": "/aɪl prɪˈpɛr ðə ˈsæləd waɪl ju ˈfɪnɪʃ ðə mit/",
+      "pron": "salad فيها /sæl/.",
+      "grammar": "while + جملة.",
+      "usage": "تقسيم الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-152",
+      "en": "Don't open the oven door too often.",
+      "ar": "مفتحش باب الفرن كتير.",
+      "ipa": "/doʊnt ˈoʊpən ði ˈʌvən dɔr tu ˈɔfən/",
+      "pron": "often فيها /ɔf/.",
+      "grammar": "Don't + مصدر للنهي.",
+      "usage": "نصيحة في الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-153",
+      "en": "Something smells delicious in this kitchen.",
+      "ar": "في ريحة حلوة أوي في المطبخ ده.",
+      "ipa": "/ˈsʌmθɪŋ smɛlz dɪˈlɪʃəs ɪn ðɪs ˈkɪtʃɪn/",
+      "pron": "delicious التشديد على li.",
+      "grammar": "smell + صفة.",
+      "usage": "أثناء الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-154",
+      "en": "We should use up the vegetables before they go bad.",
+      "ar": "لازم نخلص الخضار قبل ما يبوظ.",
+      "ipa": "/wi ʃʊd yuz ʌp ðə ˈvɛdʒtəbəlz bɪˈfɔr ðeɪ goʊ bæd/",
+      "pron": "use up فيها /yuz/.",
+      "grammar": "before + جملة.",
+      "usage": "تقليل الهدر.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-155",
+      "en": "My mother taught me this recipe years ago.",
+      "ar": "أمي علمتني الوصفة دي من سنين.",
+      "ipa": "/maɪ ˈmʌðər tɔt mi ðɪs ˈrɛsəpi yɪrz əˈgoʊ/",
+      "pron": "taught فيها /tɔt/.",
+      "grammar": "ago مع الماضي.",
+      "usage": "حكاية عائلية.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-156",
+      "en": "Chop everything before you turn on the heat.",
+      "ar": "قطع كل حاجة قبل ما تشعل النار.",
+      "ipa": "/tʃɑp ˈɛvriθɪŋ bɪˈfɔr ju tɜrn ɑn ðə hit/",
+      "pron": "chop فيها /tʃɑp/.",
+      "grammar": "before + جملة.",
+      "usage": "تحضير مسبق.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-157",
+      "en": "The soup needs a bit more time to thicken.",
+      "ar": "الشوربة محتاجة وقت أكتر شوية تتخن.",
+      "ipa": "/ðə sup nidz ə bɪt mɔr taɪm tə ˈθɪkən/",
+      "pron": "thicken فيها /θɪk/.",
+      "grammar": "need + وقت + to + مصدر.",
+      "usage": "أثناء الطبخ.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-158",
+      "en": "I only cook at weekends these days.",
+      "ar": "الأيام دي بطبخ في الويك إند بس.",
+      "ipa": "/aɪ ˈoʊnli kʊk ət ˈwikɛndz ðiz deɪz/",
+      "pron": "weekends التشديد على week.",
+      "grammar": "only قبل الفعل.",
+      "usage": "كلام عن الروتين.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-159",
+      "en": "Put a lid on it and let it simmer.",
+      "ar": "حط غطا وسيبه يسوى على نار هادية.",
+      "ipa": "/pʊt ə lɪd ɑn ɪt ənd lɛt ɪt ˈsɪmər/",
+      "pron": "lid فيها /ɪ/.",
+      "grammar": "let + مفعول + مصدر.",
+      "usage": "وصفة.",
+      "level": "B1"
+    },
+    {
+      "id": "cooking-160",
+      "en": "It came out much better than I expected.",
+      "ar": "طلع أحلى بكتير من اللي توقعته.",
+      "ipa": "/ɪt keɪm aʊt mʌtʃ ˈbɛtər ðæn aɪ ɪkˈspɛktɪd/",
+      "pron": "expected آخرها /ɪd/.",
+      "grammar": "much better than.",
+      "usage": "بعد الأكل.",
+      "level": "B1"
     }
   ]
 }

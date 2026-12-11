@@ -18333,5 +18333,405 @@
   "id": "social-160",
   "topic": "social",
   "text": "Let me know when you get home safely."
+ },
+ {
+  "id": "technology-121",
+  "topic": "technology",
+  "text": "My phone battery dies before the end of the day."
+ },
+ {
+  "id": "technology-122",
+  "topic": "technology",
+  "text": "The app keeps crashing when I open the camera."
+ },
+ {
+  "id": "technology-123",
+  "topic": "technology",
+  "text": "Have you tried switching it off and on again?"
+ },
+ {
+  "id": "technology-124",
+  "topic": "technology",
+  "text": "I can't connect to the wifi in this room."
+ },
+ {
+  "id": "technology-125",
+  "topic": "technology",
+  "text": "The update took almost an hour to download."
+ },
+ {
+  "id": "technology-126",
+  "topic": "technology",
+  "text": "I've backed up all my photos to the cloud."
+ },
+ {
+  "id": "technology-127",
+  "topic": "technology",
+  "text": "Could you help me set up a new account?"
+ },
+ {
+  "id": "technology-128",
+  "topic": "technology",
+  "text": "My laptop is getting slower every month."
+ },
+ {
+  "id": "technology-129",
+  "topic": "technology",
+  "text": "Make sure you use a strong password."
+ },
+ {
+  "id": "technology-130",
+  "topic": "technology",
+  "text": "Someone tried to log into my email last night."
+ },
+ {
+  "id": "technology-131",
+  "topic": "technology",
+  "text": "I turned on two-step verification for safety."
+ },
+ {
+  "id": "technology-132",
+  "topic": "technology",
+  "text": "The video call kept freezing during the meeting."
+ },
+ {
+  "id": "technology-133",
+  "topic": "technology",
+  "text": "Can you send the file through a link instead?"
+ },
+ {
+  "id": "technology-134",
+  "topic": "technology",
+  "text": "I've run out of storage on my phone."
+ },
+ {
+  "id": "technology-135",
+  "topic": "technology",
+  "text": "The screen cracked when I dropped it."
+ },
+ {
+  "id": "technology-136",
+  "topic": "technology",
+  "text": "How do I change the language in the settings?"
+ },
+ {
+  "id": "technology-137",
+  "topic": "technology",
+  "text": "I don't think that message went through."
+ },
+ {
+  "id": "technology-138",
+  "topic": "technology",
+  "text": "The charger only works if I hold it a certain way."
+ },
+ {
+  "id": "technology-139",
+  "topic": "technology",
+  "text": "You should clear the cache if it keeps loading."
+ },
+ {
+  "id": "technology-140",
+  "topic": "technology",
+  "text": "The website asks for a code sent by text."
+ },
+ {
+  "id": "technology-141",
+  "topic": "technology",
+  "text": "I've muted the group so it stops buzzing."
+ },
+ {
+  "id": "technology-142",
+  "topic": "technology",
+  "text": "Can you show me how to share the screen?"
+ },
+ {
+  "id": "technology-143",
+  "topic": "technology",
+  "text": "My headphones connect but there's no sound."
+ },
+ {
+  "id": "technology-144",
+  "topic": "technology",
+  "text": "The printer says it's offline again."
+ },
+ {
+  "id": "technology-145",
+  "topic": "technology",
+  "text": "I'd rather not share my location with that app."
+ },
+ {
+  "id": "technology-146",
+  "topic": "technology",
+  "text": "It takes ages to open on an old device."
+ },
+ {
+  "id": "technology-147",
+  "topic": "technology",
+  "text": "Do you know if this works without internet?"
+ },
+ {
+  "id": "technology-148",
+  "topic": "technology",
+  "text": "I've set an alarm so I don't forget to charge it."
+ },
+ {
+  "id": "technology-149",
+  "topic": "technology",
+  "text": "The photo is too blurry to read the text."
+ },
+ {
+  "id": "technology-150",
+  "topic": "technology",
+  "text": "There's a new version out, but I haven't installed it."
+ },
+ {
+  "id": "technology-151",
+  "topic": "technology",
+  "text": "The laptop overheats when I watch videos."
+ },
+ {
+  "id": "technology-152",
+  "topic": "technology",
+  "text": "I lost everything because I never saved it."
+ },
+ {
+  "id": "technology-153",
+  "topic": "technology",
+  "text": "Could you check whether the microphone is on?"
+ },
+ {
+  "id": "technology-154",
+  "topic": "technology",
+  "text": "The internet drops every evening around eight."
+ },
+ {
+  "id": "technology-155",
+  "topic": "technology",
+  "text": "I've uninstalled the app and installed it again."
+ },
+ {
+  "id": "technology-156",
+  "topic": "technology",
+  "text": "It says the password is wrong, but I'm sure it's right."
+ },
+ {
+  "id": "technology-157",
+  "topic": "technology",
+  "text": "Please don't click links from numbers you don't know."
+ },
+ {
+  "id": "technology-158",
+  "topic": "technology",
+  "text": "The data plan runs out after two weeks."
+ },
+ {
+  "id": "technology-159",
+  "topic": "technology",
+  "text": "I'll send it as a voice note, it's faster."
+ },
+ {
+  "id": "technology-160",
+  "topic": "technology",
+  "text": "The old laptop still works fine for writing."
+ },
+ {
+  "id": "cooking-121",
+  "topic": "cooking",
+  "text": "Start by chopping the onions really small."
+ },
+ {
+  "id": "cooking-122",
+  "topic": "cooking",
+  "text": "Let the water boil before you add the pasta."
+ },
+ {
+  "id": "cooking-123",
+  "topic": "cooking",
+  "text": "I usually cook enough for two days."
+ },
+ {
+  "id": "cooking-124",
+  "topic": "cooking",
+  "text": "Stir it slowly so it doesn't stick."
+ },
+ {
+  "id": "cooking-125",
+  "topic": "cooking",
+  "text": "How long should I leave it in the oven?"
+ },
+ {
+  "id": "cooking-126",
+  "topic": "cooking",
+  "text": "Add a little salt and taste it again."
+ },
+ {
+  "id": "cooking-127",
+  "topic": "cooking",
+  "text": "The rice came out a bit dry this time."
+ },
+ {
+  "id": "cooking-128",
+  "topic": "cooking",
+  "text": "I've never made bread before, is it difficult?"
+ },
+ {
+  "id": "cooking-129",
+  "topic": "cooking",
+  "text": "Fry the garlic for a minute, then add the tomatoes."
+ },
+ {
+  "id": "cooking-130",
+  "topic": "cooking",
+  "text": "Cover the pan and lower the heat."
+ },
+ {
+  "id": "cooking-131",
+  "topic": "cooking",
+  "text": "Could you pass me the wooden spoon?"
+ },
+ {
+  "id": "cooking-132",
+  "topic": "cooking",
+  "text": "I forgot to buy the milk on the way home."
+ },
+ {
+  "id": "cooking-133",
+  "topic": "cooking",
+  "text": "This needs another ten minutes on the stove."
+ },
+ {
+  "id": "cooking-134",
+  "topic": "cooking",
+  "text": "Do you want it spicy or mild?"
+ },
+ {
+  "id": "cooking-135",
+  "topic": "cooking",
+  "text": "Cut the chicken into cubes before you marinate it."
+ },
+ {
+  "id": "cooking-136",
+  "topic": "cooking",
+  "text": "I prefer to grill it instead of frying."
+ },
+ {
+  "id": "cooking-137",
+  "topic": "cooking",
+  "text": "We're out of flour, can I use something else?"
+ },
+ {
+  "id": "cooking-138",
+  "topic": "cooking",
+  "text": "Mix the eggs and sugar until they're smooth."
+ },
+ {
+  "id": "cooking-139",
+  "topic": "cooking",
+  "text": "Leave the dough to rest for an hour."
+ },
+ {
+  "id": "cooking-140",
+  "topic": "cooking",
+  "text": "The sauce tastes better the next day."
+ },
+ {
+  "id": "cooking-141",
+  "topic": "cooking",
+  "text": "I burned the first batch, so I started again."
+ },
+ {
+  "id": "cooking-142",
+  "topic": "cooking",
+  "text": "Wash the vegetables well before you cut them."
+ },
+ {
+  "id": "cooking-143",
+  "topic": "cooking",
+  "text": "Put the leftovers in the fridge tonight."
+ },
+ {
+  "id": "cooking-144",
+  "topic": "cooking",
+  "text": "How much oil should I put in the pan?"
+ },
+ {
+  "id": "cooking-145",
+  "topic": "cooking",
+  "text": "Let me look up a recipe on my phone."
+ },
+ {
+  "id": "cooking-146",
+  "topic": "cooking",
+  "text": "Serve it hot with bread on the side."
+ },
+ {
+  "id": "cooking-147",
+  "topic": "cooking",
+  "text": "I've doubled the recipe because we have guests."
+ },
+ {
+  "id": "cooking-148",
+  "topic": "cooking",
+  "text": "Peel the potatoes, then boil them for twenty minutes."
+ },
+ {
+  "id": "cooking-149",
+  "topic": "cooking",
+  "text": "Taste it and tell me if it needs more salt."
+ },
+ {
+  "id": "cooking-150",
+  "topic": "cooking",
+  "text": "It's easier to bake it in a small tin."
+ },
+ {
+  "id": "cooking-151",
+  "topic": "cooking",
+  "text": "I'll prepare the salad while you finish the meat."
+ },
+ {
+  "id": "cooking-152",
+  "topic": "cooking",
+  "text": "Don't open the oven door too often."
+ },
+ {
+  "id": "cooking-153",
+  "topic": "cooking",
+  "text": "Something smells delicious in this kitchen."
+ },
+ {
+  "id": "cooking-154",
+  "topic": "cooking",
+  "text": "We should use up the vegetables before they go bad."
+ },
+ {
+  "id": "cooking-155",
+  "topic": "cooking",
+  "text": "My mother taught me this recipe years ago."
+ },
+ {
+  "id": "cooking-156",
+  "topic": "cooking",
+  "text": "Chop everything before you turn on the heat."
+ },
+ {
+  "id": "cooking-157",
+  "topic": "cooking",
+  "text": "The soup needs a bit more time to thicken."
+ },
+ {
+  "id": "cooking-158",
+  "topic": "cooking",
+  "text": "I only cook at weekends these days."
+ },
+ {
+  "id": "cooking-159",
+  "topic": "cooking",
+  "text": "Put a lid on it and let it simmer."
+ },
+ {
+  "id": "cooking-160",
+  "topic": "cooking",
+  "text": "It came out much better than I expected."
  }
 ]

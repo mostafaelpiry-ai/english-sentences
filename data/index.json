@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 3667,
+  "total": 3747,
   "topics": [
     {
       "id": "greetings",
@@ -299,10 +299,10 @@
       "titleEn": "Technology",
       "icon": "💻",
       "file": "data/technology.json",
-      "count": 120,
+      "count": 160,
       "levels": {
         "A2": 40,
-        "B1": 40,
+        "B1": 80,
         "A1": 40
       }
     },
@@ -312,10 +312,10 @@
       "titleEn": "Cooking",
       "icon": "🍳",
       "file": "data/cooking.json",
-      "count": 120,
+      "count": 160,
       "levels": {
         "A2": 40,
-        "B1": 40,
+        "B1": 80,
         "A1": 40
       }
     },
