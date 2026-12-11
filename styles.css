@@ -833,3 +833,22 @@ body.has-update main{padding-bottom:86px}
 @media (prefers-reduced-motion: reduce){
   .pron-char-img.talking{animation:none}
 }
+/* ---------- مسرح الشخصية: شخصية واحدة كبيرة في كل شاشة ---------- */
+.cast-hero{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:0 0 12px;margin:22px 0 14px;box-shadow:0 4px 0 var(--ledge)}
+.cast-stage{
+  position:relative;display:flex;align-items:flex-end;justify-content:center;
+  height:300px;margin:-20px 10px 0;padding:0 8px;
+  border:1px solid #2c4760;border-radius:18px;
+  background:linear-gradient(180deg,#22394f 0%,#17283a 70%);
+  overflow:visible;
+}
+.cast-stage-img{
+  width:160px;height:auto;max-height:298px;object-fit:contain;object-position:bottom;
+  position:relative;z-index:1;display:block;
+  filter:drop-shadow(0 8px 16px rgba(0,0,0,.45));
+}
+.cast-ground{
+  position:absolute;left:50%;bottom:8px;width:146px;height:22px;transform:translateX(-50%);
+  border-radius:50%;background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 72%);
+}
+.cast-cap{margin:10px 16px 0;font-size:14px;line-height:1.6;color:#A9BBCB;text-align:center}

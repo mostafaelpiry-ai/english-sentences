@@ -556,8 +556,8 @@ function renderHome() {
   const total = totalCount();
   const pct = total ? Math.round((learned / total) * 100) : 0;
   main.innerHTML = `
+    ${castStage('home', { caption: mascotLine() })}
     <div class="progress-card">
-      <div class="mascot-row cast-row">${castPhoto('home', 'cast-body')}<p class="mascot-line">${mascotLine()}</p></div>
       <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
       <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
       <p class="today-line">النهارده: <b id="dueN">${dueToday()}</b> مراجعة · <b id="newN">${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة</p>
@@ -678,7 +678,7 @@ async function renderTopic(id) {
     main.innerHTML = '<div class="empty"><span class="big">🔎</span>مفيش جمل بالمستوى ده في الموضوع ده.</div>';
     return;
   }
-  main.innerHTML = '<div id="sentList"></div>';
+  main.innerHTML = `${castStage(id)}<div id="sentList"></div>`;
   renderBatched($('#sentList'), list, s => sentenceCard(s, id));
 }
 
@@ -3671,6 +3671,16 @@ function castPhoto(topic, cls) {
   const photo = window.PhotoCast;
   return photo ? photo.charIMG(photo.forTopic(topic), cls) : '';
 }
+/* مسرح الشخصية: بانل كبير فيه الشخصية واقفة على ظل بيضاوي */
+function castStage(topic, opts) {
+  const o = opts || {};
+  const photo = window.PhotoCast;
+  if (!photo) return '';
+  const img = photo.charIMG(photo.forTopic(topic), 'cast-stage-img', { size: 168 });
+  if (!img) return '';
+  const cap = o.caption ? `<p class="cast-cap">${o.caption}</p>` : '';
+  return `<div class="cast-hero"><div class="cast-stage"><span class="cast-ground" aria-hidden="true"></span>${img}</div>${cap}</div>`;
+}
 let castCompanion = null;
 function companionTopic() {
   const [, view, id] = location.hash.split('/');
@@ -4234,6 +4244,7 @@ async function renderPractice() {
        <div class="sheet-actions"><button class="btn" id="nextPractice">${chNow ? (p.challenge.i + 1 >= p.challenge.ids.length ? 'شوف نتيجتك ›' : 'اللي بعدها ›') : 'اللي بعدها ›'}</button></div>`
     : '';
   main.innerHTML = `
+    ${castStage('practice')}
     ${chNow
       ? `<div class="ch-progress"><span>تحدي النهارده · سؤال ${p.challenge.i + 1} من ${p.challenge.ids.length}</span><span>${p.challenge.right} صح · ${p.challenge.wrong} غلط</span></div>
          <div class="bar gram-bar"><i style="width:${Math.round((p.challenge.i / p.challenge.ids.length) * 100)}%"></i></div>`

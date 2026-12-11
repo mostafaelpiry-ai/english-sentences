@@ -6,7 +6,7 @@
 
 /* الشخصيات المناسبة لموضوع الجملة أو الدرس */
 const roles = {
-  home: 'mia', teacher: 'hazem', review: 'leo', presenter: 'laila',
+  home: 'mia', teacher: 'hazem', review: 'leo', practice: 'leo', presenter: 'laila',
   greetings: 'salma', smalltalk: 'nagwa', polite: 'mei', travel: 'rami',
   airport: 'rami', hotel: 'rami', transport: 'rami', directions: 'rami',
   restaurant: 'zoe', cooking: 'fatma', shopping: 'tiago', market: 'fatma',
