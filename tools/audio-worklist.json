@@ -19998,5 +19998,405 @@
   "id": "directions-145",
   "topic": "directions",
   "text": "Thanks, you've been really helpful."
+ },
+ {
+  "id": "phone-125",
+  "topic": "phone",
+  "text": "I'm calling about a problem with my last bill."
+ },
+ {
+  "id": "phone-126",
+  "topic": "phone",
+  "text": "Could you speak up a little? I can barely hear you."
+ },
+ {
+  "id": "phone-127",
+  "topic": "phone",
+  "text": "The line keeps breaking up, could I call you back?"
+ },
+ {
+  "id": "phone-128",
+  "topic": "phone",
+  "text": "I think we got disconnected a minute ago."
+ },
+ {
+  "id": "phone-129",
+  "topic": "phone",
+  "text": "Could you put me through to the accounts team?"
+ },
+ {
+  "id": "phone-130",
+  "topic": "phone",
+  "text": "I've been on hold for over twenty minutes."
+ },
+ {
+  "id": "phone-131",
+  "topic": "phone",
+  "text": "Sorry, I didn't catch your name."
+ },
+ {
+  "id": "phone-132",
+  "topic": "phone",
+  "text": "Could you confirm that in writing, please?"
+ },
+ {
+  "id": "phone-133",
+  "topic": "phone",
+  "text": "My phone keeps dropping the call at the same spot."
+ },
+ {
+  "id": "phone-134",
+  "topic": "phone",
+  "text": "Is it cheaper to call you from a landline?"
+ },
+ {
+  "id": "phone-135",
+  "topic": "phone",
+  "text": "I'd like to change the number on my account."
+ },
+ {
+  "id": "phone-136",
+  "topic": "phone",
+  "text": "Could you text me the address instead?"
+ },
+ {
+  "id": "phone-137",
+  "topic": "phone",
+  "text": "There's a lot of background noise on your side."
+ },
+ {
+  "id": "phone-138",
+  "topic": "phone",
+  "text": "I'll send you a message so you have my number."
+ },
+ {
+  "id": "phone-139",
+  "topic": "phone",
+  "text": "Could you repeat the reference number slowly?"
+ },
+ {
+  "id": "phone-140",
+  "topic": "phone",
+  "text": "I was cut off before I could explain."
+ },
+ {
+  "id": "phone-141",
+  "topic": "phone",
+  "text": "Could you tell me how long the wait usually is?"
+ },
+ {
+  "id": "phone-142",
+  "topic": "phone",
+  "text": "I'd rather deal with this by email, if that's possible."
+ },
+ {
+  "id": "phone-143",
+  "topic": "phone",
+  "text": "The voicemail box was full, so I couldn't leave a message."
+ },
+ {
+  "id": "phone-144",
+  "topic": "phone",
+  "text": "Can you hear me now? Is it better?"
+ },
+ {
+  "id": "phone-145",
+  "topic": "phone",
+  "text": "I'm ringing to confirm tomorrow's appointment."
+ },
+ {
+  "id": "phone-146",
+  "topic": "phone",
+  "text": "Could you hold for a moment while I check?"
+ },
+ {
+  "id": "phone-147",
+  "topic": "phone",
+  "text": "The number I have for you seems to be out of date."
+ },
+ {
+  "id": "phone-148",
+  "topic": "phone",
+  "text": "I'd appreciate a call back before the end of the day."
+ },
+ {
+  "id": "phone-149",
+  "topic": "phone",
+  "text": "Sorry, I think you've got the wrong number."
+ },
+ {
+  "id": "phone-150",
+  "topic": "phone",
+  "text": "Could you spell your surname for me?"
+ },
+ {
+  "id": "phone-151",
+  "topic": "phone",
+  "text": "My mobile has no signal inside the building."
+ },
+ {
+  "id": "phone-152",
+  "topic": "phone",
+  "text": "I'll try again later when the line is clearer."
+ },
+ {
+  "id": "phone-153",
+  "topic": "phone",
+  "text": "Could you give me an idea of the cost first?"
+ },
+ {
+  "id": "phone-154",
+  "topic": "phone",
+  "text": "I've been transferred three times already."
+ },
+ {
+  "id": "phone-155",
+  "topic": "phone",
+  "text": "Is there a cheaper number I can call from abroad?"
+ },
+ {
+  "id": "phone-156",
+  "topic": "phone",
+  "text": "Could you check whether my order has been dispatched?"
+ },
+ {
+  "id": "phone-157",
+  "topic": "phone",
+  "text": "The receptionist passed me on to your department."
+ },
+ {
+  "id": "phone-158",
+  "topic": "phone",
+  "text": "I'd like to cancel the call and reschedule for Friday."
+ },
+ {
+  "id": "phone-159",
+  "topic": "phone",
+  "text": "There's an echo on the line, can you hear it too?"
+ },
+ {
+  "id": "phone-160",
+  "topic": "phone",
+  "text": "Could you note on my file that I called today?"
+ },
+ {
+  "id": "phone-161",
+  "topic": "phone",
+  "text": "I'm sorry, the person you need is on another call."
+ },
+ {
+  "id": "phone-162",
+  "topic": "phone",
+  "text": "Would it be easier if I sent the details by message?"
+ },
+ {
+  "id": "phone-163",
+  "topic": "phone",
+  "text": "Thanks for your patience, I'll put you through now."
+ },
+ {
+  "id": "phone-164",
+  "topic": "phone",
+  "text": "Just to confirm, that's Sunday the twelfth at ten."
+ },
+ {
+  "id": "technology-161",
+  "topic": "technology",
+  "text": "My laptop keeps freezing whenever I open too many tabs."
+ },
+ {
+  "id": "technology-162",
+  "topic": "technology",
+  "text": "Have you tried clearing the cache and signing in again?"
+ },
+ {
+  "id": "technology-163",
+  "topic": "technology",
+  "text": "The update seems to have broken the search feature."
+ },
+ {
+  "id": "technology-164",
+  "topic": "technology",
+  "text": "I've backed everything up, so it's safe to reset it."
+ },
+ {
+  "id": "technology-165",
+  "topic": "technology",
+  "text": "Could you walk me through the settings step by step?"
+ },
+ {
+  "id": "technology-166",
+  "topic": "technology",
+  "text": "It says the file is too large to upload."
+ },
+ {
+  "id": "technology-167",
+  "topic": "technology",
+  "text": "I can't remember which password I used for this site."
+ },
+ {
+  "id": "technology-168",
+  "topic": "technology",
+  "text": "Two-factor authentication is worth turning on."
+ },
+ {
+  "id": "technology-169",
+  "topic": "technology",
+  "text": "The battery drains much faster than it used to."
+ },
+ {
+  "id": "technology-170",
+  "topic": "technology",
+  "text": "Could the problem be the cable rather than the charger?"
+ },
+ {
+  "id": "technology-171",
+  "topic": "technology",
+  "text": "I've set it to sync automatically over wifi."
+ },
+ {
+  "id": "technology-172",
+  "topic": "technology",
+  "text": "The app asks for permission every time I open it."
+ },
+ {
+  "id": "technology-173",
+  "topic": "technology",
+  "text": "Have you checked whether the driver needs updating?"
+ },
+ {
+  "id": "technology-174",
+  "topic": "technology",
+  "text": "It works fine on my phone but not on the laptop."
+ },
+ {
+  "id": "technology-175",
+  "topic": "technology",
+  "text": "I'd rather not install anything I haven't checked first."
+ },
+ {
+  "id": "technology-176",
+  "topic": "technology",
+  "text": "The screen goes dark after a few seconds."
+ },
+ {
+  "id": "technology-177",
+  "topic": "technology",
+  "text": "Could you send me the file in a different format?"
+ },
+ {
+  "id": "technology-178",
+  "topic": "technology",
+  "text": "I keep getting notifications from apps I never use."
+ },
+ {
+  "id": "technology-179",
+  "topic": "technology",
+  "text": "The link you sent opens a blank page."
+ },
+ {
+  "id": "technology-180",
+  "topic": "technology",
+  "text": "It's worth reading the terms before you accept them."
+ },
+ {
+  "id": "technology-181",
+  "topic": "technology",
+  "text": "My storage is full because of all the videos."
+ },
+ {
+  "id": "technology-182",
+  "topic": "technology",
+  "text": "Could you check if the microphone is muted?"
+ },
+ {
+  "id": "technology-183",
+  "topic": "technology",
+  "text": "The connection drops whenever the microwave is on."
+ },
+ {
+  "id": "technology-184",
+  "topic": "technology",
+  "text": "I've unsubscribed, but the emails keep coming."
+ },
+ {
+  "id": "technology-185",
+  "topic": "technology",
+  "text": "It might be worth restarting the router."
+ },
+ {
+  "id": "technology-186",
+  "topic": "technology",
+  "text": "The keyboard types the wrong letters sometimes."
+ },
+ {
+  "id": "technology-187",
+  "topic": "technology",
+  "text": "Do you know if it works without an internet connection?"
+ },
+ {
+  "id": "technology-188",
+  "topic": "technology",
+  "text": "I've turned off automatic updates for now."
+ },
+ {
+  "id": "technology-189",
+  "topic": "technology",
+  "text": "The video plays but there's no sound at all."
+ },
+ {
+  "id": "technology-190",
+  "topic": "technology",
+  "text": "Could you show me where to change the language?"
+ },
+ {
+  "id": "technology-191",
+  "topic": "technology",
+  "text": "It says my account has been temporarily locked."
+ },
+ {
+  "id": "technology-192",
+  "topic": "technology",
+  "text": "I'll need a bit of help setting this up."
+ },
+ {
+  "id": "technology-193",
+  "topic": "technology",
+  "text": "The older version worked better for what I do."
+ },
+ {
+  "id": "technology-194",
+  "topic": "technology",
+  "text": "Make sure the file is saved before you close it."
+ },
+ {
+  "id": "technology-195",
+  "topic": "technology",
+  "text": "I lost the connection in the middle of the call."
+ },
+ {
+  "id": "technology-196",
+  "topic": "technology",
+  "text": "Would you mind sharing the screen for a minute?"
+ },
+ {
+  "id": "technology-197",
+  "topic": "technology",
+  "text": "The battery lasts a full day if I don't watch videos."
+ },
+ {
+  "id": "technology-198",
+  "topic": "technology",
+  "text": "I'd like to know how much data this app uses."
+ },
+ {
+  "id": "technology-199",
+  "topic": "technology",
+  "text": "Something keeps opening new windows in the browser."
+ },
+ {
+  "id": "technology-200",
+  "topic": "technology",
+  "text": "I owe you one for fixing that so fast."
  }
 ]

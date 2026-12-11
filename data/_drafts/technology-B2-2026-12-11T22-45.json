@@ -1,0 +1,407 @@
+{
+ "topic": "technology",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "My laptop keeps freezing whenever I open too many tabs.",
+   "ar": "اللابتوب بيهنج كل ما أفتح تابات كتير.",
+   "ipa": "/maɪ ˈlæptɑp kips ˈfrizɪŋ wɛnˈɛvər aɪ ˈoʊpən tu ˈmɛni tæbz/",
+   "pron": "whenever فيها /wɛn/.",
+   "grammar": "whenever + جملة = كل ما.",
+   "usage": "شكوى من الجهاز.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Have you tried clearing the cache and signing in again?",
+   "ar": "جربت تفضي الكاش وتدخل تاني؟",
+   "ipa": "/hæv ju traɪd ˈklɪrɪŋ ðə kæʃ ənd ˈsaɪnɪŋ ɪn əˈgɛn/",
+   "pron": "signing فيها /saɪn/.",
+   "grammar": "try + فعل + ing.",
+   "usage": "نصيحة تقنية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "The update seems to have broken the search feature.",
+   "ar": "يبدو إن التحديث بوّظ خاصية البحث.",
+   "ipa": "/ði ˈʌpdeɪt simz tə hæv ˈbroʊkən ðə sɜrtʃ ˈfitʃər/",
+   "pron": "broken فيها /broʊk/.",
+   "grammar": "seems to have + p.p.",
+   "usage": "تقرير مشكلة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I've backed everything up, so it's safe to reset it.",
+   "ar": "عملت نسخة احتياطية لكل حاجة، فأمن نعمله ريست.",
+   "ipa": "/aɪv bækt ˈɛvriθɪŋ ʌp soʊ ɪts seɪf tə riˈsɛt ɪt/",
+   "pron": "backed فيها /bækt/.",
+   "grammar": "so + نتيجة.",
+   "usage": "قبل الإصلاح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Could you walk me through the settings step by step?",
+   "ar": "ممكن تمشيني في الإعدادات خطوة خطوة؟",
+   "ipa": "/kʊd ju wɔk mi θru ðə ˈsɛtɪŋz stɛp baɪ stɛp/",
+   "pron": "step فيها /stɛp/.",
+   "grammar": "step by step تعبير.",
+   "usage": "شرح تقني.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "It says the file is too large to upload.",
+   "ar": "بيقول الملف كبير أوي على الرفع.",
+   "ipa": "/ɪt sɛz ðə faɪl ɪz tu lɑrdʒ tə ˈʌploʊd/",
+   "pron": "upload التشديد على up.",
+   "grammar": "too + صفة + to.",
+   "usage": "مشكلة رفع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I can't remember which password I used for this site.",
+   "ar": "مش فاكر استخدمت أنهي باسورد للموقع ده.",
+   "ipa": "/aɪ kænt rɪˈmɛmbər wɪtʃ ˈpæswɜrd aɪ yuzd fər ðɪs saɪt/",
+   "pron": "remember التشديد على mem.",
+   "grammar": "which + اسم في السؤال غير المباشر.",
+   "usage": "مشكلة دخول.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Two-factor authentication is worth turning on.",
+   "ar": "التحقق بخطوتين يستاهل تشغله.",
+   "ipa": "/tu ˈfæktər ɔˌθɛntɪˈkeɪʃən ɪz wɜrθ ˈtɜrnɪŋ ɑn/",
+   "pron": "factor فيها /fæk/.",
+   "grammar": "worth + فعل + ing.",
+   "usage": "نصيحة أمان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "The battery drains much faster than it used to.",
+   "ar": "البطارية بتخلص أسرع بكتير من الأول.",
+   "ipa": "/ðə ˈbætəri dreɪnz mʌtʃ ˈfæstər ðæn ɪt yuzd tə/",
+   "pron": "drains فيها /dreɪn/.",
+   "grammar": "than it used to للمقارنة.",
+   "usage": "شكوى.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Could the problem be the cable rather than the charger?",
+   "ar": "يمكن المشكلة في السلك مش الشاحن؟",
+   "ipa": "/kʊd ðə ˈprɑbləm bi ðə ˈkeɪbəl ˈræðər ðæn ðə ˈtʃɑrdʒər/",
+   "pron": "cable فيها /keɪ/.",
+   "grammar": "rather than للمقارنة.",
+   "usage": "تشخيص.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I've set it to sync automatically over wifi.",
+   "ar": "ظبطته يزامن أوتوماتيك على الواي فاي.",
+   "ipa": "/aɪv sɛt ɪt tə sɪŋk ˌɔtəˈmætɪkli ˈoʊvər ˈwaɪfaɪ/",
+   "pron": "sync فيها /sɪŋk/.",
+   "grammar": "set it to + مصدر.",
+   "usage": "إعدادات.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The app asks for permission every time I open it.",
+   "ar": "التطبيق بيطلب إذن كل مرة أفتحه.",
+   "ipa": "/ði æp æsks fər pərˈmɪʃən ˈɛvri taɪm aɪ ˈoʊpən ɪt/",
+   "pron": "permission التشديد على mis.",
+   "grammar": "every time + جملة.",
+   "usage": "إعدادات.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Have you checked whether the driver needs updating?",
+   "ar": "شوفت إذا الدرايفر محتاج تحديث؟",
+   "ipa": "/hæv ju tʃɛkt ˈwɛðər ðə ˈdraɪvər nidz ˌʌpˈdeɪtɪŋ/",
+   "pron": "driver فيها /draɪv/.",
+   "grammar": "whether + جملة.",
+   "usage": "مشكلة جهاز.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "It works fine on my phone but not on the laptop.",
+   "ar": "شغال تمام على الموبايل بس مش على اللابتوب.",
+   "ipa": "/ɪt wɜrks faɪn ɑn maɪ foʊn bʌt nɑt ɑn ðə ˈlæptɑp/",
+   "pron": "works آخرها /ks/.",
+   "grammar": "but not للتناقض.",
+   "usage": "وصف مشكلة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I'd rather not install anything I haven't checked first.",
+   "ar": "أفضل منزّلش أي حاجة مش متأكد منها الأول.",
+   "ipa": "/aɪd ˈræðər nɑt ɪnˈstɔl ˈɛniθɪŋ aɪ ˈhævənt tʃɛkt fɜrst/",
+   "pron": "install التشديد على stall.",
+   "grammar": "relative clause من غير that.",
+   "usage": "أمان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "The screen goes dark after a few seconds.",
+   "ar": "الشاشة بتضلم بعد كام ثانية.",
+   "ipa": "/ðə skrin goʊz dɑrk ˈæftər ə fyu ˈsɛkəndz/",
+   "pron": "dark فيها /dɑrk/.",
+   "grammar": "go + صفة = يبقى.",
+   "usage": "مشكلة جهاز.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Could you send me the file in a different format?",
+   "ar": "ممكن تبعتلي الملف بصيغة تانية؟",
+   "ipa": "/kʊd ju sɛnd mi ðə faɪl ɪn ə ˈdɪfərənt ˈfɔrmæt/",
+   "pron": "format التشديد على for.",
+   "grammar": "in + صيغة.",
+   "usage": "مشاركة ملفات.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I keep getting notifications from apps I never use.",
+   "ar": "بتيجيني إشعارات من تطبيقات عمري ما استخدمتها.",
+   "ipa": "/aɪ kip ˈgɛtɪŋ ˌnoʊtəfɪˈkeɪʃənz frəm æps aɪ ˈnɛvər yuzd/",
+   "pron": "notifications التشديد على ca.",
+   "grammar": "keep + فعل + ing.",
+   "usage": "إزعاج.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "The link you sent opens a blank page.",
+   "ar": "اللينك اللي بعته بيفتح صفحة فاضية.",
+   "ipa": "/ðə lɪŋk ju sɛnt ˈoʊpənz ə blæŋk peɪdʒ/",
+   "pron": "blank فيها /blæŋk/.",
+   "grammar": "relative clause من غير that.",
+   "usage": "مشكلة رابط.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "It's worth reading the terms before you accept them.",
+   "ar": "يستاهل تقرا الشروط قبل ما توافق.",
+   "ipa": "/ɪts wɜrθ ˈridɪŋ ðə tɜrmz bɪˈfɔr ju əkˈsɛpt ðɛm/",
+   "pron": "terms فيها /tɜrmz/.",
+   "grammar": "before + جملة.",
+   "usage": "نصيحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "My storage is full because of all the videos.",
+   "ar": "مساحتي اتملت بسبب الفيديوهات.",
+   "ipa": "/maɪ ˈstɔrɪdʒ ɪz fʊl bɪˈkɔz əv ɔl ðə ˈvɪdioʊz/",
+   "pron": "storage التشديد على stor.",
+   "grammar": "because of + اسم.",
+   "usage": "مشكلة مساحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Could you check if the microphone is muted?",
+   "ar": "ممكن تتأكد إذا المايك مكتوم؟",
+   "ipa": "/kʊd ju tʃɛk ɪf ðə ˈmaɪkrəfoʊn ɪz ˈmyutɪd/",
+   "pron": "muted فيها /myut/.",
+   "grammar": "if + جملة بعد check.",
+   "usage": "قبل مكالمة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "The connection drops whenever the microwave is on.",
+   "ar": "النت بيقطع كل ما الميكروويف يشتغل.",
+   "ipa": "/ðə kəˈnɛkʃən drɑps wɛnˈɛvər ðə ˈmaɪkrəweɪv ɪz ɑn/",
+   "pron": "microwave التشديد على mi.",
+   "grammar": "whenever + جملة.",
+   "usage": "مشكلة غريبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I've unsubscribed, but the emails keep coming.",
+   "ar": "أنا ألغيت الاشتراك بس الإيميلات لسه بتيجي.",
+   "ipa": "/aɪv ˌʌnsəbˈskraɪbd bʌt ði ˈimeɪlz kip ˈkʌmɪŋ/",
+   "pron": "unsubscribed التشديد على scribed.",
+   "grammar": "present perfect + but.",
+   "usage": "إزعاج.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "It might be worth restarting the router.",
+   "ar": "يمكن يستاهل نعمل ريست للراوتر.",
+   "ipa": "/ɪt maɪt bi wɜrθ ˌriˈstɑrtɪŋ ðə ˈraʊtər/",
+   "pron": "router فيها /raʊ/.",
+   "grammar": "might be worth + فعل + ing.",
+   "usage": "نصيحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "The keyboard types the wrong letters sometimes.",
+   "ar": "الكيبورد بيكتب حروف غلط أحياناً.",
+   "ipa": "/ðə ˈkibɔrd taɪps ðə rɔŋ ˈlɛtərz ˈsʌmtaɪmz/",
+   "pron": "keyboard التشديد على key.",
+   "grammar": "present simple للتكرار.",
+   "usage": "عطل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Do you know if it works without an internet connection?",
+   "ar": "تعرف لو بيشتغل من غير نت؟",
+   "ipa": "/du ju noʊ ɪf ɪt wɜrks wɪˈðaʊt ən ˈɪntərnɛt kəˈnɛkʃən/",
+   "pron": "connection التشديد على nec.",
+   "grammar": "without + اسم.",
+   "usage": "سؤال عن تطبيق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I've turned off automatic updates for now.",
+   "ar": "قفلت التحديثات التلقائية مؤقتاً.",
+   "ipa": "/aɪv tɜrnd ɔf ˌɔtəˈmætɪk ˈʌpdeɪts fər naʊ/",
+   "pron": "automatic التشديد على mat.",
+   "grammar": "for now = مؤقتاً.",
+   "usage": "إعدادات.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "The video plays but there's no sound at all.",
+   "ar": "الفيديو بيشتغل بس مفيش صوت خالص.",
+   "ipa": "/ðə ˈvɪdioʊ pleɪz bʌt ðɛrz noʊ saʊnd ət ɔl/",
+   "pron": "sound فيها /aʊ/.",
+   "grammar": "at all للتأكيد.",
+   "usage": "عطل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Could you show me where to change the language?",
+   "ar": "ممكن توريني أغيّر اللغة منين؟",
+   "ipa": "/kʊd ju ʃoʊ mi wɛr tə tʃeɪndʒ ðə ˈlæŋgwɪdʒ/",
+   "pron": "language التشديد على lang.",
+   "grammar": "where to + مصدر.",
+   "usage": "سؤال عن التطبيق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "It says my account has been temporarily locked.",
+   "ar": "بيقول حسابي اتقفل مؤقتاً.",
+   "ipa": "/ɪt sɛz maɪ əˈkaʊnt hæz bɪn ˈtɛmpərɛrəli lɑkt/",
+   "pron": "temporarily التشديد على tem.",
+   "grammar": "passive في المضارع التام.",
+   "usage": "مشكلة دخول.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I'll need a bit of help setting this up.",
+   "ar": "هحتاج مساعدة شوية في ظبط ده.",
+   "ipa": "/aɪl nid ə bɪt əv hɛlp ˈsɛtɪŋ ðɪs ʌp/",
+   "pron": "setting فيها /sɛt/.",
+   "grammar": "need + اسم + فعل + ing.",
+   "usage": "طلب مساعدة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "The older version worked better for what I do.",
+   "ar": "النسخة القديمة كانت أحسن لشغلي.",
+   "ipa": "/ði oʊldər ˈvɜrʒən wɜrkt ˈbɛtər fər wʌt aɪ du/",
+   "pron": "version التشديد على ver.",
+   "grammar": "comparative + for.",
+   "usage": "رأي في تحديث.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Make sure the file is saved before you close it.",
+   "ar": "اتأكد إن الملف اتحفظ قبل ما تقفله.",
+   "ipa": "/meɪk ʃʊr ðə faɪl ɪz seɪvd bɪˈfɔr ju kloʊz ɪt/",
+   "pron": "saved آخرها /vd/.",
+   "grammar": "make sure + جملة.",
+   "usage": "نصيحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I lost the connection in the middle of the call.",
+   "ar": "النت قطع في نص المكالمة.",
+   "ipa": "/aɪ lɔst ðə kəˈnɛkʃən ɪn ðə ˈmɪdəl əv ðə kɔl/",
+   "pron": "middle فيها /mɪd/.",
+   "grammar": "in the middle of + اسم.",
+   "usage": "مشكلة نت.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Would you mind sharing the screen for a minute?",
+   "ar": "تزعل لو شاركت الشاشة دقيقة؟",
+   "ipa": "/wʊd ju maɪnd ˈʃɛrɪŋ ðə skrin fər ə ˈmɪnɪt/",
+   "pron": "sharing فيها /ʃɛr/.",
+   "grammar": "Would you mind + فعل + ing.",
+   "usage": "اجتماع أونلاين.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "The battery lasts a full day if I don't watch videos.",
+   "ar": "البطارية بتقعد يوم كامل لو مشفتش فيديوهات.",
+   "ipa": "/ðə ˈbætəri læsts ə fʊl deɪ ɪf aɪ doʊnt wɑtʃ ˈvɪdioʊz/",
+   "pron": "lasts فيها /læsts/.",
+   "grammar": "first conditional.",
+   "usage": "كلام عن الجهاز.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I'd like to know how much data this app uses.",
+   "ar": "عايز أعرف التطبيق ده بياخد بيانات قد إيه.",
+   "ipa": "/aɪd laɪk tə noʊ haʊ mʌtʃ ˈdeɪtə ðɪs æp ˈyuzɪz/",
+   "pron": "data فيها /deɪ/.",
+   "grammar": "how much + اسم غير معدود.",
+   "usage": "سؤال عن الباقة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Something keeps opening new windows in the browser.",
+   "ar": "في حاجة بتفتح نوافذ جديدة في المتصفح.",
+   "ipa": "/ˈsʌmθɪŋ kips ˈoʊpənɪŋ nu ˈwɪndoʊz ɪn ðə ˈbraʊzər/",
+   "pron": "browser فيها /braʊ/.",
+   "grammar": "keep + فعل + ing.",
+   "usage": "مشكلة متصفح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I owe you one for fixing that so fast.",
+   "ar": "أنا مدينلك بخدمة إنك ظبطتها بالسرعة دي.",
+   "ipa": "/aɪ oʊ ju wʌn fər ˈfɪksɪŋ ðæt soʊ fæst/",
+   "pron": "owe فيها /oʊ/.",
+   "grammar": "owe someone one تعبير.",
+   "usage": "بعد حل مشكلة.",
+   "level": "B2"
+  }
+ ]
+}

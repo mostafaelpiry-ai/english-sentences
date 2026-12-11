@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4000,
+  "total": 4080,
   "topics": [
     {
       "id": "greetings",
@@ -131,11 +131,12 @@
       "titleEn": "Phone calls",
       "icon": "📞",
       "file": "data/phone.json",
-      "count": 124,
+      "count": 164,
       "levels": {
         "A2": 34,
         "A1": 40,
-        "B1": 50
+        "B1": 50,
+        "B2": 40
       }
     },
     {
@@ -305,11 +306,12 @@
       "titleEn": "Technology",
       "icon": "💻",
       "file": "data/technology.json",
-      "count": 160,
+      "count": 200,
       "levels": {
         "A2": 40,
         "B1": 80,
-        "A1": 40
+        "A1": 40,
+        "B2": 40
       }
     },
     {
