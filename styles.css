@@ -846,7 +846,7 @@ body.has-update main{padding-bottom:86px}
   height:300px;margin:-20px 10px 0;padding:0 8px;
   border:1px solid #2c4760;border-radius:18px;
   background:
-    radial-gradient(62% 44% at 50% 100%,rgba(94,234,183,.20) 0%,rgba(94,234,183,.07) 42%,rgba(94,234,183,0) 74%),
+    radial-gradient(62% 44% at 50% 100%,rgba(94,234,183,.14) 0%,rgba(94,234,183,.05) 42%,rgba(94,234,183,0) 74%),
     linear-gradient(180deg,#22394f 0%,#17283a 70%);
   overflow:visible;
 }
@@ -858,7 +858,7 @@ body.has-update main{padding-bottom:86px}
 .cast-ground{
   position:absolute;left:50%;bottom:2px;width:176px;height:34px;transform:translateX(-50%);z-index:0;
   border-radius:50%;
-  background:radial-gradient(50% 50% at 50% 50%,rgba(94,234,183,.55) 0%,rgba(94,234,183,.22) 40%,rgba(94,234,183,0) 74%);
+  background:radial-gradient(50% 50% at 50% 50%,rgba(94,234,183,.30) 0%,rgba(94,234,183,.10) 40%,rgba(94,234,183,0) 74%);
   filter:blur(1px);
 }
 .cast-cap{margin:10px 16px 0;font-size:14px;line-height:1.6;color:#A9BBCB;text-align:center}
