@@ -21598,5 +21598,405 @@
   "id": "money-179",
   "topic": "money",
   "text": "Thanks for being flexible about the timing."
+ },
+ {
+  "id": "doctor-126",
+  "topic": "doctor",
+  "text": "I've had this pain for about three days."
+ },
+ {
+  "id": "doctor-127",
+  "topic": "doctor",
+  "text": "It hurts more when I move my shoulder."
+ },
+ {
+  "id": "doctor-128",
+  "topic": "doctor",
+  "text": "Could you explain what the medicine is for?"
+ },
+ {
+  "id": "doctor-129",
+  "topic": "doctor",
+  "text": "I'm allergic to penicillin, is that a problem?"
+ },
+ {
+  "id": "doctor-130",
+  "topic": "doctor",
+  "text": "Do I need to take it with food?"
+ },
+ {
+  "id": "doctor-131",
+  "topic": "doctor",
+  "text": "How long should I keep taking the tablets?"
+ },
+ {
+  "id": "doctor-132",
+  "topic": "doctor",
+  "text": "I've been feeling tired for a few weeks."
+ },
+ {
+  "id": "doctor-133",
+  "topic": "doctor",
+  "text": "Could you check my blood pressure again?"
+ },
+ {
+  "id": "doctor-134",
+  "topic": "doctor",
+  "text": "I'd rather not take anything stronger."
+ },
+ {
+  "id": "doctor-135",
+  "topic": "doctor",
+  "text": "Is it serious, or will it clear up on its own?"
+ },
+ {
+  "id": "doctor-136",
+  "topic": "doctor",
+  "text": "The pharmacy said it would be ready by five."
+ },
+ {
+  "id": "doctor-137",
+  "topic": "doctor",
+  "text": "Could I have a sick note for my employer?"
+ },
+ {
+  "id": "doctor-138",
+  "topic": "doctor",
+  "text": "I've been taking them twice a day as instructed."
+ },
+ {
+  "id": "doctor-139",
+  "topic": "doctor",
+  "text": "The rash has spread since yesterday."
+ },
+ {
+  "id": "doctor-140",
+  "topic": "doctor",
+  "text": "Would it be better to see a specialist?"
+ },
+ {
+  "id": "doctor-141",
+  "topic": "doctor",
+  "text": "I'm worried it might be something serious."
+ },
+ {
+  "id": "doctor-142",
+  "topic": "doctor",
+  "text": "Could you print the instructions for me?"
+ },
+ {
+  "id": "doctor-143",
+  "topic": "doctor",
+  "text": "Could you write the dose down for me?"
+ },
+ {
+  "id": "doctor-144",
+  "topic": "doctor",
+  "text": "I've had a cough that won't go away."
+ },
+ {
+  "id": "doctor-145",
+  "topic": "doctor",
+  "text": "Is it alright to drive after taking this?"
+ },
+ {
+  "id": "doctor-146",
+  "topic": "doctor",
+  "text": "The doctor asked me to come back in a week."
+ },
+ {
+  "id": "doctor-147",
+  "topic": "doctor",
+  "text": "Could you check whether it's covered by insurance?"
+ },
+ {
+  "id": "doctor-148",
+  "topic": "doctor",
+  "text": "I'd like a second opinion before I decide."
+ },
+ {
+  "id": "doctor-149",
+  "topic": "doctor",
+  "text": "The swelling went down after two days."
+ },
+ {
+  "id": "doctor-150",
+  "topic": "doctor",
+  "text": "Have you had any fever since the weekend?"
+ },
+ {
+  "id": "doctor-151",
+  "topic": "doctor",
+  "text": "I'm not sure the dose is right for my weight."
+ },
+ {
+  "id": "doctor-152",
+  "topic": "doctor",
+  "text": "Could you tell me what the side effects are?"
+ },
+ {
+  "id": "doctor-153",
+  "topic": "doctor",
+  "text": "I've stopped taking it because it made me sick."
+ },
+ {
+  "id": "doctor-154",
+  "topic": "doctor",
+  "text": "It's worth getting it checked sooner rather than later."
+ },
+ {
+  "id": "doctor-155",
+  "topic": "doctor",
+  "text": "The nurse took my temperature twice."
+ },
+ {
+  "id": "doctor-156",
+  "topic": "doctor",
+  "text": "Would you mind explaining it in simpler words?"
+ },
+ {
+  "id": "doctor-157",
+  "topic": "doctor",
+  "text": "I've been told to rest for a week."
+ },
+ {
+  "id": "doctor-158",
+  "topic": "doctor",
+  "text": "Could I book a follow-up appointment for Monday?"
+ },
+ {
+  "id": "doctor-159",
+  "topic": "doctor",
+  "text": "The pain comes and goes during the day."
+ },
+ {
+  "id": "doctor-160",
+  "topic": "doctor",
+  "text": "Is it normal to feel sleepy after this?"
+ },
+ {
+  "id": "doctor-161",
+  "topic": "doctor",
+  "text": "I'd rather try the weaker option first."
+ },
+ {
+  "id": "doctor-162",
+  "topic": "doctor",
+  "text": "Could you send the prescription to my pharmacy?"
+ },
+ {
+  "id": "doctor-163",
+  "topic": "doctor",
+  "text": "I think I caught it from my son's school."
+ },
+ {
+  "id": "doctor-164",
+  "topic": "doctor",
+  "text": "Thanks, that's much clearer now."
+ },
+ {
+  "id": "doctor-165",
+  "topic": "doctor",
+  "text": "I'll come back if it hasn't improved by Friday."
+ },
+ {
+  "id": "emergency-110",
+  "topic": "emergency",
+  "text": "Could you tell me exactly where you are?"
+ },
+ {
+  "id": "emergency-111",
+  "topic": "emergency",
+  "text": "I need an ambulance as soon as possible."
+ },
+ {
+  "id": "emergency-112",
+  "topic": "emergency",
+  "text": "Two cars have crashed just outside the school."
+ },
+ {
+  "id": "emergency-113",
+  "topic": "emergency",
+  "text": "Someone has fallen and can't get up."
+ },
+ {
+  "id": "emergency-114",
+  "topic": "emergency",
+  "text": "Please stay on the line until they answer."
+ },
+ {
+  "id": "emergency-115",
+  "topic": "emergency",
+  "text": "I can't move my arm, it hurts a lot."
+ },
+ {
+  "id": "emergency-116",
+  "topic": "emergency",
+  "text": "Is it safe to move him or should we wait?"
+ },
+ {
+  "id": "emergency-117",
+  "topic": "emergency",
+  "text": "He's breathing but he's unconscious."
+ },
+ {
+  "id": "emergency-118",
+  "topic": "emergency",
+  "text": "Do you know if he's allergic to anything?"
+ },
+ {
+  "id": "emergency-119",
+  "topic": "emergency",
+  "text": "I've called the fire brigade already."
+ },
+ {
+  "id": "emergency-120",
+  "topic": "emergency",
+  "text": "Keep away from the windows until it stops."
+ },
+ {
+  "id": "emergency-121",
+  "topic": "emergency",
+  "text": "There's smoke coming from the kitchen."
+ },
+ {
+  "id": "emergency-122",
+  "topic": "emergency",
+  "text": "Is there a first aid kit anywhere nearby?"
+ },
+ {
+  "id": "emergency-123",
+  "topic": "emergency",
+  "text": "Could you speak to the paramedic, please?"
+ },
+ {
+  "id": "emergency-124",
+  "topic": "emergency",
+  "text": "I think it's better to wait for the doctor."
+ },
+ {
+  "id": "emergency-125",
+  "topic": "emergency",
+  "text": "She's had a bad reaction to the medicine."
+ },
+ {
+  "id": "emergency-126",
+  "topic": "emergency",
+  "text": "Please unlock the door so they can get in."
+ },
+ {
+  "id": "emergency-127",
+  "topic": "emergency",
+  "text": "I'll stay with him until help arrives."
+ },
+ {
+  "id": "emergency-128",
+  "topic": "emergency",
+  "text": "Is there anyone else in the building?"
+ },
+ {
+  "id": "emergency-129",
+  "topic": "emergency",
+  "text": "The road is blocked, so take the other entrance."
+ },
+ {
+  "id": "emergency-130",
+  "topic": "emergency",
+  "text": "I've lost my keys and I'm locked out."
+ },
+ {
+  "id": "emergency-131",
+  "topic": "emergency",
+  "text": "Could you send someone to check the gas smell?"
+ },
+ {
+  "id": "emergency-132",
+  "topic": "emergency",
+  "text": "Don't touch anything until the power is off."
+ },
+ {
+  "id": "emergency-133",
+  "topic": "emergency",
+  "text": "It looks worse than it is, I think."
+ },
+ {
+  "id": "emergency-134",
+  "topic": "emergency",
+  "text": "Has anyone been able to reach her family?"
+ },
+ {
+  "id": "emergency-135",
+  "topic": "emergency",
+  "text": "I'd rather not move him without advice."
+ },
+ {
+  "id": "emergency-136",
+  "topic": "emergency",
+  "text": "The ambulance is on its way, they said."
+ },
+ {
+  "id": "emergency-137",
+  "topic": "emergency",
+  "text": "Please keep the line free in case they call back."
+ },
+ {
+  "id": "emergency-138",
+  "topic": "emergency",
+  "text": "There's water everywhere and it's rising."
+ },
+ {
+  "id": "emergency-139",
+  "topic": "emergency",
+  "text": "I can't find the fire exit on this floor."
+ },
+ {
+  "id": "emergency-140",
+  "topic": "emergency",
+  "text": "Could you stay on the phone while I check?"
+ },
+ {
+  "id": "emergency-141",
+  "topic": "emergency",
+  "text": "We need to leave the building immediately."
+ },
+ {
+  "id": "emergency-142",
+  "topic": "emergency",
+  "text": "Is it alright to give him some water?"
+ },
+ {
+  "id": "emergency-143",
+  "topic": "emergency",
+  "text": "The police asked us to wait outside."
+ },
+ {
+  "id": "emergency-144",
+  "topic": "emergency",
+  "text": "I've written down the address for you."
+ },
+ {
+  "id": "emergency-145",
+  "topic": "emergency",
+  "text": "He said he felt dizzy before he fell."
+ },
+ {
+  "id": "emergency-146",
+  "topic": "emergency",
+  "text": "It's better to keep him warm and still."
+ },
+ {
+  "id": "emergency-147",
+  "topic": "emergency",
+  "text": "Could you confirm the nearest hospital?"
+ },
+ {
+  "id": "emergency-148",
+  "topic": "emergency",
+  "text": "Everything is under control now, thank you."
+ },
+ {
+  "id": "emergency-149",
+  "topic": "emergency",
+  "text": "I'll let you know as soon as we hear anything."
  }
 ]

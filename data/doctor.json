@@ -1252,6 +1252,406 @@
       "grammar": "discuss + مفعول مباشر بدون about.",
       "usage": "في زيارة المتابعة.",
       "level": "B1"
+    },
+    {
+      "id": "doctor-126",
+      "en": "I've had this pain for about three days.",
+      "ar": "عندي الوجع ده من حوالي تلات أيام.",
+      "ipa": "/aɪv hæd ðɪs peɪn fər əˈbaʊt θri deɪz/",
+      "pron": "pain فيها /peɪn/.",
+      "grammar": "present perfect + for.",
+      "usage": "في العيادة.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-127",
+      "en": "It hurts more when I move my shoulder.",
+      "ar": "بيوجع أكتر لما أحرك كتفي.",
+      "ipa": "/ɪt hɜrts mɔr wɛn aɪ muv maɪ ˈʃoʊldər/",
+      "pron": "shoulder فيها /ʃoʊl/.",
+      "grammar": "when + جملة.",
+      "usage": "وصف الأعراض.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-128",
+      "en": "Could you explain what the medicine is for?",
+      "ar": "ممكن تشرحلي الدوا ده لحالات إيه؟",
+      "ipa": "/kʊd ju ɪkˈspleɪn wʌt ðə ˈmɛdəsɪn ɪz fɔr/",
+      "pron": "medicine التشديد على med.",
+      "grammar": "what ... for = لحالات إيه.",
+      "usage": "في الصيدلية.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-129",
+      "en": "I'm allergic to penicillin, is that a problem?",
+      "ar": "عندي حساسية من البنسلين، ده مشكلة؟",
+      "ipa": "/aɪm əˈlɜrdʒɪk tə ˌpɛnɪˈsɪlɪn ɪz ðæt ə ˈprɑbləm/",
+      "pron": "penicillin التشديد على cil.",
+      "grammar": "Is that a problem?",
+      "usage": "قبل الدوا.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-130",
+      "en": "Do I need to take it with food?",
+      "ar": "لازم آخده مع الأكل؟",
+      "ipa": "/du aɪ nid tə teɪk ɪt wɪð fud/",
+      "pron": "food فيها /fud/.",
+      "grammar": "need to + مصدر.",
+      "usage": "تعليمات الدوا.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-131",
+      "en": "How long should I keep taking the tablets?",
+      "ar": "أكمل الحبوب قد إيه؟",
+      "ipa": "/haʊ lɔŋ ʃʊd aɪ kip ˈteɪkɪŋ ðə ˈtæblɪts/",
+      "pron": "tablets فيها /tæb/.",
+      "grammar": "keep + فعل + ing.",
+      "usage": "تعليمات الدوا.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-132",
+      "en": "I've been feeling tired for a few weeks.",
+      "ar": "حاسس بإرهاق من كام أسبوع.",
+      "ipa": "/aɪv bɪn ˈfilɪŋ ˈtaɪərd fər ə fyu wiks/",
+      "pron": "tired فيها /taɪ/.",
+      "grammar": "have been + ing + for.",
+      "usage": "وصف الأعراض.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-133",
+      "en": "Could you check my blood pressure again?",
+      "ar": "ممكن تقيس ضغطي تاني؟",
+      "ipa": "/kʊd ju tʃɛk maɪ blʌd ˈprɛʃər əˈgɛn/",
+      "pron": "pressure فيها /prɛʃ/.",
+      "grammar": "check + اسم.",
+      "usage": "في العيادة.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-134",
+      "en": "I'd rather not take anything stronger.",
+      "ar": "أفضل ماخدش حاجة أقوى.",
+      "ipa": "/aɪd ˈræðər nɑt teɪk ˈɛniθɪŋ ˈstrɔŋər/",
+      "pron": "stronger فيها /strɔŋ/.",
+      "grammar": "would rather not + مصدر.",
+      "usage": "قرار العلاج.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-135",
+      "en": "Is it serious, or will it clear up on its own?",
+      "ar": "الموضوع خطير ولا هيخف لوحده؟",
+      "ipa": "/ɪz ɪt ˈsɪriəs ɔr wɪl ɪt klɪr ʌp ɑn ɪts oʊn/",
+      "pron": "serious فيها /sɪr/.",
+      "grammar": "or في سؤال الاختيار.",
+      "usage": "سؤال مهم.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-136",
+      "en": "The pharmacy said it would be ready by five.",
+      "ar": "الصيدلية قالت هيبقى جاهز قبل الخمسة.",
+      "ipa": "/ðə ˈfɑrməsi sɛd ɪt wʊd bi ˈrɛdi baɪ faɪv/",
+      "pron": "pharmacy التشديد على phar.",
+      "grammar": "said + would في الكلام غير المباشر.",
+      "usage": "استلام دوا.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-137",
+      "en": "Could I have a sick note for my employer?",
+      "ar": "ممكن شهادة مرضية لصاحب العمل؟",
+      "ipa": "/kʊd aɪ hæv ə sɪk noʊt fər maɪ ɪmˈplɔɪər/",
+      "pron": "employer التشديد على ploy.",
+      "grammar": "a note for + جهة.",
+      "usage": "في العيادة.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-138",
+      "en": "I've been taking them twice a day as instructed.",
+      "ar": "باخدهم مرتين في اليوم زي ما اتقالي.",
+      "ipa": "/aɪv bɪn ˈteɪkɪŋ ðɛm twaɪs ə deɪ əz ɪnˈstrʌktɪd/",
+      "pron": "instructed آخرها /ɪd/.",
+      "grammar": "as instructed = زي ما اتقالي.",
+      "usage": "متابعة.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-139",
+      "en": "The rash has spread since yesterday.",
+      "ar": "الطفح زاد من امبارح.",
+      "ipa": "/ðə ræʃ hæz sprɛd sɪns ˈjɛstərdeɪ/",
+      "pron": "rash فيها /ræʃ/.",
+      "grammar": "present perfect + since.",
+      "usage": "وصف الأعراض.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-140",
+      "en": "Would it be better to see a specialist?",
+      "ar": "مش أحسن نشوف دكتور متخصص؟",
+      "ipa": "/wʊd ɪt bi ˈbɛtər tə si ə ˈspɛʃəlɪst/",
+      "pron": "specialist التشديد على spe.",
+      "grammar": "Would it be better to + مصدر.",
+      "usage": "قرار العلاج.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-141",
+      "en": "I'm worried it might be something serious.",
+      "ar": "قلقان إنه يكون حاجة خطيرة.",
+      "ipa": "/aɪm ˈwɜrid ɪt maɪt bi ˈsʌmθɪŋ ˈsɪriəs/",
+      "pron": "worried فيها /wɜr/.",
+      "grammar": "might be = يمكن يكون.",
+      "usage": "كلام مع الدكتور.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-142",
+      "en": "Could you print the instructions for me?",
+      "ar": "ممكن تطبعلي التعليمات؟",
+      "ipa": "/kʊd ju prɪnt ði ɪnˈstrʌkʃənz fər mi/",
+      "pron": "instructions التشديد على struc.",
+      "grammar": "print + شيء + for someone.",
+      "usage": "بعد الكشف.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-143",
+      "en": "Could you write the dose down for me?",
+      "ar": "ممكن تكتبلي الجرعة؟",
+      "ipa": "/kʊd ju raɪt ðə doʊs daʊn fər mi/",
+      "pron": "dose فيها /doʊs/.",
+      "grammar": "write down = يكتب.",
+      "usage": "في الصيدلية.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-144",
+      "en": "I've had a cough that won't go away.",
+      "ar": "عندي كحة مش عايزة تروح.",
+      "ipa": "/aɪv hæd ə kɔf ðæt woʊnt goʊ əˈweɪ/",
+      "pron": "cough فيها /kɔf/.",
+      "grammar": "relative clause بـ that.",
+      "usage": "وصف الأعراض.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-145",
+      "en": "Is it alright to drive after taking this?",
+      "ar": "ينفع أسوق بعد ما آخد ده؟",
+      "ipa": "/ɪz ɪt ɔlˈraɪt tə draɪv ˈæftər ˈteɪkɪŋ ðɪs/",
+      "pron": "drive فيها /draɪv/.",
+      "grammar": "after + فعل + ing.",
+      "usage": "سؤال مهم.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-146",
+      "en": "The doctor asked me to come back in a week.",
+      "ar": "الدكتور طلب أرجع بعد أسبوع.",
+      "ipa": "/ðə ˈdɑktər æskt mi tə kʌm bæk ɪn ə wik/",
+      "pron": "doctor فيها /dɑk/.",
+      "grammar": "ask someone to + مصدر.",
+      "usage": "بعد الكشف.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-147",
+      "en": "Could you check whether it's covered by insurance?",
+      "ar": "ممكن تتأكد لو التأمين بيغطيه؟",
+      "ipa": "/kʊd ju tʃɛk ˈwɛðər ɪts ˈkʌvərd baɪ ɪnˈʃʊrəns/",
+      "pron": "insurance التشديد على sur.",
+      "grammar": "whether + جملة.",
+      "usage": "قبل العلاج.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-148",
+      "en": "I'd like a second opinion before I decide.",
+      "ar": "عايز رأي تاني قبل ما أقرر.",
+      "ipa": "/aɪd laɪk ə ˈsɛkənd əˈpɪnyən bɪˈfɔr aɪ dɪˈsaɪd/",
+      "pron": "opinion التشديد على pin.",
+      "grammar": "before + جملة.",
+      "usage": "قرار طبي.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-149",
+      "en": "The swelling went down after two days.",
+      "ar": "الورم نزل بعد يومين.",
+      "ipa": "/ðə ˈswɛlɪŋ wɛnt daʊn ˈæftər tu deɪz/",
+      "pron": "swelling فيها /swɛl/.",
+      "grammar": "go down = ينزل.",
+      "usage": "متابعة.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-150",
+      "en": "Have you had any fever since the weekend?",
+      "ar": "كان عندك سخونية من الويك إند؟",
+      "ipa": "/hæv ju hæd ˈɛni ˈfivər sɪns ðə ˈwikɛnd/",
+      "pron": "fever فيها /fiv/.",
+      "grammar": "present perfect + since.",
+      "usage": "سؤال طبي.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-151",
+      "en": "I'm not sure the dose is right for my weight.",
+      "ar": "مش متأكد الجرعة مناسبة لوزني.",
+      "ipa": "/aɪm nɑt ʃʊr ðə doʊs ɪz raɪt fər maɪ weɪt/",
+      "pron": "weight فيها /weɪt/.",
+      "grammar": "for + شيء.",
+      "usage": "في الصيدلية.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-152",
+      "en": "Could you tell me what the side effects are?",
+      "ar": "ممكن تقولي الأعراض الجانبية إيه؟",
+      "ipa": "/kʊd ju tɛl mi wʌt ðə saɪd ɪˈfɛkts ɑr/",
+      "pron": "effects التشديد على fects.",
+      "grammar": "what + جمع + are.",
+      "usage": "قبل الدوا.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-153",
+      "en": "I've stopped taking it because it made me sick.",
+      "ar": "وقفت أخده لأنه رجّعني.",
+      "ipa": "/aɪv stɑpt ˈteɪkɪŋ ɪt bɪˈkɔz ɪt meɪd mi sɪk/",
+      "pron": "stopped آخرها /pt/.",
+      "grammar": "because + سبب.",
+      "usage": "متابعة.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-154",
+      "en": "It's worth getting it checked sooner rather than later.",
+      "ar": "يستاهل تتفحص بدري مش تستنى.",
+      "ipa": "/ɪts wɜrθ ˈgɛtɪŋ ɪt tʃɛkt ˈsunər ˈræðər ðæn ˈleɪtər/",
+      "pron": "sooner فيها /sun/.",
+      "grammar": "sooner rather than later.",
+      "usage": "نصيحة.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-155",
+      "en": "The nurse took my temperature twice.",
+      "ar": "الممرضة قاست حرارتي مرتين.",
+      "ipa": "/ðə nɜrs tʊk maɪ ˈtɛmpərətʃər twaɪs/",
+      "pron": "temperature التشديد على tem.",
+      "grammar": "past بسيط.",
+      "usage": "في العيادة.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-156",
+      "en": "Would you mind explaining it in simpler words?",
+      "ar": "تزعل لو شرحتلي بكلام أبسط؟",
+      "ipa": "/wʊd ju maɪnd ɪkˈspleɪnɪŋ ɪt ɪn ˈsɪmplər wɜrdz/",
+      "pron": "simpler فيها /sɪm/.",
+      "grammar": "Would you mind + فعل + ing.",
+      "usage": "لما متفهمش.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-157",
+      "en": "I've been told to rest for a week.",
+      "ar": "اتقالي أرتاح أسبوع.",
+      "ipa": "/aɪv bɪn toʊld tə rɛst fər ə wik/",
+      "pron": "told فيها /toʊld/.",
+      "grammar": "be told to + مصدر.",
+      "usage": "تعليمات طبية.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-158",
+      "en": "Could I book a follow-up appointment for Monday?",
+      "ar": "ينفع أحجز ميعاد متابعة الاتنين؟",
+      "ipa": "/kʊd aɪ bʊk ə ˈfɑloʊ ʌp əˈpɔɪntmənt fər ˈmʌndeɪ/",
+      "pron": "appointment التشديد على poin.",
+      "grammar": "book + ميعاد.",
+      "usage": "في العيادة.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-159",
+      "en": "The pain comes and goes during the day.",
+      "ar": "الوجع بييجي ويروح خلال اليوم.",
+      "ipa": "/ðə peɪn kʌmz ənd goʊz ˈdʊrɪŋ ðə deɪ/",
+      "pron": "comes آخرها /mz/.",
+      "grammar": "comes and goes تعبير.",
+      "usage": "وصف الأعراض.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-160",
+      "en": "Is it normal to feel sleepy after this?",
+      "ar": "طبيعي أحس بالنعاس بعد ده؟",
+      "ipa": "/ɪz ɪt ˈnɔrməl tə fil ˈsliːpi ˈæftər ðɪs/",
+      "pron": "sleepy فيها /sli/.",
+      "grammar": "It's normal to + مصدر.",
+      "usage": "سؤال عن الدوا.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-161",
+      "en": "I'd rather try the weaker option first.",
+      "ar": "أفضل أجرب الأضعف الأول.",
+      "ipa": "/aɪd ˈræðər traɪ ðə ˈwikər ˈɑpʃən fɜrst/",
+      "pron": "weaker فيها /wik/.",
+      "grammar": "would rather + مصدر.",
+      "usage": "قرار العلاج.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-162",
+      "en": "Could you send the prescription to my pharmacy?",
+      "ar": "ممكن تبعت الروشتة لصيدليتي؟",
+      "ipa": "/kʊd ju sɛnd ðə prɪˈskrɪpʃən tə maɪ ˈfɑrməsi/",
+      "pron": "prescription التشديد على scrip.",
+      "grammar": "send + حاجة + to.",
+      "usage": "تسهيل.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-163",
+      "en": "I think I caught it from my son's school.",
+      "ar": "أعتقد جالي من مدرسة ابني.",
+      "ipa": "/aɪ θɪŋk aɪ kɔt ɪt frəm maɪ sʌnz skul/",
+      "pron": "caught فيها /kɔt/.",
+      "grammar": "catch from = ييجي من.",
+      "usage": "كلام مع الدكتور.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-164",
+      "en": "Thanks, that's much clearer now.",
+      "ar": "شكراً، كده أوضح بكتير.",
+      "ipa": "/θæŋks ðæts mʌtʃ ˈklɪrər naʊ/",
+      "pron": "clearer فيها /klɪr/.",
+      "grammar": "comparative للتأكيد.",
+      "usage": "بعد الشرح.",
+      "level": "B2"
+    },
+    {
+      "id": "doctor-165",
+      "en": "I'll come back if it hasn't improved by Friday.",
+      "ar": "هرجع لو مفيش تحسن قبل الجمعة.",
+      "ipa": "/aɪl kʌm bæk ɪf ɪt ˈhæzənt ɪmˈpruvd baɪ ˈfraɪdeɪ/",
+      "pron": "improved آخرها /vd/.",
+      "grammar": "if + present perfect.",
+      "usage": "متابعة.",
+      "level": "B2"
     }
   ]
 }

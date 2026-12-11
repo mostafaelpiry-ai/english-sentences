@@ -1092,6 +1092,406 @@
       "grammar": "until + present simple.",
       "usage": "مساندة.",
       "level": "B1"
+    },
+    {
+      "id": "emergency-110",
+      "en": "Could you tell me exactly where you are?",
+      "ar": "ممكن تقولي مكانك بالظبط فين؟",
+      "ipa": "/kʊd ju tɛl mi ɪgˈzæktli wɛr ju ɑr/",
+      "pron": "exactly التشديد على act.",
+      "grammar": "where you are = سؤال غير مباشر.",
+      "usage": "في حالة طوارئ.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-111",
+      "en": "I need an ambulance as soon as possible.",
+      "ar": "محتاج إسعاف بأسرع وقت.",
+      "ipa": "/aɪ nid ən ˈæmbyələns əz sun əz ˈpɑsəbəl/",
+      "pron": "ambulance التشديد على am.",
+      "grammar": "as soon as possible تعبير.",
+      "usage": "مكالمة طوارئ.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-112",
+      "en": "Two cars have crashed just outside the school.",
+      "ar": "عربيتين خبطوا في بعض عند المدرسة بالظبط.",
+      "ipa": "/tu kɑrz hæv kræʃt dʒʌst aʊtˈsaɪd ðə skul/",
+      "pron": "crashed آخرها /ʃt/.",
+      "grammar": "present perfect للحدث الجديد.",
+      "usage": "إبلاغ عن حادثة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-113",
+      "en": "Someone has fallen and can't get up.",
+      "ar": "في حد وقع ومش قادر يقوم.",
+      "ipa": "/ˈsʌmwʌn hæz ˈfɔlən ənd kænt gɛt ʌp/",
+      "pron": "fallen فيها /fɔl/.",
+      "grammar": "present perfect.",
+      "usage": "وصف الحالة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-114",
+      "en": "Please stay on the line until they answer.",
+      "ar": "لو سمحت خليك على الخط لحد ما يردوا.",
+      "ipa": "/pliz steɪ ɑn ðə laɪn ənˈtɪl ðeɪ ˈænsər/",
+      "pron": "answer فيها /æn/.",
+      "grammar": "until + جملة.",
+      "usage": "في المكالمة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-115",
+      "en": "I can't move my arm, it hurts a lot.",
+      "ar": "مش قادر أحرك دراعي، بيوجعني أوي.",
+      "ipa": "/aɪ kænt muv maɪ ɑrm ɪt hɜrts ə lɑt/",
+      "pron": "hurts فيها /hɜrts/.",
+      "grammar": "it hurts = بيوجع.",
+      "usage": "وصف إصابة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-116",
+      "en": "Is it safe to move him or should we wait?",
+      "ar": "أمن إننا نحركه ولا نستنى؟",
+      "ipa": "/ɪz ɪt seɪf tə muv hɪm ɔr ʃʊd wi weɪt/",
+      "pron": "safe فيها /seɪf/.",
+      "grammar": "or في سؤال الاختيار.",
+      "usage": "إسعافات أولية.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-117",
+      "en": "He's breathing but he's unconscious.",
+      "ar": "بيتنفس بس فاقد الوعي.",
+      "ipa": "/hiz ˈbriðɪŋ bʌt hiz ʌnˈkɑnʃəs/",
+      "pron": "unconscious التشديد على con.",
+      "grammar": "but للتناقض.",
+      "usage": "وصف حالة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-118",
+      "en": "Do you know if he's allergic to anything?",
+      "ar": "تعرف لو عنده حساسية من حاجة؟",
+      "ipa": "/du ju noʊ ɪf hiz əˈlɜrdʒɪk tə ˈɛniθɪŋ/",
+      "pron": "allergic التشديد على ler.",
+      "grammar": "if + جملة.",
+      "usage": "سؤال مهم.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-119",
+      "en": "I've called the fire brigade already.",
+      "ar": "اتصلت بالمطافي خلاص.",
+      "ipa": "/aɪv kɔld ðə ˈfaɪər brɪˈgeɪd ɔlˈrɛdi/",
+      "pron": "brigade التشديد على gade.",
+      "grammar": "present perfect + already.",
+      "usage": "إبلاغ.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-120",
+      "en": "Keep away from the windows until it stops.",
+      "ar": "ابعد عن الشبابيك لحد ما يوقف.",
+      "ipa": "/kip əˈweɪ frəm ðə ˈwɪndoʊz ənˈtɪl ɪt stɑps/",
+      "pron": "away فيها /weɪ/.",
+      "grammar": "until + جملة.",
+      "usage": "تعليمات أمان.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-121",
+      "en": "There's smoke coming from the kitchen.",
+      "ar": "في دخان طالع من المطبخ.",
+      "ipa": "/ðɛrz smoʊk ˈkʌmɪŋ frəm ðə ˈkɪtʃɪn/",
+      "pron": "smoke فيها /smoʊk/.",
+      "grammar": "There's + اسم + فعل + ing.",
+      "usage": "حالة طوارئ.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-122",
+      "en": "Is there a first aid kit anywhere nearby?",
+      "ar": "في شنطة إسعافات قريبة من هنا؟",
+      "ipa": "/ɪz ðɛr ə fɜrst eɪd kɪt ˈɛniwɛr nɪrˈbaɪ/",
+      "pron": "aid فيها /eɪd/.",
+      "grammar": "anywhere nearby = في أي مكان قريب.",
+      "usage": "إسعافات أولية.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-123",
+      "en": "Could you speak to the paramedic, please?",
+      "ar": "ممكن تتكلم مع المسعف لو سمحت؟",
+      "ipa": "/kʊd ju spik tə ðə ˌpærəˈmɛdɪk pliz/",
+      "pron": "paramedic التشديد على med.",
+      "grammar": "speak to + شخص.",
+      "usage": "في المكالمة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-124",
+      "en": "I think it's better to wait for the doctor.",
+      "ar": "أنا شايف الأحسن نستنى الدكتور.",
+      "ipa": "/aɪ θɪŋk ɪts ˈbɛtər tə weɪt fər ðə ˈdɑktər/",
+      "pron": "doctor فيها /dɑk/.",
+      "grammar": "It's better to + مصدر.",
+      "usage": "قرار.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-125",
+      "en": "She's had a bad reaction to the medicine.",
+      "ar": "حصلها تفاعل وحش من الدوا.",
+      "ipa": "/ʃiz hæd ə bæd riˈækʃən tə ðə ˈmɛdəsɪn/",
+      "pron": "reaction التشديد على ac.",
+      "grammar": "have a reaction to.",
+      "usage": "حالة طبية.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-126",
+      "en": "Please unlock the door so they can get in.",
+      "ar": "لو سمحت افتح الباب عشان يقدروا يدخلوا.",
+      "ipa": "/pliz ʌnˈlɑk ðə dɔr soʊ ðeɪ kæn gɛt ɪn/",
+      "pron": "unlock التشديد على lock.",
+      "grammar": "so + نتيجة.",
+      "usage": "تعليمات.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-127",
+      "en": "I'll stay with him until help arrives.",
+      "ar": "هفضل معاه لحد ما المساعدة توصل.",
+      "ipa": "/aɪl steɪ wɪð hɪm ənˈtɪl hɛlp əˈraɪvz/",
+      "pron": "arrives آخرها /vz/.",
+      "grammar": "until + جملة.",
+      "usage": "تطمين.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-128",
+      "en": "Is there anyone else in the building?",
+      "ar": "في حد تاني في المبنى؟",
+      "ipa": "/ɪz ðɛr ˈɛniwʌn ɛls ɪn ðə ˈbɪldɪŋ/",
+      "pron": "anyone فيها /ɛni/.",
+      "grammar": "anyone else = حد تاني.",
+      "usage": "سؤال أمان.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-129",
+      "en": "The road is blocked, so take the other entrance.",
+      "ar": "الطريق مقفول، فخد المدخل التاني.",
+      "ipa": "/ðə roʊd ɪz blɑkt soʊ teɪk ði ˈʌðər ˈɛntrəns/",
+      "pron": "blocked آخرها /kt/.",
+      "grammar": "so + نتيجة.",
+      "usage": "تعليمات.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-130",
+      "en": "I've lost my keys and I'm locked out.",
+      "ar": "ضيعت مفاتيحي وأنا مقفول بره.",
+      "ipa": "/aɪv lɔst maɪ kiz ənd aɪm lɑkt aʊt/",
+      "pron": "locked فيها /lɑkt/.",
+      "grammar": "locked out = مقفول بره.",
+      "usage": "طلب مساعدة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-131",
+      "en": "Could you send someone to check the gas smell?",
+      "ar": "ممكن تبعتوا حد يتأكد من ريحة الغاز؟",
+      "ipa": "/kʊd ju sɛnd ˈsʌmwʌn tə tʃɛk ðə gæs smɛl/",
+      "pron": "gas فيها /gæs/.",
+      "grammar": "send someone to + مصدر.",
+      "usage": "حالة خطرة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-132",
+      "en": "Don't touch anything until the power is off.",
+      "ar": "متمسكش أي حاجة لحد ما الكهربا تقطع.",
+      "ipa": "/doʊnt tʌtʃ ˈɛniθɪŋ ənˈtɪl ðə ˈpaʊər ɪz ɔf/",
+      "pron": "power فيها /paʊ/.",
+      "grammar": "until + جملة.",
+      "usage": "تعليمات أمان.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-133",
+      "en": "It looks worse than it is, I think.",
+      "ar": "شكلها أصعب من حقيقتها على ما أعتقد.",
+      "ipa": "/ɪt lʊks wɜrs ðæn ɪt ɪz aɪ θɪŋk/",
+      "pron": "worse فيها /wɜrs/.",
+      "grammar": "comparative + than.",
+      "usage": "تطمين.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-134",
+      "en": "Has anyone been able to reach her family?",
+      "ar": "حد قدر يوصل لعيلتها؟",
+      "ipa": "/hæz ˈɛniwʌn bɪn ˈeɪbəl tə ritʃ hɜr ˈfæməli/",
+      "pron": "reach فيها /ritʃ/.",
+      "grammar": "be able to + مصدر.",
+      "usage": "في الطوارئ.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-135",
+      "en": "I'd rather not move him without advice.",
+      "ar": "أفضل ماحركهوش من غير نصيحة طبية.",
+      "ipa": "/aɪd ˈræðər nɑt muv hɪm wɪˈðaʊt ədˈvaɪs/",
+      "pron": "advice فيها /vaɪs/.",
+      "grammar": "without + اسم.",
+      "usage": "قرار.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-136",
+      "en": "The ambulance is on its way, they said.",
+      "ar": "قالوا إن الإسعاف في السكة.",
+      "ipa": "/ði ˈæmbyələns ɪz ɑn ɪts weɪ ðeɪ sɛd/",
+      "pron": "way فيها /weɪ/.",
+      "grammar": "on its way = في السكة.",
+      "usage": "طمأنة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-137",
+      "en": "Please keep the line free in case they call back.",
+      "ar": "لو سمحت سيب الخط فاضي لو رجعوا كلموك.",
+      "ipa": "/pliz kip ðə laɪn fri ɪn keɪs ðeɪ kɔl bæk/",
+      "pron": "case فيها /keɪs/.",
+      "grammar": "in case + جملة.",
+      "usage": "تعليمات.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-138",
+      "en": "There's water everywhere and it's rising.",
+      "ar": "مية في كل حتة ومستمرة تزيد.",
+      "ipa": "/ðɛrz ˈwɔtər ˈɛvriwɛr ənd ɪts ˈraɪzɪŋ/",
+      "pron": "rising فيها /raɪ/.",
+      "grammar": "present continuous.",
+      "usage": "حالة طوارئ.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-139",
+      "en": "I can't find the fire exit on this floor.",
+      "ar": "مش لاقي مخرج الطوارئ في الدور ده.",
+      "ipa": "/aɪ kænt faɪnd ðə ˈfaɪər ˈɛgzɪt ɑn ðɪs flɔr/",
+      "pron": "exit التشديد على ex.",
+      "grammar": "on + دور.",
+      "usage": "سؤال أمان.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-140",
+      "en": "Could you stay on the phone while I check?",
+      "ar": "ممكن تفضل على الخط وأنا أتأكد؟",
+      "ipa": "/kʊd ju steɪ ɑn ðə foʊn waɪl aɪ tʃɛk/",
+      "pron": "while فيها /waɪl/.",
+      "grammar": "while + جملة.",
+      "usage": "في المكالمة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-141",
+      "en": "We need to leave the building immediately.",
+      "ar": "لازم نسيب المبنى على طول.",
+      "ipa": "/wi nid tə liv ðə ˈbɪldɪŋ ɪˈmidiətli/",
+      "pron": "immediately التشديد على me.",
+      "grammar": "need to + مصدر.",
+      "usage": "تعليمات.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-142",
+      "en": "Is it alright to give him some water?",
+      "ar": "ينفع نديله شوية مية؟",
+      "ipa": "/ɪz ɪt ɔlˈraɪt tə gɪv hɪm sʌm ˈwɔtər/",
+      "pron": "alright فيها /ɔl/.",
+      "grammar": "Is it alright to + مصدر.",
+      "usage": "إسعافات أولية.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-143",
+      "en": "The police asked us to wait outside.",
+      "ar": "الشرطة طلبت مننا نستنى بره.",
+      "ipa": "/ðə pəˈlis æskt ʌs tə weɪt aʊtˈsaɪd/",
+      "pron": "police التشديد على lice.",
+      "grammar": "ask someone to + مصدر.",
+      "usage": "بعد حادثة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-144",
+      "en": "I've written down the address for you.",
+      "ar": "كتبتلك العنوان.",
+      "ipa": "/aɪv ˈrɪtən daʊn ði əˈdrɛs fər ju/",
+      "pron": "written فيها /rɪt/.",
+      "grammar": "write down = يكتب.",
+      "usage": "في المكالمة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-145",
+      "en": "He said he felt dizzy before he fell.",
+      "ar": "قال إنه حس بدوخة قبل ما يقع.",
+      "ipa": "/hi sɛd hi fɛlt ˈdɪzi bɪˈfɔr hi fɛl/",
+      "pron": "dizzy فيها /dɪz/.",
+      "grammar": "before + جملة.",
+      "usage": "وصف الحالة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-146",
+      "en": "It's better to keep him warm and still.",
+      "ar": "أحسن نخليه دافي ومايتحركش.",
+      "ipa": "/ɪts ˈbɛtər tə kip hɪm wɔrm ənd stɪl/",
+      "pron": "warm فيها /wɔrm/.",
+      "grammar": "It's better to + مصدر.",
+      "usage": "إسعافات أولية.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-147",
+      "en": "Could you confirm the nearest hospital?",
+      "ar": "ممكن تأكدلي أقرب مستشفى؟",
+      "ipa": "/kʊd ju kənˈfɜrm ðə ˈnɪrəst ˈhɑspɪtəl/",
+      "pron": "hospital التشديد على hos.",
+      "grammar": "confirm + اسم.",
+      "usage": "في الطوارئ.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-148",
+      "en": "Everything is under control now, thank you.",
+      "ar": "كل حاجة بقت تحت السيطرة، شكراً.",
+      "ipa": "/ˈɛvriθɪŋ ɪz ˈʌndər kənˈtroʊl naʊ θæŋk ju/",
+      "pron": "control التشديد على trol.",
+      "grammar": "under control تعبير.",
+      "usage": "بعد المساعدة.",
+      "level": "B2"
+    },
+    {
+      "id": "emergency-149",
+      "en": "I'll let you know as soon as we hear anything.",
+      "ar": "هقولك أول ما نسمع أي حاجة.",
+      "ipa": "/aɪl lɛt ju noʊ əz sun əz wi hɪr ˈɛniθɪŋ/",
+      "pron": "hear فيها /hɪr/.",
+      "grammar": "as soon as + جملة.",
+      "usage": "متابعة.",
+      "level": "B2"
     }
   ]
 }

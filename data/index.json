@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4320,
+  "total": 4400,
   "topics": [
     {
       "id": "greetings",
@@ -119,12 +119,12 @@
       "titleEn": "Doctor and pharmacy",
       "icon": "🩺",
       "file": "data/doctor.json",
-      "count": 125,
+      "count": 165,
       "levels": {
         "A2": 31,
         "A1": 40,
         "B1": 53,
-        "B2": 1
+        "B2": 41
       }
     },
     {
@@ -175,11 +175,12 @@
       "titleEn": "Emergencies",
       "icon": "🚨",
       "file": "data/emergency.json",
-      "count": 109,
+      "count": 149,
       "levels": {
         "A1": 25,
         "A2": 22,
-        "B1": 62
+        "B1": 62,
+        "B2": 40
       }
     },
     {
