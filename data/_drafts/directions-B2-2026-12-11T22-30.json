@@ -1,0 +1,137 @@
+{
+ "topic": "directions",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Excuse me, is this the right way to the station?",
+   "ar": "لو سمحت، ده الطريق الصح للمحطة؟",
+   "ipa": "/ɪkˈskyuz mi ɪz ðɪs ðə raɪt weɪ tə ðə ˈsteɪʃən/",
+   "pron": "Excuse فيها /skyuz/.",
+   "grammar": "the way to + مكان.",
+   "usage": "سؤال في الشارع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Is it walkable, or should I take a taxi?",
+   "ar": "ينفع أمشي ولا أركب تاكسي؟",
+   "ipa": "/ɪz ɪt ˈwɔkəbəl ɔr ʃʊd aɪ teɪk ə ˈtæksi/",
+   "pron": "walkable التشديد على walk.",
+   "grammar": "or في سؤال الاختيار.",
+   "usage": "قبل ما تمشي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Turn left at the second set of lights.",
+   "ar": "خد شمال عند تاني إشارة.",
+   "ipa": "/tɜrn lɛft ət ðə ˈsɛkənd sɛt əv laɪts/",
+   "pron": "lights فيها /laɪts/.",
+   "grammar": "at + علامة للاتجاه.",
+   "usage": "شرح طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Keep going until you reach the roundabout.",
+   "ar": "امشي على طول لحد ما توصل الدوار.",
+   "ipa": "/kip ˈgoʊɪŋ ənˈtɪl ju ritʃ ðə ˈraʊndəbaʊt/",
+   "pron": "roundabout التشديد على round.",
+   "grammar": "until + جملة.",
+   "usage": "شرح طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "It's just past the pharmacy on your right.",
+   "ar": "هو بعد الصيدلية على يمينك بشوية.",
+   "ipa": "/ɪts dʒʌst pæst ðə ˈfɑrməsi ɑn jər raɪt/",
+   "pron": "past فيها /pæst/.",
+   "grammar": "just past = بعد بشوية.",
+   "usage": "تحديد المكان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Could you show me on the map where we are?",
+   "ar": "ممكن توريني على الخريطة إحنا فين؟",
+   "ipa": "/kʊd ju ʃoʊ mi ɑn ðə mæp wɛr wi ɑr/",
+   "pron": "map فيها /mæp/.",
+   "grammar": "where we are = سؤال غير مباشر.",
+   "usage": "في الموبايل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I think we've taken the wrong turning.",
+   "ar": "أعتقد خدنا المنعطف الغلط.",
+   "ipa": "/aɪ θɪŋk wiv ˈteɪkən ðə rɔŋ ˈtɜrnɪŋ/",
+   "pron": "taken فيها /teɪk/.",
+   "grammar": "present perfect.",
+   "usage": "لما تتوه.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Is there a shorter route during rush hour?",
+   "ar": "في طريق أقصر في وقت الزحمة؟",
+   "ipa": "/ɪz ðɛr ə ˈʃɔrtər rut ˈdʊrɪŋ rʌʃ ˈaʊər/",
+   "pron": "route فيها /rut/.",
+   "grammar": "during + وقت.",
+   "usage": "تخطيط سفر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Follow the signs for the airport, then take the motorway.",
+   "ar": "امشي ورا اللوحات بتاعة المطار وبعدين خد الطريق السريع.",
+   "ipa": "/ˈfɑloʊ ðə saɪnz fər ði ˈɛrpɔrt ðɛn teɪk ðə ˈmoʊtərweɪ/",
+   "pron": "signs فيها /saɪnz/.",
+   "grammar": "then لترتيب الخطوات.",
+   "usage": "شرح طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "The entrance is round the back of the building.",
+   "ar": "المدخل ورا المبنى.",
+   "ipa": "/ði ˈɛntrəns ɪz raʊnd ðə bæk əv ðə ˈbɪldɪŋ/",
+   "pron": "entrance التشديد على en.",
+   "grammar": "round the back = من ورا.",
+   "usage": "وصف مكان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Could you tell me which platform the train leaves from?",
+   "ar": "ممكن تقولي القطر بيقوم من أنهي رصيف؟",
+   "ipa": "/kʊd ju tɛl mi wɪtʃ ˈplætfɔrm ðə treɪn livz frəm/",
+   "pron": "platform التشديد على plat.",
+   "grammar": "which + اسم في السؤال غير المباشر.",
+   "usage": "في المحطة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I'm looking for the street behind the mosque.",
+   "ar": "بدور على الشارع اللي ورا الجامع.",
+   "ipa": "/aɪm ˈlʊkɪŋ fər ðə strit bɪˈhaɪnd ðə mɑsk/",
+   "pron": "mosque فيها /mɑsk/.",
+   "grammar": "behind + مكان.",
+   "usage": "سؤال في الشارع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Thanks, you've been really helpful.",
+   "ar": "شكراً، ساعدتني بجد.",
+   "ipa": "/θæŋks juv bɪn ˈrɪəli ˈhɛlpfəl/",
+   "pron": "helpful فيها /hɛlp/.",
+   "grammar": "present perfect للتقييم.",
+   "usage": "بعد المساعدة.",
+   "level": "B2"
+  }
+ ]
+}

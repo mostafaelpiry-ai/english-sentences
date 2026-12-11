@@ -19933,5 +19933,70 @@
   "id": "banking-180",
   "topic": "banking",
   "text": "Thanks, that answers everything I needed."
+ },
+ {
+  "id": "directions-133",
+  "topic": "directions",
+  "text": "Excuse me, is this the right way to the station?"
+ },
+ {
+  "id": "directions-134",
+  "topic": "directions",
+  "text": "Is it walkable, or should I take a taxi?"
+ },
+ {
+  "id": "directions-135",
+  "topic": "directions",
+  "text": "Turn left at the second set of lights."
+ },
+ {
+  "id": "directions-136",
+  "topic": "directions",
+  "text": "Keep going until you reach the roundabout."
+ },
+ {
+  "id": "directions-137",
+  "topic": "directions",
+  "text": "It's just past the pharmacy on your right."
+ },
+ {
+  "id": "directions-138",
+  "topic": "directions",
+  "text": "Could you show me on the map where we are?"
+ },
+ {
+  "id": "directions-139",
+  "topic": "directions",
+  "text": "I think we've taken the wrong turning."
+ },
+ {
+  "id": "directions-140",
+  "topic": "directions",
+  "text": "Is there a shorter route during rush hour?"
+ },
+ {
+  "id": "directions-141",
+  "topic": "directions",
+  "text": "Follow the signs for the airport, then take the motorway."
+ },
+ {
+  "id": "directions-142",
+  "topic": "directions",
+  "text": "The entrance is round the back of the building."
+ },
+ {
+  "id": "directions-143",
+  "topic": "directions",
+  "text": "Could you tell me which platform the train leaves from?"
+ },
+ {
+  "id": "directions-144",
+  "topic": "directions",
+  "text": "I'm looking for the street behind the mosque."
+ },
+ {
+  "id": "directions-145",
+  "topic": "directions",
+  "text": "Thanks, you've been really helpful."
  }
 ]
