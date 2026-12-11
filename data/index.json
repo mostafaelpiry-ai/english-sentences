@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 3267,
+  "total": 3347,
   "topics": [
     {
       "id": "greetings",
@@ -99,11 +99,11 @@
       "titleEn": "Money and banking",
       "icon": "🏦",
       "file": "data/money.json",
-      "count": 99,
+      "count": 139,
       "levels": {
         "A1": 40,
         "A2": 40,
-        "B1": 19
+        "B1": 59
       }
     },
     {
@@ -219,11 +219,11 @@
       "titleEn": "At the airport",
       "icon": "🛫",
       "file": "data/airport.json",
-      "count": 106,
+      "count": 146,
       "levels": {
         "A2": 41,
         "A1": 40,
-        "B1": 25
+        "B1": 65
       }
     },
     {

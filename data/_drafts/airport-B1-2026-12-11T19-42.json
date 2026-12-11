@@ -1,0 +1,407 @@
+{
+ "topic": "airport",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Do I need to check in online or at the desk?",
+   "ar": "لازم أعمل تشيك إن أونلاين ولا على الكاونتر؟",
+   "ipa": "/du aɪ nid tə tʃɛk ɪn ɑnˈlaɪn ɔr ət ðə dɛsk/",
+   "pron": "online التشديد على line.",
+   "grammar": "or للسؤال بين اختيارين.",
+   "usage": "قبل السفر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "My flight has been moved to another terminal.",
+   "ar": "رحلتي اتنقلت لمبنى تاني.",
+   "ipa": "/maɪ flaɪt həz bɪn muvd tə əˈnʌðər ˈtɜrmɪnəl/",
+   "pron": "terminal التشديد على ter.",
+   "grammar": "present perfect passive.",
+   "usage": "لما المبنى يتغير.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Could you tell me which gate it leaves from?",
+   "ar": "ممكن تقولي بتطلع من أي بوابة؟",
+   "ipa": "/kʊd ju tɛl mi wɪtʃ geɪt ɪt livz frəm/",
+   "pron": "which فيها /wɪtʃ/.",
+   "grammar": "which + اسم في السؤال غير المباشر.",
+   "usage": "سؤال في المطار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I'd like to check in this bag and keep the other one.",
+   "ar": "عايز أشيّك الشنطة دي وأسيب التانية معايا.",
+   "ipa": "/aɪd laɪk tə tʃɛk ɪn ðɪs bæg ænd kip ði ˈʌðər wʌn/",
+   "pron": "keep فيها /i/ طويلة.",
+   "grammar": "keep + مفعول.",
+   "usage": "على الكاونتر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Is there any chance of an earlier flight?",
+   "ar": "في أي فرصة لرحلة أبدر؟",
+   "ipa": "/ɪz ðɛr ˈɛni tʃæns əv ən ˈɜrliər flaɪt/",
+   "pron": "chance فيها /æ/.",
+   "grammar": "chance of + اسم.",
+   "usage": "لما تتأخر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I've missed my connection, what are my options?",
+   "ar": "فاتتني رحلة الترانسيت، إيه الخيارات؟",
+   "ipa": "/aɪv mɪst maɪ kəˈnɛkʃən wʌt ɑr maɪ ˈɑpʃənz/",
+   "pron": "connection التشديد على nec.",
+   "grammar": "present perfect للنتيجة.",
+   "usage": "في مكتب الشركة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Will I need to collect my bag and check it in again?",
+   "ar": "هحتاج أستلم شنطتي وأشيّكها تاني؟",
+   "ipa": "/wɪl aɪ nid tə kəˈlɛkt maɪ bæg ænd tʃɛk ɪt ɪn əˈgɛn/",
+   "pron": "collect التشديد على lect.",
+   "grammar": "need to + مصدر.",
+   "usage": "في الترانسيت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "The boarding pass says boarding starts at half past six.",
+   "ar": "البوردينج باص بيقول الصعود بيبدأ ستة ونص.",
+   "ipa": "/ðə ˈbɔrdɪŋ pæs sɛz ˈbɔrdɪŋ stɑrts ət hæf pæst sɪks/",
+   "pron": "half الـ l ساكتة.",
+   "grammar": "starts at + وقت.",
+   "usage": "قراءة البوردينج.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Could you help me find the transfer desk?",
+   "ar": "ممكن تساعدني ألاقي مكتب الترانسيت؟",
+   "ipa": "/kʊd ju hɛlp mi faɪnd ðə ˈtrænsfər dɛsk/",
+   "pron": "find فيها /aɪ/.",
+   "grammar": "help + شخص + مصدر.",
+   "usage": "في مطار كبير.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I'm travelling with medication that needs to stay cold.",
+   "ar": "مسافر بدوا محتاج يفضل بارد.",
+   "ipa": "/aɪm ˈtrævəlɪŋ wɪð ˌmɛdɪˈkeɪʃən ðæt nidz tə steɪ koʊld/",
+   "pron": "medication التشديد على ca.",
+   "grammar": "that + جملة وصفية.",
+   "usage": "في التفتيش.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Do I have to declare this in customs?",
+   "ar": "لازم أصرح بالحاجة دي في الجمارك؟",
+   "ipa": "/du aɪ hæv tə dɪˈklɛr ðɪs ɪn ˈkʌstəmz/",
+   "pron": "customs فيها /ʌ/.",
+   "grammar": "have to = لازم.",
+   "usage": "في الجمارك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Could you weigh this bag and tell me the extra cost?",
+   "ar": "ممكن توزن الشنطة وتقولي التكلفة الزيادة؟",
+   "ipa": "/kʊd ju weɪ ðɪs bæg ænd tɛl mi ði ˈɛkstrə kɔst/",
+   "pron": "weigh الـ gh ساكتة.",
+   "grammar": "tell + شخص + مفعولين.",
+   "usage": "في الوزن.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "My flight is boarding and I'm still at security.",
+   "ar": "رحلتي بتصعد وأنا لسه في التفتيش.",
+   "ipa": "/maɪ flaɪt ɪz ˈbɔrdɪŋ ænd aɪm stɪl ət sɪˈkyʊrəti/",
+   "pron": "security التشديد على cur.",
+   "grammar": "present continuous للحالة الحالية.",
+   "usage": "لما تتأخر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Could you call the gate and tell them I'm coming?",
+   "ar": "ممكن تكلم البوابة وتقولهم إني جاي؟",
+   "ipa": "/kʊd ju kɔl ðə geɪt ænd tɛl ðɛm aɪm ˈkʌmɪŋ/",
+   "pron": "coming فيها /ʌ/.",
+   "grammar": "tell them + جملة.",
+   "usage": "في حالة تأخير.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I'd like to change my return date to the tenth.",
+   "ar": "عايز أغير تاريخ الرجوع للعاشر.",
+   "ipa": "/aɪd laɪk tə tʃeɪndʒ maɪ rɪˈtɜrn deɪt tə ðə tɛnθ/",
+   "pron": "tenth آخرها /θ/.",
+   "grammar": "change + مفعول + to.",
+   "usage": "في مكتب الشركة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Is the lounge open before six in the morning?",
+   "ar": "اللاونج فاتح قبل ستة الصبح؟",
+   "ipa": "/ɪz ðə laʊndʒ ˈoʊpən bɪˈfɔr sɪks ɪn ðə ˈmɔrnɪŋ/",
+   "pron": "lounge فيها /aʊndʒ/.",
+   "grammar": "open before + وقت.",
+   "usage": "سؤال عن اللاونج.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Could I get a seat with extra legroom near the front?",
+   "ar": "ممكن كرسي فيه مساحة زيادة للرجل قدام؟",
+   "ipa": "/kʊd aɪ gɛt ə sit wɪð ˈɛkstrə ˈlɛgrum nɪr ðə frʌnt/",
+   "pron": "legroom التشديد على leg.",
+   "grammar": "with + اسم للوصف.",
+   "usage": "في الحجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "The airline lost my bag on the way here.",
+   "ar": "الشركة ضيعت شنطتي وأنا جاي.",
+   "ipa": "/ði ˈɛrlaɪn lɔst maɪ bæg ɑn ðə weɪ hɪr/",
+   "pron": "airline التشديد على air.",
+   "grammar": "lose في الماضي = lost.",
+   "usage": "في مكتب المفقودات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "How soon can I expect my bag to be delivered?",
+   "ar": "شنطتي هتوصل قد إيه؟",
+   "ipa": "/haʊ sun kæn aɪ ɪkˈspɛkt maɪ bæg tə bi dɪˈlɪvərd/",
+   "pron": "soon فيها /u/ طويلة.",
+   "grammar": "expect + مفعول + to + مصدر.",
+   "usage": "بعد تقرير شنطة مفقودة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Do I need to fill in a claim form?",
+   "ar": "لازم أملأ استمارة مطالبة؟",
+   "ipa": "/du aɪ nid tə fɪl ɪn ə kleɪm fɔrm/",
+   "pron": "claim فيها /eɪ/.",
+   "grammar": "fill in = يملأ.",
+   "usage": "في مكتب المفقودات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "My passport was stamped at the wrong page.",
+   "ar": "ختموا على صفحة غلط في الباسبور.",
+   "ipa": "/maɪ ˈpæspɔrt wəz stæmpt ət ðə rɔŋ peɪdʒ/",
+   "pron": "stamped آخرها /pt/.",
+   "grammar": "passive في الماضي.",
+   "usage": "في الجوازات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Could you tell me how long the queue usually takes?",
+   "ar": "ممكن تقولي الطابور بياخد وقت قد إيه؟",
+   "ipa": "/kʊd ju tɛl mi haʊ lɔŋ ðə kyu ˈjuʒuəli teɪks/",
+   "pron": "queue بتتقال /kyu/.",
+   "grammar": "how long + فاعل + فعل.",
+   "usage": "في التفتيش.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I'd rather take a later flight than rush.",
+   "ar": "أفضل آخد رحلة بعدين على ما أستعجل.",
+   "ipa": "/aɪd ˈræðər teɪk ə ˈleɪtər flaɪt ðæn rʌʃ/",
+   "pron": "rather فيها /ð/.",
+   "grammar": "would rather + مصدر + than.",
+   "usage": "قرار في المطار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Is there a place where I can charge my phone?",
+   "ar": "في مكان أقدر أشحن فيه تليفوني؟",
+   "ipa": "/ɪz ðɛr ə pleɪs wɛr aɪ kæn tʃɑrdʒ maɪ foʊn/",
+   "pron": "charge فيها /tʃ/.",
+   "grammar": "where + جملة وصفية.",
+   "usage": "في صالة الانتظار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "The gate changed twice in the last hour.",
+   "ar": "البوابة اتغيرت مرتين في آخر ساعة.",
+   "ipa": "/ðə geɪt tʃeɪndʒd twaɪs ɪn ðə læst ˈaʊər/",
+   "pron": "changed آخرها /dʒd/.",
+   "grammar": "past simple لحدث متكرر.",
+   "usage": "متابعة الشاشات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Could you check if my name is on the upgrade list?",
+   "ar": "ممكن تتأكد لو اسمي في قائمة الترقية؟",
+   "ipa": "/kʊd ju tʃɛk ɪf maɪ neɪm ɪz ɑn ði ˈʌpgreɪd lɪst/",
+   "pron": "upgrade التشديد على up.",
+   "grammar": "if + جملة في السؤال غير المباشر.",
+   "usage": "في الكاونتر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "I need to be at the gate forty minutes before departure.",
+   "ar": "لازم أكون على البوابة قبل الطيران بأربعين دقيقة.",
+   "ipa": "/aɪ nid tə bi ət ðə geɪt ˈfɔrti ˈmɪnɪts bɪˈfɔr dɪˈpɑrtʃər/",
+   "pron": "departure التشديد على par.",
+   "grammar": "before + اسم.",
+   "usage": "تنظيم الوقت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Will the airline provide a hotel for the overnight delay?",
+   "ar": "الشركة هتوفر فندق للتأخير لليوم اللي بعده؟",
+   "ipa": "/wɪl ði ˈɛrlaɪn prəˈvaɪd ə hoʊˈtɛl fər ði ˈoʊvərnaɪt dɪˈleɪ/",
+   "pron": "provide التشديد على vide.",
+   "grammar": "will + مصدر للسؤال عن المستقبل.",
+   "usage": "تأخير طويل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Could you put my bag on the next flight?",
+   "ar": "ممكن تحطوا شنطتي على الرحلة الجاية؟",
+   "ipa": "/kʊd ju pʊt maɪ bæg ɑn ðə nɛkst flaɪt/",
+   "pron": "put فيها /ʊ/.",
+   "grammar": "put on + مكان.",
+   "usage": "شنطة اتأخرت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "I've already checked in online, do I still need the desk?",
+   "ar": "عملت تشيك إن أونلاين، لسه محتاج الكاونتر؟",
+   "ipa": "/aɪv ɔlˈrɛdi tʃɛkt ɪn ɑnˈlaɪn du aɪ stɪl nid ðə dɛsk/",
+   "pron": "already التشديد على rea.",
+   "grammar": "present perfect + still.",
+   "usage": "قبل السفر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Is this the shortest queue for security?",
+   "ar": "ده أقصر طابور للتفتيش؟",
+   "ipa": "/ɪz ðɪs ðə ˈʃɔrtəst kyu fər sɪˈkyʊrəti/",
+   "pron": "shortest التشديد على short.",
+   "grammar": "superlative للمقارنة.",
+   "usage": "في المطار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "My child is travelling on a separate ticket.",
+   "ar": "ابني مسافر على تذكرة لوحدها.",
+   "ipa": "/maɪ tʃaɪld ɪz ˈtrævəlɪŋ ɑn ə ˈsɛpərət ˈtɪkɪt/",
+   "pron": "separate التشديد على sep.",
+   "grammar": "on a ticket = بتذكرة.",
+   "usage": "في الكاونتر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Could you tell me where the lost property office is?",
+   "ar": "ممكن تقولي مكتب المفقودات فين؟",
+   "ipa": "/kʊd ju tɛl mi wɛr ðə lɔst ˈprɑpərti ˈɔfɪs ɪz/",
+   "pron": "property التشديد على prop.",
+   "grammar": "where + جملة في السؤال غير المباشر.",
+   "usage": "لما تنسى حاجة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "I'd like to pay for the extra bag by card.",
+   "ar": "عايز أدفع الشنطة الزيادة بالكارت.",
+   "ipa": "/aɪd laɪk tə peɪ fər ði ˈɛkstrə bæg baɪ kɑrd/",
+   "pron": "pay for + اسم.",
+   "grammar": "pay for = يدفع تمن حاجة.",
+   "usage": "في الكاونتر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "Does the airport train run all night?",
+   "ar": "قطار المطار بيشتغل طول الليل؟",
+   "ipa": "/dʌz ði ˈɛrpɔrt treɪn rʌn ɔl naɪt/",
+   "pron": "airport التشديد على air.",
+   "grammar": "Does + فعل للعادة.",
+   "usage": "سؤال عن المواصلات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I was told my bag would go straight through.",
+   "ar": "قالولي إن شنطتي هتعدي على طول.",
+   "ipa": "/aɪ wəz toʊld maɪ bæg wʊd goʊ streɪt θru/",
+   "pron": "straight فيها /streɪt/.",
+   "grammar": "reported speech مع would.",
+   "usage": "في الترانسيت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Could you confirm the boarding time for the second leg?",
+   "ar": "ممكن تأكدلي وقت الصعود للرحلة التانية؟",
+   "ipa": "/kʊd ju kənˈfɜrm ðə ˈbɔrdɪŋ taɪm fər ðə ˈsɛkənd lɛg/",
+   "pron": "leg فيها /ɛ/.",
+   "grammar": "for + الجزء المحدد.",
+   "usage": "في رحلة بترانزيت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "The screen shows my flight as delayed, is that correct?",
+   "ar": "الشاشة بتقول رحلتي متأخرة، ده صح؟",
+   "ipa": "/ðə skrin ʃoʊz maɪ flaɪt əz dɪˈleɪd ɪz ðæt kəˈrɛkt/",
+   "pron": "correct التشديد على rect.",
+   "grammar": "as + صفة بعد show.",
+   "usage": "تأكيد معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "I'd like to sit with my family, we booked together.",
+   "ar": "عايز أقعد مع عيلتي، حجزنا مع بعض.",
+   "ipa": "/aɪd laɪk tə sɪt wɪð maɪ ˈfæməli wi bʊkt təˈgɛðər/",
+   "pron": "together التشديد على ge.",
+   "grammar": "with + شخص.",
+   "usage": "في الكاونتر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thanks for your help, I'll head to the gate now.",
+   "ar": "شكراً على مساعدتك، هروح للبوابة دلوقتي.",
+   "ipa": "/θæŋks fər jər hɛlp aɪl hɛd tə ðə geɪt naʊ/",
+   "pron": "head فيها /ɛ/.",
+   "grammar": "will + مصدر للنية.",
+   "usage": "وأنت ماشي.",
+   "level": "B1"
+  }
+ ]
+}

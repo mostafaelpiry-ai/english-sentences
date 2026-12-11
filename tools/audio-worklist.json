@@ -530,6 +530,206 @@
   "text": "I am happy to travel."
  },
  {
+  "id": "airport-107",
+  "topic": "airport",
+  "text": "Do I need to check in online or at the desk?"
+ },
+ {
+  "id": "airport-108",
+  "topic": "airport",
+  "text": "My flight has been moved to another terminal."
+ },
+ {
+  "id": "airport-109",
+  "topic": "airport",
+  "text": "Could you tell me which gate it leaves from?"
+ },
+ {
+  "id": "airport-110",
+  "topic": "airport",
+  "text": "I'd like to check in this bag and keep the other one."
+ },
+ {
+  "id": "airport-111",
+  "topic": "airport",
+  "text": "Is there any chance of an earlier flight?"
+ },
+ {
+  "id": "airport-112",
+  "topic": "airport",
+  "text": "I've missed my connection, what are my options?"
+ },
+ {
+  "id": "airport-113",
+  "topic": "airport",
+  "text": "Will I need to collect my bag and check it in again?"
+ },
+ {
+  "id": "airport-114",
+  "topic": "airport",
+  "text": "The boarding pass says boarding starts at half past six."
+ },
+ {
+  "id": "airport-115",
+  "topic": "airport",
+  "text": "Could you help me find the transfer desk?"
+ },
+ {
+  "id": "airport-116",
+  "topic": "airport",
+  "text": "I'm travelling with medication that needs to stay cold."
+ },
+ {
+  "id": "airport-117",
+  "topic": "airport",
+  "text": "Do I have to declare this in customs?"
+ },
+ {
+  "id": "airport-118",
+  "topic": "airport",
+  "text": "Could you weigh this bag and tell me the extra cost?"
+ },
+ {
+  "id": "airport-119",
+  "topic": "airport",
+  "text": "My flight is boarding and I'm still at security."
+ },
+ {
+  "id": "airport-120",
+  "topic": "airport",
+  "text": "Could you call the gate and tell them I'm coming?"
+ },
+ {
+  "id": "airport-121",
+  "topic": "airport",
+  "text": "I'd like to change my return date to the tenth."
+ },
+ {
+  "id": "airport-122",
+  "topic": "airport",
+  "text": "Is the lounge open before six in the morning?"
+ },
+ {
+  "id": "airport-123",
+  "topic": "airport",
+  "text": "Could I get a seat with extra legroom near the front?"
+ },
+ {
+  "id": "airport-124",
+  "topic": "airport",
+  "text": "The airline lost my bag on the way here."
+ },
+ {
+  "id": "airport-125",
+  "topic": "airport",
+  "text": "How soon can I expect my bag to be delivered?"
+ },
+ {
+  "id": "airport-126",
+  "topic": "airport",
+  "text": "Do I need to fill in a claim form?"
+ },
+ {
+  "id": "airport-127",
+  "topic": "airport",
+  "text": "My passport was stamped at the wrong page."
+ },
+ {
+  "id": "airport-128",
+  "topic": "airport",
+  "text": "Could you tell me how long the queue usually takes?"
+ },
+ {
+  "id": "airport-129",
+  "topic": "airport",
+  "text": "I'd rather take a later flight than rush."
+ },
+ {
+  "id": "airport-130",
+  "topic": "airport",
+  "text": "Is there a place where I can charge my phone?"
+ },
+ {
+  "id": "airport-131",
+  "topic": "airport",
+  "text": "The gate changed twice in the last hour."
+ },
+ {
+  "id": "airport-132",
+  "topic": "airport",
+  "text": "Could you check if my name is on the upgrade list?"
+ },
+ {
+  "id": "airport-133",
+  "topic": "airport",
+  "text": "I need to be at the gate forty minutes before departure."
+ },
+ {
+  "id": "airport-134",
+  "topic": "airport",
+  "text": "Will the airline provide a hotel for the overnight delay?"
+ },
+ {
+  "id": "airport-135",
+  "topic": "airport",
+  "text": "Could you put my bag on the next flight?"
+ },
+ {
+  "id": "airport-136",
+  "topic": "airport",
+  "text": "I've already checked in online, do I still need the desk?"
+ },
+ {
+  "id": "airport-137",
+  "topic": "airport",
+  "text": "Is this the shortest queue for security?"
+ },
+ {
+  "id": "airport-138",
+  "topic": "airport",
+  "text": "My child is travelling on a separate ticket."
+ },
+ {
+  "id": "airport-139",
+  "topic": "airport",
+  "text": "Could you tell me where the lost property office is?"
+ },
+ {
+  "id": "airport-140",
+  "topic": "airport",
+  "text": "I'd like to pay for the extra bag by card."
+ },
+ {
+  "id": "airport-141",
+  "topic": "airport",
+  "text": "Does the airport train run all night?"
+ },
+ {
+  "id": "airport-142",
+  "topic": "airport",
+  "text": "I was told my bag would go straight through."
+ },
+ {
+  "id": "airport-143",
+  "topic": "airport",
+  "text": "Could you confirm the boarding time for the second leg?"
+ },
+ {
+  "id": "airport-144",
+  "topic": "airport",
+  "text": "The screen shows my flight as delayed, is that correct?"
+ },
+ {
+  "id": "airport-145",
+  "topic": "airport",
+  "text": "I'd like to sit with my family, we booked together."
+ },
+ {
+  "id": "airport-146",
+  "topic": "airport",
+  "text": "Thanks for your help, I'll head to the gate now."
+ },
+ {
   "id": "banking-001",
   "topic": "banking",
   "text": "I want to open a savings account, not a current one."
@@ -8998,6 +9198,206 @@
   "id": "money-099",
   "topic": "money",
   "text": "I want to change money."
+ },
+ {
+  "id": "money-100",
+  "topic": "money",
+  "text": "I'd like to set up a monthly transfer to my savings."
+ },
+ {
+  "id": "money-101",
+  "topic": "money",
+  "text": "Could you check whether the payment has cleared?"
+ },
+ {
+  "id": "money-102",
+  "topic": "money",
+  "text": "The transfer was sent three days ago but it hasn't arrived."
+ },
+ {
+  "id": "money-103",
+  "topic": "money",
+  "text": "I've been charged a fee I wasn't told about."
+ },
+ {
+  "id": "money-104",
+  "topic": "money",
+  "text": "Could you explain how the interest is calculated?"
+ },
+ {
+  "id": "money-105",
+  "topic": "money",
+  "text": "I'd like to increase my daily withdrawal limit."
+ },
+ {
+  "id": "money-106",
+  "topic": "money",
+  "text": "My salary hasn't been credited this month."
+ },
+ {
+  "id": "money-107",
+  "topic": "money",
+  "text": "Can I make a partial payment on the loan?"
+ },
+ {
+  "id": "money-108",
+  "topic": "money",
+  "text": "The app keeps logging me out."
+ },
+ {
+  "id": "money-109",
+  "topic": "money",
+  "text": "I'd rather pay the balance in full now."
+ },
+ {
+  "id": "money-110",
+  "topic": "money",
+  "text": "Could you confirm the amount in writing?"
+ },
+ {
+  "id": "money-111",
+  "topic": "money",
+  "text": "I'd like to dispute this transaction."
+ },
+ {
+  "id": "money-112",
+  "topic": "money",
+  "text": "How long does a refund usually take?"
+ },
+ {
+  "id": "money-113",
+  "topic": "money",
+  "text": "Is there a penalty if I close the account early?"
+ },
+ {
+  "id": "money-114",
+  "topic": "money",
+  "text": "Could you show me the exchange rate including commission?"
+ },
+ {
+  "id": "money-115",
+  "topic": "money",
+  "text": "I need to update my address on the account."
+ },
+ {
+  "id": "money-116",
+  "topic": "money",
+  "text": "The card reader isn't accepting my card."
+ },
+ {
+  "id": "money-117",
+  "topic": "money",
+  "text": "Could you send the statement to my email instead?"
+ },
+ {
+  "id": "money-118",
+  "topic": "money",
+  "text": "I'd like to block international payments on this card."
+ },
+ {
+  "id": "money-119",
+  "topic": "money",
+  "text": "What's the best way to send money abroad?"
+ },
+ {
+  "id": "money-120",
+  "topic": "money",
+  "text": "The cashier said the card was declined twice."
+ },
+ {
+  "id": "money-121",
+  "topic": "money",
+  "text": "Could we split the payment over three months?"
+ },
+ {
+  "id": "money-122",
+  "topic": "money",
+  "text": "I'd like a contactless card, please."
+ },
+ {
+  "id": "money-123",
+  "topic": "money",
+  "text": "Does the account have a minimum monthly balance?"
+ },
+ {
+  "id": "money-124",
+  "topic": "money",
+  "text": "I've set up a direct debit for the electricity bill."
+ },
+ {
+  "id": "money-125",
+  "topic": "money",
+  "text": "The bank asked me to verify my identity."
+ },
+ {
+  "id": "money-126",
+  "topic": "money",
+  "text": "Could you tell me the exact amount that left my account?"
+ },
+ {
+  "id": "money-127",
+  "topic": "money",
+  "text": "I want to make sure the transfer reached the right person."
+ },
+ {
+  "id": "money-128",
+  "topic": "money",
+  "text": "The fees on this account are higher than I expected."
+ },
+ {
+  "id": "money-129",
+  "topic": "money",
+  "text": "Could I get a certified copy of the statement?"
+ },
+ {
+  "id": "money-130",
+  "topic": "money",
+  "text": "I'd like to add my wife to the account."
+ },
+ {
+  "id": "money-131",
+  "topic": "money",
+  "text": "Is the payment pending or has it gone through?"
+ },
+ {
+  "id": "money-132",
+  "topic": "money",
+  "text": "The machine swallowed my card and closed."
+ },
+ {
+  "id": "money-133",
+  "topic": "money",
+  "text": "I need to know the exchange rate before I change anything."
+ },
+ {
+  "id": "money-134",
+  "topic": "money",
+  "text": "Could you check if the cheque has cleared yet?"
+ },
+ {
+  "id": "money-135",
+  "topic": "money",
+  "text": "I'd rather use the app than go to the branch."
+ },
+ {
+  "id": "money-136",
+  "topic": "money",
+  "text": "The statement shows a balance I don't recognise."
+ },
+ {
+  "id": "money-137",
+  "topic": "money",
+  "text": "Could you explain the difference between these two charges?"
+ },
+ {
+  "id": "money-138",
+  "topic": "money",
+  "text": "I'd like to switch to a cheaper plan."
+ },
+ {
+  "id": "money-139",
+  "topic": "money",
+  "text": "Thanks, that answers all my questions."
  },
  {
   "id": "phone-001",
