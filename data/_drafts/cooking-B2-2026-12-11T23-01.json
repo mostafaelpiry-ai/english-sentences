@@ -1,0 +1,407 @@
+{
+ "topic": "cooking",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I'd rather use fresh herbs than dried ones.",
+   "ar": "أفضل الأعشاب الطازة عن الناشفة.",
+   "ipa": "/aɪd ˈræðər yuz frɛʃ hɜrbz ðæn draɪd wʌnz/",
+   "pron": "herbs فيها /hɜrbz/.",
+   "grammar": "rather ... than للمقارنة.",
+   "usage": "في الطبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Let the sauce reduce for another ten minutes.",
+   "ar": "سيب الصوص يقلّ عشر دقايق كمان.",
+   "ipa": "/lɛt ðə sɔs rɪˈdus fər əˈnʌðər tɛn ˈmɪnɪts/",
+   "pron": "reduce التشديد على duce.",
+   "grammar": "let + مفعول + مصدر.",
+   "usage": "وصفة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Have you seasoned the meat yet?",
+   "ar": "تبّلت اللحمة خلاص؟",
+   "ipa": "/hæv ju ˈsizənd ðə mit yɛt/",
+   "pron": "seasoned آخرها /nd/.",
+   "grammar": "present perfect + yet.",
+   "usage": "أثناء الطبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "It tastes a bit bland, could you pass the spices?",
+   "ar": "طعمه سادة شوية، ممكن تديني البهارات؟",
+   "ipa": "/ɪt teɪsts ə bɪt blænd kʊd ju pæs ðə ˈspaɪsɪz/",
+   "pron": "bland فيها /æ/.",
+   "grammar": "taste + صفة.",
+   "usage": "تظبيط الطعم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I've doubled the garlic because we love it strong.",
+   "ar": "ضاعفت الثوم لأننا بنحبه قوي.",
+   "ipa": "/aɪv ˈdʌbəld ðə ˈgɑrlɪk bɪˈkɔz wi lʌv ɪt strɔŋ/",
+   "pron": "doubled فيها /dʌb/.",
+   "grammar": "because + سبب.",
+   "usage": "تعديل وصفة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "The oven needs to preheat for at least fifteen minutes.",
+   "ar": "الفرن محتاج يسخن ربع ساعة على الأقل.",
+   "ipa": "/ði ˈʌvən nidz tə ˌpriˈhit fər ət list ˈfɪftin ˈmɪnɪts/",
+   "pron": "preheat التشديد على heat.",
+   "grammar": "need to + مصدر.",
+   "usage": "قبل الخبز.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Could you chop the onions a bit more finely?",
+   "ar": "ممكن تقطع البصل أنعم شوية؟",
+   "ipa": "/kʊd ju tʃɑp ði ˈʌnyənz ə bɪt mɔr ˈfaɪnli/",
+   "pron": "finely فيها /faɪn/.",
+   "grammar": "a bit more + ظرف.",
+   "usage": "في المطبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I've burnt the bottom of the pan again.",
+   "ar": "حرقت قاع الطاسة تاني.",
+   "ipa": "/aɪv bɜrnt ðə ˈbɑtəm əv ðə pæn əˈgɛn/",
+   "pron": "burnt فيها /bɜrnt/.",
+   "grammar": "present perfect.",
+   "usage": "مشكلة في الطبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Leave it to cool before you put it in the fridge.",
+   "ar": "سيبه يبرد قبل ما تحطه في التلاجة.",
+   "ipa": "/liv ɪt tə kul bɪˈfɔr ju pʊt ɪt ɪn ðə frɪdʒ/",
+   "pron": "cool فيها /kul/.",
+   "grammar": "before + جملة.",
+   "usage": "نصيحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "This recipe serves four, so we'll need to double it.",
+   "ar": "الوصفة دي لأربعة، فلازم نضاعفها.",
+   "ipa": "/ðɪs ˈrɛsəpi sɜrvz fɔr soʊ wɪl nid tə ˈdʌbəl ɪt/",
+   "pron": "serves فيها /sɜrvz/.",
+   "grammar": "so + نتيجة.",
+   "usage": "عزومة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Would you mind keeping an eye on the rice?",
+   "ar": "تزعل لو بتبص على الرز؟",
+   "ipa": "/wʊd ju maɪnd ˈkipɪŋ ən aɪ ɑn ðə raɪs/",
+   "pron": "keeping فيها /kip/.",
+   "grammar": "Would you mind + فعل + ing.",
+   "usage": "تقسيم الشغل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "It needs a pinch of salt, nothing more.",
+   "ar": "محتاج رشة ملح وخلاص.",
+   "ipa": "/ɪt nidz ə pɪntʃ əv sɔlt ˈnʌθɪŋ mɔr/",
+   "pron": "pinch فيها /pɪntʃ/.",
+   "grammar": "a pinch of + اسم.",
+   "usage": "تظبيط الطعم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I've never cooked with this spice before.",
+   "ar": "عمري ما طبخت بالبهار ده.",
+   "ipa": "/aɪv ˈnɛvər kʊkt wɪð ðɪs spaɪs bɪˈfɔr/",
+   "pron": "cooked آخرها /kt/.",
+   "grammar": "never مع المضارع التام.",
+   "usage": "تجربة جديدة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "The dough needs to rise somewhere warm.",
+   "ar": "العجين محتاج يخمر في مكان دافي.",
+   "ipa": "/ðə doʊ nidz tə raɪz ˈsʌmwɛr wɔrm/",
+   "pron": "dough فيها /doʊ/.",
+   "grammar": "need to + مصدر.",
+   "usage": "في العجين.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Could you taste it and tell me what's missing?",
+   "ar": "ممكن تدوقه وتقولي ناقصه إيه؟",
+   "ipa": "/kʊd ju teɪst ɪt ənd tɛl mi wʌts ˈmɪsɪŋ/",
+   "pron": "missing فيها /mɪs/.",
+   "grammar": "what's missing = ناقص إيه.",
+   "usage": "تظبيط الطعم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I'd rather grill the vegetables than boil them.",
+   "ar": "أفضل أشوي الخضار بدل ما أسلقها.",
+   "ipa": "/aɪd ˈræðər grɪl ðə ˈvɛdʒtəbəlz ðæn bɔɪl ðɛm/",
+   "pron": "grill فيها /grɪl/.",
+   "grammar": "rather ... than.",
+   "usage": "اختيار طريقة الطبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "The soup has thickened nicely, so it's nearly ready.",
+   "ar": "الشوربة تخنت حلو، فقربت تخلص.",
+   "ipa": "/ðə sup hæz ˈθɪkənd ˈnaɪsli soʊ ɪts nɪrli ˈrɛdi/",
+   "pron": "thickened فيها /θɪk/.",
+   "grammar": "so + نتيجة.",
+   "usage": "أثناء الطبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Could we use less oil next time?",
+   "ar": "ينفع نقلل الزيت المرة الجاية؟",
+   "ipa": "/kʊd wi yuz lɛs ɔɪl nɛkst taɪm/",
+   "pron": "less فيها /lɛs/.",
+   "grammar": "less + اسم غير معدود.",
+   "usage": "اقتراح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I've written the recipe down so I don't forget it.",
+   "ar": "كتبت الوصفة عشان مأنساهاش.",
+   "ipa": "/aɪv ˈrɪtən ðə ˈrɛsəpi daʊn soʊ aɪ doʊnt fərˈgɛt ɪt/",
+   "pron": "written فيها /rɪt/.",
+   "grammar": "so + نتيجة.",
+   "usage": "تنظيم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "The kitchen smells of garlic and fresh bread.",
+   "ar": "المطبخ ريحته ثوم وعيش طازة.",
+   "ipa": "/ðə ˈkɪtʃɪn smɛlz əv ˈgɑrlɪk ənd frɛʃ brɛd/",
+   "pron": "smells فيها /smɛlz/.",
+   "grammar": "smell of + اسم.",
+   "usage": "أثناء الطبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Leave the lid off so the sauce thickens.",
+   "ar": "سيب الغطا مفتوح عشان الصوص يتخن.",
+   "ipa": "/liv ðə lɪd ɔf soʊ ðə sɔs ˈθɪkənz/",
+   "pron": "lid فيها /ɪ/.",
+   "grammar": "so + نتيجة.",
+   "usage": "وصفة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I think we've got enough food for everyone.",
+   "ar": "أعتقد عندنا أكل كفاية للكل.",
+   "ipa": "/aɪ θɪŋk wiv gɑt ɪˈnʌf fud fər ˈɛvriwʌn/",
+   "pron": "enough فيها /ɪˈnʌf/.",
+   "grammar": "enough + اسم.",
+   "usage": "قبل العزومة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Could you set the table while I finish this?",
+   "ar": "ممكن تفرش السفرة وأنا أخلص ده؟",
+   "ipa": "/kʊd ju sɛt ðə ˈteɪbəl waɪl aɪ ˈfɪnɪʃ ðɪs/",
+   "pron": "set فيها /sɛt/.",
+   "grammar": "while + جملة.",
+   "usage": "تقسيم الشغل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "The chicken needs another five minutes on each side.",
+   "ar": "الفراخ محتاجة خمس دقايق كمان على كل ناحية.",
+   "ipa": "/ðə ˈtʃɪkɪn nidz əˈnʌðər faɪv ˈmɪnɪts ɑn itʃ saɪd/",
+   "pron": "side فيها /aɪ/.",
+   "grammar": "on each side = على كل ناحية.",
+   "usage": "أثناء الشوي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I'd rather not fry anything tonight, it's too hot.",
+   "ar": "أفضل مقاليش حاجة الليلة، الجو حر أوي.",
+   "ipa": "/aɪd ˈræðər nɑt fraɪ ˈɛniθɪŋ təˈnaɪt ɪts tu hɑt/",
+   "pron": "fry فيها /aɪ/.",
+   "grammar": "would rather not + مصدر.",
+   "usage": "اختيار الأكل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Have you got a sharper knife I could use?",
+   "ar": "عندك سكينة أحدّ أستخدمها؟",
+   "ipa": "/hæv ju gɑt ə ˈʃɑrpər naɪf aɪ kʊd yuz/",
+   "pron": "knife فيها k صامتة.",
+   "grammar": "relative clause من غير that.",
+   "usage": "في المطبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "It's better to add the salt at the end.",
+   "ar": "أحسن نحط الملح في الآخر.",
+   "ipa": "/ɪts ˈbɛtər tə æd ðə sɔlt ət ði ɛnd/",
+   "pron": "better فيها /bɛt/.",
+   "grammar": "It's better to + مصدر.",
+   "usage": "نصيحة طبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "The leftovers will keep in the fridge for two days.",
+   "ar": "البواقي هتقعد في التلاجة يومين.",
+   "ipa": "/ðə ˈlɛftoʊvərz wɪl kip ɪn ðə frɪdʒ fər tu deɪz/",
+   "pron": "keep فيها /kip/.",
+   "grammar": "will + مصدر.",
+   "usage": "تنظيم الأكل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Could you write down how much sugar you used?",
+   "ar": "ممكن تكتبلي استخدمت سكر قد إيه؟",
+   "ipa": "/kʊd ju raɪt daʊn haʊ mʌtʃ ˈʃʊgər ju yuzd/",
+   "pron": "sugar فيها /ʃʊg/.",
+   "grammar": "how much + اسم.",
+   "usage": "توثيق وصفة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "I've never managed to get the rice right.",
+   "ar": "عمري ما عرفت أظبط الرز.",
+   "ipa": "/aɪv ˈnɛvər ˈmænɪdʒd tə gɛt ðə raɪs raɪt/",
+   "pron": "managed فيها /mæn/.",
+   "grammar": "manage to + مصدر.",
+   "usage": "تجربة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "The sauce split because the heat was too high.",
+   "ar": "الصوص فصل لأن النار كانت عالية أوي.",
+   "ipa": "/ðə sɔs splɪt bɪˈkɔz ðə hit wəz tu haɪ/",
+   "pron": "split فيها /ɪ/.",
+   "grammar": "because + سبب.",
+   "usage": "مشكلة طبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Would you like me to make a vegetarian version?",
+   "ar": "تحب أعملك نسخة نباتية؟",
+   "ipa": "/wʊd ju laɪk mi tə meɪk ə ˌvɛdʒəˈtɛriən ˈvɜrʒən/",
+   "pron": "vegetarian التشديد على tar.",
+   "grammar": "Would you like me to + مصدر.",
+   "usage": "عزومة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "I'll leave it simmering while we have a coffee.",
+   "ar": "هسيبه يسوى على نار هادية ونجيب قهوة.",
+   "ipa": "/aɪl liv ɪt ˈsɪmərɪŋ waɪl wi hæv ə ˈkɔfi/",
+   "pron": "simmering التشديد على sim.",
+   "grammar": "while + جملة.",
+   "usage": "أثناء الطبخ.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "The bread came out drier than last time.",
+   "ar": "العيش طلع ناشف أكتر من المرة اللي فاتت.",
+   "ipa": "/ðə brɛd keɪm aʊt ˈdraɪər ðæn læst taɪm/",
+   "pron": "drier فيها /draɪ/.",
+   "grammar": "comparative + than.",
+   "usage": "تقييم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "Could you freeze half of it for next week?",
+   "ar": "ممكن تجمد نصه للأسبوع الجاي؟",
+   "ipa": "/kʊd ju friz hæf əv ɪt fər nɛkst wik/",
+   "pron": "freeze فيها /friz/.",
+   "grammar": "half of + اسم.",
+   "usage": "تنظيم الأكل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I'd rather cook in bulk and eat well all week.",
+   "ar": "أفضل أطبخ كمية كبيرة وآكل كويس الأسبوع كله.",
+   "ipa": "/aɪd ˈræðər kʊk ɪn bʌlk ənd it wɛl ɔl wik/",
+   "pron": "bulk فيها /bʌlk/.",
+   "grammar": "in bulk = بكميات.",
+   "usage": "تخطيط أكل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Thanks for helping, it would have taken me hours.",
+   "ar": "شكراً على المساعدة، كانت هتاخد مني ساعات.",
+   "ipa": "/θæŋks fər ˈhɛlpɪŋ ɪt wʊd hæv ˈteɪkən mi ˈaʊərz/",
+   "pron": "taken فيها /teɪk/.",
+   "grammar": "would have + p.p.",
+   "usage": "بعد مساعدة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "Everything is ready, so let's sit down and eat.",
+   "ar": "كل حاجة جاهزة، فخلينا نقعد ناكل.",
+   "ipa": "/ˈɛvriθɪŋ ɪz ˈrɛdi soʊ lɛts sɪt daʊn ənd it/",
+   "pron": "ready فيها /rɛd/.",
+   "grammar": "so + نتيجة.",
+   "usage": "قبل الأكل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "The cake needs to rest before you cut it.",
+   "ar": "الكيكة محتاجة ترتاح قبل ما تقطعها.",
+   "ipa": "/ðə keɪk nidz tə rɛst bɪˈfɔr ju kʌt ɪt/",
+   "pron": "rest فيها /rɛst/.",
+   "grammar": "before + جملة.",
+   "usage": "في الحلويات.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I've made enough for you to take some home.",
+   "ar": "عملت كفاية تاخد منه للبيت.",
+   "ipa": "/aɪv meɪd ɪˈnʌf fər ju tə teɪk sʌm hoʊm/",
+   "pron": "enough فيها /ɪˈnʌf/.",
+   "grammar": "enough for someone to + مصدر.",
+   "usage": "بعد الأكل.",
+   "level": "B2"
+  }
+ ]
+}

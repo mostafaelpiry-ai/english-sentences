@@ -1,0 +1,407 @@
+{
+ "topic": "social",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I'd rather keep it small than invite everyone.",
+   "ar": "أفضل أخليها صغيرة بدل ما أعزم الكل.",
+   "ipa": "/aɪd ˈræðər kip ɪt smɔl ðæn ɪnˈvaɪt ˈɛvriwʌn/",
+   "pron": "invite التشديد على vite.",
+   "grammar": "rather ... than.",
+   "usage": "تخطيط مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Have you been invited to the wedding in June?",
+   "ar": "اتعزمت على الفرح بتاع يونيو؟",
+   "ipa": "/hæv ju bɪn ɪnˈvaɪtɪd tə ðə ˈwɛdɪŋ ɪn dʒun/",
+   "pron": "invited آخرها /ɪd/.",
+   "grammar": "present perfect passive.",
+   "usage": "كلام عن مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I'll bring something sweet, if that's helpful.",
+   "ar": "هجيب حاجة حلوة لو ده هيساعد.",
+   "ipa": "/aɪl brɪŋ ˈsʌmθɪŋ swit ɪf ðæts ˈhɛlpfəl/",
+   "pron": "sweet فيها /swit/.",
+   "grammar": "if + جملة.",
+   "usage": "قبل العزومة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "We ended up staying far later than we'd planned.",
+   "ar": "في الآخر قعدنا أ later بكتير من اللي خططنا.",
+   "ipa": "/wi ˈɛndɪd ʌp ˈsteɪɪŋ fɑr ˈleɪtər ðæn wid plænd/",
+   "pron": "planned آخرها /nd/.",
+   "grammar": "end up + فعل + ing.",
+   "usage": "بعد المناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "It was kind of you to think of us.",
+   "ar": "كان لطف منك إنك فكرت فينا.",
+   "ipa": "/ɪt wəz kaɪnd əv ju tə θɪŋk əv ʌs/",
+   "pron": "kind فيها /aɪ/.",
+   "grammar": "It was kind of you to + مصدر.",
+   "usage": "شكر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I'm afraid I'll have to leave before the cake.",
+   "ar": "للأسف لازم أمشي قبل التورتة.",
+   "ipa": "/aɪm əˈfreɪd aɪl hæv tə liv bɪˈfɔr ðə keɪk/",
+   "pron": "cake فيها /keɪk/.",
+   "grammar": "have to + مصدر.",
+   "usage": "اعتذار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Could you introduce me to the host?",
+   "ar": "ممكن تعرفني بالمضيف؟",
+   "ipa": "/kʊd ju ˌɪntrəˈdus mi tə ðə hoʊst/",
+   "pron": "host فيها /hoʊst/.",
+   "grammar": "introduce someone to.",
+   "usage": "في مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Everyone brought something, so there's plenty of food.",
+   "ar": "كل واحد جاب حاجة، ففي أكل كتير.",
+   "ipa": "/ˈɛvriwʌn brɔt ˈsʌmθɪŋ soʊ ðɛrz ˈplɛnti əv fud/",
+   "pron": "plenty فيها /plɛn/.",
+   "grammar": "plenty of + اسم.",
+   "usage": "في العزومة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I didn't realise how many people were coming.",
+   "ar": "مكانش في بالي إن العدد كبير كده.",
+   "ipa": "/aɪ ˈdɪdənt ˈrɪəlaɪz haʊ ˈmɛni ˈpipəl wər ˈkʌmɪŋ/",
+   "pron": "realise فيها /rɪə/.",
+   "grammar": "how many + جمع.",
+   "usage": "قبل المناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "We should have left earlier, the traffic was awful.",
+   "ar": "كان لازم نمشي بدري، الزحمة كانت فظيعة.",
+   "ipa": "/wi ʃʊd hæv lɛft ˈɜrliər ðə ˈtræfɪk wəz ˈɔfəl/",
+   "pron": "traffic فيها /træf/.",
+   "grammar": "should have + p.p.",
+   "usage": "بعد الوصول متأخر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Is it alright if I bring someone with me?",
+   "ar": "ينفع أجيب حد معايا؟",
+   "ipa": "/ɪz ɪt ɔlˈraɪt ɪf aɪ brɪŋ ˈsʌmwʌn wɪð mi/",
+   "pron": "alright فيها /ɔl/.",
+   "grammar": "Is it alright if + مضارع.",
+   "usage": "قبل العزومة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The music was louder than we expected.",
+   "ar": "الموسيقى كانت أعلى من اللي توقعنا.",
+   "ipa": "/ðə ˈmyuzɪk wəz ˈlaʊdər ðæn wi ɪkˈspɛktɪd/",
+   "pron": "louder فيها /laʊd/.",
+   "grammar": "comparative + than.",
+   "usage": "تقييم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I've never seen so many people at one table.",
+   "ar": "عمري ما شفت العدد ده على ترابيزة واحدة.",
+   "ipa": "/aɪv ˈnɛvər sin soʊ ˈmɛni ˈpipəl ət wʌn ˈteɪbəl/",
+   "pron": "seen فيها /sin/.",
+   "grammar": "never + present perfect.",
+   "usage": "في مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "It's polite to bring a small gift when you visit.",
+   "ar": "من الأدب تجيب هدية صغيرة وانت زاير.",
+   "ipa": "/ɪts pəˈlaɪt tə brɪŋ ə smɔl gɪft wɛn ju ˈvɪzɪt/",
+   "pron": "polite التشديد على lite.",
+   "grammar": "It's + صفة + to.",
+   "usage": "عادات.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "We were seated next to the speakers, unfortunately.",
+   "ar": "قعدونا جانب السماعات للأسف.",
+   "ipa": "/wi wər sitəd nɛkst tə ðə ˈspikərz ənˈfɔrtʃənətli/",
+   "pron": "unfortunately التشديد على for.",
+   "grammar": "passive في الماضي.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Could we take a photo of the whole group?",
+   "ar": "ينفع نصور الجروب كله؟",
+   "ipa": "/kʊd wi teɪk ə ˈfoʊtoʊ əv ðə hoʊl grup/",
+   "pron": "whole فيها /hoʊl/.",
+   "grammar": "the whole + اسم.",
+   "usage": "في مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Thank you all for making the effort to come.",
+   "ar": "شكراً كلكم إنكم تعبتوا وجيتوا.",
+   "ipa": "/θæŋk ju ɔl fər ˈmeɪkɪŋ ði ˈɛfərt tə kʌm/",
+   "pron": "effort فيها /ɛf/.",
+   "grammar": "thank for + فعل + ing.",
+   "usage": "كلمة شكر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "We missed you, but we understand you were busy.",
+   "ar": "وحشتنا، بس فاهمين إنك كنت مشغول.",
+   "ipa": "/wi mɪst ju bʌt wi ˌʌndərˈstænd ju wər ˈbɪzi/",
+   "pron": "busy فيها /bɪz/.",
+   "grammar": "but للاستدراك.",
+   "usage": "بعد مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "There were far more guests than the host expected.",
+   "ar": "كان في ضيوف أكتر بكتير من اللي المضيف توقع.",
+   "ipa": "/ðɛr wər fɑr mɔr gɛsts ðæn ðə hoʊst ɪkˈspɛktɪd/",
+   "pron": "guests فيها /gɛsts/.",
+   "grammar": "far more + than.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I'd rather not stay too late, I have work tomorrow.",
+   "ar": "أفضل ماقعدش لوقت متأخر، عندي شغل بكرة.",
+   "ipa": "/aɪd ˈræðər nɑt steɪ tu leɪt aɪ hæv wɜrk təˈmɑroʊ/",
+   "pron": "late فيها /leɪt/.",
+   "grammar": "would rather not + مصدر.",
+   "usage": "قبل الانصراف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Could you save me a piece of the cake?",
+   "ar": "ممكن تسيبلي حتة من التورتة؟",
+   "ipa": "/kʊd ju seɪv mi ə pis əv ðə keɪk/",
+   "pron": "piece فيها /pis/.",
+   "grammar": "save someone + حاجة.",
+   "usage": "في مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "It's a shame the weather kept people indoors.",
+   "ar": "خسارة الجو خلّى الناس تقعد جوه.",
+   "ipa": "/ɪts ə ʃeɪm ðə ˈwɛðər kɛpt ˈpipəl ˈɪndɔrz/",
+   "pron": "shame فيها /ʃeɪm/.",
+   "grammar": "It's a shame + جملة.",
+   "usage": "تقييم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I'll send the photos to everyone tomorrow.",
+   "ar": "هبعت الصور للكل بكرة.",
+   "ipa": "/aɪl sɛnd ðə ˈfoʊtoʊz tə ˈɛvriwʌn təˈmɑroʊ/",
+   "pron": "photos فيها /foʊ/.",
+   "grammar": "send + حاجة + to.",
+   "usage": "بعد المناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Would you like to come to dinner next weekend?",
+   "ar": "تحب تيجي عشا الويك إند الجاي؟",
+   "ipa": "/wʊd ju laɪk tə kʌm tə ˈdɪnər nɛkst ˈwikɛnd/",
+   "pron": "dinner التشديد على din.",
+   "grammar": "Would you like to + مصدر.",
+   "usage": "عزومة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I'm afraid I've already made other plans.",
+   "ar": "للأسف عملت خطط تانية خلاص.",
+   "ipa": "/aɪm əˈfreɪd aɪv ɔlˈrɛdi meɪd ˈʌðər plænz/",
+   "pron": "plans فيها /plænz/.",
+   "grammar": "present perfect + already.",
+   "usage": "اعتذار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Could we do it the following weekend instead?",
+   "ar": "ينفع نعملها الويك إند اللي بعده بدل كده؟",
+   "ipa": "/kʊd wi du ɪt ðə ˈfɑloʊɪŋ ˈwikɛnd ɪnˈstɛd/",
+   "pron": "following فيها /fɑl/.",
+   "grammar": "instead في آخر الجملة.",
+   "usage": "تغيير موعد.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "The invitation says to arrive at eight sharp.",
+   "ar": "الدعوة مكتوب فيها الوصول التمانية بالظبط.",
+   "ipa": "/ði ˌɪnvɪˈteɪʃən sɛz tə əˈraɪv ət eɪt ʃɑrp/",
+   "pron": "sharp فيها /ʃɑrp/.",
+   "grammar": "at eight sharp = بالظبط.",
+   "usage": "قبل المناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I've been looking forward to this all week.",
+   "ar": "كنت مستني ده الأسبوع كله.",
+   "ipa": "/aɪv bɪn ˈlʊkɪŋ ˈfɔrwərd tə ðɪs ɔl wik/",
+   "pron": "forward فيها /fɔr/.",
+   "grammar": "look forward to + اسم.",
+   "usage": "قبل المناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Everyone seemed to enjoy themselves, which was nice.",
+   "ar": "كل واحد كان مبسوط، وده كان حلو.",
+   "ipa": "/ˈɛvriwʌn simd tə ɪnˈdʒɔɪ ðəmˈsɛlvz wɪtʃ wəz naɪs/",
+   "pron": "enjoy فيها /dʒɔɪ/.",
+   "grammar": "which للربط.",
+   "usage": "تقييم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "We should invite them back next time.",
+   "ar": "لازم نعزمهم عندنا المرة الجاية.",
+   "ipa": "/wi ʃʊd ɪnˈvaɪt ðɛm bæk nɛkst taɪm/",
+   "pron": "invite التشديد على vite.",
+   "grammar": "should + مصدر.",
+   "usage": "بعد استضافة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I didn't know anyone there, so I stayed close to you.",
+   "ar": "مكانش أعرف حد هناك، فقعدت جانبك.",
+   "ipa": "/aɪ ˈdɪdənt noʊ ˈɛniwʌn ðɛr soʊ aɪ steɪd kloʊs tə ju/",
+   "pron": "anyone فيها /ɛni/.",
+   "grammar": "so + نتيجة.",
+   "usage": "في مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Could you tell me what time it finishes?",
+   "ar": "ممكن تقولي بتخلص الساعة كام؟",
+   "ipa": "/kʊd ju tɛl mi wʌt taɪm ɪt ˈfɪnɪʃɪz/",
+   "pron": "finishes آخرها /ɪz/.",
+   "grammar": "what time + جملة.",
+   "usage": "تخطيط.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "It was the first time I'd met most of them.",
+   "ar": "كانت أول مرة أقابل معظمهم.",
+   "ipa": "/ɪt wəz ðə fɜrst taɪm aɪd mɛt moʊst əv ðɛm/",
+   "pron": "met فيها /mɛt/.",
+   "grammar": "first time + past perfect.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "I'd rather bring a bottle of juice than wine.",
+   "ar": "أفضل أجيب إزازة عصير بدل نبيت.",
+   "ipa": "/aɪd ˈræðər brɪŋ ə ˈbɑtəl əv dʒus ðæn waɪn/",
+   "pron": "juice فيها /dʒus/.",
+   "grammar": "rather ... than.",
+   "usage": "قبل العزومة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "The host asked us to be quiet after midnight.",
+   "ar": "المضيف طلب مننا نهدى بعد نص الليل.",
+   "ipa": "/ðə hoʊst æskt ʌs tə bi ˈkwaɪət ˈæftər ˈmɪdnaɪt/",
+   "pron": "midnight التشديد على mid.",
+   "grammar": "ask someone to + مصدر.",
+   "usage": "في مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Thanks for a lovely evening, we enjoyed it.",
+   "ar": "شكراً على الليلة الحلوة، استمتعنا.",
+   "ipa": "/θæŋks fər ə ˈlʌvli ˈivnɪŋ wi ɪnˈdʒɔɪd ɪt/",
+   "pron": "evening فيها /iv/.",
+   "grammar": "past بسيط.",
+   "usage": "بعد العزومة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Would it be alright if we left a little early?",
+   "ar": "ينفع نمشي بدري شوية؟",
+   "ipa": "/wʊd ɪt bi ɔlˈraɪt ɪf wi lɛft ə ˈlɪtəl ˈɜrli/",
+   "pron": "alright فيها /ɔl/.",
+   "grammar": "Would it be alright if + ماضي.",
+   "usage": "قبل الانصراف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I'll introduce you to my cousin when she arrives.",
+   "ar": "هعرفك على بنت عمي لما توصل.",
+   "ipa": "/aɪl ˌɪntrəˈdus ju tə maɪ ˈkʌzən wɛn ʃi əˈraɪvz/",
+   "pron": "cousin فيها /kʌz/.",
+   "grammar": "when + جملة.",
+   "usage": "في مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "There's no need to dress up, it's very casual.",
+   "ar": "مفيش داعي تلبس رسمي، الموضوع عادي.",
+   "ipa": "/ðɛrz noʊ nid tə drɛs ʌp ɪts ˈvɛri ˈkæʒuəl/",
+   "pron": "casual فيها /kæʒ/.",
+   "grammar": "There's no need to + مصدر.",
+   "usage": "قبل العزومة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Let me know when you get home, just so I know.",
+   "ar": "قولي لما توصل البيت، بس عشان أطمن.",
+   "ipa": "/lɛt mi noʊ wɛn ju gɛt hoʊm dʒʌst soʊ aɪ noʊ/",
+   "pron": "just فيها /dʒʌst/.",
+   "grammar": "just so = بس عشان.",
+   "usage": "نهاية مناسبة.",
+   "level": "B2"
+  }
+ ]
+}

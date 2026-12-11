@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4080,
+  "total": 4160,
   "topics": [
     {
       "id": "greetings",
@@ -280,11 +280,12 @@
       "titleEn": "Social situations",
       "icon": "🎉",
       "file": "data/social.json",
-      "count": 160,
+      "count": 200,
       "levels": {
         "A2": 40,
         "B1": 80,
-        "A1": 40
+        "A1": 40,
+        "B2": 40
       }
     },
     {
@@ -320,11 +321,12 @@
       "titleEn": "Cooking",
       "icon": "🍳",
       "file": "data/cooking.json",
-      "count": 160,
+      "count": 200,
       "levels": {
         "A2": 40,
         "B1": 80,
-        "A1": 40
+        "A1": 40,
+        "B2": 40
       }
     },
     {

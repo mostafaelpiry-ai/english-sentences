@@ -20398,5 +20398,405 @@
   "id": "technology-200",
   "topic": "technology",
   "text": "I owe you one for fixing that so fast."
+ },
+ {
+  "id": "social-161",
+  "topic": "social",
+  "text": "I'd rather keep it small than invite everyone."
+ },
+ {
+  "id": "social-162",
+  "topic": "social",
+  "text": "Have you been invited to the wedding in June?"
+ },
+ {
+  "id": "social-163",
+  "topic": "social",
+  "text": "I'll bring something sweet, if that's helpful."
+ },
+ {
+  "id": "social-164",
+  "topic": "social",
+  "text": "We ended up staying far later than we'd planned."
+ },
+ {
+  "id": "social-165",
+  "topic": "social",
+  "text": "It was kind of you to think of us."
+ },
+ {
+  "id": "social-166",
+  "topic": "social",
+  "text": "I'm afraid I'll have to leave before the cake."
+ },
+ {
+  "id": "social-167",
+  "topic": "social",
+  "text": "Could you introduce me to the host?"
+ },
+ {
+  "id": "social-168",
+  "topic": "social",
+  "text": "Everyone brought something, so there's plenty of food."
+ },
+ {
+  "id": "social-169",
+  "topic": "social",
+  "text": "I didn't realise how many people were coming."
+ },
+ {
+  "id": "social-170",
+  "topic": "social",
+  "text": "We should have left earlier, the traffic was awful."
+ },
+ {
+  "id": "social-171",
+  "topic": "social",
+  "text": "Is it alright if I bring someone with me?"
+ },
+ {
+  "id": "social-172",
+  "topic": "social",
+  "text": "The music was louder than we expected."
+ },
+ {
+  "id": "social-173",
+  "topic": "social",
+  "text": "I've never seen so many people at one table."
+ },
+ {
+  "id": "social-174",
+  "topic": "social",
+  "text": "It's polite to bring a small gift when you visit."
+ },
+ {
+  "id": "social-175",
+  "topic": "social",
+  "text": "We were seated next to the speakers, unfortunately."
+ },
+ {
+  "id": "social-176",
+  "topic": "social",
+  "text": "Could we take a photo of the whole group?"
+ },
+ {
+  "id": "social-177",
+  "topic": "social",
+  "text": "Thank you all for making the effort to come."
+ },
+ {
+  "id": "social-178",
+  "topic": "social",
+  "text": "We missed you, but we understand you were busy."
+ },
+ {
+  "id": "social-179",
+  "topic": "social",
+  "text": "There were far more guests than the host expected."
+ },
+ {
+  "id": "social-180",
+  "topic": "social",
+  "text": "I'd rather not stay too late, I have work tomorrow."
+ },
+ {
+  "id": "social-181",
+  "topic": "social",
+  "text": "Could you save me a piece of the cake?"
+ },
+ {
+  "id": "social-182",
+  "topic": "social",
+  "text": "It's a shame the weather kept people indoors."
+ },
+ {
+  "id": "social-183",
+  "topic": "social",
+  "text": "I'll send the photos to everyone tomorrow."
+ },
+ {
+  "id": "social-184",
+  "topic": "social",
+  "text": "Would you like to come to dinner next weekend?"
+ },
+ {
+  "id": "social-185",
+  "topic": "social",
+  "text": "I'm afraid I've already made other plans."
+ },
+ {
+  "id": "social-186",
+  "topic": "social",
+  "text": "Could we do it the following weekend instead?"
+ },
+ {
+  "id": "social-187",
+  "topic": "social",
+  "text": "The invitation says to arrive at eight sharp."
+ },
+ {
+  "id": "social-188",
+  "topic": "social",
+  "text": "I've been looking forward to this all week."
+ },
+ {
+  "id": "social-189",
+  "topic": "social",
+  "text": "Everyone seemed to enjoy themselves, which was nice."
+ },
+ {
+  "id": "social-190",
+  "topic": "social",
+  "text": "We should invite them back next time."
+ },
+ {
+  "id": "social-191",
+  "topic": "social",
+  "text": "I didn't know anyone there, so I stayed close to you."
+ },
+ {
+  "id": "social-192",
+  "topic": "social",
+  "text": "Could you tell me what time it finishes?"
+ },
+ {
+  "id": "social-193",
+  "topic": "social",
+  "text": "It was the first time I'd met most of them."
+ },
+ {
+  "id": "social-194",
+  "topic": "social",
+  "text": "I'd rather bring a bottle of juice than wine."
+ },
+ {
+  "id": "social-195",
+  "topic": "social",
+  "text": "The host asked us to be quiet after midnight."
+ },
+ {
+  "id": "social-196",
+  "topic": "social",
+  "text": "Thanks for a lovely evening, we enjoyed it."
+ },
+ {
+  "id": "social-197",
+  "topic": "social",
+  "text": "Would it be alright if we left a little early?"
+ },
+ {
+  "id": "social-198",
+  "topic": "social",
+  "text": "I'll introduce you to my cousin when she arrives."
+ },
+ {
+  "id": "social-199",
+  "topic": "social",
+  "text": "There's no need to dress up, it's very casual."
+ },
+ {
+  "id": "social-200",
+  "topic": "social",
+  "text": "Let me know when you get home, just so I know."
+ },
+ {
+  "id": "cooking-161",
+  "topic": "cooking",
+  "text": "I'd rather use fresh herbs than dried ones."
+ },
+ {
+  "id": "cooking-162",
+  "topic": "cooking",
+  "text": "Let the sauce reduce for another ten minutes."
+ },
+ {
+  "id": "cooking-163",
+  "topic": "cooking",
+  "text": "Have you seasoned the meat yet?"
+ },
+ {
+  "id": "cooking-164",
+  "topic": "cooking",
+  "text": "It tastes a bit bland, could you pass the spices?"
+ },
+ {
+  "id": "cooking-165",
+  "topic": "cooking",
+  "text": "I've doubled the garlic because we love it strong."
+ },
+ {
+  "id": "cooking-166",
+  "topic": "cooking",
+  "text": "The oven needs to preheat for at least fifteen minutes."
+ },
+ {
+  "id": "cooking-167",
+  "topic": "cooking",
+  "text": "Could you chop the onions a bit more finely?"
+ },
+ {
+  "id": "cooking-168",
+  "topic": "cooking",
+  "text": "I've burnt the bottom of the pan again."
+ },
+ {
+  "id": "cooking-169",
+  "topic": "cooking",
+  "text": "Leave it to cool before you put it in the fridge."
+ },
+ {
+  "id": "cooking-170",
+  "topic": "cooking",
+  "text": "This recipe serves four, so we'll need to double it."
+ },
+ {
+  "id": "cooking-171",
+  "topic": "cooking",
+  "text": "Would you mind keeping an eye on the rice?"
+ },
+ {
+  "id": "cooking-172",
+  "topic": "cooking",
+  "text": "It needs a pinch of salt, nothing more."
+ },
+ {
+  "id": "cooking-173",
+  "topic": "cooking",
+  "text": "I've never cooked with this spice before."
+ },
+ {
+  "id": "cooking-174",
+  "topic": "cooking",
+  "text": "The dough needs to rise somewhere warm."
+ },
+ {
+  "id": "cooking-175",
+  "topic": "cooking",
+  "text": "Could you taste it and tell me what's missing?"
+ },
+ {
+  "id": "cooking-176",
+  "topic": "cooking",
+  "text": "I'd rather grill the vegetables than boil them."
+ },
+ {
+  "id": "cooking-177",
+  "topic": "cooking",
+  "text": "The soup has thickened nicely, so it's nearly ready."
+ },
+ {
+  "id": "cooking-178",
+  "topic": "cooking",
+  "text": "Could we use less oil next time?"
+ },
+ {
+  "id": "cooking-179",
+  "topic": "cooking",
+  "text": "I've written the recipe down so I don't forget it."
+ },
+ {
+  "id": "cooking-180",
+  "topic": "cooking",
+  "text": "The kitchen smells of garlic and fresh bread."
+ },
+ {
+  "id": "cooking-181",
+  "topic": "cooking",
+  "text": "Leave the lid off so the sauce thickens."
+ },
+ {
+  "id": "cooking-182",
+  "topic": "cooking",
+  "text": "I think we've got enough food for everyone."
+ },
+ {
+  "id": "cooking-183",
+  "topic": "cooking",
+  "text": "Could you set the table while I finish this?"
+ },
+ {
+  "id": "cooking-184",
+  "topic": "cooking",
+  "text": "The chicken needs another five minutes on each side."
+ },
+ {
+  "id": "cooking-185",
+  "topic": "cooking",
+  "text": "I'd rather not fry anything tonight, it's too hot."
+ },
+ {
+  "id": "cooking-186",
+  "topic": "cooking",
+  "text": "Have you got a sharper knife I could use?"
+ },
+ {
+  "id": "cooking-187",
+  "topic": "cooking",
+  "text": "It's better to add the salt at the end."
+ },
+ {
+  "id": "cooking-188",
+  "topic": "cooking",
+  "text": "The leftovers will keep in the fridge for two days."
+ },
+ {
+  "id": "cooking-189",
+  "topic": "cooking",
+  "text": "Could you write down how much sugar you used?"
+ },
+ {
+  "id": "cooking-190",
+  "topic": "cooking",
+  "text": "I've never managed to get the rice right."
+ },
+ {
+  "id": "cooking-191",
+  "topic": "cooking",
+  "text": "The sauce split because the heat was too high."
+ },
+ {
+  "id": "cooking-192",
+  "topic": "cooking",
+  "text": "Would you like me to make a vegetarian version?"
+ },
+ {
+  "id": "cooking-193",
+  "topic": "cooking",
+  "text": "I'll leave it simmering while we have a coffee."
+ },
+ {
+  "id": "cooking-194",
+  "topic": "cooking",
+  "text": "The bread came out drier than last time."
+ },
+ {
+  "id": "cooking-195",
+  "topic": "cooking",
+  "text": "Could you freeze half of it for next week?"
+ },
+ {
+  "id": "cooking-196",
+  "topic": "cooking",
+  "text": "I'd rather cook in bulk and eat well all week."
+ },
+ {
+  "id": "cooking-197",
+  "topic": "cooking",
+  "text": "Thanks for helping, it would have taken me hours."
+ },
+ {
+  "id": "cooking-198",
+  "topic": "cooking",
+  "text": "Everything is ready, so let's sit down and eat."
+ },
+ {
+  "id": "cooking-199",
+  "topic": "cooking",
+  "text": "The cake needs to rest before you cut it."
+ },
+ {
+  "id": "cooking-200",
+  "topic": "cooking",
+  "text": "I've made enough for you to take some home."
  }
 ]
