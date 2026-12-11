@@ -1402,6 +1402,406 @@
       "grammar": "is important for + حد = مهم لـ.",
       "usage": "في الكلام عن حياتك.",
       "level": "A1"
+    },
+    {
+      "id": "banking-141",
+      "en": "I want to set up a savings account this morning.",
+      "ar": "عايز أعمل حساب توفير الصبح ده.",
+      "ipa": "/aɪ wɑnt tə sɛt ʌp ə ˈseɪvɪŋz əˈkaʊnt ðɪs ˈmɔrnɪŋ/",
+      "pron": "savings فيها /seɪv/.",
+      "grammar": "want to + مصدر.",
+      "usage": "في البنك.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-142",
+      "en": "What documents do I need to bring with me?",
+      "ar": "محتاج أجيب إيه معايا؟",
+      "ipa": "/wʌt ˈdɑkyəmənts du aɪ nid tə brɪŋ wɪð mi/",
+      "pron": "documents التشديد على doc.",
+      "grammar": "need to + مصدر.",
+      "usage": "قبل الزيارة.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-143",
+      "en": "Could you explain the fees on this account?",
+      "ar": "ممكن تشرحلي مصاريف الحساب ده؟",
+      "ipa": "/kʊd ju ɪkˈspleɪn ðə fiz ɑn ðɪs əˈkaʊnt/",
+      "pron": "fees فيها /fi/.",
+      "grammar": "explain + اسم مباشرة.",
+      "usage": "قبل الفتح.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-144",
+      "en": "I'd like to transfer some money to my brother.",
+      "ar": "عايز أحول فلوس لأخويا.",
+      "ipa": "/aɪd laɪk tə ˈtrænsfɜr sʌm ˈmʌni tə maɪ ˈbrʌðər/",
+      "pron": "transfer التشديد على trans.",
+      "grammar": "transfer + مبلغ + to.",
+      "usage": "تحويل.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-145",
+      "en": "How long does an international transfer take?",
+      "ar": "التحويل الدولي بياخد قد إيه؟",
+      "ipa": "/haʊ lɔŋ dʌz ən ˌɪntərˈnæʃənəl ˈtrænsfɜr teɪk/",
+      "pron": "international التشديد على na.",
+      "grammar": "How long + does.",
+      "usage": "سؤال مهم.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-146",
+      "en": "The cash machine swallowed my card yesterday.",
+      "ar": "الماكينة بلعت الكارت بتاعي امبارح.",
+      "ipa": "/ðə kæʃ məˈʃin ˈswɑloʊd maɪ kɑrd ˈjɛstərdeɪ/",
+      "pron": "swallowed فيها /swɑl/.",
+      "grammar": "past بسيط.",
+      "usage": "مشكلة في الصراف.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-147",
+      "en": "I think there's a mistake on my statement.",
+      "ar": "أعتقد في غلط في كشف الحساب.",
+      "ipa": "/aɪ θɪŋk ðɛrz ə mɪˈsteɪk ɑn maɪ ˈsteɪtmənt/",
+      "pron": "statement التشديد على state.",
+      "grammar": "There's + اسم.",
+      "usage": "مراجعة الحساب.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-148",
+      "en": "Could you check why this payment was declined?",
+      "ar": "ممكن تتأكدوا ليه الدفعة اترفضت؟",
+      "ipa": "/kʊd ju tʃɛk waɪ ðɪs ˈpeɪmənt wəz dɪˈklaɪnd/",
+      "pron": "declined التشديد على clined.",
+      "grammar": "passive في الماضي.",
+      "usage": "مشكلة كارت.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-149",
+      "en": "I'd like to set up a standing order for the rent.",
+      "ar": "عايز أعمل أمر دفع ثابت للإيجار.",
+      "ipa": "/aɪd laɪk tə sɛt ʌp ə ˈstændɪŋ ˈɔrdər fər ðə rɛnt/",
+      "pron": "standing فيها /stæn/.",
+      "grammar": "set up = يظبط.",
+      "usage": "دفع شهري.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-150",
+      "en": "Is there a monthly charge for keeping the account open?",
+      "ar": "في مصاريف شهرية للحساب؟",
+      "ipa": "/ɪz ðɛr ə ˈmʌnθli tʃɑrdʒ fər ˈkipɪŋ ði əˈkaʊnt ˈoʊpən/",
+      "pron": "charge فيها /tʃ/.",
+      "grammar": "for + فعل + ing.",
+      "usage": "سؤال عن التكلفة.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-151",
+      "en": "Could I have some smaller notes, please?",
+      "ar": "ممكن فكة أصغر لو سمحت؟",
+      "ipa": "/kʊd aɪ hæv sʌm ˈsmɔlər noʊts pliz/",
+      "pron": "notes فيها /noʊts/.",
+      "grammar": "some + جمع.",
+      "usage": "من الصراف.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-152",
+      "en": "What's the exchange rate for dollars today?",
+      "ar": "سعر الدولار النهاردة كام؟",
+      "ipa": "/wʌts ði ɪksˈtʃeɪndʒ reɪt fər ˈdɑlərz təˈdeɪ/",
+      "pron": "exchange التشديد على change.",
+      "grammar": "for + عملة.",
+      "usage": "في الصرافة.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-153",
+      "en": "I'd rather pay the balance in person.",
+      "ar": "أفضل أدفع الباقي بنفسي.",
+      "ipa": "/aɪd ˈræðər peɪ ðə ˈbæləns ɪn ˈpɜrsən/",
+      "pron": "balance التشديد على ba.",
+      "grammar": "in person = بنفسك.",
+      "usage": "سداد.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-154",
+      "en": "Could you send me a confirmation by email?",
+      "ar": "ممكن تبعتولي تأكيد على الإيميل؟",
+      "ipa": "/kʊd ju sɛnd mi ə ˌkɑnfərˈmeɪʃən baɪ ˈimeɪl/",
+      "pron": "confirmation التشديد على ma.",
+      "grammar": "by + وسيلة.",
+      "usage": "بعد المعاملة.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-155",
+      "en": "The transfer hasn't arrived after three days.",
+      "ar": "التحويل موصلش بعد تلات أيام.",
+      "ipa": "/ðə ˈtrænsfɜr ˈhæzənt əˈraɪvd ˈæftər θri deɪz/",
+      "pron": "arrived آخرها /vd/.",
+      "grammar": "present perfect + after.",
+      "usage": "متابعة.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-156",
+      "en": "Is my salary paid directly into this account?",
+      "ar": "راتبي بيتحول على الحساب ده مباشرة؟",
+      "ipa": "/ɪz maɪ ˈsæləri peɪd dəˈrɛktli ˈɪntu ðɪs əˈkaʊnt/",
+      "pron": "salary التشديد على sal.",
+      "grammar": "passive في السؤال.",
+      "usage": "سؤال عن الراتب.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-157",
+      "en": "I'd like to change my contact details.",
+      "ar": "عايز أغير بيانات التواصل.",
+      "ipa": "/aɪd laɪk tə tʃeɪndʒ maɪ ˈkɑntækt ˈditeɪlz/",
+      "pron": "details التشديد على de.",
+      "grammar": "change + اسم.",
+      "usage": "تحديث البيانات.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-158",
+      "en": "Could you help me block the card straight away?",
+      "ar": "ممكن تساعدني أوقف الكارت على طول؟",
+      "ipa": "/kʊd ju hɛlp mi blɑk ðə kɑrd streɪt əˈweɪ/",
+      "pron": "block فيها /ɑ/.",
+      "grammar": "help + مفعول + مصدر.",
+      "usage": "كارت ضايع.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-159",
+      "en": "There's a hold on my account I don't understand.",
+      "ar": "في إيقاف على حسابي مش فاهمه.",
+      "ipa": "/ðɛrz ə hoʊld ɑn maɪ əˈkaʊnt aɪ doʊnt ˌʌndərˈstænd/",
+      "pron": "hold فيها /hoʊld/.",
+      "grammar": "relative clause من غير that.",
+      "usage": "استفسار.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-160",
+      "en": "What happens if I go overdrawn?",
+      "ar": "بيحصل إيه لو رصيدي بقى بالسالب؟",
+      "ipa": "/wʌt ˈhæpənz ɪf aɪ goʊ ˌoʊvərˈdraʊn/",
+      "pron": "overdrawn التشديد على drawn.",
+      "grammar": "if + جملة.",
+      "usage": "سؤال مهم.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-161",
+      "en": "I'd like to close the account at the end of the month.",
+      "ar": "عايز أقفل الحساب آخر الشهر.",
+      "ipa": "/aɪd laɪk tə kloʊz ði əˈkaʊnt ət ði ɛnd əv ðə mʌnθ/",
+      "pron": "close فيها /kloʊz/.",
+      "grammar": "at the end of + وقت.",
+      "usage": "قبل الانتقال.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-162",
+      "en": "Could you print a statement covering the last year?",
+      "ar": "ممكن تطبع كشف حساب للسنة اللي فاتت؟",
+      "ipa": "/kʊd ju prɪnt ə ˈsteɪtmənt ˈkʌvərɪŋ ðə læst yɪr/",
+      "pron": "covering فيها /kʌv/.",
+      "grammar": "covering = يغطي مدة.",
+      "usage": "للسفارة أو القرض.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-163",
+      "en": "The interest rate went up again this month.",
+      "ar": "سعر الفايدة زاد تاني الشهر ده.",
+      "ipa": "/ði ˈɪntrəst reɪt wɛnt ʌp əˈgɛn ðɪs mʌnθ/",
+      "pron": "interest فيها /ɪntrəst/.",
+      "grammar": "went up = زاد.",
+      "usage": "كلام عن الحساب.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-164",
+      "en": "Could you tell me the minimum balance for this account?",
+      "ar": "ممكن تقولي أقل رصيد مطلوب للحساب ده؟",
+      "ipa": "/kʊd ju tɛl mi ðə ˈmɪnɪməm ˈbæləns fər ðɪs əˈkaʊnt/",
+      "pron": "minimum التشديد على min.",
+      "grammar": "tell + مفعولين.",
+      "usage": "قبل فتح الحساب.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-165",
+      "en": "I'd like to pay off part of the loan early.",
+      "ar": "عايز أسدد جزء من القرض بدري.",
+      "ipa": "/aɪd laɪk tə peɪ ɔf pɑrt əv ðə loʊn ˈɜrli/",
+      "pron": "loan فيها /loʊn/.",
+      "grammar": "pay off = يسدد بالكامل.",
+      "usage": "قرض.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-166",
+      "en": "Is there a penalty for paying early?",
+      "ar": "في غرامة على السداد المبكر؟",
+      "ipa": "/ɪz ðɛr ə ˈpɛnəlti fər ˈpeɪɪŋ ˈɜrli/",
+      "pron": "penalty التشديد على pen.",
+      "grammar": "for + فعل + ing.",
+      "usage": "سؤال قبل السداد.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-167",
+      "en": "Could you confirm the balance over the phone?",
+      "ar": "ممكن تأكدولي الرصيد على التليفون؟",
+      "ipa": "/kʊd ju kənˈfɜrm ðə ˈbæləns ˈoʊvər ðə foʊn/",
+      "pron": "phone فيها /foʊn/.",
+      "grammar": "over the phone = على التليفون.",
+      "usage": "مكالمة بنك.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-168",
+      "en": "My card was used abroad, but I'm still here.",
+      "ar": "الكارت اتستخدم بره وأنا لسه هنا.",
+      "ipa": "/maɪ kɑrd wəz yuzd əˈbrɔd bʌt aɪm stɪl hɪr/",
+      "pron": "abroad فيها /brɔd/.",
+      "grammar": "passive + but.",
+      "usage": "شكوى أمنية.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-169",
+      "en": "I'd like to set a limit on cash withdrawals.",
+      "ar": "عايز أحدد سقف للسحب الكاش.",
+      "ipa": "/aɪd laɪk tə sɛt ə ˈlɪmɪt ɑn kæʃ wɪðˈdrɔəlz/",
+      "pron": "withdrawals التشديد على draw.",
+      "grammar": "limit on + اسم.",
+      "usage": "حماية الحساب.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-170",
+      "en": "Does the app show pending transactions?",
+      "ar": "التطبيق بيوضح العمليات المعلقة؟",
+      "ipa": "/dʌz ði æp ʃoʊ ˈpɛndɪŋ trænˈzækʃənz/",
+      "pron": "pending فيها /pɛn/.",
+      "grammar": "show + اسم.",
+      "usage": "متابعة الحساب.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-171",
+      "en": "Could you write the reference number down for me?",
+      "ar": "ممكن تكتبلي رقم العملية؟",
+      "ipa": "/kʊd ju raɪt ðə ˈrɛfərəns ˈnʌmbər daʊn fər mi/",
+      "pron": "reference التشديد على ref.",
+      "grammar": "write down = يكتب.",
+      "usage": "بعد التحويل.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-172",
+      "en": "I was charged twice for the same purchase.",
+      "ar": "اتخصم مني مرتين على نفس الشراء.",
+      "ipa": "/aɪ wəz tʃɑrdʒd twaɪs fər ðə seɪm ˈpɜrtʃəs/",
+      "pron": "charged آخرها /dʒd/.",
+      "grammar": "passive + twice.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-173",
+      "en": "Is it possible to get a card in my wife's name?",
+      "ar": "ينفع كارت باسم مراتي؟",
+      "ipa": "/ɪz ɪt ˈpɑsəbəl tə gɛt ə kɑrd ɪn maɪ waɪfs neɪm/",
+      "pron": "possible التشديد على pos.",
+      "grammar": "in someone's name.",
+      "usage": "حساب مشترك.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-174",
+      "en": "I'd appreciate a written reply to my complaint.",
+      "ar": "أكون شاكر لو رديتوا عليّ كتابة على شكوتي.",
+      "ipa": "/aɪd əˈpriʃieɪt ə ˈrɪtən rɪˈplaɪ tə maɪ kəmˈpleɪnt/",
+      "pron": "complaint التشديد على plaint.",
+      "grammar": "reply to + اسم.",
+      "usage": "شكوى رسمية.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-175",
+      "en": "The branch closes early on Fridays, doesn't it?",
+      "ar": "الفرع بيقفل بدري الجمعة، صح؟",
+      "ipa": "/ðə bræntʃ ˈkloʊzɪz ˈɜrli ɑn ˈfraɪdeɪz ˈdʌzənt ɪt/",
+      "pron": "closes آخرها /ɪz/.",
+      "grammar": "question tag.",
+      "usage": "قبل الزيارة.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-176",
+      "en": "Could you check whether the transfer has cleared?",
+      "ar": "ممكن تتأكدوا لو التحويل وصل خلاص؟",
+      "ipa": "/kʊd ju tʃɛk ˈwɛðər ðə ˈtrænsfɜr hæz klɪrd/",
+      "pron": "cleared آخرها /d/.",
+      "grammar": "whether + present perfect.",
+      "usage": "متابعة.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-177",
+      "en": "I need a letter confirming my address for the visa.",
+      "ar": "محتاج خطاب يثبت عنواني للفيزا.",
+      "ipa": "/aɪ nid ə ˈlɛtər kənˈfɜrmɪŋ maɪ əˈdrɛs fər ðə ˈvizə/",
+      "pron": "confirming فيها /fɜrm/.",
+      "grammar": "need + اسم + وصف.",
+      "usage": "للسفارة.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-178",
+      "en": "Would it be easier to do this online?",
+      "ar": "مش أسهل نعمل ده أونلاين؟",
+      "ipa": "/wʊd ɪt bi ˈiziər tə du ðɪs ɑnˈlaɪn/",
+      "pron": "easier فيها /izi/.",
+      "grammar": "Would it be easier to + مصدر.",
+      "usage": "اقتراح.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-179",
+      "en": "The interest is paid into the account every quarter.",
+      "ar": "الفايدة بتتحول على الحساب كل تلات شهور.",
+      "ipa": "/ði ˈɪntrəst ɪz peɪd ˈɪntu ði əˈkaʊnt ˈɛvri ˈkwɔrtər/",
+      "pron": "quarter فيها /kwɔr/.",
+      "grammar": "passive + every + مدة.",
+      "usage": "كلام عن التوفير.",
+      "level": "B2"
+    },
+    {
+      "id": "banking-180",
+      "en": "Thanks, that answers everything I needed.",
+      "ar": "شكراً، ده جاوب على كل اللي كنت محتاجه.",
+      "ipa": "/θæŋks ðæt ˈænsərz ˈɛvriθɪŋ aɪ ˈnidɪd/",
+      "pron": "answers فيها /æn/.",
+      "grammar": "that + فاعل للجملة.",
+      "usage": "آخر المعاملة.",
+      "level": "B2"
     }
   ]
 }

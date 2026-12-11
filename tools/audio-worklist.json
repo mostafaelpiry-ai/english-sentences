@@ -19533,5 +19533,405 @@
   "id": "restaurant-171",
   "topic": "restaurant",
   "text": "Thanks, everything was perfect tonight."
+ },
+ {
+  "id": "shopping-130",
+  "topic": "shopping",
+  "text": "I'm looking for something a bit smarter for a wedding."
+ },
+ {
+  "id": "shopping-131",
+  "topic": "shopping",
+  "text": "Does this come in a larger size?"
+ },
+ {
+  "id": "shopping-132",
+  "topic": "shopping",
+  "text": "Could I try it on before I decide?"
+ },
+ {
+  "id": "shopping-133",
+  "topic": "shopping",
+  "text": "It's a little tight around the shoulders."
+ },
+ {
+  "id": "shopping-134",
+  "topic": "shopping",
+  "text": "Do you have this in a different colour?"
+ },
+ {
+  "id": "shopping-135",
+  "topic": "shopping",
+  "text": "I'd rather have the blue one, if it's the same price."
+ },
+ {
+  "id": "shopping-136",
+  "topic": "shopping",
+  "text": "Is this reduced because of a fault?"
+ },
+ {
+  "id": "shopping-137",
+  "topic": "shopping",
+  "text": "Could you check whether you have it in stock?"
+ },
+ {
+  "id": "shopping-138",
+  "topic": "shopping",
+  "text": "I'll take it, but could you gift-wrap it?"
+ },
+ {
+  "id": "shopping-139",
+  "topic": "shopping",
+  "text": "What's your return policy if it doesn't fit?"
+ },
+ {
+  "id": "shopping-140",
+  "topic": "shopping",
+  "text": "Can I exchange it without the receipt?"
+ },
+ {
+  "id": "shopping-141",
+  "topic": "shopping",
+  "text": "The label says it should be washed by hand."
+ },
+ {
+  "id": "shopping-142",
+  "topic": "shopping",
+  "text": "These shoes are comfortable but too expensive."
+ },
+ {
+  "id": "shopping-143",
+  "topic": "shopping",
+  "text": "Would you price-match the shop across the road?"
+ },
+ {
+  "id": "shopping-144",
+  "topic": "shopping",
+  "text": "I ordered online, but the size was wrong."
+ },
+ {
+  "id": "shopping-145",
+  "topic": "shopping",
+  "text": "Could you reserve it for me until Saturday?"
+ },
+ {
+  "id": "shopping-146",
+  "topic": "shopping",
+  "text": "Is there a discount if I buy two?"
+ },
+ {
+  "id": "shopping-147",
+  "topic": "shopping",
+  "text": "The zip broke after a week, so I brought it back."
+ },
+ {
+  "id": "shopping-148",
+  "topic": "shopping",
+  "text": "Could I speak to someone about a repair?"
+ },
+ {
+  "id": "shopping-149",
+  "topic": "shopping",
+  "text": "This is exactly what I was looking for."
+ },
+ {
+  "id": "shopping-150",
+  "topic": "shopping",
+  "text": "Do you deliver to addresses outside the city?"
+ },
+ {
+  "id": "shopping-151",
+  "topic": "shopping",
+  "text": "Will it arrive before the weekend if I order today?"
+ },
+ {
+  "id": "shopping-152",
+  "topic": "shopping",
+  "text": "I'd like to pay in instalments, if possible."
+ },
+ {
+  "id": "shopping-153",
+  "topic": "shopping",
+  "text": "Could you check the price again? The shelf said less."
+ },
+ {
+  "id": "shopping-154",
+  "topic": "shopping",
+  "text": "These are on sale until the end of the month."
+ },
+ {
+  "id": "shopping-155",
+  "topic": "shopping",
+  "text": "I'm just looking, thanks, someone is helping me."
+ },
+ {
+  "id": "shopping-156",
+  "topic": "shopping",
+  "text": "Do you have a bag I can carry this in?"
+ },
+ {
+  "id": "shopping-157",
+  "topic": "shopping",
+  "text": "Could you hold this at the till while I look around?"
+ },
+ {
+  "id": "shopping-158",
+  "topic": "shopping",
+  "text": "The fitting rooms are at the back, aren't they?"
+ },
+ {
+  "id": "shopping-159",
+  "topic": "shopping",
+  "text": "I bought the wrong size, can I swap it?"
+ },
+ {
+  "id": "shopping-160",
+  "topic": "shopping",
+  "text": "Is the warranty included in the price?"
+ },
+ {
+  "id": "shopping-161",
+  "topic": "shopping",
+  "text": "It's cheaper online, could you match that?"
+ },
+ {
+  "id": "shopping-162",
+  "topic": "shopping",
+  "text": "I need it before Friday, is that possible?"
+ },
+ {
+  "id": "shopping-163",
+  "topic": "shopping",
+  "text": "Do you take cash, or is it card only?"
+ },
+ {
+  "id": "shopping-164",
+  "topic": "shopping",
+  "text": "The assistant was patient while I decided."
+ },
+ {
+  "id": "shopping-165",
+  "topic": "shopping",
+  "text": "Could you order it in for me from another branch?"
+ },
+ {
+  "id": "shopping-166",
+  "topic": "shopping",
+  "text": "I'd like a refund rather than a credit note."
+ },
+ {
+  "id": "shopping-167",
+  "topic": "shopping",
+  "text": "Everything was well organised and the staff were kind."
+ },
+ {
+  "id": "shopping-168",
+  "topic": "shopping",
+  "text": "Could you write the price on the box for me?"
+ },
+ {
+  "id": "shopping-169",
+  "topic": "shopping",
+  "text": "I'll come back tomorrow when it's quieter."
+ },
+ {
+  "id": "banking-141",
+  "topic": "banking",
+  "text": "I want to set up a savings account this morning."
+ },
+ {
+  "id": "banking-142",
+  "topic": "banking",
+  "text": "What documents do I need to bring with me?"
+ },
+ {
+  "id": "banking-143",
+  "topic": "banking",
+  "text": "Could you explain the fees on this account?"
+ },
+ {
+  "id": "banking-144",
+  "topic": "banking",
+  "text": "I'd like to transfer some money to my brother."
+ },
+ {
+  "id": "banking-145",
+  "topic": "banking",
+  "text": "How long does an international transfer take?"
+ },
+ {
+  "id": "banking-146",
+  "topic": "banking",
+  "text": "The cash machine swallowed my card yesterday."
+ },
+ {
+  "id": "banking-147",
+  "topic": "banking",
+  "text": "I think there's a mistake on my statement."
+ },
+ {
+  "id": "banking-148",
+  "topic": "banking",
+  "text": "Could you check why this payment was declined?"
+ },
+ {
+  "id": "banking-149",
+  "topic": "banking",
+  "text": "I'd like to set up a standing order for the rent."
+ },
+ {
+  "id": "banking-150",
+  "topic": "banking",
+  "text": "Is there a monthly charge for keeping the account open?"
+ },
+ {
+  "id": "banking-151",
+  "topic": "banking",
+  "text": "Could I have some smaller notes, please?"
+ },
+ {
+  "id": "banking-152",
+  "topic": "banking",
+  "text": "What's the exchange rate for dollars today?"
+ },
+ {
+  "id": "banking-153",
+  "topic": "banking",
+  "text": "I'd rather pay the balance in person."
+ },
+ {
+  "id": "banking-154",
+  "topic": "banking",
+  "text": "Could you send me a confirmation by email?"
+ },
+ {
+  "id": "banking-155",
+  "topic": "banking",
+  "text": "The transfer hasn't arrived after three days."
+ },
+ {
+  "id": "banking-156",
+  "topic": "banking",
+  "text": "Is my salary paid directly into this account?"
+ },
+ {
+  "id": "banking-157",
+  "topic": "banking",
+  "text": "I'd like to change my contact details."
+ },
+ {
+  "id": "banking-158",
+  "topic": "banking",
+  "text": "Could you help me block the card straight away?"
+ },
+ {
+  "id": "banking-159",
+  "topic": "banking",
+  "text": "There's a hold on my account I don't understand."
+ },
+ {
+  "id": "banking-160",
+  "topic": "banking",
+  "text": "What happens if I go overdrawn?"
+ },
+ {
+  "id": "banking-161",
+  "topic": "banking",
+  "text": "I'd like to close the account at the end of the month."
+ },
+ {
+  "id": "banking-162",
+  "topic": "banking",
+  "text": "Could you print a statement covering the last year?"
+ },
+ {
+  "id": "banking-163",
+  "topic": "banking",
+  "text": "The interest rate went up again this month."
+ },
+ {
+  "id": "banking-164",
+  "topic": "banking",
+  "text": "Could you tell me the minimum balance for this account?"
+ },
+ {
+  "id": "banking-165",
+  "topic": "banking",
+  "text": "I'd like to pay off part of the loan early."
+ },
+ {
+  "id": "banking-166",
+  "topic": "banking",
+  "text": "Is there a penalty for paying early?"
+ },
+ {
+  "id": "banking-167",
+  "topic": "banking",
+  "text": "Could you confirm the balance over the phone?"
+ },
+ {
+  "id": "banking-168",
+  "topic": "banking",
+  "text": "My card was used abroad, but I'm still here."
+ },
+ {
+  "id": "banking-169",
+  "topic": "banking",
+  "text": "I'd like to set a limit on cash withdrawals."
+ },
+ {
+  "id": "banking-170",
+  "topic": "banking",
+  "text": "Does the app show pending transactions?"
+ },
+ {
+  "id": "banking-171",
+  "topic": "banking",
+  "text": "Could you write the reference number down for me?"
+ },
+ {
+  "id": "banking-172",
+  "topic": "banking",
+  "text": "I was charged twice for the same purchase."
+ },
+ {
+  "id": "banking-173",
+  "topic": "banking",
+  "text": "Is it possible to get a card in my wife's name?"
+ },
+ {
+  "id": "banking-174",
+  "topic": "banking",
+  "text": "I'd appreciate a written reply to my complaint."
+ },
+ {
+  "id": "banking-175",
+  "topic": "banking",
+  "text": "The branch closes early on Fridays, doesn't it?"
+ },
+ {
+  "id": "banking-176",
+  "topic": "banking",
+  "text": "Could you check whether the transfer has cleared?"
+ },
+ {
+  "id": "banking-177",
+  "topic": "banking",
+  "text": "I need a letter confirming my address for the visa."
+ },
+ {
+  "id": "banking-178",
+  "topic": "banking",
+  "text": "Would it be easier to do this online?"
+ },
+ {
+  "id": "banking-179",
+  "topic": "banking",
+  "text": "The interest is paid into the account every quarter."
+ },
+ {
+  "id": "banking-180",
+  "topic": "banking",
+  "text": "Thanks, that answers everything I needed."
  }
 ]
