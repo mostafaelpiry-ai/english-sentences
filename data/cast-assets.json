@@ -26,16 +26,16 @@
   },
   "tiago": {
     "base": "img/cast/tiago.webp",
-    "w": 625,
-    "h": 804,
+    "w": 832,
+    "h": 1248,
     "src": "image-3cb20ef6.jpg",
     "mouth": null,
     "eyes": null
   },
   "hazem": {
     "base": "img/cast/hazem.webp",
-    "w": 401,
-    "h": 874,
+    "w": 832,
+    "h": 1248,
     "src": "image-c8868503.jpg",
     "mouth": null,
     "eyes": null
@@ -51,64 +51,64 @@
   },
   "adam2": {
     "base": "img/cast/adam2.webp",
-    "w": 483,
-    "h": 848,
+    "w": 832,
+    "h": 1248,
     "src": "image-e1360f79.jpg",
     "mouth": null,
     "eyes": null
   },
   "fatma": {
     "base": "img/cast/fatma.webp",
-    "w": 364,
-    "h": 863,
+    "w": 832,
+    "h": 1248,
     "src": "image-2f344dd8.jpg",
     "mouth": null,
     "eyes": null
   },
   "hassan": {
     "base": "img/cast/hassan.webp",
-    "w": 413,
-    "h": 859,
+    "w": 832,
+    "h": 1248,
     "src": "image-cb8ff7c7.jpg",
     "mouth": null,
     "eyes": null
   },
   "laila": {
     "base": "img/cast/laila.webp",
-    "w": 388,
-    "h": 868,
+    "w": 832,
+    "h": 1248,
     "src": "image-8f7e2e75.jpg",
     "mouth": null,
     "eyes": null
   },
   "fares": {
     "base": "img/cast/fares.webp",
-    "w": 400,
-    "h": 875,
+    "w": 832,
+    "h": 1248,
     "src": "image-b4acbac3.jpg",
     "mouth": null,
     "eyes": null
   },
   "nagwa": {
     "base": "img/cast/nagwa.webp",
-    "w": 402,
-    "h": 870,
+    "w": 832,
+    "h": 1248,
     "src": "image-5a0db8ea.jpg",
     "mouth": null,
     "eyes": null
   },
   "tyrese": {
     "base": "img/cast/tyrese.webp",
-    "w": 401,
-    "h": 877,
+    "w": 832,
+    "h": 1248,
     "src": "image-8062a4e7.jpg",
     "mouth": null,
     "eyes": null
   },
   "mei": {
     "base": "img/cast/mei.webp",
-    "w": 385,
-    "h": 871,
+    "w": 832,
+    "h": 1248,
     "src": "image-e00a7d10.jpg",
     "mouth": null,
     "eyes": null
@@ -124,16 +124,16 @@
   },
   "zoe": {
     "base": "img/cast/zoe.webp",
-    "w": 415,
-    "h": 865,
+    "w": 832,
+    "h": 1248,
     "src": "image-5a1d13c3.jpg",
     "mouth": null,
     "eyes": null
   },
   "youssef": {
     "base": "img/cast/youssef.webp",
-    "w": 400,
-    "h": 876,
+    "w": 832,
+    "h": 1248,
     "src": "image-92399733.jpg",
     "mouth": null,
     "eyes": null
