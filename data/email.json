@@ -1142,6 +1142,406 @@
       "grammar": "in the morning = الصبح.",
       "usage": "في روتينك اليومي.",
       "level": "A1"
+    },
+    {
+      "id": "email-115",
+      "en": "I'm writing to ask about the delivery date.",
+      "ar": "بكتب أسأل عن ميعاد التسليم.",
+      "ipa": "/aɪm ˈraɪtɪŋ tə æsk əˈbaʊt ðə dɪˈlɪvəri deɪt/",
+      "pron": "writing فيها /raɪ/.",
+      "grammar": "I'm writing to + مصدر لبداية الإيميل.",
+      "usage": "أول سطر في إيميل رسمي.",
+      "level": "B1"
+    },
+    {
+      "id": "email-116",
+      "en": "Thanks for your email, I'll get back to you soon.",
+      "ar": "شكراً على إيميلك، هرد عليك قريب.",
+      "ipa": "/θæŋks fər jər ˈimeɪl aɪl gɛt bæk tə ju sun/",
+      "pron": "get فيها /ɛ/.",
+      "grammar": "get back to someone = يرد على حد.",
+      "usage": "رد سريع.",
+      "level": "B1"
+    },
+    {
+      "id": "email-117",
+      "en": "Please find the invoice attached to this message.",
+      "ar": "الفاتورة مرفقة مع الرسالة.",
+      "ipa": "/pliz faɪnd ði ˈɪnvɔɪs əˈtætʃt tə ðɪs ˈmɛsɪdʒ/",
+      "pron": "attached آخرها /tʃt/.",
+      "grammar": "attached to + اسم.",
+      "usage": "إرسال مستند.",
+      "level": "B1"
+    },
+    {
+      "id": "email-118",
+      "en": "Could you confirm that you received my message?",
+      "ar": "ممكن تأكدلي إنك استلمت رسالتي؟",
+      "ipa": "/kʊd ju kənˈfɜrm ðæt ju rɪˈsivd maɪ ˈmɛsɪdʒ/",
+      "pron": "confirm التشديد على firm.",
+      "grammar": "confirm that + جملة.",
+      "usage": "متابعة إيميل.",
+      "level": "B1"
+    },
+    {
+      "id": "email-119",
+      "en": "I'm afraid I sent it to the wrong address.",
+      "ar": "للأسف بعتتها على عنوان غلط.",
+      "ipa": "/aɪm əˈfreɪd aɪ sɛnt ɪt tə ðə rɔŋ əˈdrɛs/",
+      "pron": "wrong فيها /rɔŋ/.",
+      "grammar": "I'm afraid + جملة للاعتذار.",
+      "usage": "تصحيح خطأ.",
+      "level": "B1"
+    },
+    {
+      "id": "email-120",
+      "en": "I've copied my manager in on this email.",
+      "ar": "عملت مديري في نسخة على الإيميل ده.",
+      "ipa": "/aɪv ˈkɑpid maɪ ˈmænɪdʒər ɪn ɑn ðɪs ˈimeɪl/",
+      "pron": "copied فيها /kɑp/.",
+      "grammar": "copy someone in = يضيفه في نسخة.",
+      "usage": "تصعيد موضوع.",
+      "level": "B1"
+    },
+    {
+      "id": "email-121",
+      "en": "Sorry for the late reply, it's been a busy week.",
+      "ar": "معلش على الرد المتأخر، الأسبوع كان مشغول.",
+      "ipa": "/ˈsɔri fər ðə leɪt rɪˈplaɪ ɪts bɪn ə ˈbɪzi wik/",
+      "pron": "busy فيها /bɪz/.",
+      "grammar": "it's been + مدة في المضارع التام.",
+      "usage": "اعتذار عن التأخير.",
+      "level": "B1"
+    },
+    {
+      "id": "email-122",
+      "en": "Let me know if you need anything else from me.",
+      "ar": "قولي لو محتاج مني أي حاجة تانية.",
+      "ipa": "/lɛt mi noʊ ɪf ju nid ˈɛniθɪŋ ɛls frəm mi/",
+      "pron": "anything فيها /ɛni/.",
+      "grammar": "Let me know + if.",
+      "usage": "آخر الإيميل.",
+      "level": "B1"
+    },
+    {
+      "id": "email-123",
+      "en": "I'd like to arrange a call for Thursday morning.",
+      "ar": "عايز أرتب مكالمة صباح الخميس.",
+      "ipa": "/aɪd laɪk tə əˈreɪndʒ ə kɔl fər ˈθɜrzdeɪ ˈmɔrnɪŋ/",
+      "pron": "arrange آخرها /ndʒ/.",
+      "grammar": "arrange + اسم.",
+      "usage": "تحديد اجتماع.",
+      "level": "B1"
+    },
+    {
+      "id": "email-124",
+      "en": "Please reply by Friday so we can plan ahead.",
+      "ar": "رد عليّ قبل الجمعة عشان نخطط.",
+      "ipa": "/pliz rɪˈplaɪ baɪ ˈfraɪdeɪ soʊ wi kæn plæn əˈhɛd/",
+      "pron": "reply التشديد على ply.",
+      "grammar": "by + يوم = قبل.",
+      "usage": "تحديد موعد رد.",
+      "level": "B1"
+    },
+    {
+      "id": "email-125",
+      "en": "I'm following up on my message from last week.",
+      "ar": "بتابع رسالتي اللي بعتها الأسبوع اللي فات.",
+      "ipa": "/aɪm ˈfɑloʊɪŋ ʌp ɑn maɪ ˈmɛsɪdʒ frəm læst wik/",
+      "pron": "following فيها /fɑl/.",
+      "grammar": "follow up on = يتابع.",
+      "usage": "لما محدش رد.",
+      "level": "B1"
+    },
+    {
+      "id": "email-126",
+      "en": "The file was too large to send by email.",
+      "ar": "الملف كان كبير أوي على الإيميل.",
+      "ipa": "/ðə faɪl wəz tu lɑrdʒ tə sɛnd baɪ ˈimeɪl/",
+      "pron": "large فيها /lɑrdʒ/.",
+      "grammar": "too + صفة + to.",
+      "usage": "مشكلة مرفقات.",
+      "level": "B1"
+    },
+    {
+      "id": "email-127",
+      "en": "Could you resend the attachment in a smaller size?",
+      "ar": "ممكن تبعت المرفق تاني بحجم أصغر؟",
+      "ipa": "/kʊd ju riˈsɛnd ði əˈtætʃmənt ɪn ə ˈsmɔlər saɪz/",
+      "pron": "resend التشديد على send.",
+      "grammar": "re + فعل = يعيد.",
+      "usage": "لما المرفق مفتحش.",
+      "level": "B1"
+    },
+    {
+      "id": "email-128",
+      "en": "I've updated the subject line so it's easier to find.",
+      "ar": "غيرت عنوان الرسالة عشان يبقى أسهل في البحث.",
+      "ipa": "/aɪv ʌpˈdeɪtɪd ðə ˈsʌbdʒɪkt laɪn soʊ ɪts ˈiziər tə faɪnd/",
+      "pron": "subject فيها /sʌb/.",
+      "grammar": "so + نتيجة.",
+      "usage": "تنظيم المراسلات.",
+      "level": "B1"
+    },
+    {
+      "id": "email-129",
+      "en": "Thank you for your quick response.",
+      "ar": "شكراً على ردك السريع.",
+      "ipa": "/θæŋk ju fər jər kwɪk rɪˈspɑns/",
+      "pron": "response التشديد على sponse.",
+      "grammar": "thank you for + اسم.",
+      "usage": "بعد رد سريع.",
+      "level": "B1"
+    },
+    {
+      "id": "email-130",
+      "en": "I'm writing on behalf of the whole team.",
+      "ar": "بكتب باسم الفريق كله.",
+      "ipa": "/aɪm ˈraɪtɪŋ ɑn bɪˈhæf əv ðə hoʊl tim/",
+      "pron": "behalf فيها /hæf/.",
+      "grammar": "on behalf of = باسم.",
+      "usage": "إيميل رسمي جماعي.",
+      "level": "B1"
+    },
+    {
+      "id": "email-131",
+      "en": "Please ignore my previous email, it was a mistake.",
+      "ar": "متاخدش بالإيميل اللي قبله، كان غلط.",
+      "ipa": "/pliz ɪgˈnɔr maɪ ˈpriviəs ˈimeɪl ɪt wəz ə mɪˈsteɪk/",
+      "pron": "ignore التشديد على nore.",
+      "grammar": "previous + اسم.",
+      "usage": "تصحيح إيميل.",
+      "level": "B1"
+    },
+    {
+      "id": "email-132",
+      "en": "I'll forward the details as soon as I have them.",
+      "ar": "هبعتلك التفاصيل أول ما تبقى معايا.",
+      "ipa": "/aɪl ˈfɔrwərd ðə ˈditeɪlz əz sun əz aɪ hæv ðɛm/",
+      "pron": "forward فيها /fɔr/.",
+      "grammar": "as soon as + جملة.",
+      "usage": "وعد بالمتابعة.",
+      "level": "B1"
+    },
+    {
+      "id": "email-133",
+      "en": "Would it be possible to move the meeting to Monday?",
+      "ar": "ينفع نأجل الاجتماع للاتنين؟",
+      "ipa": "/wʊd ɪt bi ˈpɑsəbəl tə muv ðə ˈmitɪŋ tə ˈmʌndeɪ/",
+      "pron": "possible التشديد على pos.",
+      "grammar": "Would it be possible to + مصدر.",
+      "usage": "تغيير ميعاد.",
+      "level": "B1"
+    },
+    {
+      "id": "email-134",
+      "en": "I've added the link to the document below.",
+      "ar": "حطيت لينك المستند تحت.",
+      "ipa": "/aɪv ˈædɪd ðə lɪŋk tə ðə ˈdɑkyəmənt bɪˈloʊ/",
+      "pron": "document التشديد على doc.",
+      "grammar": "the link to + اسم.",
+      "usage": "مشاركة ملف.",
+      "level": "B1"
+    },
+    {
+      "id": "email-135",
+      "en": "Dear Sir, I'm applying for the position advertised online.",
+      "ar": "عزيزي السيد، بقدم على الوظيفة المعلن عنها أونلاين.",
+      "ipa": "/dɪr sɜr aɪm əˈplaɪɪŋ fər ðə pəˈzɪʃən ˈædvərtaɪzd ɑnˈlaɪn/",
+      "pron": "position التشديد على si.",
+      "grammar": "apply for + وظيفة.",
+      "usage": "بداية خطاب تقديم.",
+      "level": "B1"
+    },
+    {
+      "id": "email-136",
+      "en": "I'd appreciate a reply by the end of the week.",
+      "ar": "أكون شاكر لو رديت قبل آخر الأسبوع.",
+      "ipa": "/aɪd əˈpriʃieɪt ə rɪˈplaɪ baɪ ði ɛnd əv ðə wik/",
+      "pron": "appreciate التشديد على pre.",
+      "grammar": "I'd appreciate + اسم.",
+      "usage": "نهاية إيميل رسمي.",
+      "level": "B1"
+    },
+    {
+      "id": "email-137",
+      "en": "Please let me know if the time doesn't suit you.",
+      "ar": "قولي لو الميعاد مش مناسبلك.",
+      "ipa": "/pliz lɛt mi noʊ ɪf ðə taɪm ˈdʌzənt sut ju/",
+      "pron": "suit فيها /u/.",
+      "grammar": "suit someone = يناسب حد.",
+      "usage": "تحديد موعد.",
+      "level": "B1"
+    },
+    {
+      "id": "email-138",
+      "en": "I'm sorry, but I can't attend on that date.",
+      "ar": "آسف، بس مش هقدر أحضر اليوم ده.",
+      "ipa": "/aɪm ˈsɔri bʌt aɪ kænt əˈtɛnd ɑn ðæt deɪt/",
+      "pron": "attend التشديد على tend.",
+      "grammar": "attend + حدث من غير to.",
+      "usage": "اعتذار عن دعوة.",
+      "level": "B1"
+    },
+    {
+      "id": "email-139",
+      "en": "I've attached my CV and a short cover letter.",
+      "ar": "مرفق الـ CV وخطاب تقديم قصير.",
+      "ipa": "/aɪv əˈtætʃt maɪ ˈsiˈvi ənd ə ʃɔrt ˈkʌvər ˈlɛtər/",
+      "pron": "cover فيها /kʌv/.",
+      "grammar": "attached بدون in في الإيميل.",
+      "usage": "تقديم على وظيفة.",
+      "level": "B1"
+    },
+    {
+      "id": "email-140",
+      "en": "Could you confirm the price before I order?",
+      "ar": "ممكن تأكدلي السعر قبل ما أطلب؟",
+      "ipa": "/kʊd ju kənˈfɜrm ðə praɪs bɪˈfɔr aɪ ˈɔrdər/",
+      "pron": "order فيها /ɔr/.",
+      "grammar": "before + جملة.",
+      "usage": "مراسلة مورد.",
+      "level": "B1"
+    },
+    {
+      "id": "email-141",
+      "en": "My email keeps going to your spam folder.",
+      "ar": "إيميلي بيروح على السبام عندك.",
+      "ipa": "/maɪ ˈimeɪl kips ˈgoʊɪŋ tə jər spæm ˈfoʊldər/",
+      "pron": "spam فيها /æ/.",
+      "grammar": "keep + فعل + ing = يستمر.",
+      "usage": "مشكلة توصيل.",
+      "level": "B1"
+    },
+    {
+      "id": "email-142",
+      "en": "Please add me to the mailing list.",
+      "ar": "ضيفني في قائمة المراسلات.",
+      "ipa": "/pliz æd mi tə ðə ˈmeɪlɪŋ lɪst/",
+      "pron": "mailing فيها /meɪ/.",
+      "grammar": "add someone to + قائمة.",
+      "usage": "اشتراك في نشرة.",
+      "level": "B1"
+    },
+    {
+      "id": "email-143",
+      "en": "I'm replying to your message about the invoice.",
+      "ar": "برد على رسالتك بخصوص الفاتورة.",
+      "ipa": "/aɪm rɪˈplaɪɪŋ tə jər ˈmɛsɪdʒ əˈbaʊt ði ˈɪnvɔɪs/",
+      "pron": "replying فيها /plaɪ/.",
+      "grammar": "reply to + حد أو رسالة.",
+      "usage": "بداية رد.",
+      "level": "B1"
+    },
+    {
+      "id": "email-144",
+      "en": "Kindly send the documents before the end of the day.",
+      "ar": "لو سمحت ابعت المستندات قبل آخر اليوم.",
+      "ipa": "/ˈkaɪndli sɛnd ðə ˈdɑkyəmənts bɪˈfɔr ði ɛnd əv ðə deɪ/",
+      "pron": "kindly فيها /kaɪnd/.",
+      "grammar": "Kindly + مصدر للطلب الرسمي.",
+      "usage": "إيميل عمل.",
+      "level": "B1"
+    },
+    {
+      "id": "email-145",
+      "en": "I've checked the figures and they look correct.",
+      "ar": "راجعت الأرقام وشكلها مظبوطة.",
+      "ipa": "/aɪv tʃɛkt ðə ˈfɪgyərz ənd ðeɪ lʊk kəˈrɛkt/",
+      "pron": "figures فيها /fɪg/.",
+      "grammar": "and لربط جملتين.",
+      "usage": "تأكيد مراجعة.",
+      "level": "B1"
+    },
+    {
+      "id": "email-146",
+      "en": "Feel free to ask if anything is unclear.",
+      "ar": "اسأل براحتك لو في حاجة مش واضحة.",
+      "ipa": "/fil fri tə æsk ɪf ˈɛniθɪŋ ɪz ʌnˈklɪr/",
+      "pron": "unclear التشديد على clear.",
+      "grammar": "Feel free to + مصدر.",
+      "usage": "آخر الإيميل.",
+      "level": "B1"
+    },
+    {
+      "id": "email-147",
+      "en": "I'm away until Sunday, so replies will be slow.",
+      "ar": "أنا مسافر لحد الأحد، فالردود هتتأخر.",
+      "ipa": "/aɪm əˈweɪ ənˈtɪl ˈsʌndeɪ soʊ rɪˈplaɪz wɪl bi sloʊ/",
+      "pron": "away فيها /weɪ/.",
+      "grammar": "away until = غايب لحد.",
+      "usage": "رد تلقائي.",
+      "level": "B1"
+    },
+    {
+      "id": "email-148",
+      "en": "The email bounced back, so the address may be wrong.",
+      "ar": "الإيميل رجع، يمكن العنوان غلط.",
+      "ipa": "/ði ˈimeɪl baʊnst bæk soʊ ði əˈdrɛs meɪ bi rɔŋ/",
+      "pron": "bounced فيها /baʊns/.",
+      "grammar": "may + مصدر للاحتمال.",
+      "usage": "مشكلة إرسال.",
+      "level": "B1"
+    },
+    {
+      "id": "email-149",
+      "en": "I'll send a reminder the day before the deadline.",
+      "ar": "هبعت تذكير قبل الموعد النهائي بيوم.",
+      "ipa": "/aɪl sɛnd ə rɪˈmaɪndər ðə deɪ bɪˈfɔr ðə ˈdɛdlaɪn/",
+      "pron": "deadline التشديد على dead.",
+      "grammar": "the day before + وقت.",
+      "usage": "متابعة مواعيد.",
+      "level": "B1"
+    },
+    {
+      "id": "email-150",
+      "en": "Thank you for keeping me updated on the progress.",
+      "ar": "شكراً إنك بتحدثني بالتقدم.",
+      "ipa": "/θæŋk ju fər ˈkipɪŋ mi ʌpˈdeɪtɪd ɑn ðə ˈprɑgrɛs/",
+      "pron": "progress التشديد على pro.",
+      "grammar": "keep someone updated.",
+      "usage": "بعد تحديث.",
+      "level": "B1"
+    },
+    {
+      "id": "email-151",
+      "en": "Please sign the form and send it back to me.",
+      "ar": "لو سمحت وقع الاستمارة وابعتها لي.",
+      "ipa": "/pliz saɪn ðə fɔrm ənd sɛnd ɪt bæk tə mi/",
+      "pron": "sign فيها /saɪn/.",
+      "grammar": "send back = يرجع يبعت.",
+      "usage": "طلب توقيع.",
+      "level": "B1"
+    },
+    {
+      "id": "email-152",
+      "en": "I've written a short summary at the top of the email.",
+      "ar": "كتبت ملخص قصير في أول الإيميل.",
+      "ipa": "/aɪv ˈrɪtən ə ʃɔrt ˈsʌməri ət ðə tɑp əv ði ˈimeɪl/",
+      "pron": "written فيها /ɪ/.",
+      "grammar": "at the top of + اسم.",
+      "usage": "إيميل طويل.",
+      "level": "B1"
+    },
+    {
+      "id": "email-153",
+      "en": "Could you tell me who I should contact about this?",
+      "ar": "ممكن تقولي أكلم مين في الموضوع ده؟",
+      "ipa": "/kʊd ju tɛl mi hu aɪ ʃʊd ˈkɑntækt əˈbaʊt ðɪs/",
+      "pron": "contact التشديد على con.",
+      "grammar": "who I should + مصدر في السؤال غير المباشر.",
+      "usage": "لما تتحول لشخص تاني.",
+      "level": "B1"
+    },
+    {
+      "id": "email-154",
+      "en": "Best regards, and thanks again for your help.",
+      "ar": "أطيب التحيات، وشكراً تاني على مساعدتك.",
+      "ipa": "/bɛst rɪˈgɑrdz ənd θæŋks əˈgɛn fər jər hɛlp/",
+      "pron": "regards التشديد على gards.",
+      "grammar": "صيغة نهاية رسمية.",
+      "usage": "آخر الإيميل.",
+      "level": "B1"
     }
   ]
 }

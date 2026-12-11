@@ -17533,5 +17533,405 @@
   "id": "work-137",
   "topic": "work",
   "text": "I'll follow up if I don't hear back by Friday."
+ },
+ {
+  "id": "housing-113",
+  "topic": "housing",
+  "text": "I'm looking for a flat with two bedrooms."
+ },
+ {
+  "id": "housing-114",
+  "topic": "housing",
+  "text": "Is the rent paid at the start of each month?"
+ },
+ {
+  "id": "housing-115",
+  "topic": "housing",
+  "text": "Does the rent include the bills?"
+ },
+ {
+  "id": "housing-116",
+  "topic": "housing",
+  "text": "Is there a deposit I need to pay?"
+ },
+ {
+  "id": "housing-117",
+  "topic": "housing",
+  "text": "My landlord raised the rent without telling me."
+ },
+ {
+  "id": "housing-118",
+  "topic": "housing",
+  "text": "Could I see the flat sometime this week?"
+ },
+ {
+  "id": "housing-119",
+  "topic": "housing",
+  "text": "Our building has four floors and no lift at all."
+ },
+ {
+  "id": "housing-120",
+  "topic": "housing",
+  "text": "Is the building quiet at night?"
+ },
+ {
+  "id": "housing-121",
+  "topic": "housing",
+  "text": "I'd prefer a place close to the metro."
+ },
+ {
+  "id": "housing-122",
+  "topic": "housing",
+  "text": "The contract runs for one year."
+ },
+ {
+  "id": "housing-123",
+  "topic": "housing",
+  "text": "Can I renew the lease in December?"
+ },
+ {
+  "id": "housing-124",
+  "topic": "housing",
+  "text": "The heating hasn't worked since Monday."
+ },
+ {
+  "id": "housing-125",
+  "topic": "housing",
+  "text": "Could you send someone to fix the tap?"
+ },
+ {
+  "id": "housing-126",
+  "topic": "housing",
+  "text": "There's a leak under the kitchen sink."
+ },
+ {
+  "id": "housing-127",
+  "topic": "housing",
+  "text": "The neighbours play music late at night."
+ },
+ {
+  "id": "housing-128",
+  "topic": "housing",
+  "text": "I'd like to move in at the start of next month."
+ },
+ {
+  "id": "housing-129",
+  "topic": "housing",
+  "text": "Do I need to pay for water separately?"
+ },
+ {
+  "id": "housing-130",
+  "topic": "housing",
+  "text": "The furniture came with the flat."
+ },
+ {
+  "id": "housing-131",
+  "topic": "housing",
+  "text": "Is there a parking space for the car?"
+ },
+ {
+  "id": "housing-132",
+  "topic": "housing",
+  "text": "The electricity bill was higher than I expected."
+ },
+ {
+  "id": "housing-133",
+  "topic": "housing",
+  "text": "Could we agree on a lower price?"
+ },
+ {
+  "id": "housing-134",
+  "topic": "housing",
+  "text": "I'll transfer the deposit tomorrow morning."
+ },
+ {
+  "id": "housing-135",
+  "topic": "housing",
+  "text": "The agent asked for a fee before viewing."
+ },
+ {
+  "id": "housing-136",
+  "topic": "housing",
+  "text": "My old flat was smaller but cheaper."
+ },
+ {
+  "id": "housing-137",
+  "topic": "housing",
+  "text": "The bedroom window won't shut, so it gets cold."
+ },
+ {
+  "id": "housing-138",
+  "topic": "housing",
+  "text": "Could you give me a receipt for the deposit?"
+ },
+ {
+  "id": "housing-139",
+  "topic": "housing",
+  "text": "I'm moving out at the end of the month."
+ },
+ {
+  "id": "housing-140",
+  "topic": "housing",
+  "text": "Please let me know if anything needs repairing."
+ },
+ {
+  "id": "housing-141",
+  "topic": "housing",
+  "text": "The building has a shared roof and a small garden."
+ },
+ {
+  "id": "housing-142",
+  "topic": "housing",
+  "text": "Is the flat furnished or empty?"
+ },
+ {
+  "id": "housing-143",
+  "topic": "housing",
+  "text": "I share the flat with two friends."
+ },
+ {
+  "id": "housing-144",
+  "topic": "housing",
+  "text": "We split the bills between the three of us."
+ },
+ {
+  "id": "housing-145",
+  "topic": "housing",
+  "text": "The landlord agreed to paint the walls."
+ },
+ {
+  "id": "housing-146",
+  "topic": "housing",
+  "text": "The area is safe and the shops are close."
+ },
+ {
+  "id": "housing-147",
+  "topic": "housing",
+  "text": "Could you check whether the internet is included?"
+ },
+ {
+  "id": "housing-148",
+  "topic": "housing",
+  "text": "I've paid the first month already."
+ },
+ {
+  "id": "housing-149",
+  "topic": "housing",
+  "text": "The lift stops working quite often."
+ },
+ {
+  "id": "housing-150",
+  "topic": "housing",
+  "text": "Would you mind if I kept a cat?"
+ },
+ {
+  "id": "housing-151",
+  "topic": "housing",
+  "text": "I need a copy of the contract for my records."
+ },
+ {
+  "id": "housing-152",
+  "topic": "housing",
+  "text": "Thanks for showing me around the flat."
+ },
+ {
+  "id": "email-115",
+  "topic": "email",
+  "text": "I'm writing to ask about the delivery date."
+ },
+ {
+  "id": "email-116",
+  "topic": "email",
+  "text": "Thanks for your email, I'll get back to you soon."
+ },
+ {
+  "id": "email-117",
+  "topic": "email",
+  "text": "Please find the invoice attached to this message."
+ },
+ {
+  "id": "email-118",
+  "topic": "email",
+  "text": "Could you confirm that you received my message?"
+ },
+ {
+  "id": "email-119",
+  "topic": "email",
+  "text": "I'm afraid I sent it to the wrong address."
+ },
+ {
+  "id": "email-120",
+  "topic": "email",
+  "text": "I've copied my manager in on this email."
+ },
+ {
+  "id": "email-121",
+  "topic": "email",
+  "text": "Sorry for the late reply, it's been a busy week."
+ },
+ {
+  "id": "email-122",
+  "topic": "email",
+  "text": "Let me know if you need anything else from me."
+ },
+ {
+  "id": "email-123",
+  "topic": "email",
+  "text": "I'd like to arrange a call for Thursday morning."
+ },
+ {
+  "id": "email-124",
+  "topic": "email",
+  "text": "Please reply by Friday so we can plan ahead."
+ },
+ {
+  "id": "email-125",
+  "topic": "email",
+  "text": "I'm following up on my message from last week."
+ },
+ {
+  "id": "email-126",
+  "topic": "email",
+  "text": "The file was too large to send by email."
+ },
+ {
+  "id": "email-127",
+  "topic": "email",
+  "text": "Could you resend the attachment in a smaller size?"
+ },
+ {
+  "id": "email-128",
+  "topic": "email",
+  "text": "I've updated the subject line so it's easier to find."
+ },
+ {
+  "id": "email-129",
+  "topic": "email",
+  "text": "Thank you for your quick response."
+ },
+ {
+  "id": "email-130",
+  "topic": "email",
+  "text": "I'm writing on behalf of the whole team."
+ },
+ {
+  "id": "email-131",
+  "topic": "email",
+  "text": "Please ignore my previous email, it was a mistake."
+ },
+ {
+  "id": "email-132",
+  "topic": "email",
+  "text": "I'll forward the details as soon as I have them."
+ },
+ {
+  "id": "email-133",
+  "topic": "email",
+  "text": "Would it be possible to move the meeting to Monday?"
+ },
+ {
+  "id": "email-134",
+  "topic": "email",
+  "text": "I've added the link to the document below."
+ },
+ {
+  "id": "email-135",
+  "topic": "email",
+  "text": "Dear Sir, I'm applying for the position advertised online."
+ },
+ {
+  "id": "email-136",
+  "topic": "email",
+  "text": "I'd appreciate a reply by the end of the week."
+ },
+ {
+  "id": "email-137",
+  "topic": "email",
+  "text": "Please let me know if the time doesn't suit you."
+ },
+ {
+  "id": "email-138",
+  "topic": "email",
+  "text": "I'm sorry, but I can't attend on that date."
+ },
+ {
+  "id": "email-139",
+  "topic": "email",
+  "text": "I've attached my CV and a short cover letter."
+ },
+ {
+  "id": "email-140",
+  "topic": "email",
+  "text": "Could you confirm the price before I order?"
+ },
+ {
+  "id": "email-141",
+  "topic": "email",
+  "text": "My email keeps going to your spam folder."
+ },
+ {
+  "id": "email-142",
+  "topic": "email",
+  "text": "Please add me to the mailing list."
+ },
+ {
+  "id": "email-143",
+  "topic": "email",
+  "text": "I'm replying to your message about the invoice."
+ },
+ {
+  "id": "email-144",
+  "topic": "email",
+  "text": "Kindly send the documents before the end of the day."
+ },
+ {
+  "id": "email-145",
+  "topic": "email",
+  "text": "I've checked the figures and they look correct."
+ },
+ {
+  "id": "email-146",
+  "topic": "email",
+  "text": "Feel free to ask if anything is unclear."
+ },
+ {
+  "id": "email-147",
+  "topic": "email",
+  "text": "I'm away until Sunday, so replies will be slow."
+ },
+ {
+  "id": "email-148",
+  "topic": "email",
+  "text": "The email bounced back, so the address may be wrong."
+ },
+ {
+  "id": "email-149",
+  "topic": "email",
+  "text": "I'll send a reminder the day before the deadline."
+ },
+ {
+  "id": "email-150",
+  "topic": "email",
+  "text": "Thank you for keeping me updated on the progress."
+ },
+ {
+  "id": "email-151",
+  "topic": "email",
+  "text": "Please sign the form and send it back to me."
+ },
+ {
+  "id": "email-152",
+  "topic": "email",
+  "text": "I've written a short summary at the top of the email."
+ },
+ {
+  "id": "email-153",
+  "topic": "email",
+  "text": "Could you tell me who I should contact about this?"
+ },
+ {
+  "id": "email-154",
+  "topic": "email",
+  "text": "Best regards, and thanks again for your help."
  }
 ]

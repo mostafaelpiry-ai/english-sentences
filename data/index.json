@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 3507,
+  "total": 3587,
   "topics": [
     {
       "id": "greetings",
@@ -246,11 +246,11 @@
       "titleEn": "Housing and renting",
       "icon": "🏠",
       "file": "data/housing.json",
-      "count": 112,
+      "count": 152,
       "levels": {
         "A2": 56,
         "A1": 40,
-        "B1": 16
+        "B1": 56
       }
     },
     {
@@ -259,9 +259,9 @@
       "titleEn": "Email and messages",
       "icon": "📧",
       "file": "data/email.json",
-      "count": 114,
+      "count": 154,
       "levels": {
-        "B1": 18,
+        "B1": 58,
         "B2": 6,
         "A2": 50,
         "A1": 40

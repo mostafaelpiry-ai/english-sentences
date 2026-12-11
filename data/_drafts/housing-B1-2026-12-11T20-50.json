@@ -1,0 +1,407 @@
+{
+ "topic": "housing",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I'm looking for a flat with two bedrooms.",
+   "ar": "بدور على شقة فيها أوضتين نوم.",
+   "ipa": "/aɪm ˈlʊkɪŋ fər ə flæt wɪð tu ˈbɛdrumz/",
+   "pron": "looking فيها /lʊk/.",
+   "grammar": "look for = يدور على.",
+   "usage": "لما تكلم سمسار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Is the rent paid at the start of each month?",
+   "ar": "الإيجار بيتدفع أول كل شهر؟",
+   "ipa": "/ɪz ðə rɛnt peɪd ət ðə stɑrt əv itʃ mʌnθ/",
+   "pron": "paid آخرها /d/.",
+   "grammar": "passive في السؤال.",
+   "usage": "قبل توقيع العقد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Does the rent include the bills?",
+   "ar": "الإيجار شامل الفواتير؟",
+   "ipa": "/dʌz ðə rɛnt ɪnˈklud ðə bɪlz/",
+   "pron": "include التشديد على clude.",
+   "grammar": "include + اسم من غير in.",
+   "usage": "قبل توقيع العقد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Is there a deposit I need to pay?",
+   "ar": "في تأمين لازم أدفعه؟",
+   "ipa": "/ɪz ðɛr ə dɪˈpɑzɪt aɪ nid tə peɪ/",
+   "pron": "deposit التشديد على pos.",
+   "grammar": "need to + مصدر.",
+   "usage": "اتفاق الإيجار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "My landlord raised the rent without telling me.",
+   "ar": "صاحب الشقة زود الإيجار من غير ما يقولي.",
+   "ipa": "/maɪ ˈlændlɔrd reɪzd ðə rɛnt wɪˈðaʊt ˈtɛlɪŋ mi/",
+   "pron": "raised آخرها /zd/.",
+   "grammar": "without + فعل + ing.",
+   "usage": "شكوى من الزيادة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Could I see the flat sometime this week?",
+   "ar": "ينفع أشوف الشقة خلال الأسبوع؟",
+   "ipa": "/kʊd aɪ si ðə flæt ˈsʌmtaɪm ðɪs wik/",
+   "pron": "flat فيها /æ/.",
+   "grammar": "Could I + مصدر للطلب المؤدب.",
+   "usage": "معاينة الشقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Our building has four floors and no lift at all.",
+   "ar": "عمارتنا أربع أدوار ومفيش أسانسير خالص.",
+   "ipa": "/ˈaʊər ˈbɪldɪŋ hæz fɔr flɔrz ənd noʊ lɪft ət ɔl/",
+   "pron": "floors فيها /ɔr/.",
+   "grammar": "and لربط معلومتين.",
+   "usage": "لما توصف العمارة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Is the building quiet at night?",
+   "ar": "العمارة هادية بالليل؟",
+   "ipa": "/ɪz ðə ˈbɪldɪŋ ˈkwaɪət ət naɪt/",
+   "pron": "quiet فيها /kwaɪ/.",
+   "grammar": "at night = بالليل.",
+   "usage": "سؤال قبل السكن.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I'd prefer a place close to the metro.",
+   "ar": "أفضل مكان قريب من المترو.",
+   "ipa": "/aɪd prɪˈfɜr ə pleɪs kloʊs tə ðə ˈmɛtroʊ/",
+   "pron": "prefer التشديد على fer.",
+   "grammar": "prefer + اسم.",
+   "usage": "تحديد المنطقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "The contract runs for one year.",
+   "ar": "العقد لمدة سنة.",
+   "ipa": "/ðə ˈkɑntrækt rʌnz fər wʌn yɪr/",
+   "pron": "contract التشديد على con.",
+   "grammar": "runs for = مدته.",
+   "usage": "قراءة العقد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Can I renew the lease in December?",
+   "ar": "ينفع أجدد الإيجار في ديسمبر؟",
+   "ipa": "/kæn aɪ rɪˈnu ðə lis ɪn dɪˈsɛmbər/",
+   "pron": "renew التشديد على new.",
+   "grammar": "renew + اسم = يجدد.",
+   "usage": "قبل انتهاء المدة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The heating hasn't worked since Monday.",
+   "ar": "الدفاية مش شغالة من يوم الاثنين.",
+   "ipa": "/ðə ˈhitɪŋ ˈhæzənt wɜrkt sɪns ˈmʌndeɪ/",
+   "pron": "worked آخرها /kt/.",
+   "grammar": "hasn't + p.p. + since.",
+   "usage": "شكوى لصاحب الشقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Could you send someone to fix the tap?",
+   "ar": "ممكن تبعت حد يصلح الحنفية؟",
+   "ipa": "/kʊd ju sɛnd ˈsʌmwʌn tə fɪks ðə tæp/",
+   "pron": "tap فيها /æ/.",
+   "grammar": "send someone to + مصدر.",
+   "usage": "طلب صيانة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "There's a leak under the kitchen sink.",
+   "ar": "في تسريب تحت حوض المطبخ.",
+   "ipa": "/ðɛrz ə lik ˈʌndər ðə ˈkɪtʃɪn sɪŋk/",
+   "pron": "leak فيها /i/.",
+   "grammar": "There's + اسم للموجود.",
+   "usage": "مشكلة سباكة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "The neighbours play music late at night.",
+   "ar": "الجيران بيشغلوا موسيقى لآخر الليل.",
+   "ipa": "/ðə ˈneɪbərz pleɪ ˈmyuzɪk leɪt ət naɪt/",
+   "pron": "neighbours فيها /neɪ/.",
+   "grammar": "late at night = متأخر بالليل.",
+   "usage": "شكوى من الإزعاج.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I'd like to move in at the start of next month.",
+   "ar": "عايز أنقل أول الشهر الجاي.",
+   "ipa": "/aɪd laɪk tə muv ɪn ət ðə stɑrt əv nɛkst mʌnθ/",
+   "pron": "move فيها /uv/.",
+   "grammar": "move in = ينتقل للسكن.",
+   "usage": "تحديد ميعاد النقل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Do I need to pay for water separately?",
+   "ar": "لازم أدفع المية لوحدها؟",
+   "ipa": "/du aɪ nid tə peɪ fər ˈwɔtər ˈsɛpərətli/",
+   "pron": "separately التشديد على sep.",
+   "grammar": "pay for + حاجة.",
+   "usage": "سؤال عن الفواتير.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "The furniture came with the flat.",
+   "ar": "الأثاث كان مع الشقة.",
+   "ipa": "/ðə ˈfɜrnɪtʃər keɪm wɪð ðə flæt/",
+   "pron": "furniture التشديد على fur.",
+   "grammar": "come with = يجي مع.",
+   "usage": "وصف الشقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Is there a parking space for the car?",
+   "ar": "في مكان تركن فيه العربية؟",
+   "ipa": "/ɪz ðɛr ə ˈpɑrkɪŋ speɪs fər ðə kɑr/",
+   "pron": "parking فيها /pɑrk/.",
+   "grammar": "a space for + اسم.",
+   "usage": "سؤال عن المكان.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "The electricity bill was higher than I expected.",
+   "ar": "فاتورة الكهربا طلعت أعلى من اللي توقعته.",
+   "ipa": "/ði ɪlɛkˈtrɪsəti bɪl wəz ˈhaɪər ðæn aɪ ɪkˈspɛktɪd/",
+   "pron": "electricity التشديد على tric.",
+   "grammar": "comparative + than.",
+   "usage": "بعد استلام الفاتورة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Could we agree on a lower price?",
+   "ar": "ينفع نتفق على سعر أقل؟",
+   "ipa": "/kʊd wi əˈgri ɑn ə ˈloʊər praɪs/",
+   "pron": "agree فيها /ə/.",
+   "grammar": "agree on + سعر أو موضوع.",
+   "usage": "تفاوض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I'll transfer the deposit tomorrow morning.",
+   "ar": "هحول التأمين بكرة الصبح.",
+   "ipa": "/aɪl trænsˈfɜr ðə dɪˈpɑzɪt təˈmɑroʊ ˈmɔrnɪŋ/",
+   "pron": "transfer التشديد على fer.",
+   "grammar": "will + مصدر للوعد.",
+   "usage": "اتفاق الدفع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "The agent asked for a fee before viewing.",
+   "ar": "السمسار طلب عمولة قبل المعاينة.",
+   "ipa": "/ði ˈeɪdʒənt æskt fər ə fi bɪˈfɔr ˈvyuɪŋ/",
+   "pron": "fee فيها /i/.",
+   "grammar": "ask for = يطلب.",
+   "usage": "تحذير من نصّاب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "My old flat was smaller but cheaper.",
+   "ar": "شقتي القديمة كانت أصغر بس أرخص.",
+   "ipa": "/maɪ oʊld flæt wəz ˈsmɔlər bʌt ˈtʃipər/",
+   "pron": "cheaper فيها /tʃip/.",
+   "grammar": "but للاستدراك.",
+   "usage": "مقارنة بين شقتين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "The bedroom window won't shut, so it gets cold.",
+   "ar": "شباك أوضة النوم مش بيقفل، فالبرد بيدخل.",
+   "ipa": "/ðə ˈbɛdrum ˈwɪndoʊ woʊnt ʃʌt soʊ ɪt gɛts koʊld/",
+   "pron": "won't فيها /woʊnt/.",
+   "grammar": "so + نتيجة.",
+   "usage": "شكوى لصاحب الشقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Could you give me a receipt for the deposit?",
+   "ar": "ممكن تديني إيصال بالتأمين؟",
+   "ipa": "/kʊd ju gɪv mi ə rɪˈsit fər ðə dɪˈpɑzɪt/",
+   "pron": "receipt فيها /p/ صامتة.",
+   "grammar": "a receipt for + مبلغ.",
+   "usage": "حماية حقك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "I'm moving out at the end of the month.",
+   "ar": "هسيب الشقة آخر الشهر.",
+   "ipa": "/aɪm ˈmuvɪŋ aʊt ət ði ɛnd əv ðə mʌnθ/",
+   "pron": "moving فيها /muv/.",
+   "grammar": "move out = يخرج من السكن.",
+   "usage": "إشعار صاحب الشقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Please let me know if anything needs repairing.",
+   "ar": "قولي لو في حاجة محتاجة تصليح.",
+   "ipa": "/pliz lɛt mi noʊ ɪf ˈɛniθɪŋ nidz rɪˈpɛrɪŋ/",
+   "pron": "repairing التشديد على pair.",
+   "grammar": "need + ing بعد need في البريطاني.",
+   "usage": "بعد استلام الشقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "The building has a shared roof and a small garden.",
+   "ar": "العمارة فيها سطح مشترك وجنينة صغيرة.",
+   "ipa": "/ðə ˈbɪldɪŋ hæz ə ʃɛrd ruf ənd ə smɔl ˈgɑrdən/",
+   "pron": "shared فيها /ʃɛrd/.",
+   "grammar": "has + اسم للملكية.",
+   "usage": "وصف المكان.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Is the flat furnished or empty?",
+   "ar": "الشقة مفروشة ولا فاضية؟",
+   "ipa": "/ɪz ðə flæt ˈfɜrnɪʃt ɔr ˈɛmpti/",
+   "pron": "furnished آخرها /ʃt/.",
+   "grammar": "or في سؤال الاختيار.",
+   "usage": "قبل المعاينة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I share the flat with two friends.",
+   "ar": "أنا ساكن في الشقة مع صاحبين.",
+   "ipa": "/aɪ ʃɛr ðə flæt wɪð tu frɛndz/",
+   "pron": "share فيها /ʃɛr/.",
+   "grammar": "share + حاجة + with.",
+   "usage": "تقسيم الإيجار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "We split the bills between the three of us.",
+   "ar": "بنقسم الفواتير بينا احنا التلاتة.",
+   "ipa": "/wi splɪt ðə bɪlz bɪˈtwin ðə θri əv ʌs/",
+   "pron": "split فيها /ɪ/.",
+   "grammar": "split + اسم + between.",
+   "usage": "اتفاق مع الصحاب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "The landlord agreed to paint the walls.",
+   "ar": "صاحب الشقة وافق يدهن الحيطان.",
+   "ipa": "/ðə ˈlændlɔrd əˈgrid tə peɪnt ðə wɔlz/",
+   "pron": "paint فيها /peɪnt/.",
+   "grammar": "agree to + مصدر.",
+   "usage": "اتفاق قبل السكن.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "The area is safe and the shops are close.",
+   "ar": "المنطقة أمان والمحلات قريبة.",
+   "ipa": "/ði ˈɛriə ɪz seɪf ənd ðə ʃɑps ər kloʊs/",
+   "pron": "area التشديد على air.",
+   "grammar": "and لربط صفتين.",
+   "usage": "لما توصف المنطقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "Could you check whether the internet is included?",
+   "ar": "ممكن تتأكد إذا النت شامل ولا لأ؟",
+   "ipa": "/kʊd ju tʃɛk ˈwɛðər ði ˈɪntərnɛt ɪz ɪnˈkludɪd/",
+   "pron": "whether فيها /wɛð/.",
+   "grammar": "whether + جملة في السؤال غير المباشر.",
+   "usage": "قبل توقيع العقد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I've paid the first month already.",
+   "ar": "أنا دفعت أول شهر خلاص.",
+   "ipa": "/aɪv peɪd ðə fɜrst mʌnθ ɔlˈrɛdi/",
+   "pron": "paid آخرها /d/.",
+   "grammar": "present perfect + already.",
+   "usage": "تأكيد الدفع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "The lift stops working quite often.",
+   "ar": "الأسانسير بيقف كتير.",
+   "ipa": "/ðə lɪft stɑps ˈwɜrkɪŋ kwaɪt ˈɔfən/",
+   "pron": "often فيها /ɔf/.",
+   "grammar": "stop + فعل + ing.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "Would you mind if I kept a cat?",
+   "ar": "تزعل لو ربّيت قطة؟",
+   "ipa": "/wʊd ju maɪnd ɪf aɪ kɛpt ə kæt/",
+   "pron": "kept فيها /ɛ/.",
+   "grammar": "Would you mind if + ماضي.",
+   "usage": "سؤال صاحب الشقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "I need a copy of the contract for my records.",
+   "ar": "محتاج نسخة من العقد عشان أرشيفي.",
+   "ipa": "/aɪ nid ə ˈkɑpi əv ðə ˈkɑntrækt fər maɪ ˈrɛkərdz/",
+   "pron": "copy فيها /ɑ/.",
+   "grammar": "a copy of + اسم.",
+   "usage": "بعد التوقيع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thanks for showing me around the flat.",
+   "ar": "شكراً إنك فرجتني على الشقة.",
+   "ipa": "/θæŋks fər ˈʃoʊɪŋ mi əˈraʊnd ðə flæt/",
+   "pron": "showing فيها /ʃoʊ/.",
+   "grammar": "show someone around = يفرج على المكان.",
+   "usage": "آخر المعاينة.",
+   "level": "B1"
+  }
+ ]
+}
