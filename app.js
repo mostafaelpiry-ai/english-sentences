@@ -4995,9 +4995,31 @@ function renderAppVoices() {
 }
 
 /* ---------- settings ---------- */
+/* سطر النسخة: رقم التطبيق من ?v= اللي في index.html، ورقم الكاش من الـ service worker نفسه */
+function buildLineText(cache) {
+  const m = (document.querySelector('link[href*="styles.css?v="]') || {}).href || '';
+  const build = (m.match(/[?&]v=([\w.-]+)/) || [])[1] || '—';
+  return 'نسخة التطبيق: ' + build + ' · كاش: ' + (cache || 'مش متاح');
+}
+function wireBuildLine() {
+  const el = $('#buildLine');
+  if (!el) return;
+  el.textContent = buildLineText(window.__swCache);
+  const sw = navigator.serviceWorker;
+  if (!sw || !sw.controller) return;
+  sw.addEventListener('message', (e) => {
+    if (!e.data || e.data.type !== 'sw-version') return;
+    window.__swCache = e.data.cache;
+    const line = $('#buildLine');
+    if (line) line.textContent = buildLineText(window.__swCache);
+  });
+  sw.controller.postMessage({ type: 'sw-version' });
+}
+
 function wireSettings() {
   $('#settingsBtn').onclick = () => {
     $('#settingsSheet').hidden = false;
+    wireBuildLine();
     renderVoiceSelect();
     renderAppVoices();
     $('#rateRange').value = state.settings.rate;
@@ -5154,7 +5176,7 @@ if ('serviceWorker' in navigator) {
   const bar = wireUpdateBar();
   const hadController = !!navigator.serviceWorker.controller;
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('sw.js').then((reg) => {
+    navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).then((reg) => {
       // أول تشغيل مالوش لازمة يطلع شريط: لازم تكون فيه نسخة قديمة هي اللي شغالة
       if (bar) {
         navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController) bar.show(); });

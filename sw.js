@@ -1,52 +1,61 @@
-const CACHE = 'eng6k-v164';
-const SHELL = ['./', './index.html', './styles.css?v=202612128a', './video.js?v=202612128a', './cast-photo.js?v=202612128a', './app.js?v=202612128a', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './audio/manifest.json', './data/words.json', './data/videos/interview.json', './img/cast/mia.webp', './img/cast/mia-eyes.png', './img/cast/leo.webp', './img/cast/salma.webp', './img/cast/tiago.webp', './img/cast/hazem.webp', './img/cast/nadia.webp', './img/cast/adam2.webp', './img/cast/fatma.webp', './img/cast/hassan.webp', './img/cast/laila.webp', './img/cast/fares.webp', './img/cast/nagwa.webp', './img/cast/tyrese.webp', './img/cast/mei.webp', './img/cast/rami.webp', './img/cast/zoe.webp', './img/cast/youssef.webp', './data/cast-assets.json',
+const CACHE = 'eng6k-v165';
+const SHELL = ['./', './index.html', './styles.css?v=202612129a', './video.js?v=202612129a', './cast-photo.js?v=202612129a', './app.js?v=202612129a', './manifest.webmanifest', './data/index.json', './data/search.json', './data/pron/pairs.json', './audio/manifest.json', './data/words.json', './data/videos/interview.json', './img/cast/mia.webp', './img/cast/mia-eyes.png', './img/cast/leo.webp', './img/cast/salma.webp', './img/cast/tiago.webp', './img/cast/hazem.webp', './img/cast/nadia.webp', './img/cast/adam2.webp', './img/cast/fatma.webp', './img/cast/hassan.webp', './img/cast/laila.webp', './img/cast/fares.webp', './img/cast/nagwa.webp', './img/cast/tyrese.webp', './img/cast/mei.webp', './img/cast/rami.webp', './img/cast/zoe.webp', './img/cast/youssef.webp', './data/cast-assets.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
+
+/* بنجيب الملف من الشبكة ومتجاهلين كاش المتصفح (cache: 'reload') وبعدين نخزنه.
+   من غير كده addAll ممكن يسدّد من كاش HTTP الطويل بتاع جيت هاب، فتتخزن بايتات قديمة
+   جوه الكاش الجديد، وتفضل الصور القديمة ظاهرة مهما غيّرنا اسم الكاش. */
+async function putFresh(cache, url) {
+  const res = await fetch(new Request(url, { cache: 'reload' }));
+  if (res && res.ok) await cache.put(url, res);
+  return res;
+}
 
 self.addEventListener('install', (e) => {
   e.waitUntil((async () => {
     const cache = await caches.open(CACHE);
-    await cache.addAll(SHELL);
+    await Promise.all(SHELL.map((url) => putFresh(cache, url).catch(() => {})));
     // كل ملفات المواضيع تتخزن من أول تشغيل، ولو ملف فشل التثبيت بيكمّل عادي
     try {
       const res = await fetch('./data/index.json', { cache: 'no-cache' });
       const idx = await res.json();
       const files = (idx.topics || []).map(t => './' + t.file);
-      await Promise.all(files.map(f => cache.add(f).catch(() => {})));
+      await Promise.all(files.map(f => putFresh(cache, f).catch(() => {})));
     } catch (err) { /* مفيش نت أو الملف مش موجود — التطبيق هيشتغل باللي اتخزن */ }
     // ملفات قسم المقابلات زي المواضيع بالظبط
     try {
       const res = await fetch('./data/interview/index.json', { cache: 'no-cache' });
       const ivIdx = await res.json();
       const ivFiles = ['./data/interview/index.json', ...(ivIdx.categories || []).map(c => './' + c.file)];
-      await Promise.all(ivFiles.map(f => cache.add(f).catch(() => {})));
+      await Promise.all(ivFiles.map(f => putFresh(cache, f).catch(() => {})));
     } catch (err) { /* نفس الكلام: نكمّل باللي اتخزن */ }
     // القصص: الفهرس والقصص تتخزن من أول تشغيل
     try {
       const res = await fetch('./data/stories/index.json', { cache: 'no-cache' });
       const sIdx = await res.json();
       const sFiles = ['./data/stories/index.json', ...(sIdx.stories || []).map(t => './' + t.file)];
-      await Promise.all(sFiles.map(f => cache.add(f).catch(() => {})));
+      await Promise.all(sFiles.map(f => putFresh(cache, f).catch(() => {})));
     } catch (err) { /* نكمّل باللي اتخزن */ }
     // نصوص القراءة: الفهرس والنصوص تتخزن من أول تشغيل
     try {
       const res = await fetch('./data/reading/index.json', { cache: 'no-cache' });
       const rIdx = await res.json();
       const rFiles = ['./data/reading/index.json', ...(rIdx.texts || []).map(t => './' + t.file)];
-      await Promise.all(rFiles.map(f => cache.add(f).catch(() => {})));
+      await Promise.all(rFiles.map(f => putFresh(cache, f).catch(() => {})));
     } catch (err) { /* نكمّل باللي اتخزن */ }
     // مسار الدروس: الفهرس وملفات الدروس تتخزن من أول تشغيل
     try {
       const res = await fetch('./data/lessons/index.json', { cache: 'no-cache' });
       const lIdx = await res.json();
       const lFiles = ['./data/lessons/index.json', ...(lIdx.lessons || []).map(l => './' + l.file)];
-      await Promise.all(lFiles.map(f => cache.add(f).catch(() => {})));
+      await Promise.all(lFiles.map(f => putFresh(cache, f).catch(() => {})));
     } catch (err) { /* نكمّل باللي اتخزن */ }
     // دروس النحو زي المواضيع: تتخزن كلها من أول تشغيل
     try {
       const res = await fetch('./data/grammar/index.json', { cache: 'no-cache' });
       const gIdx = await res.json();
       const gFiles = ['./data/grammar/index.json', ...(gIdx.lessons || []).map(l => './' + l.file)];
-      await Promise.all(gFiles.map(f => cache.add(f).catch(() => {})));
+      await Promise.all(gFiles.map(f => putFresh(cache, f).catch(() => {})));
     } catch (err) { /* نكمّل باللي اتخزن */ }
     await self.skipWaiting();
   })());
@@ -57,6 +66,12 @@ self.addEventListener('activate', (e) => {
     caches.keys().then(keys => Promise.all(keys.filter(k => /^eng6k-v\d+$/.test(k) && k !== CACHE).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
+});
+
+/* التطبيق بيسأل: إنت شغال بأنهي كاش؟ بنرد عشان يظهر رقم النسخة في الإعدادات */
+self.addEventListener('message', (e) => {
+  if (!e.data || e.data.type !== 'sw-version') return;
+  if (e.source) e.source.postMessage({ type: 'sw-version', cache: CACHE });
 });
 
 self.addEventListener('fetch', (e) => {
