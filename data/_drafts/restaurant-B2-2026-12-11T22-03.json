@@ -1,0 +1,407 @@
+{
+ "topic": "restaurant",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "We'd like a table for four, if one's available.",
+   "ar": "عايزين ترابيزة لأربعة لو في متاح.",
+   "ipa": "/wid laɪk ə ˈteɪbəl fər fɔr ɪf wʌnz əˈveɪləbəl/",
+   "pron": "available التشديد على vai.",
+   "grammar": "if one's = لو في واحد.",
+   "usage": "عند دخول المطعم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Could we sit somewhere quieter, away from the door?",
+   "ar": "ينفع نقعد في مكان أهدى بعيد عن الباب؟",
+   "ipa": "/kʊd wi sɪt ˈsʌmwɛr ˈkwaɪətər əˈweɪ frəm ðə dɔr/",
+   "pron": "quieter فيها /kwaɪ/.",
+   "grammar": "away from + مكان.",
+   "usage": "اختيار الطربيزة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "What would you recommend from the grill?",
+   "ar": "ترشح إيه من المشويات؟",
+   "ipa": "/wʌt wʊd ju ˌrɛkəˈmɛnd frəm ðə grɪl/",
+   "pron": "recommend التشديد على mend.",
+   "grammar": "from + قسم المنيو.",
+   "usage": "سؤال النادل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I'm afraid I can't eat anything with nuts in it.",
+   "ar": "للأسف مش بقدر آكل أي حاجة فيها مكسرات.",
+   "ipa": "/aɪm əˈfreɪd aɪ kænt it ˈɛniθɪŋ wɪð nʌts ɪn ɪt/",
+   "pron": "nuts فيها /ʌ/.",
+   "grammar": "anything with + حاجة.",
+   "usage": "حساسية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Does the soup contain any dairy?",
+   "ar": "الشوربة فيها ألبان؟",
+   "ipa": "/dʌz ðə sup kənˈteɪn ˈɛni ˈdɛri/",
+   "pron": "dairy فيها /dɛr/.",
+   "grammar": "contain + اسم.",
+   "usage": "سؤال عن المكونات.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "We ordered about twenty minutes ago.",
+   "ar": "احنا طلبنا من حوالي عشرين دقيقة.",
+   "ipa": "/wi ˈɔrdərd əˈbaʊt ˈtwɛnti ˈmɪnɪts əˈgoʊ/",
+   "pron": "ordered آخرها /d/.",
+   "grammar": "ago مع الماضي.",
+   "usage": "متابعة الطلب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I think there's been a mix-up with our order.",
+   "ar": "أعتقد حصل لبس في طلبنا.",
+   "ipa": "/aɪ θɪŋk ðɛrz bɪn ə ˈmɪksʌp wɪð ˈaʊər ˈɔrdər/",
+   "pron": "mix-up التشديد على mix.",
+   "grammar": "there's been = حصل.",
+   "usage": "شكوى مؤدبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Could we have another bottle of water, please?",
+   "ar": "ممكن زجاجة مية كمان لو سمحت؟",
+   "ipa": "/kʊd wi hæv əˈnʌðər ˈbɑtəl əv ˈwɔtər pliz/",
+   "pron": "bottle فيها /bɑt/.",
+   "grammar": "another + اسم مفرد.",
+   "usage": "طلب إضافي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "This isn't what I asked for, I'm afraid.",
+   "ar": "ده مش اللي طلبته للأسف.",
+   "ipa": "/ðɪs ˈɪzənt wʌt aɪ æskt fɔr aɪm əˈfreɪd/",
+   "pron": "asked آخرها /kt/.",
+   "grammar": "what I asked for = اللي طلبته.",
+   "usage": "تصحيح طلب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Would it be possible to have it without sauce?",
+   "ar": "ينفع من غير صوص؟",
+   "ipa": "/wʊd ɪt bi ˈpɑsəbəl tə hæv ɪt wɪˈðaʊt sɔs/",
+   "pron": "sauce فيها /sɔs/.",
+   "grammar": "without + اسم.",
+   "usage": "تعديل الطلب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "The steak is a little undercooked for my taste.",
+   "ar": "الستيك مستوي أقل من اللي بحبه.",
+   "ipa": "/ðə steɪk ɪz ə ˈlɪtəl ˌʌndərˈkʊkt fər maɪ teɪst/",
+   "pron": "undercooked التشديد على cooked.",
+   "grammar": "for my taste = على مزاجي.",
+   "usage": "شكوى لطيفة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Could you ask the kitchen to warm it up?",
+   "ar": "ممكن تطلب من المطبخ يسخنه؟",
+   "ipa": "/kʊd ju æsk ðə ˈkɪtʃɪn tə wɔrm ɪt ʌp/",
+   "pron": "warm فيها /wɔrm/.",
+   "grammar": "ask someone to + مصدر.",
+   "usage": "طلب تعديل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "It's my wife's birthday today, so we booked ahead.",
+   "ar": "النهاردة عيد ميلاد مراتي، فحجزنا قبلها.",
+   "ipa": "/ɪts maɪ waɪfs ˈbɜrθdeɪ təˈdeɪ soʊ wi bʊkt əˈhɛd/",
+   "pron": "wife's فيها /waɪfs/.",
+   "grammar": "so + نتيجة.",
+   "usage": "كلام مع النادل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Is service included in the bill?",
+   "ar": "الخدمة محسوبة في الفاتورة؟",
+   "ipa": "/ɪz ˈsɜrvɪs ɪnˈkludɪd ɪn ðə bɪl/",
+   "pron": "service فيها /sɜrv/.",
+   "grammar": "included in + اسم.",
+   "usage": "قبل الدفع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Can we each pay for what we ordered?",
+   "ar": "ينفع كل واحد يدفع اللي طلبه؟",
+   "ipa": "/kæn wi itʃ peɪ fər wʌt wi ˈɔrdərd/",
+   "pron": "each فيها /itʃ/.",
+   "grammar": "what we ordered = اللي طلبناه.",
+   "usage": "بين الصحاب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I'll pay by card, if that's alright.",
+   "ar": "هحاسب بالكارت لو تمام.",
+   "ipa": "/aɪl peɪ baɪ kɑrd ɪf ðæts ɔlˈraɪt/",
+   "pron": "card فيها /kɑrd/.",
+   "grammar": "by + وسيلة دفع.",
+   "usage": "عند الدفع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Could you bring the receipt with the card slip?",
+   "ar": "ممكن تجيب الإيصال مع ورقة الكارت؟",
+   "ipa": "/kʊd ju brɪŋ ðə rɪˈsit wɪð ðə kɑrd slɪp/",
+   "pron": "receipt فيها p صامتة.",
+   "grammar": "with + اسم.",
+   "usage": "بعد الدفع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "That was one of the best meals I've had in ages.",
+   "ar": "ده كان من أحلى الأكل اللي أكلته من زمان.",
+   "ipa": "/ðæt wəz wʌn əv ðə bɛst milz aɪv hæd ɪn ˈeɪdʒɪz/",
+   "pron": "meals فيها /milz/.",
+   "grammar": "one of the best + جمع.",
+   "usage": "بعد الأكل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "We'd like to book a table for Saturday evening.",
+   "ar": "عايزين نحجز ترابيزة السبت بالليل.",
+   "ipa": "/wid laɪk tə bʊk ə ˈteɪbəl fər ˈsætərdeɪ ˈivnɪŋ/",
+   "pron": "book فيها /ʊ/.",
+   "grammar": "would like to + مصدر.",
+   "usage": "حجز بالتليفون.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Is there a dress code for dinner?",
+   "ar": "في لبس معين للعشا؟",
+   "ipa": "/ɪz ðɛr ə drɛs koʊd fər ˈdɪnər/",
+   "pron": "code فيها /koʊd/.",
+   "grammar": "There is + اسم للسؤال عن الوجود.",
+   "usage": "قبل الحجز.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Could we move to another table? There's a draught.",
+   "ar": "ينفع ننقل لترابيزة تانية؟ في هوا هنا.",
+   "ipa": "/kʊd wi muv tə əˈnʌðər ˈteɪbəl ðɛrz ə dræft/",
+   "pron": "draught فيها /æ/.",
+   "grammar": "There's + اسم للمشكلة.",
+   "usage": "في المطعم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "The waiter was very helpful about the allergies.",
+   "ar": "الويتر ساعد كتير في موضوع الحساسية.",
+   "ipa": "/ðə ˈweɪtər wəz ˈvɛri ˈhɛlpfəl əˈbaʊt ði ˈælərʤiz/",
+   "pron": "allergies التشديد على al.",
+   "grammar": "helpful about + موضوع.",
+   "usage": "كلام عن الخدمة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "How long will the main course take?",
+   "ar": "الطبق الرئيسي هياخد قد إيه؟",
+   "ipa": "/haʊ lɔŋ wɪl ðə meɪn kɔrs teɪk/",
+   "pron": "course فيها /kɔrs/.",
+   "grammar": "How long will + مصدر.",
+   "usage": "سؤال عن الوقت.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Could we get some more bread while we wait?",
+   "ar": "ممكن عيش كمان ونحن مستنيين؟",
+   "ipa": "/kʊd wi gɛt sʌm mɔr brɛd waɪl wi weɪt/",
+   "pron": "while فيها /waɪl/.",
+   "grammar": "while + جملة.",
+   "usage": "قبل الأكل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Could the dressing come in a separate bowl?",
+   "ar": "ينفع الصوص ييجي في طبق منفصل؟",
+   "ipa": "/kʊd ðə ˈdrɛsɪŋ kʌm ɪn ə ˈsɛpərət boʊl/",
+   "pron": "separate التشديد على sep.",
+   "grammar": "come in + وعاء.",
+   "usage": "طلب في السلطة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Everything was lovely, but the coffee was cold.",
+   "ar": "كل حاجة كانت حلوة، بس القهوة كانت باردة.",
+   "ipa": "/ˈɛvriθɪŋ wəz ˈlʌvli bʌt ðə ˈkɔfi wəz koʊld/",
+   "pron": "coffee التشديد على cof.",
+   "grammar": "but للاستدراك.",
+   "usage": "تقييم صادق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Could you wrap this up for me, please?",
+   "ar": "ممكن تلفلي الباقي؟",
+   "ipa": "/kʊd ju ræp ðɪs ʌp fər mi pliz/",
+   "pron": "wrap فيها /ræp/.",
+   "grammar": "wrap up = يلف الباقي.",
+   "usage": "آخر الأكل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "We were seated half an hour after booking time.",
+   "ar": "قعدونا بعد نص ساعة من ميعاد الحجز.",
+   "ipa": "/wi wər sitəd hæf ən ˈaʊər ˈæftər ˈbʊkɪŋ taɪm/",
+   "pron": "seated آخرها /ɪd/.",
+   "grammar": "passive في الماضي.",
+   "usage": "شكوى.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Is the fish fresh today?",
+   "ar": "السمك طازة النهاردة؟",
+   "ipa": "/ɪz ðə fɪʃ frɛʃ təˈdeɪ/",
+   "pron": "fresh فيها /ʃ/.",
+   "grammar": "صفة بعد الاسم في السؤال.",
+   "usage": "قبل الطلب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The music is a bit too loud for us.",
+   "ar": "الموسيقى عالية علينا شوية.",
+   "ipa": "/ðə ˈmyuzɪk ɪz ə bɪt tu laʊd fər ʌs/",
+   "pron": "loud فيها /aʊ/.",
+   "grammar": "too + صفة.",
+   "usage": "طلب هادي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Could we have the children's menu as well?",
+   "ar": "ممكن منيو الأطفال كمان؟",
+   "ipa": "/kʊd wi hæv ðə ˈtʃɪldrənz ˈmɛnyu əz wɛl/",
+   "pron": "children's فيها /tʃɪl/.",
+   "grammar": "as well = كمان.",
+   "usage": "مع العيلة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I'll have whatever my friend is having.",
+   "ar": "هاخد نفس اللي صاحبي طلبه.",
+   "ipa": "/aɪl hæv wʌtˈɛvər maɪ frɛnd ɪz ˈhævɪŋ/",
+   "pron": "whatever فيها /wʌt/.",
+   "grammar": "whatever = أي حاجة اللي.",
+   "usage": "عند الطلب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Does this dish come with rice or salad?",
+   "ar": "الطبق ده بييجي مع رز ولا سلطة؟",
+   "ipa": "/dʌz ðɪs dɪʃ kʌm wɪð raɪs ɔr ˈsæləd/",
+   "pron": "dish فيها /dɪʃ/.",
+   "grammar": "come with = بييجي مع.",
+   "usage": "سؤال عن الطبق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "We asked for still water, not sparkling.",
+   "ar": "طلبنا مية عادية مش فوارة.",
+   "ipa": "/wi æskt fər stɪl ˈwɔtər nɑt ˈspɑrklɪŋ/",
+   "pron": "sparkling التشديد على spar.",
+   "grammar": "not للتصحيح.",
+   "usage": "تصحيح طلب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "Could you tell me what the soup of the day is?",
+   "ar": "ممكن تقولي الشوربة بتاعة اليوم إيه؟",
+   "ipa": "/kʊd ju tɛl mi wʌt ðə sup əv ðə deɪ ɪz/",
+   "pron": "soup فيها /sup/.",
+   "grammar": "what the soup of the day is = سؤال غير مباشر.",
+   "usage": "أول ما تقعد.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Could you bring the bill when you have a moment?",
+   "ar": "ممكن تجيب الحساب لما تفضى؟",
+   "ipa": "/kʊd ju brɪŋ ðə bɪl wɛn ju hæv ə ˈmoʊmənt/",
+   "pron": "moment التشديد على mo.",
+   "grammar": "when + جملة.",
+   "usage": "طلب الحساب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "The portions were bigger than we expected.",
+   "ar": "الحصص كانت أكبر من اللي توقعنا.",
+   "ipa": "/ðə ˈpɔrʃənz wər ˈbɪgər ðæn wi ɪkˈspɛktɪd/",
+   "pron": "portions التشديد على por.",
+   "grammar": "bigger than للمقارنة.",
+   "usage": "تقييم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I'd like to leave a tip for the staff.",
+   "ar": "عايز أسيب بقشيش للعاملين.",
+   "ipa": "/aɪd laɪk tə liv ə tɪp fər ðə stæf/",
+   "pron": "tip فيها /ɪ/.",
+   "grammar": "leave a tip = يسيب بقشيش.",
+   "usage": "بعد الدفع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Do you take reservations for large groups?",
+   "ar": "بتاخدوا حجوزات لمجموعات كبيرة؟",
+   "ipa": "/du ju teɪk ˌrɛzərˈveɪʃənz fər lɑrdʒ grups/",
+   "pron": "reservations التشديد على va.",
+   "grammar": "for + مجموعة.",
+   "usage": "قبل مناسبة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thanks, everything was perfect tonight.",
+   "ar": "شكراً، كل حاجة كانت ممتازة الليلة.",
+   "ipa": "/θæŋks ˈɛvriθɪŋ wəz ˈpɜrfɪkt təˈnaɪt/",
+   "pron": "perfect التشديد على per.",
+   "grammar": "past بسيط للتقييم.",
+   "usage": "آخر العشا.",
+   "level": "B2"
+  }
+ ]
+}

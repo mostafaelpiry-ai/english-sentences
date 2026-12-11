@@ -19133,5 +19133,405 @@
   "id": "work-177",
   "topic": "work",
   "text": "Thanks for pushing back, it made the plan stronger."
+ },
+ {
+  "id": "hotel-152",
+  "topic": "hotel",
+  "text": "I'd like to check in, the reservation is under Fathy."
+ },
+ {
+  "id": "hotel-153",
+  "topic": "hotel",
+  "text": "We requested a room with a sea view."
+ },
+ {
+  "id": "hotel-154",
+  "topic": "hotel",
+  "text": "Is it possible to have a late checkout?"
+ },
+ {
+  "id": "hotel-155",
+  "topic": "hotel",
+  "text": "The air conditioning in our room isn't working."
+ },
+ {
+  "id": "hotel-156",
+  "topic": "hotel",
+  "text": "Could you send someone up to look at it?"
+ },
+ {
+  "id": "hotel-157",
+  "topic": "hotel",
+  "text": "We'd prefer a quieter room away from the lift."
+ },
+ {
+  "id": "hotel-158",
+  "topic": "hotel",
+  "text": "Does the price include breakfast and taxes?"
+ },
+ {
+  "id": "hotel-159",
+  "topic": "hotel",
+  "text": "Could we leave our bags after checkout?"
+ },
+ {
+  "id": "hotel-160",
+  "topic": "hotel",
+  "text": "How do we get to the old town from here?"
+ },
+ {
+  "id": "hotel-161",
+  "topic": "hotel",
+  "text": "Is there a shuttle to the airport in the morning?"
+ },
+ {
+  "id": "hotel-162",
+  "topic": "hotel",
+  "text": "The room was cleaned, but the towels weren't changed."
+ },
+ {
+  "id": "hotel-163",
+  "topic": "hotel",
+  "text": "Could I have an extra pillow, please?"
+ },
+ {
+  "id": "hotel-164",
+  "topic": "hotel",
+  "text": "We booked a double room, not a twin."
+ },
+ {
+  "id": "hotel-165",
+  "topic": "hotel",
+  "text": "Is there a quiet place to work in the hotel?"
+ },
+ {
+  "id": "hotel-166",
+  "topic": "hotel",
+  "text": "Is there a good place to eat within walking distance?"
+ },
+ {
+  "id": "hotel-167",
+  "topic": "hotel",
+  "text": "We'd like to extend our stay by one night."
+ },
+ {
+  "id": "hotel-168",
+  "topic": "hotel",
+  "text": "Could you write down the wifi name for me?"
+ },
+ {
+  "id": "hotel-169",
+  "topic": "hotel",
+  "text": "Is the wifi password written anywhere in the room?"
+ },
+ {
+  "id": "hotel-170",
+  "topic": "hotel",
+  "text": "The shower is running cold in the mornings."
+ },
+ {
+  "id": "hotel-171",
+  "topic": "hotel",
+  "text": "Could you keep our valuables in the safe?"
+ },
+ {
+  "id": "hotel-172",
+  "topic": "hotel",
+  "text": "How late does breakfast run in the morning?"
+ },
+ {
+  "id": "hotel-173",
+  "topic": "hotel",
+  "text": "We were given a room on a smoking floor."
+ },
+ {
+  "id": "hotel-174",
+  "topic": "hotel",
+  "text": "Could you arrange a taxi for five in the morning?"
+ },
+ {
+  "id": "hotel-175",
+  "topic": "hotel",
+  "text": "The lift was out of order for most of the day."
+ },
+ {
+  "id": "hotel-176",
+  "topic": "hotel",
+  "text": "I'd like to speak to the manager, if she's free."
+ },
+ {
+  "id": "hotel-177",
+  "topic": "hotel",
+  "text": "Everything was fine apart from the noise outside."
+ },
+ {
+  "id": "hotel-178",
+  "topic": "hotel",
+  "text": "Could we pay in cash instead of by card?"
+ },
+ {
+  "id": "hotel-179",
+  "topic": "hotel",
+  "text": "Is there a laundry service on Sundays?"
+ },
+ {
+  "id": "hotel-180",
+  "topic": "hotel",
+  "text": "We asked for a non-smoking room when we booked."
+ },
+ {
+  "id": "hotel-181",
+  "topic": "hotel",
+  "text": "The view from the balcony was worth the price."
+ },
+ {
+  "id": "hotel-182",
+  "topic": "hotel",
+  "text": "Could you check whether our booking includes parking?"
+ },
+ {
+  "id": "hotel-183",
+  "topic": "hotel",
+  "text": "I'm afraid the room isn't ready yet."
+ },
+ {
+  "id": "hotel-184",
+  "topic": "hotel",
+  "text": "Could we have a late breakfast tomorrow?"
+ },
+ {
+  "id": "hotel-185",
+  "topic": "hotel",
+  "text": "The heating was too loud to sleep with."
+ },
+ {
+  "id": "hotel-186",
+  "topic": "hotel",
+  "text": "Please don't disturb us before nine."
+ },
+ {
+  "id": "hotel-187",
+  "topic": "hotel",
+  "text": "We'd like to leave a day earlier than planned."
+ },
+ {
+  "id": "hotel-188",
+  "topic": "hotel",
+  "text": "Could you print the invoice with the company name?"
+ },
+ {
+  "id": "hotel-189",
+  "topic": "hotel",
+  "text": "Is there a pharmacy close to the hotel?"
+ },
+ {
+  "id": "hotel-190",
+  "topic": "hotel",
+  "text": "The staff were helpful when our flight was cancelled."
+ },
+ {
+  "id": "hotel-191",
+  "topic": "hotel",
+  "text": "Thanks for a comfortable stay, we'll be back."
+ },
+ {
+  "id": "restaurant-132",
+  "topic": "restaurant",
+  "text": "We'd like a table for four, if one's available."
+ },
+ {
+  "id": "restaurant-133",
+  "topic": "restaurant",
+  "text": "Could we sit somewhere quieter, away from the door?"
+ },
+ {
+  "id": "restaurant-134",
+  "topic": "restaurant",
+  "text": "What would you recommend from the grill?"
+ },
+ {
+  "id": "restaurant-135",
+  "topic": "restaurant",
+  "text": "I'm afraid I can't eat anything with nuts in it."
+ },
+ {
+  "id": "restaurant-136",
+  "topic": "restaurant",
+  "text": "Does the soup contain any dairy?"
+ },
+ {
+  "id": "restaurant-137",
+  "topic": "restaurant",
+  "text": "We ordered about twenty minutes ago."
+ },
+ {
+  "id": "restaurant-138",
+  "topic": "restaurant",
+  "text": "I think there's been a mix-up with our order."
+ },
+ {
+  "id": "restaurant-139",
+  "topic": "restaurant",
+  "text": "Could we have another bottle of water, please?"
+ },
+ {
+  "id": "restaurant-140",
+  "topic": "restaurant",
+  "text": "This isn't what I asked for, I'm afraid."
+ },
+ {
+  "id": "restaurant-141",
+  "topic": "restaurant",
+  "text": "Would it be possible to have it without sauce?"
+ },
+ {
+  "id": "restaurant-142",
+  "topic": "restaurant",
+  "text": "The steak is a little undercooked for my taste."
+ },
+ {
+  "id": "restaurant-143",
+  "topic": "restaurant",
+  "text": "Could you ask the kitchen to warm it up?"
+ },
+ {
+  "id": "restaurant-144",
+  "topic": "restaurant",
+  "text": "It's my wife's birthday today, so we booked ahead."
+ },
+ {
+  "id": "restaurant-145",
+  "topic": "restaurant",
+  "text": "Is service included in the bill?"
+ },
+ {
+  "id": "restaurant-146",
+  "topic": "restaurant",
+  "text": "Can we each pay for what we ordered?"
+ },
+ {
+  "id": "restaurant-147",
+  "topic": "restaurant",
+  "text": "I'll pay by card, if that's alright."
+ },
+ {
+  "id": "restaurant-148",
+  "topic": "restaurant",
+  "text": "Could you bring the receipt with the card slip?"
+ },
+ {
+  "id": "restaurant-149",
+  "topic": "restaurant",
+  "text": "That was one of the best meals I've had in ages."
+ },
+ {
+  "id": "restaurant-150",
+  "topic": "restaurant",
+  "text": "We'd like to book a table for Saturday evening."
+ },
+ {
+  "id": "restaurant-151",
+  "topic": "restaurant",
+  "text": "Is there a dress code for dinner?"
+ },
+ {
+  "id": "restaurant-152",
+  "topic": "restaurant",
+  "text": "Could we move to another table? There's a draught."
+ },
+ {
+  "id": "restaurant-153",
+  "topic": "restaurant",
+  "text": "The waiter was very helpful about the allergies."
+ },
+ {
+  "id": "restaurant-154",
+  "topic": "restaurant",
+  "text": "How long will the main course take?"
+ },
+ {
+  "id": "restaurant-155",
+  "topic": "restaurant",
+  "text": "Could we get some more bread while we wait?"
+ },
+ {
+  "id": "restaurant-156",
+  "topic": "restaurant",
+  "text": "Could the dressing come in a separate bowl?"
+ },
+ {
+  "id": "restaurant-157",
+  "topic": "restaurant",
+  "text": "Everything was lovely, but the coffee was cold."
+ },
+ {
+  "id": "restaurant-158",
+  "topic": "restaurant",
+  "text": "Could you wrap this up for me, please?"
+ },
+ {
+  "id": "restaurant-159",
+  "topic": "restaurant",
+  "text": "We were seated half an hour after booking time."
+ },
+ {
+  "id": "restaurant-160",
+  "topic": "restaurant",
+  "text": "Is the fish fresh today?"
+ },
+ {
+  "id": "restaurant-161",
+  "topic": "restaurant",
+  "text": "The music is a bit too loud for us."
+ },
+ {
+  "id": "restaurant-162",
+  "topic": "restaurant",
+  "text": "Could we have the children's menu as well?"
+ },
+ {
+  "id": "restaurant-163",
+  "topic": "restaurant",
+  "text": "I'll have whatever my friend is having."
+ },
+ {
+  "id": "restaurant-164",
+  "topic": "restaurant",
+  "text": "Does this dish come with rice or salad?"
+ },
+ {
+  "id": "restaurant-165",
+  "topic": "restaurant",
+  "text": "We asked for still water, not sparkling."
+ },
+ {
+  "id": "restaurant-166",
+  "topic": "restaurant",
+  "text": "Could you tell me what the soup of the day is?"
+ },
+ {
+  "id": "restaurant-167",
+  "topic": "restaurant",
+  "text": "Could you bring the bill when you have a moment?"
+ },
+ {
+  "id": "restaurant-168",
+  "topic": "restaurant",
+  "text": "The portions were bigger than we expected."
+ },
+ {
+  "id": "restaurant-169",
+  "topic": "restaurant",
+  "text": "I'd like to leave a tip for the staff."
+ },
+ {
+  "id": "restaurant-170",
+  "topic": "restaurant",
+  "text": "Do you take reservations for large groups?"
+ },
+ {
+  "id": "restaurant-171",
+  "topic": "restaurant",
+  "text": "Thanks, everything was perfect tonight."
  }
 ]

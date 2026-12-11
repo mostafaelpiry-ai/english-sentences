@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 3827,
+  "total": 3907,
   "topics": [
     {
       "id": "greetings",
@@ -62,11 +62,12 @@
       "titleEn": "Hotel",
       "icon": "🏨",
       "file": "data/hotel.json",
-      "count": 151,
+      "count": 191,
       "levels": {
         "A2": 45,
         "A1": 56,
-        "B1": 50
+        "B1": 50,
+        "B2": 40
       }
     },
     {
@@ -75,11 +76,12 @@
       "titleEn": "Restaurant and cafe",
       "icon": "🍽️",
       "file": "data/restaurant.json",
-      "count": 131,
+      "count": 171,
       "levels": {
         "A1": 40,
         "A2": 51,
-        "B1": 40
+        "B1": 40,
+        "B2": 40
       }
     },
     {
