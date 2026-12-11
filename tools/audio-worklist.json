@@ -20798,5 +20798,405 @@
   "id": "cooking-200",
   "topic": "cooking",
   "text": "I've made enough for you to take some home."
+ },
+ {
+  "id": "smalltalk-160",
+  "topic": "smalltalk",
+  "text": "How's everything going with the move?"
+ },
+ {
+  "id": "smalltalk-161",
+  "topic": "smalltalk",
+  "text": "I've been meaning to call you all week."
+ },
+ {
+  "id": "smalltalk-162",
+  "topic": "smalltalk",
+  "text": "It's been ages since we had a proper chat."
+ },
+ {
+  "id": "smalltalk-163",
+  "topic": "smalltalk",
+  "text": "I heard you've had a rough few weeks."
+ },
+ {
+  "id": "smalltalk-164",
+  "topic": "smalltalk",
+  "text": "To be honest, I'm not sure what to make of it."
+ },
+ {
+  "id": "smalltalk-165",
+  "topic": "smalltalk",
+  "text": "I'd rather hear it from you than from anyone else."
+ },
+ {
+  "id": "smalltalk-166",
+  "topic": "smalltalk",
+  "text": "That sounds exhausting, how are you coping?"
+ },
+ {
+  "id": "smalltalk-167",
+  "topic": "smalltalk",
+  "text": "We should catch up properly when things calm down."
+ },
+ {
+  "id": "smalltalk-168",
+  "topic": "smalltalk",
+  "text": "I didn't mean to bring that up, sorry."
+ },
+ {
+  "id": "smalltalk-169",
+  "topic": "smalltalk",
+  "text": "Anyway, tell me about your weekend."
+ },
+ {
+  "id": "smalltalk-170",
+  "topic": "smalltalk",
+  "text": "I can't complain, work has been busy but fine."
+ },
+ {
+  "id": "smalltalk-171",
+  "topic": "smalltalk",
+  "text": "Would you be up for a coffee later this week?"
+ },
+ {
+  "id": "smalltalk-172",
+  "topic": "smalltalk",
+  "text": "Do you fancy meeting up on Thursday evening?"
+ },
+ {
+  "id": "smalltalk-173",
+  "topic": "smalltalk",
+  "text": "I'm not really in the mood for a big crowd."
+ },
+ {
+  "id": "smalltalk-174",
+  "topic": "smalltalk",
+  "text": "Fair enough, let's keep it simple then."
+ },
+ {
+  "id": "smalltalk-175",
+  "topic": "smalltalk",
+  "text": "I've got a lot on at the moment, to be honest."
+ },
+ {
+  "id": "smalltalk-176",
+  "topic": "smalltalk",
+  "text": "That reminds me, did you ever hear back from them?"
+ },
+ {
+  "id": "smalltalk-177",
+  "topic": "smalltalk",
+  "text": "You must be relieved it's over."
+ },
+ {
+  "id": "smalltalk-178",
+  "topic": "smalltalk",
+  "text": "I'd love to, but I'm already committed that day."
+ },
+ {
+  "id": "smalltalk-179",
+  "topic": "smalltalk",
+  "text": "Let's not leave it so long next time."
+ },
+ {
+  "id": "smalltalk-180",
+  "topic": "smalltalk",
+  "text": "How did you get into that line of work?"
+ },
+ {
+  "id": "smalltalk-181",
+  "topic": "smalltalk",
+  "text": "I'd say it's worth giving it a try."
+ },
+ {
+  "id": "smalltalk-182",
+  "topic": "smalltalk",
+  "text": "Sorry, I've completely lost my train of thought."
+ },
+ {
+  "id": "smalltalk-183",
+  "topic": "smalltalk",
+  "text": "Don't worry about it, it happens to everyone."
+ },
+ {
+  "id": "smalltalk-184",
+  "topic": "smalltalk",
+  "text": "I'd rather not go into it right now, if that's okay."
+ },
+ {
+  "id": "smalltalk-185",
+  "topic": "smalltalk",
+  "text": "What's been the highlight of your month?"
+ },
+ {
+  "id": "smalltalk-186",
+  "topic": "smalltalk",
+  "text": "I'm hopeless at remembering birthdays."
+ },
+ {
+  "id": "smalltalk-187",
+  "topic": "smalltalk",
+  "text": "Shall I call you later when you're free?"
+ },
+ {
+  "id": "smalltalk-188",
+  "topic": "smalltalk",
+  "text": "I'll let you get on with your evening."
+ },
+ {
+  "id": "smalltalk-189",
+  "topic": "smalltalk",
+  "text": "It was good to hear your voice again."
+ },
+ {
+  "id": "smalltalk-190",
+  "topic": "smalltalk",
+  "text": "Give me a shout when you're passing by."
+ },
+ {
+  "id": "smalltalk-191",
+  "topic": "smalltalk",
+  "text": "I'd no idea you two knew each other."
+ },
+ {
+  "id": "smalltalk-192",
+  "topic": "smalltalk",
+  "text": "Honestly, I'm still getting used to the new routine."
+ },
+ {
+  "id": "smalltalk-193",
+  "topic": "smalltalk",
+  "text": "Would it be alright if I called you tomorrow instead?"
+ },
+ {
+  "id": "smalltalk-194",
+  "topic": "smalltalk",
+  "text": "That's the last thing I expected to hear."
+ },
+ {
+  "id": "smalltalk-195",
+  "topic": "smalltalk",
+  "text": "I'd better go, someone's at the door."
+ },
+ {
+  "id": "smalltalk-196",
+  "topic": "smalltalk",
+  "text": "Say hello to your mum for me."
+ },
+ {
+  "id": "smalltalk-197",
+  "topic": "smalltalk",
+  "text": "I'll send you the details once I've checked."
+ },
+ {
+  "id": "smalltalk-198",
+  "topic": "smalltalk",
+  "text": "Do you mind if we talk about this another time?"
+ },
+ {
+  "id": "smalltalk-199",
+  "topic": "smalltalk",
+  "text": "Anyway, I won't keep you any longer."
+ },
+ {
+  "id": "feelings-123",
+  "topic": "feelings",
+  "text": "I'm not sure how I feel about it yet."
+ },
+ {
+  "id": "feelings-124",
+  "topic": "feelings",
+  "text": "It really got to me, more than I expected."
+ },
+ {
+  "id": "feelings-125",
+  "topic": "feelings",
+  "text": "Let's not get into that tonight, please."
+ },
+ {
+  "id": "feelings-126",
+  "topic": "feelings",
+  "text": "To be fair, he did apologise afterwards."
+ },
+ {
+  "id": "feelings-127",
+  "topic": "feelings",
+  "text": "I was a bit disappointed, to be honest."
+ },
+ {
+  "id": "feelings-128",
+  "topic": "feelings",
+  "text": "It means a lot that you asked."
+ },
+ {
+  "id": "feelings-129",
+  "topic": "feelings",
+  "text": "I can see why you'd feel that way."
+ },
+ {
+  "id": "feelings-130",
+  "topic": "feelings",
+  "text": "I'm over the moon about the news."
+ },
+ {
+  "id": "feelings-131",
+  "topic": "feelings",
+  "text": "It's been weighing on my mind for weeks."
+ },
+ {
+  "id": "feelings-132",
+  "topic": "feelings",
+  "text": "I'd say I'm cautiously optimistic."
+ },
+ {
+  "id": "feelings-133",
+  "topic": "feelings",
+  "text": "Honestly, I couldn't care less what they think."
+ },
+ {
+  "id": "feelings-134",
+  "topic": "feelings",
+  "text": "I'm a bit anxious about the results."
+ },
+ {
+  "id": "feelings-135",
+  "topic": "feelings",
+  "text": "That must have been hard to hear."
+ },
+ {
+  "id": "feelings-136",
+  "topic": "feelings",
+  "text": "I was thrilled when they said yes."
+ },
+ {
+  "id": "feelings-137",
+  "topic": "feelings",
+  "text": "I feel a bit guilty about cancelling."
+ },
+ {
+  "id": "feelings-138",
+  "topic": "feelings",
+  "text": "It's not the end of the world, is it?"
+ },
+ {
+  "id": "feelings-139",
+  "topic": "feelings",
+  "text": "I'm not convinced that's the whole story."
+ },
+ {
+  "id": "feelings-140",
+  "topic": "feelings",
+  "text": "I'd rather be honest than polite about this."
+ },
+ {
+  "id": "feelings-141",
+  "topic": "feelings",
+  "text": "She seemed quite upset, so I left it."
+ },
+ {
+  "id": "feelings-142",
+  "topic": "feelings",
+  "text": "I didn't realise how much it mattered to me."
+ },
+ {
+  "id": "feelings-143",
+  "topic": "feelings",
+  "text": "I'm quietly confident it'll work out."
+ },
+ {
+  "id": "feelings-144",
+  "topic": "feelings",
+  "text": "I can't help feeling I've missed something."
+ },
+ {
+  "id": "feelings-145",
+  "topic": "feelings",
+  "text": "It's a relief to finally say it out loud."
+ },
+ {
+  "id": "feelings-146",
+  "topic": "feelings",
+  "text": "I was taken aback by how calm she was."
+ },
+ {
+  "id": "feelings-147",
+  "topic": "feelings",
+  "text": "I'd rather hear the truth, even if it stings."
+ },
+ {
+  "id": "feelings-148",
+  "topic": "feelings",
+  "text": "I'm grateful for everything you've done."
+ },
+ {
+  "id": "feelings-149",
+  "topic": "feelings",
+  "text": "It's understandable that you were annoyed."
+ },
+ {
+  "id": "feelings-150",
+  "topic": "feelings",
+  "text": "I'm torn between the two options."
+ },
+ {
+  "id": "feelings-151",
+  "topic": "feelings",
+  "text": "I felt left out, if I'm honest."
+ },
+ {
+  "id": "feelings-152",
+  "topic": "feelings",
+  "text": "That's not how I remember it at all."
+ },
+ {
+  "id": "feelings-153",
+  "topic": "feelings",
+  "text": "I'm still a bit shaken by it."
+ },
+ {
+  "id": "feelings-154",
+  "topic": "feelings",
+  "text": "Don't take it personally, it wasn't about you."
+ },
+ {
+  "id": "feelings-155",
+  "topic": "feelings",
+  "text": "I'd rather not make a big deal of it."
+ },
+ {
+  "id": "feelings-156",
+  "topic": "feelings",
+  "text": "Honestly, I'm proud of how you handled it."
+ },
+ {
+  "id": "feelings-157",
+  "topic": "feelings",
+  "text": "It's hard not to compare yourself to others."
+ },
+ {
+  "id": "feelings-158",
+  "topic": "feelings",
+  "text": "I'm looking forward to putting this behind us."
+ },
+ {
+  "id": "feelings-159",
+  "topic": "feelings",
+  "text": "I appreciate you being straight with me."
+ },
+ {
+  "id": "feelings-160",
+  "topic": "feelings",
+  "text": "It's fair to say we both overreacted."
+ },
+ {
+  "id": "feelings-161",
+  "topic": "feelings",
+  "text": "I'm not angry, just a little let down."
+ },
+ {
+  "id": "feelings-162",
+  "topic": "feelings",
+  "text": "Let's give it a few days before we decide."
  }
 ]

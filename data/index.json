@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4160,
+  "total": 4240,
   "topics": [
     {
       "id": "greetings",
@@ -22,11 +22,12 @@
       "titleEn": "Small talk",
       "icon": "☕",
       "file": "data/smalltalk.json",
-      "count": 159,
+      "count": 199,
       "levels": {
         "A1": 30,
         "A2": 49,
-        "B1": 80
+        "B1": 80,
+        "B2": 40
       }
     },
     {
@@ -186,12 +187,12 @@
       "titleEn": "Feelings and opinions",
       "icon": "💬",
       "file": "data/feelings.json",
-      "count": 122,
+      "count": 162,
       "levels": {
         "A1": 40,
         "A2": 18,
         "B1": 56,
-        "B2": 8
+        "B2": 48
       }
     },
     {

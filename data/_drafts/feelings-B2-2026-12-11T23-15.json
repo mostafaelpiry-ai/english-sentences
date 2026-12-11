@@ -1,0 +1,407 @@
+{
+ "topic": "feelings",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I'm not sure how I feel about it yet.",
+   "ar": "مش متأكد إحساسي إيه ناحية الموضوع لسه.",
+   "ipa": "/aɪm nɑt ʃʊr haʊ aɪ fil əˈbaʊt ɪt yɛt/",
+   "pron": "feel فيها /fil/.",
+   "grammar": "how I feel = إحساسي إيه.",
+   "usage": "رأي شخصي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "It really got to me, more than I expected.",
+   "ar": "أثر فيّي أكتر من اللي توقعت.",
+   "ipa": "/ɪt ˈrɪəli gɑt tə mi mɔr ðæn aɪ ɪkˈspɛktɪd/",
+   "pron": "got فيها /ɑ/.",
+   "grammar": "get to someone = يأثر فيه.",
+   "usage": "كلام عن مشاعر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Let's not get into that tonight, please.",
+   "ar": "خلينا مانفتحش الموضوع ده الليلة لو سمحت.",
+   "ipa": "/lɛts nɑt gɛt ˈɪntu ðæt təˈnaɪt pliz/",
+   "pron": "into فيها /ɪntu/.",
+   "grammar": "let's not + مصدر.",
+   "usage": "حدود شخصية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "To be fair, he did apologise afterwards.",
+   "ar": "لازم أكون عادل، هو اعتذر بعدها.",
+   "ipa": "/tə bi fɛr hi dɪd əˈpɑlədʒaɪz ˈæftərwərdz/",
+   "pron": "apologise التشديد على pol.",
+   "grammar": "did للتأكيد في الماضي.",
+   "usage": "رأي متوازن.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I was a bit disappointed, to be honest.",
+   "ar": "كنت متضايق شوية بصراحة.",
+   "ipa": "/aɪ wəz ə bɪt ˌdɪsəˈpɔɪntɪd tə bi ˈɑnəst/",
+   "pron": "disappointed التشديد على poin.",
+   "grammar": "to be honest في آخر الجملة.",
+   "usage": "رأي صادق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "It means a lot that you asked.",
+   "ar": "ده يعنيلي كتير إنك سألت.",
+   "ipa": "/ɪt minz ə lɑt ðæt ju æskt/",
+   "pron": "means فيها /minz/.",
+   "grammar": "that clause بعد it means a lot.",
+   "usage": "امتنان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I can see why you'd feel that way.",
+   "ar": "فاهم ليه حاسس كده.",
+   "ipa": "/aɪ kæn si waɪ jud fil ðæt weɪ/",
+   "pron": "feel فيها /fil/.",
+   "grammar": "why you'd = ليه انت.",
+   "usage": "تعاطف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I'm over the moon about the news.",
+   "ar": "أنا طاير من الفرح بالخبر.",
+   "ipa": "/aɪm ˈoʊvər ðə mun əˈbaʊt ðə nuz/",
+   "pron": "moon فيها /mun/.",
+   "grammar": "over the moon تعبير.",
+   "usage": "فرح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "It's been weighing on my mind for weeks.",
+   "ar": "الموضوع شاغل بالي أسابيع.",
+   "ipa": "/ɪts bɪn ˈweɪɪŋ ɑn maɪ maɪnd fər wiks/",
+   "pron": "weighing فيها /weɪ/.",
+   "grammar": "weigh on someone's mind.",
+   "usage": "قلق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I'd say I'm cautiously optimistic.",
+   "ar": "أقولك أنا متفائل بحذر.",
+   "ipa": "/aɪd seɪ aɪm ˈkɔʃəsli ˌɑptəˈmɪstɪk/",
+   "pron": "optimistic التشديد على mis.",
+   "grammar": "cautiously optimistic تعبير.",
+   "usage": "رأي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Honestly, I couldn't care less what they think.",
+   "ar": "بصراحة مش فارقلي خالص رأيهم.",
+   "ipa": "/ˈɑnəstli aɪ ˈkʊdənt kɛr lɛs wʌt ðeɪ θɪŋk/",
+   "pron": "care فيها /kɛr/.",
+   "grammar": "couldn't care less تعبير.",
+   "usage": "رأي قوي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I'm a bit anxious about the results.",
+   "ar": "أنا قلقان شوية من النتايج.",
+   "ipa": "/aɪm ə bɪt ˈæŋkʃəs əˈbaʊt ðə rɪˈzʌlts/",
+   "pron": "anxious التشديد على anx.",
+   "grammar": "anxious about + اسم.",
+   "usage": "قلق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "That must have been hard to hear.",
+   "ar": "أكيد كان صعب تسمعه.",
+   "ipa": "/ðæt mʌst hæv bɪn hɑrd tə hɪr/",
+   "pron": "hard فيها /hɑrd/.",
+   "grammar": "must have + p.p.",
+   "usage": "تعاطف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I was thrilled when they said yes.",
+   "ar": "كنت مبسوط أوي لما وافقوا.",
+   "ipa": "/aɪ wəz θrɪld wɛn ðeɪ sɛd yɛs/",
+   "pron": "thrilled فيها /θrɪld/.",
+   "grammar": "when + ماضي.",
+   "usage": "فرح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I feel a bit guilty about cancelling.",
+   "ar": "حاسس بذنب شوية إني ألغيت.",
+   "ipa": "/aɪ fil ə bɪt ˈgɪlti əˈbaʊt ˈkænsəlɪŋ/",
+   "pron": "guilty فيها /gɪl/.",
+   "grammar": "about + فعل + ing.",
+   "usage": "اعتذار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "It's not the end of the world, is it?",
+   "ar": "مش نهاية العالم، صح؟",
+   "ipa": "/ɪts nɑt ði ɛnd əv ðə wɜrld ɪz ɪt/",
+   "pron": "world فيها /wɜrld/.",
+   "grammar": "question tag.",
+   "usage": "تطمين.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I'm not convinced that's the whole story.",
+   "ar": "مش مقتنع إن دي الحكاية كلها.",
+   "ipa": "/aɪm nɑt kənˈvɪnst ðæts ðə hoʊl ˈstɔri/",
+   "pron": "convinced فيها /vɪnst/.",
+   "grammar": "that's + جملة.",
+   "usage": "شك.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I'd rather be honest than polite about this.",
+   "ar": "أفضل أكون صريح مش مؤدب في الموضوع ده.",
+   "ipa": "/aɪd ˈræðər bi ˈɑnəst ðæn pəˈlaɪt əˈbaʊt ðɪs/",
+   "pron": "polite التشديد على lite.",
+   "grammar": "rather ... than.",
+   "usage": "صراحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "She seemed quite upset, so I left it.",
+   "ar": "كانت متضايقة أوي، فسِبت الموضوع.",
+   "ipa": "/ʃi simd kwaɪt ʌpˈsɛt soʊ aɪ lɛft ɪt/",
+   "pron": "upset فيها /ʌp/.",
+   "grammar": "so + نتيجة.",
+   "usage": "كلام عن موقف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I didn't realise how much it mattered to me.",
+   "ar": "مكانش في بالي إن الموضوع فارق معايا للدرجة دي.",
+   "ipa": "/aɪ ˈdɪdənt ˈrɪəlaɪz haʊ mʌtʃ ɪt ˈmætərd tə mi/",
+   "pron": "realise فيها /rɪə/.",
+   "grammar": "how much + جملة.",
+   "usage": "كلام عن مشاعر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I'm quietly confident it'll work out.",
+   "ar": "أنا واثق بهدوء إنها هتظبط.",
+   "ipa": "/aɪm ˈkwaɪətli ˈkɑnfɪdənt ɪtl wɜrk aʊt/",
+   "pron": "confident التشديد على con.",
+   "grammar": "will work out = هتظبط.",
+   "usage": "رأي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I can't help feeling I've missed something.",
+   "ar": "مش قادر أمنع إحساسي إني فوّتت حاجة.",
+   "ipa": "/aɪ kænt hɛlp ˈfilɪŋ aɪv mɪst ˈsʌmθɪŋ/",
+   "pron": "feeling فيها /fil/.",
+   "grammar": "can't help + فعل + ing.",
+   "usage": "شك.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "It's a relief to finally say it out loud.",
+   "ar": "مرتاح إني قلتها أخيراً.",
+   "ipa": "/ɪts ə rɪˈlif tə ˈfaɪnəli seɪ ɪt aʊt laʊd/",
+   "pron": "relief التشديد على lief.",
+   "grammar": "It's a relief to + مصدر.",
+   "usage": "بعد مصارحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I was taken aback by how calm she was.",
+   "ar": "اتفاجئت بهدوءها.",
+   "ipa": "/aɪ wəz ˈteɪkən əˈbæk baɪ haʊ kɑm ʃi wəz/",
+   "pron": "aback فيها /bæk/.",
+   "grammar": "be taken aback = يتفاجئ.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I'd rather hear the truth, even if it stings.",
+   "ar": "أفضل أسمع الحقيقة حتى لو وجعت.",
+   "ipa": "/aɪd ˈræðər hɪr ðə truθ ˈivən ɪf ɪt stɪŋz/",
+   "pron": "truth فيها /truθ/.",
+   "grammar": "even if + جملة.",
+   "usage": "صراحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "I'm grateful for everything you've done.",
+   "ar": "أنا ممتن لكل حاجة عملتها.",
+   "ipa": "/aɪm ˈgreɪtfəl fər ˈɛvriθɪŋ juv dʌn/",
+   "pron": "grateful التشديد على grate.",
+   "grammar": "grateful for + اسم.",
+   "usage": "امتنان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "It's understandable that you were annoyed.",
+   "ar": "منطقي إنك اتضايقت.",
+   "ipa": "/ɪts ˌʌndərˈstændəbəl ðæt ju wər əˈnɔɪd/",
+   "pron": "annoyed فيها /nɔɪd/.",
+   "grammar": "It's understandable that + جملة.",
+   "usage": "تعاطف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I'm torn between the two options.",
+   "ar": "أنا محتار بين الاختيارين.",
+   "ipa": "/aɪm tɔrn bɪˈtwin ðə tu ˈɑpʃənz/",
+   "pron": "torn فيها /tɔrn/.",
+   "grammar": "torn between.",
+   "usage": "قرار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I felt left out, if I'm honest.",
+   "ar": "حسيت إني برّه، لو أكون صريح.",
+   "ipa": "/aɪ fɛlt lɛft aʊt ɪf aɪm ˈɑnəst/",
+   "pron": "felt فيها /fɛlt/.",
+   "grammar": "feel left out تعبير.",
+   "usage": "مشاعر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "That's not how I remember it at all.",
+   "ar": "ده مش اللي أنا فاكره خالص.",
+   "ipa": "/ðæts nɑt haʊ aɪ rɪˈmɛmbər ɪt ət ɔl/",
+   "pron": "remember التشديد على mem.",
+   "grammar": "at all للتأكيد.",
+   "usage": "اختلاف على وقائع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I'm still a bit shaken by it.",
+   "ar": "لسه متأثر شوية.",
+   "ipa": "/aɪm stɪl ə bɪt ˈʃeɪkən baɪ ɪt/",
+   "pron": "shaken فيها /ʃeɪ/.",
+   "grammar": "passive + by.",
+   "usage": "بعد موقف صعب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Don't take it personally, it wasn't about you.",
+   "ar": "متخدهاش على نفسك، مكانش قصدك.",
+   "ipa": "/doʊnt teɪk ɪt ˈpɜrsənəli ɪt ˈwʌzənt əˈbaʊt ju/",
+   "pron": "personally التشديد على per.",
+   "grammar": "wasn't about you.",
+   "usage": "تطمين.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "I'd rather not make a big deal of it.",
+   "ar": "أفضل مكبّرش الموضوع.",
+   "ipa": "/aɪd ˈræðər nɑt meɪk ə bɪg dil əv ɪt/",
+   "pron": "deal فيها /dil/.",
+   "grammar": "make a big deal of.",
+   "usage": "تخفيف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Honestly, I'm proud of how you handled it.",
+   "ar": "بصراحة أنا فخور بطريقتك في التعامل.",
+   "ipa": "/ˈɑnəstli aɪm praʊd əv haʊ ju ˈhændəld ɪt/",
+   "pron": "proud فيها /praʊd/.",
+   "grammar": "proud of + اسم.",
+   "usage": "تشجيع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "It's hard not to compare yourself to others.",
+   "ar": "صعب إنك ماتقارنش نفسك بالناس.",
+   "ipa": "/ɪts hɑrd nɑt tə kəmˈpɛr jərˈsɛlf tə ˈʌðərz/",
+   "pron": "compare التشديد على pare.",
+   "grammar": "It's hard not to + مصدر.",
+   "usage": "كلام عن مشاعر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I'm looking forward to putting this behind us.",
+   "ar": "مستني نخلص من الموضوع ده خلاص.",
+   "ipa": "/aɪm ˈlʊkɪŋ ˈfɔrwərd tə ˈpʊtɪŋ ðɪs bɪˈhaɪnd ʌs/",
+   "pron": "behind فيها /haɪnd/.",
+   "grammar": "look forward to + فعل + ing.",
+   "usage": "بعد خلاف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I appreciate you being straight with me.",
+   "ar": "شاكر إنك كنت صريح معايا.",
+   "ipa": "/aɪ əˈpriʃieɪt ju ˈbiɪŋ streɪt wɪð mi/",
+   "pron": "straight فيها /streɪt/.",
+   "grammar": "appreciate + فعل + ing.",
+   "usage": "شكر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "It's fair to say we both overreacted.",
+   "ar": "من العدل نقول إننا الاتنين بالغنّا في الرد.",
+   "ipa": "/ɪts fɛr tə seɪ wi boʊθ ˌoʊvərriˈæktɪd/",
+   "pron": "overreacted التشديد على act.",
+   "grammar": "It's fair to say + جملة.",
+   "usage": "مصارحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "I'm not angry, just a little let down.",
+   "ar": "أنا مش غضبان، بس محبط شوية.",
+   "ipa": "/aɪm nɑt ˈæŋgri dʒʌst ə ˈlɪtəl lɛt daʊn/",
+   "pron": "angry فيها /æŋ/.",
+   "grammar": "let down = محبط.",
+   "usage": "مشاعر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Let's give it a few days before we decide.",
+   "ar": "خلينا نستنى كام يوم قبل ما نقرر.",
+   "ipa": "/lɛts gɪv ɪt ə fyu deɪz bɪˈfɔr wi dɪˈsaɪd/",
+   "pron": "decide التشديد على cide.",
+   "grammar": "before + جملة.",
+   "usage": "تأجيل قرار.",
+   "level": "B2"
+  }
+ ]
+}
