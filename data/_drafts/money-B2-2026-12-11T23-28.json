@@ -1,0 +1,407 @@
+{
+ "topic": "money",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I'd rather save a bit each month than borrow later.",
+   "ar": "أفضل أوفر شوية كل شهر بدل ما أستلف بعدين.",
+   "ipa": "/aɪd ˈræðər seɪv ə bɪt itʃ mʌnθ ðæn ˈbɑroʊ ˈleɪtər/",
+   "pron": "borrow فيها /bɑr/.",
+   "grammar": "rather ... than.",
+   "usage": "كلام عن الفلوس.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Could you break that down for me?",
+   "ar": "ممكن تشرحلي الأرقام دي بالتفصيل؟",
+   "ipa": "/kʊd ju breɪk ðæt daʊn fər mi/",
+   "pron": "break فيها /breɪk/.",
+   "grammar": "break down = يفصّل.",
+   "usage": "مراجعة مصاريف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I'd rather overpay a little than risk a late fee.",
+   "ar": "أفضل أدفع زيادة شوية بدل ما أخد غرامة تأخير.",
+   "ipa": "/aɪd ˈræðər ˌoʊvərˈpeɪ ə ˈlɪtəl ðæn rɪsk ə leɪt fi/",
+   "pron": "overpay التشديد على pay.",
+   "grammar": "rather ... than.",
+   "usage": "دفع الفواتير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "The bills have gone up more than my salary.",
+   "ar": "المصاريف زادت أكتر من مرتبي.",
+   "ipa": "/ðə bɪlz hæv gɔn ʌp mɔr ðæn maɪ ˈsæləri/",
+   "pron": "salary التشديد على sal.",
+   "grammar": "more than للمقارنة.",
+   "usage": "شكوى.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I've been putting off sorting out my savings.",
+   "ar": "كنت بأجل ترتيب مدخراتي.",
+   "ipa": "/aɪv bɪn ˈpʊtɪŋ ɔf ˈsɔrtɪŋ aʊt maɪ ˈseɪvɪŋz/",
+   "pron": "putting فيها /pʊt/.",
+   "grammar": "put off + فعل + ing.",
+   "usage": "تأجيل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "We should set a budget before we book anything.",
+   "ar": "لازم نحدد ميزانية قبل ما نحجز أي حاجة.",
+   "ipa": "/wi ʃʊd sɛt ə ˈbʌdʒɪt bɪˈfɔr wi bʊk ˈɛniθɪŋ/",
+   "pron": "budget التشديد على bud.",
+   "grammar": "before + جملة.",
+   "usage": "تخطيط.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "It works out cheaper if we pay in advance.",
+   "ar": "بيطلع أرخص لو دفعنا مقدمًا.",
+   "ipa": "/ɪt wɜrks aʊt ˈtʃipər ɪf wi peɪ ɪn ədˈvæns/",
+   "pron": "cheaper فيها /tʃip/.",
+   "grammar": "work out = يطلع بالنتيجة.",
+   "usage": "مقارنة أسعار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I can't afford to lose that much in one go.",
+   "ar": "مش قادر أخسر المبلغ ده مرة واحدة.",
+   "ipa": "/aɪ kænt əˈfɔrd tə luz ðæt mʌtʃ ɪn wʌn goʊ/",
+   "pron": "afford التشديد على ford.",
+   "grammar": "can't afford to + مصدر.",
+   "usage": "قرار مالي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Have you looked into whether it's tax deductible?",
+   "ar": "شوفت إذا ده معفى من الضرايب؟",
+   "ipa": "/hæv ju lʊkt ˈɪntu ˈwɛðər ɪts tæks dɪˈdʌktəbəl/",
+   "pron": "deductible التشديد على duc.",
+   "grammar": "whether + جملة.",
+   "usage": "سؤال مالي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I'd rather not commit to a long contract.",
+   "ar": "أفضل ملتزمش بعقد طويل.",
+   "ipa": "/aɪd ˈræðər nɑt kəˈmɪt tə ə lɔŋ ˈkɑntrækt/",
+   "pron": "contract التشديد على con.",
+   "grammar": "commit to + اسم.",
+   "usage": "قبل التوقيع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "The price includes everything except delivery.",
+   "ar": "السعر شامل كل حاجة ما عدا التوصيل.",
+   "ipa": "/ðə praɪs ɪnˈkludz ˈɛvriθɪŋ ɪkˈsɛpt dɪˈlɪvəri/",
+   "pron": "except فيها /sɛpt/.",
+   "grammar": "except + اسم.",
+   "usage": "مراجعة عرض.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Could we agree on a figure that suits both of us?",
+   "ar": "ينفع نتفق على رقم يناسب الاتنين؟",
+   "ipa": "/kʊd wi əˈgri ɑn ə ˈfɪgyər ðæt suts ʌs boʊθ/",
+   "pron": "figure فيها /fɪg/.",
+   "grammar": "that clause لتحديد الاسم.",
+   "usage": "تفاوض.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I'd rather be upfront about what I can pay.",
+   "ar": "أفضل أكون صريح في اللي أقدر أدفعه.",
+   "ipa": "/aɪd ˈræðər bi ʌpˈfrʌnt əˈbaʊt wʌt aɪ kæn peɪ/",
+   "pron": "upfront فيها /frʌnt/.",
+   "grammar": "what I can pay = اللي أقدر أدفعه.",
+   "usage": "تفاوض.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "It's worth comparing a few offers before deciding.",
+   "ar": "يستاهل تقارن كام عرض قبل ما تقرر.",
+   "ipa": "/ɪts wɜrθ kəmˈpɛrɪŋ ə fyu ˈɔfərz bɪˈfɔr dɪˈsaɪdɪŋ/",
+   "pron": "comparing التشديد على par.",
+   "grammar": "worth + فعل + ing.",
+   "usage": "قرار شراء.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "The interest adds up faster than you'd think.",
+   "ar": "الفايدة بتتراكم أسرع من اللي تتوقع.",
+   "ipa": "/ði ˈɪntrəst ædz ʌp ˈfæstər ðæn jud θɪŋk/",
+   "pron": "adds فيها /ædz/.",
+   "grammar": "add up = يتراكم.",
+   "usage": "تحذير مالي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I've cancelled the subscription to save money.",
+   "ar": "ألغيت الاشتراك عشان أوفر.",
+   "ipa": "/aɪv ˈkænsəld ðə səbˈskrɪpʃən tə seɪv ˈmʌni/",
+   "pron": "subscription التشديد على scrip.",
+   "grammar": "to + مصدر للهدف.",
+   "usage": "توفير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I keep a note of everything I spend each week.",
+   "ar": "بكتب كل حاجة بصرفها كل أسبوع.",
+   "ipa": "/aɪ kip ə noʊt əv ˈɛvriθɪŋ aɪ spɛnd itʃ wik/",
+   "pron": "note فيها /noʊt/.",
+   "grammar": "keep a note of + اسم.",
+   "usage": "تنظيم المصاريف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Put the agreement in an email so we both have it.",
+   "ar": "حط الاتفاق في إيميل عشان يبقى عندنا الاتنين.",
+   "ipa": "/pʊt ði əˈgrimənt ɪn ən ˈimeɪl soʊ wi boʊθ hæv ɪt/",
+   "pron": "agreement التشديد على gree.",
+   "grammar": "put + شيء + in مكان.",
+   "usage": "توثيق اتفاق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I'd rather pay a little more for better quality.",
+   "ar": "أفضل أدفع شوية زيادة لجودة أحسن.",
+   "ipa": "/aɪd ˈræðər peɪ ə ˈlɪtəl mɔr fər ˈbɛtər ˈkwɑləti/",
+   "pron": "quality التشديد على qual.",
+   "grammar": "for + سبب.",
+   "usage": "قرار شراء.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "The deposit is refundable if you cancel in time.",
+   "ar": "التأمين بيرجع لو ألغيت في الوقت.",
+   "ipa": "/ðə dɪˈpɑzɪt ɪz rɪˈfʌndəbəl ɪf ju ˈkænsəl ɪn taɪm/",
+   "pron": "refundable التشديد على fund.",
+   "grammar": "if + جملة.",
+   "usage": "قبل الدفع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I've set aside a bit for emergencies.",
+   "ar": "حجزت شوية للطوارئ.",
+   "ipa": "/aɪv sɛt əˈsaɪd ə bɪt fər ɪˈmɜrdʒənsiz/",
+   "pron": "aside فيها /saɪd/.",
+   "grammar": "set aside = يحجز.",
+   "usage": "تخطيط.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "It's not worth arguing over such a small amount.",
+   "ar": "مش مستاهل نتخانق على مبلغ صغير كده.",
+   "ipa": "/ɪts nɑt wɜrθ ˈɑrgyuɪŋ ˈoʊvər sʌtʃ ə smɔl əˈmaʊnt/",
+   "pron": "arguing فيها /ɑr/.",
+   "grammar": "worth + فعل + ing.",
+   "usage": "تسوية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I'll transfer the rest at the end of the week.",
+   "ar": "هحول الباقي آخر الأسبوع.",
+   "ipa": "/aɪl ˈtrænsfɜr ðə rɛst ət ði ɛnd əv ðə wik/",
+   "pron": "transfer التشديد على trans.",
+   "grammar": "at the end of + وقت.",
+   "usage": "دفع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Could you explain what this charge is for?",
+   "ar": "ممكن تشرحلي الخصم ده على إيه؟",
+   "ipa": "/kʊd ju ɪkˈspleɪn wʌt ðɪs tʃɑrdʒ ɪz fɔr/",
+   "pron": "charge فيها /tʃ/.",
+   "grammar": "what ... for = على إيه.",
+   "usage": "مراجعة فاتورة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I was under the impression it was free.",
+   "ar": "كان في بالي إنه مجاني.",
+   "ipa": "/aɪ wəz ˈʌndər ði ɪmˈprɛʃən ɪt wəz fri/",
+   "pron": "impression التشديد على pres.",
+   "grammar": "be under the impression.",
+   "usage": "اعتراض.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "We've gone over the numbers and they don't add up.",
+   "ar": "راجعنا الأرقام وهي مش مظبوطة.",
+   "ipa": "/wiv gɔn ˈoʊvər ðə ˈnʌmbərz ənd ðeɪ doʊnt æd ʌp/",
+   "pron": "numbers فيها /nʌm/.",
+   "grammar": "add up = تطلع مظبوطة.",
+   "usage": "مراجعة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "It's cheaper in the long run to buy properly.",
+   "ar": "أرخص على المدى الطويل تشتري حاجة نضيفة.",
+   "ipa": "/ɪts ˈtʃipər ɪn ðə lɔŋ rʌn tə baɪ ˈprɑpərli/",
+   "pron": "properly التشديد على prop.",
+   "grammar": "in the long run تعبير.",
+   "usage": "نصيحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I'd like to spread the payments over six months.",
+   "ar": "عايز أقسم الدفع على ست شهور.",
+   "ipa": "/aɪd laɪk tə sprɛd ðə ˈpeɪmənts ˈoʊvər sɪks mʌnθs/",
+   "pron": "spread فيها /sprɛd/.",
+   "grammar": "over + مدة.",
+   "usage": "اتفاق دفع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Do you think that's a fair price?",
+   "ar": "شايف ده سعر عادل؟",
+   "ipa": "/du ju θɪŋk ðæts ə fɛr praɪs/",
+   "pron": "fair فيها /fɛr/.",
+   "grammar": "Do you think + جملة.",
+   "usage": "رأي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "I'd rather walk away than pay that much.",
+   "ar": "أفضل أمشي بدل ما أدفع الرقم ده.",
+   "ipa": "/aɪd ˈræðər wɔk əˈweɪ ðæn peɪ ðæt mʌtʃ/",
+   "pron": "walk فيها /wɔk/.",
+   "grammar": "rather ... than.",
+   "usage": "تفاوض.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "The exchange rate made everything more expensive.",
+   "ar": "سعر الصرف خلّى كل حاجة أغلى.",
+   "ipa": "/ði ɪksˈtʃeɪndʒ reɪt meɪd ˈɛvriθɪŋ mɔr ɪkˈspɛnsɪv/",
+   "pron": "exchange التشديد على change.",
+   "grammar": "make + مفعول + صفة.",
+   "usage": "بعد السفر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I've paid off the smaller debt first.",
+   "ar": "سددت الدين الأصغر الأول.",
+   "ipa": "/aɪv peɪd ɔf ðə ˈsmɔlər dɛt fɜrst/",
+   "pron": "debt فيها b صامتة.",
+   "grammar": "pay off = يسدد.",
+   "usage": "خطة سداد.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Could we agree to revisit the price next year?",
+   "ar": "ينفع نتفق نراجع السعر السنة الجاية؟",
+   "ipa": "/kʊd wi əˈgri tə riˈvɪzɪt ðə praɪs nɛkst yɪr/",
+   "pron": "revisit التشديد على vis.",
+   "grammar": "agree to + مصدر.",
+   "usage": "عقد طويل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "It's a small amount, but it adds up over a year.",
+   "ar": "مبلغ صغير، بس بيتراكم على مدار سنة.",
+   "ipa": "/ɪts ə smɔl əˈmaʊnt bʌt ɪt ædz ʌp ˈoʊvər ə yɪr/",
+   "pron": "amount فيها /maʊnt/.",
+   "grammar": "but للاستدراك.",
+   "usage": "تحليل مصاريف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I'd rather keep some savings untouched.",
+   "ar": "أفضل أسيب جزء من المدخرات ما ألمسهوش.",
+   "ipa": "/aɪd ˈræðər kip sʌm ˈseɪvɪŋz ʌnˈtʌtʃt/",
+   "pron": "untouched التشديد على touched.",
+   "grammar": "keep + مفعول + صفة.",
+   "usage": "تخطيط.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Have you got the receipt for that payment?",
+   "ar": "عندك إيصال الدفعة دي؟",
+   "ipa": "/hæv ju gɑt ðə rɪˈsit fər ðæt ˈpeɪmənt/",
+   "pron": "receipt فيها p صامتة.",
+   "grammar": "for + اسم.",
+   "usage": "توثيق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "We should have checked the fees before signing.",
+   "ar": "كان لازم نتأكد من المصاريف قبل التوقيع.",
+   "ipa": "/wi ʃʊd hæv tʃɛkt ðə fiz bɪˈfɔr ˈsaɪnɪŋ/",
+   "pron": "fees فيها /fi/.",
+   "grammar": "should have + p.p.",
+   "usage": "درس.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "It's worth keeping a record of everything you spend.",
+   "ar": "يستاهل تسجل كل حاجة بتصرفها.",
+   "ipa": "/ɪts wɜrθ ˈkipɪŋ ə ˈrɛkərd əv ˈɛvriθɪŋ ju spɛnd/",
+   "pron": "record التشديد على rec.",
+   "grammar": "worth + فعل + ing.",
+   "usage": "نصيحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "I'll check whether we can get a discount for paying early.",
+   "ar": "هشوف لو ينفع ناخد خصم على الدفع المبكر.",
+   "ipa": "/aɪl tʃɛk ˈwɛðər wi kæn gɛt ə ˈdɪskaʊnt fər ˈpeɪɪŋ ˈɜrli/",
+   "pron": "discount التشديد على dis.",
+   "grammar": "whether + جملة.",
+   "usage": "توفير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thanks for being flexible about the timing.",
+   "ar": "شكراً إنك كنت مرن في التوقيت.",
+   "ipa": "/θæŋks fər ˈbiɪŋ ˈflɛksəbəl əˈbaʊt ðə ˈtaɪmɪŋ/",
+   "pron": "flexible التشديد على flex.",
+   "grammar": "about + موضوع.",
+   "usage": "بعد اتفاق.",
+   "level": "B2"
+  }
+ ]
+}

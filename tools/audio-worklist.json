@@ -21198,5 +21198,405 @@
   "id": "feelings-162",
   "topic": "feelings",
   "text": "Let's give it a few days before we decide."
+ },
+ {
+  "id": "money-140",
+  "topic": "money",
+  "text": "I'd rather save a bit each month than borrow later."
+ },
+ {
+  "id": "money-141",
+  "topic": "money",
+  "text": "Could you break that down for me?"
+ },
+ {
+  "id": "money-142",
+  "topic": "money",
+  "text": "I'd rather overpay a little than risk a late fee."
+ },
+ {
+  "id": "money-143",
+  "topic": "money",
+  "text": "The bills have gone up more than my salary."
+ },
+ {
+  "id": "money-144",
+  "topic": "money",
+  "text": "I've been putting off sorting out my savings."
+ },
+ {
+  "id": "money-145",
+  "topic": "money",
+  "text": "We should set a budget before we book anything."
+ },
+ {
+  "id": "money-146",
+  "topic": "money",
+  "text": "It works out cheaper if we pay in advance."
+ },
+ {
+  "id": "money-147",
+  "topic": "money",
+  "text": "I can't afford to lose that much in one go."
+ },
+ {
+  "id": "money-148",
+  "topic": "money",
+  "text": "Have you looked into whether it's tax deductible?"
+ },
+ {
+  "id": "money-149",
+  "topic": "money",
+  "text": "I'd rather not commit to a long contract."
+ },
+ {
+  "id": "money-150",
+  "topic": "money",
+  "text": "The price includes everything except delivery."
+ },
+ {
+  "id": "money-151",
+  "topic": "money",
+  "text": "Could we agree on a figure that suits both of us?"
+ },
+ {
+  "id": "money-152",
+  "topic": "money",
+  "text": "I'd rather be upfront about what I can pay."
+ },
+ {
+  "id": "money-153",
+  "topic": "money",
+  "text": "It's worth comparing a few offers before deciding."
+ },
+ {
+  "id": "money-154",
+  "topic": "money",
+  "text": "The interest adds up faster than you'd think."
+ },
+ {
+  "id": "money-155",
+  "topic": "money",
+  "text": "I've cancelled the subscription to save money."
+ },
+ {
+  "id": "money-156",
+  "topic": "money",
+  "text": "Put the agreement in an email so we both have it."
+ },
+ {
+  "id": "money-157",
+  "topic": "money",
+  "text": "I'd rather pay a little more for better quality."
+ },
+ {
+  "id": "money-158",
+  "topic": "money",
+  "text": "The deposit is refundable if you cancel in time."
+ },
+ {
+  "id": "money-159",
+  "topic": "money",
+  "text": "I've set aside a bit for emergencies."
+ },
+ {
+  "id": "money-160",
+  "topic": "money",
+  "text": "It's not worth arguing over such a small amount."
+ },
+ {
+  "id": "money-161",
+  "topic": "money",
+  "text": "I'll transfer the rest at the end of the week."
+ },
+ {
+  "id": "money-162",
+  "topic": "money",
+  "text": "Could you explain what this charge is for?"
+ },
+ {
+  "id": "money-163",
+  "topic": "money",
+  "text": "I was under the impression it was free."
+ },
+ {
+  "id": "money-164",
+  "topic": "money",
+  "text": "We've gone over the numbers and they don't add up."
+ },
+ {
+  "id": "money-165",
+  "topic": "money",
+  "text": "It's cheaper in the long run to buy properly."
+ },
+ {
+  "id": "money-166",
+  "topic": "money",
+  "text": "I'd like to spread the payments over six months."
+ },
+ {
+  "id": "money-167",
+  "topic": "money",
+  "text": "Do you think that's a fair price?"
+ },
+ {
+  "id": "money-168",
+  "topic": "money",
+  "text": "I'd rather walk away than pay that much."
+ },
+ {
+  "id": "money-169",
+  "topic": "money",
+  "text": "The exchange rate made everything more expensive."
+ },
+ {
+  "id": "money-170",
+  "topic": "money",
+  "text": "I've paid off the smaller debt first."
+ },
+ {
+  "id": "money-171",
+  "topic": "money",
+  "text": "Could we agree to revisit the price next year?"
+ },
+ {
+  "id": "money-172",
+  "topic": "money",
+  "text": "It's a small amount, but it adds up over a year."
+ },
+ {
+  "id": "money-173",
+  "topic": "money",
+  "text": "I'd rather keep some savings untouched."
+ },
+ {
+  "id": "money-174",
+  "topic": "money",
+  "text": "Have you got the receipt for that payment?"
+ },
+ {
+  "id": "money-175",
+  "topic": "money",
+  "text": "We should have checked the fees before signing."
+ },
+ {
+  "id": "money-176",
+  "topic": "money",
+  "text": "It's worth keeping a record of everything you spend."
+ },
+ {
+  "id": "money-177",
+  "topic": "money",
+  "text": "I'll check whether we can get a discount for paying early."
+ },
+ {
+  "id": "money-178",
+  "topic": "money",
+  "text": "Thanks for being flexible about the timing."
+ },
+ {
+  "id": "housing-153",
+  "topic": "housing",
+  "text": "I'd rather rent somewhere furnished to start with."
+ },
+ {
+  "id": "housing-154",
+  "topic": "housing",
+  "text": "The landlord agreed to fix it before we move in."
+ },
+ {
+  "id": "housing-155",
+  "topic": "housing",
+  "text": "Have you read the contract properly?"
+ },
+ {
+  "id": "housing-156",
+  "topic": "housing",
+  "text": "We should have taken photos before we moved in."
+ },
+ {
+  "id": "housing-157",
+  "topic": "housing",
+  "text": "It's worth checking the water pressure before signing."
+ },
+ {
+  "id": "housing-158",
+  "topic": "housing",
+  "text": "The rent goes up every year, doesn't it?"
+ },
+ {
+  "id": "housing-159",
+  "topic": "housing",
+  "text": "I'd like to give notice at the end of the month."
+ },
+ {
+  "id": "housing-160",
+  "topic": "housing",
+  "text": "Could we agree on how the deposit is returned?"
+ },
+ {
+  "id": "housing-161",
+  "topic": "housing",
+  "text": "The neighbours have been much quieter since then."
+ },
+ {
+  "id": "housing-162",
+  "topic": "housing",
+  "text": "It's a bit further out, but the area is nicer."
+ },
+ {
+  "id": "housing-163",
+  "topic": "housing",
+  "text": "I'd rather not sign anything until I've seen it again."
+ },
+ {
+  "id": "housing-164",
+  "topic": "housing",
+  "text": "The heating costs more than we budgeted for."
+ },
+ {
+  "id": "housing-165",
+  "topic": "housing",
+  "text": "Could you ask the agent to send the details in writing?"
+ },
+ {
+  "id": "housing-166",
+  "topic": "housing",
+  "text": "We've been here two years and never had a problem."
+ },
+ {
+  "id": "housing-167",
+  "topic": "housing",
+  "text": "The flat is smaller than it looked in the photos."
+ },
+ {
+  "id": "housing-168",
+  "topic": "housing",
+  "text": "I'd rather pay a bit more and live closer to work."
+ },
+ {
+  "id": "housing-169",
+  "topic": "housing",
+  "text": "Would you mind if I painted the walls?"
+ },
+ {
+  "id": "housing-170",
+  "topic": "housing",
+  "text": "The building work next door starts at seven."
+ },
+ {
+  "id": "housing-171",
+  "topic": "housing",
+  "text": "It's worth asking whether the bills are included."
+ },
+ {
+  "id": "housing-172",
+  "topic": "housing",
+  "text": "We had to replace the lock at our own expense."
+ },
+ {
+  "id": "housing-173",
+  "topic": "housing",
+  "text": "The landlord kept part of the deposit for repairs."
+ },
+ {
+  "id": "housing-174",
+  "topic": "housing",
+  "text": "Could you confirm the moving-in date?"
+ },
+ {
+  "id": "housing-175",
+  "topic": "housing",
+  "text": "I'd rather have a written agreement than a verbal one."
+ },
+ {
+  "id": "housing-176",
+  "topic": "housing",
+  "text": "The water pressure drops when everyone showers."
+ },
+ {
+  "id": "housing-177",
+  "topic": "housing",
+  "text": "We're thinking of moving somewhere with a garden."
+ },
+ {
+  "id": "housing-178",
+  "topic": "housing",
+  "text": "Is it possible to pay the rent by transfer?"
+ },
+ {
+  "id": "housing-179",
+  "topic": "housing",
+  "text": "The agent promised to sort it out but never did."
+ },
+ {
+  "id": "housing-180",
+  "topic": "housing",
+  "text": "It's the quietest flat we've seen so far."
+ },
+ {
+  "id": "housing-181",
+  "topic": "housing",
+  "text": "I'd like to know who is responsible for the garden."
+ },
+ {
+  "id": "housing-182",
+  "topic": "housing",
+  "text": "We should have asked about the parking before we signed."
+ },
+ {
+  "id": "housing-183",
+  "topic": "housing",
+  "text": "The contract says we need to give a month's notice."
+ },
+ {
+  "id": "housing-184",
+  "topic": "housing",
+  "text": "Would it be alright to move in a week earlier?"
+ },
+ {
+  "id": "housing-185",
+  "topic": "housing",
+  "text": "There's a leak in the ceiling when it rains."
+ },
+ {
+  "id": "housing-186",
+  "topic": "housing",
+  "text": "It's worth paying a little extra for a safer area."
+ },
+ {
+  "id": "housing-187",
+  "topic": "housing",
+  "text": "I've asked the landlord to return the deposit."
+ },
+ {
+  "id": "housing-188",
+  "topic": "housing",
+  "text": "We ended up staying because the area suited us."
+ },
+ {
+  "id": "housing-189",
+  "topic": "housing",
+  "text": "Could you recommend a reliable mover?"
+ },
+ {
+  "id": "housing-190",
+  "topic": "housing",
+  "text": "The flat needs a bit of work before it's ready."
+ },
+ {
+  "id": "housing-191",
+  "topic": "housing",
+  "text": "I'd rather share with someone I already know."
+ },
+ {
+  "id": "housing-192",
+  "topic": "housing",
+  "text": "Thanks for being so helpful during the move."
+ },
+ {
+  "id": "money-179",
+  "topic": "money",
+  "text": "Thanks for being flexible about the timing."
  }
 ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4240,
+  "total": 4320,
   "topics": [
     {
       "id": "greetings",
@@ -105,11 +105,12 @@
       "titleEn": "Money and banking",
       "icon": "🏦",
       "file": "data/money.json",
-      "count": 139,
+      "count": 179,
       "levels": {
         "A1": 40,
         "A2": 40,
-        "B1": 59
+        "B1": 59,
+        "B2": 40
       }
     },
     {
@@ -254,11 +255,12 @@
       "titleEn": "Housing and renting",
       "icon": "🏠",
       "file": "data/housing.json",
-      "count": 152,
+      "count": 192,
       "levels": {
         "A2": 56,
         "A1": 40,
-        "B1": 56
+        "B1": 56,
+        "B2": 40
       }
     },
     {
