@@ -1,0 +1,407 @@
+{
+ "topic": "hotel",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Could you hold the room until I arrive this evening?",
+   "ar": "ممكن تحفظولي الأوضة لحد ما أوصل بالليل؟",
+   "ipa": "/kʊd ju hoʊld ðə rum ənˈtɪl aɪ əˈraɪv ðɪs ˈivnɪŋ/",
+   "pron": "hold فيها /oʊ/.",
+   "grammar": "until + جملة.",
+   "usage": "في الحجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "I booked a twin room, but this one has a double bed.",
+   "ar": "حجزت أوضة بسريرين، بس دي فيها سرير كبير.",
+   "ipa": "/aɪ bʊkt ə twɪn rum bʌt ðɪs wʌn hæz ə ˈdʌbəl bɛd/",
+   "pron": "twin فيها /tw/.",
+   "grammar": "but للتناقض.",
+   "usage": "عند الاستقبال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Would it be possible to have breakfast in the room?",
+   "ar": "ينفع الفطار يبقى في الأوضة؟",
+   "ipa": "/wʊd ɪt bi ˈpɑsəbəl tə hæv ˈbrɛkfəst ɪn ðə rum/",
+   "pron": "breakfast التشديد على break.",
+   "grammar": "Would it be possible to + مصدر.",
+   "usage": "طلب خدمة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "The key card stopped working this morning.",
+   "ar": "الكارت وقف شغال الصبح.",
+   "ipa": "/ðə ki kɑrd stɑpt ˈwɜrkɪŋ ðɪs ˈmɔrnɪŋ/",
+   "pron": "key فيها /i/ طويلة.",
+   "grammar": "stop + ing = يوقف.",
+   "usage": "مشكلة الكارت.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Could someone bring up an iron and a board?",
+   "ar": "ممكن حد يطلع مكواة وطاولة كوي؟",
+   "ipa": "/kʊd ˈsʌmwʌn brɪŋ ʌp ən ˈaɪərn ænd ə bɔrd/",
+   "pron": "iron فيها /aɪərn/.",
+   "grammar": "bring up = يطلع حاجة.",
+   "usage": "طلب من الاستقبال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I'd like to extend my stay by one night.",
+   "ar": "عايز أمدد إقامتي ليلة زيادة.",
+   "ipa": "/aɪd laɪk tə ɪkˈstɛnd maɪ steɪ baɪ wʌn naɪt/",
+   "pron": "extend التشديد على tend.",
+   "grammar": "extend by + مدة.",
+   "usage": "تمديد الحجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Is the deposit refunded at checkout?",
+   "ar": "التأمين بيرجع عند الخروج؟",
+   "ipa": "/ɪz ðə dɪˈpɑzɪt rɪˈfʌndɪd ət ˈtʃɛkaʊt/",
+   "pron": "deposit التشديد على pos.",
+   "grammar": "passive في المضارع.",
+   "usage": "سؤال عن الدفع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Could you arrange a wake-up call for half past five?",
+   "ar": "ممكن ترتبوا مكالمة صحية خمسة ونص؟",
+   "ipa": "/kʊd ju əˈreɪndʒ ə ˈweɪkʌp kɔl fər hæf pæst faɪv/",
+   "pron": "arrange التشديد على range.",
+   "grammar": "arrange + مفعول.",
+   "usage": "قبل سفر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "The shower drain is blocked and the floor is wet.",
+   "ar": "بلاعة الدش مسدودة والأرضية غرقانة.",
+   "ipa": "/ðə ˈʃaʊər dreɪn ɪz blɑkt ænd ðə flɔr ɪz wɛt/",
+   "pron": "shower فيها /ʃaʊ/.",
+   "grammar": "is + صفة للوصف.",
+   "usage": "شكوى صيانة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I asked for a quiet room away from the street.",
+   "ar": "طلبت أوضة هادية بعيدة عن الشارع.",
+   "ipa": "/aɪ æskt fər ə kwaɪət rum əˈweɪ frəm ðə strit/",
+   "pron": "quiet فيها /kwaɪ/.",
+   "grammar": "away from = بعيد عن.",
+   "usage": "عند الحجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Could you keep my bags until four this afternoon?",
+   "ar": "ممكن تحفظولي الشنط لحد أربعة بعد الضهر؟",
+   "ipa": "/kʊd ju kip maɪ bægz ənˈtɪl fɔr ðɪs ˈæftərnun/",
+   "pron": "bags آخرها /gz/.",
+   "grammar": "keep + مفعول + until.",
+   "usage": "بعد الخروج.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Is there a shuttle that goes to the exhibition centre?",
+   "ar": "في باص بيروح مركز المعارض؟",
+   "ipa": "/ɪz ðɛr ə ˈʃʌtəl ðæt goʊz tə ði ˌɛksɪˈbɪʃən ˈsɛntər/",
+   "pron": "shuttle فيها /ʃʌt/.",
+   "grammar": "that + جملة وصفية.",
+   "usage": "سؤال عن المواصلات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "The room next door had a party until two in the morning.",
+   "ar": "الأوضة اللي جنبي عملوا حفلة لحد اتنين الصبح.",
+   "ipa": "/ðə rum nɛkst dɔr hæd ə ˈpɑrti ənˈtɪl tu ɪn ðə ˈmɔrnɪŋ/",
+   "pron": "party التشديد على par.",
+   "grammar": "until + وقت.",
+   "usage": "شكوى ضوضاء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Could I get a receipt with the company name on it?",
+   "ar": "ممكن فاتورة مكتوب عليها اسم الشركة؟",
+   "ipa": "/kʊd aɪ gɛt ə rɪˈsit wɪð ðə ˈkʌmpəni neɪm ɑn ɪt/",
+   "pron": "receipt الـ p ساكتة.",
+   "grammar": "with + اسم للوصف.",
+   "usage": "للمصاريف.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I left a jacket in the wardrobe when I checked out.",
+   "ar": "سيبت جاكيت في الدولاب وأنا بخروج.",
+   "ipa": "/aɪ lɛft ə ˈdʒækɪt ɪn ðə ˈwɔrdroʊb wɛn aɪ tʃɛkt aʊt/",
+   "pron": "wardrobe التشديد على war.",
+   "grammar": "past simple + when.",
+   "usage": "لما تنسى حاجة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Does the rate include taxes and service?",
+   "ar": "السعر شامل الضرايب والخدمة؟",
+   "ipa": "/dʌz ðə reɪt ɪnˈklud tæksɪz ænd ˈsɜrvɪs/",
+   "pron": "taxes آخرها /ɪz/.",
+   "grammar": "include + اسم.",
+   "usage": "سؤال عن السعر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Could you send housekeeping to change the towels?",
+   "ar": "ممكن تبعتوا التنظيف يغيروا الفوط؟",
+   "ipa": "/kʊd ju sɛnd ˈhaʊskipɪŋ tə tʃeɪndʒ ðə ˈtaʊəlz/",
+   "pron": "housekeeping التشديد على house.",
+   "grammar": "send someone to + مصدر.",
+   "usage": "طلب خدمة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I'd prefer a room on a higher floor if possible.",
+   "ar": "أفضل أوضة في دور أعلى لو ينفع.",
+   "ipa": "/aɪd prɪˈfɜr ə rum ɑn ə ˈhaɪər flɔr ɪf ˈpɑsəbəl/",
+   "pron": "prefer التشديد على fer.",
+   "grammar": "prefer + اسم.",
+   "usage": "عند الحجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "We need an extra bed for our daughter.",
+   "ar": "محتاجين سرير زيادة لبنتي.",
+   "ipa": "/wi nid ən ˈɛkstrə bɛd fər ˈaʊər ˈdɔtər/",
+   "pron": "daughter الـ gh ساكتة.",
+   "grammar": "need + اسم.",
+   "usage": "عيلة في الفندق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Is the pool open in the evening?",
+   "ar": "البسين فاتح بالليل؟",
+   "ipa": "/ɪz ðə pul ˈoʊpən ɪn ði ˈivnɪŋ/",
+   "pron": "pool فيها /u/ طويلة.",
+   "grammar": "Is + اسم + صفة.",
+   "usage": "سؤال عن المرافق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Could you tell me where the nearest pharmacy is?",
+   "ar": "ممكن تقولي أقرب صيدلية فين؟",
+   "ipa": "/kʊd ju tɛl mi wɛr ðə ˈnɪrɪst ˈfɑrməsi ɪz/",
+   "pron": "nearest التشديد على near.",
+   "grammar": "where + جملة في السؤال غير المباشر.",
+   "usage": "في الاستقبال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "The air conditioning is too noisy to sleep with.",
+   "ar": "التكييف صوته عالي ومش قادر أنام.",
+   "ipa": "/ði ɛr kənˈdɪʃənɪŋ ɪz tu ˈnɔɪzi tə slip wɪð/",
+   "pron": "noisy فيها /nɔɪ/.",
+   "grammar": "too + صفة + to.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I'd like to settle the bill in cash, if that's fine.",
+   "ar": "عايز أدفع الحساب كاش، لو تمام.",
+   "ipa": "/aɪd laɪk tə ˈsɛtəl ðə bɪl ɪn kæʃ ɪf ðæts faɪn/",
+   "pron": "cash فيها /æ/.",
+   "grammar": "if that's fine تعبير مؤدب.",
+   "usage": "عند الخروج.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Could we have two separate invoices?",
+   "ar": "ممكن فاتورتين منفصلين؟",
+   "ipa": "/kʊd wi hæv tu ˈsɛpərət ˈɪnvɔɪsɪz/",
+   "pron": "invoices التشديد على in.",
+   "grammar": "two + جمع.",
+   "usage": "مصاريف شركة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "The lift was out of order for two hours yesterday.",
+   "ar": "الأسانسير كان عطلان ساعتين امبارح.",
+   "ipa": "/ðə lɪft wəz aʊt əv ˈɔrdər fər tu ˈaʊərz ˈjɛstərdeɪ/",
+   "pron": "lift فيها /ɪ/.",
+   "grammar": "be out of order = يكون عطلان.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Is late checkout available on Sundays?",
+   "ar": "الخروج المتأخر متاح يوم الأحد؟",
+   "ipa": "/ɪz leɪt ˈtʃɛkaʊt əˈveɪləbəl ɑn ˈsʌndeɪz/",
+   "pron": "available التشديد على vai.",
+   "grammar": "on + يوم للأيام.",
+   "usage": "سؤال عند الحجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Could you store my luggage after I check out?",
+   "ar": "ممكن تخزنوا شنطي بعد ما أخرج؟",
+   "ipa": "/kʊd ju stɔr maɪ ˈlʌgɪdʒ ˈæftər aɪ tʃɛk aʊt/",
+   "pron": "store فيها /ɔr/.",
+   "grammar": "after + جملة.",
+   "usage": "قبل رحلة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I think the minibar charge is wrong.",
+   "ar": "أعتقد حساب الميني بار غلط.",
+   "ipa": "/aɪ θɪŋk ðə ˈmɪnibɑr tʃɑrdʒ ɪz rɔŋ/",
+   "pron": "charge فيها /tʃ/.",
+   "grammar": "I think + جملة.",
+   "usage": "مراجعة الفاتورة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "The room hasn't been cleaned yet.",
+   "ar": "الأوضة ما اتنضفتش لسه.",
+   "ipa": "/ðə rum ˈhæzənt bɪn klind yɛt/",
+   "pron": "cleaned آخرها /nd/.",
+   "grammar": "present perfect passive + yet.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Could you recommend a place for dinner nearby?",
+   "ar": "ممكن ترشحوا مكان للعشا قريب؟",
+   "ipa": "/kʊd ju ˌrɛkəˈmɛnd ə pleɪs fər ˈdɪnər nɪrˈbaɪ/",
+   "pron": "dinner التشديد على din.",
+   "grammar": "recommend + اسم.",
+   "usage": "في الاستقبال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Our flight is early, so we'll skip breakfast.",
+   "ar": "رحلتنا بدري، فهنسيب الفطار.",
+   "ipa": "/ˈaʊər flaɪt ɪz ˈɜrli soʊ wɪl skɪp ˈbrɛkfəst/",
+   "pron": "skip فيها /ɪ/.",
+   "grammar": "so + نتيجة.",
+   "usage": "قبل السفر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Is there a luggage room on the ground floor?",
+   "ar": "في غرفة شنط في الدور الأرضي؟",
+   "ipa": "/ɪz ðɛr ə ˈlʌgɪdʒ rum ɑn ðə graʊnd flɔr/",
+   "pron": "ground فيها /graʊnd/.",
+   "grammar": "on the ground floor.",
+   "usage": "سؤال عن المكان.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "The safe in my room doesn't open.",
+   "ar": "الخزنة اللي في أوضتي مش بتفتح.",
+   "ipa": "/ðə seɪf ɪn maɪ rum ˈdʌzənt ˈoʊpən/",
+   "pron": "safe فيها /eɪ/.",
+   "grammar": "doesn't + مصدر للنفي.",
+   "usage": "مشكلة في الأوضة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Could I have a room facing the garden?",
+   "ar": "ينفع أوضة على الجنينة؟",
+   "ipa": "/kʊd aɪ hæv ə rum ˈfeɪsɪŋ ðə ˈgɑrdən/",
+   "pron": "facing فيها /feɪ/.",
+   "grammar": "facing = على وش.",
+   "usage": "عند الحجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I'd like to leave a message for the guest in room twelve.",
+   "ar": "عايز أسيب رسالة للنزيل في أوضة اتناشر.",
+   "ipa": "/aɪd laɪk tə liv ə ˈmɛsɪdʒ fər ðə gɛst ɪn rum twɛlv/",
+   "pron": "message التشديد على mes.",
+   "grammar": "leave a message for + شخص.",
+   "usage": "في الاستقبال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Was the room cleaned before we arrived?",
+   "ar": "الأوضة كانت اتنضفت قبل ما نوصل؟",
+   "ipa": "/wəz ðə rum klind bɪˈfɔr wi əˈraɪvd/",
+   "pron": "arrived آخرها /vd/.",
+   "grammar": "past passive في السؤال.",
+   "usage": "عند الوصول.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Could you check why the hot water is off?",
+   "ar": "ممكن تتأكدوا ليه المية السخنة مقطوعة؟",
+   "ipa": "/kʊd ju tʃɛk waɪ ðə hɑt ˈwɔtər ɪz ɔf/",
+   "pron": "hot فيها /ɑ/.",
+   "grammar": "why + جملة في السؤال غير المباشر.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "We'd like a cot for the baby, please.",
+   "ar": "عايزين سرير صغير للبيبي، لو سمحت.",
+   "ipa": "/wid laɪk ə kɑt fər ðə ˈbeɪbi pliz/",
+   "pron": "cot فيها /ɑ/.",
+   "grammar": "a + اسم في الطلب.",
+   "usage": "عيلة في الفندق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Is breakfast served until ten at weekends?",
+   "ar": "الفطار لحد عشرة في الويك إند؟",
+   "ipa": "/ɪz ˈbrɛkfəst sɜrvd ənˈtɪl tɛn ət ˈwikɛndz/",
+   "pron": "served آخرها /vd/.",
+   "grammar": "passive في السؤال.",
+   "usage": "سؤال عن المواعيد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thanks for sorting out the room so quickly.",
+   "ar": "شكراً إنكم ظبطوا الأوضة بسرعة كده.",
+   "ipa": "/θæŋks fər ˈsɔrtɪŋ aʊt ðə rum soʊ kwɪkli/",
+   "pron": "sorting فيها /sɔrt/.",
+   "grammar": "thank for + ing.",
+   "usage": "بعد حل مشكلة.",
+   "level": "B1"
+  }
+ ]
+}

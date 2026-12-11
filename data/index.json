@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 3427,
+  "total": 3507,
   "topics": [
     {
       "id": "greetings",
@@ -35,10 +35,11 @@
       "titleEn": "Polite requests and thanks",
       "icon": "🙏",
       "file": "data/polite.json",
-      "count": 110,
+      "count": 150,
       "levels": {
         "A1": 66,
-        "A2": 44
+        "A2": 44,
+        "B1": 40
       }
     },
     {
@@ -60,11 +61,11 @@
       "titleEn": "Hotel",
       "icon": "🏨",
       "file": "data/hotel.json",
-      "count": 111,
+      "count": 151,
       "levels": {
         "A2": 45,
         "A1": 56,
-        "B1": 10
+        "B1": 50
       }
     },
     {

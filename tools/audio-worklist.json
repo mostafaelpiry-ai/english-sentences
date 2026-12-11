@@ -7425,6 +7425,206 @@
   "text": "Good night."
  },
  {
+  "id": "hotel-112",
+  "topic": "hotel",
+  "text": "Could you hold the room until I arrive this evening?"
+ },
+ {
+  "id": "hotel-113",
+  "topic": "hotel",
+  "text": "I booked a twin room, but this one has a double bed."
+ },
+ {
+  "id": "hotel-114",
+  "topic": "hotel",
+  "text": "Would it be possible to have breakfast in the room?"
+ },
+ {
+  "id": "hotel-115",
+  "topic": "hotel",
+  "text": "The key card stopped working this morning."
+ },
+ {
+  "id": "hotel-116",
+  "topic": "hotel",
+  "text": "Could someone bring up an iron and a board?"
+ },
+ {
+  "id": "hotel-117",
+  "topic": "hotel",
+  "text": "I'd like to extend my stay by one night."
+ },
+ {
+  "id": "hotel-118",
+  "topic": "hotel",
+  "text": "Is the deposit refunded at checkout?"
+ },
+ {
+  "id": "hotel-119",
+  "topic": "hotel",
+  "text": "Could you arrange a wake-up call for half past five?"
+ },
+ {
+  "id": "hotel-120",
+  "topic": "hotel",
+  "text": "The shower drain is blocked and the floor is wet."
+ },
+ {
+  "id": "hotel-121",
+  "topic": "hotel",
+  "text": "I asked for a quiet room away from the street."
+ },
+ {
+  "id": "hotel-122",
+  "topic": "hotel",
+  "text": "Could you keep my bags until four this afternoon?"
+ },
+ {
+  "id": "hotel-123",
+  "topic": "hotel",
+  "text": "Is there a shuttle that goes to the exhibition centre?"
+ },
+ {
+  "id": "hotel-124",
+  "topic": "hotel",
+  "text": "The room next door had a party until two in the morning."
+ },
+ {
+  "id": "hotel-125",
+  "topic": "hotel",
+  "text": "Could I get a receipt with the company name on it?"
+ },
+ {
+  "id": "hotel-126",
+  "topic": "hotel",
+  "text": "I left a jacket in the wardrobe when I checked out."
+ },
+ {
+  "id": "hotel-127",
+  "topic": "hotel",
+  "text": "Does the rate include taxes and service?"
+ },
+ {
+  "id": "hotel-128",
+  "topic": "hotel",
+  "text": "Could you send housekeeping to change the towels?"
+ },
+ {
+  "id": "hotel-129",
+  "topic": "hotel",
+  "text": "I'd prefer a room on a higher floor if possible."
+ },
+ {
+  "id": "hotel-130",
+  "topic": "hotel",
+  "text": "We need an extra bed for our daughter."
+ },
+ {
+  "id": "hotel-131",
+  "topic": "hotel",
+  "text": "Is the pool open in the evening?"
+ },
+ {
+  "id": "hotel-132",
+  "topic": "hotel",
+  "text": "Could you tell me where the nearest pharmacy is?"
+ },
+ {
+  "id": "hotel-133",
+  "topic": "hotel",
+  "text": "The air conditioning is too noisy to sleep with."
+ },
+ {
+  "id": "hotel-134",
+  "topic": "hotel",
+  "text": "I'd like to settle the bill in cash, if that's fine."
+ },
+ {
+  "id": "hotel-135",
+  "topic": "hotel",
+  "text": "Could we have two separate invoices?"
+ },
+ {
+  "id": "hotel-136",
+  "topic": "hotel",
+  "text": "The lift was out of order for two hours yesterday."
+ },
+ {
+  "id": "hotel-137",
+  "topic": "hotel",
+  "text": "Is late checkout available on Sundays?"
+ },
+ {
+  "id": "hotel-138",
+  "topic": "hotel",
+  "text": "Could you store my luggage after I check out?"
+ },
+ {
+  "id": "hotel-139",
+  "topic": "hotel",
+  "text": "I think the minibar charge is wrong."
+ },
+ {
+  "id": "hotel-140",
+  "topic": "hotel",
+  "text": "The room hasn't been cleaned yet."
+ },
+ {
+  "id": "hotel-141",
+  "topic": "hotel",
+  "text": "Could you recommend a place for dinner nearby?"
+ },
+ {
+  "id": "hotel-142",
+  "topic": "hotel",
+  "text": "Our flight is early, so we'll skip breakfast."
+ },
+ {
+  "id": "hotel-143",
+  "topic": "hotel",
+  "text": "Is there a luggage room on the ground floor?"
+ },
+ {
+  "id": "hotel-144",
+  "topic": "hotel",
+  "text": "The safe in my room doesn't open."
+ },
+ {
+  "id": "hotel-145",
+  "topic": "hotel",
+  "text": "Could I have a room facing the garden?"
+ },
+ {
+  "id": "hotel-146",
+  "topic": "hotel",
+  "text": "I'd like to leave a message for the guest in room twelve."
+ },
+ {
+  "id": "hotel-147",
+  "topic": "hotel",
+  "text": "Was the room cleaned before we arrived?"
+ },
+ {
+  "id": "hotel-148",
+  "topic": "hotel",
+  "text": "Could you check why the hot water is off?"
+ },
+ {
+  "id": "hotel-149",
+  "topic": "hotel",
+  "text": "We'd like a cot for the baby, please."
+ },
+ {
+  "id": "hotel-150",
+  "topic": "hotel",
+  "text": "Is breakfast served until ten at weekends?"
+ },
+ {
+  "id": "hotel-151",
+  "topic": "hotel",
+  "text": "Thanks for sorting out the room so quickly."
+ },
+ {
   "id": "housing-001",
   "topic": "housing",
   "text": "I am looking for a furnished flat."
@@ -10568,6 +10768,206 @@
   "id": "polite-110",
   "topic": "polite",
   "text": "Good morning, everyone."
+ },
+ {
+  "id": "polite-111",
+  "topic": "polite",
+  "text": "Would you mind giving me a hand with this?"
+ },
+ {
+  "id": "polite-112",
+  "topic": "polite",
+  "text": "I'm sorry to trouble you at this hour."
+ },
+ {
+  "id": "polite-113",
+  "topic": "polite",
+  "text": "Could I possibly borrow your charger for a minute?"
+ },
+ {
+  "id": "polite-114",
+  "topic": "polite",
+  "text": "I'd be grateful if you could keep this between us."
+ },
+ {
+  "id": "polite-115",
+  "topic": "polite",
+  "text": "I'm afraid that won't be possible, sorry."
+ },
+ {
+  "id": "polite-116",
+  "topic": "polite",
+  "text": "Thanks for bearing with me, I know it took a while."
+ },
+ {
+  "id": "polite-117",
+  "topic": "polite",
+  "text": "Would it be alright if I brought a colleague along?"
+ },
+ {
+  "id": "polite-118",
+  "topic": "polite",
+  "text": "Please accept my apologies for the short notice."
+ },
+ {
+  "id": "polite-119",
+  "topic": "polite",
+  "text": "I don't want to put you out, but could you help?"
+ },
+ {
+  "id": "polite-120",
+  "topic": "polite",
+  "text": "If it's not too much trouble, could we meet later?"
+ },
+ {
+  "id": "polite-121",
+  "topic": "polite",
+  "text": "I'm sorry, I didn't mean to interrupt you."
+ },
+ {
+  "id": "polite-122",
+  "topic": "polite",
+  "text": "Would you mind if I opened the window a little?"
+ },
+ {
+  "id": "polite-123",
+  "topic": "polite",
+  "text": "I appreciate you taking the time to explain."
+ },
+ {
+  "id": "polite-124",
+  "topic": "polite",
+  "text": "Could I ask you to speak a little slower, please?"
+ },
+ {
+  "id": "polite-125",
+  "topic": "polite",
+  "text": "I hope you don't take this the wrong way."
+ },
+ {
+  "id": "polite-126",
+  "topic": "polite",
+  "text": "That's very thoughtful of you, thank you."
+ },
+ {
+  "id": "polite-127",
+  "topic": "polite",
+  "text": "I'd rather not go into detail, if that's alright."
+ },
+ {
+  "id": "polite-128",
+  "topic": "polite",
+  "text": "Please don't go to any trouble on my account."
+ },
+ {
+  "id": "polite-129",
+  "topic": "polite",
+  "text": "Could you let me know either way by tomorrow?"
+ },
+ {
+  "id": "polite-130",
+  "topic": "polite",
+  "text": "I'm sorry for keeping you waiting so long."
+ },
+ {
+  "id": "polite-131",
+  "topic": "polite",
+  "text": "Would you be so kind as to send it again?"
+ },
+ {
+  "id": "polite-132",
+  "topic": "polite",
+  "text": "I'd like to apologise for the confusion earlier."
+ },
+ {
+  "id": "polite-133",
+  "topic": "polite",
+  "text": "Thanks for flagging that, I'll look into it."
+ },
+ {
+  "id": "polite-134",
+  "topic": "polite",
+  "text": "Could I trouble you for a glass of water?"
+ },
+ {
+  "id": "polite-135",
+  "topic": "polite",
+  "text": "I'm afraid I have to decline, but thank you."
+ },
+ {
+  "id": "polite-136",
+  "topic": "polite",
+  "text": "Would it bother you if I moved this chair?"
+ },
+ {
+  "id": "polite-137",
+  "topic": "polite",
+  "text": "I owe you an apology for what I said."
+ },
+ {
+  "id": "polite-138",
+  "topic": "polite",
+  "text": "Please make yourself comfortable while you wait."
+ },
+ {
+  "id": "polite-139",
+  "topic": "polite",
+  "text": "I'd be happy to help if you need a hand."
+ },
+ {
+  "id": "polite-140",
+  "topic": "polite",
+  "text": "Sorry to jump in, but I have one quick point."
+ },
+ {
+  "id": "polite-141",
+  "topic": "polite",
+  "text": "Could you do me a small favour tomorrow?"
+ },
+ {
+  "id": "polite-142",
+  "topic": "polite",
+  "text": "Thank you for being so patient with me."
+ },
+ {
+  "id": "polite-143",
+  "topic": "polite",
+  "text": "I'm not sure that's quite right, if I may say so."
+ },
+ {
+  "id": "polite-144",
+  "topic": "polite",
+  "text": "Would you mind terribly if we postponed?"
+ },
+ {
+  "id": "polite-145",
+  "topic": "polite",
+  "text": "Thanks for your understanding, it means a lot."
+ },
+ {
+  "id": "polite-146",
+  "topic": "polite",
+  "text": "May I suggest we take a short break?"
+ },
+ {
+  "id": "polite-147",
+  "topic": "polite",
+  "text": "I'd appreciate it if you could confirm by email."
+ },
+ {
+  "id": "polite-148",
+  "topic": "polite",
+  "text": "Please excuse me for a moment, I'll be right back."
+ },
+ {
+  "id": "polite-149",
+  "topic": "polite",
+  "text": "It's very generous of you to offer."
+ },
+ {
+  "id": "polite-150",
+  "topic": "polite",
+  "text": "Thanks again, I really do appreciate it."
  },
  {
   "id": "restaurant-001",
