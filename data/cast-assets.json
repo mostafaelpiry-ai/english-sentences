@@ -42,11 +42,12 @@
   },
   "nadia": {
     "base": "img/cast/nadia.webp",
-    "w": 363,
-    "h": 863,
+    "w": 832,
+    "h": 1248,
     "src": "image-af17a43e.jpg",
     "mouth": null,
-    "eyes": null
+    "eyes": null,
+    "eyesImg": null
   },
   "adam2": {
     "base": "img/cast/adam2.webp",
