@@ -4253,9 +4253,9 @@ async function renderPractice() {
     ${chNow
       ? `<div class="ch-progress"><span>تحدي النهارده · سؤال ${p.challenge.i + 1} من ${p.challenge.ids.length}</span><span>${p.challenge.right} صح · ${p.challenge.wrong} غلط</span></div>
          <div class="bar gram-bar"><i style="width:${Math.round((p.challenge.i / p.challenge.ids.length) * 100)}%"></i></div>`
-      : `<div class="chips">${modeChip('listen', 'اسمع واختار')}${modeChip('order', 'رتّب الكلمات')}${modeChip('write', 'اكتبها')}${modeChip('cloze', 'فراغ')}</div>
-    <div class="chips"><a class="chip pron-chip" href="#/pron">🎤 تدريب النطق</a><a class="chip pron-chip" href="#/fast">🏃 الكلام السريع</a><a class="chip pron-chip" href="#/place">📊 اعرف مستواك</a></div>
-    <div class="chips">${srcChip('review', 'من المراجعة')}${srcChip('fav', 'من المفضلة')}</div>`}
+      : `<div class="chips wrap">${modeChip('listen', 'اسمع واختار')}${modeChip('order', 'رتّب الكلمات')}${modeChip('write', 'اكتبها')}${modeChip('cloze', 'فراغ')}</div>
+    <div class="chips wrap"><a class="chip pron-chip" href="#/pron">🎤 تدريب النطق</a><a class="chip pron-chip" href="#/fast">🏃 الكلام السريع</a><a class="chip pron-chip" href="#/place">📊 اعرف مستواك</a></div>
+    <div class="chips wrap">${srcChip('review', 'من المراجعة')}${srcChip('fav', 'من المفضلة')}</div>`}
     ${body}
     <div id="practiceResult">${item.result || ''}</div>
     ${feedback}`;

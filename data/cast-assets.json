@@ -1,150 +1,139 @@
 {
- "mia": {
-  "base": "img/cast/mia.webp",
-  "w": 441,
-  "h": 877,
-  "src": "image-247eec72.jpg",
-  "eyes": {
-   "l": [
-    0.0906884353741497,
-    0.10262257696693272
-   ],
-   "r": [
-    0.27668027210884344,
-    0.10145496009122007
-   ],
-   "rx": 0.04527891156462585,
-   "ry": 0.014244925883694413
+  "mia": {
+    "base": "img/cast/mia.webp",
+    "w": 832,
+    "h": 1248,
+    "src": "image-247eec72.jpg",
+    "eyes": null,
+    "eyesImg": null,
+    "mouth": null
   },
-  "eyesImg": "img/cast/mia-eyes.png",
-  "mouth": null
- },
- "leo": {
-  "base": "img/cast/leo.webp",
-  "w": 416,
-  "h": 873,
-  "src": "image-0d6647cb.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "salma": {
-  "base": "img/cast/salma.webp",
-  "w": 493,
-  "h": 851,
-  "src": "image-ac36636c.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "tiago": {
-  "base": "img/cast/tiago.webp",
-  "w": 625,
-  "h": 804,
-  "src": "image-3cb20ef6.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "hazem": {
-  "base": "img/cast/hazem.webp",
-  "w": 401,
-  "h": 874,
-  "src": "image-c8868503.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "nadia": {
-  "base": "img/cast/nadia.webp",
-  "w": 363,
-  "h": 863,
-  "src": "image-af17a43e.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "adam2": {
-  "base": "img/cast/adam2.webp",
-  "w": 483,
-  "h": 848,
-  "src": "image-e1360f79.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "fatma": {
-  "base": "img/cast/fatma.webp",
-  "w": 364,
-  "h": 863,
-  "src": "image-2f344dd8.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "hassan": {
-  "base": "img/cast/hassan.webp",
-  "w": 413,
-  "h": 859,
-  "src": "image-cb8ff7c7.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "laila": {
-  "base": "img/cast/laila.webp",
-  "w": 388,
-  "h": 868,
-  "src": "image-8f7e2e75.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "fares": {
-  "base": "img/cast/fares.webp",
-  "w": 400,
-  "h": 875,
-  "src": "image-b4acbac3.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "nagwa": {
-  "base": "img/cast/nagwa.webp",
-  "w": 402,
-  "h": 870,
-  "src": "image-5a0db8ea.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "tyrese": {
-  "base": "img/cast/tyrese.webp",
-  "w": 401,
-  "h": 877,
-  "src": "image-8062a4e7.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "mei": {
-  "base": "img/cast/mei.webp",
-  "w": 385,
-  "h": 871,
-  "src": "image-e00a7d10.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "rami": {
-  "base": "img/cast/rami.webp",
-  "w": 536,
-  "h": 873,
-  "src": "image-a52b79da.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "zoe": {
-  "base": "img/cast/zoe.webp",
-  "w": 415,
-  "h": 865,
-  "src": "image-5a1d13c3.jpg",
-  "mouth": null,
-  "eyes": null
- },
- "youssef": {
-  "base": "img/cast/youssef.webp",
-  "w": 400,
-  "h": 876,
-  "src": "image-92399733.jpg",
-  "mouth": null,
-  "eyes": null
- }
+  "leo": {
+    "base": "img/cast/leo.webp",
+    "w": 416,
+    "h": 873,
+    "src": "image-0d6647cb.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "salma": {
+    "base": "img/cast/salma.webp",
+    "w": 493,
+    "h": 851,
+    "src": "image-ac36636c.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "tiago": {
+    "base": "img/cast/tiago.webp",
+    "w": 625,
+    "h": 804,
+    "src": "image-3cb20ef6.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "hazem": {
+    "base": "img/cast/hazem.webp",
+    "w": 401,
+    "h": 874,
+    "src": "image-c8868503.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "nadia": {
+    "base": "img/cast/nadia.webp",
+    "w": 363,
+    "h": 863,
+    "src": "image-af17a43e.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "adam2": {
+    "base": "img/cast/adam2.webp",
+    "w": 483,
+    "h": 848,
+    "src": "image-e1360f79.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "fatma": {
+    "base": "img/cast/fatma.webp",
+    "w": 364,
+    "h": 863,
+    "src": "image-2f344dd8.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "hassan": {
+    "base": "img/cast/hassan.webp",
+    "w": 413,
+    "h": 859,
+    "src": "image-cb8ff7c7.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "laila": {
+    "base": "img/cast/laila.webp",
+    "w": 388,
+    "h": 868,
+    "src": "image-8f7e2e75.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "fares": {
+    "base": "img/cast/fares.webp",
+    "w": 400,
+    "h": 875,
+    "src": "image-b4acbac3.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "nagwa": {
+    "base": "img/cast/nagwa.webp",
+    "w": 402,
+    "h": 870,
+    "src": "image-5a0db8ea.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "tyrese": {
+    "base": "img/cast/tyrese.webp",
+    "w": 401,
+    "h": 877,
+    "src": "image-8062a4e7.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "mei": {
+    "base": "img/cast/mei.webp",
+    "w": 385,
+    "h": 871,
+    "src": "image-e00a7d10.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "rami": {
+    "base": "img/cast/rami.webp",
+    "w": 536,
+    "h": 873,
+    "src": "image-a52b79da.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "zoe": {
+    "base": "img/cast/zoe.webp",
+    "w": 415,
+    "h": 865,
+    "src": "image-5a1d13c3.jpg",
+    "mouth": null,
+    "eyes": null
+  },
+  "youssef": {
+    "base": "img/cast/youssef.webp",
+    "w": 400,
+    "h": 876,
+    "src": "image-92399733.jpg",
+    "mouth": null,
+    "eyes": null
+  }
 }
