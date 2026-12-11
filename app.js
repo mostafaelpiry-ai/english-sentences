@@ -4,7 +4,7 @@
 const LS = {
   fav: 'eng6k.fav', learned: 'eng6k.learned', settings: 'eng6k.settings',
   srs: 'eng6k.srs', streak: 'eng6k.streak', interview: 'eng6k.interview',
-  grammar: 'eng6k.grammar', lessons: 'eng6k.lessons', reading: 'eng6k.reading', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge', stats: 'eng6k.stats', goal: 'eng6k.goal', place: 'eng6k.place',
+  grammar: 'eng6k.grammar', lessons: 'eng6k.lessons', reading: 'eng6k.reading', mine: 'eng6k.mine', pron: 'eng6k.pron', errors: 'eng6k.errors', challenge: 'eng6k.challenge', stats: 'eng6k.stats', goal: 'eng6k.goal', place: 'eng6k.place', last: 'eng6k.last',
 };
 
 const state = {
@@ -99,6 +99,8 @@ function loadStorage() {
     if (pr && typeof pr === 'object' && !Array.isArray(pr)) state.pron.progress = pr;
     const gr = JSON.parse(localStorage.getItem(LS.grammar) || '{}');
     if (gr && typeof gr === 'object' && !Array.isArray(gr)) state.gr.progress = gr;
+    const last = localStorage.getItem(LS.last) || '';
+    if (last) state.lastTopic = last;
   } catch (e) { /* ignore corrupt storage */ }
 }
 function saveFav() { localStorage.setItem(LS.fav, JSON.stringify([...state.fav])); }
@@ -557,43 +559,36 @@ function renderHome() {
   const pct = total ? Math.round((learned / total) * 100) : 0;
   main.innerHTML = `
     ${castStage('home', { caption: mascotLine() })}
-    <div class="progress-card">
-      <div class="row"><span>اتعلمت <b id="learnedN">${learned}</b> من <b id="totalN">${total}</b> جملة</span><span id="pctN">${pct}%</span></div>
-      <div class="bar"><i id="barFill" style="width:${pct}%"></i></div>
-      <p class="today-line">النهارده: <b id="dueN">${dueToday()}</b> مراجعة · <b id="newN">${Math.min(newLeft(), state.settings.newPerDay || 10)}</b> جديدة</p>
-      <div class="row streak-row${(state.streak.todayCount || 0) >= (state.streak.goal || 10) ? ' goal-hit' : ''}"><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s4.5 4 4.5 8a4.5 4.5 0 0 1-9 0c0-1.6.6-2.8 1.4-3.8"/><path d="M12 21a5 5 0 0 0 5-5c0-2.4-2-4-3-6"/></svg> <b id="streakN">${state.streak.current || 0}</b> يوم ورا بعض</span><span id="goalTxt">${state.streak.todayCount || 0}/${state.streak.goal || 10} النهارده</span></div>
-      <div class="bar goal-bar"><i id="goalFill" style="width:${goalPct()}%"></i></div>
-      <p class="batch-note">الدفعة الأولى: ${state.index.filter(t => t.id !== 'mine').length} موضوع و${total} جملة، والباقي بيتضاف على دفعات.</p>
-      ${journeyLine()}
+    <a class="btn-primary" href="${continueHash()}">كمّل من آخر جملة</a>
+    <div class="home-chips">
+      <span class="hchip"><b id="streakN">${state.streak.current || 0}</b> يوم</span>
+      <span class="hchip"><b id="goalTxt">${state.streak.todayCount || 0}/${state.streak.goal || 10}</b> النهارده</span>
+      <span class="hchip"><b id="dueN">${dueToday()}</b> مراجعة</span>
     </div>
-    <div class="searchbox">
-      <input id="homeSearch" type="search" inputmode="search" placeholder="دوّر بجملة إنجليزي أو عربي…" aria-label="بحث">
-    </div>
+    <div class="goal-line"><i id="goalFill" style="width:${goalPct()}%"></i></div>
     <h2 class="sec">المواضيع (${visibleTopics().length})</h2>
     <div class="topics" id="topicGrid">${visibleTopics().map(topicCard).join('')}</div>
-    ${mineHomeCard()}
-    ${lessonHomeCard()}
-    ${readingHomeCard()}
-    ${storiesHomeCard()}
-    ${grammarHomeCard()}
-    ${goalHomeCard()}
-    ${chHomeCard()}
-    ${mistakesHomeCard()}
-    <a class="gram-card" href="#/fast/glossary">
-      <span class="gc-icon">🏃</span>
-      <span class="gc-body">
-        <span class="gc-title">الاختصارات والكلام السريع</span>
-        <span class="gc-sub">gonna · wanna · gotta · lemme · didja — وتمرين بالسرعة الطبيعية</span>
-      </span>
-      <span class="gc-arrow">›</span>
-    </a>
+    <h2 class="sec">المزيد</h2>
+    <div class="more-stack">
+      ${mineHomeCard()}
+      ${lessonHomeCard()}
+      ${readingHomeCard()}
+      ${storiesHomeCard()}
+      ${grammarHomeCard()}
+      ${goalHomeCard()}
+      ${chHomeCard()}
+      ${mistakesHomeCard()}
+      <a class="gram-card" href="#/fast/glossary">
+        <span class="gc-icon">🏃</span>
+        <span class="gc-body">
+          <span class="gc-title">الاختصارات والكلام السريع</span>
+          <span class="gc-sub">gonna · wanna · gotta · lemme · didja — وتمرين بالسرعة الطبيعية</span>
+        </span>
+        <span class="gc-arrow">›</span>
+      </a>
+    </div>
     <p class="sticky-note">اضغط على أي موضوع تشوف جمله. علامة ✓ معناها اتعلمتها، والنجمة تحفظها في المفضلة. وفي أي جملة، دوس على الكلمة الإنجليزية اللي مش عارفها يطلعلك معناها ونطقها.</p>
   `;
-  const s = $('#homeSearch');
-  s.addEventListener('input', () => {
-    const q = s.value.trim();
-    if (q.length >= 2) { location.hash = '#/search'; pendingSearch = q; }
-  });
 }
 let pendingSearch = '';
 const TOPIC_ICONS = {
@@ -663,7 +658,7 @@ function renderHomeCounts() {
   if (nn) nn.textContent = Math.min(newLeft(), state.settings.newPerDay || 10);
   const sn = $('#streakN'), gt = $('#goalTxt'), gf = $('#goalFill');
   if (sn) sn.textContent = state.streak.current || 0;
-  if (gt) gt.textContent = `${state.streak.todayCount || 0}/${state.streak.goal || 10} النهارده`;
+  if (gt) gt.textContent = `${state.streak.todayCount || 0}/${state.streak.goal || 10}`;
   if (gf) gf.style.width = goalPct() + '%';
 }
 
@@ -673,6 +668,8 @@ async function renderTopic(id) {
   setTab('');
   const data = state.topics[id] || await loadTopic(id);
   const list = data.sentences.filter(levelMatch);
+  state.lastTopic = id;
+  try { localStorage.setItem(LS.last, id); } catch (e) { /* تخزين ممتلئ */ }
   setHeader(meta.title, `${list.length} جملة · ${learnedIn(id)} اتعلمتها`, true);
   if (!list.length) {
     main.innerHTML = '<div class="empty"><span class="big">🔎</span>مفيش جمل بالمستوى ده في الموضوع ده.</div>';
@@ -3680,6 +3677,14 @@ function castStage(topic, opts) {
   if (!img) return '';
   const cap = o.caption ? `<p class="cast-cap">${o.caption}</p>` : '';
   return `<div class="cast-hero"><div class="cast-stage"><span class="cast-ground" aria-hidden="true"></span>${img}</div>${cap}</div>`;
+}
+/* آخر موضوع فتحه المستخدم، وإلا أول موضوع فيه جمل لسه */
+function continueHash() {
+  const topics = visibleTopics();
+  const ids = topics.map(t => t.id);
+  if (state.lastTopic && ids.includes(state.lastTopic)) return `#/topic/${encodeURIComponent(state.lastTopic)}`;
+  const next = topics.find(t => learnedIn(t.id) < topicVisibleCount(t)) || topics[0];
+  return next ? `#/topic/${encodeURIComponent(next.id)}` : '#/practice';
 }
 let castCompanion = null;
 function companionTopic() {

@@ -857,3 +857,21 @@ body.has-update main{padding-bottom:86px}
   border-radius:50%;background:radial-gradient(50% 50% at 50% 50%,rgba(0,0,0,.6) 0%,rgba(0,0,0,0) 72%);
 }
 .cast-cap{margin:10px 16px 0;font-size:14px;line-height:1.6;color:#A9BBCB;text-align:center}
+
+/* ---------- الرئيسية: زر واحد كبير + صف شيبس ---------- */
+.btn-primary{
+  display:flex;align-items:center;justify-content:center;height:56px;width:100%;
+  border-radius:14px;background:var(--accent);color:#04221a;
+  font-size:var(--t-17);font-weight:800;text-decoration:none;
+  box-shadow:0 4px 0 var(--ledge);margin:2px 0 14px;
+}
+.btn-primary:active{transform:translateY(1px);box-shadow:0 3px 0 var(--ledge)}
+.home-chips{display:flex;gap:8px;overflow-x:auto;margin:0 0 10px;padding-bottom:2px;scrollbar-width:none}
+.home-chips::-webkit-scrollbar{display:none}
+.hchip{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;
+  background:var(--card2);border:1px solid var(--line);border-radius:99px;
+  padding:8px 14px;font-size:var(--t-14);color:var(--muted);white-space:nowrap;
+}
+.hchip b{color:var(--txt);font-weight:800}
+.more-stack{display:flex;flex-direction:column;gap:10px}
