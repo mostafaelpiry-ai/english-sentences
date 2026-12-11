@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4640,
+  "total": 4720,
   "topics": [
     {
       "id": "greetings",
@@ -203,12 +203,12 @@
       "titleEn": "Complaints and problems",
       "icon": "😤",
       "file": "data/complaints.json",
-      "count": 130,
+      "count": 170,
       "levels": {
         "A2": 27,
         "A1": 40,
         "B1": 58,
-        "B2": 5
+        "B2": 45
       }
     },
     {
@@ -272,10 +272,10 @@
       "titleEn": "Email and messages",
       "icon": "📧",
       "file": "data/email.json",
-      "count": 154,
+      "count": 194,
       "levels": {
         "B1": 58,
-        "B2": 6,
+        "B2": 46,
         "A2": 50,
         "A1": 40
       }

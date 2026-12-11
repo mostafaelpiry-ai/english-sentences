@@ -23198,5 +23198,405 @@
   "id": "market-184",
   "topic": "market",
   "text": "Thanks, that's exactly the amount I needed."
+ },
+ {
+  "id": "complaints-131",
+  "topic": "complaints",
+  "text": "I'd like to make a formal complaint about the service."
+ },
+ {
+  "id": "complaints-132",
+  "topic": "complaints",
+  "text": "This is the third time I've had to call about it."
+ },
+ {
+  "id": "complaints-133",
+  "topic": "complaints",
+  "text": "I've been waiting for a reply for over a week."
+ },
+ {
+  "id": "complaints-134",
+  "topic": "complaints",
+  "text": "The item arrived damaged and unusable."
+ },
+ {
+  "id": "complaints-135",
+  "topic": "complaints",
+  "text": "Could you escalate this to a supervisor, please?"
+ },
+ {
+  "id": "complaints-136",
+  "topic": "complaints",
+  "text": "I'd rather resolve this without going further."
+ },
+ {
+  "id": "complaints-137",
+  "topic": "complaints",
+  "text": "That's not what we agreed when I placed the order."
+ },
+ {
+  "id": "complaints-138",
+  "topic": "complaints",
+  "text": "I'd like a refund rather than a replacement."
+ },
+ {
+  "id": "complaints-139",
+  "topic": "complaints",
+  "text": "The staff were polite, but the process took far too long."
+ },
+ {
+  "id": "complaints-140",
+  "topic": "complaints",
+  "text": "I was charged twice and I'd like it corrected."
+ },
+ {
+  "id": "complaints-141",
+  "topic": "complaints",
+  "text": "Could you confirm what the next step will be?"
+ },
+ {
+  "id": "complaints-142",
+  "topic": "complaints",
+  "text": "I've kept all the receipts and photos as evidence."
+ },
+ {
+  "id": "complaints-143",
+  "topic": "complaints",
+  "text": "It's not acceptable to leave a customer without an answer."
+ },
+ {
+  "id": "complaints-144",
+  "topic": "complaints",
+  "text": "I'd appreciate a written response within five days."
+ },
+ {
+  "id": "complaints-145",
+  "topic": "complaints",
+  "text": "The delay has cost me time and money."
+ },
+ {
+  "id": "complaints-146",
+  "topic": "complaints",
+  "text": "I understand things go wrong, but nobody told me."
+ },
+ {
+  "id": "complaints-147",
+  "topic": "complaints",
+  "text": "Would you mind checking who handled my case?"
+ },
+ {
+  "id": "complaints-148",
+  "topic": "complaints",
+  "text": "I'd rather not take this any further than necessary."
+ },
+ {
+  "id": "complaints-149",
+  "topic": "complaints",
+  "text": "The replacement arrived later than promised."
+ },
+ {
+  "id": "complaints-150",
+  "topic": "complaints",
+  "text": "Could you tell me who I should speak to next?"
+ },
+ {
+  "id": "complaints-151",
+  "topic": "complaints",
+  "text": "I've been a customer for years and never had this before."
+ },
+ {
+  "id": "complaints-152",
+  "topic": "complaints",
+  "text": "The instructions were unclear, which caused the mistake."
+ },
+ {
+  "id": "complaints-153",
+  "topic": "complaints",
+  "text": "I'd like to know what you're going to do about it."
+ },
+ {
+  "id": "complaints-154",
+  "topic": "complaints",
+  "text": "Please don't make me explain it all again."
+ },
+ {
+  "id": "complaints-155",
+  "topic": "complaints",
+  "text": "It's the second time this has happened this month."
+ },
+ {
+  "id": "complaints-156",
+  "topic": "complaints",
+  "text": "I'd be grateful if someone could call me today."
+ },
+ {
+  "id": "complaints-157",
+  "topic": "complaints",
+  "text": "The quality is far below what I expected."
+ },
+ {
+  "id": "complaints-158",
+  "topic": "complaints",
+  "text": "I've documented everything in case it's needed."
+ },
+ {
+  "id": "complaints-159",
+  "topic": "complaints",
+  "text": "Would it help if I sent the photos again?"
+ },
+ {
+  "id": "complaints-160",
+  "topic": "complaints",
+  "text": "I'm disappointed, because I've always trusted this shop."
+ },
+ {
+  "id": "complaints-161",
+  "topic": "complaints",
+  "text": "Could you at least explain why nobody replied?"
+ },
+ {
+  "id": "complaints-162",
+  "topic": "complaints",
+  "text": "I'd rather sort this out directly than post a review."
+ },
+ {
+  "id": "complaints-163",
+  "topic": "complaints",
+  "text": "The person I spoke to promised a call back and never called."
+ },
+ {
+  "id": "complaints-164",
+  "topic": "complaints",
+  "text": "Please confirm that my complaint has been logged."
+ },
+ {
+  "id": "complaints-165",
+  "topic": "complaints",
+  "text": "I'd like the matter resolved before the weekend."
+ },
+ {
+  "id": "complaints-166",
+  "topic": "complaints",
+  "text": "It's a small thing, but it happens every single time."
+ },
+ {
+  "id": "complaints-167",
+  "topic": "complaints",
+  "text": "I appreciate the apology, but I still need a solution."
+ },
+ {
+  "id": "complaints-168",
+  "topic": "complaints",
+  "text": "Could you put me through to someone who can decide?"
+ },
+ {
+  "id": "complaints-169",
+  "topic": "complaints",
+  "text": "I'll give you until Thursday before I take it further."
+ },
+ {
+  "id": "complaints-170",
+  "topic": "complaints",
+  "text": "Thanks for finally sorting it out."
+ },
+ {
+  "id": "email-155",
+  "topic": "email",
+  "text": "I'm writing to follow up on my previous message."
+ },
+ {
+  "id": "email-156",
+  "topic": "email",
+  "text": "Please find attached the signed copy of the contract."
+ },
+ {
+  "id": "email-157",
+  "topic": "email",
+  "text": "A short reply by Thursday would help."
+ },
+ {
+  "id": "email-158",
+  "topic": "email",
+  "text": "Apologies for the delayed response."
+ },
+ {
+  "id": "email-159",
+  "topic": "email",
+  "text": "Could you confirm receipt of the documents?"
+ },
+ {
+  "id": "email-160",
+  "topic": "email",
+  "text": "I've copied in my colleague, who can help while I'm away."
+ },
+ {
+  "id": "email-161",
+  "topic": "email",
+  "text": "Kindly note that the office closes at three on Fridays."
+ },
+ {
+  "id": "email-162",
+  "topic": "email",
+  "text": "I'm afraid I'll have to reschedule our call."
+ },
+ {
+  "id": "email-163",
+  "topic": "email",
+  "text": "Please let me know if anything is unclear."
+ },
+ {
+  "id": "email-164",
+  "topic": "email",
+  "text": "I'd rather keep this conversation by email."
+ },
+ {
+  "id": "email-165",
+  "topic": "email",
+  "text": "The attachment didn't open on my phone."
+ },
+ {
+  "id": "email-166",
+  "topic": "email",
+  "text": "Could you resend it in a different format?"
+ },
+ {
+  "id": "email-167",
+  "topic": "email",
+  "text": "I've added the figures to the shared sheet."
+ },
+ {
+  "id": "email-168",
+  "topic": "email",
+  "text": "Thank you for your patience while we look into it."
+ },
+ {
+  "id": "email-169",
+  "topic": "email",
+  "text": "As agreed, I've transferred the first payment."
+ },
+ {
+  "id": "email-170",
+  "topic": "email",
+  "text": "Please disregard my earlier email, it was sent by mistake."
+ },
+ {
+  "id": "email-171",
+  "topic": "email",
+  "text": "I'd like to raise a concern about the delivery date."
+ },
+ {
+  "id": "email-172",
+  "topic": "email",
+  "text": "Could we move this to a short call instead?"
+ },
+ {
+  "id": "email-173",
+  "topic": "email",
+  "text": "I've replied to the whole thread by accident."
+ },
+ {
+  "id": "email-174",
+  "topic": "email",
+  "text": "For the record, the change was approved on Monday."
+ },
+ {
+  "id": "email-175",
+  "topic": "email",
+  "text": "I'd be grateful for your feedback on the draft."
+ },
+ {
+  "id": "email-176",
+  "topic": "email",
+  "text": "Could you check the address before I send it out?"
+ },
+ {
+  "id": "email-177",
+  "topic": "email",
+  "text": "I've kept the original message below for reference."
+ },
+ {
+  "id": "email-178",
+  "topic": "email",
+  "text": "Please note the deadline has been extended to Friday."
+ },
+ {
+  "id": "email-179",
+  "topic": "email",
+  "text": "I'm not sure I'm the right person for this."
+ },
+ {
+  "id": "email-180",
+  "topic": "email",
+  "text": "Would it be possible to extend the deadline by a week?"
+ },
+ {
+  "id": "email-181",
+  "topic": "email",
+  "text": "I'll send a summary once the meeting has finished."
+ },
+ {
+  "id": "email-182",
+  "topic": "email",
+  "text": "Sorry for the confusion, the correct figure is on page two."
+ },
+ {
+  "id": "email-183",
+  "topic": "email",
+  "text": "I've asked the team to look into it urgently."
+ },
+ {
+  "id": "email-184",
+  "topic": "email",
+  "text": "Could you confirm whether the invoice has been paid?"
+ },
+ {
+  "id": "email-185",
+  "topic": "email",
+  "text": "Please don't reply to all unless it's necessary."
+ },
+ {
+  "id": "email-186",
+  "topic": "email",
+  "text": "I'd rather have the details in writing before I agree."
+ },
+ {
+  "id": "email-187",
+  "topic": "email",
+  "text": "The email bounced, so I'll try another address."
+ },
+ {
+  "id": "email-188",
+  "topic": "email",
+  "text": "Could you forward it to the finance team as well?"
+ },
+ {
+  "id": "email-189",
+  "topic": "email",
+  "text": "I'm away until Monday, so replies will be slower."
+ },
+ {
+  "id": "email-190",
+  "topic": "email",
+  "text": "Thanks for the quick turnaround on this."
+ },
+ {
+  "id": "email-191",
+  "topic": "email",
+  "text": "I've attached the notes from our conversation."
+ },
+ {
+  "id": "email-192",
+  "topic": "email",
+  "text": "Let me know if you'd prefer a call instead."
+ },
+ {
+  "id": "email-193",
+  "topic": "email",
+  "text": "Looking forward to hearing from you."
+ },
+ {
+  "id": "email-194",
+  "topic": "email",
+  "text": "All the best, and thank you again."
  }
 ]

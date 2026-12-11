@@ -1302,6 +1302,406 @@
       "grammar": "Thanks for + فعل + ing = شكراً على.",
       "usage": "آخر أي شكوى.",
       "level": "A1"
+    },
+    {
+      "id": "complaints-131",
+      "en": "I'd like to make a formal complaint about the service.",
+      "ar": "عايز أقدم شكوى رسمية عن الخدمة.",
+      "ipa": "/aɪd laɪk tə meɪk ə ˈfɔrməl kəmˈpleɪnt əˈbaʊt ðə ˈsɜrvɪs/",
+      "pron": "formal فيها /fɔr/.",
+      "grammar": "make a complaint about.",
+      "usage": "بداية شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-132",
+      "en": "This is the third time I've had to call about it.",
+      "ar": "دي تالت مرة أضطر أتصل بسبب الموضوع ده.",
+      "ipa": "/ðɪs ɪz ðə θɜrd taɪm aɪv hæd tə kɔl əˈbaʊt ɪt/",
+      "pron": "third فيها /θɜrd/.",
+      "grammar": "It's the third time + present perfect.",
+      "usage": "تصعيد.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-133",
+      "en": "I've been waiting for a reply for over a week.",
+      "ar": "مستني رد أكتر من أسبوع.",
+      "ipa": "/aɪv bɪn ˈweɪtɪŋ fər ə rɪˈplaɪ fər ˈoʊvər ə wik/",
+      "pron": "waiting فيها /weɪt/.",
+      "grammar": "have been + ing + for.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-134",
+      "en": "The item arrived damaged and unusable.",
+      "ar": "الحاجة وصلت مكسورة ومش صالحة.",
+      "ipa": "/ði ˈaɪtəm əˈraɪvd ˈdæmɪdʒd ənd ʌnˈyuzəbəl/",
+      "pron": "damaged آخرها /dʒd/.",
+      "grammar": "and لربط صفتين.",
+      "usage": "شكوى منتج.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-135",
+      "en": "Could you escalate this to a supervisor, please?",
+      "ar": "ممكن تحولوا الموضوع لمشرف لو سمحت؟",
+      "ipa": "/kʊd ju ˈɛskəleɪt ðɪs tə ə ˈsupərvaɪzər pliz/",
+      "pron": "escalate التشديد على es.",
+      "grammar": "escalate to + شخص.",
+      "usage": "تصعيد.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-136",
+      "en": "I'd rather resolve this without going further.",
+      "ar": "أفضل نحل الموضوع ده من غير ما نكبره.",
+      "ipa": "/aɪd ˈræðər rɪˈzɑlv ðɪs wɪˈðaʊt ˈgoʊɪŋ ˈfɜrðər/",
+      "pron": "resolve التشديد على zolve.",
+      "grammar": "without + فعل + ing.",
+      "usage": "نبرة هادية.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-137",
+      "en": "That's not what we agreed when I placed the order.",
+      "ar": "ده مش اللي اتفقنا عليه وقت ما عملت الطلب.",
+      "ipa": "/ðæts nɑt wʌt wi əˈgrid wɛn aɪ pleɪst ði ˈɔrdər/",
+      "pron": "placed فيها /pleɪst/.",
+      "grammar": "when + ماضي.",
+      "usage": "اعتراض.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-138",
+      "en": "I'd like a refund rather than a replacement.",
+      "ar": "عايز فلوسي ترجع مش بديل.",
+      "ipa": "/aɪd laɪk ə ˈrifʌnd ˈræðər ðæn ə rɪˈpleɪsmənt/",
+      "pron": "refund التشديد على re.",
+      "grammar": "rather than للمقارنة.",
+      "usage": "طلب تعويض.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-139",
+      "en": "The staff were polite, but the process took far too long.",
+      "ar": "العاملين كانوا محترمين، بس الإجراء طول أوي.",
+      "ipa": "/ðə stæf wər pəˈlaɪt bʌt ðə ˈprɑsɛs tʊk fɑr tu lɔŋ/",
+      "pron": "process التشديد على pro.",
+      "grammar": "but للاستدراك.",
+      "usage": "شكوى متوازنة.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-140",
+      "en": "I was charged twice and I'd like it corrected.",
+      "ar": "اتخصم مني مرتين وعايز يتصلح.",
+      "ipa": "/aɪ wəz tʃɑrdʒd twaɪs ənd aɪd laɪk ɪt kəˈrɛktɪd/",
+      "pron": "charged آخرها /dʒd/.",
+      "grammar": "passive + I'd like it corrected.",
+      "usage": "شكوى مالية.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-141",
+      "en": "Could you confirm what the next step will be?",
+      "ar": "ممكن تأكدوا الخطوة الجاية هتكون إيه؟",
+      "ipa": "/kʊd ju kənˈfɜrm wʌt ðə nɛkst stɛp wɪl bi/",
+      "pron": "step فيها /stɛp/.",
+      "grammar": "what + جملة.",
+      "usage": "متابعة.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-142",
+      "en": "I've kept all the receipts and photos as evidence.",
+      "ar": "حفظت كل الإيصالات والصور كدليل.",
+      "ipa": "/aɪv kɛpt ɔl ðə rɪˈsits ənd ˈfoʊtoʊz əz ˈɛvɪdəns/",
+      "pron": "evidence التشديد على ev.",
+      "grammar": "as + اسم.",
+      "usage": "توثيق.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-143",
+      "en": "It's not acceptable to leave a customer without an answer.",
+      "ar": "مش مقبول تسيب عميل من غير رد.",
+      "ipa": "/ɪts nɑt əkˈsɛptəbəl tə liv ə ˈkʌstəmər wɪˈðaʊt ən ˈænsər/",
+      "pron": "acceptable التشديد على cep.",
+      "grammar": "It's not acceptable to + مصدر.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-144",
+      "en": "I'd appreciate a written response within five days.",
+      "ar": "أكون شاكر لو رديتوا كتابة خلال خمس أيام.",
+      "ipa": "/aɪd əˈpriʃieɪt ə ˈrɪtən rɪˈspɑns wɪˈðɪn faɪv deɪz/",
+      "pron": "within فيها /wɪˈðɪn/.",
+      "grammar": "within + مدة.",
+      "usage": "طلب رسمي.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-145",
+      "en": "The delay has cost me time and money.",
+      "ar": "التأخير كلفني وقت وفلوس.",
+      "ipa": "/ðə dɪˈleɪ hæz kɔst mi taɪm ənd ˈmʌni/",
+      "pron": "cost فيها /kɔst/.",
+      "grammar": "present perfect.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-146",
+      "en": "I understand things go wrong, but nobody told me.",
+      "ar": "فاهم إن في حاجات بتغلط، بس محدش قالي.",
+      "ipa": "/aɪ ˌʌndərˈstænd θɪŋz goʊ rɔŋ bʌt ˈnoʊbɑdi toʊld mi/",
+      "pron": "nobody فيها /noʊ/.",
+      "grammar": "but للاستدراك.",
+      "usage": "نبرة متوازنة.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-147",
+      "en": "Would you mind checking who handled my case?",
+      "ar": "تزعل لو تتأكد مين اللي مسك حالتي؟",
+      "ipa": "/wʊd ju maɪnd ˈtʃɛkɪŋ hu ˈhændəld maɪ keɪs/",
+      "pron": "handled فيها /hæn/.",
+      "grammar": "Would you mind + فعل + ing.",
+      "usage": "متابعة.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-148",
+      "en": "I'd rather not take this any further than necessary.",
+      "ar": "أفضل مكبرش الموضوع أكتر من اللازم.",
+      "ipa": "/aɪd ˈræðər nɑt teɪk ðɪs ˈɛni ˈfɜrðər ðæn ˈnɛsəsəri/",
+      "pron": "necessary التشديد على nes.",
+      "grammar": "rather not + مصدر.",
+      "usage": "نبرة هادية.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-149",
+      "en": "The replacement arrived later than promised.",
+      "ar": "البديل وصل متأخر عن اللي اتوعد.",
+      "ipa": "/ðə rɪˈpleɪsmənt əˈraɪvd ˈleɪtər ðæn ˈprɑmɪst/",
+      "pron": "promised آخرها /st/.",
+      "grammar": "later than للمقارنة.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-150",
+      "en": "Could you tell me who I should speak to next?",
+      "ar": "ممكن تقولي أكلم مين بعد كده؟",
+      "ipa": "/kʊd ju tɛl mi hu aɪ ʃʊd spik tə nɛkst/",
+      "pron": "speak فيها /spik/.",
+      "grammar": "who I should + مصدر.",
+      "usage": "تصعيد.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-151",
+      "en": "I've been a customer for years and never had this before.",
+      "ar": "أنا عميل من سنين وعمري ما واجهت ده.",
+      "ipa": "/aɪv bɪn ə ˈkʌstəmər fər yɪrz ənd ˈnɛvər hæd ðɪs bɪˈfɔr/",
+      "pron": "customer التشديد على cus.",
+      "grammar": "present perfect + never.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-152",
+      "en": "The instructions were unclear, which caused the mistake.",
+      "ar": "التعليمات كانت مش واضحة، وده اللي عمل الغلط.",
+      "ipa": "/ði ɪnˈstrʌkʃənz wər ʌnˈklɪr wɪtʃ kɔzd ðə mɪˈsteɪk/",
+      "pron": "instructions التشديد على struc.",
+      "grammar": "which للربط.",
+      "usage": "توضيح.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-153",
+      "en": "I'd like to know what you're going to do about it.",
+      "ar": "عايز أعرف هتعملوا إيه في الموضوع ده.",
+      "ipa": "/aɪd laɪk tə noʊ wʌts jər ˈgoʊɪŋ tə du əˈbaʊt ɪt/",
+      "pron": "going فيها /goʊ/.",
+      "grammar": "what you're going to do.",
+      "usage": "مطلب واضح.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-154",
+      "en": "Please don't make me explain it all again.",
+      "ar": "لو سمحت متخلونيش أشرح كل حاجة تاني.",
+      "ipa": "/pliz doʊnt meɪk mi ɪkˈspleɪn ɪt ɔl əˈgɛn/",
+      "pron": "explain التشديد على plain.",
+      "grammar": "make + مفعول + مصدر.",
+      "usage": "إحباط.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-155",
+      "en": "It's the second time this has happened this month.",
+      "ar": "دي تاني مرة تحصل الحكاية دي الشهر ده.",
+      "ipa": "/ɪts ðə ˈsɛkənd taɪm ðɪs hæz ˈhæpənd ðɪs mʌnθ/",
+      "pron": "happened آخرها /nd/.",
+      "grammar": "present perfect.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-156",
+      "en": "I'd be grateful if someone could call me today.",
+      "ar": "أكون شاكر لو حد كلمني النهاردة.",
+      "ipa": "/aɪd bi ˈgreɪtfəl ɪf ˈsʌmwʌn kʊd kɔl mi təˈdeɪ/",
+      "pron": "grateful التشديد على grate.",
+      "grammar": "if + could.",
+      "usage": "طلب اتصال.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-157",
+      "en": "The quality is far below what I expected.",
+      "ar": "الجودة أقل بكتير من اللي توقعت.",
+      "ipa": "/ðə ˈkwɑləti ɪz fɑr bɪˈloʊ wʌt aɪ ɪkˈspɛktɪd/",
+      "pron": "quality التشديد على qual.",
+      "grammar": "far below + اسم.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-158",
+      "en": "I've documented everything in case it's needed.",
+      "ar": "وثقت كل حاجة لو احتاجها حد.",
+      "ipa": "/aɪv ˈdɑkyəmɛntɪd ˈɛvriθɪŋ ɪn keɪs ɪts ˈnidɪd/",
+      "pron": "documented التشديد على doc.",
+      "grammar": "in case + جملة.",
+      "usage": "توثيق.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-159",
+      "en": "Would it help if I sent the photos again?",
+      "ar": "هيساعد لو بعت الصور تاني؟",
+      "ipa": "/wʊd ɪt hɛlp ɪf aɪ sɛnt ðə ˈfoʊtoʊz əˈgɛn/",
+      "pron": "help فيها /hɛlp/.",
+      "grammar": "Would it help if + ماضي.",
+      "usage": "تعاون.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-160",
+      "en": "I'm disappointed, because I've always trusted this shop.",
+      "ar": "أنا محبط، لأني دايماً واثق في المحل ده.",
+      "ipa": "/aɪm ˌdɪsəˈpɔɪntɪd bɪˈkɔz aɪv ˈɔlweɪz ˈtrʌstɪd ðɪs ʃɑp/",
+      "pron": "trusted آخرها /ɪd/.",
+      "grammar": "because + سبب.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-161",
+      "en": "Could you at least explain why nobody replied?",
+      "ar": "ممكن على الأقل تشرحوا ليه محدش رد؟",
+      "ipa": "/kʊd ju ət list ɪkˈspleɪn waɪ ˈnoʊbɑdi rɪˈplaɪd/",
+      "pron": "replied آخرها /d/.",
+      "grammar": "at least = على الأقل.",
+      "usage": "سؤال مباشر.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-162",
+      "en": "I'd rather sort this out directly than post a review.",
+      "ar": "أفضل نحلها مباشرة بدل ما أكتب ريفيو.",
+      "ipa": "/aɪd ˈræðər sɔrt ðɪs aʊt dəˈrɛktli ðæn poʊst ə rɪˈvyu/",
+      "pron": "review التشديد على view.",
+      "grammar": "rather ... than.",
+      "usage": "تحذير مؤدب.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-163",
+      "en": "The person I spoke to promised a call back and never called.",
+      "ar": "اللي كلمته وعدني أرجع أكلم وأبداً ما كلمنيش.",
+      "ipa": "/ðə ˈpɜrsən aɪ spoʊk tə ˈprɑmɪst ə kɔl bæk ənd ˈnɛvər kɔld/",
+      "pron": "promised آخرها /st/.",
+      "grammar": "and لربط جملتين.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-164",
+      "en": "Please confirm that my complaint has been logged.",
+      "ar": "لو سمحت أكدولي إن شكوتي اتسجلت.",
+      "ipa": "/pliz kənˈfɜrm ðæt maɪ kəmˈpleɪnt hæz bɪn lɔgd/",
+      "pron": "logged فيها /lɔgd/.",
+      "grammar": "present perfect passive.",
+      "usage": "متابعة.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-165",
+      "en": "I'd like the matter resolved before the weekend.",
+      "ar": "عايز الموضوع يتحل قبل الويك إند.",
+      "ipa": "/aɪd laɪk ðə ˈmætər rɪˈzɑlvd bɪˈfɔr ðə ˈwikɛnd/",
+      "pron": "matter فيها /mæt/.",
+      "grammar": "I'd like + مفعول + p.p.",
+      "usage": "مطلب.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-166",
+      "en": "It's a small thing, but it happens every single time.",
+      "ar": "حاجة صغيرة، بس بتحصل كل مرة.",
+      "ipa": "/ɪts ə smɔl θɪŋ bʌt ɪt ˈhæpənz ˈɛvri ˈsɪŋgəl taɪm/",
+      "pron": "single فيها /sɪŋ/.",
+      "grammar": "but للاستدراك.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-167",
+      "en": "I appreciate the apology, but I still need a solution.",
+      "ar": "أقدر الاعتذار، بس لسه محتاج حل.",
+      "ipa": "/aɪ əˈpriʃieɪt ði əˈpɑlədʒi bʌt aɪ stɪl nid ə səˈluʃən/",
+      "pron": "solution التشديد على lu.",
+      "grammar": "but للاستدراك.",
+      "usage": "بعد اعتذار.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-168",
+      "en": "Could you put me through to someone who can decide?",
+      "ar": "ممكن تحولني لحد يقدر يقرر؟",
+      "ipa": "/kʊd ju pʊt mi θru tə ˈsʌmwʌn hu kæn dɪˈsaɪd/",
+      "pron": "decide التشديد على cide.",
+      "grammar": "put through to + شخص.",
+      "usage": "تصعيد.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-169",
+      "en": "I'll give you until Thursday before I take it further.",
+      "ar": "هديكم لحد الخميس قبل ما أكبرها.",
+      "ipa": "/aɪl gɪv ju ənˈtɪl ˈθɜrzdeɪ bɪˈfɔr aɪ teɪk ɪt ˈfɜrðər/",
+      "pron": "further فيها /fɜr/.",
+      "grammar": "before + جملة.",
+      "usage": "مهلة.",
+      "level": "B2"
+    },
+    {
+      "id": "complaints-170",
+      "en": "Thanks for finally sorting it out.",
+      "ar": "شكراً إنكم ظبطتوها في الآخر.",
+      "ipa": "/θæŋks fər ˈfaɪnəli ˈsɔrtɪŋ ɪt aʊt/",
+      "pron": "sorting فيها /sɔrt/.",
+      "grammar": "thank for + فعل + ing.",
+      "usage": "بعد حل.",
+      "level": "B2"
     }
   ]
 }
