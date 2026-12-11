@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4400,
+  "total": 4480,
   "topics": [
     {
       "id": "greetings",
@@ -298,11 +298,12 @@
       "titleEn": "Sports",
       "icon": "⚽",
       "file": "data/sports.json",
-      "count": 120,
+      "count": 160,
       "levels": {
         "A2": 40,
         "B1": 40,
-        "A1": 40
+        "A1": 40,
+        "B2": 40
       }
     },
     {
@@ -339,11 +340,12 @@
       "titleEn": "Beauty and care",
       "icon": "💅",
       "file": "data/beauty.json",
-      "count": 119,
+      "count": 159,
       "levels": {
         "B1": 40,
         "A2": 39,
-        "A1": 40
+        "A1": 40,
+        "B2": 40
       }
     },
     {

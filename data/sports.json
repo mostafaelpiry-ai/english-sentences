@@ -1202,6 +1202,406 @@
       "grammar": "is + صفة = الحاجة صفة.",
       "usage": "قبل الماتش.",
       "level": "A1"
+    },
+    {
+      "id": "sports-121",
+      "en": "I used to play twice a week, but not any more.",
+      "ar": "كنت بلعب مرتين في الأسبوع، بس مش دلوقتي.",
+      "ipa": "/aɪ yuzd tə pleɪ twaɪs ə wik bʌt nɑt ˈɛni mɔr/",
+      "pron": "used فيها /yuzd/.",
+      "grammar": "used to + مصدر للماضي.",
+      "usage": "كلام عن الرياضة.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-122",
+      "en": "We lost narrowly, but the team played well.",
+      "ar": "خسرنا بفارق صغير، بس الفريق لعب حلو.",
+      "ipa": "/wi lɔst ˈnæroʊli bʌt ðə tim pleɪd wɛl/",
+      "pron": "narrowly فيها /nær/.",
+      "grammar": "but للاستدراك.",
+      "usage": "بعد الماتش.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-123",
+      "en": "Have you been following the tournament at all?",
+      "ar": "بتتابع البطولة ولا لأ؟",
+      "ipa": "/hæv ju bɪn ˈfɑloʊɪŋ ðə ˈtʊrnəmənt ət ɔl/",
+      "pron": "tournament التشديد على tour.",
+      "grammar": "present perfect continuous.",
+      "usage": "كلام رياضي.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-124",
+      "en": "I'd rather watch it at home than in a crowd.",
+      "ar": "أفضل أشوفها في البيت عن الزحمة.",
+      "ipa": "/aɪd ˈræðər wɑtʃ ɪt ət hoʊm ðæn ɪn ə kraʊd/",
+      "pron": "crowd فيها /kraʊd/.",
+      "grammar": "rather ... than.",
+      "usage": "قرار مشاهدة.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-125",
+      "en": "He was injured halfway through the second half.",
+      "ar": "اتصاب في نص الشوط التاني.",
+      "ipa": "/hi wəz ˈɪndʒərd ˈhæfweɪ θru ðə ˈsɛkənd hæf/",
+      "pron": "injured التشديد على in.",
+      "grammar": "passive في الماضي.",
+      "usage": "كلام عن ماتش.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-126",
+      "en": "The referee made a decision I still don't understand.",
+      "ar": "الحكم خد قرار لسه مش فاهمه.",
+      "ipa": "/ðə ˌrɛfəˈri meɪd ə dɪˈsɪʒən aɪ stɪl doʊnt ˌʌndərˈstænd/",
+      "pron": "referee التشديد على ree.",
+      "grammar": "relative clause من غير that.",
+      "usage": "شكوى رياضية.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-127",
+      "en": "It's worth getting there early to find a seat.",
+      "ar": "يستاهل توصل بدري تلاقي مكان تقعد فيه.",
+      "ipa": "/ɪts wɜrθ ˈgɛtɪŋ ðɛr ˈɜrli tə faɪnd ə sit/",
+      "pron": "early فيها /ɜr/.",
+      "grammar": "worth + فعل + ing.",
+      "usage": "قبل الماتش.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-128",
+      "en": "I've been training three times a week since January.",
+      "ar": "بتدرب تلات مرات في الأسبوع من يناير.",
+      "ipa": "/aɪv bɪn ˈtreɪnɪŋ θri taɪmz ə wik sɪns ˈdʒænyuɛri/",
+      "pron": "training فيها /treɪn/.",
+      "grammar": "have been + ing + since.",
+      "usage": "كلام عن التمرين.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-129",
+      "en": "Would you be up for a game this weekend?",
+      "ar": "تحب نلعب ماتش الويك إند ده؟",
+      "ipa": "/wʊd ju bi ʌp fər ə geɪm ðɪs ˈwikɛnd/",
+      "pron": "game فيها /geɪm/.",
+      "grammar": "be up for + اسم.",
+      "usage": "عزومة لعب.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-130",
+      "en": "The match was postponed because of the rain.",
+      "ar": "الماتش اتأجل بسبب المطر.",
+      "ipa": "/ðə mætʃ wəz poʊstˈpoʊnd bɪˈkɔz əv ðə reɪn/",
+      "pron": "postponed التشديد على sponed.",
+      "grammar": "because of + اسم.",
+      "usage": "بعد إلغاء.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-131",
+      "en": "I'm not as fit as I was a few years ago.",
+      "ar": "مش رشيق زي الأول من كام سنة.",
+      "ipa": "/aɪm nɑt əz fɪt əz aɪ wəz ə fyu yɪrz əˈgoʊ/",
+      "pron": "fit فيها /fɪt/.",
+      "grammar": "as ... as للمقارنة.",
+      "usage": "كلام شخصي.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-132",
+      "en": "Could you show me how the scoring works?",
+      "ar": "ممكن تشرحلي نظام النقط إزاي؟",
+      "ipa": "/kʊd ju ʃoʊ mi haʊ ðə ˈskɔrɪŋ wɜrks/",
+      "pron": "scoring فيها /skɔr/.",
+      "grammar": "how + جملة.",
+      "usage": "سؤال عن الرياضة.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-133",
+      "en": "They've won every home game so far.",
+      "ar": "كسبوا كل ماتش في أرضهم لحد دلوقتي.",
+      "ipa": "/ðeɪv wʌn ˈɛvri hoʊm geɪm soʊ fɑr/",
+      "pron": "won فيها /wʌn/.",
+      "grammar": "present perfect + so far.",
+      "usage": "كلام عن فريق.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-134",
+      "en": "I'd rather play than sit and watch.",
+      "ar": "أفضل ألعب عن إني أقعد أتفرج.",
+      "ipa": "/aɪd ˈræðər pleɪ ðæn sɪt ənd wɑtʃ/",
+      "pron": "watch فيها /wɑtʃ/.",
+      "grammar": "rather ... than.",
+      "usage": "رأي شخصي.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-135",
+      "en": "The gym is packed in the evenings.",
+      "ar": "الجيم بيبقى مليان بالليل.",
+      "ipa": "/ðə dʒɪm ɪz pækt ɪn ðə ˈivnɪŋz/",
+      "pron": "gym فيها /dʒɪm/.",
+      "grammar": "be + صفة للوصف.",
+      "usage": "كلام عن التمرين.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-136",
+      "en": "He broke the record by less than a second.",
+      "ar": "كسر الرقم القياسي بأقل من ثانية.",
+      "ipa": "/hi broʊk ðə ˈrɛkərd baɪ lɛs ðæn ə ˈsɛkənd/",
+      "pron": "record التشديد على rec.",
+      "grammar": "by + مقدار.",
+      "usage": "كلام رياضي.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-137",
+      "en": "We should have bought the tickets in advance.",
+      "ar": "كان لازم نشتري التذاكر مقدمًا.",
+      "ipa": "/wi ʃʊd hæv bɔt ðə ˈtɪkɪts ɪn ədˈvæns/",
+      "pron": "bought فيها /bɔt/.",
+      "grammar": "should have + p.p.",
+      "usage": "درس.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-138",
+      "en": "Is there a spare racket I could borrow?",
+      "ar": "في مضرب زيادة أستلفه؟",
+      "ipa": "/ɪz ðɛr ə spɛr ˈrækɪt aɪ kʊd ˈbɑroʊ/",
+      "pron": "racket فيها /ræk/.",
+      "grammar": "relative clause من غير that.",
+      "usage": "في الملعب.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-139",
+      "en": "I've never been any good at swimming.",
+      "ar": "عمري ما كنت شاطر في السباحة.",
+      "ipa": "/aɪv ˈnɛvər bɪn ˈɛni gʊd ət ˈswɪmɪŋ/",
+      "pron": "swimming فيها /swɪm/.",
+      "grammar": "be good at + فعل + ing.",
+      "usage": "كلام شخصي.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-140",
+      "en": "The players looked exhausted in the last ten minutes.",
+      "ar": "اللاعيبة كانوا مهدودين في آخر عشر دقايق.",
+      "ipa": "/ðə ˈpleɪərz lʊkt ɪgˈzɔstɪd ɪn ðə læst tɛn ˈmɪnɪts/",
+      "pron": "exhausted التشديد على zos.",
+      "grammar": "look + صفة.",
+      "usage": "تحليل ماتش.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-141",
+      "en": "Would you mind keeping my bag while I play?",
+      "ar": "تزعل لو خليت شنطتي معاك وأنا بلعب؟",
+      "ipa": "/wʊd ju maɪnd ˈkipɪŋ maɪ bæg waɪl aɪ pleɪ/",
+      "pron": "keeping فيها /kip/.",
+      "grammar": "Would you mind + فعل + ing.",
+      "usage": "في الملعب.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-142",
+      "en": "It's the first time they've reached the final.",
+      "ar": "دي أول مرة يوصلوا للنهائي.",
+      "ipa": "/ɪts ðə fɜrst taɪm ðeɪv ritʃt ðə ˈfaɪnəl/",
+      "pron": "final فيها /faɪn/.",
+      "grammar": "It's the first time + present perfect.",
+      "usage": "كلام عن فريق.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-143",
+      "en": "I'd rather not spend that much on a shirt.",
+      "ar": "أفضل ماصرفش الرقم ده على تيشيرت.",
+      "ipa": "/aɪd ˈræðər nɑt spɛnd ðæt mʌtʃ ɑn ə ʃɜrt/",
+      "pron": "spend فيها /spɛnd/.",
+      "grammar": "spend on + اسم.",
+      "usage": "قرار شراء.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-144",
+      "en": "Have you tried the new pool near the station?",
+      "ar": "جربت البيسين الجديد اللي جانب المحطة؟",
+      "ipa": "/hæv ju traɪd ðə nu pul nɪr ðə ˈsteɪʃən/",
+      "pron": "pool فيها /pul/.",
+      "grammar": "present perfect في السؤال.",
+      "usage": "اقتراح.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-145",
+      "en": "We drew two each, which felt fair.",
+      "ar": "تعادلنا اتنين لكل فريق، وده حس إنه عادل.",
+      "ipa": "/wi dru tu itʃ wɪtʃ fɛlt fɛr/",
+      "pron": "drew فيها /dru/.",
+      "grammar": "which للربط.",
+      "usage": "بعد ماتش.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-146",
+      "en": "I'm thinking of joining a club this year.",
+      "ar": "بفكر أنضم لنادي السنة دي.",
+      "ipa": "/aɪm ˈθɪŋkɪŋ əv ˈdʒɔɪnɪŋ ə klʌb ðɪs yɪr/",
+      "pron": "joining فيها /dʒɔɪn/.",
+      "grammar": "think of + فعل + ing.",
+      "usage": "تخطيط.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-147",
+      "en": "Could you tell me which team is playing at home?",
+      "ar": "ممكن تقولي أنهي فريق بيلعب في أرضه؟",
+      "ipa": "/kʊd ju tɛl mi wɪtʃ tim ɪz ˈpleɪɪŋ ət hoʊm/",
+      "pron": "playing فيها /pleɪ/.",
+      "grammar": "which + اسم في السؤال غير المباشر.",
+      "usage": "سؤال عن الجدول.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-148",
+      "en": "It's not about winning, it's about enjoying it.",
+      "ar": "الموضوع مش عن الفوز، عن الاستمتاع.",
+      "ipa": "/ɪts nɑt əˈbaʊt ˈwɪnɪŋ ɪts əˈbaʊt ɪnˈdʒɔɪɪŋ ɪt/",
+      "pron": "enjoying فيها /dʒɔɪ/.",
+      "grammar": "not about ... about.",
+      "usage": "رأي.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-149",
+      "en": "The coach asked us to focus on the basics.",
+      "ar": "المدرب طلب مننا نركز على الأساسيات.",
+      "ipa": "/ðə koʊtʃ æskt ʌs tə ˈfoʊkəs ɑn ðə ˈbeɪsɪks/",
+      "pron": "coach فيها /koʊtʃ/.",
+      "grammar": "ask someone to + مصدر.",
+      "usage": "في التمرين.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-150",
+      "en": "I've stopped watching because of the adverts.",
+      "ar": "بطّلت أتفرج بسبب الإعلانات.",
+      "ipa": "/aɪv stɑpt ˈwɑtʃɪŋ bɪˈkɔz əv ði ˈædvɜrts/",
+      "pron": "adverts فيها /æd/.",
+      "grammar": "because of + اسم.",
+      "usage": "رأي.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-151",
+      "en": "Would it be alright if I joined your team?",
+      "ar": "ينفع أنضم لفريقكم؟",
+      "ipa": "/wʊd ɪt bi ɔlˈraɪt ɪf aɪ dʒɔɪnd jər tim/",
+      "pron": "joined آخرها /nd/.",
+      "grammar": "Would it be alright if + ماضي.",
+      "usage": "طلب.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-152",
+      "en": "He plays better than anyone else in the squad.",
+      "ar": "بيلعب أحسن من أي حد في الفريق.",
+      "ipa": "/hi pleɪz ˈbɛtər ðæn ˈɛniwʌn ɛls ɪn ðə skwɑd/",
+      "pron": "squad فيها /skwɑd/.",
+      "grammar": "better than للمقارنة.",
+      "usage": "تحليل.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-153",
+      "en": "It was a close game from start to finish.",
+      "ar": "كانت ماتش قريبة من أولها لآخرها.",
+      "ipa": "/ɪt wəz ə kloʊs geɪm frəm stɑrt tə ˈfɪnɪʃ/",
+      "pron": "close فيها /kloʊs/.",
+      "grammar": "from ... to ...",
+      "usage": "وصف ماتش.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-154",
+      "en": "I'd rather go for a run than use the gym.",
+      "ar": "أفضل أخرج أجري عن إني أستخدم الجيم.",
+      "ipa": "/aɪd ˈræðər goʊ fər ə rʌn ðæn yuz ðə dʒɪm/",
+      "pron": "run فيها /rʌn/.",
+      "grammar": "rather ... than.",
+      "usage": "روتين رياضي.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-155",
+      "en": "Do you know if the match is on television?",
+      "ar": "تعرف لو الماتش في التليفزيون؟",
+      "ipa": "/du ju noʊ ɪf ðə mætʃ ɪz ɑn ˈtɛləvɪʒən/",
+      "pron": "television التشديد على tel.",
+      "grammar": "on television تعبير.",
+      "usage": "سؤال.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-156",
+      "en": "We've been practising every morning before work.",
+      "ar": "بنتمرن كل صبح قبل الشغل.",
+      "ipa": "/wiv bɪn ˈpræktɪsɪŋ ˈɛvri ˈmɔrnɪŋ bɪˈfɔr wɜrk/",
+      "pron": "practising فيها /præk/.",
+      "grammar": "have been + ing.",
+      "usage": "روتين.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-157",
+      "en": "The final score didn't reflect how we played.",
+      "ar": "النتيجة النهائية مش عكست اللي لعبنا.",
+      "ipa": "/ðə ˈfaɪnəl skɔr ˈdɪdənt rɪˈflɛkt haʊ wi pleɪd/",
+      "pron": "reflect التشديد على flect.",
+      "grammar": "how we played = اللي لعبنا.",
+      "usage": "بعد ماتش.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-158",
+      "en": "It's worth stretching before you start running.",
+      "ar": "يستاهل تعمل تمارين إطالة قبل ما تجري.",
+      "ipa": "/ɪts wɜrθ ˈstrɛtʃɪŋ bɪˈfɔr ju stɑrt ˈrʌnɪŋ/",
+      "pron": "stretching فيها /strɛtʃ/.",
+      "grammar": "worth + فعل + ing.",
+      "usage": "نصيحة.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-159",
+      "en": "I'm not sure I could keep up with them.",
+      "ar": "مش متأكد إني أقدر ألاحقهم.",
+      "ipa": "/aɪm nɑt ʃʊr aɪ kʊd kip ʌp wɪð ðɛm/",
+      "pron": "keep فيها /kip/.",
+      "grammar": "keep up with = يلاحق.",
+      "usage": "تقييم شخصي.",
+      "level": "B2"
+    },
+    {
+      "id": "sports-160",
+      "en": "Thanks for cheering me on, it helped a lot.",
+      "ar": "شكراً إنك شجعتني، ده ساعد كتير.",
+      "ipa": "/θæŋks fər ˈtʃɪrɪŋ mi ɑn ɪt hɛlpt ə lɑt/",
+      "pron": "cheering فيها /tʃɪr/.",
+      "grammar": "cheer someone on.",
+      "usage": "بعد ماتش.",
+      "level": "B2"
     }
   ]
 }

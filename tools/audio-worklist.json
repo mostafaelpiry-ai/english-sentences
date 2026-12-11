@@ -21998,5 +21998,405 @@
   "id": "emergency-149",
   "topic": "emergency",
   "text": "I'll let you know as soon as we hear anything."
+ },
+ {
+  "id": "sports-121",
+  "topic": "sports",
+  "text": "I used to play twice a week, but not any more."
+ },
+ {
+  "id": "sports-122",
+  "topic": "sports",
+  "text": "We lost narrowly, but the team played well."
+ },
+ {
+  "id": "sports-123",
+  "topic": "sports",
+  "text": "Have you been following the tournament at all?"
+ },
+ {
+  "id": "sports-124",
+  "topic": "sports",
+  "text": "I'd rather watch it at home than in a crowd."
+ },
+ {
+  "id": "sports-125",
+  "topic": "sports",
+  "text": "He was injured halfway through the second half."
+ },
+ {
+  "id": "sports-126",
+  "topic": "sports",
+  "text": "The referee made a decision I still don't understand."
+ },
+ {
+  "id": "sports-127",
+  "topic": "sports",
+  "text": "It's worth getting there early to find a seat."
+ },
+ {
+  "id": "sports-128",
+  "topic": "sports",
+  "text": "I've been training three times a week since January."
+ },
+ {
+  "id": "sports-129",
+  "topic": "sports",
+  "text": "Would you be up for a game this weekend?"
+ },
+ {
+  "id": "sports-130",
+  "topic": "sports",
+  "text": "The match was postponed because of the rain."
+ },
+ {
+  "id": "sports-131",
+  "topic": "sports",
+  "text": "I'm not as fit as I was a few years ago."
+ },
+ {
+  "id": "sports-132",
+  "topic": "sports",
+  "text": "Could you show me how the scoring works?"
+ },
+ {
+  "id": "sports-133",
+  "topic": "sports",
+  "text": "They've won every home game so far."
+ },
+ {
+  "id": "sports-134",
+  "topic": "sports",
+  "text": "I'd rather play than sit and watch."
+ },
+ {
+  "id": "sports-135",
+  "topic": "sports",
+  "text": "The gym is packed in the evenings."
+ },
+ {
+  "id": "sports-136",
+  "topic": "sports",
+  "text": "He broke the record by less than a second."
+ },
+ {
+  "id": "sports-137",
+  "topic": "sports",
+  "text": "We should have bought the tickets in advance."
+ },
+ {
+  "id": "sports-138",
+  "topic": "sports",
+  "text": "Is there a spare racket I could borrow?"
+ },
+ {
+  "id": "sports-139",
+  "topic": "sports",
+  "text": "I've never been any good at swimming."
+ },
+ {
+  "id": "sports-140",
+  "topic": "sports",
+  "text": "The players looked exhausted in the last ten minutes."
+ },
+ {
+  "id": "sports-141",
+  "topic": "sports",
+  "text": "Would you mind keeping my bag while I play?"
+ },
+ {
+  "id": "sports-142",
+  "topic": "sports",
+  "text": "It's the first time they've reached the final."
+ },
+ {
+  "id": "sports-143",
+  "topic": "sports",
+  "text": "I'd rather not spend that much on a shirt."
+ },
+ {
+  "id": "sports-144",
+  "topic": "sports",
+  "text": "Have you tried the new pool near the station?"
+ },
+ {
+  "id": "sports-145",
+  "topic": "sports",
+  "text": "We drew two each, which felt fair."
+ },
+ {
+  "id": "sports-146",
+  "topic": "sports",
+  "text": "I'm thinking of joining a club this year."
+ },
+ {
+  "id": "sports-147",
+  "topic": "sports",
+  "text": "Could you tell me which team is playing at home?"
+ },
+ {
+  "id": "sports-148",
+  "topic": "sports",
+  "text": "It's not about winning, it's about enjoying it."
+ },
+ {
+  "id": "sports-149",
+  "topic": "sports",
+  "text": "The coach asked us to focus on the basics."
+ },
+ {
+  "id": "sports-150",
+  "topic": "sports",
+  "text": "I've stopped watching because of the adverts."
+ },
+ {
+  "id": "sports-151",
+  "topic": "sports",
+  "text": "Would it be alright if I joined your team?"
+ },
+ {
+  "id": "sports-152",
+  "topic": "sports",
+  "text": "He plays better than anyone else in the squad."
+ },
+ {
+  "id": "sports-153",
+  "topic": "sports",
+  "text": "It was a close game from start to finish."
+ },
+ {
+  "id": "sports-154",
+  "topic": "sports",
+  "text": "I'd rather go for a run than use the gym."
+ },
+ {
+  "id": "sports-155",
+  "topic": "sports",
+  "text": "Do you know if the match is on television?"
+ },
+ {
+  "id": "sports-156",
+  "topic": "sports",
+  "text": "We've been practising every morning before work."
+ },
+ {
+  "id": "sports-157",
+  "topic": "sports",
+  "text": "The final score didn't reflect how we played."
+ },
+ {
+  "id": "sports-158",
+  "topic": "sports",
+  "text": "It's worth stretching before you start running."
+ },
+ {
+  "id": "sports-159",
+  "topic": "sports",
+  "text": "I'm not sure I could keep up with them."
+ },
+ {
+  "id": "sports-160",
+  "topic": "sports",
+  "text": "Thanks for cheering me on, it helped a lot."
+ },
+ {
+  "id": "beauty-120",
+  "topic": "beauty",
+  "text": "I've been using the same moisturiser for years."
+ },
+ {
+  "id": "beauty-121",
+  "topic": "beauty",
+  "text": "Would you recommend something for dry skin?"
+ },
+ {
+  "id": "beauty-122",
+  "topic": "beauty",
+  "text": "It's worth doing a patch test first."
+ },
+ {
+  "id": "beauty-123",
+  "topic": "beauty",
+  "text": "I'd rather not use anything with perfume in it."
+ },
+ {
+  "id": "beauty-124",
+  "topic": "beauty",
+  "text": "Could you show me how much to apply?"
+ },
+ {
+  "id": "beauty-125",
+  "topic": "beauty",
+  "text": "My skin gets irritated in the winter."
+ },
+ {
+  "id": "beauty-126",
+  "topic": "beauty",
+  "text": "I've booked a haircut for Thursday afternoon."
+ },
+ {
+  "id": "beauty-127",
+  "topic": "beauty",
+  "text": "Could you trim it rather than cut it short?"
+ },
+ {
+  "id": "beauty-128",
+  "topic": "beauty",
+  "text": "Is the gel or the cream better for my hair type?"
+ },
+ {
+  "id": "beauty-129",
+  "topic": "beauty",
+  "text": "I'd like something that doesn't take long to dry."
+ },
+ {
+  "id": "beauty-130",
+  "topic": "beauty",
+  "text": "Have you tried using less of it?"
+ },
+ {
+  "id": "beauty-131",
+  "topic": "beauty",
+  "text": "The colour faded much faster than I expected."
+ },
+ {
+  "id": "beauty-132",
+  "topic": "beauty",
+  "text": "Could we go a shade lighter this time?"
+ },
+ {
+  "id": "beauty-133",
+  "topic": "beauty",
+  "text": "It's worth booking well in advance for weekends."
+ },
+ {
+  "id": "beauty-134",
+  "topic": "beauty",
+  "text": "I've never had a facial before, is it painful?"
+ },
+ {
+  "id": "beauty-135",
+  "topic": "beauty",
+  "text": "Would you mind trimming just the ends?"
+ },
+ {
+  "id": "beauty-136",
+  "topic": "beauty",
+  "text": "I'd rather keep it natural than straighten it."
+ },
+ {
+  "id": "beauty-137",
+  "topic": "beauty",
+  "text": "How often should I use this mask?"
+ },
+ {
+  "id": "beauty-138",
+  "topic": "beauty",
+  "text": "It made my skin feel much softer."
+ },
+ {
+  "id": "beauty-139",
+  "topic": "beauty",
+  "text": "Could you tell me what's in this product?"
+ },
+ {
+  "id": "beauty-140",
+  "topic": "beauty",
+  "text": "I'd like to cancel my appointment for tomorrow."
+ },
+ {
+  "id": "beauty-141",
+  "topic": "beauty",
+  "text": "The salon was busier than I expected."
+ },
+ {
+  "id": "beauty-142",
+  "topic": "beauty",
+  "text": "Is there anything you'd recommend for dark circles?"
+ },
+ {
+  "id": "beauty-143",
+  "topic": "beauty",
+  "text": "I've been trying to drink more water lately."
+ },
+ {
+  "id": "beauty-144",
+  "topic": "beauty",
+  "text": "Would it be possible to fit me in on Saturday?"
+ },
+ {
+  "id": "beauty-145",
+  "topic": "beauty",
+  "text": "It's not worth spending that much on one cream."
+ },
+ {
+  "id": "beauty-146",
+  "topic": "beauty",
+  "text": "Could you check whether it's suitable for sensitive skin?"
+ },
+ {
+  "id": "beauty-147",
+  "topic": "beauty",
+  "text": "I've stopped using it because it stung a bit."
+ },
+ {
+  "id": "beauty-148",
+  "topic": "beauty",
+  "text": "How long does the treatment usually take?"
+ },
+ {
+  "id": "beauty-149",
+  "topic": "beauty",
+  "text": "My hands get very dry from washing them so often."
+ },
+ {
+  "id": "beauty-150",
+  "topic": "beauty",
+  "text": "Could you put it on my account instead of taking cash?"
+ },
+ {
+  "id": "beauty-151",
+  "topic": "beauty",
+  "text": "The results were better than I'd hoped."
+ },
+ {
+  "id": "beauty-152",
+  "topic": "beauty",
+  "text": "I'm looking for something light for the summer."
+ },
+ {
+  "id": "beauty-153",
+  "topic": "beauty",
+  "text": "Would you mind explaining how to use it properly?"
+ },
+ {
+  "id": "beauty-154",
+  "topic": "beauty",
+  "text": "It took me a while to get used to the smell."
+ },
+ {
+  "id": "beauty-155",
+  "topic": "beauty",
+  "text": "Have you got this in a smaller bottle?"
+ },
+ {
+  "id": "beauty-156",
+  "topic": "beauty",
+  "text": "I'd appreciate a quick consultation before we start."
+ },
+ {
+  "id": "beauty-157",
+  "topic": "beauty",
+  "text": "The price includes the wash and the dry."
+ },
+ {
+  "id": "beauty-158",
+  "topic": "beauty",
+  "text": "I'd rather book with the same person as last time."
+ },
+ {
+  "id": "beauty-159",
+  "topic": "beauty",
+  "text": "Thanks, that's exactly what I wanted."
  }
 ]
