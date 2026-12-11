@@ -1,1417 +1,1817 @@
 {
- "id": "travel",
- "title": "سفر ومطار",
- "titleEn": "Travel and airport",
- "sentences": [
-  {
-   "id": "travel-001",
-   "en": "Where is the check-in counter for EgyptAir?",
-   "ar": "فين كاونتر تسجيل الوصول لمصر للطيران؟",
-   "ipa": "/wer ɪz ðə ˈtʃekɪn ˈkaʊntər fər ˈidʒɪpt er/",
-   "pron": "check-in الضغط على check، و counter الضغط على coun، والـ s في is /z/.",
-   "grammar": "Where is + اسم: سؤال عن المكان، والفاعل بعد الفعل.",
-   "usage": "في صالة المطار، مع أي موظف أو حد واقف.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-002",
-   "en": "I would like to check in, please.",
-   "ar": "عايز أعمل تسجيل وصول، لو سمحت.",
-   "ipa": "/aɪ wʊd laɪk tu tʃek ɪn pliz/",
-   "pron": "check in فعل مركب، والضغط على in في الآخر.",
-   "grammar": "would like + to + مصدر: طلب مؤدب، ألطف من want.",
-   "usage": "عند كاونتر الشركة، رسمي أو عادي.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-003",
-   "en": "Here is my passport and ticket.",
-   "ar": "ده جواز سفري وتذكرتي.",
-   "ipa": "/hɪr ɪz maɪ ˈpɑspɔt ənd ˈtɪkɪt/",
-   "pron": "passport الضغط على pass، والـ port /pɔt/.",
-   "grammar": "Here is + اسم: صيغة تسليم حاجة لموظف.",
-   "usage": "لما الموظف يطلب أوراقك في المطار.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-004",
-   "en": "Do I need to check this bag?",
-   "ar": "لازم أسجّل الشنطة دي؟",
-   "ipa": "/du aɪ nid tu tʃek ðɪs bæɡ/",
-   "pron": "need to بتتقال /ˈnidtə/ سريعة، و bag /bæɡ/.",
-   "grammar": "Do I need to + مصدر: سؤال عن الضرورة.",
-   "usage": "عند الكاونتر، للشنطة اللي مش عارف حجمها مسموح ولا لأ.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-005",
-   "en": "Can I take this as hand luggage?",
-   "ar": "ينفع آخد دي معايا في الطيارة؟",
-   "ipa": "/kæn aɪ teɪk ðɪs əz hænd ˈlʌɡɪdʒ/",
-   "pron": "luggage الضغط على lug، والـ gg /ɡ/ واحدة.",
-   "grammar": "take + اسم + as + تصنيف: وصف طريقة الاستخدام.",
-   "usage": "لما تكون شايل حاجة وبتسأل لو مسموح تدخل الكابينة.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-006",
-   "en": "How many bags can I check in?",
-   "ar": "ممكن أسجّل كام شنطة؟",
-   "ipa": "/haʊ ˈmeni bæɡz kæn aɪ tʃek ɪn/",
-   "pron": "bags الـ s /z/ بعد /ɡ/، والضغط على how many.",
-   "grammar": "How many + اسم جمع + can I: سؤال عن العدد المسموح.",
-   "usage": "عند الكاونتر، قبل ما تدفع زيادة.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-007",
-   "en": "My flight is delayed.",
-   "ar": "طيارتي متأخرة.",
-   "ipa": "/maɪ flaɪt ɪz dɪˈleɪd/",
-   "pron": "flight الـ gh ساكتة، فبتتقال /flaɪt/، والـ ed في delayed /d/.",
-   "grammar": "Present simple مع صفة، لأن الوضع ثابت ومعلن.",
-   "usage": "للموظف أو لأي حد في المطار، عادي جداً.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-008",
-   "en": "What time does boarding start?",
-   "ar": "الصعود للطيارة بيبدأ الساعة كام؟",
-   "ipa": "/wɑt taɪm dʌz ˈbɔdɪŋ stɑt/",
-   "pron": "boarding الـ oa /ɔ/، والـ ng /ŋ/ من غير g.",
-   "grammar": "What time + does + فاعل + مصدر: سؤال عن التوقيت.",
-   "usage": "عند البوابة أو مع موظف الشركة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-009",
-   "en": "Which gate is the flight to Dubai?",
-   "ar": "طيارة دبي من أي بوابة؟",
-   "ipa": "/wɪtʃ ɡeɪt ɪz ðə flaɪt tu duˈbaɪ/",
-   "pron": "gate /ɡeɪt/، و Dubai الضغط على bai.",
-   "grammar": "Which + اسم: سؤال عن الاختيار من مجموعة.",
-   "usage": "في المطار، قبل الصعود.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-010",
-   "en": "Is this the line for security?",
-   "ar": "ده طابور التفتيش؟",
-   "ipa": "/ɪz ðɪs ðə laɪn fər sɪˈkjʊrəti/",
-   "pron": "security الضغط على cu، والـ s /s/ مش /ʃ/.",
-   "grammar": "Is this + اسم: سؤال للتأكد، مش سؤال معلومات.",
-   "usage": "وانت واقف في طابور في المطار.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-011",
-   "en": "I have a connecting flight to London.",
-   "ar": "عندي رحلة ترانزيت للندن.",
-   "ipa": "/aɪ hæv ə kəˈnektɪŋ flaɪt tu ˈlʌndən/",
-   "pron": "connecting الضغط على nect، والـ ng /ŋ/.",
-   "grammar": "connecting صفة من الفعل connect، بتوصف الرحلة التالية.",
-   "usage": "مع موظف الترانزيت أو الأمن.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-012",
-   "en": "Where do I collect my luggage?",
-   "ar": "أستلم الشنط منين؟",
-   "ipa": "/wer du aɪ kəˈlekt maɪ ˈlʌɡɪdʒ/",
-   "pron": "collect الضغط على lect، و luggage الضغط على lug.",
-   "grammar": "Where + do I + مصدر: سؤال عن المكان مع فعل حركة.",
-   "usage": "بعد نزول الطيارة، في صالة الوصول.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-013",
-   "en": "My luggage has not arrived.",
-   "ar": "شنطتي ما وصلتش.",
-   "ipa": "/maɪ ˈlʌɡɪdʒ hæz nɑt əˈraɪvd/",
-   "pron": "arrived الـ ed /d/ بعد /v/، والضغط على rived.",
-   "grammar": "Present perfect منفي: has not + التصريف التالت، لأن الأثر مستمر دلوقتي.",
-   "usage": "في مكتب المفقودات، هتحتاج رقم الرحلة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-014",
-   "en": "My suitcase is damaged.",
-   "ar": "الشنطة اتكسرت.",
-   "ipa": "/maɪ ˈsutkeɪs ɪz ˈdæmɪdʒd/",
-   "pron": "suitcase الضغط على suit، والـ ed في damaged /dʒd/.",
-   "grammar": "Present simple + صفة، بيوصف الحالة الحالية.",
-   "usage": "في مكتب الشكاوى في المطار، قبل ما تمشي.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-015",
-   "en": "I missed my flight.",
-   "ar": "الطيارة فاتتني.",
-   "ipa": "/aɪ mɪst maɪ flaɪt/",
-   "pron": "missed الـ ed /t/ بعد /s/، ومفيش /ɪd/.",
-   "grammar": "missed ماضي بسيط؛ الفعل miss هنا معناه «يفوّت».",
-   "usage": "عند كاونتر الشركة، وانت محتاج حل.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-016",
-   "en": "Can I change my flight?",
-   "ar": "ممكن أغير الطيارة؟",
-   "ipa": "/kæn aɪ tʃeɪndʒ maɪ flaɪt/",
-   "pron": "change الـ ch /tʃ/، ومفيش /g/ واضحة في الآخر.",
-   "grammar": "Can I + مصدر: طلب إذن أو إمكانية.",
-   "usage": "عند كاونتر الشركة أو على التطبيق.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-017",
-   "en": "Is the flight on time?",
-   "ar": "الطيارة في الميعاد؟",
-   "ipa": "/ɪz ðə flaɪt ɑn taɪm/",
-   "pron": "on time بتتوصل /ɑnˈtaɪm/ في الكلام السريع.",
-   "grammar": "on time صفة مركبة، عكس delayed.",
-   "usage": "قبل ما تروح المطار، مع أي موظف.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-018",
-   "en": "One window seat, please.",
-   "ar": "كرسي جنب الشباك، لو سمحت.",
-   "ipa": "/wʌn ˈwɪndoʊ sit pliz/",
-   "pron": "one /wʌn/، و window الضغط على win.",
-   "grammar": "اسم + عدد + please: طلب مختصر في مكان خدمي.",
-   "usage": "عند الكاونتر أو اختيار المقعد أونلاين.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-019",
-   "en": "Could I have an aisle seat?",
-   "ar": "ممكن كرسي على الممر؟",
-   "ipa": "/kʊd aɪ hæv ən aɪl sit/",
-   "pron": "aisle الـ s ساكتة، فبتتقال /aɪl/ زي I will المختصرة.",
-   "grammar": "Could I have + اسم: طلب مؤدب في موقف خدمي.",
-   "usage": "مع مضيف الطيارة أو الموظف.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-020",
-   "en": "Excuse me, this is my seat.",
-   "ar": "عن إذنك، ده كرسيي.",
-   "ipa": "/ɪkˈskjuz mi ðɪs ɪz maɪ sit/",
-   "pron": "excuse الـ x /ks/ والـ s /z/، والضغط على scuse.",
-   "grammar": "this is + ملكية: جملة تأكيد قصيرة.",
-   "usage": "على الطيارة أو القطر، بأدب من غير مواجهة.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-021",
-   "en": "Could you help me with my bag?",
-   "ar": "ممكن تساعدني في الشنطة؟",
-   "ipa": "/kʊd ju help mi wɪð maɪ bæɡ/",
-   "pron": "with /wɪð/ مجهورة، و bag /bæɡ/.",
-   "grammar": "help + شخص + with + اسم: صيغة طلب المساعدة.",
-   "usage": "في المطار أو القطر، مع مضيف أو راكب.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-022",
-   "en": "I have nothing to declare.",
-   "ar": "مفيش حاجة عندي أعلن عنها.",
-   "ipa": "/aɪ hæv ˈnʌθɪŋ tu dɪˈkler/",
-   "pron": "nothing الـ th /θ/، و declare الضغط على clare.",
-   "grammar": "nothing + to + مصدر: نفي قوي، والفعل في المثبت.",
-   "usage": "رد على موظف الجمارك في المطار.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-023",
-   "en": "Where is passport control?",
-   "ar": "الجوازات فين؟",
-   "ipa": "/wer ɪz ˈpɑspɔt kənˈtroʊl/",
-   "pron": "control الضغط على trol، والـ o /oʊ/.",
-   "grammar": "Where is + اسم: سؤال مكان بسيط.",
-   "usage": "في المطار، مع أي موظف.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-024",
-   "en": "I am here on holiday.",
-   "ar": "أنا هنا في إجازة.",
-   "ipa": "/aɪm hɪr ɑn ˈhɑlədeɪ/",
-   "pron": "holiday الضغط على hol، والـ i في النص /ɪ/.",
-   "grammar": "on + اسم: حرف جر ثابت مع holiday و business.",
-   "usage": "رد على موظف الجوازات، جملة قصيرة كافية.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-025",
-   "en": "I am travelling for work.",
-   "ar": "مسافر شغل.",
-   "ipa": "/aɪm ˈtrævəlɪŋ fər wɝk/",
-   "pron": "travelling الـ ll /l/ واحدة، والـ ng /ŋ/ من غير g.",
-   "grammar": "Present continuous للتعبير عن رحلة جارية.",
-   "usage": "رد على سؤال سبب الزيارة في الجوازات.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-026",
-   "en": "How long are you staying?",
-   "ar": "هتقعد قد إيه؟",
-   "ipa": "/haʊ lɑŋ ɑr ju ˈsteɪɪŋ/",
-   "pron": "staying فيها /eɪ/ بعدها /ɪ/، مش /steɪŋ/.",
-   "grammar": "How long + be + فاعل: سؤال عن المدة.",
-   "usage": "سؤال موظف الجوازات. الرد: I am staying for a week.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-027",
-   "en": "I am staying for a week.",
-   "ar": "هقعد أسبوع.",
-   "ipa": "/aɪm ˈsteɪɪŋ fər ə wik/",
-   "pron": "week /wik/ طويلة، ومفيش /wɪk/.",
-   "grammar": "for + مدة: المدة الكاملة للإقامة.",
-   "usage": "رد على سؤال المدة، أو في الفندق.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-028",
-   "en": "Where can I get a taxi?",
-   "ar": "ألاقي تاكسي فين؟",
-   "ipa": "/wer kæn aɪ ɡet ə ˈtæksi/",
-   "pron": "taxi الـ x /ks/، والضغط على tax.",
-   "grammar": "Where can I + مصدر: سؤال عن إمكانية ومكان.",
-   "usage": "بره المطار أو المحطة.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-029",
-   "en": "How much is the ticket to the city centre?",
-   "ar": "التذكرة لوسط البلد بكام؟",
-   "ipa": "/haʊ mʌtʃ ɪz ðə ˈtɪkɪt tu ðə ˈsɪti ˈsentər/",
-   "pron": "centre الضغط على cen، والـ re /ər/.",
-   "grammar": "How much is + اسم: سؤال عن السعر.",
-   "usage": "عند شباك التذاكر أو مع السواق.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-030",
-   "en": "Does this bus go to the airport?",
-   "ar": "الباص ده رايح المطار؟",
-   "ipa": "/dʌz ðɪs bʌs ɡoʊ tu ði ˈeəpɔt/",
-   "pron": "airport الضغط على air، والـ port /pɔt/.",
-   "grammar": "Does + فاعل + مصدر: سؤال Present simple.",
-   "usage": "وانت بتستقل باص أو قبل ما تطلع.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-031",
-   "en": "Is it far from here?",
-   "ar": "بعيد من هنا؟",
-   "ipa": "/ɪz ɪt fɑr frəm hɪr/",
-   "pron": "far /fɑr/، و from بتتقال /frəm/ خفيفة.",
-   "grammar": "far from: حرف جر ثابت مع far.",
-   "usage": "سؤال سريع عن المسافة، لأي حد.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-032",
-   "en": "Could you take me to this address?",
-   "ar": "ممكن توديني العنوان ده؟",
-   "ipa": "/kʊd ju teɪk mi tu ðɪs əˈdres/",
-   "pron": "address كاسم الضغط على ddress، ومفيش /ˈædres/.",
-   "grammar": "take me to + مكان: طلب توصيل.",
-   "usage": "مع سواق تاكسي، وانت بتوري العنوان مكتوب.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-033",
-   "en": "How long does the journey take?",
-   "ar": "الرحلة بتاخد قد إيه؟",
-   "ipa": "/haʊ lɑŋ dʌz ðə ˈdʒɝni teɪk/",
-   "pron": "journey الضغط على jour، والـ our /ɝ/.",
-   "grammar": "How long + does + فاعل + take: سؤال عن مدة الرحلة.",
-   "usage": "قبل ما تركب تاكسي أو قطر.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-034",
-   "en": "I would like a ticket to Alexandria.",
-   "ar": "عايز تذكرة للإسكندرية.",
-   "ipa": "/aɪ wʊd laɪk ə ˈtɪkɪt tu ˌælɪɡˈzɑndriə/",
-   "pron": "Alexandria الضغط على zan، والـ x /ɡz/.",
-   "grammar": "would like + اسم: طلب مؤدب.",
-   "usage": "في محطة القطر أو شباك التذاكر.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-035",
-   "en": "Is there a direct train?",
-   "ar": "فيه قطار مباشر؟",
-   "ipa": "/ɪz ðer ə dɪˈrekt treɪn/",
-   "pron": "direct الضغط على rect، والـ i /ɪ/ مش /aɪ/.",
-   "grammar": "Is there + اسم: سؤال عن وجود حاجة.",
-   "usage": "في المحطة، لو مش عايز تغيير.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-036",
-   "en": "Which platform does the train leave from?",
-   "ar": "القطر بيقوم من أي رصيف؟",
-   "ipa": "/wɪtʃ ˈplætfɔm dʌz ðə treɪn liv frɑm/",
-   "pron": "platform الضغط على plat، والـ orm /ɔm/.",
-   "grammar": "leave from + مكان: حرف الجر جزء من الفعل.",
-   "usage": "في المحطة، قبل الميعاد.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-037",
-   "en": "Is this seat taken?",
-   "ar": "الكرسي ده محجوز؟",
-   "ipa": "/ɪz ðɪs sit ˈteɪkən/",
-   "pron": "taken الضغط على ta، والـ en /ən/ خفيفة.",
-   "grammar": "Present simple في صيغة المبني للمجهول، من غير by.",
-   "usage": "على القطر أو في صالة انتظار.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-038",
-   "en": "I think I left my phone in the taxi.",
-   "ar": "أظن نسيت تليفوني في التاكسي.",
-   "ipa": "/aɪ θɪŋk aɪ left maɪ foʊn ɪn ðə ˈtæksi/",
-   "pron": "left /left/، و phone الـ ph /f/.",
-   "grammar": "think + جملة كاملة من غير that في الكلام العادي.",
-   "usage": "في مكتب المفقودات أو مع الشرطة.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-039",
-   "en": "Where is the nearest metro station?",
-   "ar": "أقرب محطة مترو فين؟",
-   "ipa": "/wer ɪz ðə ˈnɪrɪst ˈmetroʊ ˈsteɪʃən/",
-   "pron": "nearest الضغط على near، و metro الضغط على me.",
-   "grammar": "nearest صيغة تفضيل عليا من near.",
-   "usage": "في الشارع، لأي حد بيمشي.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-040",
-   "en": "Can I pay by card?",
-   "ar": "ممكن أدفع بالكارت؟",
-   "ipa": "/kæn aɪ peɪ baɪ kɑd/",
-   "pron": "pay /peɪ/، و card /kɑd/ بـ /ɑ/ في البريطاني.",
-   "grammar": "pay by + وسيلة الدفع: حرف الجر by.",
-   "usage": "في أي مكان، قبل ما تطلب أو تدفع.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-041",
-   "en": "Do you speak English?",
-   "ar": "بتتكلم إنجليزي؟",
-   "ipa": "/du ju spik ˈɪŋɡlɪʃ/",
-   "pron": "English فيها /ŋɡ/ ورا بعض، والـ sh /ʃ/.",
-   "grammar": "speak + لغة، من غير the.",
-   "usage": "أول جملة تقولها لما تحس إن الطرف التاني مش فاهم.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-042",
-   "en": "Could you write it down, please?",
-   "ar": "ممكن تكتبها، لو سمحت؟",
-   "ipa": "/kʊd ju raɪt ɪt daʊn pliz/",
-   "pron": "write الـ w ساكتة، فبتتقال /raɪt/ زي right.",
-   "grammar": "فعل + مفعول + down: down هنا معناها «على ورق».",
-   "usage": "لما تحتاج عنوان أو رقم مكتوب.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-043",
-   "en": "Where is the information desk?",
-   "ar": "مكتب الاستعلامات فين؟",
-   "ipa": "/wer ɪz ðə ˌɪnfəˈmeɪʃən desk/",
-   "pron": "information الضغط على ma، والـ tion /ʃən/.",
-   "grammar": "Where is + اسم: سؤال مكان.",
-   "usage": "في المطار أو المحطة، أول سؤال تسأله.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-044",
-   "en": "Have a good flight.",
-   "ar": "رحلة سعيدة.",
-   "ipa": "/hæv ə ɡʊd flaɪt/",
-   "pron": "flight الـ gh ساكتة، والـ i /aɪ/.",
-   "grammar": "Have + صفة + اسم: صيغة تمنّي.",
-   "usage": "لمسافر، في المطار أو قبل ما يطلع الطيارة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-045",
-   "en": "I am looking for gate twelve.",
-   "ar": "بدوّر على البوابة ١٢.",
-   "ipa": "/aɪm ˈlʊkɪŋ fər ɡeɪt twelv/",
-   "pron": "twelve فيها /tw/ و/v/، ومفيش /twelf/ بـ /f/.",
-   "grammar": "look for = يبحث عن، فعل مركب بحرف جر ثابت.",
-   "usage": "في المطار، مع أي موظف.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-046",
-   "en": "Which terminal does EgyptAir use?",
-   "ar": "مصر للطيران على أي ترمينال؟",
-   "ipa": "/wɪtʃ ˈtɝmɪnəl dʌz ˌidʒɪptˈer juz/",
-   "pron": "terminal الضغط على ter، والـ al في الآخر /əl/ مش /æl/.",
-   "grammar": "Which + الاسم، وبعدها الفعل المساعد does.",
-   "usage": "لمكتب الاستعلامات أو أي موظف في المطار.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-047",
-   "en": "My flight was cancelled. What should I do?",
-   "ar": "طيارتي اتلغت. أعمل إيه؟",
-   "ipa": "/maɪ flaɪt wʌz ˈkænsəld wʌt ʃʊd aɪ du/",
-   "pron": "cancelled الـ ed /d/ بعد /l/، والضغط على can.",
-   "grammar": "was + التصريف التالت للفعل (cancelled).",
-   "usage": "للكاونتر أو خدمة العملاء، بذوق حتى لو متضايق.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-048",
-   "en": "Can I get on an earlier flight?",
-   "ar": "ينفع أطلع طيارة أبدر؟",
-   "ipa": "/kæn aɪ ɡɛt ɑn ən ˈɝliər flaɪt/",
-   "pron": "earlier الـ ear /ɝ/ مش /i/، والضغط على ear.",
-   "grammar": "earlier صفة مقارنة معناها أبدر من الميعاد.",
-   "usage": "للكاونتر، لو عايز تسافر بدري.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-049",
-   "en": "Is there an extra fee for extra luggage?",
-   "ar": "فيه رسوم زيادة على الشنطة الزيادة؟",
-   "ipa": "/ɪz ðɛr ən ˈɛkstrə fi fɔr ˈɛkstrə ˈlʌɡɪdʒ/",
-   "pron": "luggage الـ u /ʌ/ والـ gg /ɡ/، والضغط على lug.",
-   "grammar": "Is there + اسم = فيه حاجة؟ و fee بتتقال /fi/.",
-   "usage": "للكاونتر وقت تسجيل الشنط.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-050",
-   "en": "Where can I charge my phone?",
-   "ar": "أشحن تليفوني منين؟",
-   "ipa": "/wɛr kæn aɪ tʃɑrdʒ maɪ foʊn/",
-   "pron": "charge الـ ch /tʃ/ والـ ar /ɑr/، والـ ge في الآخر /dʒ/.",
-   "grammar": "Where can I + فعل من غير to.",
-   "usage": "لأي موظف في المطار أو الكافيه.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-051",
-   "en": "Is there Wi-Fi at the airport?",
-   "ar": "فيه واي فاي في المطار؟",
-   "ipa": "/ɪz ðɛr ˈwaɪfaɪ æt ði ˈɛrpɔrt/",
-   "pron": "Wi-Fi بتنطق /ˈwaɪfaɪ/ والضغط على wi، والـ airport الضغط على air.",
-   "grammar": "at + المكان، و the بتنطق /ði/ قبل حرف متحرك زي airport.",
-   "usage": "للموظف أو لأي حد حواليك، عادي.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-052",
-   "en": "I lost my boarding pass.",
-   "ar": "ضاعت مني ورقة الصعود للطيارة.",
-   "ipa": "/aɪ lɔst maɪ ˈbɔrdɪŋ pæs/",
-   "pron": "boarding الـ oa /ɔr/ والـ ing /ɪŋ/ من غير g، و pass الـ a /æ/.",
-   "grammar": "الماضي lost من lose، ومفيش was مع الفعل.",
-   "usage": "للكاونتر أو البوابة، بسرعة.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-053",
-   "en": "The boarding pass is on my phone.",
-   "ar": "ورقة الصعود على الموبايل.",
-   "ipa": "/ðə ˈbɔrdɪŋ pæs ɪz ɑn maɪ foʊn/",
-   "pron": "on /ɑn/ مش /ɒn/، و pass الـ a قصيرة /æ/.",
-   "grammar": "on my phone = على الموبايل (مش in).",
-   "usage": "للموظف على البوابة لما يطلب الورقة.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-054",
-   "en": "Do I have to change trains?",
-   "ar": "لازم أغير قطارات؟",
-   "ipa": "/du aɪ hæv tə tʃeɪndʒ treɪnz/",
-   "pron": "change الـ ch /tʃ/ والـ a /eɪ/، والـ trains الـ ai /eɪ/.",
-   "grammar": "have to = لازم، وبتتقال /hæv tə/ سريعة.",
-   "usage": "في المحطة، للسائق أو لأي مسافر.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-055",
-   "en": "What time is the last train?",
-   "ar": "آخر قطار الساعة كام؟",
-   "ipa": "/wʌt taɪm ɪz ðə læst treɪn/",
-   "pron": "last الـ a /æ/، والـ t في الآخر واضحة.",
-   "grammar": "What time + فعل to be + الاسم.",
-   "usage": "في المحطة، لأي موظف أو مسافر.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-056",
-   "en": "Please take the shortest way.",
-   "ar": "خد أقرب طريق، لو سمحت.",
-   "ipa": "/pliz teɪk ðə ˈʃɔrtəst weɪ/",
-   "pron": "shortest الـ or /ɔr/ والـ est /əst/ مش /ɛst/.",
-   "grammar": "الأمر بيبدأ بالفعل من غير فاعل، و please بتلطّف الطلب.",
-   "usage": "للسواق تاكسي، بذوق.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-057",
-   "en": "Is there a bus to the hotel?",
-   "ar": "فيه باص للفندق؟",
-   "ipa": "/ɪz ðɛr ə bʌs tə ðə hoʊˈtɛl/",
-   "pron": "hotel الضغط على tel، والـ o الأول /oʊ/.",
-   "grammar": "a لأول مرة، the للفندق اللي انت عارفه.",
-   "usage": "في المطار أو الشارع، لأي حد.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-058",
-   "en": "Where can I buy a SIM card?",
-   "ar": "أشتري خط موبايل منين؟",
-   "ipa": "/wɛr kæn aɪ baɪ ə sɪm kɑrd/",
-   "pron": "SIM بتنطق حروف /sɪm/ مش كلمة، و card الـ ar /ɑr/.",
-   "grammar": "buy من غير to بعد can.",
-   "usage": "في المطار أو أي كشك موبايلات.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-059",
-   "en": "Do you have a map of the city?",
-   "ar": "عندك خريطة للمدينة؟",
-   "ipa": "/du ju hæv ə mæp əv ðə ˈsɪti/",
-   "pron": "city الـ c /s/ مش /k/، والـ map الـ a /æ/.",
-   "grammar": "Do you have = عندك؟، والرد بـ I do أو I don't.",
-   "usage": "لمكتب الاستعلامات أو الاستقبال.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-060",
-   "en": "Can I leave my bag here for two hours?",
-   "ar": "ممكن أسيب شنطتي هنا ساعتين؟",
-   "ipa": "/kæn aɪ liv maɪ bæɡ hɪr fɔr tu ˈaʊərz/",
-   "pron": "leave الـ ea /i/، و hours الـ h ساكتة والـ our /aʊər/.",
-   "grammar": "for + المدة = لمدة، ومش بنقول for two hours ago.",
-   "usage": "لأمانة الفندق أو الكافيه.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-061",
-   "en": "I am travelling with my family.",
-   "ar": "مسافر مع عيلتي.",
-   "ipa": "/aɪ æm ˈtrævəlɪŋ wɪð maɪ ˈfæməli/",
-   "pron": "travelling الـ ll /l/ واحدة في الأمريكي، والـ ing /ɪŋ/.",
-   "grammar": "with = مع، و my قبل العيلة من غير the.",
-   "usage": "للكاونتر أو أي حد بيسأل معاك مين.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-062",
-   "en": "Can I sit next to my wife?",
-   "ar": "ينفع أقعد جنب مراتي؟",
-   "ipa": "/kæn aɪ sɪt nɛkst tə maɪ waɪf/",
-   "pron": "wife الـ i /aɪ/ والـ e في الآخر ساكتة.",
-   "grammar": "next to = جنب، ومش next of.",
-   "usage": "للكاونتر أو للمسافرين اللي جنبك.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-063",
-   "en": "How do I get to the airport at four in the morning?",
-   "ar": "أوصل المطار الساعة أربعة الصبح إزاي؟",
-   "ipa": "/haʊ du aɪ ɡɛt tə ði ˈɛrpɔrt æt fɔr ɪn ðə ˈmɔrnɪŋ/",
-   "pron": "morning الـ or /ɔr/ والـ ing /ɪŋ/، والـ airport الضغط على air.",
-   "grammar": "How do I + فعل = إزاي أعمل حاجة؟ و at للساعة.",
-   "usage": "للسواق أو موظف الفندق، بليل.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-064",
-   "en": "Where do I pick up the rental car?",
-   "ar": "أستلم عربية الإيجار منين؟",
-   "ipa": "/wɛr du aɪ pɪk ʌp ðə ˈrɛntəl kɑr/",
-   "pron": "rental الـ al /əl/، و car الـ ar /ɑr/.",
-   "grammar": "pick up فعل مركب وبينفصل: pick the car up.",
-   "usage": "لموظف تأجير السيارات.",
-   "level": "A2"
-  },
-  {
-   "id": "travel-065",
-   "en": "I need a taxi, please.",
-   "ar": "أنا عايز تاكسي لو سمحت.",
-   "ipa": "/aɪ nid ə ˈtæksi pliz/",
-   "pron": "taxi الضغط على tax، والـ x بتتنطق /ks/.",
-   "grammar": "I need + اسم: أطلب حاجة بسيطة من غير جملة كاملة.",
-   "usage": "أول ما تخرج من المطار أو المحطة، بتقولها للسواق أو للموظف.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-066",
-   "en": "Where is the airport?",
-   "ar": "فين المطار؟",
-   "ipa": "/wɛr ɪz ðə ˈɛrpɔrt/",
-   "pron": "airport الضغط على air، والـ r في الآخر خفيفة.",
-   "grammar": "Where is + مكان: سؤال عن المكان.",
-   "usage": "لو تايه أو عايز تعرف الاتجاه، ومعاك شنطة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-067",
-   "en": "I have one bag.",
-   "ar": "معايا شنطة واحدة.",
-   "ipa": "/aɪ hæv wʌn bæɡ/",
-   "pron": "one بتتنطق /wʌn/ مش /won/.",
-   "grammar": "I have + عدد + اسم: بتقول عندك إيه.",
-   "usage": "عند الكاونتر لما يسألوك عندك كام شنطة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-068",
-   "en": "This is my passport.",
-   "ar": "ده جواز سفري.",
-   "ipa": "/ðɪs ɪz maɪ ˈpæspɔrt/",
-   "pron": "passport الضغط على pass، والـ th في this /ð/.",
-   "grammar": "This is + اسم: تعرّف على حاجة قريبة منك.",
-   "usage": "وانت بتدّي الجواز للموظف في المطار أو الفندق.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-069",
-   "en": "I am going to Cairo.",
-   "ar": "أنا رايح القاهرة.",
-   "ipa": "/aɪ æm ˈɡoʊɪŋ tə ˈkaɪroʊ/",
-   "pron": "going بـ /oʊ/ أمريكي مش /əʊ/.",
-   "grammar": "am going to + مكان: بتقول رايح فين.",
-   "usage": "لما حد يسألك رايح فين، في التاكسي أو عند البوابة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-070",
-   "en": "How much is the ticket?",
-   "ar": "التذكرة بكام؟",
-   "ipa": "/haʊ mʌtʃ ɪz ðə ˈtɪkɪt/",
-   "pron": "how much الضغط على much، والـ ch /tʃ/.",
-   "grammar": "How much is + اسم: سؤال عن السعر.",
-   "usage": "عند شباك التذاكر أو على تطبيق الحجز.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-071",
-   "en": "I want a window seat.",
-   "ar": "عايز كرسي جنب الشباك.",
-   "ipa": "/aɪ wɑnt ə ˈwɪndoʊ sit/",
-   "pron": "window بـ /oʊ/ في الآخر، والـ seat طويلة /i/.",
-   "grammar": "I want + اسم: طلب مباشر ومهذب.",
-   "usage": "وانت بتحجز أو بتختار كرسيك على الكمبيوتر.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-072",
-   "en": "The flight is late.",
-   "ar": "الطيارة متأخرة.",
-   "ipa": "/ðə flaɪt ɪz leɪt/",
-   "pron": "flight فيها /fl/ وبعدها /aɪ/، والـ gh مش بتتنطق.",
-   "grammar": "The + اسم + is + صفة: وصف بسيط للحالة.",
-   "usage": "لما تقرا الشاشة أو حد يقولك الطيارة اتأخرت.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-073",
-   "en": "Where is my gate?",
-   "ar": "فين البوابة بتاعتي؟",
-   "ipa": "/wɛr ɪz maɪ ɡeɪt/",
-   "pron": "gate فيها /eɪ/ مش /e/.",
-   "grammar": "Where is my + اسم: سؤال عن حاجة تخصك.",
-   "usage": "جوه صالة المطار وانت بتدور على بوابة الطيارة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-074",
-   "en": "I am here for a holiday.",
-   "ar": "أنا هنا في أجازة.",
-   "ipa": "/aɪ æm hɪr fɔr ə ˈhɑlədeɪ/",
-   "pron": "holiday الضغط على hol، والـ day خفيفة في الآخر.",
-   "grammar": "I am here for + سبب: بتقول سبب وجودك.",
-   "usage": "في الجوازات لما يسألوك جاي ليه.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-075",
-   "en": "I need a hotel for one night.",
-   "ar": "عايز فندق لليلة واحدة.",
-   "ipa": "/aɪ nid ə hoʊˈtɛl fɔr wʌn naɪt/",
-   "pron": "hotel الضغط على tel، مش على ho.",
-   "grammar": "for + مدة: بتحدد المدة.",
-   "usage": "في التاكسي أو عند مكتب الاستعلامات.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-076",
-   "en": "Is there a bus to the city?",
-   "ar": "فيه أتوبيس للمدينة؟",
-   "ipa": "/ɪz ðɛr ə bʌs tə ðə ˈsɪti/",
-   "pron": "there بـ /ðɛr/، والـ bus قصيرة /ʌ/.",
-   "grammar": "Is there + اسم: سؤال عن وجود حاجة.",
-   "usage": "بره المطار وانت بتدور على مواصلة رخيصة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-077",
-   "en": "I do not speak English well.",
-   "ar": "مش بتكلم إنجليزي كويس.",
-   "ipa": "/aɪ du nɑt spik ˈɪŋɡlɪʃ wɛl/",
-   "pron": "speak فيها /i/ طويلة، والـ ng /ŋ/.",
-   "grammar": "do not + فعل: نفي بسيط في المضارع.",
-   "usage": "لما تحس إن الكلام جرى منك، قولها بدل ما تسكت.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-078",
-   "en": "Please speak slowly.",
-   "ar": "اتكلم بالراحة لو سمحت.",
-   "ipa": "/pliz spik ˈsloʊli/",
-   "pron": "slowly فيها /oʊ/ وبعدها /li/.",
-   "grammar": "صفة + ly: تحويل الصفة لطريقة.",
-   "usage": "أول ما تلاقي حد بيتكلم بسرعة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-079",
-   "en": "Can you help me?",
-   "ar": "ممكن تساعدني؟",
-   "ipa": "/kæn ju hɛlp mi/",
-   "pron": "help فيها /h/ واضحة، والـ can خفيفة.",
-   "grammar": "Can you + فعل: طلب مؤدب.",
-   "usage": "أي وقت محتاج مساعدة في المطار أو الفندق.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-080",
-   "en": "Where can I change money?",
-   "ar": "فين أقدر أغير فلوس؟",
-   "ipa": "/wɛr kæn aɪ tʃeɪndʒ ˈmʌni/",
-   "pron": "change فيها /tʃ/، والـ money الضغط على mun.",
-   "grammar": "Where can I + فعل: سؤال عن مكان ممكن تعمل فيه حاجة.",
-   "usage": "لما توصل ومعاك عملة تانية ومحتاج فلوس محلية.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-081",
-   "en": "My bag is heavy.",
-   "ar": "شنطتي تقيلة.",
-   "ipa": "/maɪ bæɡ ɪz ˈhɛvi/",
-   "pron": "heavy الضغط على hev، والـ ea مش /i/ طويلة.",
-   "grammar": "My + اسم + is + صفة: بتوصف حاجة تخصك.",
-   "usage": "وانت شايل الشنطة أو بتسأل حد يساعدك.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-082",
-   "en": "I lost my ticket.",
-   "ar": "ضيّعت التذكرة.",
-   "ipa": "/aɪ lɔst maɪ ˈtɪkɪt/",
-   "pron": "lost فيها /ɔ/ أمريكية، مش /ɒ/.",
-   "grammar": "lost: ماضي lose، والتصريف مش منتظم.",
-   "usage": "عند الكاونتر أو البوابة لما يطلبوا التذكرة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-083",
-   "en": "The hotel is near the airport.",
-   "ar": "الفندق قريب من المطار.",
-   "ipa": "/ðə hoʊˈtɛl ɪz nɪr ðə ˈɛrpɔrt/",
-   "pron": "near فيها /ɪ/ قصيرة وبعدها r.",
-   "grammar": "is near: وصف القرب، من غير any.",
-   "usage": "لما تشرح مكان الفندق أو تسأل لو قريب.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-084",
-   "en": "I want to go to the hotel.",
-   "ar": "عايز أروح الفندق.",
-   "ipa": "/aɪ wɑnt tə ɡoʊ tə ðə hoʊˈtɛl/",
-   "pron": "go to: الـ to خفيفة /tə/ مش /tu/.",
-   "grammar": "want to + فعل: نية أو طلب.",
-   "usage": "لما تركب تاكسي وتقول للسواق رايح فين.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-085",
-   "en": "I am waiting for my friend.",
-   "ar": "مستني صاحبي.",
-   "ipa": "/aɪ æm ˈweɪtɪŋ fɔr maɪ frɛnd/",
-   "pron": "waiting فيها /eɪ/، والـ ing خفيفة.",
-   "grammar": "am + فعل + ing: حاجة بتحصل دلوقتي.",
-   "usage": "لما حد يسألك مستني حد ولا لأ.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-086",
-   "en": "What time is the flight?",
-   "ar": "الطيارة الساعة كام؟",
-   "ipa": "/wʌt taɪm ɪz ðə flaɪt/",
-   "pron": "time فيها /aɪ/، والـ fl في flight.",
-   "grammar": "What time is + اسم: سؤال عن الموعد.",
-   "usage": "قبل ما تنزل من الفندق أو تروح المطار.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-087",
-   "en": "I have a return ticket.",
-   "ar": "معايا تذكرة ذهاب وعودة.",
-   "ipa": "/aɪ hæv ə rɪˈtɜrn ˈtɪkɪt/",
-   "pron": "return الضغط على turn، والـ r في الآخر.",
-   "grammar": "return ticket: تذكرة رايح جاي في كلمة واحدة.",
-   "usage": "عند الكاونتر لما يسألوك تذكرة في اتجاه واحد ولا لأ.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-088",
-   "en": "Where is the toilet?",
-   "ar": "فين الحمام؟",
-   "ipa": "/wɛr ɪz ðə ˈtɔɪlət/",
-   "pron": "toilet الضغط على toi، والـ let خفيفة.",
-   "grammar": "Where is the + اسم: سؤال عن مكان محدد.",
-   "usage": "في المطار أو أي مكان عام.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-089",
-   "en": "I am hungry.",
-   "ar": "أنا جعان.",
-   "ipa": "/aɪ æm ˈhʌŋɡri/",
-   "pron": "hungry الضغط على hun، والـ ng /ŋɡ/.",
-   "grammar": "I am + صفة: بتقول حالتك.",
-   "usage": "في رحلة طويلة أو بعد ما توصل.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-090",
-   "en": "Can I have some water, please?",
-   "ar": "ممكن مية لو سمحت؟",
-   "ipa": "/kæn aɪ hæv sʌm ˈwɔtər/",
-   "pron": "water بـ /ɔ/ أمريكية والـ r في الآخر.",
-   "grammar": "Can I have + اسم: طلب مؤدب في مكان خدمة.",
-   "usage": "على الطيارة أو في أي كافيه.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-091",
-   "en": "I do not understand.",
-   "ar": "أنا مش فاهم.",
-   "ipa": "/aɪ du nɑt ˌʌndərˈstænd/",
-   "pron": "understand الضغط على stand، والـ er خفيفة.",
-   "grammar": "do not + فعل: نفي بسيط.",
-   "usage": "لما حد يتكلم بسرعة أو بلهجة صعبة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-092",
-   "en": "How far is the hotel?",
-   "ar": "الفندق بعيد قد إيه؟",
-   "ipa": "/haʊ fɑr ɪz ðə hoʊˈtɛl/",
-   "pron": "far فيها /ɑr/ أمريكية، مش /ɑː/.",
-   "grammar": "How far: سؤال عن المسافة مش عن الوقت.",
-   "usage": "وانت في التاكسي أو بتقرر تمشي ولا تركب.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-093",
-   "en": "I need a receipt.",
-   "ar": "عايز إيصال.",
-   "ipa": "/aɪ nid ə rɪˈsit/",
-   "pron": "receipt فيها p ساكتة خالص، والضغط على ceit.",
-   "grammar": "I need + اسم: طلب حاجة بسيطة.",
-   "usage": "بعد ما تدفع في أي مكان، للفندق أو للمصاريف.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-094",
-   "en": "My room is very small.",
-   "ar": "أوضتي صغيرة قوي.",
-   "ipa": "/maɪ rum ɪz ˈvɛri smɔl/",
-   "pron": "very الضغط على ve، والـ small بـ /ɔ/.",
-   "grammar": "very + صفة: تقوية الوصف.",
-   "usage": "في الاستقبال لو الأوضة مش زي اللي حجزت.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-095",
-   "en": "The taxi is expensive.",
-   "ar": "التاكسي غالي.",
-   "ipa": "/ðə ˈtæksi ɪz ɪkˈspɛnsɪv/",
-   "pron": "expensive الضغط على pen، والـ x /ks/.",
-   "grammar": "The + اسم + is + صفة: وصف بسيط.",
-   "usage": "وانت بتفاصل مع السواق أو بتحكي لحد.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-096",
-   "en": "I want to pay by card.",
-   "ar": "عايز أدفع بالكارت.",
-   "ipa": "/aɪ wɑnt tə peɪ baɪ kɑrd/",
-   "pron": "pay فيها /eɪ/، والـ by /baɪ/ مش /bi/.",
-   "grammar": "pay by + وسيلة الدفع: البطاقة أو الكاش.",
-   "usage": "عند الكاشير أو في الاستقبال.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-097",
-   "en": "Where is the exit?",
-   "ar": "فين الخروج؟",
-   "ipa": "/wɛr ɪz ðə ˈɛɡzɪt/",
-   "pron": "exit فيها /ɡz/، والضغط على ex.",
-   "grammar": "Where is the + اسم: سؤال عن مكان.",
-   "usage": "جوه المطار أو المول وانت بتدور على باب الخروج.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-098",
-   "en": "I am on holiday with my family.",
-   "ar": "أنا في أجازة مع عيلتي.",
-   "ipa": "/aɪ æm ɑn ˈhɑlədeɪ wɪð maɪ ˈfæməli/",
-   "pron": "family الضغط على fam، والـ with بـ /ð/.",
-   "grammar": "with + شخص: بتقول معاك مين.",
-   "usage": "في الجوازات أو لما تسأل عن أوضة عائلية.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-099",
-   "en": "Please call a taxi for me.",
-   "ar": "ناديلي تاكسي لو سمحت.",
-   "ipa": "/pliz kɔl ə ˈtæksi fɔr mi/",
-   "pron": "call فيها /ɔ/ أمريكية، والـ for خفيفة.",
-   "grammar": "Please + فعل + for me: طلب خدمة لحد.",
-   "usage": "في الاستقبال أو في أي محل.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-100",
-   "en": "The airport is very big.",
-   "ar": "المطار كبير قوي.",
-   "ipa": "/ðə ˈɛrpɔrt ɪz ˈvɛri bɪɡ/",
-   "pron": "airport الضغط على air، والـ big قصيرة.",
-   "grammar": "very + صفة: تقوية الوصف.",
-   "usage": "لما تشرح لحد إنك محتاج وقت توصل للبوابة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-101",
-   "en": "I arrive at nine in the morning.",
-   "ar": "بوصل تسعة الصبح.",
-   "ipa": "/aɪ əˈraɪv æt naɪn ɪn ðə ˈmɔrnɪŋ/",
-   "pron": "arrive الضغط على rive، والـ at خفيفة.",
-   "grammar": "at + الساعة: بتحدد الوقت.",
-   "usage": "لما تبعت رسالة للفندق أو للي هيستقبلك.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-102",
-   "en": "Thank you for your help.",
-   "ar": "شكراً على مساعدتك.",
-   "ipa": "/θæŋk ju fɔr jɔːr hɛlp/",
-   "pron": "thank فيها /θ/، والـ th مش /t/.",
-   "grammar": "Thank you for + اسم: شكر على حاجة معينة.",
-   "usage": "بعد أي مساعدة في المطار أو الفندق.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-103",
-   "en": "I need my key, please.",
-   "ar": "عايز المفتاح بتاعي لو سمحت.",
-   "ipa": "/aɪ nid maɪ ki pliz/",
-   "pron": "key فيها /k/ وبعدها /i/ طويلة.",
-   "grammar": "I need my + اسم: طلب حاجة تخصك.",
-   "usage": "في استقبال الفندق لما تنسى المفتاح في الأوضة.",
-   "level": "A1"
-  },
-  {
-   "id": "travel-104",
-   "en": "My flight was delayed, so I missed my connection.",
-   "ar": "طيارتي اتأخرت فضيّعت الرحلة اللي بعدها.",
-   "ipa": "/maɪ flaɪt wəz dɪˈleɪd soʊ aɪ mɪst maɪ kəˈnɛkʃən/",
-   "pron": "delayed الضغط على lay، والـ connection الضغط على nec.",
-   "grammar": "so + نتيجة: تربط السبب بالنتيجة.",
-   "usage": "لما تحكي لمكتب الشركة ليه محتاج ترتيب رحلة تانية.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-105",
-   "en": "I'd like to change my return date if possible.",
-   "ar": "عايز أغيّر تاريخ العودة لو ينفع.",
-   "ipa": "/aɪd laɪk tə tʃeɪndʒ maɪ rɪˈtɜrn deɪt ɪf ˈpɑsəbəl/",
-   "pron": "I'd = I would، والضغط في possible على pos.",
-   "grammar": "I'd like to + مصدر: طلب مؤدب، و if possible بتلطّف الطلب.",
-   "usage": "في مكتب الشركة أو على التليفون مع خدمة العملاء.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-106",
-   "en": "Could you check whether my luggage was loaded?",
-   "ar": "ممكن تتأكد لو شنطتي اتحمّلت على الطيارة؟",
-   "ipa": "/kʊd ju tʃɛk ˈwɛðər maɪ ˈlʌɡɪdʒ wəz ˈloʊdɪd/",
-   "pron": "whether بـ /ð/، والـ luggage الضغط على lug.",
-   "grammar": "Could you check whether + جملة: سؤال مؤدب عن معلومة.",
-   "usage": "عند مكتب الشنط المفقودة أو الكاونتر.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-107",
-   "en": "I've been waiting for my bag for over an hour.",
-   "ar": "مستني شنطتي أكتر من ساعة.",
-   "ipa": "/aɪv bɪn ˈweɪtɪŋ fɔr maɪ bæɡ fɔr ˈoʊvər ən ˈaʊər/",
-   "pron": "I've been = I have been، والـ hour فيها h ساكتة.",
-   "grammar": "have been + ing: حاجة بدأت ولسه مستمرة.",
-   "usage": "وانت واقف على سير الشنط ومحتاج تشتكي.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-108",
-   "en": "Do you know if there's a shuttle bus to the terminal?",
-   "ar": "تعرف لو فيه باص بيودي على الترمينال؟",
-   "ipa": "/du ju noʊ ɪf ðɛrz ə ˈʃʌtəl bʌs tə ðə ˈtɜrmɪnəl/",
-   "pron": "shuttle الضغط على shut، والـ terminal الضغط على ter.",
-   "grammar": "Do you know if + جملة: سؤال غير مباشر، ألطف من السؤال المباشر.",
-   "usage": "لما تسأل موظف أو حد واقف في مطار كبير.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-109",
-   "en": "I'd rather take the train than fly, to be honest.",
-   "ar": "أنا أفضّل القطر عن الطيارة بصراحة.",
-   "ipa": "/aɪd ˈræðər teɪk ðə treɪn ðæn flaɪ tə bi ˈɑnəst/",
-   "pron": "rather فيها /ð/، والـ honest فيها h ساكتة.",
-   "grammar": "would rather + فعل + than: تفضيل بين حاجتين.",
-   "usage": "في كلام عادي مع زميل أو صاحب عن السفر.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-110",
-   "en": "We're supposed to check out by noon, aren't we?",
-   "ar": "المفروض نسيب الأوضة قبل الضهر، صح؟",
-   "ipa": "/wɪr səˈpoʊzd tə tʃɛk aʊt baɪ nun ˈɑrənt wi/",
-   "pron": "supposed الضغط على posed، والـ by /baɪ/.",
-   "grammar": "be supposed to: المفروض، و aren't we سؤال تأكيد.",
-   "usage": "وانت بتتكلم مع اللي معاك في الفندق.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-111",
-   "en": "If the room isn't ready, could I leave my bags here?",
-   "ar": "لو الأوضة مش جاهزة، ممكن أسيب شنطي هنا؟",
-   "ipa": "/ɪf ðə rum ˈɪzənt ˈrɛdi kʊd aɪ liv maɪ bæɡz hɪr/",
-   "pron": "isn't فيها t خفيفة جداً، والـ ready الضغط على re.",
-   "grammar": "If + مضارع + طلب: شرط بسيط مع طلب مؤدب.",
-   "usage": "في الاستقبال لما توصل قبل معاد التسجيل.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-112",
-   "en": "The airline has offered me a hotel for the night.",
-   "ar": "الشركة عرضت عليّ فندق لليلة.",
-   "ipa": "/ði ˈɛrlaɪn həz ˈɔfərd mi ə hoʊˈtɛl fɔr ðə naɪt/",
-   "pron": "airline الضغط على air، والـ offered الضغط على of.",
-   "grammar": "has offered: مضارع تام للنتيجة الحالية.",
-   "usage": "لما تحكي ليه مش هتنام في البيت أو في فندقك.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-113",
-   "en": "I was told at the desk that breakfast was included.",
-   "ar": "قالولي في الاستقبال إن الفطار داخل في السعر.",
-   "ipa": "/aɪ wəz toʊld æt ðə dɛsk ðæt ˈbrɛkfəst wəz ɪnˈkludɪd/",
-   "pron": "told فيها /oʊ/، والـ included الضغط على clu.",
-   "grammar": "was told: مبني للمجهول، بتقول حد قالك.",
-   "usage": "لما تحصل مشكلة على الفطار ويقولوا مش مدفوع.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-114",
-   "en": "Would it be possible to get a late check-out?",
-   "ar": "ينفع أعمل خروج متأخر؟",
-   "ipa": "/wʊd ɪt bi ˈpɑsəbəl tə ɡɛt ə leɪt ˈtʃɛkaʊt/",
-   "pron": "late فيها /eɪ/، والـ check-out الضغط على check.",
-   "grammar": "Would it be possible to: أرقى صيغة طلب.",
-   "usage": "في الفندق لو محتاج تقعد بعد الضهر.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-115",
-   "en": "I need to report a missing suitcase before I leave.",
-   "ar": "لازم أبلّغ عن شنطة ضايعة قبل ما أمشي.",
-   "ipa": "/aɪ nid tə rɪˈpɔrt ə ˈmɪsɪŋ ˈsutkeɪs bɪˈfɔr aɪ liv/",
-   "pron": "suitcase الضغط على suit، والـ missing الضغط على miss.",
-   "grammar": "need to + فعل، و before + جملة: الترتيب الزمني.",
-   "usage": "في مكتب الشنط المفقودة جوه المطار.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-116",
-   "en": "They put me on standby, so I'm waiting for a seat.",
-   "ar": "حطوني في قايمة الانتظار، فمستني كرسي.",
-   "ipa": "/ðeɪ pʊt mi ɑn ˈstændbaɪ soʊ aɪm ˈweɪtɪŋ fɔr ə sit/",
-   "pron": "standby الضغط على stand، والـ put زي cut في الماضي.",
-   "grammar": "put on standby: تعبير ثابت معناه انتظار مكان فاضي.",
-   "usage": "لما تكون على قايمة الانتظار في المطار.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-117",
-   "en": "I've already paid for the room, so I just need the key.",
-   "ar": "دفعت الأوضة خلاص، فمحتاج المفتاح بس.",
-   "ipa": "/aɪv ɔlˈrɛdi peɪd fɔr ðə rum soʊ aɪ dʒʌst nid ðə ki/",
-   "pron": "already الضغط على re، والـ paid فيها /eɪ/.",
-   "grammar": "have already + p.p: حاجة خلصت قبل دلوقتي.",
-   "usage": "في الاستقبال لو طلبوا منك الدفع تاني.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-118",
-   "en": "You'd better keep your passport with you at all times.",
-   "ar": "الأفضل تخلّي جوازك معاك طول الوقت.",
-   "ipa": "/jud ˈbɛtər kip jɔːr ˈpæspɔrt wɪð ju æt ɔl taɪmz/",
-   "pron": "You'd better الضغط على bet، والـ times فيها /aɪ/.",
-   "grammar": "had better + مصدر: نصيحة قوية من غير to.",
-   "usage": "لما تنصح حد أو حد ينصحك في السفر.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-119",
-   "en": "I'm not sure I'll make the last train if the flight is late.",
-   "ar": "مش متأكد إني هلحق آخر قطر لو الطيارة اتأخرت.",
-   "ipa": "/aɪm nɑt ʃʊr aɪl meɪk ðə læst treɪn ɪf ðə flaɪt ɪz leɪt/",
-   "pron": "I'll = I will، والـ sure فيها /ʊr/.",
-   "grammar": "make the train: تلحق القطر، بتعبير ثابت.",
-   "usage": "وانت بتحسب وقتك بين الطيارة والقطر.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-120",
-   "en": "The customs officer asked me why I was visiting.",
-   "ar": "موظف الجمارك سألني جاي ليه.",
-   "ipa": "/ðə ˈkʌstəmz ˈɔfɪsər æskt mi waɪ aɪ wəz ˈvɪzɪtɪŋ/",
-   "pron": "customs الضغط على cus، والـ officer الضغط على of.",
-   "grammar": "asked me why: سؤال غير مباشر، الترتيب بيختلف.",
-   "usage": "لما تحكي عن إجراءات المطار لحد.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-121",
-   "en": "Let me know if you need anything else before I go.",
-   "ar": "قولي لو محتاج أي حاجة تانية قبل ما أمشي.",
-   "ipa": "/lɛt mi noʊ ɪf ju nid ˈɛniθɪŋ ɛls bɪˈfɔr aɪ ɡoʊ/",
-   "pron": "anything فيها /θ/، والـ else فيها /s/ في الآخر.",
-   "grammar": "Let me know: قولّي، تعبير مهني ومهذب.",
-   "usage": "في آخر أي تعامل خدمة، مع الفندق أو المكتب.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-122",
-   "en": "I'd appreciate it if you could call me a taxi at six.",
-   "ar": "أكون شاكر لو تناديلي تاكسي الساعة ستة.",
-   "ipa": "/aɪd əˈpriʃieɪt ɪt ɪf ju kʊd kɔl mi ə ˈtæksi æt sɪks/",
-   "pron": "appreciate الضغط على pre، والـ taxi الضغط على tax.",
-   "grammar": "I'd appreciate it if you could: طلب مؤدب جداً.",
-   "usage": "في الاستقبال أو مع أي حد بتطلب منه خدمة.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-123",
-   "en": "We ended up staying an extra night because of the storm.",
-   "ar": "في الآخر قعدنا ليلة زيادة بسبب العاصفة.",
-   "ipa": "/wi ˈɛndɪd ʌp ˈsteɪɪŋ ən ˈɛkstrə naɪt bɪˈkɔz əv ðə stɔrm/",
-   "pron": "ended up الضغط على end، والـ storm فيها /ɔr/.",
-   "grammar": "end up + ing: النتيجة اللي حصلت في الآخر.",
-   "usage": "وانت بتحكي موقف سفر حصل معاك.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-124",
-   "en": "Do you mind if I open the window?",
-   "ar": "تزعل لو فتحت الشباك؟",
-   "ipa": "/du ju maɪnd ɪf aɪ ˈoʊpən ðə ˈwɪndoʊ/",
-   "pron": "mind فيها /aɪ/، والـ window الضغط على win.",
-   "grammar": "Do you mind if: طلب إذن بأدب، والرد ب No معناه موافق.",
-   "usage": "على الطيارة أو الأتوبيس لو الجو حر.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-125",
-   "en": "It turned out that the hotel was fully booked.",
-   "ar": "طلع إن الفندق محجوز بالكامل.",
-   "ipa": "/ɪt tɜrnd aʊt ðæt ðə hoʊˈtɛl wəz ˈfʊli bʊkt/",
-   "pron": "turned فيها /ɜr/، والـ booked فيها /ʊ/.",
-   "grammar": "turn out: تبيّن أو طلع في الآخر.",
-   "usage": "لما تحكي مشكلة حصلت في الحجز.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-126",
-   "en": "I'm travelling on business this time, not for a holiday.",
-   "ar": "أنا مسافر شغل المرة دي، مش أجازة.",
-   "ipa": "/aɪm ˈtrævəlɪŋ ɑn ˈbɪznəs ðɪs taɪm nɑt fɔr ə ˈhɑlədeɪ/",
-   "pron": "business فيها /z/ مش /s/، والضغط على bus.",
-   "grammar": "on business: تعبير ثابت للسفر للشغل.",
-   "usage": "في الجوازات أو مع الفندق.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-127",
-   "en": "Could you write down the address for me, please?",
-   "ar": "ممكن تكتبلي العنوان لو سمحت؟",
-   "ipa": "/kʊd ju raɪt daʊn ði əˈdrɛs fɔr mi pliz/",
-   "pron": "write فيها w ساكتة، والـ address الضغط على dress.",
-   "grammar": "write down: فعل مركب معناه يكتب على ورق.",
-   "usage": "لما حد يقولك عنوان بسرعة أو بلكنة صعبة.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-128",
-   "en": "I'd like to extend my stay by two nights.",
-   "ar": "عايز أمدد إقامتي ليلتين كمان.",
-   "ipa": "/aɪd laɪk tu ɪkˈstɛnd maɪ steɪ baɪ tu naɪts/",
-   "pron": "extend الضغط على tend، والـ stay فيها /eɪ/.",
-   "grammar": "extend by + مدة: زيادة المدة بمقدار معين.",
-   "usage": "في استقبال الفندق لو عايز تقعد أكتر.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-129",
-   "en": "The taxi driver didn't know where the hotel was.",
-   "ar": "سواق التاكسي مكانش عارف الفندق فين.",
-   "ipa": "/ðə ˈtæksi ˈdraɪvər ˈdɪdənt noʊ wɛr ðə hoʊˈtɛl wəz/",
-   "pron": "driver الضغط على dri، والـ didn't فيها t خفيفة.",
-   "grammar": "didn't know: نفي في الماضي، والفعل بعدها مصدر.",
-   "usage": "لما تحكي موقف حصل معاك في تاكسي.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-130",
-   "en": "I had to pay extra for the second suitcase.",
-   "ar": "دفعت زيادة على الشنطة التانية.",
-   "ipa": "/aɪ hæd tə peɪ ˈɛkstrə fɔr ðə ˈsɛkənd ˈsutkeɪs/",
-   "pron": "extra الضغط على ex، والـ second الضغط على sec.",
-   "grammar": "had to: كان لازم، ماضي have to.",
-   "usage": "عند الكاونتر لما الشنط تزيد عن المسموح.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-131",
-   "en": "I'm afraid I've lost the key to my room.",
-   "ar": "للأسف ضيّعت مفتاح أوضتي.",
-   "ipa": "/aɪm əˈfreɪd aɪv lɔst ðə ki tə maɪ rum/",
-   "pron": "afraid الضغط على fraid، والـ key فيها /i/ طويلة.",
-   "grammar": "I'm afraid: للأسف، بتلطّف الخبر الوحش.",
-   "usage": "في الاستقبال لما تحتاج مفتاح بدل.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-132",
-   "en": "Is it worth taking a taxi or is the metro faster?",
-   "ar": "يستاهل أركب تاكسي ولا المترو أسرع؟",
-   "ipa": "/ɪz ɪt wɜrθ ˈteɪkɪŋ ə ˈtæksi ɔr ɪz ðə ˈmɛtroʊ ˈfæstər/",
-   "pron": "worth فيها /ɜr/، والـ metro الضغط على me.",
-   "grammar": "Is it worth + ing: سؤال عن جدوى حاجة.",
-   "usage": "لما تسأل حد محلي عن أفضل مواصلة.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-133",
-   "en": "I'd rather not sit in the middle seat, if there's a choice.",
-   "ar": "أفضّل مقعدش في النص لو فيه اختيار.",
-   "ipa": "/aɪd ˈræðər nɑt sɪt ɪn ðə ˈmɪdəl sit ɪf ðɛrz ə tʃɔɪs/",
-   "pron": "middle فيها /ɪ/ قصيرة، والـ choice فيها /ɔɪ/.",
-   "grammar": "would rather not: تفضيل بالنفي، من غير don't.",
-   "usage": "وانت بتختار كرسيك على الطيارة.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-134",
-   "en": "The gate has changed twice already, so keep an eye on the screen.",
-   "ar": "البوابة اتغيرت مرتين خلاص، فخليك ماسك عينك على الشاشة.",
-   "ipa": "/ðə ɡeɪt həz tʃeɪndʒd twaɪs ɔlˈrɛdi soʊ kip ən aɪ ɑn ðə skrin/",
-   "pron": "changed فيها /dʒ/، والـ twice فيها /aɪ/.",
-   "grammar": "keep an eye on: راقب، تعبير ثابت.",
-   "usage": "في صالة المطار لما المواعيد تتغير.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-135",
-   "en": "I was about to board when they announced the delay.",
-   "ar": "كنت هبدأ أركب لما أعلنوا التأخير.",
-   "ipa": "/aɪ wəz əˈbaʊt tə bɔrd wɛn ðeɪ əˈnaʊnst ðə dɪˈleɪ/",
-   "pron": "board فيها /ɔr/، والـ announced فيها /aʊ/.",
-   "grammar": "be about to: على وشك، و when بتربط الحدثين.",
-   "usage": "لما تحكي موقف حصل في المطار.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-136",
-   "en": "They asked me to put my laptop in a separate tray.",
-   "ar": "طلبوا مني أحط اللابتوب في صينية لوحدها.",
-   "ipa": "/ðeɪ æskt mi tə pʊt maɪ ˈlæptɑp ɪn ə ˈsɛpərət treɪ/",
-   "pron": "laptop الضغط على lap، والـ separate الضغط على sep.",
-   "grammar": "ask someone to do: طلب من حد يعمل حاجة.",
-   "usage": "عند التفتيش في المطار أو وانت بتحكي عنه.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-137",
-   "en": "I've never flown with this airline before.",
-   "ar": "عمري ما سافرت مع الشركة دي قبل كده.",
-   "ipa": "/aɪv ˈnɛvər floʊn wɪð ðɪs ˈɛrlaɪn bɪˈfɔr/",
-   "pron": "flown فيها /oʊ/، والـ never الضغط على nev.",
-   "grammar": "have never + p.p: خبرة منفية في حياتك.",
-   "usage": "في كلام عادي عن خبرتك في السفر.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-138",
-   "en": "We should leave for the airport two hours early.",
-   "ar": "لازم نطلع للمطار بدري بساعتين.",
-   "ipa": "/wi ʃʊd liv fɔr ði ˈɛrpɔrt tu ˈaʊərz ˈɜrli/",
-   "pron": "leave فيها /i/ طويلة، والـ early فيها /ɜr/.",
-   "grammar": "should + مصدر: نصيحة أو الأفضل تعمله.",
-   "usage": "وانت بتخطط مع اللي مسافرين معاك.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-139",
-   "en": "I'd like to file a complaint about the delay.",
-   "ar": "عايز أقدم شكوى بسبب التأخير.",
-   "ipa": "/aɪd laɪk tə faɪl ə kəmˈpleɪnt əˈbaʊt ðə dɪˈleɪ/",
-   "pron": "complaint الضغط على plaint، والـ file فيها /aɪ/.",
-   "grammar": "file a complaint: تعبير رسمي لتقديم شكوى.",
-   "usage": "مع خدمة العملاء أو مكتب الشركة.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-140",
-   "en": "The hotel refunded me for the night we didn't stay.",
-   "ar": "الفندق رجّعلي فلوس الليلة اللي مقعدناهاش.",
-   "ipa": "/ðə hoʊˈtɛl rɪˈfʌndɪd mi fɔr ðə naɪt wi ˈdɪdənt steɪ/",
-   "pron": "refunded الضغط على fund، والـ night فيها /aɪ/.",
-   "grammar": "refund: يرجّع فلوس، والفعل بيتعدى بمفعولين.",
-   "usage": "لما تحكي حل مشكلة في الحجز.",
-   "level": "B1"
-  },
-  {
-   "id": "travel-141",
-   "en": "Can you tell me which platform the airport train leaves from?",
-   "ar": "ممكن تقولي القطر بتاع المطار بيقوم من أنهي رصيف؟",
-   "ipa": "/kæn ju tɛl mi wɪtʃ ˈplætfɔrm ði ˈɛrpɔrt treɪn livz frɑm/",
-   "pron": "platform الضغط على plat، والـ leaves فيها /iː/.",
-   "grammar": "which + اسم + جملة: سؤال غير مباشر عن الاختيار.",
-   "usage": "في محطة القطر وانت بتدور على رصيفك.",
-   "level": "B1"
-  }
- ]
+  "id": "travel",
+  "title": "سفر ومطار",
+  "titleEn": "Travel and airport",
+  "sentences": [
+    {
+      "id": "travel-001",
+      "en": "Where is the check-in counter for EgyptAir?",
+      "ar": "فين كاونتر تسجيل الوصول لمصر للطيران؟",
+      "ipa": "/wer ɪz ðə ˈtʃekɪn ˈkaʊntər fər ˈidʒɪpt er/",
+      "pron": "check-in الضغط على check، و counter الضغط على coun، والـ s في is /z/.",
+      "grammar": "Where is + اسم: سؤال عن المكان، والفاعل بعد الفعل.",
+      "usage": "في صالة المطار، مع أي موظف أو حد واقف.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-002",
+      "en": "I would like to check in, please.",
+      "ar": "عايز أعمل تسجيل وصول، لو سمحت.",
+      "ipa": "/aɪ wʊd laɪk tu tʃek ɪn pliz/",
+      "pron": "check in فعل مركب، والضغط على in في الآخر.",
+      "grammar": "would like + to + مصدر: طلب مؤدب، ألطف من want.",
+      "usage": "عند كاونتر الشركة، رسمي أو عادي.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-003",
+      "en": "Here is my passport and ticket.",
+      "ar": "ده جواز سفري وتذكرتي.",
+      "ipa": "/hɪr ɪz maɪ ˈpɑspɔt ənd ˈtɪkɪt/",
+      "pron": "passport الضغط على pass، والـ port /pɔt/.",
+      "grammar": "Here is + اسم: صيغة تسليم حاجة لموظف.",
+      "usage": "لما الموظف يطلب أوراقك في المطار.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-004",
+      "en": "Do I need to check this bag?",
+      "ar": "لازم أسجّل الشنطة دي؟",
+      "ipa": "/du aɪ nid tu tʃek ðɪs bæɡ/",
+      "pron": "need to بتتقال /ˈnidtə/ سريعة، و bag /bæɡ/.",
+      "grammar": "Do I need to + مصدر: سؤال عن الضرورة.",
+      "usage": "عند الكاونتر، للشنطة اللي مش عارف حجمها مسموح ولا لأ.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-005",
+      "en": "Can I take this as hand luggage?",
+      "ar": "ينفع آخد دي معايا في الطيارة؟",
+      "ipa": "/kæn aɪ teɪk ðɪs əz hænd ˈlʌɡɪdʒ/",
+      "pron": "luggage الضغط على lug، والـ gg /ɡ/ واحدة.",
+      "grammar": "take + اسم + as + تصنيف: وصف طريقة الاستخدام.",
+      "usage": "لما تكون شايل حاجة وبتسأل لو مسموح تدخل الكابينة.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-006",
+      "en": "How many bags can I check in?",
+      "ar": "ممكن أسجّل كام شنطة؟",
+      "ipa": "/haʊ ˈmeni bæɡz kæn aɪ tʃek ɪn/",
+      "pron": "bags الـ s /z/ بعد /ɡ/، والضغط على how many.",
+      "grammar": "How many + اسم جمع + can I: سؤال عن العدد المسموح.",
+      "usage": "عند الكاونتر، قبل ما تدفع زيادة.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-007",
+      "en": "My flight is delayed.",
+      "ar": "طيارتي متأخرة.",
+      "ipa": "/maɪ flaɪt ɪz dɪˈleɪd/",
+      "pron": "flight الـ gh ساكتة، فبتتقال /flaɪt/، والـ ed في delayed /d/.",
+      "grammar": "Present simple مع صفة، لأن الوضع ثابت ومعلن.",
+      "usage": "للموظف أو لأي حد في المطار، عادي جداً.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-008",
+      "en": "What time does boarding start?",
+      "ar": "الصعود للطيارة بيبدأ الساعة كام؟",
+      "ipa": "/wɑt taɪm dʌz ˈbɔdɪŋ stɑt/",
+      "pron": "boarding الـ oa /ɔ/، والـ ng /ŋ/ من غير g.",
+      "grammar": "What time + does + فاعل + مصدر: سؤال عن التوقيت.",
+      "usage": "عند البوابة أو مع موظف الشركة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-009",
+      "en": "Which gate is the flight to Dubai?",
+      "ar": "طيارة دبي من أي بوابة؟",
+      "ipa": "/wɪtʃ ɡeɪt ɪz ðə flaɪt tu duˈbaɪ/",
+      "pron": "gate /ɡeɪt/، و Dubai الضغط على bai.",
+      "grammar": "Which + اسم: سؤال عن الاختيار من مجموعة.",
+      "usage": "في المطار، قبل الصعود.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-010",
+      "en": "Is this the line for security?",
+      "ar": "ده طابور التفتيش؟",
+      "ipa": "/ɪz ðɪs ðə laɪn fər sɪˈkjʊrəti/",
+      "pron": "security الضغط على cu، والـ s /s/ مش /ʃ/.",
+      "grammar": "Is this + اسم: سؤال للتأكد، مش سؤال معلومات.",
+      "usage": "وانت واقف في طابور في المطار.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-011",
+      "en": "I have a connecting flight to London.",
+      "ar": "عندي رحلة ترانزيت للندن.",
+      "ipa": "/aɪ hæv ə kəˈnektɪŋ flaɪt tu ˈlʌndən/",
+      "pron": "connecting الضغط على nect، والـ ng /ŋ/.",
+      "grammar": "connecting صفة من الفعل connect، بتوصف الرحلة التالية.",
+      "usage": "مع موظف الترانزيت أو الأمن.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-012",
+      "en": "Where do I collect my luggage?",
+      "ar": "أستلم الشنط منين؟",
+      "ipa": "/wer du aɪ kəˈlekt maɪ ˈlʌɡɪdʒ/",
+      "pron": "collect الضغط على lect، و luggage الضغط على lug.",
+      "grammar": "Where + do I + مصدر: سؤال عن المكان مع فعل حركة.",
+      "usage": "بعد نزول الطيارة، في صالة الوصول.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-013",
+      "en": "My luggage has not arrived.",
+      "ar": "شنطتي ما وصلتش.",
+      "ipa": "/maɪ ˈlʌɡɪdʒ hæz nɑt əˈraɪvd/",
+      "pron": "arrived الـ ed /d/ بعد /v/، والضغط على rived.",
+      "grammar": "Present perfect منفي: has not + التصريف التالت، لأن الأثر مستمر دلوقتي.",
+      "usage": "في مكتب المفقودات، هتحتاج رقم الرحلة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-014",
+      "en": "My suitcase is damaged.",
+      "ar": "الشنطة اتكسرت.",
+      "ipa": "/maɪ ˈsutkeɪs ɪz ˈdæmɪdʒd/",
+      "pron": "suitcase الضغط على suit، والـ ed في damaged /dʒd/.",
+      "grammar": "Present simple + صفة، بيوصف الحالة الحالية.",
+      "usage": "في مكتب الشكاوى في المطار، قبل ما تمشي.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-015",
+      "en": "I missed my flight.",
+      "ar": "الطيارة فاتتني.",
+      "ipa": "/aɪ mɪst maɪ flaɪt/",
+      "pron": "missed الـ ed /t/ بعد /s/، ومفيش /ɪd/.",
+      "grammar": "missed ماضي بسيط؛ الفعل miss هنا معناه «يفوّت».",
+      "usage": "عند كاونتر الشركة، وانت محتاج حل.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-016",
+      "en": "Can I change my flight?",
+      "ar": "ممكن أغير الطيارة؟",
+      "ipa": "/kæn aɪ tʃeɪndʒ maɪ flaɪt/",
+      "pron": "change الـ ch /tʃ/، ومفيش /g/ واضحة في الآخر.",
+      "grammar": "Can I + مصدر: طلب إذن أو إمكانية.",
+      "usage": "عند كاونتر الشركة أو على التطبيق.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-017",
+      "en": "Is the flight on time?",
+      "ar": "الطيارة في الميعاد؟",
+      "ipa": "/ɪz ðə flaɪt ɑn taɪm/",
+      "pron": "on time بتتوصل /ɑnˈtaɪm/ في الكلام السريع.",
+      "grammar": "on time صفة مركبة، عكس delayed.",
+      "usage": "قبل ما تروح المطار، مع أي موظف.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-018",
+      "en": "One window seat, please.",
+      "ar": "كرسي جنب الشباك، لو سمحت.",
+      "ipa": "/wʌn ˈwɪndoʊ sit pliz/",
+      "pron": "one /wʌn/، و window الضغط على win.",
+      "grammar": "اسم + عدد + please: طلب مختصر في مكان خدمي.",
+      "usage": "عند الكاونتر أو اختيار المقعد أونلاين.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-019",
+      "en": "Could I have an aisle seat?",
+      "ar": "ممكن كرسي على الممر؟",
+      "ipa": "/kʊd aɪ hæv ən aɪl sit/",
+      "pron": "aisle الـ s ساكتة، فبتتقال /aɪl/ زي I will المختصرة.",
+      "grammar": "Could I have + اسم: طلب مؤدب في موقف خدمي.",
+      "usage": "مع مضيف الطيارة أو الموظف.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-020",
+      "en": "Excuse me, this is my seat.",
+      "ar": "عن إذنك، ده كرسيي.",
+      "ipa": "/ɪkˈskjuz mi ðɪs ɪz maɪ sit/",
+      "pron": "excuse الـ x /ks/ والـ s /z/، والضغط على scuse.",
+      "grammar": "this is + ملكية: جملة تأكيد قصيرة.",
+      "usage": "على الطيارة أو القطر، بأدب من غير مواجهة.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-021",
+      "en": "Could you help me with my bag?",
+      "ar": "ممكن تساعدني في الشنطة؟",
+      "ipa": "/kʊd ju help mi wɪð maɪ bæɡ/",
+      "pron": "with /wɪð/ مجهورة، و bag /bæɡ/.",
+      "grammar": "help + شخص + with + اسم: صيغة طلب المساعدة.",
+      "usage": "في المطار أو القطر، مع مضيف أو راكب.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-022",
+      "en": "I have nothing to declare.",
+      "ar": "مفيش حاجة عندي أعلن عنها.",
+      "ipa": "/aɪ hæv ˈnʌθɪŋ tu dɪˈkler/",
+      "pron": "nothing الـ th /θ/، و declare الضغط على clare.",
+      "grammar": "nothing + to + مصدر: نفي قوي، والفعل في المثبت.",
+      "usage": "رد على موظف الجمارك في المطار.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-023",
+      "en": "Where is passport control?",
+      "ar": "الجوازات فين؟",
+      "ipa": "/wer ɪz ˈpɑspɔt kənˈtroʊl/",
+      "pron": "control الضغط على trol، والـ o /oʊ/.",
+      "grammar": "Where is + اسم: سؤال مكان بسيط.",
+      "usage": "في المطار، مع أي موظف.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-024",
+      "en": "I am here on holiday.",
+      "ar": "أنا هنا في إجازة.",
+      "ipa": "/aɪm hɪr ɑn ˈhɑlədeɪ/",
+      "pron": "holiday الضغط على hol، والـ i في النص /ɪ/.",
+      "grammar": "on + اسم: حرف جر ثابت مع holiday و business.",
+      "usage": "رد على موظف الجوازات، جملة قصيرة كافية.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-025",
+      "en": "I am travelling for work.",
+      "ar": "مسافر شغل.",
+      "ipa": "/aɪm ˈtrævəlɪŋ fər wɝk/",
+      "pron": "travelling الـ ll /l/ واحدة، والـ ng /ŋ/ من غير g.",
+      "grammar": "Present continuous للتعبير عن رحلة جارية.",
+      "usage": "رد على سؤال سبب الزيارة في الجوازات.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-026",
+      "en": "How long are you staying?",
+      "ar": "هتقعد قد إيه؟",
+      "ipa": "/haʊ lɑŋ ɑr ju ˈsteɪɪŋ/",
+      "pron": "staying فيها /eɪ/ بعدها /ɪ/، مش /steɪŋ/.",
+      "grammar": "How long + be + فاعل: سؤال عن المدة.",
+      "usage": "سؤال موظف الجوازات. الرد: I am staying for a week.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-027",
+      "en": "I am staying for a week.",
+      "ar": "هقعد أسبوع.",
+      "ipa": "/aɪm ˈsteɪɪŋ fər ə wik/",
+      "pron": "week /wik/ طويلة، ومفيش /wɪk/.",
+      "grammar": "for + مدة: المدة الكاملة للإقامة.",
+      "usage": "رد على سؤال المدة، أو في الفندق.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-028",
+      "en": "Where can I get a taxi?",
+      "ar": "ألاقي تاكسي فين؟",
+      "ipa": "/wer kæn aɪ ɡet ə ˈtæksi/",
+      "pron": "taxi الـ x /ks/، والضغط على tax.",
+      "grammar": "Where can I + مصدر: سؤال عن إمكانية ومكان.",
+      "usage": "بره المطار أو المحطة.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-029",
+      "en": "How much is the ticket to the city centre?",
+      "ar": "التذكرة لوسط البلد بكام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ðə ˈtɪkɪt tu ðə ˈsɪti ˈsentər/",
+      "pron": "centre الضغط على cen، والـ re /ər/.",
+      "grammar": "How much is + اسم: سؤال عن السعر.",
+      "usage": "عند شباك التذاكر أو مع السواق.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-030",
+      "en": "Does this bus go to the airport?",
+      "ar": "الباص ده رايح المطار؟",
+      "ipa": "/dʌz ðɪs bʌs ɡoʊ tu ði ˈeəpɔt/",
+      "pron": "airport الضغط على air، والـ port /pɔt/.",
+      "grammar": "Does + فاعل + مصدر: سؤال Present simple.",
+      "usage": "وانت بتستقل باص أو قبل ما تطلع.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-031",
+      "en": "Is it far from here?",
+      "ar": "بعيد من هنا؟",
+      "ipa": "/ɪz ɪt fɑr frəm hɪr/",
+      "pron": "far /fɑr/، و from بتتقال /frəm/ خفيفة.",
+      "grammar": "far from: حرف جر ثابت مع far.",
+      "usage": "سؤال سريع عن المسافة، لأي حد.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-032",
+      "en": "Could you take me to this address?",
+      "ar": "ممكن توديني العنوان ده؟",
+      "ipa": "/kʊd ju teɪk mi tu ðɪs əˈdres/",
+      "pron": "address كاسم الضغط على ddress، ومفيش /ˈædres/.",
+      "grammar": "take me to + مكان: طلب توصيل.",
+      "usage": "مع سواق تاكسي، وانت بتوري العنوان مكتوب.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-033",
+      "en": "How long does the journey take?",
+      "ar": "الرحلة بتاخد قد إيه؟",
+      "ipa": "/haʊ lɑŋ dʌz ðə ˈdʒɝni teɪk/",
+      "pron": "journey الضغط على jour، والـ our /ɝ/.",
+      "grammar": "How long + does + فاعل + take: سؤال عن مدة الرحلة.",
+      "usage": "قبل ما تركب تاكسي أو قطر.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-034",
+      "en": "I would like a ticket to Alexandria.",
+      "ar": "عايز تذكرة للإسكندرية.",
+      "ipa": "/aɪ wʊd laɪk ə ˈtɪkɪt tu ˌælɪɡˈzɑndriə/",
+      "pron": "Alexandria الضغط على zan، والـ x /ɡz/.",
+      "grammar": "would like + اسم: طلب مؤدب.",
+      "usage": "في محطة القطر أو شباك التذاكر.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-035",
+      "en": "Is there a direct train?",
+      "ar": "فيه قطار مباشر؟",
+      "ipa": "/ɪz ðer ə dɪˈrekt treɪn/",
+      "pron": "direct الضغط على rect، والـ i /ɪ/ مش /aɪ/.",
+      "grammar": "Is there + اسم: سؤال عن وجود حاجة.",
+      "usage": "في المحطة، لو مش عايز تغيير.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-036",
+      "en": "Which platform does the train leave from?",
+      "ar": "القطر بيقوم من أي رصيف؟",
+      "ipa": "/wɪtʃ ˈplætfɔm dʌz ðə treɪn liv frɑm/",
+      "pron": "platform الضغط على plat، والـ orm /ɔm/.",
+      "grammar": "leave from + مكان: حرف الجر جزء من الفعل.",
+      "usage": "في المحطة، قبل الميعاد.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-037",
+      "en": "Is this seat taken?",
+      "ar": "الكرسي ده محجوز؟",
+      "ipa": "/ɪz ðɪs sit ˈteɪkən/",
+      "pron": "taken الضغط على ta، والـ en /ən/ خفيفة.",
+      "grammar": "Present simple في صيغة المبني للمجهول، من غير by.",
+      "usage": "على القطر أو في صالة انتظار.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-038",
+      "en": "I think I left my phone in the taxi.",
+      "ar": "أظن نسيت تليفوني في التاكسي.",
+      "ipa": "/aɪ θɪŋk aɪ left maɪ foʊn ɪn ðə ˈtæksi/",
+      "pron": "left /left/، و phone الـ ph /f/.",
+      "grammar": "think + جملة كاملة من غير that في الكلام العادي.",
+      "usage": "في مكتب المفقودات أو مع الشرطة.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-039",
+      "en": "Where is the nearest metro station?",
+      "ar": "أقرب محطة مترو فين؟",
+      "ipa": "/wer ɪz ðə ˈnɪrɪst ˈmetroʊ ˈsteɪʃən/",
+      "pron": "nearest الضغط على near، و metro الضغط على me.",
+      "grammar": "nearest صيغة تفضيل عليا من near.",
+      "usage": "في الشارع، لأي حد بيمشي.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-040",
+      "en": "Can I pay by card?",
+      "ar": "ممكن أدفع بالكارت؟",
+      "ipa": "/kæn aɪ peɪ baɪ kɑd/",
+      "pron": "pay /peɪ/، و card /kɑd/ بـ /ɑ/ في البريطاني.",
+      "grammar": "pay by + وسيلة الدفع: حرف الجر by.",
+      "usage": "في أي مكان، قبل ما تطلب أو تدفع.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-041",
+      "en": "Do you speak English?",
+      "ar": "بتتكلم إنجليزي؟",
+      "ipa": "/du ju spik ˈɪŋɡlɪʃ/",
+      "pron": "English فيها /ŋɡ/ ورا بعض، والـ sh /ʃ/.",
+      "grammar": "speak + لغة، من غير the.",
+      "usage": "أول جملة تقولها لما تحس إن الطرف التاني مش فاهم.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-042",
+      "en": "Could you write it down, please?",
+      "ar": "ممكن تكتبها، لو سمحت؟",
+      "ipa": "/kʊd ju raɪt ɪt daʊn pliz/",
+      "pron": "write الـ w ساكتة، فبتتقال /raɪt/ زي right.",
+      "grammar": "فعل + مفعول + down: down هنا معناها «على ورق».",
+      "usage": "لما تحتاج عنوان أو رقم مكتوب.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-043",
+      "en": "Where is the information desk?",
+      "ar": "مكتب الاستعلامات فين؟",
+      "ipa": "/wer ɪz ðə ˌɪnfəˈmeɪʃən desk/",
+      "pron": "information الضغط على ma، والـ tion /ʃən/.",
+      "grammar": "Where is + اسم: سؤال مكان.",
+      "usage": "في المطار أو المحطة، أول سؤال تسأله.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-044",
+      "en": "Have a good flight.",
+      "ar": "رحلة سعيدة.",
+      "ipa": "/hæv ə ɡʊd flaɪt/",
+      "pron": "flight الـ gh ساكتة، والـ i /aɪ/.",
+      "grammar": "Have + صفة + اسم: صيغة تمنّي.",
+      "usage": "لمسافر، في المطار أو قبل ما يطلع الطيارة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-045",
+      "en": "I am looking for gate twelve.",
+      "ar": "بدوّر على البوابة ١٢.",
+      "ipa": "/aɪm ˈlʊkɪŋ fər ɡeɪt twelv/",
+      "pron": "twelve فيها /tw/ و/v/، ومفيش /twelf/ بـ /f/.",
+      "grammar": "look for = يبحث عن، فعل مركب بحرف جر ثابت.",
+      "usage": "في المطار، مع أي موظف.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-046",
+      "en": "Which terminal does EgyptAir use?",
+      "ar": "مصر للطيران على أي ترمينال؟",
+      "ipa": "/wɪtʃ ˈtɝmɪnəl dʌz ˌidʒɪptˈer juz/",
+      "pron": "terminal الضغط على ter، والـ al في الآخر /əl/ مش /æl/.",
+      "grammar": "Which + الاسم، وبعدها الفعل المساعد does.",
+      "usage": "لمكتب الاستعلامات أو أي موظف في المطار.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-047",
+      "en": "My flight was cancelled. What should I do?",
+      "ar": "طيارتي اتلغت. أعمل إيه؟",
+      "ipa": "/maɪ flaɪt wʌz ˈkænsəld wʌt ʃʊd aɪ du/",
+      "pron": "cancelled الـ ed /d/ بعد /l/، والضغط على can.",
+      "grammar": "was + التصريف التالت للفعل (cancelled).",
+      "usage": "للكاونتر أو خدمة العملاء، بذوق حتى لو متضايق.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-048",
+      "en": "Can I get on an earlier flight?",
+      "ar": "ينفع أطلع طيارة أبدر؟",
+      "ipa": "/kæn aɪ ɡɛt ɑn ən ˈɝliər flaɪt/",
+      "pron": "earlier الـ ear /ɝ/ مش /i/، والضغط على ear.",
+      "grammar": "earlier صفة مقارنة معناها أبدر من الميعاد.",
+      "usage": "للكاونتر، لو عايز تسافر بدري.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-049",
+      "en": "Is there an extra fee for extra luggage?",
+      "ar": "فيه رسوم زيادة على الشنطة الزيادة؟",
+      "ipa": "/ɪz ðɛr ən ˈɛkstrə fi fɔr ˈɛkstrə ˈlʌɡɪdʒ/",
+      "pron": "luggage الـ u /ʌ/ والـ gg /ɡ/، والضغط على lug.",
+      "grammar": "Is there + اسم = فيه حاجة؟ و fee بتتقال /fi/.",
+      "usage": "للكاونتر وقت تسجيل الشنط.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-050",
+      "en": "Where can I charge my phone?",
+      "ar": "أشحن تليفوني منين؟",
+      "ipa": "/wɛr kæn aɪ tʃɑrdʒ maɪ foʊn/",
+      "pron": "charge الـ ch /tʃ/ والـ ar /ɑr/، والـ ge في الآخر /dʒ/.",
+      "grammar": "Where can I + فعل من غير to.",
+      "usage": "لأي موظف في المطار أو الكافيه.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-051",
+      "en": "Is there Wi-Fi at the airport?",
+      "ar": "فيه واي فاي في المطار؟",
+      "ipa": "/ɪz ðɛr ˈwaɪfaɪ æt ði ˈɛrpɔrt/",
+      "pron": "Wi-Fi بتنطق /ˈwaɪfaɪ/ والضغط على wi، والـ airport الضغط على air.",
+      "grammar": "at + المكان، و the بتنطق /ði/ قبل حرف متحرك زي airport.",
+      "usage": "للموظف أو لأي حد حواليك، عادي.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-052",
+      "en": "I lost my boarding pass.",
+      "ar": "ضاعت مني ورقة الصعود للطيارة.",
+      "ipa": "/aɪ lɔst maɪ ˈbɔrdɪŋ pæs/",
+      "pron": "boarding الـ oa /ɔr/ والـ ing /ɪŋ/ من غير g، و pass الـ a /æ/.",
+      "grammar": "الماضي lost من lose، ومفيش was مع الفعل.",
+      "usage": "للكاونتر أو البوابة، بسرعة.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-053",
+      "en": "The boarding pass is on my phone.",
+      "ar": "ورقة الصعود على الموبايل.",
+      "ipa": "/ðə ˈbɔrdɪŋ pæs ɪz ɑn maɪ foʊn/",
+      "pron": "on /ɑn/ مش /ɒn/، و pass الـ a قصيرة /æ/.",
+      "grammar": "on my phone = على الموبايل (مش in).",
+      "usage": "للموظف على البوابة لما يطلب الورقة.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-054",
+      "en": "Do I have to change trains?",
+      "ar": "لازم أغير قطارات؟",
+      "ipa": "/du aɪ hæv tə tʃeɪndʒ treɪnz/",
+      "pron": "change الـ ch /tʃ/ والـ a /eɪ/، والـ trains الـ ai /eɪ/.",
+      "grammar": "have to = لازم، وبتتقال /hæv tə/ سريعة.",
+      "usage": "في المحطة، للسائق أو لأي مسافر.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-055",
+      "en": "What time is the last train?",
+      "ar": "آخر قطار الساعة كام؟",
+      "ipa": "/wʌt taɪm ɪz ðə læst treɪn/",
+      "pron": "last الـ a /æ/، والـ t في الآخر واضحة.",
+      "grammar": "What time + فعل to be + الاسم.",
+      "usage": "في المحطة، لأي موظف أو مسافر.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-056",
+      "en": "Please take the shortest way.",
+      "ar": "خد أقرب طريق، لو سمحت.",
+      "ipa": "/pliz teɪk ðə ˈʃɔrtəst weɪ/",
+      "pron": "shortest الـ or /ɔr/ والـ est /əst/ مش /ɛst/.",
+      "grammar": "الأمر بيبدأ بالفعل من غير فاعل، و please بتلطّف الطلب.",
+      "usage": "للسواق تاكسي، بذوق.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-057",
+      "en": "Is there a bus to the hotel?",
+      "ar": "فيه باص للفندق؟",
+      "ipa": "/ɪz ðɛr ə bʌs tə ðə hoʊˈtɛl/",
+      "pron": "hotel الضغط على tel، والـ o الأول /oʊ/.",
+      "grammar": "a لأول مرة، the للفندق اللي انت عارفه.",
+      "usage": "في المطار أو الشارع، لأي حد.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-058",
+      "en": "Where can I buy a SIM card?",
+      "ar": "أشتري خط موبايل منين؟",
+      "ipa": "/wɛr kæn aɪ baɪ ə sɪm kɑrd/",
+      "pron": "SIM بتنطق حروف /sɪm/ مش كلمة، و card الـ ar /ɑr/.",
+      "grammar": "buy من غير to بعد can.",
+      "usage": "في المطار أو أي كشك موبايلات.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-059",
+      "en": "Do you have a map of the city?",
+      "ar": "عندك خريطة للمدينة؟",
+      "ipa": "/du ju hæv ə mæp əv ðə ˈsɪti/",
+      "pron": "city الـ c /s/ مش /k/، والـ map الـ a /æ/.",
+      "grammar": "Do you have = عندك؟، والرد بـ I do أو I don't.",
+      "usage": "لمكتب الاستعلامات أو الاستقبال.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-060",
+      "en": "Can I leave my bag here for two hours?",
+      "ar": "ممكن أسيب شنطتي هنا ساعتين؟",
+      "ipa": "/kæn aɪ liv maɪ bæɡ hɪr fɔr tu ˈaʊərz/",
+      "pron": "leave الـ ea /i/، و hours الـ h ساكتة والـ our /aʊər/.",
+      "grammar": "for + المدة = لمدة، ومش بنقول for two hours ago.",
+      "usage": "لأمانة الفندق أو الكافيه.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-061",
+      "en": "I am travelling with my family.",
+      "ar": "مسافر مع عيلتي.",
+      "ipa": "/aɪ æm ˈtrævəlɪŋ wɪð maɪ ˈfæməli/",
+      "pron": "travelling الـ ll /l/ واحدة في الأمريكي، والـ ing /ɪŋ/.",
+      "grammar": "with = مع، و my قبل العيلة من غير the.",
+      "usage": "للكاونتر أو أي حد بيسأل معاك مين.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-062",
+      "en": "Can I sit next to my wife?",
+      "ar": "ينفع أقعد جنب مراتي؟",
+      "ipa": "/kæn aɪ sɪt nɛkst tə maɪ waɪf/",
+      "pron": "wife الـ i /aɪ/ والـ e في الآخر ساكتة.",
+      "grammar": "next to = جنب، ومش next of.",
+      "usage": "للكاونتر أو للمسافرين اللي جنبك.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-063",
+      "en": "How do I get to the airport at four in the morning?",
+      "ar": "أوصل المطار الساعة أربعة الصبح إزاي؟",
+      "ipa": "/haʊ du aɪ ɡɛt tə ði ˈɛrpɔrt æt fɔr ɪn ðə ˈmɔrnɪŋ/",
+      "pron": "morning الـ or /ɔr/ والـ ing /ɪŋ/، والـ airport الضغط على air.",
+      "grammar": "How do I + فعل = إزاي أعمل حاجة؟ و at للساعة.",
+      "usage": "للسواق أو موظف الفندق، بليل.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-064",
+      "en": "Where do I pick up the rental car?",
+      "ar": "أستلم عربية الإيجار منين؟",
+      "ipa": "/wɛr du aɪ pɪk ʌp ðə ˈrɛntəl kɑr/",
+      "pron": "rental الـ al /əl/، و car الـ ar /ɑr/.",
+      "grammar": "pick up فعل مركب وبينفصل: pick the car up.",
+      "usage": "لموظف تأجير السيارات.",
+      "level": "A2"
+    },
+    {
+      "id": "travel-065",
+      "en": "I need a taxi, please.",
+      "ar": "أنا عايز تاكسي لو سمحت.",
+      "ipa": "/aɪ nid ə ˈtæksi pliz/",
+      "pron": "taxi الضغط على tax، والـ x بتتنطق /ks/.",
+      "grammar": "I need + اسم: أطلب حاجة بسيطة من غير جملة كاملة.",
+      "usage": "أول ما تخرج من المطار أو المحطة، بتقولها للسواق أو للموظف.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-066",
+      "en": "Where is the airport?",
+      "ar": "فين المطار؟",
+      "ipa": "/wɛr ɪz ðə ˈɛrpɔrt/",
+      "pron": "airport الضغط على air، والـ r في الآخر خفيفة.",
+      "grammar": "Where is + مكان: سؤال عن المكان.",
+      "usage": "لو تايه أو عايز تعرف الاتجاه، ومعاك شنطة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-067",
+      "en": "I have one bag.",
+      "ar": "معايا شنطة واحدة.",
+      "ipa": "/aɪ hæv wʌn bæɡ/",
+      "pron": "one بتتنطق /wʌn/ مش /won/.",
+      "grammar": "I have + عدد + اسم: بتقول عندك إيه.",
+      "usage": "عند الكاونتر لما يسألوك عندك كام شنطة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-068",
+      "en": "This is my passport.",
+      "ar": "ده جواز سفري.",
+      "ipa": "/ðɪs ɪz maɪ ˈpæspɔrt/",
+      "pron": "passport الضغط على pass، والـ th في this /ð/.",
+      "grammar": "This is + اسم: تعرّف على حاجة قريبة منك.",
+      "usage": "وانت بتدّي الجواز للموظف في المطار أو الفندق.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-069",
+      "en": "I am going to Cairo.",
+      "ar": "أنا رايح القاهرة.",
+      "ipa": "/aɪ æm ˈɡoʊɪŋ tə ˈkaɪroʊ/",
+      "pron": "going بـ /oʊ/ أمريكي مش /əʊ/.",
+      "grammar": "am going to + مكان: بتقول رايح فين.",
+      "usage": "لما حد يسألك رايح فين، في التاكسي أو عند البوابة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-070",
+      "en": "How much is the ticket?",
+      "ar": "التذكرة بكام؟",
+      "ipa": "/haʊ mʌtʃ ɪz ðə ˈtɪkɪt/",
+      "pron": "how much الضغط على much، والـ ch /tʃ/.",
+      "grammar": "How much is + اسم: سؤال عن السعر.",
+      "usage": "عند شباك التذاكر أو على تطبيق الحجز.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-071",
+      "en": "I want a window seat.",
+      "ar": "عايز كرسي جنب الشباك.",
+      "ipa": "/aɪ wɑnt ə ˈwɪndoʊ sit/",
+      "pron": "window بـ /oʊ/ في الآخر، والـ seat طويلة /i/.",
+      "grammar": "I want + اسم: طلب مباشر ومهذب.",
+      "usage": "وانت بتحجز أو بتختار كرسيك على الكمبيوتر.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-072",
+      "en": "The flight is late.",
+      "ar": "الطيارة متأخرة.",
+      "ipa": "/ðə flaɪt ɪz leɪt/",
+      "pron": "flight فيها /fl/ وبعدها /aɪ/، والـ gh مش بتتنطق.",
+      "grammar": "The + اسم + is + صفة: وصف بسيط للحالة.",
+      "usage": "لما تقرا الشاشة أو حد يقولك الطيارة اتأخرت.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-073",
+      "en": "Where is my gate?",
+      "ar": "فين البوابة بتاعتي؟",
+      "ipa": "/wɛr ɪz maɪ ɡeɪt/",
+      "pron": "gate فيها /eɪ/ مش /e/.",
+      "grammar": "Where is my + اسم: سؤال عن حاجة تخصك.",
+      "usage": "جوه صالة المطار وانت بتدور على بوابة الطيارة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-074",
+      "en": "I am here for a holiday.",
+      "ar": "أنا هنا في أجازة.",
+      "ipa": "/aɪ æm hɪr fɔr ə ˈhɑlədeɪ/",
+      "pron": "holiday الضغط على hol، والـ day خفيفة في الآخر.",
+      "grammar": "I am here for + سبب: بتقول سبب وجودك.",
+      "usage": "في الجوازات لما يسألوك جاي ليه.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-075",
+      "en": "I need a hotel for one night.",
+      "ar": "عايز فندق لليلة واحدة.",
+      "ipa": "/aɪ nid ə hoʊˈtɛl fɔr wʌn naɪt/",
+      "pron": "hotel الضغط على tel، مش على ho.",
+      "grammar": "for + مدة: بتحدد المدة.",
+      "usage": "في التاكسي أو عند مكتب الاستعلامات.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-076",
+      "en": "Is there a bus to the city?",
+      "ar": "فيه أتوبيس للمدينة؟",
+      "ipa": "/ɪz ðɛr ə bʌs tə ðə ˈsɪti/",
+      "pron": "there بـ /ðɛr/، والـ bus قصيرة /ʌ/.",
+      "grammar": "Is there + اسم: سؤال عن وجود حاجة.",
+      "usage": "بره المطار وانت بتدور على مواصلة رخيصة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-077",
+      "en": "I do not speak English well.",
+      "ar": "مش بتكلم إنجليزي كويس.",
+      "ipa": "/aɪ du nɑt spik ˈɪŋɡlɪʃ wɛl/",
+      "pron": "speak فيها /i/ طويلة، والـ ng /ŋ/.",
+      "grammar": "do not + فعل: نفي بسيط في المضارع.",
+      "usage": "لما تحس إن الكلام جرى منك، قولها بدل ما تسكت.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-078",
+      "en": "Please speak slowly.",
+      "ar": "اتكلم بالراحة لو سمحت.",
+      "ipa": "/pliz spik ˈsloʊli/",
+      "pron": "slowly فيها /oʊ/ وبعدها /li/.",
+      "grammar": "صفة + ly: تحويل الصفة لطريقة.",
+      "usage": "أول ما تلاقي حد بيتكلم بسرعة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-079",
+      "en": "Can you help me?",
+      "ar": "ممكن تساعدني؟",
+      "ipa": "/kæn ju hɛlp mi/",
+      "pron": "help فيها /h/ واضحة، والـ can خفيفة.",
+      "grammar": "Can you + فعل: طلب مؤدب.",
+      "usage": "أي وقت محتاج مساعدة في المطار أو الفندق.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-080",
+      "en": "Where can I change money?",
+      "ar": "فين أقدر أغير فلوس؟",
+      "ipa": "/wɛr kæn aɪ tʃeɪndʒ ˈmʌni/",
+      "pron": "change فيها /tʃ/، والـ money الضغط على mun.",
+      "grammar": "Where can I + فعل: سؤال عن مكان ممكن تعمل فيه حاجة.",
+      "usage": "لما توصل ومعاك عملة تانية ومحتاج فلوس محلية.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-081",
+      "en": "My bag is heavy.",
+      "ar": "شنطتي تقيلة.",
+      "ipa": "/maɪ bæɡ ɪz ˈhɛvi/",
+      "pron": "heavy الضغط على hev، والـ ea مش /i/ طويلة.",
+      "grammar": "My + اسم + is + صفة: بتوصف حاجة تخصك.",
+      "usage": "وانت شايل الشنطة أو بتسأل حد يساعدك.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-082",
+      "en": "I lost my ticket.",
+      "ar": "ضيّعت التذكرة.",
+      "ipa": "/aɪ lɔst maɪ ˈtɪkɪt/",
+      "pron": "lost فيها /ɔ/ أمريكية، مش /ɒ/.",
+      "grammar": "lost: ماضي lose، والتصريف مش منتظم.",
+      "usage": "عند الكاونتر أو البوابة لما يطلبوا التذكرة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-083",
+      "en": "The hotel is near the airport.",
+      "ar": "الفندق قريب من المطار.",
+      "ipa": "/ðə hoʊˈtɛl ɪz nɪr ðə ˈɛrpɔrt/",
+      "pron": "near فيها /ɪ/ قصيرة وبعدها r.",
+      "grammar": "is near: وصف القرب، من غير any.",
+      "usage": "لما تشرح مكان الفندق أو تسأل لو قريب.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-084",
+      "en": "I want to go to the hotel.",
+      "ar": "عايز أروح الفندق.",
+      "ipa": "/aɪ wɑnt tə ɡoʊ tə ðə hoʊˈtɛl/",
+      "pron": "go to: الـ to خفيفة /tə/ مش /tu/.",
+      "grammar": "want to + فعل: نية أو طلب.",
+      "usage": "لما تركب تاكسي وتقول للسواق رايح فين.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-085",
+      "en": "I am waiting for my friend.",
+      "ar": "مستني صاحبي.",
+      "ipa": "/aɪ æm ˈweɪtɪŋ fɔr maɪ frɛnd/",
+      "pron": "waiting فيها /eɪ/، والـ ing خفيفة.",
+      "grammar": "am + فعل + ing: حاجة بتحصل دلوقتي.",
+      "usage": "لما حد يسألك مستني حد ولا لأ.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-086",
+      "en": "What time is the flight?",
+      "ar": "الطيارة الساعة كام؟",
+      "ipa": "/wʌt taɪm ɪz ðə flaɪt/",
+      "pron": "time فيها /aɪ/، والـ fl في flight.",
+      "grammar": "What time is + اسم: سؤال عن الموعد.",
+      "usage": "قبل ما تنزل من الفندق أو تروح المطار.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-087",
+      "en": "I have a return ticket.",
+      "ar": "معايا تذكرة ذهاب وعودة.",
+      "ipa": "/aɪ hæv ə rɪˈtɜrn ˈtɪkɪt/",
+      "pron": "return الضغط على turn، والـ r في الآخر.",
+      "grammar": "return ticket: تذكرة رايح جاي في كلمة واحدة.",
+      "usage": "عند الكاونتر لما يسألوك تذكرة في اتجاه واحد ولا لأ.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-088",
+      "en": "Where is the toilet?",
+      "ar": "فين الحمام؟",
+      "ipa": "/wɛr ɪz ðə ˈtɔɪlət/",
+      "pron": "toilet الضغط على toi، والـ let خفيفة.",
+      "grammar": "Where is the + اسم: سؤال عن مكان محدد.",
+      "usage": "في المطار أو أي مكان عام.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-089",
+      "en": "I am hungry.",
+      "ar": "أنا جعان.",
+      "ipa": "/aɪ æm ˈhʌŋɡri/",
+      "pron": "hungry الضغط على hun، والـ ng /ŋɡ/.",
+      "grammar": "I am + صفة: بتقول حالتك.",
+      "usage": "في رحلة طويلة أو بعد ما توصل.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-090",
+      "en": "Can I have some water, please?",
+      "ar": "ممكن مية لو سمحت؟",
+      "ipa": "/kæn aɪ hæv sʌm ˈwɔtər/",
+      "pron": "water بـ /ɔ/ أمريكية والـ r في الآخر.",
+      "grammar": "Can I have + اسم: طلب مؤدب في مكان خدمة.",
+      "usage": "على الطيارة أو في أي كافيه.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-091",
+      "en": "I do not understand.",
+      "ar": "أنا مش فاهم.",
+      "ipa": "/aɪ du nɑt ˌʌndərˈstænd/",
+      "pron": "understand الضغط على stand، والـ er خفيفة.",
+      "grammar": "do not + فعل: نفي بسيط.",
+      "usage": "لما حد يتكلم بسرعة أو بلهجة صعبة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-092",
+      "en": "How far is the hotel?",
+      "ar": "الفندق بعيد قد إيه؟",
+      "ipa": "/haʊ fɑr ɪz ðə hoʊˈtɛl/",
+      "pron": "far فيها /ɑr/ أمريكية، مش /ɑː/.",
+      "grammar": "How far: سؤال عن المسافة مش عن الوقت.",
+      "usage": "وانت في التاكسي أو بتقرر تمشي ولا تركب.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-093",
+      "en": "I need a receipt.",
+      "ar": "عايز إيصال.",
+      "ipa": "/aɪ nid ə rɪˈsit/",
+      "pron": "receipt فيها p ساكتة خالص، والضغط على ceit.",
+      "grammar": "I need + اسم: طلب حاجة بسيطة.",
+      "usage": "بعد ما تدفع في أي مكان، للفندق أو للمصاريف.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-094",
+      "en": "My room is very small.",
+      "ar": "أوضتي صغيرة قوي.",
+      "ipa": "/maɪ rum ɪz ˈvɛri smɔl/",
+      "pron": "very الضغط على ve، والـ small بـ /ɔ/.",
+      "grammar": "very + صفة: تقوية الوصف.",
+      "usage": "في الاستقبال لو الأوضة مش زي اللي حجزت.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-095",
+      "en": "The taxi is expensive.",
+      "ar": "التاكسي غالي.",
+      "ipa": "/ðə ˈtæksi ɪz ɪkˈspɛnsɪv/",
+      "pron": "expensive الضغط على pen، والـ x /ks/.",
+      "grammar": "The + اسم + is + صفة: وصف بسيط.",
+      "usage": "وانت بتفاصل مع السواق أو بتحكي لحد.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-096",
+      "en": "I want to pay by card.",
+      "ar": "عايز أدفع بالكارت.",
+      "ipa": "/aɪ wɑnt tə peɪ baɪ kɑrd/",
+      "pron": "pay فيها /eɪ/، والـ by /baɪ/ مش /bi/.",
+      "grammar": "pay by + وسيلة الدفع: البطاقة أو الكاش.",
+      "usage": "عند الكاشير أو في الاستقبال.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-097",
+      "en": "Where is the exit?",
+      "ar": "فين الخروج؟",
+      "ipa": "/wɛr ɪz ðə ˈɛɡzɪt/",
+      "pron": "exit فيها /ɡz/، والضغط على ex.",
+      "grammar": "Where is the + اسم: سؤال عن مكان.",
+      "usage": "جوه المطار أو المول وانت بتدور على باب الخروج.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-098",
+      "en": "I am on holiday with my family.",
+      "ar": "أنا في أجازة مع عيلتي.",
+      "ipa": "/aɪ æm ɑn ˈhɑlədeɪ wɪð maɪ ˈfæməli/",
+      "pron": "family الضغط على fam، والـ with بـ /ð/.",
+      "grammar": "with + شخص: بتقول معاك مين.",
+      "usage": "في الجوازات أو لما تسأل عن أوضة عائلية.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-099",
+      "en": "Please call a taxi for me.",
+      "ar": "ناديلي تاكسي لو سمحت.",
+      "ipa": "/pliz kɔl ə ˈtæksi fɔr mi/",
+      "pron": "call فيها /ɔ/ أمريكية، والـ for خفيفة.",
+      "grammar": "Please + فعل + for me: طلب خدمة لحد.",
+      "usage": "في الاستقبال أو في أي محل.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-100",
+      "en": "The airport is very big.",
+      "ar": "المطار كبير قوي.",
+      "ipa": "/ðə ˈɛrpɔrt ɪz ˈvɛri bɪɡ/",
+      "pron": "airport الضغط على air، والـ big قصيرة.",
+      "grammar": "very + صفة: تقوية الوصف.",
+      "usage": "لما تشرح لحد إنك محتاج وقت توصل للبوابة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-101",
+      "en": "I arrive at nine in the morning.",
+      "ar": "بوصل تسعة الصبح.",
+      "ipa": "/aɪ əˈraɪv æt naɪn ɪn ðə ˈmɔrnɪŋ/",
+      "pron": "arrive الضغط على rive، والـ at خفيفة.",
+      "grammar": "at + الساعة: بتحدد الوقت.",
+      "usage": "لما تبعت رسالة للفندق أو للي هيستقبلك.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-102",
+      "en": "Thank you for your help.",
+      "ar": "شكراً على مساعدتك.",
+      "ipa": "/θæŋk ju fɔr jɔːr hɛlp/",
+      "pron": "thank فيها /θ/، والـ th مش /t/.",
+      "grammar": "Thank you for + اسم: شكر على حاجة معينة.",
+      "usage": "بعد أي مساعدة في المطار أو الفندق.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-103",
+      "en": "I need my key, please.",
+      "ar": "عايز المفتاح بتاعي لو سمحت.",
+      "ipa": "/aɪ nid maɪ ki pliz/",
+      "pron": "key فيها /k/ وبعدها /i/ طويلة.",
+      "grammar": "I need my + اسم: طلب حاجة تخصك.",
+      "usage": "في استقبال الفندق لما تنسى المفتاح في الأوضة.",
+      "level": "A1"
+    },
+    {
+      "id": "travel-104",
+      "en": "My flight was delayed, so I missed my connection.",
+      "ar": "طيارتي اتأخرت فضيّعت الرحلة اللي بعدها.",
+      "ipa": "/maɪ flaɪt wəz dɪˈleɪd soʊ aɪ mɪst maɪ kəˈnɛkʃən/",
+      "pron": "delayed الضغط على lay، والـ connection الضغط على nec.",
+      "grammar": "so + نتيجة: تربط السبب بالنتيجة.",
+      "usage": "لما تحكي لمكتب الشركة ليه محتاج ترتيب رحلة تانية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-105",
+      "en": "I'd like to change my return date if possible.",
+      "ar": "عايز أغيّر تاريخ العودة لو ينفع.",
+      "ipa": "/aɪd laɪk tə tʃeɪndʒ maɪ rɪˈtɜrn deɪt ɪf ˈpɑsəbəl/",
+      "pron": "I'd = I would، والضغط في possible على pos.",
+      "grammar": "I'd like to + مصدر: طلب مؤدب، و if possible بتلطّف الطلب.",
+      "usage": "في مكتب الشركة أو على التليفون مع خدمة العملاء.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-106",
+      "en": "Could you check whether my luggage was loaded?",
+      "ar": "ممكن تتأكد لو شنطتي اتحمّلت على الطيارة؟",
+      "ipa": "/kʊd ju tʃɛk ˈwɛðər maɪ ˈlʌɡɪdʒ wəz ˈloʊdɪd/",
+      "pron": "whether بـ /ð/، والـ luggage الضغط على lug.",
+      "grammar": "Could you check whether + جملة: سؤال مؤدب عن معلومة.",
+      "usage": "عند مكتب الشنط المفقودة أو الكاونتر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-107",
+      "en": "I've been waiting for my bag for over an hour.",
+      "ar": "مستني شنطتي أكتر من ساعة.",
+      "ipa": "/aɪv bɪn ˈweɪtɪŋ fɔr maɪ bæɡ fɔr ˈoʊvər ən ˈaʊər/",
+      "pron": "I've been = I have been، والـ hour فيها h ساكتة.",
+      "grammar": "have been + ing: حاجة بدأت ولسه مستمرة.",
+      "usage": "وانت واقف على سير الشنط ومحتاج تشتكي.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-108",
+      "en": "Do you know if there's a shuttle bus to the terminal?",
+      "ar": "تعرف لو فيه باص بيودي على الترمينال؟",
+      "ipa": "/du ju noʊ ɪf ðɛrz ə ˈʃʌtəl bʌs tə ðə ˈtɜrmɪnəl/",
+      "pron": "shuttle الضغط على shut، والـ terminal الضغط على ter.",
+      "grammar": "Do you know if + جملة: سؤال غير مباشر، ألطف من السؤال المباشر.",
+      "usage": "لما تسأل موظف أو حد واقف في مطار كبير.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-109",
+      "en": "I'd rather take the train than fly, to be honest.",
+      "ar": "أنا أفضّل القطر عن الطيارة بصراحة.",
+      "ipa": "/aɪd ˈræðər teɪk ðə treɪn ðæn flaɪ tə bi ˈɑnəst/",
+      "pron": "rather فيها /ð/، والـ honest فيها h ساكتة.",
+      "grammar": "would rather + فعل + than: تفضيل بين حاجتين.",
+      "usage": "في كلام عادي مع زميل أو صاحب عن السفر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-110",
+      "en": "We're supposed to check out by noon, aren't we?",
+      "ar": "المفروض نسيب الأوضة قبل الضهر، صح؟",
+      "ipa": "/wɪr səˈpoʊzd tə tʃɛk aʊt baɪ nun ˈɑrənt wi/",
+      "pron": "supposed الضغط على posed، والـ by /baɪ/.",
+      "grammar": "be supposed to: المفروض، و aren't we سؤال تأكيد.",
+      "usage": "وانت بتتكلم مع اللي معاك في الفندق.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-111",
+      "en": "If the room isn't ready, could I leave my bags here?",
+      "ar": "لو الأوضة مش جاهزة، ممكن أسيب شنطي هنا؟",
+      "ipa": "/ɪf ðə rum ˈɪzənt ˈrɛdi kʊd aɪ liv maɪ bæɡz hɪr/",
+      "pron": "isn't فيها t خفيفة جداً، والـ ready الضغط على re.",
+      "grammar": "If + مضارع + طلب: شرط بسيط مع طلب مؤدب.",
+      "usage": "في الاستقبال لما توصل قبل معاد التسجيل.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-112",
+      "en": "The airline has offered me a hotel for the night.",
+      "ar": "الشركة عرضت عليّ فندق لليلة.",
+      "ipa": "/ði ˈɛrlaɪn həz ˈɔfərd mi ə hoʊˈtɛl fɔr ðə naɪt/",
+      "pron": "airline الضغط على air، والـ offered الضغط على of.",
+      "grammar": "has offered: مضارع تام للنتيجة الحالية.",
+      "usage": "لما تحكي ليه مش هتنام في البيت أو في فندقك.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-113",
+      "en": "I was told at the desk that breakfast was included.",
+      "ar": "قالولي في الاستقبال إن الفطار داخل في السعر.",
+      "ipa": "/aɪ wəz toʊld æt ðə dɛsk ðæt ˈbrɛkfəst wəz ɪnˈkludɪd/",
+      "pron": "told فيها /oʊ/، والـ included الضغط على clu.",
+      "grammar": "was told: مبني للمجهول، بتقول حد قالك.",
+      "usage": "لما تحصل مشكلة على الفطار ويقولوا مش مدفوع.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-114",
+      "en": "Would it be possible to get a late check-out?",
+      "ar": "ينفع أعمل خروج متأخر؟",
+      "ipa": "/wʊd ɪt bi ˈpɑsəbəl tə ɡɛt ə leɪt ˈtʃɛkaʊt/",
+      "pron": "late فيها /eɪ/، والـ check-out الضغط على check.",
+      "grammar": "Would it be possible to: أرقى صيغة طلب.",
+      "usage": "في الفندق لو محتاج تقعد بعد الضهر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-115",
+      "en": "I need to report a missing suitcase before I leave.",
+      "ar": "لازم أبلّغ عن شنطة ضايعة قبل ما أمشي.",
+      "ipa": "/aɪ nid tə rɪˈpɔrt ə ˈmɪsɪŋ ˈsutkeɪs bɪˈfɔr aɪ liv/",
+      "pron": "suitcase الضغط على suit، والـ missing الضغط على miss.",
+      "grammar": "need to + فعل، و before + جملة: الترتيب الزمني.",
+      "usage": "في مكتب الشنط المفقودة جوه المطار.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-116",
+      "en": "They put me on standby, so I'm waiting for a seat.",
+      "ar": "حطوني في قايمة الانتظار، فمستني كرسي.",
+      "ipa": "/ðeɪ pʊt mi ɑn ˈstændbaɪ soʊ aɪm ˈweɪtɪŋ fɔr ə sit/",
+      "pron": "standby الضغط على stand، والـ put زي cut في الماضي.",
+      "grammar": "put on standby: تعبير ثابت معناه انتظار مكان فاضي.",
+      "usage": "لما تكون على قايمة الانتظار في المطار.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-117",
+      "en": "I've already paid for the room, so I just need the key.",
+      "ar": "دفعت الأوضة خلاص، فمحتاج المفتاح بس.",
+      "ipa": "/aɪv ɔlˈrɛdi peɪd fɔr ðə rum soʊ aɪ dʒʌst nid ðə ki/",
+      "pron": "already الضغط على re، والـ paid فيها /eɪ/.",
+      "grammar": "have already + p.p: حاجة خلصت قبل دلوقتي.",
+      "usage": "في الاستقبال لو طلبوا منك الدفع تاني.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-118",
+      "en": "You'd better keep your passport with you at all times.",
+      "ar": "الأفضل تخلّي جوازك معاك طول الوقت.",
+      "ipa": "/jud ˈbɛtər kip jɔːr ˈpæspɔrt wɪð ju æt ɔl taɪmz/",
+      "pron": "You'd better الضغط على bet، والـ times فيها /aɪ/.",
+      "grammar": "had better + مصدر: نصيحة قوية من غير to.",
+      "usage": "لما تنصح حد أو حد ينصحك في السفر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-119",
+      "en": "I'm not sure I'll make the last train if the flight is late.",
+      "ar": "مش متأكد إني هلحق آخر قطر لو الطيارة اتأخرت.",
+      "ipa": "/aɪm nɑt ʃʊr aɪl meɪk ðə læst treɪn ɪf ðə flaɪt ɪz leɪt/",
+      "pron": "I'll = I will، والـ sure فيها /ʊr/.",
+      "grammar": "make the train: تلحق القطر، بتعبير ثابت.",
+      "usage": "وانت بتحسب وقتك بين الطيارة والقطر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-120",
+      "en": "The customs officer asked me why I was visiting.",
+      "ar": "موظف الجمارك سألني جاي ليه.",
+      "ipa": "/ðə ˈkʌstəmz ˈɔfɪsər æskt mi waɪ aɪ wəz ˈvɪzɪtɪŋ/",
+      "pron": "customs الضغط على cus، والـ officer الضغط على of.",
+      "grammar": "asked me why: سؤال غير مباشر، الترتيب بيختلف.",
+      "usage": "لما تحكي عن إجراءات المطار لحد.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-121",
+      "en": "Let me know if you need anything else before I go.",
+      "ar": "قولي لو محتاج أي حاجة تانية قبل ما أمشي.",
+      "ipa": "/lɛt mi noʊ ɪf ju nid ˈɛniθɪŋ ɛls bɪˈfɔr aɪ ɡoʊ/",
+      "pron": "anything فيها /θ/، والـ else فيها /s/ في الآخر.",
+      "grammar": "Let me know: قولّي، تعبير مهني ومهذب.",
+      "usage": "في آخر أي تعامل خدمة، مع الفندق أو المكتب.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-122",
+      "en": "I'd appreciate it if you could call me a taxi at six.",
+      "ar": "أكون شاكر لو تناديلي تاكسي الساعة ستة.",
+      "ipa": "/aɪd əˈpriʃieɪt ɪt ɪf ju kʊd kɔl mi ə ˈtæksi æt sɪks/",
+      "pron": "appreciate الضغط على pre، والـ taxi الضغط على tax.",
+      "grammar": "I'd appreciate it if you could: طلب مؤدب جداً.",
+      "usage": "في الاستقبال أو مع أي حد بتطلب منه خدمة.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-123",
+      "en": "We ended up staying an extra night because of the storm.",
+      "ar": "في الآخر قعدنا ليلة زيادة بسبب العاصفة.",
+      "ipa": "/wi ˈɛndɪd ʌp ˈsteɪɪŋ ən ˈɛkstrə naɪt bɪˈkɔz əv ðə stɔrm/",
+      "pron": "ended up الضغط على end، والـ storm فيها /ɔr/.",
+      "grammar": "end up + ing: النتيجة اللي حصلت في الآخر.",
+      "usage": "وانت بتحكي موقف سفر حصل معاك.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-124",
+      "en": "Do you mind if I open the window?",
+      "ar": "تزعل لو فتحت الشباك؟",
+      "ipa": "/du ju maɪnd ɪf aɪ ˈoʊpən ðə ˈwɪndoʊ/",
+      "pron": "mind فيها /aɪ/، والـ window الضغط على win.",
+      "grammar": "Do you mind if: طلب إذن بأدب، والرد ب No معناه موافق.",
+      "usage": "على الطيارة أو الأتوبيس لو الجو حر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-125",
+      "en": "It turned out that the hotel was fully booked.",
+      "ar": "طلع إن الفندق محجوز بالكامل.",
+      "ipa": "/ɪt tɜrnd aʊt ðæt ðə hoʊˈtɛl wəz ˈfʊli bʊkt/",
+      "pron": "turned فيها /ɜr/، والـ booked فيها /ʊ/.",
+      "grammar": "turn out: تبيّن أو طلع في الآخر.",
+      "usage": "لما تحكي مشكلة حصلت في الحجز.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-126",
+      "en": "I'm travelling on business this time, not for a holiday.",
+      "ar": "أنا مسافر شغل المرة دي، مش أجازة.",
+      "ipa": "/aɪm ˈtrævəlɪŋ ɑn ˈbɪznəs ðɪs taɪm nɑt fɔr ə ˈhɑlədeɪ/",
+      "pron": "business فيها /z/ مش /s/، والضغط على bus.",
+      "grammar": "on business: تعبير ثابت للسفر للشغل.",
+      "usage": "في الجوازات أو مع الفندق.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-127",
+      "en": "Could you write down the address for me, please?",
+      "ar": "ممكن تكتبلي العنوان لو سمحت؟",
+      "ipa": "/kʊd ju raɪt daʊn ði əˈdrɛs fɔr mi pliz/",
+      "pron": "write فيها w ساكتة، والـ address الضغط على dress.",
+      "grammar": "write down: فعل مركب معناه يكتب على ورق.",
+      "usage": "لما حد يقولك عنوان بسرعة أو بلكنة صعبة.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-128",
+      "en": "I'd like to extend my stay by two nights.",
+      "ar": "عايز أمدد إقامتي ليلتين كمان.",
+      "ipa": "/aɪd laɪk tu ɪkˈstɛnd maɪ steɪ baɪ tu naɪts/",
+      "pron": "extend الضغط على tend، والـ stay فيها /eɪ/.",
+      "grammar": "extend by + مدة: زيادة المدة بمقدار معين.",
+      "usage": "في استقبال الفندق لو عايز تقعد أكتر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-129",
+      "en": "The taxi driver didn't know where the hotel was.",
+      "ar": "سواق التاكسي مكانش عارف الفندق فين.",
+      "ipa": "/ðə ˈtæksi ˈdraɪvər ˈdɪdənt noʊ wɛr ðə hoʊˈtɛl wəz/",
+      "pron": "driver الضغط على dri، والـ didn't فيها t خفيفة.",
+      "grammar": "didn't know: نفي في الماضي، والفعل بعدها مصدر.",
+      "usage": "لما تحكي موقف حصل معاك في تاكسي.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-130",
+      "en": "I had to pay extra for the second suitcase.",
+      "ar": "دفعت زيادة على الشنطة التانية.",
+      "ipa": "/aɪ hæd tə peɪ ˈɛkstrə fɔr ðə ˈsɛkənd ˈsutkeɪs/",
+      "pron": "extra الضغط على ex، والـ second الضغط على sec.",
+      "grammar": "had to: كان لازم، ماضي have to.",
+      "usage": "عند الكاونتر لما الشنط تزيد عن المسموح.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-131",
+      "en": "I'm afraid I've lost the key to my room.",
+      "ar": "للأسف ضيّعت مفتاح أوضتي.",
+      "ipa": "/aɪm əˈfreɪd aɪv lɔst ðə ki tə maɪ rum/",
+      "pron": "afraid الضغط على fraid، والـ key فيها /i/ طويلة.",
+      "grammar": "I'm afraid: للأسف، بتلطّف الخبر الوحش.",
+      "usage": "في الاستقبال لما تحتاج مفتاح بدل.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-132",
+      "en": "Is it worth taking a taxi or is the metro faster?",
+      "ar": "يستاهل أركب تاكسي ولا المترو أسرع؟",
+      "ipa": "/ɪz ɪt wɜrθ ˈteɪkɪŋ ə ˈtæksi ɔr ɪz ðə ˈmɛtroʊ ˈfæstər/",
+      "pron": "worth فيها /ɜr/، والـ metro الضغط على me.",
+      "grammar": "Is it worth + ing: سؤال عن جدوى حاجة.",
+      "usage": "لما تسأل حد محلي عن أفضل مواصلة.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-133",
+      "en": "I'd rather not sit in the middle seat, if there's a choice.",
+      "ar": "أفضّل مقعدش في النص لو فيه اختيار.",
+      "ipa": "/aɪd ˈræðər nɑt sɪt ɪn ðə ˈmɪdəl sit ɪf ðɛrz ə tʃɔɪs/",
+      "pron": "middle فيها /ɪ/ قصيرة، والـ choice فيها /ɔɪ/.",
+      "grammar": "would rather not: تفضيل بالنفي، من غير don't.",
+      "usage": "وانت بتختار كرسيك على الطيارة.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-134",
+      "en": "The gate has changed twice already, so keep an eye on the screen.",
+      "ar": "البوابة اتغيرت مرتين خلاص، فخليك ماسك عينك على الشاشة.",
+      "ipa": "/ðə ɡeɪt həz tʃeɪndʒd twaɪs ɔlˈrɛdi soʊ kip ən aɪ ɑn ðə skrin/",
+      "pron": "changed فيها /dʒ/، والـ twice فيها /aɪ/.",
+      "grammar": "keep an eye on: راقب، تعبير ثابت.",
+      "usage": "في صالة المطار لما المواعيد تتغير.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-135",
+      "en": "I was about to board when they announced the delay.",
+      "ar": "كنت هبدأ أركب لما أعلنوا التأخير.",
+      "ipa": "/aɪ wəz əˈbaʊt tə bɔrd wɛn ðeɪ əˈnaʊnst ðə dɪˈleɪ/",
+      "pron": "board فيها /ɔr/، والـ announced فيها /aʊ/.",
+      "grammar": "be about to: على وشك، و when بتربط الحدثين.",
+      "usage": "لما تحكي موقف حصل في المطار.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-136",
+      "en": "They asked me to put my laptop in a separate tray.",
+      "ar": "طلبوا مني أحط اللابتوب في صينية لوحدها.",
+      "ipa": "/ðeɪ æskt mi tə pʊt maɪ ˈlæptɑp ɪn ə ˈsɛpərət treɪ/",
+      "pron": "laptop الضغط على lap، والـ separate الضغط على sep.",
+      "grammar": "ask someone to do: طلب من حد يعمل حاجة.",
+      "usage": "عند التفتيش في المطار أو وانت بتحكي عنه.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-137",
+      "en": "I've never flown with this airline before.",
+      "ar": "عمري ما سافرت مع الشركة دي قبل كده.",
+      "ipa": "/aɪv ˈnɛvər floʊn wɪð ðɪs ˈɛrlaɪn bɪˈfɔr/",
+      "pron": "flown فيها /oʊ/، والـ never الضغط على nev.",
+      "grammar": "have never + p.p: خبرة منفية في حياتك.",
+      "usage": "في كلام عادي عن خبرتك في السفر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-138",
+      "en": "We should leave for the airport two hours early.",
+      "ar": "لازم نطلع للمطار بدري بساعتين.",
+      "ipa": "/wi ʃʊd liv fɔr ði ˈɛrpɔrt tu ˈaʊərz ˈɜrli/",
+      "pron": "leave فيها /i/ طويلة، والـ early فيها /ɜr/.",
+      "grammar": "should + مصدر: نصيحة أو الأفضل تعمله.",
+      "usage": "وانت بتخطط مع اللي مسافرين معاك.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-139",
+      "en": "I'd like to file a complaint about the delay.",
+      "ar": "عايز أقدم شكوى بسبب التأخير.",
+      "ipa": "/aɪd laɪk tə faɪl ə kəmˈpleɪnt əˈbaʊt ðə dɪˈleɪ/",
+      "pron": "complaint الضغط على plaint، والـ file فيها /aɪ/.",
+      "grammar": "file a complaint: تعبير رسمي لتقديم شكوى.",
+      "usage": "مع خدمة العملاء أو مكتب الشركة.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-140",
+      "en": "The hotel refunded me for the night we didn't stay.",
+      "ar": "الفندق رجّعلي فلوس الليلة اللي مقعدناهاش.",
+      "ipa": "/ðə hoʊˈtɛl rɪˈfʌndɪd mi fɔr ðə naɪt wi ˈdɪdənt steɪ/",
+      "pron": "refunded الضغط على fund، والـ night فيها /aɪ/.",
+      "grammar": "refund: يرجّع فلوس، والفعل بيتعدى بمفعولين.",
+      "usage": "لما تحكي حل مشكلة في الحجز.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-141",
+      "en": "Can you tell me which platform the airport train leaves from?",
+      "ar": "ممكن تقولي القطر بتاع المطار بيقوم من أنهي رصيف؟",
+      "ipa": "/kæn ju tɛl mi wɪtʃ ˈplætfɔrm ði ˈɛrpɔrt treɪn livz frɑm/",
+      "pron": "platform الضغط على plat، والـ leaves فيها /iː/.",
+      "grammar": "which + اسم + جملة: سؤال غير مباشر عن الاختيار.",
+      "usage": "في محطة القطر وانت بتدور على رصيفك.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-142",
+      "en": "I'd rather book the earlier flight in case of delays.",
+      "ar": "أفضل أحجز الرحلة الأبدر تحسباً للتأخير.",
+      "ipa": "/aɪd ˈræðər bʊk ði ˈɜrliər flaɪt ɪn keɪs əv dɪˈleɪz/",
+      "pron": "earlier فيها /ɜr/.",
+      "grammar": "in case of + اسم.",
+      "usage": "تخطيط سفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-143",
+      "en": "The itinerary gives us two hours between connections.",
+      "ar": "البرنامج بيدينا ساعتين بين الترانزيت.",
+      "ipa": "/ði aɪˈtɪnəreri gɪvz ʌs tu ˈaʊərz bɪˈtwin kəˈnɛkʃənz/",
+      "pron": "itinerary التشديد على tin.",
+      "grammar": "between + جمع.",
+      "usage": "مراجعة خطة.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-144",
+      "en": "Have you looked into whether a rail pass is cheaper?",
+      "ar": "شوفت إذا تذكرة القطر الشهرية أرخص؟",
+      "ipa": "/hæv ju lʊkt ˈɪntu ˈwɛðər ə reɪl pæs ɪz ˈtʃipər/",
+      "pron": "rail فيها /reɪl/.",
+      "grammar": "look into = يبحث في.",
+      "usage": "تخطيط مواصلات.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-145",
+      "en": "We ended up rebooking after the cancellation.",
+      "ar": "في الآخر أعدنا الحجز بعد ما اتلغت.",
+      "ipa": "/wi ˈɛndɪd ʌp riˈbʊkɪŋ ˈæftər ðə ˌkænsəˈleɪʃən/",
+      "pron": "cancellation التشديد على la.",
+      "grammar": "end up + فعل + ing.",
+      "usage": "مشكلة في السفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-146",
+      "en": "It's worth checking the luggage allowance before you pack.",
+      "ar": "يستاهل تتأكد من وزن الشنط قبل ما تحزم.",
+      "ipa": "/ɪts wɜrθ ˈtʃɛkɪŋ ðə ˈlʌgɪdʒ əˈlaʊəns bɪˈfɔr ju pæk/",
+      "pron": "allowance التشديد على lau.",
+      "grammar": "worth + فعل + ing.",
+      "usage": "قبل السفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-147",
+      "en": "The hotel is a short walk from the old town.",
+      "ar": "الفندق قريب مشي من البلد القديمة.",
+      "ipa": "/ðə hoʊˈtɛl ɪz ə ʃɔrt wɔk frəm ði oʊld taʊn/",
+      "pron": "walk فيها /wɔk/.",
+      "grammar": "a short walk from = قريب مشي.",
+      "usage": "وصف المكان.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-148",
+      "en": "I'd recommend travelling light if you're moving around.",
+      "ar": "أنصحك تسافر بشنطة خفيفة لو هتتنقل كتير.",
+      "ipa": "/aɪd ˌrɛkəˈmɛnd ˈtrævəlɪŋ laɪt ɪf jər ˈmuvɪŋ əˈraʊnd/",
+      "pron": "travelling فيها /træv/.",
+      "grammar": "recommend + فعل + ing.",
+      "usage": "نصيحة سفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-149",
+      "en": "Our flight was delayed, so we missed the connection.",
+      "ar": "رحلتنا اتأخرت فضاعت علينا الترانزيت.",
+      "ipa": "/ˈaʊər flaɪt wəz dɪˈleɪd soʊ wi mɪst ðə kəˈnɛkʃən/",
+      "pron": "delayed آخرها /d/.",
+      "grammar": "so + نتيجة.",
+      "usage": "حكاية سفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-150",
+      "en": "Could you confirm whether breakfast is included?",
+      "ar": "ممكن تأكد إذا الفطار شامل؟",
+      "ipa": "/kʊd ju kənˈfɜrm ˈwɛðər ˈbrɛkfəst ɪz ɪnˈkludɪd/",
+      "pron": "included آخرها /ɪd/.",
+      "grammar": "whether + جملة.",
+      "usage": "قبل الحجز.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-151",
+      "en": "The tour was cancelled due to the weather.",
+      "ar": "الرحلة اتلغت بسبب الجو.",
+      "ipa": "/ðə tʊr wəz ˈkænsəld du tə ðə ˈwɛðər/",
+      "pron": "due فيها /du/.",
+      "grammar": "due to + اسم = بسبب.",
+      "usage": "في السفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-152",
+      "en": "I'd have gone by train if I'd known about the views.",
+      "ar": "كنت ركبت القطر لو كنت عارف منظر الطريق.",
+      "ipa": "/aɪd hæv gɔn baɪ treɪn ɪf aɪd noʊn əˈbaʊt ðə vyuz/",
+      "pron": "known فيها /noʊn/.",
+      "grammar": "third conditional: would have + p.p.",
+      "usage": "حكاية بعد السفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-153",
+      "en": "Make sure your passport is valid for six months.",
+      "ar": "اتأكد إن جوازك ساري ست شهور.",
+      "ipa": "/meɪk ʃʊr jər ˈpæspɔrt ɪz ˈvælɪd fər sɪks mʌnθs/",
+      "pron": "passport التشديد على pass.",
+      "grammar": "make sure + جملة.",
+      "usage": "قبل السفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-154",
+      "en": "We paid extra to choose our seats together.",
+      "ar": "دفعنا زيادة عشان نختار كراسي جانب بعض.",
+      "ipa": "/wi peɪd ˈɛkstrə tə tʃuz ˈaʊər sits təˈgɛðər/",
+      "pron": "choose فيها /tʃuz/.",
+      "grammar": "to + مصدر للهدف.",
+      "usage": "حجز طيران.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-155",
+      "en": "The transfer from the airport took over an hour.",
+      "ar": "المواصلة من المطار خدت أكتر من ساعة.",
+      "ipa": "/ðə ˈtrænsfɜr frəm ði ˈɛrpɔrt tʊk ˈoʊvər ən ˈaʊər/",
+      "pron": "transfer التشديد على trans.",
+      "grammar": "take over + وقت = ياخد أكتر من.",
+      "usage": "بعد الوصول.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-156",
+      "en": "I'd suggest spending at least two nights there.",
+      "ar": "أقترح تقعد هناك ليلتين على الأقل.",
+      "ipa": "/aɪd səˈdʒɛst ˈspɛndɪŋ ət list tu naɪts ðɛr/",
+      "pron": "suggest فيها /səg/.",
+      "grammar": "suggest + فعل + ing.",
+      "usage": "نصيحة سفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-157",
+      "en": "Is it worth hiring a car for the coastal road?",
+      "ar": "يستاهل نأجر عربية لطريق الساحل؟",
+      "ipa": "/ɪz ɪt wɜrθ ˈhaɪərɪŋ ə kɑr fər ðə ˈkoʊstəl roʊd/",
+      "pron": "hiring فيها /haɪr/.",
+      "grammar": "Is it worth + فعل + ing.",
+      "usage": "سؤال عن التخطيط.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-158",
+      "en": "We booked a place with a kitchen so we could cook.",
+      "ar": "حجزنا مكان فيه مطبخ عشان نطبخ.",
+      "ipa": "/wi bʊkt ə pleɪs wɪð ə ˈkɪtʃɪn soʊ wi kʊd kʊk/",
+      "pron": "booked آخرها /kt/.",
+      "grammar": "so + could للهدف في الماضي.",
+      "usage": "اختيار السكن.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-159",
+      "en": "The border crossing was quicker than we expected.",
+      "ar": "معبر الحدود كان أسرع من اللي توقعنا.",
+      "ipa": "/ðə ˈbɔrdər ˈkrɔsɪŋ wəz ˈkwɪkər ðæn wi ɪkˈspɛktɪd/",
+      "pron": "border فيها /bɔr/.",
+      "grammar": "comparative + than.",
+      "usage": "سفر بري.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-160",
+      "en": "I'd rather stay somewhere central than save money.",
+      "ar": "أفضل أسكن في النص بدل ما أوفر فلوس.",
+      "ipa": "/aɪd ˈræðər steɪ ˈsʌmwɛr ˈsɛntrəl ðæn seɪv ˈmʌni/",
+      "pron": "central فيها /sɛn/.",
+      "grammar": "would rather + مصدر + than.",
+      "usage": "اختيار السكن.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-161",
+      "en": "You'll need cash for the smaller shops.",
+      "ar": "هتحتاج كاش للمحلات الصغيرة.",
+      "ipa": "/yul nid kæʃ fər ðə ˈsmɔlər ʃɑps/",
+      "pron": "cash فيها /æ/.",
+      "grammar": "need + اسم.",
+      "usage": "نصيحة عملية.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-162",
+      "en": "Our bags didn't arrive until the following day.",
+      "ar": "شنطنا موصلتش غير تاني يوم.",
+      "ipa": "/ˈaʊər bægz ˈdɪdənt əˈraɪv ənˈtɪl ðə ˈfɑloʊɪŋ deɪ/",
+      "pron": "following فيها /fɑl/.",
+      "grammar": "not until = مش قبل.",
+      "usage": "مشكلة في السفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-163",
+      "en": "The guide spoke excellent English and knew the history.",
+      "ar": "المرشد كان بيتكلم إنجليزي ممتاز وعارف التاريخ.",
+      "ipa": "/ðə gaɪd spoʊk ˈɛksələnt ˈɪŋglɪʃ ənd nu ðə ˈhɪstəri/",
+      "pron": "excellent التشديد على ex.",
+      "grammar": "and لربط صفتين.",
+      "usage": "بعد رحلة.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-164",
+      "en": "It's a shame we only had one full day there.",
+      "ar": "خسارة إننا كان عندنا يوم كامل واحد بس هناك.",
+      "ipa": "/ɪts ə ʃeɪm wi ˈoʊnli hæd wʌn fʊl deɪ ðɛr/",
+      "pron": "shame فيها /ʃeɪm/.",
+      "grammar": "It's a shame + جملة.",
+      "usage": "تقييم رحلة.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-165",
+      "en": "I'd go back, but in the spring rather than summer.",
+      "ar": "أرجع تاني، بس في الربيع مش في الصيف.",
+      "ipa": "/aɪd goʊ bæk bʌt ɪn ðə sprɪŋ ˈræðər ðæn ˈsʌmər/",
+      "pron": "spring فيها /sprɪŋ/.",
+      "grammar": "rather than للمقارنة.",
+      "usage": "رأي في المكان.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-166",
+      "en": "We should have booked the museum tickets in advance.",
+      "ar": "كان لازم نحجز تذاكر المتحف مقدمًا.",
+      "ipa": "/wi ʃʊd hæv bʊkt ðə myuˈziəm ˈtɪkɪts ɪn ədˈvæns/",
+      "pron": "museum التشديد على se.",
+      "grammar": "should have + p.p.",
+      "usage": "درس من رحلة.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-167",
+      "en": "The train was packed, so we stood for most of it.",
+      "ar": "القطر كان مليان، فوقفنا معظم الطريق.",
+      "ipa": "/ðə treɪn wəz pækt soʊ wi stʊd fər moʊst əv ɪt/",
+      "pron": "packed آخرها /kt/.",
+      "grammar": "so + نتيجة.",
+      "usage": "حكاية سفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-168",
+      "en": "Ask the hotel to arrange a taxi the night before.",
+      "ar": "اطلب من الفندق يظبط تاكسي الليلة اللي قبلها.",
+      "ipa": "/æsk ðə hoʊˈtɛl tə əˈreɪndʒ ə ˈtæksi ðə naɪt bɪˈfɔr/",
+      "pron": "arrange آخرها /ndʒ/.",
+      "grammar": "ask someone to + مصدر.",
+      "usage": "نصيحة عملية.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-169",
+      "en": "The views from the top were worth the climb.",
+      "ar": "المنظر من فوق كان يستاهل التعب.",
+      "ipa": "/ðə vyuz frəm ðə tɑp wər wɜrθ ðə klaɪm/",
+      "pron": "climb فيها /aɪ/ صامتة b.",
+      "grammar": "worth + اسم.",
+      "usage": "بعد رحلة.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-170",
+      "en": "I'd avoid that area after dark, to be honest.",
+      "ar": "أنا شخصياً هتجنب المنطقة دي بعد ما يضلم.",
+      "ipa": "/aɪd əˈvɔɪd ðæt ˈɛriə ˈæftər dɑrk tə bi ˈɑnəst/",
+      "pron": "avoid فيها /vɔɪd/.",
+      "grammar": "avoid + فعل + ing.",
+      "usage": "نصيحة أمان.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-171",
+      "en": "The apartment was smaller than the photos suggested.",
+      "ar": "الشقة كانت أصغر من اللي الصور وضحت.",
+      "ipa": "/ði əˈpɑrtmənt wəz ˈsmɔlər ðæn ðə ˈfoʊtoʊz səgˈdʒɛstɪd/",
+      "pron": "suggested آخرها /ɪd/.",
+      "grammar": "than + جملة.",
+      "usage": "تقييم السكن.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-172",
+      "en": "We managed to fit everything into hand luggage.",
+      "ar": "قدرنا نحط كل حاجة في شنطة اليد.",
+      "ipa": "/wi ˈmænɪdʒd tə fɪt ˈɛvriθɪŋ ˈɪntu hænd ˈlʌgɪdʒ/",
+      "pron": "managed آخرها /d/.",
+      "grammar": "manage to + مصدر.",
+      "usage": "تنظيم السفر.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-173",
+      "en": "It cost far less than we'd budgeted for.",
+      "ar": "كلف أقل بكتير من اللي حسبناه.",
+      "ipa": "/ɪt kɔst fɑr lɛs ðæn wid ˈbʌdʒɪtɪd fɔr/",
+      "pron": "budgeted فيها /bʌdʒ/.",
+      "grammar": "far less than للتأكيد.",
+      "usage": "بعد الرجوع.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-174",
+      "en": "Do you know if the museum closes on Mondays?",
+      "ar": "تعرف لو المتحف بيقفل الاتنين؟",
+      "ipa": "/du ju noʊ ɪf ðə myuˈziəm ˈkloʊzɪz ɑn ˈmʌndeɪz/",
+      "pron": "closes آخرها /ɪz/.",
+      "grammar": "if + جملة بعد Do you know.",
+      "usage": "سؤال عملي.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-175",
+      "en": "We changed our plans at the last minute.",
+      "ar": "غيرنا خططنا في آخر لحظة.",
+      "ipa": "/wi tʃeɪndʒd ˈaʊər plænz ət ðə læst ˈmɪnɪt/",
+      "pron": "changed آخرها /dʒd/.",
+      "grammar": "at the last minute تعبير.",
+      "usage": "تغيير خطة.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-176",
+      "en": "The local food was the best part of the trip.",
+      "ar": "الأكل المحلي كان أحلى حاجة في الرحلة.",
+      "ipa": "/ðə ˈloʊkəl fud wəz ðə bɛst pɑrt əv ðə trɪp/",
+      "pron": "local فيها /loʊ/.",
+      "grammar": "the best part of + اسم.",
+      "usage": "تقييم رحلة.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-177",
+      "en": "I'd rather not fly overnight if there's an alternative.",
+      "ar": "أفضل مانطيرش بالليل لو في بديل.",
+      "ipa": "/aɪd ˈræðər nɑt flaɪ ˈoʊvərnaɪt ɪf ðɛrz ən ɔlˈtɜrnətɪv/",
+      "pron": "alternative التشديد على ter.",
+      "grammar": "if there's = لو في.",
+      "usage": "اختيار رحلة.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-178",
+      "en": "They let us check in early at no extra cost.",
+      "ar": "سابونا نعمل تشيك إن بدري من غير فلوس زيادة.",
+      "ipa": "/ðeɪ lɛt ʌs tʃɛk ɪn ˈɜrli ət noʊ ˈɛkstrə kɔst/",
+      "pron": "cost فيها /ɔ/.",
+      "grammar": "let + مفعول + مصدر.",
+      "usage": "في الفندق.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-179",
+      "en": "The weather turned, so we spent the day indoors.",
+      "ar": "الجو اتقلب، فقعدنا جوه اليوم كله.",
+      "ipa": "/ðə ˈwɛðər tɜrnd soʊ wi spɛnt ðə deɪ ˈɪndɔrz/",
+      "pron": "turned آخرها /nd/.",
+      "grammar": "so + نتيجة.",
+      "usage": "تغيير خطة.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-180",
+      "en": "Next time I'd book directly with the hotel.",
+      "ar": "المرة الجاية هحجز مع الفندق مباشرة.",
+      "ipa": "/nɛkst taɪm aɪd bʊk dəˈrɛktli wɪð ðə hoʊˈtɛl/",
+      "pron": "directly فيها /rɛkt/.",
+      "grammar": "would + مصدر للنية.",
+      "usage": "درس من رحلة.",
+      "level": "B2"
+    },
+    {
+      "id": "travel-181",
+      "en": "It was the kind of trip you remember for years.",
+      "ar": "كانت رحلة من النوع اللي تفتكره سنين.",
+      "ipa": "/ɪt wəz ðə kaɪnd əv trɪp ju rɪˈmɛmbər fər yɪrz/",
+      "pron": "remember التشديد على mem.",
+      "grammar": "relative clause من غير that.",
+      "usage": "حكاية سفر.",
+      "level": "B2"
+    }
+  ]
 }

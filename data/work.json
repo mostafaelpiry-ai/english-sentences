@@ -1372,6 +1372,406 @@
       "grammar": "if + مضارع في الشرط.",
       "usage": "متابعة إيميل.",
       "level": "B1"
+    },
+    {
+      "id": "work-138",
+      "en": "I'd like to run through the agenda before we start.",
+      "ar": "عايز أعدي على جدول الأعمال قبل ما نبدأ.",
+      "ipa": "/aɪd laɪk tə rʌn θru ði əˈdʒɛndə bɪˈfɔr wi stɑrt/",
+      "pron": "agenda التشديد على gen.",
+      "grammar": "would like to + مصدر.",
+      "usage": "بداية اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-139",
+      "en": "Could we park that point until the next meeting?",
+      "ar": "ينفع نأجل النقطة دي للاجتماع الجاي؟",
+      "ipa": "/kʊd wi pɑrk ðæt pɔɪnt ənˈtɪl ðə nɛkst ˈmitɪŋ/",
+      "pron": "park فيها /pɑrk/.",
+      "grammar": "park = يأجل في الكلام المهني.",
+      "usage": "في اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-140",
+      "en": "Let's set a deadline we can realistically meet.",
+      "ar": "نحدد ميعاد نهائي نقدر نوصل له فعلاً.",
+      "ipa": "/lɛts sɛt ə ˈdɛdlaɪn wi kæn ˌriəˈlɪstɪkli mit/",
+      "pron": "realistically فيها /rɪə/.",
+      "grammar": "relative clause من غير that.",
+      "usage": "تخطيط.",
+      "level": "B2"
+    },
+    {
+      "id": "work-141",
+      "en": "I'm not convinced the figures support that conclusion.",
+      "ar": "مش مقتنع إن الأرقام تدعم الاستنتاج ده.",
+      "ipa": "/aɪm nɑt kənˈvɪnst ðə ˈfɪgyərz səˈpɔrt ðæt kənˈkluʒən/",
+      "pron": "conclusion التشديد على clu.",
+      "grammar": "support + مفعول مباشر.",
+      "usage": "مناقشة تحليل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-142",
+      "en": "Would you mind elaborating on the second slide?",
+      "ar": "تزعل لو شرحت السلايد التاني بالتفصيل؟",
+      "ipa": "/wʊd ju maɪnd ɪˈlæbəreɪtɪŋ ɑn ðə ˈsɛkənd slaɪd/",
+      "pron": "elaborating التشديد على lab.",
+      "grammar": "Would you mind + فعل + ing.",
+      "usage": "في عرض تقديمي.",
+      "level": "B2"
+    },
+    {
+      "id": "work-143",
+      "en": "We need to prioritise the tasks that affect customers.",
+      "ar": "لازم نرتب أولويات المهام اللي بتأثر على العملاء.",
+      "ipa": "/wi nid tə praɪˈɔrətaɪz ðə tæsks ðæt əˈfɛkt ˈkʌstəmərz/",
+      "pron": "prioritise التشديد على or.",
+      "grammar": "that clause لتحديد الاسم.",
+      "usage": "تخطيط شغل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-144",
+      "en": "I'll take that away and come back with options.",
+      "ar": "هاخد الموضوع ده وأرجعلكم باختيارات.",
+      "ipa": "/aɪl teɪk ðæt əˈweɪ ənd kʌm bæk wɪð ˈɑpʃənz/",
+      "pron": "options التشديد على op.",
+      "grammar": "come back with + اسم.",
+      "usage": "بعد نقاش.",
+      "level": "B2"
+    },
+    {
+      "id": "work-145",
+      "en": "The team has been under a lot of pressure lately.",
+      "ar": "الفريق كان تحت ضغط كبير الفترة الأخيرة.",
+      "ipa": "/ðə tim hæz bɪn ˈʌndər ə lɑt əv ˈprɛʃər ˈleɪtli/",
+      "pron": "pressure فيها /prɛʃ/.",
+      "grammar": "present perfect + lately.",
+      "usage": "كلام عن الشغل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-146",
+      "en": "It might be worth bringing in someone from finance.",
+      "ar": "يمكن يستاهل نجيب حد من الحسابات.",
+      "ipa": "/ɪt maɪt bi wɜrθ ˈbrɪŋɪŋ ɪn ˈsʌmwʌn frəm ˈfaɪnæns/",
+      "pron": "finance فيها /faɪ/.",
+      "grammar": "It might be worth + فعل + ing.",
+      "usage": "اقتراح.",
+      "level": "B2"
+    },
+    {
+      "id": "work-147",
+      "en": "Let's agree on who's responsible for each action.",
+      "ar": "نتفق مين المسؤول عن كل خطوة.",
+      "ipa": "/lɛts əˈgri ɑn huz rɪˈspɑnsəbəl fər itʃ ˈækʃən/",
+      "pron": "responsible التشديد على spon.",
+      "grammar": "agree on + اسم أو جملة.",
+      "usage": "نهاية اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-148",
+      "en": "I'd appreciate some feedback on the draft.",
+      "ar": "أكون شاكر لو قلتولي رأيكم في المسودة.",
+      "ipa": "/aɪd əˈpriʃieɪt sʌm ˈfidbæk ɑn ðə dræft/",
+      "pron": "feedback التشديد على feed.",
+      "grammar": "I'd appreciate + اسم.",
+      "usage": "طلب مراجعة.",
+      "level": "B2"
+    },
+    {
+      "id": "work-149",
+      "en": "We should have flagged that risk much earlier.",
+      "ar": "كان لازم نبهنا على الخطر ده بدري بكتير.",
+      "ipa": "/wi ʃʊd hæv flægd ðæt rɪsk mʌtʃ ˈɜrliər/",
+      "pron": "flagged فيها /flægd/.",
+      "grammar": "should have + p.p. للندم.",
+      "usage": "مراجعة مشروع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-150",
+      "en": "To what extent are we able to extend the timeline?",
+      "ar": "لأي مدى نقدر نمدد الجدول الزمني؟",
+      "ipa": "/tə wʌt ɪkˈstɛnt ər wi ˈeɪbəl tə ɪkˈstɛnd ðə ˈtaɪmlaɪn/",
+      "pron": "extent التشديد على tent.",
+      "grammar": "be able to + مصدر.",
+      "usage": "تفاوض على المواعيد.",
+      "level": "B2"
+    },
+    {
+      "id": "work-151",
+      "en": "That's a reasonable compromise, as far as I'm concerned.",
+      "ar": "ده حل وسط معقول بالنسبة لي.",
+      "ipa": "/ðæts ə ˈrizənəbəl ˈkɑmprəmaɪz əz fɑr əz aɪm kənˈsɜrnd/",
+      "pron": "compromise التشديد على com.",
+      "grammar": "as far as I'm concerned تعبير.",
+      "usage": "اتفاق.",
+      "level": "B2"
+    },
+    {
+      "id": "work-152",
+      "en": "I'd rather not commit until we've seen the numbers.",
+      "ar": "أفضل ملتزمش قبل ما نشوف الأرقام.",
+      "ipa": "/aɪd ˈræðər nɑt kəˈmɪt ənˈtɪl wiv sin ðə ˈnʌmbərz/",
+      "pron": "commit التشديد على mit.",
+      "grammar": "until + present perfect.",
+      "usage": "قرار مالي.",
+      "level": "B2"
+    },
+    {
+      "id": "work-153",
+      "en": "Could you walk me through how you reached that figure?",
+      "ar": "ممكن تمشيني خطوة خطوة إزاي وصلت للرقم ده؟",
+      "ipa": "/kʊd ju wɔk mi θru haʊ ju ritʃt ðæt ˈfɪgyər/",
+      "pron": "reached آخرها /tʃt/.",
+      "grammar": "how you + ماضي في السؤال غير المباشر.",
+      "usage": "مراجعة حسابات.",
+      "level": "B2"
+    },
+    {
+      "id": "work-154",
+      "en": "The report needs a clearer summary at the front.",
+      "ar": "التقرير محتاج ملخص أوضح في الأول.",
+      "ipa": "/ðə rɪˈpɔrt nidz ə ˈklɪrər ˈsʌməri ət ðə frʌnt/",
+      "pron": "report التشديد على port.",
+      "grammar": "need + اسم.",
+      "usage": "مراجعة مستند.",
+      "level": "B2"
+    },
+    {
+      "id": "work-155",
+      "en": "We've fallen behind, so let's review the schedule.",
+      "ar": "اتأخرنا عن الجدول، فخلينا نراجع الخطة.",
+      "ipa": "/wiv ˈfɔlən bɪˈhaɪnd soʊ lɛts rɪˈvyu ðə ˈskɛdʒul/",
+      "pron": "behind فيها /haɪnd/.",
+      "grammar": "so + نتيجة.",
+      "usage": "متابعة مشروع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-156",
+      "en": "I'm afraid the budget won't stretch that far.",
+      "ar": "للأسف الميزانية مش هتكفي للحد ده.",
+      "ipa": "/aɪm əˈfreɪd ðə ˈbʌdʒɪt woʊnt strɛtʃ ðæt fɑr/",
+      "pron": "budget التشديد على bud.",
+      "grammar": "won't + مصدر للنفي المستقبلي.",
+      "usage": "اعتراض على تكلفة.",
+      "level": "B2"
+    },
+    {
+      "id": "work-157",
+      "en": "It would help if you could keep me in the loop.",
+      "ar": "هيساعد لو خليتني في الصورة أول بأول.",
+      "ipa": "/ɪt wʊd hɛlp ɪf ju kʊd kip mi ɪn ðə lup/",
+      "pron": "loop فيها /lup/.",
+      "grammar": "if + could للتأدب.",
+      "usage": "طلب تواصل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-158",
+      "en": "Let's keep this discussion to the people involved.",
+      "ar": "خلينا نخلي الكلام ده على الناس المعنيين بس.",
+      "ipa": "/lɛts kip ðɪs dɪˈskʌʃən tə ðə ˈpipəl ɪnˈvɑlvd/",
+      "pron": "discussion التشديد على scus.",
+      "grammar": "keep + اسم + to.",
+      "usage": "سرية العمل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-159",
+      "en": "I'd suggest we split the work into two phases.",
+      "ar": "أقترح نقسم الشغل على مرحلتين.",
+      "ipa": "/aɪd səˈdʒɛst wi splɪt ðə wɜrk ˈɪntu tu ˈfeɪzɪz/",
+      "pron": "phases فيها /feɪz/.",
+      "grammar": "suggest + جملة من غير that.",
+      "usage": "تخطيط.",
+      "level": "B2"
+    },
+    {
+      "id": "work-160",
+      "en": "Has anyone got any objections to that approach?",
+      "ar": "حد عنده اعتراض على الطريقة دي؟",
+      "ipa": "/hæz ˈɛniwʌn gɑt ˈɛni əbˈdʒɛkʃənz tə ðæt əˈproʊtʃ/",
+      "pron": "objections التشديد على jec.",
+      "grammar": "any + جمع في السؤال.",
+      "usage": "في اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-161",
+      "en": "We should follow up in writing after the call.",
+      "ar": "لازم نتابع كتابة بعد المكالمة.",
+      "ipa": "/wi ʃʊd ˈfɑloʊ ʌp ɪn ˈraɪtɪŋ ˈæftər ðə kɔl/",
+      "pron": "writing فيها /raɪt/.",
+      "grammar": "in writing = كتابة.",
+      "usage": "تنظيم العمل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-162",
+      "en": "I'll chase the supplier if we haven't heard by Monday.",
+      "ar": "هتابع المورد لو مسعناش حاجة قبل الاتنين.",
+      "ipa": "/aɪl tʃeɪs ðə səˈplaɪər ɪf wi ˈhævənt hɜrd baɪ ˈmʌndeɪ/",
+      "pron": "supplier التشديد على pli.",
+      "grammar": "by + يوم = قبل.",
+      "usage": "متابعة مورد.",
+      "level": "B2"
+    },
+    {
+      "id": "work-163",
+      "en": "The client asked for a slightly different scope.",
+      "ar": "العميل طلب نطاق مختلف شوية.",
+      "ipa": "/ðə ˈklaɪənt æskt fər ə ˈslaɪtli ˈdɪfərənt skoʊp/",
+      "pron": "scope فيها /skoʊp/.",
+      "grammar": "ask for = يطلب.",
+      "usage": "تغيير متطلبات.",
+      "level": "B2"
+    },
+    {
+      "id": "work-164",
+      "en": "That's outside what we agreed at the start.",
+      "ar": "ده بره اللي اتفقنا عليه في الأول.",
+      "ipa": "/ðæts aʊtˈsaɪd wʌt wi əˈgrid ət ðə stɑrt/",
+      "pron": "outside فيها /aʊt/.",
+      "grammar": "what clause بعد outside.",
+      "usage": "اعتراض على طلب.",
+      "level": "B2"
+    },
+    {
+      "id": "work-165",
+      "en": "I'd be keen to hear how you'd handle it.",
+      "ar": "نفسي أسمع هتتعامل معاه إزاي.",
+      "ipa": "/aɪd bi kin tə hɪr haʊ jud ˈhændəl ɪt/",
+      "pron": "keen فيها /kin/.",
+      "grammar": "how you'd + مصدر.",
+      "usage": "طلب رأي.",
+      "level": "B2"
+    },
+    {
+      "id": "work-166",
+      "en": "Let's not lose sight of the original goal.",
+      "ar": "خلينا ماننساش الهدف الأصلي.",
+      "ipa": "/lɛts nɑt luz saɪt əv ði əˈrɪdʒənəl goʊl/",
+      "pron": "sight فيها /saɪt/.",
+      "grammar": "lose sight of = ينسى.",
+      "usage": "تذكير في اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-167",
+      "en": "We can revisit the decision once the data is in.",
+      "ar": "نقدر نرجع للقرار لما البيانات توصل.",
+      "ipa": "/wi kæn riˈvɪzɪt ðə dɪˈsɪʒən wʌns ðə ˈdeɪtə ɪz ɪn/",
+      "pron": "revisit التشديد على vis.",
+      "grammar": "once + جملة = بمجرد ما.",
+      "usage": "تأجيل قرار.",
+      "level": "B2"
+    },
+    {
+      "id": "work-168",
+      "en": "I'd rather be upfront about the delay.",
+      "ar": "أفضل أكون صريح في موضوع التأخير.",
+      "ipa": "/aɪd ˈræðər bi ʌpˈfrʌnt əˈbaʊt ðə dɪˈleɪ/",
+      "pron": "upfront فيها /frʌnt/.",
+      "grammar": "be upfront about + اسم.",
+      "usage": "مصارحة.",
+      "level": "B2"
+    },
+    {
+      "id": "work-169",
+      "en": "It's worth documenting the reasons for the change.",
+      "ar": "يستاهل نوثق أسباب التغيير.",
+      "ipa": "/ɪts wɜrθ ˈdɑkyəmɛntɪŋ ðə ˈrizənz fər ðə tʃeɪndʒ/",
+      "pron": "documenting التشديد على doc.",
+      "grammar": "worth + فعل + ing.",
+      "usage": "إدارة تغيير.",
+      "level": "B2"
+    },
+    {
+      "id": "work-170",
+      "en": "The handover needs to be clearer for the new team.",
+      "ar": "التسليم لازم يبقى أوضح للفريق الجديد.",
+      "ipa": "/ðə ˈhændoʊvər nidz tə bi ˈklɪrər fər ðə nu tim/",
+      "pron": "handover التشديد على hand.",
+      "grammar": "need to be + صفة.",
+      "usage": "انتقال مسؤولية.",
+      "level": "B2"
+    },
+    {
+      "id": "work-171",
+      "en": "I'm happy to take the lead on that part.",
+      "ar": "مبسوط آخد القيادة في الجزء ده.",
+      "ipa": "/aɪm ˈhæpi tə teɪk ðə lid ɑn ðæt pɑrt/",
+      "pron": "lead فيها /lid/.",
+      "grammar": "take the lead on = يقود.",
+      "usage": "توزيع أدوار.",
+      "level": "B2"
+    },
+    {
+      "id": "work-172",
+      "en": "Would it make sense to bring the launch forward?",
+      "ar": "منطقي نقدّم الإطلاق؟",
+      "ipa": "/wʊd ɪt meɪk sɛns tə brɪŋ ðə lɔntʃ ˈfɔrwərd/",
+      "pron": "launch فيها /lɔntʃ/.",
+      "grammar": "make sense = يبقى منطقي.",
+      "usage": "اقتراح.",
+      "level": "B2"
+    },
+    {
+      "id": "work-173",
+      "en": "We underestimated how long the testing would take.",
+      "ar": "قللنا من الوقت اللي الاختبار هياخده.",
+      "ipa": "/wi ˌʌndərˈɛstəmeɪtɪd haʊ lɔŋ ðə ˈtɛstɪŋ wʊd teɪk/",
+      "pron": "underestimated التشديد على est.",
+      "grammar": "how long + would.",
+      "usage": "مراجعة مشروع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-174",
+      "en": "Let's make sure everyone leaves with clear actions.",
+      "ar": "خلينا نتأكد كل واحد خارج بمهام واضحة.",
+      "ipa": "/lɛts meɪk ʃʊr ˈɛvriwʌn livz wɪð klɪr ˈækʃənz/",
+      "pron": "actions فيها /æk/.",
+      "grammar": "make sure + جملة.",
+      "usage": "نهاية اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-175",
+      "en": "I'd appreciate it if you could copy me in future.",
+      "ar": "أكون شاكر لو عملتني في نسخة بعد كده.",
+      "ipa": "/aɪd əˈpriʃieɪt ɪt ɪf ju kʊd ˈkɑpi mi ɪn ˈfyutʃər/",
+      "pron": "future التشديد على fu.",
+      "grammar": "I'd appreciate it if + could.",
+      "usage": "طلب مؤدب.",
+      "level": "B2"
+    },
+    {
+      "id": "work-176",
+      "en": "The feedback was fair, even if it was hard to hear.",
+      "ar": "الكلام كان عادل، حتى لو كان صعب يتسمع.",
+      "ipa": "/ðə ˈfidbæk wəz fɛr ˈivən ɪf ɪt wəz hɑrd tə hɪr/",
+      "pron": "even فيها /iv/.",
+      "grammar": "even if + جملة.",
+      "usage": "بعد تقييم.",
+      "level": "B2"
+    },
+    {
+      "id": "work-177",
+      "en": "Thanks for pushing back, it made the plan stronger.",
+      "ar": "شكراً إنك اعترضت، ده قوّى الخطة.",
+      "ipa": "/θæŋks fər ˈpʊʃɪŋ bæk ɪt meɪd ðə plæn ˈstrɔŋər/",
+      "pron": "pushing فيها /pʊʃ/.",
+      "grammar": "push back = يعترض.",
+      "usage": "بعد نقاش.",
+      "level": "B2"
     }
   ]
 }

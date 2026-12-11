@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 3747,
+  "total": 3827,
   "topics": [
     {
       "id": "greetings",
@@ -48,11 +48,12 @@
       "titleEn": "Travel and airport",
       "icon": "✈️",
       "file": "data/travel.json",
-      "count": 141,
+      "count": 181,
       "levels": {
         "A2": 46,
         "A1": 57,
-        "B1": 38
+        "B1": 38,
+        "B2": 40
       }
     },
     {
@@ -140,11 +141,12 @@
       "titleEn": "Work and interviews",
       "icon": "💼",
       "file": "data/work.json",
-      "count": 137,
+      "count": 177,
       "levels": {
         "A1": 40,
         "A2": 25,
-        "B1": 72
+        "B1": 72,
+        "B2": 40
       }
     },
     {

@@ -18733,5 +18733,405 @@
   "id": "cooking-160",
   "topic": "cooking",
   "text": "It came out much better than I expected."
+ },
+ {
+  "id": "travel-142",
+  "topic": "travel",
+  "text": "I'd rather book the earlier flight in case of delays."
+ },
+ {
+  "id": "travel-143",
+  "topic": "travel",
+  "text": "The itinerary gives us two hours between connections."
+ },
+ {
+  "id": "travel-144",
+  "topic": "travel",
+  "text": "Have you looked into whether a rail pass is cheaper?"
+ },
+ {
+  "id": "travel-145",
+  "topic": "travel",
+  "text": "We ended up rebooking after the cancellation."
+ },
+ {
+  "id": "travel-146",
+  "topic": "travel",
+  "text": "It's worth checking the luggage allowance before you pack."
+ },
+ {
+  "id": "travel-147",
+  "topic": "travel",
+  "text": "The hotel is a short walk from the old town."
+ },
+ {
+  "id": "travel-148",
+  "topic": "travel",
+  "text": "I'd recommend travelling light if you're moving around."
+ },
+ {
+  "id": "travel-149",
+  "topic": "travel",
+  "text": "Our flight was delayed, so we missed the connection."
+ },
+ {
+  "id": "travel-150",
+  "topic": "travel",
+  "text": "Could you confirm whether breakfast is included?"
+ },
+ {
+  "id": "travel-151",
+  "topic": "travel",
+  "text": "The tour was cancelled due to the weather."
+ },
+ {
+  "id": "travel-152",
+  "topic": "travel",
+  "text": "I'd have gone by train if I'd known about the views."
+ },
+ {
+  "id": "travel-153",
+  "topic": "travel",
+  "text": "Make sure your passport is valid for six months."
+ },
+ {
+  "id": "travel-154",
+  "topic": "travel",
+  "text": "We paid extra to choose our seats together."
+ },
+ {
+  "id": "travel-155",
+  "topic": "travel",
+  "text": "The transfer from the airport took over an hour."
+ },
+ {
+  "id": "travel-156",
+  "topic": "travel",
+  "text": "I'd suggest spending at least two nights there."
+ },
+ {
+  "id": "travel-157",
+  "topic": "travel",
+  "text": "Is it worth hiring a car for the coastal road?"
+ },
+ {
+  "id": "travel-158",
+  "topic": "travel",
+  "text": "We booked a place with a kitchen so we could cook."
+ },
+ {
+  "id": "travel-159",
+  "topic": "travel",
+  "text": "The border crossing was quicker than we expected."
+ },
+ {
+  "id": "travel-160",
+  "topic": "travel",
+  "text": "I'd rather stay somewhere central than save money."
+ },
+ {
+  "id": "travel-161",
+  "topic": "travel",
+  "text": "You'll need cash for the smaller shops."
+ },
+ {
+  "id": "travel-162",
+  "topic": "travel",
+  "text": "Our bags didn't arrive until the following day."
+ },
+ {
+  "id": "travel-163",
+  "topic": "travel",
+  "text": "The guide spoke excellent English and knew the history."
+ },
+ {
+  "id": "travel-164",
+  "topic": "travel",
+  "text": "It's a shame we only had one full day there."
+ },
+ {
+  "id": "travel-165",
+  "topic": "travel",
+  "text": "I'd go back, but in the spring rather than summer."
+ },
+ {
+  "id": "travel-166",
+  "topic": "travel",
+  "text": "We should have booked the museum tickets in advance."
+ },
+ {
+  "id": "travel-167",
+  "topic": "travel",
+  "text": "The train was packed, so we stood for most of it."
+ },
+ {
+  "id": "travel-168",
+  "topic": "travel",
+  "text": "Ask the hotel to arrange a taxi the night before."
+ },
+ {
+  "id": "travel-169",
+  "topic": "travel",
+  "text": "The views from the top were worth the climb."
+ },
+ {
+  "id": "travel-170",
+  "topic": "travel",
+  "text": "I'd avoid that area after dark, to be honest."
+ },
+ {
+  "id": "travel-171",
+  "topic": "travel",
+  "text": "The apartment was smaller than the photos suggested."
+ },
+ {
+  "id": "travel-172",
+  "topic": "travel",
+  "text": "We managed to fit everything into hand luggage."
+ },
+ {
+  "id": "travel-173",
+  "topic": "travel",
+  "text": "It cost far less than we'd budgeted for."
+ },
+ {
+  "id": "travel-174",
+  "topic": "travel",
+  "text": "Do you know if the museum closes on Mondays?"
+ },
+ {
+  "id": "travel-175",
+  "topic": "travel",
+  "text": "We changed our plans at the last minute."
+ },
+ {
+  "id": "travel-176",
+  "topic": "travel",
+  "text": "The local food was the best part of the trip."
+ },
+ {
+  "id": "travel-177",
+  "topic": "travel",
+  "text": "I'd rather not fly overnight if there's an alternative."
+ },
+ {
+  "id": "travel-178",
+  "topic": "travel",
+  "text": "They let us check in early at no extra cost."
+ },
+ {
+  "id": "travel-179",
+  "topic": "travel",
+  "text": "The weather turned, so we spent the day indoors."
+ },
+ {
+  "id": "travel-180",
+  "topic": "travel",
+  "text": "Next time I'd book directly with the hotel."
+ },
+ {
+  "id": "travel-181",
+  "topic": "travel",
+  "text": "It was the kind of trip you remember for years."
+ },
+ {
+  "id": "work-138",
+  "topic": "work",
+  "text": "I'd like to run through the agenda before we start."
+ },
+ {
+  "id": "work-139",
+  "topic": "work",
+  "text": "Could we park that point until the next meeting?"
+ },
+ {
+  "id": "work-140",
+  "topic": "work",
+  "text": "Let's set a deadline we can realistically meet."
+ },
+ {
+  "id": "work-141",
+  "topic": "work",
+  "text": "I'm not convinced the figures support that conclusion."
+ },
+ {
+  "id": "work-142",
+  "topic": "work",
+  "text": "Would you mind elaborating on the second slide?"
+ },
+ {
+  "id": "work-143",
+  "topic": "work",
+  "text": "We need to prioritise the tasks that affect customers."
+ },
+ {
+  "id": "work-144",
+  "topic": "work",
+  "text": "I'll take that away and come back with options."
+ },
+ {
+  "id": "work-145",
+  "topic": "work",
+  "text": "The team has been under a lot of pressure lately."
+ },
+ {
+  "id": "work-146",
+  "topic": "work",
+  "text": "It might be worth bringing in someone from finance."
+ },
+ {
+  "id": "work-147",
+  "topic": "work",
+  "text": "Let's agree on who's responsible for each action."
+ },
+ {
+  "id": "work-148",
+  "topic": "work",
+  "text": "I'd appreciate some feedback on the draft."
+ },
+ {
+  "id": "work-149",
+  "topic": "work",
+  "text": "We should have flagged that risk much earlier."
+ },
+ {
+  "id": "work-150",
+  "topic": "work",
+  "text": "To what extent are we able to extend the timeline?"
+ },
+ {
+  "id": "work-151",
+  "topic": "work",
+  "text": "That's a reasonable compromise, as far as I'm concerned."
+ },
+ {
+  "id": "work-152",
+  "topic": "work",
+  "text": "I'd rather not commit until we've seen the numbers."
+ },
+ {
+  "id": "work-153",
+  "topic": "work",
+  "text": "Could you walk me through how you reached that figure?"
+ },
+ {
+  "id": "work-154",
+  "topic": "work",
+  "text": "The report needs a clearer summary at the front."
+ },
+ {
+  "id": "work-155",
+  "topic": "work",
+  "text": "We've fallen behind, so let's review the schedule."
+ },
+ {
+  "id": "work-156",
+  "topic": "work",
+  "text": "I'm afraid the budget won't stretch that far."
+ },
+ {
+  "id": "work-157",
+  "topic": "work",
+  "text": "It would help if you could keep me in the loop."
+ },
+ {
+  "id": "work-158",
+  "topic": "work",
+  "text": "Let's keep this discussion to the people involved."
+ },
+ {
+  "id": "work-159",
+  "topic": "work",
+  "text": "I'd suggest we split the work into two phases."
+ },
+ {
+  "id": "work-160",
+  "topic": "work",
+  "text": "Has anyone got any objections to that approach?"
+ },
+ {
+  "id": "work-161",
+  "topic": "work",
+  "text": "We should follow up in writing after the call."
+ },
+ {
+  "id": "work-162",
+  "topic": "work",
+  "text": "I'll chase the supplier if we haven't heard by Monday."
+ },
+ {
+  "id": "work-163",
+  "topic": "work",
+  "text": "The client asked for a slightly different scope."
+ },
+ {
+  "id": "work-164",
+  "topic": "work",
+  "text": "That's outside what we agreed at the start."
+ },
+ {
+  "id": "work-165",
+  "topic": "work",
+  "text": "I'd be keen to hear how you'd handle it."
+ },
+ {
+  "id": "work-166",
+  "topic": "work",
+  "text": "Let's not lose sight of the original goal."
+ },
+ {
+  "id": "work-167",
+  "topic": "work",
+  "text": "We can revisit the decision once the data is in."
+ },
+ {
+  "id": "work-168",
+  "topic": "work",
+  "text": "I'd rather be upfront about the delay."
+ },
+ {
+  "id": "work-169",
+  "topic": "work",
+  "text": "It's worth documenting the reasons for the change."
+ },
+ {
+  "id": "work-170",
+  "topic": "work",
+  "text": "The handover needs to be clearer for the new team."
+ },
+ {
+  "id": "work-171",
+  "topic": "work",
+  "text": "I'm happy to take the lead on that part."
+ },
+ {
+  "id": "work-172",
+  "topic": "work",
+  "text": "Would it make sense to bring the launch forward?"
+ },
+ {
+  "id": "work-173",
+  "topic": "work",
+  "text": "We underestimated how long the testing would take."
+ },
+ {
+  "id": "work-174",
+  "topic": "work",
+  "text": "Let's make sure everyone leaves with clear actions."
+ },
+ {
+  "id": "work-175",
+  "topic": "work",
+  "text": "I'd appreciate it if you could copy me in future."
+ },
+ {
+  "id": "work-176",
+  "topic": "work",
+  "text": "The feedback was fair, even if it was hard to hear."
+ },
+ {
+  "id": "work-177",
+  "topic": "work",
+  "text": "Thanks for pushing back, it made the plan stronger."
  }
 ]
