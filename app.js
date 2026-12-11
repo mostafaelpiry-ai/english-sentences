@@ -2298,7 +2298,7 @@ async function renderPronDrill(id) {
     <div class="pron-tip"><b>الفرق:</b> ${esc(pair.tip)}</div>
     ${(()=>{const mi = MOUTH_INFO[pair.id] || ['neutral', ''];return `<div class="pron-char-card">
       <div class="pron-char-stage">
-        <img class="pron-char-img" src="img/cast/mia.png" alt="" width="441" height="877" decoding="async">
+        <img class="pron-char-img" src="img/cast/mia.webp" alt="" width="441" height="877" decoding="async">
       </div>
       <p class="mouth-cap"><b>شكل الفم:</b> ${esc(mi[1])}</p>
     </div>`;})()}
