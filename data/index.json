@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4480,
+  "total": 4560,
   "topics": [
     {
       "id": "greetings",
@@ -8,12 +8,12 @@
       "titleEn": "Greetings and introductions",
       "icon": "👋",
       "file": "data/greetings.json",
-      "count": 117,
+      "count": 157,
       "levels": {
         "A1": 43,
         "A2": 24,
         "B1": 49,
-        "B2": 1
+        "B2": 41
       }
     },
     {
@@ -243,11 +243,12 @@
       "titleEn": "Transport",
       "icon": "🚌",
       "file": "data/transport.json",
-      "count": 147,
+      "count": 187,
       "levels": {
         "A1": 40,
         "A2": 64,
-        "B1": 43
+        "B1": 43,
+        "B2": 40
       }
     },
     {

@@ -1172,6 +1172,406 @@
       "grammar": "let me + مصدر.",
       "usage": "في لقاء عمل.",
       "level": "B1"
+    },
+    {
+      "id": "greetings-118",
+      "en": "I don't think we've been properly introduced.",
+      "ar": "أعتقد إننا ما اتعرفناش بشكل رسمي.",
+      "ipa": "/aɪ doʊnt θɪŋk wiv bɪn ˈprɑpərli ˌɪntrəˈdust/",
+      "pron": "introduced التشديد على duced.",
+      "grammar": "present perfect passive.",
+      "usage": "في مناسبة عمل.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-119",
+      "en": "I've heard a lot about you from Sara.",
+      "ar": "سمعت عنك كتير من سارة.",
+      "ipa": "/aɪv hɜrd ə lɑt əˈbaʊt ju frəm ˈsɑrə/",
+      "pron": "heard فيها /hɜrd/.",
+      "grammar": "present perfect.",
+      "usage": "أول تعارف.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-120",
+      "en": "Where did you two first meet?",
+      "ar": "انتو الاتنين اتقابلتوا أول مرة فين؟",
+      "ipa": "/wɛr dɪd ju tu fɜrst mit/",
+      "pron": "first فيها /fɜrst/.",
+      "grammar": "Where + past simple.",
+      "usage": "في مناسبة.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-121",
+      "en": "I'm afraid I'm terrible at remembering names.",
+      "ar": "للأسف أنا فظيع في افتكار الأسماء.",
+      "ipa": "/aɪm əˈfreɪd aɪm ˈtɛrəbəl ət rɪˈmɛmbərɪŋ neɪmz/",
+      "pron": "terrible التشديد على ter.",
+      "grammar": "be terrible at + فعل + ing.",
+      "usage": "اعتذار ودّي.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-122",
+      "en": "It's a pleasure to finally meet you in person.",
+      "ar": "من دواعي سروري إني أقابلك أخيراً.",
+      "ipa": "/ɪts ə ˈplɛʒər tə ˈfaɪnəli mit ju ɪn ˈpɜrsən/",
+      "pron": "pleasure فيها /plɛʒ/.",
+      "grammar": "in person = بنفسك.",
+      "usage": "أول لقاء.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-123",
+      "en": "Please call me Ahmed, everyone does.",
+      "ar": "ناديني أحمد، كل الناس بتقول كده.",
+      "ipa": "/pliz kɔl mi ˈɑmɛd ˈɛvriwʌn dʌz/",
+      "pron": "everyone التشديد على ev.",
+      "grammar": "everyone does = الكل بيعمل كده.",
+      "usage": "تعارف.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-124",
+      "en": "What do you do, if you don't mind my asking?",
+      "ar": "بتشتغل إيه لو مش مشكلة أسأل؟",
+      "ipa": "/wʌt du ju du ɪf ju doʊnt maɪnd maɪ ˈæskɪŋ/",
+      "pron": "asking فيها /æsk/.",
+      "grammar": "if you don't mind my asking.",
+      "usage": "سؤال مؤدب.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-125",
+      "en": "Are you new to this department as well?",
+      "ar": "انت جديد في القسم ده كمان؟",
+      "ipa": "/ər ju nu tə ðɪs dɪˈpɑrtmənt əz wɛl/",
+      "pron": "department التشديد على part.",
+      "grammar": "as well = كمان.",
+      "usage": "في الشغل.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-126",
+      "en": "Do you know anyone else here this evening?",
+      "ar": "تعرف حد تاني هنا الليلة؟",
+      "ipa": "/du ju noʊ ˈɛniwʌn ɛls hɪr ðɪs ˈivnɪŋ/",
+      "pron": "anyone فيها /ɛni/.",
+      "grammar": "anyone else = حد تاني.",
+      "usage": "في مناسبة.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-127",
+      "en": "I'm here for the conference, same as you.",
+      "ar": "أنا هنا للمؤتمر زي حضرتك.",
+      "ipa": "/aɪm hɪr fər ðə ˈkɑnfərəns seɪm əz ju/",
+      "pron": "conference التشديد على con.",
+      "grammar": "same as = زي.",
+      "usage": "تعارف في مؤتمر.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-128",
+      "en": "Sorry, I didn't quite catch your surname.",
+      "ar": "آسف، مسألتش اسم عيلتك كويس.",
+      "ipa": "/ˈsɔri aɪ ˈdɪdənt kwaɪt kætʃ jər ˈsɜrneɪm/",
+      "pron": "quite فيها /kwaɪt/.",
+      "grammar": "catch = يسمع بوضوح.",
+      "usage": "في تعارف.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-129",
+      "en": "Would you mind if I joined your table?",
+      "ar": "تزعل لو قعدت على ترابيزتكم؟",
+      "ipa": "/wʊd ju maɪnd ɪf aɪ dʒɔɪnd jər ˈteɪbəl/",
+      "pron": "joined آخرها /nd/.",
+      "grammar": "Would you mind if + ماضي.",
+      "usage": "في مؤتمر.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-130",
+      "en": "I've been looking forward to meeting you.",
+      "ar": "كنت مستني أقابلك.",
+      "ipa": "/aɪv bɪn ˈlʊkɪŋ ˈfɔrwərd tə ˈmitɪŋ ju/",
+      "pron": "forward فيها /fɔr/.",
+      "grammar": "look forward to + فعل + ing.",
+      "usage": "أول لقاء.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-131",
+      "en": "Do you come to these events often?",
+      "ar": "بتحضر المناسبات دي كتير؟",
+      "ipa": "/du ju kʌm tə ðiz ɪˈvɛnts ˈɔfən/",
+      "pron": "events فيها /vɛnts/.",
+      "grammar": "Do you + فعل للعادة.",
+      "usage": "كلام في مناسبة.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-132",
+      "en": "We met briefly at the workshop last year.",
+      "ar": "اتقابلنا بسرعة في الورشة السنة اللي فاتت.",
+      "ipa": "/wi mɛt ˈbrifli ət ðə ˈwɜrkʃɑp læst yɪr/",
+      "pron": "briefly فيها /brif/.",
+      "grammar": "past بسيط.",
+      "usage": "تذكير بتعارف.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-133",
+      "en": "I'm sorry, your face is familiar but the name escapes me.",
+      "ar": "آسف، شكلك مألوف بس الاسم مش في بالي.",
+      "ipa": "/aɪm ˈsɔri jər feɪs ɪz fəˈmɪlyər bʌt ðə neɪm ɪˈskeɪps mi/",
+      "pron": "familiar التشديد على mil.",
+      "grammar": "the name escapes me تعبير.",
+      "usage": "اعتذار.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-134",
+      "en": "How long have you been in the country?",
+      "ar": "بقالك قد إيه في البلد؟",
+      "ipa": "/haʊ lɔŋ hæv ju bɪn ɪn ðə ˈkʌntri/",
+      "pron": "country فيها /kʌn/.",
+      "grammar": "How long have you been.",
+      "usage": "تعارف مع أجنبي.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-135",
+      "en": "I'm originally from Alexandria, but I live here now.",
+      "ar": "أنا أصلي من إسكندرية بس ساكن هنا دلوقتي.",
+      "ipa": "/aɪm əˈrɪdʒənəli frəm ˌælɪgˈzændriə bʌt aɪ lɪv hɪr naʊ/",
+      "pron": "originally التشديد على rid.",
+      "grammar": "but للاستدراك.",
+      "usage": "تعريف بالنفس.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-136",
+      "en": "What brings you to this part of town?",
+      "ar": "إيه اللي جابك للمنطقة دي؟",
+      "ipa": "/wʌt brɪŋz ju tə ðɪs pɑrt əv taʊn/",
+      "pron": "brings فيها /brɪŋz/.",
+      "grammar": "What brings you = إيه اللي جابك.",
+      "usage": "تعارف.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-137",
+      "en": "I've been meaning to introduce myself for weeks.",
+      "ar": "كنت ناوي أعرّفك بنفسي من أسابيع.",
+      "ipa": "/aɪv bɪn ˈminɪŋ tə ˌɪntrəˈdus maɪˈsɛlf fər wiks/",
+      "pron": "myself فيها /maɪ/.",
+      "grammar": "have been meaning to.",
+      "usage": "في الشغل.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-138",
+      "en": "Could you introduce me to your colleague?",
+      "ar": "ممكن تعرفني بزميلك؟",
+      "ipa": "/kʊd ju ˌɪntrəˈdus mi tə jər ˈkɑlig/",
+      "pron": "colleague التشديد على col.",
+      "grammar": "introduce someone to.",
+      "usage": "في اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-139",
+      "en": "It's good to put a face to the name.",
+      "ar": "حلو إني أشوف صاحب الاسم أخيراً.",
+      "ipa": "/ɪts gʊd tə pʊt ə feɪs tə ðə neɪm/",
+      "pron": "face فيها /feɪs/.",
+      "grammar": "put a face to the name.",
+      "usage": "بعد مراسلات.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-140",
+      "en": "Are you here on your own or with colleagues?",
+      "ar": "انت هنا لوحدك ولا مع زمايلك؟",
+      "ipa": "/ər ju hɪr ɑn jər oʊn ɔr wɪð ˈkɑligz/",
+      "pron": "own فيها /oʊn/.",
+      "grammar": "on your own = لوحدك.",
+      "usage": "تعارف.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-141",
+      "en": "I must apologise, I've forgotten where you work.",
+      "ar": "لازم أعتذر، نسيت بتشتغل فين.",
+      "ipa": "/aɪ mʌst əˈpɑlədʒaɪz aɪv fərˈgɑtən wɛr ju wɜrk/",
+      "pron": "forgotten التشديد على got.",
+      "grammar": "present perfect.",
+      "usage": "اعتذار.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-142",
+      "en": "We should exchange numbers before we leave.",
+      "ar": "لازم نتبادل أرقامنا قبل ما نمشي.",
+      "ipa": "/wi ʃʊd ɪksˈtʃeɪndʒ ˈnʌmbərz bɪˈfɔr wi liv/",
+      "pron": "exchange التشديد على change.",
+      "grammar": "before + جملة.",
+      "usage": "نهاية مناسبة.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-143",
+      "en": "How's your first week been?",
+      "ar": "أول أسبوع ليك عامل إيه؟",
+      "ipa": "/haʊz jər fɜrst wik bɪn/",
+      "pron": "first فيها /fɜrst/.",
+      "grammar": "present perfect في السؤال.",
+      "usage": "زميل جديد.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-144",
+      "en": "I don't want to keep you if you're busy.",
+      "ar": "مش عايز أمسكك لو مشغول.",
+      "ipa": "/aɪ doʊnt wɑnt tə kip ju ɪf jər ˈbɪzi/",
+      "pron": "busy فيها /bɪz/.",
+      "grammar": "if + جملة.",
+      "usage": "إنهاء تعارف.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-145",
+      "en": "If you need anything, my door is always open.",
+      "ar": "لو احتجت أي حاجة، أنا موجود دايماً.",
+      "ipa": "/ɪf ju nid ˈɛniθɪŋ maɪ dɔr ɪz ˈɔlweɪz ˈoʊpən/",
+      "pron": "always فيها /ɔl/.",
+      "grammar": "if + جملة.",
+      "usage": "ترحيب.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-146",
+      "en": "Thanks, I'll take you up on that.",
+      "ar": "شكراً، هاستغل العرض ده.",
+      "ipa": "/θæŋks aɪl teɪk ju ʌp ɑn ðæt/",
+      "pron": "take فيها /teɪk/.",
+      "grammar": "take someone up on.",
+      "usage": "رد على عرض.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-147",
+      "en": "It was nice talking to you, even briefly.",
+      "ar": "كان حلو إني اتكلمت معاك، حتى لو بسرعة.",
+      "ipa": "/ɪt wəz naɪs ˈtɔkɪŋ tə ju ˈivən ˈbrifli/",
+      "pron": "talking فيها /tɔk/.",
+      "grammar": "It was nice + فعل + ing.",
+      "usage": "نهاية كلام.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-148",
+      "en": "Here's my card, in case you need it.",
+      "ar": "ده الكارت بتاعي لو احتجته.",
+      "ipa": "/hɪrz maɪ kɑrd ɪn keɪs ju nid ɪt/",
+      "pron": "card فيها /kɑrd/.",
+      "grammar": "in case + جملة.",
+      "usage": "نهاية تعارف.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-149",
+      "en": "I'll be in touch once I'm back in the office.",
+      "ar": "هكلمك أول ما أرجع المكتب.",
+      "ipa": "/aɪl bi ɪn tʌtʃ wʌns aɪm bæk ɪn ði ˈɔfɪs/",
+      "pron": "touch فيها /tʌtʃ/.",
+      "grammar": "be in touch = يتواصل.",
+      "usage": "وعد.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-150",
+      "en": "Do you mind if I ask what you studied?",
+      "ar": "تزعل لو سألتك درست إيه؟",
+      "ipa": "/du ju maɪnd ɪf aɪ æskt wʌt ju ˈstʌdid/",
+      "pron": "studied فيها /stʌd/.",
+      "grammar": "Do you mind if + ماضي.",
+      "usage": "تعارف.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-151",
+      "en": "I'm still getting to know everyone here.",
+      "ar": "لسه بتعرف على الناس هنا.",
+      "ipa": "/aɪm stɪl ˈgɛtɪŋ tə noʊ ˈɛvriwʌn hɪr/",
+      "pron": "getting فيها /gɛt/.",
+      "grammar": "get to know = يتعرف.",
+      "usage": "أول شغل.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-152",
+      "en": "We must have met somewhere before.",
+      "ar": "أكيد اتقابلنا في حتة قبل كده.",
+      "ipa": "/wi mʌst hæv mɛt ˈsʌmwɛr bɪˈfɔr/",
+      "pron": "must فيها /mʌst/.",
+      "grammar": "must have + p.p.",
+      "usage": "في مناسبة.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-153",
+      "en": "How do you find the city so far?",
+      "ar": "ال مدينة شكلها إيه معاك لحد دلوقتي؟",
+      "ipa": "/haʊ du ju faɪnd ðə ˈsɪti soʊ fɑr/",
+      "pron": "find فيها /faɪnd/.",
+      "grammar": "How do you find = رأيك في.",
+      "usage": "تعارف مع غريب.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-154",
+      "en": "Everyone speaks highly of your team.",
+      "ar": "كل الناس بتشكر في فريقكم.",
+      "ipa": "/ˈɛvriwʌn spiks ˈhaɪli əv jər tim/",
+      "pron": "highly فيها /haɪ/.",
+      "grammar": "speak highly of.",
+      "usage": "مجاملة.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-155",
+      "en": "I'd better introduce myself before we start.",
+      "ar": "الأحسن أعرّف نفسي قبل ما نبدأ.",
+      "ipa": "/aɪd ˈbɛtər ˌɪntrəˈdus maɪˈsɛlf bɪˈfɔr wi stɑrt/",
+      "pron": "better فيها /bɛt/.",
+      "grammar": "I'd better + مصدر.",
+      "usage": "بداية اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-156",
+      "en": "Thanks for making me feel welcome.",
+      "ar": "شكراً إنك خليتني حاسس إني مرحب بيا.",
+      "ipa": "/θæŋks fər ˈmeɪkɪŋ mi fil ˈwɛlkəm/",
+      "pron": "welcome فيها /wɛl/.",
+      "grammar": "make someone feel + صفة.",
+      "usage": "بعد ترحيب.",
+      "level": "B2"
+    },
+    {
+      "id": "greetings-157",
+      "en": "I look forward to working with you.",
+      "ar": "مستني أشتغل معاك.",
+      "ipa": "/aɪ lʊk ˈfɔrwərd tə ˈwɜrkɪŋ wɪð ju/",
+      "pron": "working فيها /wɜrk/.",
+      "grammar": "look forward to + فعل + ing.",
+      "usage": "بعد تعارف عمل.",
+      "level": "B2"
     }
   ]
 }

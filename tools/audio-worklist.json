@@ -22398,5 +22398,405 @@
   "id": "beauty-159",
   "topic": "beauty",
   "text": "Thanks, that's exactly what I wanted."
+ },
+ {
+  "id": "greetings-118",
+  "topic": "greetings",
+  "text": "I don't think we've been properly introduced."
+ },
+ {
+  "id": "greetings-119",
+  "topic": "greetings",
+  "text": "I've heard a lot about you from Sara."
+ },
+ {
+  "id": "greetings-120",
+  "topic": "greetings",
+  "text": "Where did you two first meet?"
+ },
+ {
+  "id": "greetings-121",
+  "topic": "greetings",
+  "text": "I'm afraid I'm terrible at remembering names."
+ },
+ {
+  "id": "greetings-122",
+  "topic": "greetings",
+  "text": "It's a pleasure to finally meet you in person."
+ },
+ {
+  "id": "greetings-123",
+  "topic": "greetings",
+  "text": "Please call me Ahmed, everyone does."
+ },
+ {
+  "id": "greetings-124",
+  "topic": "greetings",
+  "text": "What do you do, if you don't mind my asking?"
+ },
+ {
+  "id": "greetings-125",
+  "topic": "greetings",
+  "text": "Are you new to this department as well?"
+ },
+ {
+  "id": "greetings-126",
+  "topic": "greetings",
+  "text": "Do you know anyone else here this evening?"
+ },
+ {
+  "id": "greetings-127",
+  "topic": "greetings",
+  "text": "I'm here for the conference, same as you."
+ },
+ {
+  "id": "greetings-128",
+  "topic": "greetings",
+  "text": "Sorry, I didn't quite catch your surname."
+ },
+ {
+  "id": "greetings-129",
+  "topic": "greetings",
+  "text": "Would you mind if I joined your table?"
+ },
+ {
+  "id": "greetings-130",
+  "topic": "greetings",
+  "text": "I've been looking forward to meeting you."
+ },
+ {
+  "id": "greetings-131",
+  "topic": "greetings",
+  "text": "Do you come to these events often?"
+ },
+ {
+  "id": "greetings-132",
+  "topic": "greetings",
+  "text": "We met briefly at the workshop last year."
+ },
+ {
+  "id": "greetings-133",
+  "topic": "greetings",
+  "text": "I'm sorry, your face is familiar but the name escapes me."
+ },
+ {
+  "id": "greetings-134",
+  "topic": "greetings",
+  "text": "How long have you been in the country?"
+ },
+ {
+  "id": "greetings-135",
+  "topic": "greetings",
+  "text": "I'm originally from Alexandria, but I live here now."
+ },
+ {
+  "id": "greetings-136",
+  "topic": "greetings",
+  "text": "What brings you to this part of town?"
+ },
+ {
+  "id": "greetings-137",
+  "topic": "greetings",
+  "text": "I've been meaning to introduce myself for weeks."
+ },
+ {
+  "id": "greetings-138",
+  "topic": "greetings",
+  "text": "Could you introduce me to your colleague?"
+ },
+ {
+  "id": "greetings-139",
+  "topic": "greetings",
+  "text": "It's good to put a face to the name."
+ },
+ {
+  "id": "greetings-140",
+  "topic": "greetings",
+  "text": "Are you here on your own or with colleagues?"
+ },
+ {
+  "id": "greetings-141",
+  "topic": "greetings",
+  "text": "I must apologise, I've forgotten where you work."
+ },
+ {
+  "id": "greetings-142",
+  "topic": "greetings",
+  "text": "We should exchange numbers before we leave."
+ },
+ {
+  "id": "greetings-143",
+  "topic": "greetings",
+  "text": "How's your first week been?"
+ },
+ {
+  "id": "greetings-144",
+  "topic": "greetings",
+  "text": "I don't want to keep you if you're busy."
+ },
+ {
+  "id": "greetings-145",
+  "topic": "greetings",
+  "text": "If you need anything, my door is always open."
+ },
+ {
+  "id": "greetings-146",
+  "topic": "greetings",
+  "text": "Thanks, I'll take you up on that."
+ },
+ {
+  "id": "greetings-147",
+  "topic": "greetings",
+  "text": "It was nice talking to you, even briefly."
+ },
+ {
+  "id": "greetings-148",
+  "topic": "greetings",
+  "text": "Here's my card, in case you need it."
+ },
+ {
+  "id": "greetings-149",
+  "topic": "greetings",
+  "text": "I'll be in touch once I'm back in the office."
+ },
+ {
+  "id": "greetings-150",
+  "topic": "greetings",
+  "text": "Do you mind if I ask what you studied?"
+ },
+ {
+  "id": "greetings-151",
+  "topic": "greetings",
+  "text": "I'm still getting to know everyone here."
+ },
+ {
+  "id": "greetings-152",
+  "topic": "greetings",
+  "text": "We must have met somewhere before."
+ },
+ {
+  "id": "greetings-153",
+  "topic": "greetings",
+  "text": "How do you find the city so far?"
+ },
+ {
+  "id": "greetings-154",
+  "topic": "greetings",
+  "text": "Everyone speaks highly of your team."
+ },
+ {
+  "id": "greetings-155",
+  "topic": "greetings",
+  "text": "I'd better introduce myself before we start."
+ },
+ {
+  "id": "greetings-156",
+  "topic": "greetings",
+  "text": "Thanks for making me feel welcome."
+ },
+ {
+  "id": "greetings-157",
+  "topic": "greetings",
+  "text": "I look forward to working with you."
+ },
+ {
+  "id": "transport-148",
+  "topic": "transport",
+  "text": "The train was cancelled, so we took a bus instead."
+ },
+ {
+  "id": "transport-149",
+  "topic": "transport",
+  "text": "Do I need to change trains at the next stop?"
+ },
+ {
+  "id": "transport-150",
+  "topic": "transport",
+  "text": "There's a strike on Thursday, so services will be limited."
+ },
+ {
+  "id": "transport-151",
+  "topic": "transport",
+  "text": "The metro beats sitting in traffic any day."
+ },
+ {
+  "id": "transport-152",
+  "topic": "transport",
+  "text": "Could you tell me which platform it leaves from?"
+ },
+ {
+  "id": "transport-153",
+  "topic": "transport",
+  "text": "The bus was packed, so we stood the whole way."
+ },
+ {
+  "id": "transport-154",
+  "topic": "transport",
+  "text": "Is this ticket valid for the whole day?"
+ },
+ {
+  "id": "transport-155",
+  "topic": "transport",
+  "text": "I've bought a return ticket to save money."
+ },
+ {
+  "id": "transport-156",
+  "topic": "transport",
+  "text": "We were delayed by over an hour."
+ },
+ {
+  "id": "transport-157",
+  "topic": "transport",
+  "text": "Could I have a seat by the window?"
+ },
+ {
+  "id": "transport-158",
+  "topic": "transport",
+  "text": "The last bus goes at half past eleven."
+ },
+ {
+  "id": "transport-159",
+  "topic": "transport",
+  "text": "Is there a cheaper fare if I book online?"
+ },
+ {
+  "id": "transport-160",
+  "topic": "transport",
+  "text": "I missed my connection by a few minutes."
+ },
+ {
+  "id": "transport-161",
+  "topic": "transport",
+  "text": "Could you let me know when we reach the stop?"
+ },
+ {
+  "id": "transport-162",
+  "topic": "transport",
+  "text": "The metro is much faster during rush hour."
+ },
+ {
+  "id": "transport-163",
+  "topic": "transport",
+  "text": "I'd rather walk than wait twenty minutes for a bus."
+ },
+ {
+  "id": "transport-164",
+  "topic": "transport",
+  "text": "Have you got change for the ticket machine?"
+ },
+ {
+  "id": "transport-165",
+  "topic": "transport",
+  "text": "The announcement said the line is closed for repairs."
+ },
+ {
+  "id": "transport-166",
+  "topic": "transport",
+  "text": "Could we get a taxi from here instead?"
+ },
+ {
+  "id": "transport-167",
+  "topic": "transport",
+  "text": "I'd like to reserve a seat for the evening train."
+ },
+ {
+  "id": "transport-168",
+  "topic": "transport",
+  "text": "The journey takes about three hours door to door."
+ },
+ {
+  "id": "transport-169",
+  "topic": "transport",
+  "text": "Is it worth paying extra for first class?"
+ },
+ {
+  "id": "transport-170",
+  "topic": "transport",
+  "text": "We had to stand because all the seats were taken."
+ },
+ {
+  "id": "transport-171",
+  "topic": "transport",
+  "text": "Could you check whether the seven o'clock is running?"
+ },
+ {
+  "id": "transport-172",
+  "topic": "transport",
+  "text": "The driver asked us to move to the back of the bus."
+ },
+ {
+  "id": "transport-173",
+  "topic": "transport",
+  "text": "I've been waiting for twenty minutes with no sign of it."
+ },
+ {
+  "id": "transport-174",
+  "topic": "transport",
+  "text": "It's cheaper to buy a monthly pass."
+ },
+ {
+  "id": "transport-175",
+  "topic": "transport",
+  "text": "Do you know if the airport bus runs at night?"
+ },
+ {
+  "id": "transport-176",
+  "topic": "transport",
+  "text": "We got off one stop too early."
+ },
+ {
+  "id": "transport-177",
+  "topic": "transport",
+  "text": "I'd rather pay by card than carry cash."
+ },
+ {
+  "id": "transport-178",
+  "topic": "transport",
+  "text": "Could you tell me how many stops it is?"
+ },
+ {
+  "id": "transport-179",
+  "topic": "transport",
+  "text": "The line was so crowded we couldn't get on."
+ },
+ {
+  "id": "transport-180",
+  "topic": "transport",
+  "text": "Is there a direct service to the centre?"
+ },
+ {
+  "id": "transport-181",
+  "topic": "transport",
+  "text": "I've lost my ticket, can I buy another one?"
+ },
+ {
+  "id": "transport-182",
+  "topic": "transport",
+  "text": "The taxi cost more than the train would have."
+ },
+ {
+  "id": "transport-183",
+  "topic": "transport",
+  "text": "Would it be quicker to change at the next station?"
+ },
+ {
+  "id": "transport-184",
+  "topic": "transport",
+  "text": "Please mind the gap when you get off."
+ },
+ {
+  "id": "transport-185",
+  "topic": "transport",
+  "text": "We arrived just as the doors were closing."
+ },
+ {
+  "id": "transport-186",
+  "topic": "transport",
+  "text": "Thanks for waiting, the traffic was worse than usual."
+ },
+ {
+  "id": "transport-187",
+  "topic": "transport",
+  "text": "Is the ticket office open on Sundays?"
  }
 ]

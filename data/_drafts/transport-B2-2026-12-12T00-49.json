@@ -1,0 +1,407 @@
+{
+ "topic": "transport",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "The train was cancelled, so we took a bus instead.",
+   "ar": "القطر اتلغى، فركبنا باص بدل منه.",
+   "ipa": "/ðə treɪn wəz ˈkænsəld soʊ wi tʊk ə bʌs ɪnˈstɛd/",
+   "pron": "cancelled آخرها /d/.",
+   "grammar": "so + نتيجة.",
+   "usage": "بعد تأخير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Do I need to change trains at the next stop?",
+   "ar": "لازم أغير القطر في المحطة الجاية؟",
+   "ipa": "/du aɪ nid tə tʃeɪndʒ treɪnz ət ðə nɛkst stɑp/",
+   "pron": "change فيها /tʃeɪndʒ/.",
+   "grammar": "need to + مصدر.",
+   "usage": "سؤال في المحطة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "There's a strike on Thursday, so services will be limited.",
+   "ar": "في إضراب الخميس، فالخدمة هتكون محدودة.",
+   "ipa": "/ðɛrz ə straɪk ɑn ˈθɜrzdeɪ soʊ ˈsɜrvɪsɪz wɪl bi ˈlɪmɪtɪd/",
+   "pron": "strike فيها /straɪk/.",
+   "grammar": "so + نتيجة.",
+   "usage": "إعلان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "The metro beats sitting in traffic any day.",
+   "ar": "المترو أحسن من القعدة في الزحمة أي يوم.",
+   "ipa": "/ðə ˈmɛtroʊ bits ˈsɪtɪŋ ɪn ˈtræfɪk ˈɛni deɪ/",
+   "pron": "beats فيها /bits/.",
+   "grammar": "beats + فعل + ing للمقارنة.",
+   "usage": "اختيار مواصلة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Could you tell me which platform it leaves from?",
+   "ar": "ممكن تقولي بيقوم من أنهي رصيف؟",
+   "ipa": "/kʊd ju tɛl mi wɪtʃ ˈplætfɔrm ɪt livz frəm/",
+   "pron": "platform التشديد على plat.",
+   "grammar": "which + اسم.",
+   "usage": "في المحطة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "The bus was packed, so we stood the whole way.",
+   "ar": "الباص كان مليان، فوقفنا الطريق كله.",
+   "ipa": "/ðə bʌs wəz pækt soʊ wi stʊd ðə hoʊl weɪ/",
+   "pron": "packed آخرها /kt/.",
+   "grammar": "so + نتيجة.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Is this ticket valid for the whole day?",
+   "ar": "التذكرة دي سارية اليوم كله؟",
+   "ipa": "/ɪz ðɪs ˈtɪkɪt ˈvælɪd fər ðə hoʊl deɪ/",
+   "pron": "valid فيها /væl/.",
+   "grammar": "valid for + مدة.",
+   "usage": "سؤال عن التذاكر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I've bought a return ticket to save money.",
+   "ar": "اشتريت تذكرة رايح جاي عشان أوفر.",
+   "ipa": "/aɪv bɔt ə rɪˈtɜrn ˈtɪkɪt tə seɪv ˈmʌni/",
+   "pron": "return التشديد على turn.",
+   "grammar": "to + مصدر للهدف.",
+   "usage": "توفير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "We were delayed by over an hour.",
+   "ar": "اتأخرنا أكتر من ساعة.",
+   "ipa": "/wi wər dɪˈleɪd baɪ ˈoʊvər ən ˈaʊər/",
+   "pron": "delayed آخرها /d/.",
+   "grammar": "passive + by.",
+   "usage": "شكوى.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Could I have a seat by the window?",
+   "ar": "ينفع كرسي جانب الشباك؟",
+   "ipa": "/kʊd aɪ hæv ə sit baɪ ðə ˈwɪndoʊ/",
+   "pron": "window فيها /wɪn/.",
+   "grammar": "by + مكان.",
+   "usage": "عند الحجز.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "The last bus goes at half past eleven.",
+   "ar": "آخر باص بيمشي الحداشر والنص.",
+   "ipa": "/ðə læst bʌs goʊz ət hæf pæst ɪˈlɛvən/",
+   "pron": "half فيها /hæf/.",
+   "grammar": "at + وقت.",
+   "usage": "سؤال عن المواعيد.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Is there a cheaper fare if I book online?",
+   "ar": "في سعر أرخص لو حجزت أونلاين؟",
+   "ipa": "/ɪz ðɛr ə ˈtʃipər fɛr ɪf aɪ bʊk ɑnˈlaɪn/",
+   "pron": "fare فيها /fɛr/.",
+   "grammar": "if + جملة.",
+   "usage": "توفير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I missed my connection by a few minutes.",
+   "ar": "فاتتني المواصلة بكام دقيقة.",
+   "ipa": "/aɪ mɪst maɪ kəˈnɛkʃən baɪ ə fyu ˈmɪnɪts/",
+   "pron": "missed آخرها /st/.",
+   "grammar": "by + مقدار.",
+   "usage": "حكاية سفر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Could you let me know when we reach the stop?",
+   "ar": "ممكن تقولي لما نوصل المحطة؟",
+   "ipa": "/kʊd ju lɛt mi noʊ wɛn wi ritʃ ðə stɑp/",
+   "pron": "reach فيها /ritʃ/.",
+   "grammar": "when + جملة.",
+   "usage": "في الباص.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "The metro is much faster during rush hour.",
+   "ar": "المترو أسرع بكتير في وقت الزحمة.",
+   "ipa": "/ðə ˈmɛtroʊ ɪz mʌtʃ ˈfæstər ˈdʊrɪŋ rʌʃ ˈaʊər/",
+   "pron": "faster فيها /fæst/.",
+   "grammar": "comparative للتأكيد.",
+   "usage": "نصيحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I'd rather walk than wait twenty minutes for a bus.",
+   "ar": "أفضل أمشي عن إني أستنى عشرين دقيقة باص.",
+   "ipa": "/aɪd ˈræðər wɔk ðæn weɪt ˈtwɛnti ˈmɪnɪts fər ə bʌs/",
+   "pron": "walk فيها /wɔk/.",
+   "grammar": "rather ... than.",
+   "usage": "قرار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Have you got change for the ticket machine?",
+   "ar": "عندك فكة لماكينة التذاكر؟",
+   "ipa": "/hæv ju gɑt tʃeɪndʒ fər ðə ˈtɪkɪt məˈʃin/",
+   "pron": "change فيها /tʃeɪndʒ/.",
+   "grammar": "change for = فكة لـ.",
+   "usage": "في المحطة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "The announcement said the line is closed for repairs.",
+   "ar": "الإعلان قال إن الخط مقفول للتصليح.",
+   "ipa": "/ði əˈnaʊnsmənt sɛd ðə laɪn ɪz kloʊzd fər rɪˈpɛrz/",
+   "pron": "announcement التشديد على noun.",
+   "grammar": "said + جملة.",
+   "usage": "في المحطة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Could we get a taxi from here instead?",
+   "ar": "ينفع ناخد تاكسي من هنا بدل كده؟",
+   "ipa": "/kʊd wi gɛt ə ˈtæksi frəm hɪr ɪnˈstɛd/",
+   "pron": "taxi فيها /tæk/.",
+   "grammar": "instead في آخر الجملة.",
+   "usage": "اقتراح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I'd like to reserve a seat for the evening train.",
+   "ar": "عايز أحجز كرسي في قطر المسا.",
+   "ipa": "/aɪd laɪk tə rɪˈzɜrv ə sit fər ði ˈivnɪŋ treɪn/",
+   "pron": "reserve التشديد على serve.",
+   "grammar": "reserve + اسم.",
+   "usage": "حجز.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "The journey takes about three hours door to door.",
+   "ar": "الرحلة بتاخد حوالي تلات ساعات من الباب للباب.",
+   "ipa": "/ðə ˈdʒɜrni teɪks əˈbaʊt θri ˈaʊərz dɔr tə dɔr/",
+   "pron": "journey التشديد على jour.",
+   "grammar": "take + وقت.",
+   "usage": "تخطيط سفر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Is it worth paying extra for first class?",
+   "ar": "يستاهل أدفع زيادة للدرجة الأولى؟",
+   "ipa": "/ɪz ɪt wɜrθ ˈpeɪɪŋ ˈɛkstrə fər fɜrst klæs/",
+   "pron": "worth فيها /wɜrθ/.",
+   "grammar": "Is it worth + فعل + ing.",
+   "usage": "سؤال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "We had to stand because all the seats were taken.",
+   "ar": "اضطرينا نقف لأن كل الكراسي كانت مشغولة.",
+   "ipa": "/wi hæd tə stænd bɪˈkɔz ɔl ðə sits wər ˈteɪkən/",
+   "pron": "taken فيها /teɪk/.",
+   "grammar": "because + سبب.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Could you check whether the seven o'clock is running?",
+   "ar": "ممكن تتأكد لو بتاع السابعة شغال؟",
+   "ipa": "/kʊd ju tʃɛk ˈwɛðər ðə ˈsɛvən əˈklɑk ɪz ˈrʌnɪŋ/",
+   "pron": "running فيها /rʌn/.",
+   "grammar": "whether + جملة.",
+   "usage": "سؤال في المحطة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "The driver asked us to move to the back of the bus.",
+   "ar": "السواق طلب مننا نروح ورا الباص.",
+   "ipa": "/ðə ˈdraɪvər æskt ʌs tə muv tə ðə bæk əv ðə bʌs/",
+   "pron": "driver فيها /draɪv/.",
+   "grammar": "ask someone to + مصدر.",
+   "usage": "في الباص.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "I've been waiting for twenty minutes with no sign of it.",
+   "ar": "مستني عشرين دقيقة ومفيش أي أثر ليه.",
+   "ipa": "/aɪv bɪn ˈweɪtɪŋ fər ˈtwɛnti ˈmɪnɪts wɪð noʊ saɪn əv ɪt/",
+   "pron": "waiting فيها /weɪt/.",
+   "grammar": "have been + ing.",
+   "usage": "شكوى.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "It's cheaper to buy a monthly pass.",
+   "ar": "أرخص تشتري اشتراك شهري.",
+   "ipa": "/ɪts ˈtʃipər tə baɪ ə ˈmʌnθli pæs/",
+   "pron": "pass فيها /pæs/.",
+   "grammar": "It's cheaper to + مصدر.",
+   "usage": "نصيحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Do you know if the airport bus runs at night?",
+   "ar": "تعرف لو باص المطار بيشتغل بالليل؟",
+   "ipa": "/du ju noʊ ɪf ði ˈɛrpɔrt bʌs rʌnz ət naɪt/",
+   "pron": "runs فيها /rʌnz/.",
+   "grammar": "if + جملة.",
+   "usage": "تخطيط سفر.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "We got off one stop too early.",
+   "ar": "نزلنا محطة بدري.",
+   "ipa": "/wi gɑt ɔf wʌn stɑp tu ˈɜrli/",
+   "pron": "early فيها /ɜr/.",
+   "grammar": "get off = ينزل.",
+   "usage": "لما تتوه.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "I'd rather pay by card than carry cash.",
+   "ar": "أفضل أدفع بالكارت عن إني أشيل كاش.",
+   "ipa": "/aɪd ˈræðər peɪ baɪ kɑrd ðæn ˈkæri kæʃ/",
+   "pron": "carry فيها /kær/.",
+   "grammar": "rather ... than.",
+   "usage": "عند الدفع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Could you tell me how many stops it is?",
+   "ar": "ممكن تقولي كام محطة؟",
+   "ipa": "/kʊd ju tɛl mi haʊ ˈmɛni stɑps ɪt ɪz/",
+   "pron": "stops فيها /stɑps/.",
+   "grammar": "how many + جمع.",
+   "usage": "في الباص.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "The line was so crowded we couldn't get on.",
+   "ar": "الخط كان زحمة لدرجة مقدرناش نركب.",
+   "ipa": "/ðə laɪn wəz soʊ ˈkraʊdɪd wi ˈkʊdənt gɛt ɑn/",
+   "pron": "crowded فيها /kraʊ/.",
+   "grammar": "so ... that.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Is there a direct service to the centre?",
+   "ar": "في خط مباشر للنص؟",
+   "ipa": "/ɪz ðɛr ə dəˈrɛkt ˈsɜrvɪs tə ðə ˈsɛntər/",
+   "pron": "direct فيها /rɛkt/.",
+   "grammar": "a service to + مكان.",
+   "usage": "سؤال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "I've lost my ticket, can I buy another one?",
+   "ar": "ضيعت تذكرتي، ينفع أشتري تانية؟",
+   "ipa": "/aɪv lɔst maɪ ˈtɪkɪt kæn aɪ baɪ əˈnʌðər wʌn/",
+   "pron": "lost فيها /lɔst/.",
+   "grammar": "another one = واحدة تانية.",
+   "usage": "في المحطة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "The taxi cost more than the train would have.",
+   "ar": "التاكسي كلف أكتر من القطر.",
+   "ipa": "/ðə ˈtæksi kɔst mɔr ðæn ðə treɪn wʊd hæv/",
+   "pron": "cost فيها /kɔst/.",
+   "grammar": "would have للافتراض.",
+   "usage": "بعد الرحلة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Would it be quicker to change at the next station?",
+   "ar": "أسرع لو غيرنا في المحطة الجاية؟",
+   "ipa": "/wʊd ɪt bi ˈkwɪkər tə tʃeɪndʒ ət ðə nɛkst ˈsteɪʃən/",
+   "pron": "quicker فيها /kwɪk/.",
+   "grammar": "Would it be quicker to + مصدر.",
+   "usage": "سؤال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Please mind the gap when you get off.",
+   "ar": "خد بالك من الفرجة وانت نازل.",
+   "ipa": "/pliz maɪnd ðə gæp wɛn ju gɛt ɔf/",
+   "pron": "gap فيها /gæp/.",
+   "grammar": "when + جملة.",
+   "usage": "تعليمات.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "We arrived just as the doors were closing.",
+   "ar": "وصلنا بالظبط والبيبان بتقفل.",
+   "ipa": "/wi əˈraɪvd dʒʌst əz ðə dɔrz wər ˈkloʊzɪŋ/",
+   "pron": "closing فيها /kloʊz/.",
+   "grammar": "just as = بالظبط لما.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Thanks for waiting, the traffic was worse than usual.",
+   "ar": "شكراً على استناني، الزحمة كانت أسوأ من العادي.",
+   "ipa": "/θæŋks fər ˈweɪtɪŋ ðə ˈtræfɪk wəz wɜrs ðæn ˈyuʒuəl/",
+   "pron": "worse فيها /wɜrs/.",
+   "grammar": "worse than للمقارنة.",
+   "usage": "اعتذار.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Is the ticket office open on Sundays?",
+   "ar": "شباك التذاكر بيفتح الأحد؟",
+   "ipa": "/ɪz ðə ˈtɪkɪt ˈɔfɪs ˈoʊpən ɑn ˈsʌndeɪz/",
+   "pron": "office التشديد على of.",
+   "grammar": "on + يوم للأيام.",
+   "usage": "سؤال في المحطة.",
+   "level": "B2"
+  }
+ ]
+}
