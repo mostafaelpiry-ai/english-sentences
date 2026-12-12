@@ -1792,6 +1792,406 @@
       "grammar": "about + موضوع.",
       "usage": "بعد اتفاق.",
       "level": "B2"
+    },
+    {
+      "id": "money-180",
+      "en": "I've been putting off sorting out my pension for years.",
+      "ar": "بقالي سنين بأجل ترتيب المعاش.",
+      "ipa": "/aɪv bɪn ˈpʊtɪŋ ɔf ˈsɔrtɪŋ aʊt maɪ ˈpɛnʃən fər yɪrz/",
+      "pron": "pension التشديد على pen.",
+      "grammar": "put off + فعل + ing.",
+      "usage": "تخطيط مالي.",
+      "level": "B2"
+    },
+    {
+      "id": "money-181",
+      "en": "Unless we cut back somewhere, we'll be overdrawn by the end of the month.",
+      "ar": "لو مقصرناش في حاجة، هنبقى بالسالب آخر الشهر.",
+      "ipa": "/ənˈlɛs wi kʌt bæk ˈsʌmwɛr wɪl bi ˌoʊvərˈdrɔn baɪ ði ɛnd əv ðə mʌnθ/",
+      "pron": "overdrawn التشديد على drawn.",
+      "grammar": "Unless + جملة.",
+      "usage": "تحذير ميزانية.",
+      "level": "B2"
+    },
+    {
+      "id": "money-182",
+      "en": "It's not the big purchases that catch you out; it's the small ones.",
+      "ar": "مش المشتريات الكبيرة اللي بتوقعتك، الصغيرة هي اللي بتخلص الفلوس.",
+      "ipa": "/ɪts nɑt ðə bɪg ˈpɜrtʃəsɪz ðæt kætʃ ju aʊt ɪts ðə smɔl wʌnz/",
+      "pron": "purchases فيها /pɜr/.",
+      "grammar": "It-cleft.",
+      "usage": "نصيحة مالية.",
+      "level": "B2"
+    },
+    {
+      "id": "money-183",
+      "en": "I'd rather pay a bit more than deal with the hassle later.",
+      "ar": "أفضل أدفع شوية زيادة عن وجع الدماغ بعدين.",
+      "ipa": "/aɪd ˈræðər peɪ ə bɪt mɔr ðæn dil wɪð ðə ˈhæsəl ˈleɪtər/",
+      "pron": "hassle فيها /hæs/.",
+      "grammar": "rather ... than.",
+      "usage": "اختيار.",
+      "level": "B2"
+    },
+    {
+      "id": "money-184",
+      "en": "The interest alone is eating into whatever we save.",
+      "ar": "الفايدة لوحدها بتحرق أي حاجة بنوفرها.",
+      "ipa": "/ði ˈɪntrəst əˈloʊn ɪz ˈitɪŋ ˈɪntu wʌtˈɛvər wi seɪv/",
+      "pron": "interest التشديد على in.",
+      "grammar": "eat into = ياكل من.",
+      "usage": "تحليل قرض.",
+      "level": "B2"
+    },
+    {
+      "id": "money-185",
+      "en": "Had I read the small print, I wouldn't have signed up.",
+      "ar": "لو كنت قريت الشروط الصغيرة، مكانش اشتركت.",
+      "ipa": "/hæd aɪ rɛd ðə smɔl prɪnt aɪ ˈwʊdənt hæv saɪnd ʌp/",
+      "pron": "print فيها /prɪnt/.",
+      "grammar": "Third conditional + Had inversion.",
+      "usage": "بعد ندم.",
+      "level": "B2"
+    },
+    {
+      "id": "money-186",
+      "en": "We're living within our means, but only just.",
+      "ar": "إحنا عايشين على قد إيدينا، بس بالعافية.",
+      "ipa": "/wɪr ˈlɪvɪŋ wɪˈðɪn aʊər minz bʌt ˈoʊnli dʒʌst/",
+      "pron": "means فيها /minz/.",
+      "grammar": "within one's means.",
+      "usage": "وصف الحالة.",
+      "level": "B2"
+    },
+    {
+      "id": "money-187",
+      "en": "It's worth setting aside something for a rainy day.",
+      "ar": "يستاهل نحوش حاجة لليوم الأسود.",
+      "ipa": "/ɪts wɜrθ ˈsɛtɪŋ əˈsaɪd ˈsʌmθɪŋ fər ə ˈreɪni deɪ/",
+      "pron": "aside فيها /saɪd/.",
+      "grammar": "It's worth + فعل + ing.",
+      "usage": "نصيحة.",
+      "level": "B2"
+    },
+    {
+      "id": "money-188",
+      "en": "He ended up owing more than the car was worth.",
+      "ar": "في الآخر بقى عليه أكتر من تمن العربية.",
+      "ipa": "/hi ˈɛndɪd ʌp ˈoʊɪŋ mɔr ðæn ðə kɑr wəz wɜrθ/",
+      "pron": "owing فيها /oʊ/.",
+      "grammar": "end up + فعل + ing.",
+      "usage": "حكاية.",
+      "level": "B2"
+    },
+    {
+      "id": "money-189",
+      "en": "Let's not dip into the savings unless it's an emergency.",
+      "ar": "خلينا ما نلمسش التحويشة إلا في حالة طارئة.",
+      "ipa": "/lɛts nɑt dɪp ˈɪntu ðə ˈseɪvɪŋz ənˈlɛs ɪts ən ɪˈmɜrdʒənsi/",
+      "pron": "savings فيها /seɪv/.",
+      "grammar": "dip into = يقتحم المدخرات.",
+      "usage": "قرار.",
+      "level": "B2"
+    },
+    {
+      "id": "money-190",
+      "en": "The transfer went through, but the fee was eye-watering.",
+      "ar": "التحويل عدى، بس العمولة كانت بتوجع.",
+      "ipa": "/ðə ˈtrænsfɜr wɛnt θru bʌt ðə fi wəz ˈaɪˌwɔtərɪŋ/",
+      "pron": "transfer التشديد على trans.",
+      "grammar": "go through = يتم.",
+      "usage": "حكاية تحويل.",
+      "level": "B2"
+    },
+    {
+      "id": "money-191",
+      "en": "I've been quoted three different prices for the same job.",
+      "ar": "اتقاللي تلات أسعار مختلفة لنفس الشغل.",
+      "ipa": "/aɪv bɪn kwoʊtɪd θri ˈdɪfərənt ˈpraɪsɪz fər ðə seɪm dʒɑb/",
+      "pron": "quoted فيها /kwoʊt/.",
+      "grammar": "present perfect passive.",
+      "usage": "طلب عرض سعر.",
+      "level": "B2"
+    },
+    {
+      "id": "money-192",
+      "en": "By the time we pay the rent, there's precious little left.",
+      "ar": "لما ندفع الإيجار، ما يفضلش حاجة تقريباً.",
+      "ipa": "/baɪ ðə taɪm wi peɪ ðə rɛnt ðɛrz ˈprɛʃəs ˈlɪtəl lɛft/",
+      "pron": "precious فيها /prɛʃ/.",
+      "grammar": "By the time + جملة.",
+      "usage": "ميزانية البيت.",
+      "level": "B2"
+    },
+    {
+      "id": "money-193",
+      "en": "She's very disciplined about not buying things on impulse.",
+      "ar": "هي منظمة جداً وما بتشتريش بالانفعال.",
+      "ipa": "/ʃiz ˈvɛri ˈdɪsəplɪnd əˈbaʊt nɑt ˈbaɪɪŋ θɪŋz ɑn ˈɪmpʌls/",
+      "pron": "impulse فيها /pʌls/.",
+      "grammar": "disciplined about + فعل + ing.",
+      "usage": "مدح.",
+      "level": "B2"
+    },
+    {
+      "id": "money-194",
+      "en": "The refund is supposedly on its way, but I'm not holding my breath.",
+      "ar": "المبلغ المرتجع المفروض في السكة، بس مش متوقع خير.",
+      "ipa": "/ðə ˈrifʌnd ɪz səˈpoʊzɪdli ɑn ɪts weɪ bʌt aɪm nɑt ˈhoʊldɪŋ maɪ brɛθ/",
+      "pron": "refund التشديد على re.",
+      "grammar": "not hold one's breath.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "money-195",
+      "en": "We should agree on a limit before we start spending.",
+      "ar": "لازم نتفق على سقف قبل ما نبدأ نصرف.",
+      "ipa": "/wi ʃʊd əˈgri ɑn ə ˈlɪmɪt bɪˈfɔr wi stɑrt ˈspɛndɪŋ/",
+      "pron": "limit فيها /lɪm/.",
+      "grammar": "agree on + اسم.",
+      "usage": "اتفاق.",
+      "level": "B2"
+    },
+    {
+      "id": "money-196",
+      "en": "It's a false economy to buy the cheapest option every time.",
+      "ar": "ده توفير وهمي إنك تشتري الأرخص كل مرة.",
+      "ipa": "/ɪts ə fɔls ɪˈkɑnəmi tə baɪ ðə ˈtʃipəst ˈɑpʃən ˈɛvri taɪm/",
+      "pron": "economy التشديد على con.",
+      "grammar": "false economy.",
+      "usage": "نصيحة شراء.",
+      "level": "B2"
+    },
+    {
+      "id": "money-197",
+      "en": "I'd sooner save for another year than take out a loan.",
+      "ar": "أفضل أحوش سنة كمان عن إني آخد قرض.",
+      "ipa": "/aɪd ˈsunər seɪv fər əˈnʌðər yɪr ðæn teɪk aʊt ə loʊn/",
+      "pron": "loan فيها /loʊn/.",
+      "grammar": "would sooner ... than.",
+      "usage": "قرار مالي.",
+      "level": "B2"
+    },
+    {
+      "id": "money-198",
+      "en": "Somehow the money always runs out before the month does.",
+      "ar": "الفلوس دايماً بتخلص قبل ما الشهر يخلص.",
+      "ipa": "/ˈsʌmhaʊ ðə ˈmʌni ˈɔlweɪz rʌnz aʊt bɪˈfɔr ðə mʌnθ dʌz/",
+      "pron": "somehow فيها /sʌm/.",
+      "grammar": "run out قبل الفعل المساعد.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "money-199",
+      "en": "He's been chipping away at the debt for two years now.",
+      "ar": "بقاله سنتين بيقلل من الدين شوية شوية.",
+      "ipa": "/hiz bɪn ˈtʃɪpɪŋ əˈweɪ ət ðə dɛt fər tu yɪrz naʊ/",
+      "pron": "debt فيها /dɛt/ بصمت b.",
+      "grammar": "chip away at = يقلل تدريجياً.",
+      "usage": "حكاية.",
+      "level": "B2"
+    },
+    {
+      "id": "money-200",
+      "en": "Make sure the price includes tax before you commit.",
+      "ar": "اتأكد إن السعر شامل الضريبة قبل ما تلتزم.",
+      "ipa": "/meɪk ʃʊr ðə praɪs ɪnˈkludz tæks bɪˈfɔr ju kəˈmɪt/",
+      "pron": "includes آخرها /z/.",
+      "grammar": "Make sure + جملة.",
+      "usage": "قبل الشراء.",
+      "level": "B2"
+    },
+    {
+      "id": "money-201",
+      "en": "The bill came to more than we'd bargained for.",
+      "ar": "الحساب طلع أكتر من اللي كنا حاسبين.",
+      "ipa": "/ðə bɪl keɪm tə mɔr ðæn wid ˈbɑrgənd fɔr/",
+      "pron": "bargained فيها /bɑr/.",
+      "grammar": "come to = يبلغ.",
+      "usage": "بعد مطعم.",
+      "level": "B2"
+    },
+    {
+      "id": "money-202",
+      "en": "I'd rather say plainly what my budget is.",
+      "ar": "أفضل أقول بوضوح إيه ميزانيتي.",
+      "ipa": "/aɪd ˈræðər seɪ ˈpleɪnli wʌt maɪ ˈbʌdʒɪt ɪz/",
+      "pron": "budget فيها /bʌdʒ/.",
+      "grammar": "say + مفعول مباشر.",
+      "usage": "تفاوض على سعر.",
+      "level": "B2"
+    },
+    {
+      "id": "money-203",
+      "en": "Nobody explained that the rate could change without notice.",
+      "ar": "محدش فهمني إن الفايدة ممكن تتغير من غير إشعار.",
+      "ipa": "/ˈnoʊbɑdi ɪkˈspleɪnd ðæt ðə reɪt kʊd tʃeɪndʒ wɪˈðaʊt ˈnoʊtɪs/",
+      "pron": "rate فيها /reɪt/.",
+      "grammar": "could + مصدر.",
+      "usage": "شكوى بنك.",
+      "level": "B2"
+    },
+    {
+      "id": "money-204",
+      "en": "We're paying for a subscription none of us actually use.",
+      "ar": "إحنا بندفع على اشتراك محدش فينا بيستخدمه فعلاً.",
+      "ipa": "/wɪr ˈpeɪɪŋ fər ə səbˈskrɪpʃən nʌn əv ʌs ˈæktʃuəli yuz/",
+      "pron": "subscription التشديد على scrip.",
+      "grammar": "none of us.",
+      "usage": "مراجعة مصاريف.",
+      "level": "B2"
+    },
+    {
+      "id": "money-205",
+      "en": "Putting it on the card just delays the problem.",
+      "ar": "إنك تحطها على الكارت ده بس تأجيل للمشكلة.",
+      "ipa": "/ˈpʊtɪŋ ɪt ɑn ðə kɑrd dʒʌst dɪˈleɪz ðə ˈprɑbləm/",
+      "pron": "delays فيها /leɪ/.",
+      "grammar": "Gerund كفاعل.",
+      "usage": "تحذير.",
+      "level": "B2"
+    },
+    {
+      "id": "money-206",
+      "en": "It's cheaper in the long run to fix it properly now.",
+      "ar": "أرخص على المدى الطويل إننا نصلحها صح دلوقتي.",
+      "ipa": "/ɪts ˈtʃipər ɪn ðə lɔŋ rʌn tə fɪks ɪt ˈprɑpərli naʊ/",
+      "pron": "properly فيها /prɑp/.",
+      "grammar": "in the long run.",
+      "usage": "نصيحة.",
+      "level": "B2"
+    },
+    {
+      "id": "money-207",
+      "en": "I'd feel better if we had three months of expenses put aside.",
+      "ar": "هكون مرتاح لو كان معانا مصاريف تلات شهور محوّشة.",
+      "ipa": "/aɪd fil ˈbɛtər ɪf wi hæd θri mʌnθs əv ɪkˈspɛnsɪz pʊt əˈsaɪd/",
+      "pron": "expenses التشديد على pen.",
+      "grammar": "Second conditional.",
+      "usage": "تخطيط.",
+      "level": "B2"
+    },
+    {
+      "id": "money-208",
+      "en": "The bank keeps moving the goalposts on the fees.",
+      "ar": "البنك كل شوية بيغير شروط العمولات.",
+      "ipa": "/ðə bæŋk kips ˈmuvɪŋ ðə ˈgoʊlˌpoʊsts ɑn ðə fiz/",
+      "pron": "goalposts التشديد على goal.",
+      "grammar": "keep + فعل + ing.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "money-209",
+      "en": "Half the charges on this statement make no sense to me.",
+      "ar": "نص الرسوم في الكشف ده مش فاهمها خالص.",
+      "ipa": "/hæf ðə ˈtʃɑrdʒɪz ɑn ðɪs ˈsteɪtmənt meɪk noʊ sɛns tə mi/",
+      "pron": "charges فيها /tʃɑrdʒ/.",
+      "grammar": "make sense to.",
+      "usage": "مراجعة كشف.",
+      "level": "B2"
+    },
+    {
+      "id": "money-210",
+      "en": "We can stretch to it, but it leaves nothing for emergencies.",
+      "ar": "نقدر نجيبها، بس مش هيفضل حاجة للطوارئ.",
+      "ipa": "/wi kæn strɛtʃ tə ɪt bʌt ɪt livz ˈnʌθɪŋ fər ɪˈmɜrdʒənsiz/",
+      "pron": "stretch فيها /strɛtʃ/.",
+      "grammar": "stretch to = يتحمل مادياً.",
+      "usage": "قرار شراء.",
+      "level": "B2"
+    },
+    {
+      "id": "money-211",
+      "en": "He was talked into a plan he didn't really need.",
+      "ar": "اتكلم معاه لحد ما خد خطة هو مش محتاجها فعلاً.",
+      "ipa": "/hi wəz tɔkt ˈɪntu ə plæn hi ˈdɪdənt ˈrili nid/",
+      "pron": "talked فيها /tɔkt/.",
+      "grammar": "talk someone into.",
+      "usage": "تحذير.",
+      "level": "B2"
+    },
+    {
+      "id": "money-212",
+      "en": "Everything hinges on the bonus coming through in March.",
+      "ar": "كل حاجة متوقفة على المكافأة تنزل في مارس.",
+      "ipa": "/ˈɛvriθɪŋ hɪndʒɪz ɑn ðə ˈboʊnəs ˈkʌmɪŋ θru ɪn mɑrtʃ/",
+      "pron": "bonus فيها /boʊ/.",
+      "grammar": "hinge on + فعل + ing.",
+      "usage": "تخطيط.",
+      "level": "B2"
+    },
+    {
+      "id": "money-213",
+      "en": "It's not a question of affording it; it's whether it's worth it.",
+      "ar": "المشكلة مش نقدر عليها ولا لأ، المشكلة تستاهل ولا لأ.",
+      "ipa": "/ɪts nɑt ə ˈkwɛstʃən əv əˈfɔrdɪŋ ɪt ɪts ˈwɛðər ɪts wɜrθ ɪt/",
+      "pron": "affording فيها /fɔrd/.",
+      "grammar": "not a question of ... but whether.",
+      "usage": "نقاش.",
+      "level": "B2"
+    },
+    {
+      "id": "money-214",
+      "en": "I'd rather split the bill evenly than work out who had what.",
+      "ar": "أفضل نقسم الحساب بالتساوي عن نحسب مين أكل إيه.",
+      "ipa": "/aɪd ˈræðər splɪt ðə bɪl ˈivənli ðæn wɜrk aʊt hu hæd wʌt/",
+      "pron": "evenly فيها /iv/.",
+      "grammar": "rather ... than.",
+      "usage": "مع أصحاب.",
+      "level": "B2"
+    },
+    {
+      "id": "money-215",
+      "en": "The money is tied up until the deposit is released.",
+      "ar": "الفلوس محجوزة لحد ما التأمين يتحرر.",
+      "ipa": "/ðə ˈmʌni ɪz taɪd ʌp ənˈtɪl ðə dɪˈpɑzɪt ɪz rɪˈlist/",
+      "pron": "deposit التشديد على pos.",
+      "grammar": "tied up = محجوز.",
+      "usage": "بنك.",
+      "level": "B2"
+    },
+    {
+      "id": "money-216",
+      "en": "They waived the fee once, but they won't do it again.",
+      "ar": "تنازلوا عن العمولة مرة، بس مش هيعملوها تاني.",
+      "ipa": "/ðeɪ weɪvd ðə fi wʌns bʌt ðeɪ woʊnt du ɪt əˈgɛn/",
+      "pron": "waived فيها /weɪv/.",
+      "grammar": "past simple.",
+      "usage": "تفاوض بنك.",
+      "level": "B2"
+    },
+    {
+      "id": "money-217",
+      "en": "Being careful with money isn't the same as being mean.",
+      "ar": "الحرص على الفلوس مش معناه البخل.",
+      "ipa": "/ˈbiɪŋ ˈkɛrfəl wɪð ˈmʌni ˈɪzənt ðə seɪm əz ˈbiɪŋ min/",
+      "pron": "mean فيها /min/.",
+      "grammar": "the same as + فعل + ing.",
+      "usage": "رأي شخصي.",
+      "level": "B2"
+    },
+    {
+      "id": "money-218",
+      "en": "We should keep a bit back in case something goes wrong.",
+      "ar": "لازم نخلي حاجة على جنب لو حصلت حاجة.",
+      "ipa": "/wi ʃʊd kip ə bɪt bæk ɪn keɪs ˈsʌmθɪŋ goʊz rɔŋ/",
+      "pron": "in case فيها /keɪs/.",
+      "grammar": "in case + جملة.",
+      "usage": "نصيحة.",
+      "level": "B2"
+    },
+    {
+      "id": "money-219",
+      "en": "Whatever happens, don't sign anything you haven't read.",
+      "ar": "مهما حصل، ما تمضيش على حاجة ما قريتهاش.",
+      "ipa": "/wʌtˈɛvər ˈhæpənz doʊnt saɪn ˈɛniθɪŋ ju ˈhævənt rɛd/",
+      "pron": "sign فيها /saɪn/.",
+      "grammar": "Whatever + جملة.",
+      "usage": "تحذير.",
+      "level": "B2"
     }
   ]
 }

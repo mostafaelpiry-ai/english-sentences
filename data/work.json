@@ -1772,6 +1772,406 @@
       "grammar": "push back = يعترض.",
       "usage": "بعد نقاش.",
       "level": "B2"
+    },
+    {
+      "id": "work-178",
+      "en": "Had we flagged the risk earlier, we wouldn't be firefighting now.",
+      "ar": "لو كنا نبهنا على المخاطرة بدري، مكانش زمانا بنطفي الحرائق دلوقتي.",
+      "ipa": "/hæd wi flægd ðə rɪsk ˈɜrliər wi ˈwʊdənt bi ˈfaɪərˌfaɪtɪŋ naʊ/",
+      "pron": "firefighting التشديد على fire.",
+      "grammar": "Third conditional + Had inversion.",
+      "usage": "في اجتماع عمل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-179",
+      "en": "I'd sooner postpone the launch than ship something half-tested.",
+      "ar": "أفضل نأجل الإطلاق عن إننا ننزل حاجة نص متجربة.",
+      "ipa": "/aɪd ˈsunər poʊstˈpoʊn ðə lɔntʃ ðæn ʃɪp ˈsʌmθɪŋ hæf ˈtɛstɪd/",
+      "pron": "sooner فيها /sun/.",
+      "grammar": "would sooner ... than.",
+      "usage": "قرار إطلاق.",
+      "level": "B2"
+    },
+    {
+      "id": "work-180",
+      "en": "The proposal was met with a fair amount of pushback.",
+      "ar": "المقترح قابله اعتراضات كتير.",
+      "ipa": "/ðə prəˈpoʊzəl wəz mɛt wɪð ə fɛr əˈmaʊnt əv ˈpʊʃbæk/",
+      "pron": "pushback فيها /pʊʃ/.",
+      "grammar": "be met with + اسم.",
+      "usage": "بعد اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-181",
+      "en": "She's been carrying the team for months, quite frankly.",
+      "ar": "بصراحة، هي شايلة الفريق على ضهرها من شهور.",
+      "ipa": "/ʃiz bɪn ˈkæriɪŋ ðə tim fər mʌnθs kwaɪt ˈfræŋkli/",
+      "pron": "frankly فيها /fræŋk/.",
+      "grammar": "present perfect continuous.",
+      "usage": "تقييم زميل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-182",
+      "en": "We need to agree on what counts as done before we start.",
+      "ar": "لازم نتفق إيه اللي يعتبر خلص قبل ما نبدأ.",
+      "ipa": "/wi nid tə əˈgri ɑn wʌt kaʊnts əz dʌn bɪˈfɔr wi stɑrt/",
+      "pron": "counts as فيها /kaʊnt/.",
+      "grammar": "count as + صفة.",
+      "usage": "تخطيط مشروع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-183",
+      "en": "It's not that I disagree; it's that the timing is off.",
+      "ar": "مش إني مختلف، بس التوقيت غلط.",
+      "ipa": "/ɪts nɑt ðæt aɪ ˌdɪsəˈgri ɪts ðæt ðə ˈtaɪmɪŋ ɪz ɔf/",
+      "pron": "disagree التشديد على gree.",
+      "grammar": "It's not that ... it's that.",
+      "usage": "نقاش.",
+      "level": "B2"
+    },
+    {
+      "id": "work-184",
+      "en": "By the time the client replies, the quarter will have ended.",
+      "ar": "لما العميل يرد، الربع يكون خلص.",
+      "ipa": "/baɪ ðə taɪm ðə ˈklaɪənt rɪˈplaɪz ðə ˈkwɔrtər wɪl hæv ˈɛndɪd/",
+      "pron": "quarter فيها /kwɔr/.",
+      "grammar": "future perfect.",
+      "usage": "تحذير بمواعيد.",
+      "level": "B2"
+    },
+    {
+      "id": "work-185",
+      "en": "I'd rather be told straight than kept in the dark.",
+      "ar": "أفضل حد يقولي على المكشوف عن إني أكون مش عارف حاجة.",
+      "ipa": "/aɪd ˈræðər bi toʊld streɪt ðæn kɛpt ɪn ðə dɑrk/",
+      "pron": "straight فيها /streɪt/.",
+      "grammar": "keep someone in the dark.",
+      "usage": "طلب شفافية.",
+      "level": "B2"
+    },
+    {
+      "id": "work-186",
+      "en": "The deadline slipped because nobody owned the handover.",
+      "ar": "الموعد اتأخر لأن محدش كان مسؤول عن التسليم.",
+      "ipa": "/ðə ˈdɛdlaɪn slɪpt bɪˈkɔz ˈnoʊbɑdi oʊnd ðə ˈhændˌoʊvər/",
+      "pron": "slipped فيها /slɪpt/.",
+      "grammar": "own + اسم = مسؤول.",
+      "usage": "تحليل تأخير.",
+      "level": "B2"
+    },
+    {
+      "id": "work-187",
+      "en": "Let's park that discussion and come back to it on Thursday.",
+      "ar": "خلينا نأجل الكلام ده ونرجع له الخميس.",
+      "ipa": "/lɛts pɑrk ðæt dɪˈskʌʃən ənd kʌm bæk tə ɪt ɑn ˈθɜrzdeɪ/",
+      "pron": "park فيها /pɑrk/.",
+      "grammar": "park = يأجل مؤقتاً.",
+      "usage": "إدارة اجتماع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-188",
+      "en": "He tends to overcommit and then quietly drop things.",
+      "ar": "غالباً بيوعد بأكتر من طاقته وبعدين يسيب الحاجات في الهدوء.",
+      "ipa": "/hi tɛndz tə ˌoʊvərkəˈmɪt ənd ðɛn ˈkwaɪətli drɑp θɪŋz/",
+      "pron": "overcommit التشديد على mit.",
+      "grammar": "tend to + مصدر.",
+      "usage": "ملاحظة على زميل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-189",
+      "en": "Whatever we decide, we should put it in writing.",
+      "ar": "أي حاجة نقررها، لازم نكتبها.",
+      "ipa": "/wʌtˈɛvər wi dɪˈsaɪd wi ʃʊd pʊt ɪt ɪn ˈraɪtɪŋ/",
+      "pron": "writing فيها /raɪt/.",
+      "grammar": "Whatever + جملة.",
+      "usage": "توثيق.",
+      "level": "B2"
+    },
+    {
+      "id": "work-190",
+      "en": "I'm inclined to push back on that estimate.",
+      "ar": "أنا ميال إني أعترض على التقدير ده.",
+      "ipa": "/aɪm ɪnˈklaɪnd tə pʊʃ bæk ɑn ðæt ˈɛstəmət/",
+      "pron": "inclined آخرها /d/.",
+      "grammar": "be inclined to + مصدر.",
+      "usage": "مراجعة أرقام.",
+      "level": "B2"
+    },
+    {
+      "id": "work-191",
+      "en": "The handover fell apart the moment the lead went on leave.",
+      "ar": "التسليم اتلخبط أول ما المسؤول خد أجازة.",
+      "ipa": "/ðə ˈhændˌoʊvər fɛl əˈpɑrt ðə ˈmoʊmənt ðə lid wɛnt ɑn liv/",
+      "pron": "handover التشديد على hand.",
+      "grammar": "the moment + جملة.",
+      "usage": "حكاية مشروع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-192",
+      "en": "Could you walk me through how you arrived at that figure?",
+      "ar": "ممكن تمشيني خطوة خطوة إزاي وصلت للرقم ده؟",
+      "ipa": "/kʊd ju wɔk mi θru haʊ ju əˈraɪvd ət ðæt ˈfɪgyər/",
+      "pron": "figure فيها /fɪg/.",
+      "grammar": "arrive at + نتيجة.",
+      "usage": "مراجعة تكلفة.",
+      "level": "B2"
+    },
+    {
+      "id": "work-193",
+      "en": "I'd have said something if I'd known it mattered.",
+      "ar": "كنت قلت حاجة لو عرفت إن الموضوع مهم.",
+      "ipa": "/aɪd hæv sɛd ˈsʌmθɪŋ ɪf aɪd noʊn ɪt ˈmætərd/",
+      "pron": "mattered آخرها /d/.",
+      "grammar": "Third conditional.",
+      "usage": "اعتذار.",
+      "level": "B2"
+    },
+    {
+      "id": "work-194",
+      "en": "We're stretched thin as it is, so extra scope needs a trade-off.",
+      "ar": "إحنا مضغوطين على الآخر كده، فأي شغل زيادة لازم مقابله تنازل.",
+      "ipa": "/wɪr strɛtʃt θɪn əz ɪt ɪz soʊ ˈɛkstrə skoʊp nidz ə ˈtreɪdɔf/",
+      "pron": "scope فيها /skoʊp/.",
+      "grammar": "as it is = أصلاً.",
+      "usage": "تفاوض نطاق.",
+      "level": "B2"
+    },
+    {
+      "id": "work-195",
+      "en": "Being blunt, the report reads as if nobody proofread it.",
+      "ar": "بصراحة، التقرير شكله محدش راجعه.",
+      "ipa": "/ˈbiɪŋ blʌnt ðə rɪˈpɔrt ridz əz ɪf ˈnoʊbɑdi ˈprufrid ɪt/",
+      "pron": "blunt فيها /blʌnt/.",
+      "grammar": "read as if + جملة.",
+      "usage": "ملاحظة على تقرير.",
+      "level": "B2"
+    },
+    {
+      "id": "work-196",
+      "en": "She was passed over for the role, which stung.",
+      "ar": "اتخطوها في الترقية، وده وجعها.",
+      "ipa": "/ʃi wəz pæst ˈoʊvər fər ðə roʊl wɪtʃ stʌŋ/",
+      "pron": "stung فيها /stʌŋ/.",
+      "grammar": "pass over = يتخطى.",
+      "usage": "حكاية عمل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-197",
+      "en": "The team has been asked to justify the extra headcount.",
+      "ar": "الفريق اتطلب منه يبرر الوظايف الزيادة.",
+      "ipa": "/ðə tim hæz bɪn æskt tə ˈdʒʌstəˌfaɪ ði ˈɛkstrə ˈhɛdkaʊnt/",
+      "pron": "headcount التشديد على head.",
+      "grammar": "present perfect passive.",
+      "usage": "ميزانية.",
+      "level": "B2"
+    },
+    {
+      "id": "work-198",
+      "en": "It's worth stress-testing the plan before we commit.",
+      "ar": "يستاهل نختبر الخطة تحت ضغط قبل ما نلتزم.",
+      "ipa": "/ɪts wɜrθ ˈstrɛsˌtɛstɪŋ ðə plæn bɪˈfɔr wi kəˈmɪt/",
+      "pron": "commit فيها /mɪt/.",
+      "grammar": "It's worth + فعل + ing.",
+      "usage": "تخطيط.",
+      "level": "B2"
+    },
+    {
+      "id": "work-199",
+      "en": "I'll take the hit on that one; it was my call.",
+      "ar": "هتحمل الغلطة دي، أنا اللي قررت.",
+      "ipa": "/aɪl teɪk ðə hɪt ɑn ðæt wʌn ɪt wəz maɪ kɔl/",
+      "pron": "call فيها /kɔl/.",
+      "grammar": "take the hit = يتحمل.",
+      "usage": "مسؤولية.",
+      "level": "B2"
+    },
+    {
+      "id": "work-200",
+      "en": "Unless someone objects, I'll go ahead and circulate the draft.",
+      "ar": "لو محدش عنده اعتراض، همشي وأوزع المسودة.",
+      "ipa": "/ənˈlɛs ˈsʌmwʌn əbˈdʒɛkts aɪl goʊ əˈhɛd ənd ˈsɜrkyəˌleɪt ðə dræft/",
+      "pron": "circulate التشديد على cir.",
+      "grammar": "Unless + جملة.",
+      "usage": "قبل إرسال.",
+      "level": "B2"
+    },
+    {
+      "id": "work-201",
+      "en": "There's a real risk we're solving the wrong problem.",
+      "ar": "في خطر حقيقي إننا بنحل مشكلة تانية خالص.",
+      "ipa": "/ðɛrz ə ril rɪsk wɪr ˈsɑlvɪŋ ðə rɔŋ ˈprɑbləm/",
+      "pron": "solving فيها /sɑlv/.",
+      "grammar": "risk + جملة.",
+      "usage": "مراجعة استراتيجية.",
+      "level": "B2"
+    },
+    {
+      "id": "work-202",
+      "en": "He talked me through it, and I'm sold.",
+      "ar": "شرحلي الموضوع، واقتنعت خلاص.",
+      "ipa": "/hi tɔkt mi θru ɪt ənd aɪm soʊld/",
+      "pron": "sold فيها /soʊld/.",
+      "grammar": "be sold = يقتنع.",
+      "usage": "بعد عرض.",
+      "level": "B2"
+    },
+    {
+      "id": "work-203",
+      "en": "We should be careful not to overpromise on the timeline.",
+      "ar": "لازم ناخد بالنا ما نوعدش أكتر من اللازم في الجدول الزمني.",
+      "ipa": "/wi ʃʊd bi ˈkɛrfəl nɑt tə ˌoʊvərˈprɑmɪs ɑn ðə ˈtaɪmlaɪn/",
+      "pron": "overpromise التشديد على prom.",
+      "grammar": "be careful not to + مصدر.",
+      "usage": "اتفاق مع عميل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-204",
+      "en": "The whole thing hinges on one supplier delivering on time.",
+      "ar": "كل الموضوع متوقف على مورد واحد يسلم في الوقت.",
+      "ipa": "/ðə hoʊl θɪŋ hɪndʒɪz ɑn wʌn səˈplaɪər dɪˈlɪvəriɪŋ ɑn taɪm/",
+      "pron": "hinges فيها /hɪndʒ/.",
+      "grammar": "hinge on + اسم.",
+      "usage": "مخاطر مشروع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-205",
+      "en": "I'd rather raise it now than apologise later.",
+      "ar": "أفضل أفتح الموضوع دلوقتي عن إني أعتذر بعدين.",
+      "ipa": "/aɪd ˈræðər reɪz ɪt naʊ ðæn əˈpɑləˌdʒaɪz ˈleɪtər/",
+      "pron": "raise فيها /reɪz/.",
+      "grammar": "rather ... than.",
+      "usage": "مصارحة.",
+      "level": "B2"
+    },
+    {
+      "id": "work-206",
+      "en": "Honestly, the brief was vague from the start.",
+      "ar": "بصراحة، التكليف كان مبهم من الأول.",
+      "ipa": "/ˈɑnəstli ðə brif wəz veɪg frəm ðə stɑrt/",
+      "pron": "vague فيها /veɪg/.",
+      "grammar": "past simple.",
+      "usage": "تقييم مشروع.",
+      "level": "B2"
+    },
+    {
+      "id": "work-207",
+      "en": "She's good at pushing back without ruffling feathers.",
+      "ar": "هي شاطرة تعترض من غير ما تزعل حد.",
+      "ipa": "/ʃiz gʊd ət ˈpʊʃɪŋ bæk wɪˈðaʊt ˈrʌflɪŋ ˈfɛðərz/",
+      "pron": "ruffling فيها /rʌf/.",
+      "grammar": "without + فعل + ing.",
+      "usage": "مدح زميل.",
+      "level": "B2"
+    },
+    {
+      "id": "work-208",
+      "en": "The budget was signed off on the understanding that costs wouldn't rise.",
+      "ar": "الميزانية اتوافق عليها بشرط إن التكاليف ما تزيدش.",
+      "ipa": "/ðə ˈbʌdʒɪt wəz saɪnd ɔf ɑn ði ˌʌndərˈstændɪŋ ðæt kɔsts ˈwʊdənt raɪz/",
+      "pron": "signed فيها /saɪnd/.",
+      "grammar": "on the understanding that.",
+      "usage": "موافقة ميزانية.",
+      "level": "B2"
+    },
+    {
+      "id": "work-209",
+      "en": "I can't commit to Friday with any confidence.",
+      "ar": "مش قادر ألتزم بالجمعة وأنا مطمن.",
+      "ipa": "/aɪ kænt kəˈmɪt tə ˈfraɪdeɪ wɪð ˈɛni ˈkɑnfədəns/",
+      "pron": "confidence التشديد على con.",
+      "grammar": "commit to + اسم.",
+      "usage": "جدول تسليم.",
+      "level": "B2"
+    },
+    {
+      "id": "work-210",
+      "en": "Let's not conflate the two issues.",
+      "ar": "خلينا ما نخلطش الموضوعين ببعض.",
+      "ipa": "/lɛts nɑt kənˈfleɪt ðə tu ˈɪʃuz/",
+      "pron": "conflate التشديد على flate.",
+      "grammar": "conflate A with B.",
+      "usage": "توضيح نقاش.",
+      "level": "B2"
+    },
+    {
+      "id": "work-211",
+      "en": "The audit turned up a couple of things we'd rather forget.",
+      "ar": "المراجعة طلعت شوية حاجات كنا نفضل ننساها.",
+      "ipa": "/ði ˈɔdɪt tɜrnd ʌp ə ˈkʌpəl əv θɪŋz wid ˈræðər fərˈgɛt/",
+      "pron": "audit فيها /ɔ/.",
+      "grammar": "turn up = يظهر.",
+      "usage": "بعد مراجعة.",
+      "level": "B2"
+    },
+    {
+      "id": "work-212",
+      "en": "We ended up redoing the whole deck at the last minute.",
+      "ar": "في الآخر عملنا العرض كله من جديد في آخر لحظة.",
+      "ipa": "/wi ˈɛndɪd ʌp riˈduɪŋ ðə hoʊl dɛk ət ðə læst ˈmɪnɪt/",
+      "pron": "redoing فيها /ri/.",
+      "grammar": "end up + فعل + ing.",
+      "usage": "حكاية.",
+      "level": "B2"
+    },
+    {
+      "id": "work-213",
+      "en": "Nobody wants to be the one to say the project isn't working.",
+      "ar": "محدش عايز يبقى هو اللي يقول المشروع مش ماشي.",
+      "ipa": "/ˈnoʊbɑdi wɑnts tə bi ðə wʌn tə seɪ ðə ˈprɑdʒɛkt ˈɪzənt ˈwɜrkɪŋ/",
+      "pron": "project التشديد على pro.",
+      "grammar": "be the one to + مصدر.",
+      "usage": "قرار صعب.",
+      "level": "B2"
+    },
+    {
+      "id": "work-214",
+      "en": "I'd appreciate a heads-up before the numbers go out.",
+      "ar": "أكون شاكر لو نبهتني قبل ما الأرقام تطلع.",
+      "ipa": "/aɪd əˈpriʃieɪt ə ˈhɛdzʌp bɪˈfɔr ðə ˈnʌmbərz goʊ aʊt/",
+      "pron": "heads-up فيها /hɛdz/.",
+      "grammar": "before + جملة.",
+      "usage": "طلب تنبيه.",
+      "level": "B2"
+    },
+    {
+      "id": "work-215",
+      "en": "It's a small ask, but it saves hours of back-and-forth.",
+      "ar": "ده طلب صغير، بس بيوفر ساعات لف ودوران.",
+      "ipa": "/ɪts ə smɔl æsk bʌt ɪt seɪvz ˈaʊərz əv ˈbækənˈfɔrθ/",
+      "pron": "saves فيها /seɪvz/.",
+      "grammar": "It's + اسم + but.",
+      "usage": "تفاوض.",
+      "level": "B2"
+    },
+    {
+      "id": "work-216",
+      "en": "He's been handed a lot of responsibility with very little support.",
+      "ar": "اتحطت على كتفه مسؤولية كبيرة بدعم قليل جداً.",
+      "ipa": "/hiz bɪn ˈhændɪd ə lɑt əv rɪˌspɑnsəˈbɪləti wɪð ˈvɛri ˈlɪtəl səˈpɔrt/",
+      "pron": "responsibility التشديد على bil.",
+      "grammar": "present perfect passive.",
+      "usage": "تقييم إدارة.",
+      "level": "B2"
+    },
+    {
+      "id": "work-217",
+      "en": "Once the dust settles, we should sit down and review what went wrong.",
+      "ar": "لما الدنيا تهدى، لازم نقعد نراجع إيه اللي حصل.",
+      "ipa": "/wʌns ðə dʌst ˈsɛtəlz wi ʃʊd sɪt daʊn ənd rɪˈvyu wʌt wɛnt rɔŋ/",
+      "pron": "settles فيها /sɛt/.",
+      "grammar": "Once + جملة.",
+      "usage": "بعد أزمة.",
+      "level": "B2"
     }
   ]
 }

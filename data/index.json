@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4800,
+  "total": 4880,
   "topics": [
     {
       "id": "greetings",
@@ -106,12 +106,12 @@
       "titleEn": "Money and banking",
       "icon": "🏦",
       "file": "data/money.json",
-      "count": 179,
+      "count": 219,
       "levels": {
         "A1": 40,
         "A2": 40,
         "B1": 59,
-        "B2": 40
+        "B2": 80
       }
     },
     {
@@ -148,12 +148,12 @@
       "titleEn": "Work and interviews",
       "icon": "💼",
       "file": "data/work.json",
-      "count": 177,
+      "count": 217,
       "levels": {
         "A1": 40,
         "A2": 25,
         "B1": 72,
-        "B2": 40
+        "B2": 80
       }
     },
     {
