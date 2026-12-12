@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 5600,
+  "total": 5720,
   "topics": [
     {
       "id": "greetings",
@@ -260,11 +260,11 @@
       "titleEn": "Housing and renting",
       "icon": "🏠",
       "file": "data/housing.json",
-      "count": 192,
+      "count": 232,
       "levels": {
         "A2": 56,
         "A1": 40,
-        "B1": 56,
+        "B1": 96,
         "B2": 40
       }
     },
@@ -274,9 +274,9 @@
       "titleEn": "Email and messages",
       "icon": "📧",
       "file": "data/email.json",
-      "count": 194,
+      "count": 234,
       "levels": {
-        "B1": 58,
+        "B1": 98,
         "B2": 46,
         "A2": 50,
         "A1": 40
@@ -358,10 +358,10 @@
       "titleEn": "Bank and exchange",
       "icon": "💬",
       "file": "data/banking.json",
-      "count": 180,
+      "count": 220,
       "levels": {
         "A2": 48,
-        "B1": 52,
+        "B1": 92,
         "A1": 40,
         "B2": 40
       }

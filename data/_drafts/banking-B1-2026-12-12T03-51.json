@@ -1,0 +1,407 @@
+{
+ "topic": "banking",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "My card was declined at the supermarket.",
+   "ar": "الكارت اترفض في السوبر ماركت.",
+   "ipa": "/maɪ kɑrd wəz dɪˈklaɪnd ət ðə ˈsupərˌmɑrkɪt/",
+   "pron": "declined التشديد على clined.",
+   "grammar": "passive في الماضي.",
+   "usage": "مشكلة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Can I set up a second account for savings?",
+   "ar": "ينفع أفتح حساب تاني للتوفير؟",
+   "ipa": "/kæn aɪ sɛt ʌp ə ˈsɛkənd əˈkaʊnt fər ˈseɪvɪŋz/",
+   "pron": "savings فيها /seɪv/.",
+   "grammar": "Can I set up.",
+   "usage": "في البنك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "The transfer hasn't arrived yet.",
+   "ar": "التحويل لسه موصلش.",
+   "ipa": "/ðə ˈtrænsfɜr ˈhæzənt əˈraɪvd jɛt/",
+   "pron": "transfer التشديد على trans.",
+   "grammar": "present perfect + yet.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Could you check my balance, please?",
+   "ar": "ممكن تشوف رصيدي لو سمحت؟",
+   "ipa": "/kʊd ju tʃɛk maɪ ˈbæləns pliz/",
+   "pron": "balance التشديد على ba.",
+   "grammar": "check + اسم.",
+   "usage": "في البنك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I've forgotten my online banking password.",
+   "ar": "نسيت باسورد البنك أونلاين.",
+   "ipa": "/aɪv fərˈgɑtən maɪ ɑnˈlaɪn ˈbæŋkɪŋ ˈpæswɜrd/",
+   "pron": "forgotten التشديد على got.",
+   "grammar": "present perfect.",
+   "usage": "مشكلة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "There's a charge on my statement I don't recognise.",
+   "ar": "في رسم في الكشف مش عارفه.",
+   "ipa": "/ðɛrz ə tʃɑrdʒ ɑn maɪ ˈsteɪtmənt aɪ doʊnt ˈrɛkəgˌnaɪz/",
+   "pron": "recognise التشديد على cog.",
+   "grammar": "relative clause محذوفة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "When would money sent abroad arrive?",
+   "ar": "الفلوس اللي تتبعت برّه بتوصل إمتى؟",
+   "ipa": "/wɛn wʊd ˈmʌni sɛnt əˈbrɔd əˈraɪv/",
+   "pron": "abroad فيها /brɔd/.",
+   "grammar": "would + مصدر.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I need to update my address with the bank.",
+   "ar": "لازم أحدث عنواني في البنك.",
+   "ipa": "/aɪ nid tə ʌpˈdeɪt maɪ ˈædrɛs wɪð ðə bæŋk/",
+   "pron": "update فيها /deɪt/.",
+   "grammar": "need to + مصدر.",
+   "usage": "إجراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "The machine kept my card and printed nothing.",
+   "ar": "الماكينة خدت الكارت ومطلعتش حاجة.",
+   "ipa": "/ðə məˈʃin kɛpt maɪ kɑrd ənd ˈprɪntɪd ˈnʌθɪŋ/",
+   "pron": "printed فيها /prɪn/.",
+   "grammar": "past simple.",
+   "usage": "مشكلة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Can the rent go out automatically each month?",
+   "ar": "ينفع الإيجار يتخصم أوتوماتيك كل شهر؟",
+   "ipa": "/kæn ðə rɛnt goʊ aʊt ˌɔtəˈmætɪkli itʃ mʌnθ/",
+   "pron": "automatically التشديد على ma.",
+   "grammar": "go out = يتخصم.",
+   "usage": "في البنك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "The app signs me out every few minutes.",
+   "ar": "التطبيق بيطلعني كل كام دقيقة.",
+   "ipa": "/ði æp saɪnz mi aʊt ˈɛvri fju ˈmɪnɪts/",
+   "pron": "signs فيها /saɪnz/.",
+   "grammar": "every few + جمع.",
+   "usage": "مشكلة تقنية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Is there a fee for using another bank's cash machine?",
+   "ar": "في عمولة لو استخدمت ماكينة بنك تاني؟",
+   "ipa": "/ɪz ðɛr ə fi fər ˈyuzɪŋ əˈnʌðər bæŋks kæʃ məˈʃin/",
+   "pron": "fee فيها /fi/.",
+   "grammar": "Is there a fee for.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I've blocked my card because I lost it.",
+   "ar": "وقفت الكارت لأني ضيعته.",
+   "ipa": "/aɪv blɑkt maɪ kɑrd bɪˈkɔz aɪ lɔst ɪt/",
+   "pron": "blocked فيها /blɑkt/.",
+   "grammar": "because + جملة.",
+   "usage": "إجراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "My salary was paid two days late.",
+   "ar": "مرتبي نزل متأخر يومين.",
+   "ipa": "/maɪ ˈsæləri wəz peɪd tu deɪz leɪt/",
+   "pron": "salary التشديد على sa.",
+   "grammar": "passive في الماضي.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "Can I get a statement for last year?",
+   "ar": "ممكن كشف حساب للسنة اللي فاتت؟",
+   "ipa": "/kæn aɪ gɛt ə ˈsteɪtmənt fər læst yɪr/",
+   "pron": "statement التشديد على state.",
+   "grammar": "Can I get.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "The interest rate on this account is very low.",
+   "ar": "فايدة الحساب ده ضعيفة جداً.",
+   "ipa": "/ði ˈɪntrəst reɪt ɑn ðɪs əˈkaʊnt ɪz ˈvɛri loʊ/",
+   "pron": "interest التشديد على in.",
+   "grammar": "be + صفة.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Is there a penalty for settling the loan sooner?",
+   "ar": "في غرامة لو سددت القرض بدري؟",
+   "ipa": "/ɪz ðɛr ə ˈpɛnəlti fər ˈsɛtəlɪŋ ðə loʊn ˈsunər/",
+   "pron": "penalty التشديد على pen.",
+   "grammar": "Is there a + اسم.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "They asked me for proof of address.",
+   "ar": "طلبوا مني إثبات عنوان.",
+   "ipa": "/ðeɪ æskt mi fər pruf əv ˈædrɛs/",
+   "pron": "proof فيها /pruf/.",
+   "grammar": "ask someone for.",
+   "usage": "إجراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "The nearest branch shuts early on Fridays.",
+   "ar": "أقرب فرع بيقفل بدري يوم الجمعة.",
+   "ipa": "/ðə ˈnɪrəst bræntʃ ʃʌts ˈɜrli ɑn ˈfraɪdeɪz/",
+   "pron": "shuts فيها /ʃʌts/.",
+   "grammar": "present simple.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I've set a limit on my card for online payments.",
+   "ar": "حطيت حد للكارت في الدفع الأونلاين.",
+   "ipa": "/aɪv sɛt ə ˈlɪmɪt ɑn maɪ kɑrd fər ɑnˈlaɪn ˈpeɪmənts/",
+   "pron": "limit فيها /lɪm/.",
+   "grammar": "set a limit on.",
+   "usage": "إجراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "My direct debit failed because of insufficient funds.",
+   "ar": "الخصم المباشر اترفض لأن الرصيد مش كفاية.",
+   "ipa": "/maɪ dəˈrɛkt ˈdɛbɪt feɪld bɪˈkɔz əv ˌɪnsəˈfɪʃənt fʌndz/",
+   "pron": "insufficient التشديد على fi.",
+   "grammar": "because of + اسم.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Could you explain these two charges?",
+   "ar": "ممكن تشرحلي الرسمين دول؟",
+   "ipa": "/kʊd ju ɪkˈspleɪn ðiz tu ˈtʃɑrdʒɪz/",
+   "pron": "charges فيها /tʃɑrdʒ/.",
+   "grammar": "explain + اسم.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Please arrange to shut this account.",
+   "ar": "لو سمحت رتبوا إغلاق الحساب ده.",
+   "ipa": "/pliz əˈreɪndʒ tə ʃʌt ðɪs əˈkaʊnt/",
+   "pron": "arrange فيها /reɪndʒ/.",
+   "grammar": "arrange to + مصدر.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "The exchange rate wasn't what they quoted.",
+   "ar": "سعر الصرف مكانش زي اللي قالوه.",
+   "ipa": "/ði ɪksˈtʃeɪndʒ reɪt ˈwɑzənt wʌt ðeɪ kwoʊtɪd/",
+   "pron": "quoted فيها /kwoʊt/.",
+   "grammar": "wasn't what + جملة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I've applied for a new card.",
+   "ar": "قدمت على كارت جديد.",
+   "ipa": "/aɪv əˈplaɪd fər ə nu kɑrd/",
+   "pron": "applied فيها /plaɪd/.",
+   "grammar": "apply for + اسم.",
+   "usage": "إجراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "How do I activate the card?",
+   "ar": "أفعل الكارت إزاي؟",
+   "ipa": "/haʊ du aɪ ˈæktəˌveɪt ðə kɑrd/",
+   "pron": "activate التشديد على ac.",
+   "grammar": "How do I + مصدر.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "The bank's phone line is always busy.",
+   "ar": "خط البنك مشغول على طول.",
+   "ipa": "/ðə bæŋks foʊn laɪn ɪz ˈɔlweɪz ˈbɪzi/",
+   "pron": "busy فيها /bɪz/.",
+   "grammar": "be + صفة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I'd rather do it in the branch than online.",
+   "ar": "أفضل أعملها في الفرع عن الأونلاين.",
+   "ipa": "/aɪd ˈræðər du ɪt ɪn ðə bræntʃ ðæn ɑnˈlaɪn/",
+   "pron": "branch فيها /bræntʃ/.",
+   "grammar": "rather ... than.",
+   "usage": "اختيار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "My statement shows a payment I didn't make.",
+   "ar": "الكشف فيه دفعة أنا معملهاش.",
+   "ipa": "/maɪ ˈsteɪtmənt ʃoʊz ə ˈpeɪmənt aɪ ˈdɪdənt meɪk/",
+   "pron": "payment فيها /peɪ/.",
+   "grammar": "relative clause.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "They refunded the fee after I complained.",
+   "ar": "رجعلوا العمولة بعد ما اشتكيت.",
+   "ipa": "/ðeɪ rɪˈfʌndɪd ðə fi ˈæftər aɪ kəmˈpleɪnd/",
+   "pron": "refunded التشديد على fun.",
+   "grammar": "after + جملة.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Can I have a second card for my wife?",
+   "ar": "ممكن كارت تاني لمراتي؟",
+   "ipa": "/kæn aɪ hæv ə ˈsɛkənd kɑrd fər maɪ waɪf/",
+   "pron": "wife فيها /waɪf/.",
+   "grammar": "Can I have.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "The loan was approved in three days.",
+   "ar": "القرض اتوافق عليه في تلات أيام.",
+   "ipa": "/ðə loʊn wəz əˈpruvd ɪn θri deɪz/",
+   "pron": "approved فيها /pruvd/.",
+   "grammar": "passive في الماضي.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "I've moved some money into savings.",
+   "ar": "حولت شوية فلوس للتوفير.",
+   "ipa": "/aɪv muvd sʌm ˈmʌni ˈɪntu ˈseɪvɪŋz/",
+   "pron": "savings فيها /seɪv/.",
+   "grammar": "present perfect.",
+   "usage": "إجراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Is there a minimum balance for this account?",
+   "ar": "في حد أدنى للرصيد في الحساب ده؟",
+   "ipa": "/ɪz ðɛr ə ˈmɪnəməm ˈbæləns fər ðɪs əˈkaʊnt/",
+   "pron": "minimum التشديد على min.",
+   "grammar": "Is there a.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "The cash machine was out of order.",
+   "ar": "الماكينة كانت باظت.",
+   "ipa": "/ðə kæʃ məˈʃin wəz aʊt əv ˈɔrdər/",
+   "pron": "order فيها /ɔr/.",
+   "grammar": "out of order.",
+   "usage": "مشكلة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I need a bank letter for my visa.",
+   "ar": "محتاج خطاب من البنك للفيزا.",
+   "ipa": "/aɪ nid ə bæŋk ˈlɛtər fər maɪ ˈvizə/",
+   "pron": "letter فيها l.",
+   "grammar": "need + اسم.",
+   "usage": "إجراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Nobody told me the account had been blocked.",
+   "ar": "محدش قالي إن الحساب اتحظر.",
+   "ipa": "/ˈnoʊbɑdi toʊld mi ði əˈkaʊnt hæd bɪn blɑkt/",
+   "pron": "blocked فيها /blɑkt/.",
+   "grammar": "past perfect passive.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "They changed the terms without telling me.",
+   "ar": "غيروا الشروط من غير ما يقولولي.",
+   "ipa": "/ðeɪ tʃeɪndʒd ðə tɜrmz wɪˈðaʊt ˈtɛlɪŋ mi/",
+   "pron": "terms فيها /tɜrmz/.",
+   "grammar": "without + فعل + ing.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "I'd like to know the charges before I transfer.",
+   "ar": "عايز أعرف العمولات قبل ما أحول.",
+   "ipa": "/aɪd laɪk tə noʊ ðə ˈtʃɑrdʒɪz bɪˈfɔr aɪ ˈtrænsfɜr/",
+   "pron": "charges فيها /tʃɑrdʒ/.",
+   "grammar": "before + جملة.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "The payment went through twice.",
+   "ar": "الدفعة اتنفذت مرتين.",
+   "ipa": "/ðə ˈpeɪmənt wɛnt θru twaɪs/",
+   "pron": "through فيها /θru/.",
+   "grammar": "past simple.",
+   "usage": "شكوى.",
+   "level": "B1"
+  }
+ ]
+}

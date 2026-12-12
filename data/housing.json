@@ -1922,6 +1922,406 @@
       "grammar": "thank for + فعل + ing.",
       "usage": "بعد النقل.",
       "level": "B2"
+    },
+    {
+      "id": "housing-193",
+      "en": "The landlord wants two months' deposit.",
+      "ar": "صاحب البيت عايز تأمين شهرين.",
+      "ipa": "/ðə ˈlændlɔrd wɑnts tu mʌnθs dɪˈpɑzɪt/",
+      "pron": "landlord التشديد على land.",
+      "grammar": "want + اسم.",
+      "usage": "إيجار.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-194",
+      "en": "We're moving out at the end of June.",
+      "ar": "هنطلع من الشقة آخر يونيو.",
+      "ipa": "/wɪr ˈmuvɪŋ aʊt ət ði ɛnd əv dʒun/",
+      "pron": "moving فيها /muv/.",
+      "grammar": "present continuous للمستقبل.",
+      "usage": "نقل.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-195",
+      "en": "The boiler broke down again last night.",
+      "ar": "السخان باظ تاني إمبارح بالليل.",
+      "ipa": "/ðə ˈbɔɪlər broʊk daʊn əˈgɛn læst naɪt/",
+      "pron": "boiler التشديد على boil.",
+      "grammar": "break down.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-196",
+      "en": "I've asked the landlord to fix the tap.",
+      "ar": "طلبت من صاحب البيت يصلح الحنفية.",
+      "ipa": "/aɪv æskt ðə ˈlændlɔrd tə fɪks ðə tæp/",
+      "pron": "tap فيها /tæp/.",
+      "grammar": "ask someone to.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-197",
+      "en": "There's a garage under the building.",
+      "ar": "في جراج تحت العمارة.",
+      "ipa": "/ðɛrz ə gəˈrɑʒ ˈʌndər ðə ˈbɪldɪŋ/",
+      "pron": "garage التشديد على ra.",
+      "grammar": "There's a.",
+      "usage": "وصف.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-198",
+      "en": "Our lease runs for another eight months.",
+      "ar": "عقد الإيجار بتاعنا فاضل فيه تمانية شهور.",
+      "ipa": "/aʊər lis rʌnz fər əˈnʌðər eɪt mʌnθs/",
+      "pron": "lease فيها /lis/.",
+      "grammar": "present simple.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-199",
+      "en": "The people upstairs argue most evenings.",
+      "ar": "اللي فوق بيتخانقوا أغلب الليالي.",
+      "ipa": "/ðə ˈpipəl ʌpˈstɛrz ˈɑrgyu moʊst ˈivnɪŋz/",
+      "pron": "argue فيها /ɑr/.",
+      "grammar": "present simple.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-200",
+      "en": "I pay the electricity separately.",
+      "ar": "بدفع الكهربا لوحدها.",
+      "ipa": "/aɪ peɪ ði ɪlɛkˈtrɪsəti ˈsɛpərətli/",
+      "pron": "electricity التشديد على tric.",
+      "grammar": "pay + اسم.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-201",
+      "en": "There's damp on the bedroom wall.",
+      "ar": "في رطوبة في حيطة الأوضة.",
+      "ipa": "/ðɛrz dæmp ɑn ðə ˈbɛdrum wɔl/",
+      "pron": "damp فيها /dæmp/.",
+      "grammar": "There's + اسم.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-202",
+      "en": "We share the kitchen with two other flats.",
+      "ar": "بنتشارك المطبخ مع شقتين تانيين.",
+      "ipa": "/wi ʃɛr ðə ˈkɪtʃən wɪð tu ˈʌðər flæts/",
+      "pron": "share فيها /ʃɛr/.",
+      "grammar": "share + مع.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-203",
+      "en": "The rent goes up every year in January.",
+      "ar": "الإيجار بيزيد كل سنة في يناير.",
+      "ipa": "/ðə rɛnt goʊz ʌp ˈɛvri yɪr ɪn ˈdʒænyuˌɛri/",
+      "pron": "rent فيها /rɛnt/.",
+      "grammar": "go up.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-204",
+      "en": "Could we have a copy of the contract?",
+      "ar": "ممكن ناخد نسخة من العقد؟",
+      "ipa": "/kʊd wi hæv ə ˈkɑpi əv ðə ˈkɑntrækt/",
+      "pron": "contract التشديد على con.",
+      "grammar": "a copy of.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-205",
+      "en": "The lift has been broken for a week.",
+      "ar": "الأسانسير باظ من أسبوع.",
+      "ipa": "/ðə lɪft hæz bɪn ˈbroʊkən fər ə wik/",
+      "pron": "broken فيها /broʊk/.",
+      "grammar": "present perfect.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-206",
+      "en": "I'd rather rent furnished than buy everything.",
+      "ar": "أفضل أأجر مفروش عن أشتري كل حاجة.",
+      "ipa": "/aɪd ˈræðər rɛnt ˈfɜrnɪʃt ðæn baɪ ˈɛvriθɪŋ/",
+      "pron": "furnished التشديد على fur.",
+      "grammar": "rather ... than.",
+      "usage": "اختيار.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-207",
+      "en": "The window in the bathroom doesn't close.",
+      "ar": "شباك الحمام مش بيقفل.",
+      "ipa": "/ðə ˈwɪndoʊ ɪn ðə ˈbæθrum ˈdʌzənt kloʊz/",
+      "pron": "close فيها /kloʊz/.",
+      "grammar": "doesn't + مصدر.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-208",
+      "en": "We're looking for somewhere closer to the metro.",
+      "ar": "بندور على حاجة أقرب للمترو.",
+      "ipa": "/wɪr ˈlʊkɪŋ fər ˈsʌmwɛr ˈkloʊsər tə ðə ˈmɛtroʊ/",
+      "pron": "closer فيها /kloʊs/.",
+      "grammar": "comparative + to.",
+      "usage": "بحث.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-209",
+      "en": "They asked for three references.",
+      "ar": "طلبوا تلات توصيات.",
+      "ipa": "/ðeɪ æskt fər θri ˈrɛfərənsɪz/",
+      "pron": "references التشديد على ref.",
+      "grammar": "ask for + اسم.",
+      "usage": "إيجار.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-210",
+      "en": "The shower dribbles rather than sprays.",
+      "ar": "الدش بينقط مش بيرش.",
+      "ipa": "/ðə ˈʃaʊər ˈdrɪbəlz ˈræðər ðæn spreɪz/",
+      "pron": "dribbles فيها /drɪb/.",
+      "grammar": "rather than.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-211",
+      "en": "I've reported the leak to the building manager.",
+      "ar": "بلغت مدير العمارة عن التسريب.",
+      "ipa": "/aɪv rɪˈpɔrtɪd ðə lik tə ðə ˈbɪldɪŋ ˈmænɪdʒər/",
+      "pron": "leak فيها /lik/.",
+      "grammar": "report + to.",
+      "usage": "إجراء.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-212",
+      "en": "Our deposit was returned in full.",
+      "ar": "التأمين رجع لنا كامل.",
+      "ipa": "/aʊər dɪˈpɑzɪt wəz rɪˈtɜrnd ɪn fʊl/",
+      "pron": "returned التشديد على turned.",
+      "grammar": "passive في الماضي.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-213",
+      "en": "The kitchen is small but well equipped.",
+      "ar": "المطبخ صغير بس مجهز كويس.",
+      "ipa": "/ðə ˈkɪtʃən ɪz smɔl bʌt wɛl ɪˈkwɪpt/",
+      "pron": "equipped فيها /kwɪpt/.",
+      "grammar": "but + تعارض.",
+      "usage": "وصف.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-214",
+      "en": "Is the building quiet during the week?",
+      "ar": "العمارة هادية في أيام الأسبوع؟",
+      "ipa": "/ɪz ðə ˈbɪldɪŋ ˈkwaɪət ˈdʊrɪŋ ðə wik/",
+      "pron": "quiet فيها /kwaɪ/.",
+      "grammar": "Is + اسم + صفة.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-215",
+      "en": "We had to pay for the repairs ourselves.",
+      "ar": "اضطرينا ندفع التصليحات من جيبنا.",
+      "ipa": "/wi hæd tə peɪ fər ðə rɪˈpɛrz aʊərˈsɛlvz/",
+      "pron": "repairs فيها /rɪˈpɛr/.",
+      "grammar": "have to + مصدر.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-216",
+      "en": "The owner lives on the ground floor.",
+      "ar": "المالك ساكن في الدور الأرضي.",
+      "ipa": "/ði ˈoʊnər lɪvz ɑn ðə graʊnd flɔr/",
+      "pron": "owner فيها /oʊ/.",
+      "grammar": "present simple.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-217",
+      "en": "There's no heating in the second bedroom.",
+      "ar": "مفيش تدفئة في الأوضة التانية.",
+      "ipa": "/ðɛrz noʊ ˈhitɪŋ ɪn ðə ˈsɛkənd ˈbɛdrum/",
+      "pron": "heating فيها /hit/.",
+      "grammar": "There's no + اسم.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-218",
+      "en": "I've signed the tenancy agreement.",
+      "ar": "مضيت عقد الإيجار.",
+      "ipa": "/aɪv saɪnd ðə ˈtɛnənsi əˈgrimənt/",
+      "pron": "tenancy التشديد على te.",
+      "grammar": "present perfect.",
+      "usage": "إيجار.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-219",
+      "en": "They want the first month in advance.",
+      "ar": "عايزين أول شهر مقدم.",
+      "ipa": "/ðeɪ wɑnt ðə fɜrst mʌnθ ɪn ədˈvæns/",
+      "pron": "advance التشديد على vance.",
+      "grammar": "in advance.",
+      "usage": "إيجار.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-220",
+      "en": "The bins are collected on Tuesdays.",
+      "ar": "بيشيلوا الزبالة يوم التلات.",
+      "ipa": "/ðə bɪnz ɑr kəˈlɛktɪd ɑn ˈtuzdeɪz/",
+      "pron": "bins فيها /bɪnz/.",
+      "grammar": "passive في الحاضر.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-221",
+      "en": "Our flat faces the street, so it's noisy.",
+      "ar": "شقتنا على الشارع، فدوشة.",
+      "ipa": "/aʊər flæt ˈfeɪsɪz ðə strit soʊ ɪts ˈnɔɪzi/",
+      "pron": "faces فيها /feɪs/.",
+      "grammar": "so + نتيجة.",
+      "usage": "وصف.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-222",
+      "en": "Can we repaint the walls?",
+      "ar": "ينفع ندهن الحيطة؟",
+      "ipa": "/kæn wi riˈpeɪnt ðə wɔlz/",
+      "pron": "repaint التشديد على paint.",
+      "grammar": "Can we + مصدر.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-223",
+      "en": "The agency charges a fee for viewings.",
+      "ar": "المكتب بياخد عمولة على المعاينة.",
+      "ipa": "/ði ˈeɪdʒənsi ˈtʃɑrdʒɪz ə fi fər ˈvyuɪŋz/",
+      "pron": "agency التشديد على a.",
+      "grammar": "charge for + اسم.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-224",
+      "en": "I've arranged to view the flat on Saturday.",
+      "ar": "ظبطت معاد أعاين الشقة السبت.",
+      "ipa": "/aɪv əˈreɪndʒd tə vyu ðə flæt ɑn ˈsætərdeɪ/",
+      "pron": "arranged فيها /reɪndʒd/.",
+      "grammar": "arrange to + مصدر.",
+      "usage": "بحث.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-225",
+      "en": "The roof leaked during the storm.",
+      "ar": "السطح سرب أثناء العاصفة.",
+      "ipa": "/ðə ruf likt ˈdʊrɪŋ ðə stɔrm/",
+      "pron": "roof فيها /ruf/.",
+      "grammar": "past simple.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-226",
+      "en": "We're allowed to keep a cat.",
+      "ar": "مسموحلنا نربي قطة.",
+      "ipa": "/wɪr əˈlaʊd tə kip ə kæt/",
+      "pron": "allowed فيها /laʊd/.",
+      "grammar": "be allowed to.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-227",
+      "en": "The meter reading was wrong last month.",
+      "ar": "قراية العداد كانت غلط الشهر اللي فات.",
+      "ipa": "/ðə ˈmitər ˈridɪŋ wəz rɔŋ læst mʌnθ/",
+      "pron": "meter فيها /mi/.",
+      "grammar": "was + صفة.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-228",
+      "en": "He gave us one month's notice to leave.",
+      "ar": "هو أدانا شهر إننا نطلع.",
+      "ipa": "/hi geɪv ʌs wʌn mʌnθs ˈnoʊtɪs tə liv/",
+      "pron": "notice فيها /noʊ/.",
+      "grammar": "give + مفعولين.",
+      "usage": "إيجار.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-229",
+      "en": "I'd like to extend the lease by a year.",
+      "ar": "عايز أمدد الإيجار سنة.",
+      "ipa": "/aɪd laɪk tə ɪkˈstɛnd ðə lis baɪ ə yɪr/",
+      "pron": "extend التشديد على tend.",
+      "grammar": "extend + by.",
+      "usage": "إيجار.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-230",
+      "en": "The building has a shared roof terrace.",
+      "ar": "العمارة فيها سطح مشترك.",
+      "ipa": "/ðə ˈbɪldɪŋ hæz ə ʃɛrd ruf ˈtɛrəs/",
+      "pron": "terrace التشديد على ter.",
+      "grammar": "have + اسم.",
+      "usage": "وصف.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-231",
+      "en": "There's a problem with the front door lock.",
+      "ar": "في مشكلة في كالون الباب.",
+      "ipa": "/ðɛrz ə ˈprɑbləm wɪð ðə frʌnt dɔr lɑk/",
+      "pron": "lock فيها /lɑk/.",
+      "grammar": "There's a problem with.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "housing-232",
+      "en": "We split the bills equally between us.",
+      "ar": "بنقسم الفواتير بالتساوي بينّا.",
+      "ipa": "/wi splɪt ðə bɪlz ˈikwəli bɪˈtwin ʌs/",
+      "pron": "equally فيها /ik/.",
+      "grammar": "split + بالتساوي.",
+      "usage": "معلومة.",
+      "level": "B1"
     }
   ]
 }

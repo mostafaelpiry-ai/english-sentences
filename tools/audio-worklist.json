@@ -19615,6 +19615,206 @@
   "text": "Thanks for being so helpful during the move."
  },
  {
+  "id": "housing-193",
+  "topic": "housing",
+  "text": "The landlord wants two months' deposit."
+ },
+ {
+  "id": "housing-194",
+  "topic": "housing",
+  "text": "We're moving out at the end of June."
+ },
+ {
+  "id": "housing-195",
+  "topic": "housing",
+  "text": "The boiler broke down again last night."
+ },
+ {
+  "id": "housing-196",
+  "topic": "housing",
+  "text": "I've asked the landlord to fix the tap."
+ },
+ {
+  "id": "housing-197",
+  "topic": "housing",
+  "text": "There's a garage under the building."
+ },
+ {
+  "id": "housing-198",
+  "topic": "housing",
+  "text": "Our lease runs for another eight months."
+ },
+ {
+  "id": "housing-199",
+  "topic": "housing",
+  "text": "The people upstairs argue most evenings."
+ },
+ {
+  "id": "housing-200",
+  "topic": "housing",
+  "text": "I pay the electricity separately."
+ },
+ {
+  "id": "housing-201",
+  "topic": "housing",
+  "text": "There's damp on the bedroom wall."
+ },
+ {
+  "id": "housing-202",
+  "topic": "housing",
+  "text": "We share the kitchen with two other flats."
+ },
+ {
+  "id": "housing-203",
+  "topic": "housing",
+  "text": "The rent goes up every year in January."
+ },
+ {
+  "id": "housing-204",
+  "topic": "housing",
+  "text": "Could we have a copy of the contract?"
+ },
+ {
+  "id": "housing-205",
+  "topic": "housing",
+  "text": "The lift has been broken for a week."
+ },
+ {
+  "id": "housing-206",
+  "topic": "housing",
+  "text": "I'd rather rent furnished than buy everything."
+ },
+ {
+  "id": "housing-207",
+  "topic": "housing",
+  "text": "The window in the bathroom doesn't close."
+ },
+ {
+  "id": "housing-208",
+  "topic": "housing",
+  "text": "We're looking for somewhere closer to the metro."
+ },
+ {
+  "id": "housing-209",
+  "topic": "housing",
+  "text": "They asked for three references."
+ },
+ {
+  "id": "housing-210",
+  "topic": "housing",
+  "text": "The shower dribbles rather than sprays."
+ },
+ {
+  "id": "housing-211",
+  "topic": "housing",
+  "text": "I've reported the leak to the building manager."
+ },
+ {
+  "id": "housing-212",
+  "topic": "housing",
+  "text": "Our deposit was returned in full."
+ },
+ {
+  "id": "housing-213",
+  "topic": "housing",
+  "text": "The kitchen is small but well equipped."
+ },
+ {
+  "id": "housing-214",
+  "topic": "housing",
+  "text": "Is the building quiet during the week?"
+ },
+ {
+  "id": "housing-215",
+  "topic": "housing",
+  "text": "We had to pay for the repairs ourselves."
+ },
+ {
+  "id": "housing-216",
+  "topic": "housing",
+  "text": "The owner lives on the ground floor."
+ },
+ {
+  "id": "housing-217",
+  "topic": "housing",
+  "text": "There's no heating in the second bedroom."
+ },
+ {
+  "id": "housing-218",
+  "topic": "housing",
+  "text": "I've signed the tenancy agreement."
+ },
+ {
+  "id": "housing-219",
+  "topic": "housing",
+  "text": "They want the first month in advance."
+ },
+ {
+  "id": "housing-220",
+  "topic": "housing",
+  "text": "The bins are collected on Tuesdays."
+ },
+ {
+  "id": "housing-221",
+  "topic": "housing",
+  "text": "Our flat faces the street, so it's noisy."
+ },
+ {
+  "id": "housing-222",
+  "topic": "housing",
+  "text": "Can we repaint the walls?"
+ },
+ {
+  "id": "housing-223",
+  "topic": "housing",
+  "text": "The agency charges a fee for viewings."
+ },
+ {
+  "id": "housing-224",
+  "topic": "housing",
+  "text": "I've arranged to view the flat on Saturday."
+ },
+ {
+  "id": "housing-225",
+  "topic": "housing",
+  "text": "The roof leaked during the storm."
+ },
+ {
+  "id": "housing-226",
+  "topic": "housing",
+  "text": "We're allowed to keep a cat."
+ },
+ {
+  "id": "housing-227",
+  "topic": "housing",
+  "text": "The meter reading was wrong last month."
+ },
+ {
+  "id": "housing-228",
+  "topic": "housing",
+  "text": "He gave us one month's notice to leave."
+ },
+ {
+  "id": "housing-229",
+  "topic": "housing",
+  "text": "I'd like to extend the lease by a year."
+ },
+ {
+  "id": "housing-230",
+  "topic": "housing",
+  "text": "The building has a shared roof terrace."
+ },
+ {
+  "id": "housing-231",
+  "topic": "housing",
+  "text": "There's a problem with the front door lock."
+ },
+ {
+  "id": "housing-232",
+  "topic": "housing",
+  "text": "We split the bills equally between us."
+ },
+ {
   "id": "email-001",
   "topic": "email",
   "text": "I am writing about the invoice you sent last week."
@@ -20583,6 +20783,206 @@
   "id": "email-194",
   "topic": "email",
   "text": "All the best, and thank you again."
+ },
+ {
+  "id": "email-195",
+  "topic": "email",
+  "text": "I've attached the invoice to this email."
+ },
+ {
+  "id": "email-196",
+  "topic": "email",
+  "text": "Sorry for the late reply; I was away last week."
+ },
+ {
+  "id": "email-197",
+  "topic": "email",
+  "text": "The report is in the file below."
+ },
+ {
+  "id": "email-198",
+  "topic": "email",
+  "text": "Could you tell me when the parcel is due?"
+ },
+ {
+  "id": "email-199",
+  "topic": "email",
+  "text": "Could you forward that to the finance team?"
+ },
+ {
+  "id": "email-200",
+  "topic": "email",
+  "text": "I've copied my manager in."
+ },
+ {
+  "id": "email-201",
+  "topic": "email",
+  "text": "Shout if there's anything missing."
+ },
+ {
+  "id": "email-202",
+  "topic": "email",
+  "text": "I'll follow up next week if I don't hear back."
+ },
+ {
+  "id": "email-203",
+  "topic": "email",
+  "text": "I couldn't open the file you sent."
+ },
+ {
+  "id": "email-204",
+  "topic": "email",
+  "text": "I think you forgot to attach the file."
+ },
+ {
+  "id": "email-205",
+  "topic": "email",
+  "text": "Thanks for getting back to me so quickly."
+ },
+ {
+  "id": "email-206",
+  "topic": "email",
+  "text": "Please reply by Friday if possible."
+ },
+ {
+  "id": "email-207",
+  "topic": "email",
+  "text": "I've replied to the wrong thread by mistake."
+ },
+ {
+  "id": "email-208",
+  "topic": "email",
+  "text": "Your message ended up in junk."
+ },
+ {
+  "id": "email-209",
+  "topic": "email",
+  "text": "Could you resend it to my other address?"
+ },
+ {
+  "id": "email-210",
+  "topic": "email",
+  "text": "I'm copying the client so they're in the loop."
+ },
+ {
+  "id": "email-211",
+  "topic": "email",
+  "text": "Let's move this conversation to a call."
+ },
+ {
+  "id": "email-212",
+  "topic": "email",
+  "text": "I changed the subject so we can search for it."
+ },
+ {
+  "id": "email-213",
+  "topic": "email",
+  "text": "Could you keep this off the group thread?"
+ },
+ {
+  "id": "email-214",
+  "topic": "email",
+  "text": "I've saved the draft but not sent it."
+ },
+ {
+  "id": "email-215",
+  "topic": "email",
+  "text": "Her email address has changed."
+ },
+ {
+  "id": "email-216",
+  "topic": "email",
+  "text": "The message bounced back twice."
+ },
+ {
+  "id": "email-217",
+  "topic": "email",
+  "text": "I'll send the details in a separate email."
+ },
+ {
+  "id": "email-218",
+  "topic": "email",
+  "text": "Kindly confirm receipt of this message."
+ },
+ {
+  "id": "email-219",
+  "topic": "email",
+  "text": "I've unsubscribed from their newsletter."
+ },
+ {
+  "id": "email-220",
+  "topic": "email",
+  "text": "There's a typo in the second paragraph."
+ },
+ {
+  "id": "email-221",
+  "topic": "email",
+  "text": "I've added you to the group thread."
+ },
+ {
+  "id": "email-222",
+  "topic": "email",
+  "text": "The attachment is over the size limit."
+ },
+ {
+  "id": "email-223",
+  "topic": "email",
+  "text": "I'll put the link in the chat instead."
+ },
+ {
+  "id": "email-224",
+  "topic": "email",
+  "text": "Thanks for the reminder."
+ },
+ {
+  "id": "email-225",
+  "topic": "email",
+  "text": "I've flagged your message to reply later."
+ },
+ {
+  "id": "email-226",
+  "topic": "email",
+  "text": "Please use the new template from now on."
+ },
+ {
+  "id": "email-227",
+  "topic": "email",
+  "text": "I've sent it to your work address."
+ },
+ {
+  "id": "email-228",
+  "topic": "email",
+  "text": "The deadline in the email is wrong."
+ },
+ {
+  "id": "email-229",
+  "topic": "email",
+  "text": "Could you confirm the meeting time?"
+ },
+ {
+  "id": "email-230",
+  "topic": "email",
+  "text": "I've deleted the old thread by accident."
+ },
+ {
+  "id": "email-231",
+  "topic": "email",
+  "text": "She's out of office until Monday."
+ },
+ {
+  "id": "email-232",
+  "topic": "email",
+  "text": "I'll forward the whole chain to you."
+ },
+ {
+  "id": "email-233",
+  "topic": "email",
+  "text": "Please keep the reply short and clear."
+ },
+ {
+  "id": "email-234",
+  "topic": "email",
+  "text": "I've signed off with my full name as they asked."
  },
  {
   "id": "social-001",
@@ -26878,6 +27278,206 @@
   "id": "banking-180",
   "topic": "banking",
   "text": "Thanks, that answers everything I needed."
+ },
+ {
+  "id": "banking-181",
+  "topic": "banking",
+  "text": "My card was declined at the supermarket."
+ },
+ {
+  "id": "banking-182",
+  "topic": "banking",
+  "text": "Can I set up a second account for savings?"
+ },
+ {
+  "id": "banking-183",
+  "topic": "banking",
+  "text": "The transfer hasn't arrived yet."
+ },
+ {
+  "id": "banking-184",
+  "topic": "banking",
+  "text": "Could you check my balance, please?"
+ },
+ {
+  "id": "banking-185",
+  "topic": "banking",
+  "text": "I've forgotten my online banking password."
+ },
+ {
+  "id": "banking-186",
+  "topic": "banking",
+  "text": "There's a charge on my statement I don't recognise."
+ },
+ {
+  "id": "banking-187",
+  "topic": "banking",
+  "text": "When would money sent abroad arrive?"
+ },
+ {
+  "id": "banking-188",
+  "topic": "banking",
+  "text": "I need to update my address with the bank."
+ },
+ {
+  "id": "banking-189",
+  "topic": "banking",
+  "text": "The machine kept my card and printed nothing."
+ },
+ {
+  "id": "banking-190",
+  "topic": "banking",
+  "text": "Can the rent go out automatically each month?"
+ },
+ {
+  "id": "banking-191",
+  "topic": "banking",
+  "text": "The app signs me out every few minutes."
+ },
+ {
+  "id": "banking-192",
+  "topic": "banking",
+  "text": "Is there a fee for using another bank's cash machine?"
+ },
+ {
+  "id": "banking-193",
+  "topic": "banking",
+  "text": "I've blocked my card because I lost it."
+ },
+ {
+  "id": "banking-194",
+  "topic": "banking",
+  "text": "My salary was paid two days late."
+ },
+ {
+  "id": "banking-195",
+  "topic": "banking",
+  "text": "Can I get a statement for last year?"
+ },
+ {
+  "id": "banking-196",
+  "topic": "banking",
+  "text": "The interest rate on this account is very low."
+ },
+ {
+  "id": "banking-197",
+  "topic": "banking",
+  "text": "Is there a penalty for settling the loan sooner?"
+ },
+ {
+  "id": "banking-198",
+  "topic": "banking",
+  "text": "They asked me for proof of address."
+ },
+ {
+  "id": "banking-199",
+  "topic": "banking",
+  "text": "The nearest branch shuts early on Fridays."
+ },
+ {
+  "id": "banking-200",
+  "topic": "banking",
+  "text": "I've set a limit on my card for online payments."
+ },
+ {
+  "id": "banking-201",
+  "topic": "banking",
+  "text": "My direct debit failed because of insufficient funds."
+ },
+ {
+  "id": "banking-202",
+  "topic": "banking",
+  "text": "Could you explain these two charges?"
+ },
+ {
+  "id": "banking-203",
+  "topic": "banking",
+  "text": "Please arrange to shut this account."
+ },
+ {
+  "id": "banking-204",
+  "topic": "banking",
+  "text": "The exchange rate wasn't what they quoted."
+ },
+ {
+  "id": "banking-205",
+  "topic": "banking",
+  "text": "I've applied for a new card."
+ },
+ {
+  "id": "banking-206",
+  "topic": "banking",
+  "text": "How do I activate the card?"
+ },
+ {
+  "id": "banking-207",
+  "topic": "banking",
+  "text": "The bank's phone line is always busy."
+ },
+ {
+  "id": "banking-208",
+  "topic": "banking",
+  "text": "I'd rather do it in the branch than online."
+ },
+ {
+  "id": "banking-209",
+  "topic": "banking",
+  "text": "My statement shows a payment I didn't make."
+ },
+ {
+  "id": "banking-210",
+  "topic": "banking",
+  "text": "They refunded the fee after I complained."
+ },
+ {
+  "id": "banking-211",
+  "topic": "banking",
+  "text": "Can I have a second card for my wife?"
+ },
+ {
+  "id": "banking-212",
+  "topic": "banking",
+  "text": "The loan was approved in three days."
+ },
+ {
+  "id": "banking-213",
+  "topic": "banking",
+  "text": "I've moved some money into savings."
+ },
+ {
+  "id": "banking-214",
+  "topic": "banking",
+  "text": "Is there a minimum balance for this account?"
+ },
+ {
+  "id": "banking-215",
+  "topic": "banking",
+  "text": "The cash machine was out of order."
+ },
+ {
+  "id": "banking-216",
+  "topic": "banking",
+  "text": "I need a bank letter for my visa."
+ },
+ {
+  "id": "banking-217",
+  "topic": "banking",
+  "text": "Nobody told me the account had been blocked."
+ },
+ {
+  "id": "banking-218",
+  "topic": "banking",
+  "text": "They changed the terms without telling me."
+ },
+ {
+  "id": "banking-219",
+  "topic": "banking",
+  "text": "I'd like to know the charges before I transfer."
+ },
+ {
+  "id": "banking-220",
+  "topic": "banking",
+  "text": "The payment went through twice."
  },
  {
   "id": "market-001",
