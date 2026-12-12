@@ -1652,6 +1652,406 @@
       "grammar": "if + present perfect.",
       "usage": "متابعة.",
       "level": "B2"
+    },
+    {
+      "id": "doctor-166",
+      "en": "I have a sore throat and a headache.",
+      "ar": "عندي التهاب في الزور وصداع.",
+      "ipa": "/aɪ hæv ə sɔr θroʊt ənd ə ˈhɛdeɪk/",
+      "pron": "throat فيها /θroʊt/.",
+      "grammar": "have + مرض.",
+      "usage": "عند الدكتور.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-167",
+      "en": "My stomach feels heavy after meals.",
+      "ar": "معدتي بتتقل بعد الأكل.",
+      "ipa": "/maɪ ˈstʌmək filz ˈhɛvi ˈæftər milz/",
+      "pron": "heavy فيها /hɛv/.",
+      "grammar": "feel + صفة.",
+      "usage": "شكوى.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-168",
+      "en": "I've had this cough for a week.",
+      "ar": "عندي الكحة دي من أسبوع.",
+      "ipa": "/aɪv hæd ðɪs kɔf fər ə wik/",
+      "pron": "cough فيها /kɔf/.",
+      "grammar": "present perfect + for.",
+      "usage": "عند الدكتور.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-169",
+      "en": "Can I make an appointment for tomorrow?",
+      "ar": "ينفع أحجز ميعاد بكرة؟",
+      "ipa": "/kæn aɪ meɪk ən əˈpɔɪntmənt fər təˈmɑroʊ/",
+      "pron": "appointment التشديد على poin.",
+      "grammar": "Can I + مصدر.",
+      "usage": "في العيادة.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-170",
+      "en": "Penicillin gives me a rash.",
+      "ar": "البنسلين بيعمللي طفح.",
+      "ipa": "/ˌpɛnəˈsɪlɪn gɪvz mi ə ræʃ/",
+      "pron": "gives فيها /gɪvz/.",
+      "grammar": "give + مفعولين.",
+      "usage": "مهم للدكتور.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-171",
+      "en": "Do I take it with food?",
+      "ar": "آخده مع الأكل؟",
+      "ipa": "/du aɪ teɪk ɪt wɪð fud/",
+      "pron": "with فيها /wɪð/.",
+      "grammar": "Do I + مصدر.",
+      "usage": "سؤال عن الدوا.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-172",
+      "en": "I keep feeling light-headed in the morning.",
+      "ar": "بحس بدوخة الصبح على طول.",
+      "ipa": "/aɪ kip ˈfilɪŋ ˈlaɪtˌhɛdɪd ɪn ðə ˈmɔrnɪŋ/",
+      "pron": "light-headed التشديد على light.",
+      "grammar": "keep + فعل + ing.",
+      "usage": "وصف الأعراض.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-173",
+      "en": "She has a rash on her arm.",
+      "ar": "عندها طفح في دراعها.",
+      "ipa": "/ʃi hæz ə ræʃ ɑn hɜr ɑrm/",
+      "pron": "rash فيها /ræʃ/.",
+      "grammar": "have + مرض.",
+      "usage": "وصف الأعراض.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-174",
+      "en": "Do I need a blood test?",
+      "ar": "محتاج تحليل دم؟",
+      "ipa": "/du aɪ nid ə blʌd tɛst/",
+      "pron": "blood فيها /blʌd/.",
+      "grammar": "Do I need + اسم.",
+      "usage": "سؤال.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-175",
+      "en": "The pain started two days ago.",
+      "ar": "الوجع بدأ من يومين.",
+      "ipa": "/ðə peɪn ˈstɑrtɪd tu deɪz əˈgoʊ/",
+      "pron": "pain فيها /peɪn/.",
+      "grammar": "past simple + ago.",
+      "usage": "عند الدكتور.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-176",
+      "en": "I can't sleep at night because of the pain.",
+      "ar": "مش قادر أنام بالليل من الوجع.",
+      "ipa": "/aɪ kænt slip ət naɪt bɪˈkɔz əv ðə peɪn/",
+      "pron": "because of + اسم.",
+      "grammar": "because of + اسم.",
+      "usage": "شكوى.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-177",
+      "en": "Take one tablet after breakfast.",
+      "ar": "خد قرص واحد بعد الفطار.",
+      "ipa": "/teɪk wʌn ˈtæblət ˈæftər ˈbrɛkfəst/",
+      "pron": "tablet فيها /tæb/.",
+      "grammar": "أمر + after.",
+      "usage": "تعليمات دوا.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-178",
+      "en": "Is this medicine safe with my other pills?",
+      "ar": "الدوا ده مأمون مع الأدوية التانية؟",
+      "ipa": "/ɪz ðɪs ˈmɛdəsən seɪf wɪð maɪ ˈʌðər pɪlz/",
+      "pron": "medicine التشديد على me.",
+      "grammar": "safe with + اسم.",
+      "usage": "سؤال مهم.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-179",
+      "en": "I've got a temperature of thirty-eight.",
+      "ar": "حرارتي تمانية وتلاتين.",
+      "ipa": "/aɪv gɑt ə ˈtɛmprətʃər əv ˈθɜrdi eɪt/",
+      "pron": "temperature التشديد على tem.",
+      "grammar": "have got + اسم.",
+      "usage": "عند الدكتور.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-180",
+      "en": "My back has been aching all week.",
+      "ar": "ضهري بيوجعني طول الأسبوع.",
+      "ipa": "/maɪ bæk hæz bɪn ˈeɪkɪŋ ɔl wik/",
+      "pron": "aching فيها /eɪk/.",
+      "grammar": "present perfect continuous.",
+      "usage": "شكوى.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-181",
+      "en": "Do I have to come back next week?",
+      "ar": "لازم أرجع الأسبوع الجاي؟",
+      "ipa": "/du aɪ hæv tə kʌm bæk nɛkst wik/",
+      "pron": "come back فيها /kʌm/.",
+      "grammar": "have to + مصدر.",
+      "usage": "سؤال.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-182",
+      "en": "The nurse took my blood pressure.",
+      "ar": "الممرضة قاست ضغطي.",
+      "ipa": "/ðə nɜrs tʊk maɪ blʌd ˈprɛʃər/",
+      "pron": "nurse فيها /nɜrs/.",
+      "grammar": "past simple.",
+      "usage": "في العيادة.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-183",
+      "en": "I hurt my ankle playing football.",
+      "ar": "بوّظت كاحلي وأنا بلعب كورة.",
+      "ipa": "/aɪ hɜrt maɪ ˈæŋkəl ˈpleɪɪŋ ˈfʊtbɔl/",
+      "pron": "ankle فيها l صامتة.",
+      "grammar": "hurt + جزء الجسم.",
+      "usage": "حكاية إصابة.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-184",
+      "en": "Should I eat before or after the tablet?",
+      "ar": "آكل قبل القرص ولا بعده؟",
+      "ipa": "/ʃʊd aɪ it bɪˈfɔr ɔr ˈæftər ðə ˈtæblət/",
+      "pron": "before فيها /bɪˈfɔr/.",
+      "grammar": "before or after.",
+      "usage": "سؤال.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-185",
+      "en": "I'm feeling much worse than yesterday.",
+      "ar": "حاسس إني أسوأ بكتير من إمبارح.",
+      "ipa": "/aɪm ˈfilɪŋ mʌtʃ wɜrs ðæn ˈyɛstərdeɪ/",
+      "pron": "worse فيها /wɜrs/.",
+      "grammar": "comparative + than.",
+      "usage": "عند الدكتور.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-186",
+      "en": "The doctor gave me a prescription.",
+      "ar": "الدكتور كتبلي روشتة.",
+      "ipa": "/ðə ˈdɑktər geɪv mi ə prɪˈskrɪpʃən/",
+      "pron": "prescription التشديد على scrip.",
+      "grammar": "give + مفعولين.",
+      "usage": "في الصيدلية.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-187",
+      "en": "Will I need an operation?",
+      "ar": "هحتاج عملية؟",
+      "ipa": "/wɪl aɪ nid ən ˌɑpəˈreɪʃən/",
+      "pron": "operation التشديد على ra.",
+      "grammar": "Will + مصدر.",
+      "usage": "سؤال قلق.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-188",
+      "en": "I've been coughing up a lot at night.",
+      "ar": "بكح كتير بالليل.",
+      "ipa": "/aɪv bɪn ˈkɔfɪŋ ʌp ə lɑt ət naɪt/",
+      "pron": "coughing فيها /kɔf/.",
+      "grammar": "present perfect continuous.",
+      "usage": "شكوى.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-189",
+      "en": "There's a burning feeling in my eyes.",
+      "ar": "في حرقان في عيني.",
+      "ipa": "/ðɛrz ə ˈbɜrnɪŋ ˈfilɪŋ ɪn maɪ aɪz/",
+      "pron": "burning فيها /bɜrn/.",
+      "grammar": "There's + اسم.",
+      "usage": "وصف الأعراض.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-190",
+      "en": "Can you write that down for me?",
+      "ar": "ممكن تكتبلي ده؟",
+      "ipa": "/kæn ju raɪt ðæt daʊn fər mi/",
+      "pron": "write فيها w صامتة.",
+      "grammar": "write down.",
+      "usage": "في العيادة.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-191",
+      "en": "He fainted at work this morning.",
+      "ar": "هو غمي عليه في الشغل الصبح.",
+      "ipa": "/hi ˈfeɪntɪd ət wɜrk ðɪs ˈmɔrnɪŋ/",
+      "pron": "fainted فيها /feɪnt/.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-192",
+      "en": "I need something for the pain.",
+      "ar": "محتاج حاجة للوجع.",
+      "ipa": "/aɪ nid ˈsʌmθɪŋ fər ðə peɪn/",
+      "pron": "something فيها /sʌm/.",
+      "grammar": "need + اسم.",
+      "usage": "في الصيدلية.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-193",
+      "en": "Will this medicine make me sleepy?",
+      "ar": "الدوا ده هيخليني نعسان؟",
+      "ipa": "/wɪl ðɪs ˈmɛdəsən meɪk mi ˈslipi/",
+      "pron": "sleepy فيها /slip/.",
+      "grammar": "make + مفعول + صفة.",
+      "usage": "سؤال عن الدوا.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-194",
+      "en": "My son has a runny nose and a cough.",
+      "ar": "ابني عنده رشح وكحة.",
+      "ipa": "/maɪ sʌn hæz ə ˈrʌni noʊz ənd ə kɔf/",
+      "pron": "runny فيها /rʌn/.",
+      "grammar": "have + مرض.",
+      "usage": "عند دكتور الأطفال.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-195",
+      "en": "The clinic opens at nine.",
+      "ar": "العيادة بتفتح الساعة تسعة.",
+      "ipa": "/ðə ˈklɪnɪk ˈoʊpənz ət naɪn/",
+      "pron": "clinic التشديد على cli.",
+      "grammar": "present simple.",
+      "usage": "معلومات.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-196",
+      "en": "I don't want to take antibiotics again.",
+      "ar": "مش عايز آخد مضاد حيوي تاني.",
+      "ipa": "/aɪ doʊnt wɑnt tə teɪk ˌæntibaɪˈɑtɪks əˈgɛn/",
+      "pron": "antibiotics التشديد على ot.",
+      "grammar": "want to + مصدر.",
+      "usage": "رأي.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-197",
+      "en": "Where does it hurt?",
+      "ar": "فين بيوجعك؟",
+      "ipa": "/wɛr dʌz ɪt hɜrt/",
+      "pron": "hurt فيها /hɜrt/.",
+      "grammar": "Where + does.",
+      "usage": "سؤال الدكتور.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-198",
+      "en": "It hurts when I swallow.",
+      "ar": "بيوجعني لما أبلع.",
+      "ipa": "/ɪt hɜrts wɛn aɪ ˈswɑloʊ/",
+      "pron": "swallow التشديد على swa.",
+      "grammar": "when + جملة.",
+      "usage": "وصف الأعراض.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-199",
+      "en": "I've been sick twice this morning.",
+      "ar": "اترجعت مرتين الصبح.",
+      "ipa": "/aɪv bɪn sɪk twaɪs ðɪs ˈmɔrnɪŋ/",
+      "pron": "twice فيها /twaɪs/.",
+      "grammar": "present perfect.",
+      "usage": "شكوى.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-200",
+      "en": "I need a note for my employer.",
+      "ar": "محتاج ورقة لصاحب الشغل.",
+      "ipa": "/aɪ nid ə noʊt fər maɪ ɪmˈplɔɪər/",
+      "pron": "employer التشديد على ploy.",
+      "grammar": "need + اسم.",
+      "usage": "في العيادة.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-201",
+      "en": "The swelling hasn't gone down yet.",
+      "ar": "الورم لسه مقلش.",
+      "ipa": "/ðə ˈswɛlɪŋ ˈhæzənt gɔn daʊn jɛt/",
+      "pron": "swelling فيها /swɛl/.",
+      "grammar": "present perfect + yet.",
+      "usage": "متابعة.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-202",
+      "en": "Take a deep breath, please.",
+      "ar": "خد نفس عميق لو سمحت.",
+      "ipa": "/teɪk ə dip brɛθ pliz/",
+      "pron": "breath فيها /brɛθ/.",
+      "grammar": "أمر.",
+      "usage": "عند الدكتور.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-203",
+      "en": "She needs to see a specialist.",
+      "ar": "لازم تشوف دكتور متخصص.",
+      "ipa": "/ʃi nidz tə si ə ˈspɛʃəlɪst/",
+      "pron": "specialist التشديد على spe.",
+      "grammar": "need to + مصدر.",
+      "usage": "إحالة.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-204",
+      "en": "I think I'm getting a cold.",
+      "ar": "حاسس إن البرد جايلي.",
+      "ipa": "/aɪ θɪŋk aɪm ˈgɛtɪŋ ə koʊld/",
+      "pron": "cold فيها /koʊld/.",
+      "grammar": "get + مرض.",
+      "usage": "كلام عادي.",
+      "level": "A2"
+    },
+    {
+      "id": "doctor-205",
+      "en": "Drink plenty of water and rest.",
+      "ar": "اشرب ماية كتير واستريح.",
+      "ipa": "/drɪŋk ˈplɛnti əv ˈwɔtər ənd rɛst/",
+      "pron": "plenty فيها /plɛn/.",
+      "grammar": "أمر + and.",
+      "usage": "نصيحة.",
+      "level": "A2"
     }
   ]
 }

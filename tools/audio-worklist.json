@@ -8210,6 +8210,206 @@
   "text": "I'll come back if it hasn't improved by Friday."
  },
  {
+  "id": "doctor-166",
+  "topic": "doctor",
+  "text": "I have a sore throat and a headache."
+ },
+ {
+  "id": "doctor-167",
+  "topic": "doctor",
+  "text": "My stomach feels heavy after meals."
+ },
+ {
+  "id": "doctor-168",
+  "topic": "doctor",
+  "text": "I've had this cough for a week."
+ },
+ {
+  "id": "doctor-169",
+  "topic": "doctor",
+  "text": "Can I make an appointment for tomorrow?"
+ },
+ {
+  "id": "doctor-170",
+  "topic": "doctor",
+  "text": "Penicillin gives me a rash."
+ },
+ {
+  "id": "doctor-171",
+  "topic": "doctor",
+  "text": "Do I take it with food?"
+ },
+ {
+  "id": "doctor-172",
+  "topic": "doctor",
+  "text": "I keep feeling light-headed in the morning."
+ },
+ {
+  "id": "doctor-173",
+  "topic": "doctor",
+  "text": "She has a rash on her arm."
+ },
+ {
+  "id": "doctor-174",
+  "topic": "doctor",
+  "text": "Do I need a blood test?"
+ },
+ {
+  "id": "doctor-175",
+  "topic": "doctor",
+  "text": "The pain started two days ago."
+ },
+ {
+  "id": "doctor-176",
+  "topic": "doctor",
+  "text": "I can't sleep at night because of the pain."
+ },
+ {
+  "id": "doctor-177",
+  "topic": "doctor",
+  "text": "Take one tablet after breakfast."
+ },
+ {
+  "id": "doctor-178",
+  "topic": "doctor",
+  "text": "Is this medicine safe with my other pills?"
+ },
+ {
+  "id": "doctor-179",
+  "topic": "doctor",
+  "text": "I've got a temperature of thirty-eight."
+ },
+ {
+  "id": "doctor-180",
+  "topic": "doctor",
+  "text": "My back has been aching all week."
+ },
+ {
+  "id": "doctor-181",
+  "topic": "doctor",
+  "text": "Do I have to come back next week?"
+ },
+ {
+  "id": "doctor-182",
+  "topic": "doctor",
+  "text": "The nurse took my blood pressure."
+ },
+ {
+  "id": "doctor-183",
+  "topic": "doctor",
+  "text": "I hurt my ankle playing football."
+ },
+ {
+  "id": "doctor-184",
+  "topic": "doctor",
+  "text": "Should I eat before or after the tablet?"
+ },
+ {
+  "id": "doctor-185",
+  "topic": "doctor",
+  "text": "I'm feeling much worse than yesterday."
+ },
+ {
+  "id": "doctor-186",
+  "topic": "doctor",
+  "text": "The doctor gave me a prescription."
+ },
+ {
+  "id": "doctor-187",
+  "topic": "doctor",
+  "text": "Will I need an operation?"
+ },
+ {
+  "id": "doctor-188",
+  "topic": "doctor",
+  "text": "I've been coughing up a lot at night."
+ },
+ {
+  "id": "doctor-189",
+  "topic": "doctor",
+  "text": "There's a burning feeling in my eyes."
+ },
+ {
+  "id": "doctor-190",
+  "topic": "doctor",
+  "text": "Can you write that down for me?"
+ },
+ {
+  "id": "doctor-191",
+  "topic": "doctor",
+  "text": "He fainted at work this morning."
+ },
+ {
+  "id": "doctor-192",
+  "topic": "doctor",
+  "text": "I need something for the pain."
+ },
+ {
+  "id": "doctor-193",
+  "topic": "doctor",
+  "text": "Will this medicine make me sleepy?"
+ },
+ {
+  "id": "doctor-194",
+  "topic": "doctor",
+  "text": "My son has a runny nose and a cough."
+ },
+ {
+  "id": "doctor-195",
+  "topic": "doctor",
+  "text": "The clinic opens at nine."
+ },
+ {
+  "id": "doctor-196",
+  "topic": "doctor",
+  "text": "I don't want to take antibiotics again."
+ },
+ {
+  "id": "doctor-197",
+  "topic": "doctor",
+  "text": "Where does it hurt?"
+ },
+ {
+  "id": "doctor-198",
+  "topic": "doctor",
+  "text": "It hurts when I swallow."
+ },
+ {
+  "id": "doctor-199",
+  "topic": "doctor",
+  "text": "I've been sick twice this morning."
+ },
+ {
+  "id": "doctor-200",
+  "topic": "doctor",
+  "text": "I need a note for my employer."
+ },
+ {
+  "id": "doctor-201",
+  "topic": "doctor",
+  "text": "The swelling hasn't gone down yet."
+ },
+ {
+  "id": "doctor-202",
+  "topic": "doctor",
+  "text": "Take a deep breath, please."
+ },
+ {
+  "id": "doctor-203",
+  "topic": "doctor",
+  "text": "She needs to see a specialist."
+ },
+ {
+  "id": "doctor-204",
+  "topic": "doctor",
+  "text": "I think I'm getting a cold."
+ },
+ {
+  "id": "doctor-205",
+  "topic": "doctor",
+  "text": "Drink plenty of water and rest."
+ },
+ {
   "id": "phone-001",
   "topic": "phone",
   "text": "Hello, this is Ahmed speaking."
@@ -9028,6 +9228,206 @@
   "id": "phone-164",
   "topic": "phone",
   "text": "Just to confirm, that's Sunday the twelfth at ten."
+ },
+ {
+  "id": "phone-165",
+  "topic": "phone",
+  "text": "Good morning, Mostafa here."
+ },
+ {
+  "id": "phone-166",
+  "topic": "phone",
+  "text": "Can I speak to Sara, please?"
+ },
+ {
+  "id": "phone-167",
+  "topic": "phone",
+  "text": "There's no one called Ahmed at this number."
+ },
+ {
+  "id": "phone-168",
+  "topic": "phone",
+  "text": "I can barely hear you."
+ },
+ {
+  "id": "phone-169",
+  "topic": "phone",
+  "text": "I'll call you back in five minutes."
+ },
+ {
+  "id": "phone-170",
+  "topic": "phone",
+  "text": "The line is very bad; can you hear me?"
+ },
+ {
+  "id": "phone-171",
+  "topic": "phone",
+  "text": "May I ask who's speaking?"
+ },
+ {
+  "id": "phone-172",
+  "topic": "phone",
+  "text": "Just a moment, I'll check."
+ },
+ {
+  "id": "phone-173",
+  "topic": "phone",
+  "text": "Sorry, I missed your call."
+ },
+ {
+  "id": "phone-174",
+  "topic": "phone",
+  "text": "Can you send me that by message?"
+ },
+ {
+  "id": "phone-175",
+  "topic": "phone",
+  "text": "I need to charge my phone first."
+ },
+ {
+  "id": "phone-176",
+  "topic": "phone",
+  "text": "I'm sorry, she's not available right now."
+ },
+ {
+  "id": "phone-177",
+  "topic": "phone",
+  "text": "Could I leave a message?"
+ },
+ {
+  "id": "phone-178",
+  "topic": "phone",
+  "text": "I've been trying to reach you all day."
+ },
+ {
+  "id": "phone-179",
+  "topic": "phone",
+  "text": "The number you dialled is not in service."
+ },
+ {
+  "id": "phone-180",
+  "topic": "phone",
+  "text": "I've just sent it to your number."
+ },
+ {
+  "id": "phone-181",
+  "topic": "phone",
+  "text": "Are you still there?"
+ },
+ {
+  "id": "phone-182",
+  "topic": "phone",
+  "text": "Please leave a message after the tone."
+ },
+ {
+  "id": "phone-183",
+  "topic": "phone",
+  "text": "I'm on my way; I'll be there in ten minutes."
+ },
+ {
+  "id": "phone-184",
+  "topic": "phone",
+  "text": "His phone is switched off."
+ },
+ {
+  "id": "phone-185",
+  "topic": "phone",
+  "text": "Sorry, what did you say after that?"
+ },
+ {
+  "id": "phone-186",
+  "topic": "phone",
+  "text": "The call dropped in the middle."
+ },
+ {
+  "id": "phone-187",
+  "topic": "phone",
+  "text": "I'll put you through to the manager."
+ },
+ {
+  "id": "phone-188",
+  "topic": "phone",
+  "text": "What's the best time to call you?"
+ },
+ {
+  "id": "phone-189",
+  "topic": "phone",
+  "text": "I hope I didn't wake you."
+ },
+ {
+  "id": "phone-190",
+  "topic": "phone",
+  "text": "My phone has no signal here."
+ },
+ {
+  "id": "phone-191",
+  "topic": "phone",
+  "text": "Send me a voice note instead."
+ },
+ {
+  "id": "phone-192",
+  "topic": "phone",
+  "text": "Could you spell your name for me?"
+ },
+ {
+  "id": "phone-193",
+  "topic": "phone",
+  "text": "Have I caught you at a bad moment?"
+ },
+ {
+  "id": "phone-194",
+  "topic": "phone",
+  "text": "The reception is terrible in this building."
+ },
+ {
+  "id": "phone-195",
+  "topic": "phone",
+  "text": "I'll hang up and try again."
+ },
+ {
+  "id": "phone-196",
+  "topic": "phone",
+  "text": "Did you get my message?"
+ },
+ {
+  "id": "phone-197",
+  "topic": "phone",
+  "text": "She asked me to call you back."
+ },
+ {
+  "id": "phone-198",
+  "topic": "phone",
+  "text": "Please don't call after ten."
+ },
+ {
+  "id": "phone-199",
+  "topic": "phone",
+  "text": "I can't talk right now; I'm driving."
+ },
+ {
+  "id": "phone-200",
+  "topic": "phone",
+  "text": "Your call is important to us."
+ },
+ {
+  "id": "phone-201",
+  "topic": "phone",
+  "text": "I'll find out and ring you back."
+ },
+ {
+  "id": "phone-202",
+  "topic": "phone",
+  "text": "I'll send you the details on WhatsApp."
+ },
+ {
+  "id": "phone-203",
+  "topic": "phone",
+  "text": "Sorry, I dialled the wrong number."
+ },
+ {
+  "id": "phone-204",
+  "topic": "phone",
+  "text": "Can you put me on speaker?"
  },
  {
   "id": "work-001",

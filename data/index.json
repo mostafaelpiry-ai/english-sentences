@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 5080,
+  "total": 5160,
   "topics": [
     {
       "id": "greetings",
@@ -120,9 +120,9 @@
       "titleEn": "Doctor and pharmacy",
       "icon": "🩺",
       "file": "data/doctor.json",
-      "count": 165,
+      "count": 205,
       "levels": {
-        "A2": 31,
+        "A2": 71,
         "A1": 40,
         "B1": 53,
         "B2": 41
@@ -134,9 +134,9 @@
       "titleEn": "Phone calls",
       "icon": "📞",
       "file": "data/phone.json",
-      "count": 164,
+      "count": 204,
       "levels": {
-        "A2": 34,
+        "A2": 74,
         "A1": 40,
         "B1": 50,
         "B2": 40

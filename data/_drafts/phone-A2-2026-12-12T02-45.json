@@ -1,0 +1,407 @@
+{
+ "topic": "phone",
+ "level": "A2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Good morning, Mostafa here.",
+   "ar": "صباح الخير، مصطفى معاك.",
+   "ipa": "/gʊd ˈmɔrnɪŋ mʊˈstɑfə hɪr/",
+   "pron": "morning فيها /mɔrn/.",
+   "grammar": "اسم + here.",
+   "usage": "بداية مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Can I speak to Sara, please?",
+   "ar": "ممكن أتكلم مع سارة لو سمحت؟",
+   "ipa": "/kæn aɪ spik tə ˈsɑrə pliz/",
+   "pron": "speak فيها /spik/.",
+   "grammar": "Can I speak to.",
+   "usage": "مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "There's no one called Ahmed at this number.",
+   "ar": "مفيش حد اسمه أحمد على الرقم ده.",
+   "ipa": "/ðɛrz noʊ wʌn kɔld ˈɑmɛd ət ðɪs ˈnʌmbər/",
+   "pron": "called فيها /kɔld/.",
+   "grammar": "There's no one + صفة.",
+   "usage": "رقم غلط.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I can barely hear you.",
+   "ar": "بالعافية سامعك.",
+   "ipa": "/aɪ kæn ˈbɛrli hɪr ju/",
+   "pron": "barely فيها /bɛr/.",
+   "grammar": "can + ظرف + مصدر.",
+   "usage": "مشكلة خط.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I'll call you back in five minutes.",
+   "ar": "هتصل بيك تاني بعد خمس دقايق.",
+   "ipa": "/aɪl kɔl ju bæk ɪn faɪv ˈmɪnɪts/",
+   "pron": "call فيها /kɔl/.",
+   "grammar": "will + مصدر.",
+   "usage": "وعد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "The line is very bad; can you hear me?",
+   "ar": "الخط وحش جداً، سامعني؟",
+   "ipa": "/ðə laɪn ɪz ˈvɛri bæd kæn ju hɪr mi/",
+   "pron": "hear فيها /hɪr/.",
+   "grammar": "can you + مصدر.",
+   "usage": "مشكلة خط.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "May I ask who's speaking?",
+   "ar": "ممكن أعرف مين بيتكلم؟",
+   "ipa": "/meɪ aɪ æsk huz ˈspikɪŋ/",
+   "pron": "speaking فيها /spik/.",
+   "grammar": "May I ask.",
+   "usage": "سؤال مؤدب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "Just a moment, I'll check.",
+   "ar": "لحظة واحدة، هتأكد.",
+   "ipa": "/dʒʌst ə ˈmoʊmənt aɪl tʃɛk/",
+   "pron": "moment فيها /moʊ/.",
+   "grammar": "will + مصدر.",
+   "usage": "في المكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Sorry, I missed your call.",
+   "ar": "آسف، مكنتش شفت المكالمة.",
+   "ipa": "/ˈsɑri aɪ mɪst jər kɔl/",
+   "pron": "missed فيها /mɪst/.",
+   "grammar": "past simple.",
+   "usage": "بعد مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Can you send me that by message?",
+   "ar": "ممكن تبعتهولي في رسالة؟",
+   "ipa": "/kæn ju sɛnd mi ðæt baɪ ˈmɛsɪdʒ/",
+   "pron": "message فيها /mɛs/.",
+   "grammar": "send + مفعولين.",
+   "usage": "طلب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I need to charge my phone first.",
+   "ar": "لازم أشحن الموبايل الأول.",
+   "ipa": "/aɪ nid tə tʃɑrdʒ maɪ foʊn fɜrst/",
+   "pron": "charge فيها /tʃɑrdʒ/.",
+   "grammar": "need to + مصدر.",
+   "usage": "قبل مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I'm sorry, she's not available right now.",
+   "ar": "آسف، هي مش موجودة دلوقتي.",
+   "ipa": "/aɪm ˈsɑri ʃiz nɑt əˈveɪləbəl raɪt naʊ/",
+   "pron": "available التشديد على vail.",
+   "grammar": "not available.",
+   "usage": "رد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Could I leave a message?",
+   "ar": "ينفع أسيب رسالة؟",
+   "ipa": "/kʊd aɪ liv ə ˈmɛsɪdʒ/",
+   "pron": "leave فيها /liv/.",
+   "grammar": "leave a message.",
+   "usage": "مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I've been trying to reach you all day.",
+   "ar": "بقالي اليوم كله بحاول أوصلك.",
+   "ipa": "/aɪv bɪn ˈtraɪɪŋ tə ritʃ ju ɔl deɪ/",
+   "pron": "reach فيها /ritʃ/.",
+   "grammar": "present perfect continuous.",
+   "usage": "بعد محاولات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "The number you dialled is not in service.",
+   "ar": "الرقم اللي طلبته غير مستخدم.",
+   "ipa": "/ðə ˈnʌmbər ju daɪld ɪz nɑt ɪn ˈsɜrvəs/",
+   "pron": "dialled فيها /daɪl/.",
+   "grammar": "be in service.",
+   "usage": "رسالة آلية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I've just sent it to your number.",
+   "ar": "بعتهالك على رقمك دلوقتي.",
+   "ipa": "/aɪv dʒʌst sɛnt ɪt tə jər ˈnʌmbər/",
+   "pron": "sent فيها /sɛnt/.",
+   "grammar": "present perfect.",
+   "usage": "واتساب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Are you still there?",
+   "ar": "انت لسه معايا؟",
+   "ipa": "/ɑr ju stɪl ðɛr/",
+   "pron": "still فيها /stɪl/.",
+   "grammar": "Are you still + صفة.",
+   "usage": "مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Please leave a message after the tone.",
+   "ar": "لو سمحت سيب رسالتك بعد النغمة.",
+   "ipa": "/pliz liv ə ˈmɛsɪdʒ ˈæftər ðə toʊn/",
+   "pron": "tone فيها /toʊn/.",
+   "grammar": "after + اسم.",
+   "usage": "رسالة آلية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I'm on my way; I'll be there in ten minutes.",
+   "ar": "أنا في السكة، هكون هناك في عشر دقايق.",
+   "ipa": "/aɪm ɑn maɪ weɪ aɪl bi ðɛr ɪn tɛn ˈmɪnɪts/",
+   "pron": "way فيها /weɪ/.",
+   "grammar": "on my way.",
+   "usage": "مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "His phone is switched off.",
+   "ar": "موبايله مقفول.",
+   "ipa": "/hɪz foʊn ɪz swɪtʃt ɔf/",
+   "pron": "switched فيها /swɪtʃt/.",
+   "grammar": "be switched off.",
+   "usage": "معلومة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Sorry, what did you say after that?",
+   "ar": "آسف، قلت إيه بعد كده؟",
+   "ipa": "/ˈsɑri wʌt dɪd ju seɪ ˈæftər ðæt/",
+   "pron": "say فيها /seɪ/.",
+   "grammar": "what did you say.",
+   "usage": "على التليفون.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "The call dropped in the middle.",
+   "ar": "المكالمة قطعت في النص.",
+   "ipa": "/ðə kɔl drɑpt ɪn ðə ˈmɪdəl/",
+   "pron": "dropped فيها /drɑpt/.",
+   "grammar": "past simple.",
+   "usage": "بعد مكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I'll put you through to the manager.",
+   "ar": "هحولك للمدير.",
+   "ipa": "/aɪl pʊt ju θru tə ðə ˈmænɪdʒər/",
+   "pron": "manager التشديد على man.",
+   "grammar": "put someone through.",
+   "usage": "في الشغل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "What's the best time to call you?",
+   "ar": "إمتى أحسن وقت أتصل بيك؟",
+   "ipa": "/wʌts ðə bɛst taɪm tə kɔl ju/",
+   "pron": "best فيها /bɛst/.",
+   "grammar": "the best time to.",
+   "usage": "سؤال.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I hope I didn't wake you.",
+   "ar": "أتمنى مكنتش صحيتك.",
+   "ipa": "/aɪ hoʊp aɪ ˈdɪdənt weɪk ju/",
+   "pron": "wake فيها /weɪk/.",
+   "grammar": "hope + جملة.",
+   "usage": "اعتذار.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "My phone has no signal here.",
+   "ar": "الموبايل مفيش شبكة هنا.",
+   "ipa": "/maɪ foʊn hæz noʊ ˈsɪgnəl hɪr/",
+   "pron": "signal فيها g صامتة تقريباً.",
+   "grammar": "have no + اسم.",
+   "usage": "مشكلة خط.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Send me a voice note instead.",
+   "ar": "ابعتلي فويس نوت بدالها.",
+   "ipa": "/sɛnd mi ə vɔɪs noʊt ɪnˈstɛd/",
+   "pron": "voice فيها /vɔɪs/.",
+   "grammar": "instead في الآخر.",
+   "usage": "واتساب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Could you spell your name for me?",
+   "ar": "ممكن تتهجى اسمك؟",
+   "ipa": "/kʊd ju spɛl jər neɪm fər mi/",
+   "pron": "spell فيها /spɛl/.",
+   "grammar": "Could you + مصدر.",
+   "usage": "في المكالمة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Have I caught you at a bad moment?",
+   "ar": "جيت في وقت وحش؟",
+   "ipa": "/hæv aɪ kɔt ju ət ə bæd ˈmoʊmənt/",
+   "pron": "caught فيها /kɔt/.",
+   "grammar": "present perfect سؤال.",
+   "usage": "سؤال مؤدب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The reception is terrible in this building.",
+   "ar": "الاستقبال وحش جداً في العمارة دي.",
+   "ipa": "/ðə rɪˈsɛpʃən ɪz ˈtɛrəbəl ɪn ðɪs ˈbɪldɪŋ/",
+   "pron": "reception التشديد على cep.",
+   "grammar": "be + صفة.",
+   "usage": "شكوى.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I'll hang up and try again.",
+   "ar": "هقفل وأحاول تاني.",
+   "ipa": "/aɪl hæŋ ʌp ənd traɪ əˈgɛn/",
+   "pron": "hang فيها /hæŋ/.",
+   "grammar": "hang up.",
+   "usage": "مشكلة خط.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Did you get my message?",
+   "ar": "وصلتك رسالتي؟",
+   "ipa": "/dɪd ju gɛt maɪ ˈmɛsɪdʒ/",
+   "pron": "message فيها /mɛs/.",
+   "grammar": "Did you + مصدر.",
+   "usage": "سؤال.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "She asked me to call you back.",
+   "ar": "هي قالتلي أتصل بيك تاني.",
+   "ipa": "/ʃi æskt mi tə kɔl ju bæk/",
+   "pron": "asked فيها /æskt/.",
+   "grammar": "ask someone to.",
+   "usage": "نقل كلام.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Please don't call after ten.",
+   "ar": "لو سمحت متتصلش بعد العشرة.",
+   "ipa": "/pliz doʊnt kɔl ˈæftər tɛn/",
+   "pron": "after فيها /ˈæftər/.",
+   "grammar": "Don't + فعل.",
+   "usage": "طلب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I can't talk right now; I'm driving.",
+   "ar": "مش قادر أتكلم دلوقتي، أنا بسوق.",
+   "ipa": "/aɪ kænt tɔk raɪt naʊ aɪm ˈdraɪvɪŋ/",
+   "pron": "driving فيها /draɪv/.",
+   "grammar": "can't + مصدر.",
+   "usage": "في العربية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Your call is important to us.",
+   "ar": "مكالمتك مهمة لينا.",
+   "ipa": "/jər kɔl ɪz ɪmˈpɔrtənt tə ʌs/",
+   "pron": "important التشديد على por.",
+   "grammar": "be + صفة.",
+   "usage": "رسالة آلية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I'll find out and ring you back.",
+   "ar": "هسأل وأرجع أتصل بيك.",
+   "ipa": "/aɪl faɪnd aʊt ənd rɪŋ ju bæk/",
+   "pron": "ring فيها /rɪŋ/.",
+   "grammar": "will + مصدر.",
+   "usage": "في الشغل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I'll send you the details on WhatsApp.",
+   "ar": "هبعتلك التفاصيل على الواتساب.",
+   "ipa": "/aɪl sɛnd ju ðə ˈditeɪlz ɑn ˈwʌtsæp/",
+   "pron": "details التشديد على de.",
+   "grammar": "send + مفعولين.",
+   "usage": "واتساب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Sorry, I dialled the wrong number.",
+   "ar": "آسف، أنا طلبت رقم غلط.",
+   "ipa": "/ˈsɑri aɪ ˈdaɪəld ðə rɔŋ ˈnʌmbər/",
+   "pron": "dialled فيها /daɪəld/.",
+   "grammar": "past simple.",
+   "usage": "اعتذار.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Can you put me on speaker?",
+   "ar": "ممكن تخليها سبيكر؟",
+   "ipa": "/kæn ju pʊt mi ɑn ˈspikər/",
+   "pron": "speaker فيها /spik/.",
+   "grammar": "put on speaker.",
+   "usage": "مكالمة.",
+   "level": "A2"
+  }
+ ]
+}
