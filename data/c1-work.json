@@ -1,0 +1,507 @@
+{
+  "id": "c1-work",
+  "title": "شغل وإدارة C1",
+  "titleEn": "Work and management (C1)",
+  "sentences": [
+    {
+      "id": "c1-work-001",
+      "en": "The board has asked us to tighten the process without cutting headcount.",
+      "ar": "المجلس طلب مننا نظبط العملية من غير ما نقلل عدد الموظفين.",
+      "ipa": "/ðə bɔrd hæz æskt ʌs tə ˈtaɪtən ðə ˈprɑsɛs wɪˈðaʊt ˈkʌtɪŋ ˈhɛdkaʊnt/",
+      "pron": "tighten فيها /t/ واضحة؛ headcount التشديد على head.",
+      "grammar": "ask someone to + مصدر: طلب مباشر.",
+      "usage": "في اجتماع إداري.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-002",
+      "en": "We're under pressure to deliver by the end of the quarter, come what may.",
+      "ar": "إحنا تحت ضغط نسلم قبل نهاية الربع، مهما حصل.",
+      "ipa": "/wɪr ˈʌndər ˈprɛʃər tə dɪˈlɪvər baɪ ði ɛnd əv ðə ˈkwɔrtər kʌm wʌt meɪ/",
+      "pron": "quarter فيها /kwɔr/؛ come what may تتنطق سريعة.",
+      "grammar": "come what may: عبارة ثابتة معناها مهما حصل.",
+      "usage": "تأكيد التزام صعب.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-003",
+      "en": "Could you walk me through how this figure was arrived at?",
+      "ar": "ينفع تشرح لي الرقم ده جاي إزاي؟",
+      "ipa": "/kʊd ju wɔk mi θru haʊ ðɪs ˈfɪɡjər wəz əˈraɪvd æt/",
+      "pron": "walk me through تتداخل؛ arrived على rived.",
+      "grammar": "walk someone through: فعل مركب بمعنى يشرح خطوة خطوة.",
+      "usage": "طلب توضيح مهذب.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-004",
+      "en": "I'd appreciate it if you could copy me in on that thread.",
+      "ar": "أكون شاكر لو تحطني في الكوبي على الميل ده.",
+      "ipa": "/aɪd əˈpriʃieɪt ɪt ɪf ju kʊd ˈkɑpi mi ɪn ɑn ðæt θrɛd/",
+      "pron": "appreciate التشديد على pri؛ thread فيها /θr/.",
+      "grammar": "I'd appreciate it if: طلب مهذب جداً.",
+      "usage": "إيميل عمل.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-005",
+      "en": "There's a growing sense that the team is being stretched too thin.",
+      "ar": "في إحساس متزايد إن الفريق محمّل أكتر من طاقته.",
+      "ipa": "/ðɛrz ə ˈɡroʊɪŋ sɛns ðæt ðə tim ɪz ˈbiɪŋ strɛtʃt tu θɪn/",
+      "pron": "stretched فيها /tʃt/؛ thin فيها /θ/.",
+      "grammar": "is being stretched: مبني للمجهول في المضارع المستمر.",
+      "usage": "في تقييم ضغط العمل.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-006",
+      "en": "Let's not lose sight of the fact that the client sets the deadline.",
+      "ar": "ما ننساش إن العميل هو اللي بيحدد الميعاد.",
+      "ipa": "/lɛts nɑt luz saɪt əv ðə fækt ðæt ðə ˈklaɪənt sɛts ðə ˈdɛdlaɪn/",
+      "pron": "lose sight تتداخل /luzsaɪt/.",
+      "grammar": "lose sight of the fact that: تعبير تحذيري.",
+      "usage": "في اجتماع متوتر.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-007",
+      "en": "The handover was botched, which is why the figures don't reconcile.",
+      "ar": "التسليم اتعمل بشكل سيّئ، وعشان كده الأرقام مش متطابقة.",
+      "ipa": "/ðə ˈhændoʊvər wəz bɑtʃt wɪtʃ ɪz waɪ ðə ˈfɪɡjərz doʊnt ˈrɛkənsaɪl/",
+      "pron": "handover التشديد على hand؛ reconcile التشديد على rec.",
+      "grammar": "which is why: صلة بتحمل سبب.",
+      "usage": "تفسير خطأ في الأرقام.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-008",
+      "en": "It falls to me to explain the shortfall to the board.",
+      "ar": "أنا اللي عليّ أشرح النقص للمجلس.",
+      "ipa": "/ɪt fɔlz tə mi tə ɪkˈspleɪn ðə ˈʃɔrtfɔl tə ðə bɔrd/",
+      "pron": "falls فيها /ɔ/؛ shortfall على short.",
+      "grammar": "It falls to someone to: المسؤولية وقعت على حد.",
+      "usage": "تحمّل مسؤولية غير سارة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-009",
+      "en": "We've been asked to justify every line of the budget.",
+      "ar": "اتطلب مننا نبرر كل بند في الميزانية.",
+      "ipa": "/wiv bɪn æskt tə ˈdʒʌstəfaɪ ˈɛvri laɪn əv ðə ˈbʌdʒɪt/",
+      "pron": "justify التشديد على jus؛ budget فيها /dʒ/.",
+      "grammar": "have been asked: مضارع تام مبني للمجهول.",
+      "usage": "في مراجعة ميزانية.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-010",
+      "en": "Nothing was signed off until the compliance team had cleared it.",
+      "ar": "مفيش حاجة اتوافق عليها لحد ما فريق الالتزام وافق.",
+      "ipa": "/ˈnʌθɪŋ wəz saɪnd ɔf ənˈtɪl ðə kəmˈplaɪəns tim hæd klɪrd ɪt/",
+      "pron": "signed فيها /aɪnd/؛ compliance التشديد على pli.",
+      "grammar": "until + past perfect: حدث قبل حدث ماضٍ.",
+      "usage": "سرد إجراءات.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-011",
+      "en": "Hardly had we launched when the complaints started coming in.",
+      "ar": "ما كدنا نطلق لحد ما الشكاوى بدأت تيجي.",
+      "ipa": "/ˈhɑrdli hæd wi lɔntʃt wɛn ðə kəmˈpleɪnts ˈstɑrtɪd ˈkʌmɪŋ ɪn/",
+      "pron": "hardly فيها /ɑr/؛ launched فيها /tʃt/.",
+      "grammar": "Hardly had + فاعل + تصريف ثالث: قلب بعد hardly.",
+      "usage": "في سرد موقف حصل بسرعة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-012",
+      "en": "The sooner the scope is agreed, the less likely we are to rework it.",
+      "ar": "كل ما نتفق على النطاق بدرى، احتمال نعيد الشغل يقل.",
+      "ipa": "/ðə ˈsunər ðə skoʊp ɪz əˈɡrid ðə lɛs ˈlaɪkli wi ɑr tə riˈwɝk ɪt/",
+      "pron": "scope فيها /skoʊp/؛ rework على work.",
+      "grammar": "The + مقارنة ... the less likely: علاقة طردية عكسية.",
+      "usage": "في تحذير إداري.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-013",
+      "en": "What's at stake here is the credibility of the whole department.",
+      "ar": "اللي على المحك هنا مصداقية الإدارة كلها.",
+      "ipa": "/wʌts ət steɪk hɪr ɪz ðə ˌkrɛdəˈbɪləti əv ðə hoʊl dɪˈpɑrtmənt/",
+      "pron": "at stake تتداخل؛ credibility التشديد على bil.",
+      "grammar": "What's at stake: تعبير عن حجم الخطر.",
+      "usage": "لما تحدد أهمية الموضوع.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-014",
+      "en": "I'd rather you raised it with her directly than through me.",
+      "ar": "أفضل إنك تفتح الموضوع معاها مباشرة مش عن طريقي.",
+      "ipa": "/aɪd ˈræðər ju reɪzd ɪt wɪð hɝ dəˈrɛktli ðæn θru mi/",
+      "pron": "raised فيها /eɪzd/؛ rather فيها /ð/.",
+      "grammar": "I'd rather + ماضي بسيط: تفضيل على فعل الآخر.",
+      "usage": "حدود مهنية بينك وبين زميل.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-015",
+      "en": "She's been given a lot of latitude on how the project is run.",
+      "ar": "اتدي لها حرية كبيرة في إدارة المشروع.",
+      "ipa": "/ʃiz bɪn ˈɡɪvən ə lɑt əv ˈlætətud ɑn haʊ ðə ˈprɑdʒɛkt ɪz rʌn/",
+      "pron": "latitude هنا /ˈlætətud/ بمعنى حرية؛ project التشديد على pro.",
+      "grammar": "has been given: مضارع تام مبني للمجهول.",
+      "usage": "في كلام عن صلاحيات.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-016",
+      "en": "The delay stems from a misunderstanding rather than a lack of resources.",
+      "ar": "التأخير جاي من سوء فهم مش من نقص الموارد.",
+      "ipa": "/ðə dɪˈleɪ stɛmz frʌm ə ˌmɪsʌndərˈstændɪŋ ˈræðər ðæn ə læk əv rɪˈsɔrsɪz/",
+      "pron": "stems فيها /stɛmz/؛ resources على sources.",
+      "grammar": "stem from = ينبع من.",
+      "usage": "تحليل أسباب.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-017",
+      "en": "We should err on the side of caution and run a second check.",
+      "ar": "الأفضل نميل للحذر ونعمل مراجعة تانية.",
+      "ipa": "/wi ʃʊd ɝ ɑn ðə saɪd əv ˈkɔʃən ænd rʌn ə ˈsɛkənd tʃɛk/",
+      "pron": "err هنا /ɝ/ مش /ɛr/؛ caution فيها /ɔ/.",
+      "grammar": "err on the side of caution: تعبير ثابت.",
+      "usage": "في قرار فيه مخاطرة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-018",
+      "en": "Let's park the detail and settle the principle first.",
+      "ar": "خلينا نسيب التفاصيل ونحسم المبدأ الأول.",
+      "ipa": "/lɛts pɑrk ðə ˈditeɪl ænd ˈsɛtəl ðə ˈprɪnsəpəl fɝst/",
+      "pron": "park فيها /ɑr/؛ detail التشديد على de.",
+      "grammar": "park = يأجل مؤقتاً في لغة الاجتماعات.",
+      "usage": "إدارة اجتماع.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-019",
+      "en": "He's been brought in to turn the division around.",
+      "ar": "جابوه عشان يصلّح وضع الإدارة.",
+      "ipa": "/hiz bɪn brɔt ɪn tə tɝn ðə dəˈvɪʒən əˈraʊnd/",
+      "pron": "brought فيها /ɔ/؛ around تتداخل.",
+      "grammar": "turn around: فعل مركب بمعنى يقلب الوضع للأحسن.",
+      "usage": "كلام عن تعيين جديد.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-020",
+      "en": "The role has evolved beyond what was originally advertised.",
+      "ar": "الوظيفة اتطورت أكتر بكتير من اللي كان معلن عنها.",
+      "ipa": "/ðə roʊl hæz ɪˈvɑlvd bɪˈjɑnd wʌt wəz əˈrɪdʒənəli ˈædvərtaɪzd/",
+      "pron": "evolved التشديد على volved؛ advertised على ad.",
+      "grammar": "beyond what: حرف جر + اسم موصول.",
+      "usage": "في نقاش عن الوصف الوظيفي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-021",
+      "en": "We need to be realistic about what can be achieved in six weeks.",
+      "ar": "لازم نكون واقعيين في اللي ممكن نعمله في ست أسابيع.",
+      "ipa": "/wi nid tə bi ˌriəˈlɪstɪk əˈbaʊt wʌt kæn bi əˈtʃivd ɪn sɪks wiks/",
+      "pron": "realistic التشديد على lis؛ achieved على chieved.",
+      "grammar": "about + اسم موصول: مفعول حرف الجر.",
+      "usage": "ضبط توقعات.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-022",
+      "en": "It's been agreed, subject to approval from finance.",
+      "ar": "اتفق عليه، بشرط موافقة المالية.",
+      "ipa": "/ɪts bɪn əˈɡrid ˈsʌbdʒɛkt tə əˈpruvəl frʌm ˈfaɪnæns/",
+      "pron": "subject فيها /sʌb/ و /dʒ/؛ finance فيها /næns/.",
+      "grammar": "subject to = مشروط بـ.",
+      "usage": "إعلان قرار مشروط.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-023",
+      "en": "I'm afraid we've had to push the launch back by a fortnight.",
+      "ar": "للأسف اضطرينا نأجل الإطلاق أسبوعين.",
+      "ipa": "/aɪm əˈfreɪd wiv hæd tə pʊʃ ðə lɔntʃ bæk baɪ ə ˈfɔrtnaɪt/",
+      "pron": "fortnight فيها /ɔr/؛ launch فيها /ɔ/.",
+      "grammar": "push back by: تأجيل بمدة محددة.",
+      "usage": "إبلاغ بتأجيل.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-024",
+      "en": "The figures don't add up, and nobody seems willing to explain why.",
+      "ar": "الأرقام مش ماشية مع بعض، ومحدش حابب يفسر السبب.",
+      "ipa": "/ðə ˈfɪɡjərz doʊnt æd ʌp ænd ˈnoʊbɑdi simz ˈwɪlɪŋ tə ɪkˈspleɪn waɪ/",
+      "pron": "add up تتداخل /ædʌp/؛ willing فيها /wɪl/.",
+      "grammar": "add up: فعل مركب بمعنى يتطابق.",
+      "usage": "في مراجعة حسابات.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-025",
+      "en": "Delegating more would free you up to focus on the strategy.",
+      "ar": "لو فوّضت أكتر، هتفضى لك وقت تركز على الاستراتيجية.",
+      "ipa": "/ˈdɛləɡeɪtɪŋ mɔr wʊd fri ju ʌp tə ˈfoʊkəs ɑn ðə ˈstrætədʒi/",
+      "pron": "delegating التشديد على del؛ strategy فيها /dʒ/.",
+      "grammar": "فاعل جملة بـ ing = شرط خفيف.",
+      "usage": "نصيحة إدارية.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-026",
+      "en": "There's an expectation that we respond within twenty-four hours.",
+      "ar": "في توقع إننا نرد في خلال ٢٤ ساعة.",
+      "ipa": "/ðɛrz ən ˌɛkspɛkˈteɪʃən ðæt wi rɪˈspɑnd wɪˈðɪn ˈtwɛnti fɔr aʊərz/",
+      "pron": "expectation التشديد على ta؛ within فيها /ð/.",
+      "grammar": "expectation that + مضارع: توقع مؤسسي.",
+      "usage": "في سياسة خدمة العملاء.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-027",
+      "en": "The new system has cut the time it takes to process a claim by half.",
+      "ar": "النظام الجديد قلل وقت معالجة المطالبة للنص.",
+      "ipa": "/ðə nu ˈsɪstəm hæz kʌt ðə taɪm ɪt teɪks tə ˈprɑsɛs ə kleɪm baɪ hæf/",
+      "pron": "process هنا فعل /ˈprɑsɛs/؛ claim فيها /eɪ/.",
+      "grammar": "cut ... by half: تقليل بنسبة محددة.",
+      "usage": "في تقرير إنجاز.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-028",
+      "en": "I'd like to see the proposal fleshed out before we commit any budget.",
+      "ar": "عايز أشوف الاقتراح متفصّل قبل ما نخصص أي ميزانية.",
+      "ipa": "/aɪd laɪk tə si ðə prəˈpoʊzəl flɛʃt aʊt bɪˈfɔr wi kəˈmɪt ˈɛni ˈbʌdʒɪt/",
+      "pron": "fleshed فيها /flɛʃt/؛ commit على mit.",
+      "grammar": "flesh out: فعل مركب بمعنى يفصّل.",
+      "usage": "قبل الموافقة على تمويل.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-029",
+      "en": "We've been asked to bear the cost of the training ourselves.",
+      "ar": "اتطلب مننا نتحمل تكلفة التدريب بنفسنا.",
+      "ipa": "/wiv bɪn æskt tə bɛr ðə kɔst əv ðə ˈtreɪnɪŋ aʊərˈsɛlvz/",
+      "pron": "bear فيها /ɛr/؛ ourselves التشديد على selves.",
+      "grammar": "bear the cost: تعبير عن تحمل التكلفة.",
+      "usage": "في مفاوضات ميزانية.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-030",
+      "en": "It's not a question of effort; it's a question of priorities.",
+      "ar": "المسألة مش مسألة مجهود، المسألة أولويات.",
+      "ipa": "/ɪts nɑt ə ˈkwɛstʃən əv ˈɛfərt ɪts ə ˈkwɛstʃən əv praɪˈɔrətiz/",
+      "pron": "question فيها /tʃ/؛ priorities التشديد على or.",
+      "grammar": "It's not a question of X; it's a question of Y: تصحيح.",
+      "usage": "في نقاش عن الأداء.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-031",
+      "en": "She has a knack for defusing tension in difficult meetings.",
+      "ar": "عندها موهبة في تهدية التوتر في الاجتماعات الصعبة.",
+      "ipa": "/ʃi hæz ə næk fər dɪˈfjuzɪŋ ˈtɛnʃən ɪn ˈdɪfɪkəlt ˈmitɪŋz/",
+      "pron": "knack فيها k صامتة؛ defusing على fusing.",
+      "grammar": "a knack for + ing: موهبة في حاجة.",
+      "usage": "مدح زميل.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-032",
+      "en": "The team is stretched, to put it mildly.",
+      "ar": "الفريق مضغوط، وده أقل وصف.",
+      "ipa": "/ðə tim ɪz strɛtʃt tə pʊt ɪt ˈmaɪldli/",
+      "pron": "stretched فيها /tʃt/؛ mildly على mild.",
+      "grammar": "to put it mildly: تعبير تلطيف للسخرية.",
+      "usage": "في شكوى مهنية.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-033",
+      "en": "Any change to the contract has to be run past legal.",
+      "ar": "أي تعديل في العقد لازم يتراجع مع القانونية.",
+      "ipa": "/ˈɛni tʃeɪndʒ tə ðə ˈkɑntrækt hæz tə bi rʌn pæst ˈliɡəl/",
+      "pron": "contract هنا اسم /ˈkɑntrækt/؛ past فيها /æ/.",
+      "grammar": "run something past someone: يستشير.",
+      "usage": "إجراء داخلي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-034",
+      "en": "Let's take stock before we agree to anything else.",
+      "ar": "خلينا نراجع وضعنا قبل ما نوافق على أي حاجة تانية.",
+      "ipa": "/lɛts teɪk stɑk bɪˈfɔr wi əˈɡri tə ˈɛniθɪŋ ɛls/",
+      "pron": "stock فيها /ɑ/؛ anything تتداخل.",
+      "grammar": "take stock: تعبير بمعنى يراجع الموقف.",
+      "usage": "في منتصف مشروع.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-035",
+      "en": "I'm not in a position to sign that off on my own.",
+      "ar": "مش في موقع يسمح لي أوافق على ده لوحدي.",
+      "ipa": "/aɪm nɑt ɪn ə pəˈzɪʃən tə saɪn ðæt ɔf ɑn maɪ oʊn/",
+      "pron": "position التشديد على zi؛ on my own تتداخل.",
+      "grammar": "be in a position to: صلاحية أو قدرة.",
+      "usage": "رفض مهذب للمسؤولية.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-036",
+      "en": "The feedback was candid, if not entirely welcome.",
+      "ar": "الملاحظات كانت صريحة، وإن مكانتش كلها مريحة.",
+      "ipa": "/ðə ˈfidbæk wəz ˈkændɪd ɪf nɑt ɪnˈtaɪərli ˈwɛlkəm/",
+      "pron": "candid فيها /kæn/؛ welcome فيها /wɛl/.",
+      "grammar": "if not + صفة: استدراك مخفف.",
+      "usage": "تقييم ملاحظات.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-037",
+      "en": "We should keep the momentum going while the team is motivated.",
+      "ar": "لازم نحافظ على الزخم طول ما الفريق متحمس.",
+      "ipa": "/wi ʃʊd kip ðə moʊˈmɛntəm ˈɡoʊɪŋ waɪl ðə tim ɪz ˈmoʊtəveɪtɪd/",
+      "pron": "momentum التشديد على men؛ motivated على mo.",
+      "grammar": "keep + مفعول + ing: استمرارية.",
+      "usage": "تحفيز فريق.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-038",
+      "en": "He tends to overcommit, which leaves the rest of us picking up the slack.",
+      "ar": "بيوعد بأكتر من طاقته، وده بيخلينا إحنا نغطي النقص.",
+      "ipa": "/hi tɛndz tə ˌoʊvərkəˈmɪt wɪtʃ livz ðə rɛst əv ʌs ˈpɪkɪŋ ʌp ðə slæk/",
+      "pron": "overcommit التشديد على mit؛ slack فيها /æ/.",
+      "grammar": "leave someone doing: يترك حد في حالة.",
+      "usage": "نقد سلوك زميل.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-039",
+      "en": "Nothing moves forward until the paperwork is in order.",
+      "ar": "مفيش حاجة بتتحرك لحد ما الورق يبقى سليم.",
+      "ipa": "/ˈnʌθɪŋ muvz ˈfɔrwərd ənˈtɪl ðə ˈpeɪpərwɝk ɪz ɪn ˈɔrdər/",
+      "pron": "paperwork التشديد على pa؛ forward فيها /ɔr/.",
+      "grammar": "in order: تعبير بمعنى سليم.",
+      "usage": "في إجراءات.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-040",
+      "en": "The project was shelved indefinitely after the funding fell through.",
+      "ar": "المشروع اتوقف لأجل غير مسمى بعد ما التمويل فشل.",
+      "ipa": "/ðə ˈprɑdʒɛkt wəz ʃɛlvd ɪnˈdɛfənətli ˈæftər ðə ˈfʌndɪŋ fɛl θru/",
+      "pron": "shelved فيها /ʃɛlvd/؛ fell through تتداخل.",
+      "grammar": "fall through: فعل مركب بمعنى يفشل.",
+      "usage": "في تقرير مشروع.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-041",
+      "en": "I'd suggest we revisit the figures once the audit is complete.",
+      "ar": "أقترح نرجع للأرقام لما المراجعة تخلص.",
+      "ipa": "/aɪd səˈdʒɛst wi riˈvɪzɪt ðə ˈfɪɡjərz wʌns ði ˈɔdɪt ɪz kəmˈplit/",
+      "pron": "revisit التشديد على vis؛ audit فيها /ɔ/.",
+      "grammar": "once = بمجرد ما، رابط زمني.",
+      "usage": "اقتراح في اجتماع.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-042",
+      "en": "It's worth getting her input before we finalise the wording.",
+      "ar": "يستاهل تاخد رأيها قبل ما نثبت الصياغة.",
+      "ipa": "/ɪts wɝθ ˈɡɛtɪŋ hɝ ˈɪnpʊt bɪˈfɔr wi ˈfaɪnəlaɪz ðə ˈwɝdɪŋ/",
+      "pron": "input التشديد على in؛ wording فيها /ɝ/.",
+      "grammar": "It's worth + ing: تقييم.",
+      "usage": "قبل اعتماد نص.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-043",
+      "en": "The workload has grown out of all proportion to the headcount.",
+      "ar": "حجم الشغل كبر بدرجة مش متناسبة خالص مع عدد الناس.",
+      "ipa": "/ðə ˈwɝkloʊd hæz ɡroʊn aʊt əv ɔl prəˈpɔrʃən tə ðə ˈhɛdkaʊnt/",
+      "pron": "workload على work؛ proportion التشديد على por.",
+      "grammar": "out of all proportion to: تعبير عن عدم التناسب.",
+      "usage": "في شكوى من ضغط العمل.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-044",
+      "en": "We've had to scale back the plans to stay within budget.",
+      "ar": "اضطرينا نقلل الخطط عشان نفضل في حدود الميزانية.",
+      "ipa": "/wiv hæd tə skeɪl bæk ðə plænz tə steɪ wɪˈðɪn ˈbʌdʒɪt/",
+      "pron": "scale فيها /skeɪl/؛ within فيها /ð/.",
+      "grammar": "scale back: فعل مركب بمعنى يقلل.",
+      "usage": "في تعديل خطط.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-045",
+      "en": "Should the deadline slip, we'll need to renegotiate the terms.",
+      "ar": "لو الميعاد اتأخر، هنحتاج نعيد التفاوض على الشروط.",
+      "ipa": "/ʃʊd ðə ˈdɛdlaɪn slɪp wil nid tə ˌrinəˈɡoʊʃieɪt ðə tɝmz/",
+      "pron": "slip فيها /ɪ/؛ terms فيها /ɝ/.",
+      "grammar": "Should + فاعل + فعل: شرط رسمي.",
+      "usage": "تحذير في عقد.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-046",
+      "en": "Nobody wants to be the one who raises the awkward question.",
+      "ar": "محدش عايز يبقى الشخص اللي يفتح السؤال المحرج.",
+      "ipa": "/ˈnoʊbɑdi wɑnts tə bi ðə wʌn hu ˈreɪzɪz ði ˈɔkwərd ˈkwɛstʃən/",
+      "pron": "awkward فيها /ɔ/ و /w/؛ raises فيها /eɪ/.",
+      "grammar": "the one who: ضمير وصل للشخص.",
+      "usage": "في اجتماع متوتر.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-047",
+      "en": "The findings were met with a mixture of relief and unease.",
+      "ar": "النتايج قوبلت بخليط من الارتياح والقلق.",
+      "ipa": "/ðə ˈfaɪndɪŋz wɝ mɛt wɪð ə ˈmɪkstʃər əv rɪˈlif ænd ʌnˈiz/",
+      "pron": "mixture فيها /tʃ/؛ unease التشديد على ease.",
+      "grammar": "be met with: مبني للمجهول مع حرف جر.",
+      "usage": "في تقرير نتائج.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-048",
+      "en": "Whatever we decide, it needs to be communicated clearly and early.",
+      "ar": "مهما قررنا، لازم يتقال بوضوح وبدري.",
+      "ipa": "/wʌtˈɛvər wi dɪˈsaɪd ɪt nidz tə bi kəˈmjunəkeɪtɪd ˈklɪrli ænd ˈɝli/",
+      "pron": "whatever تتنطق كلمة؛ communicated على mu.",
+      "grammar": "Whatever + فاعل + فعل: تنازل شامل.",
+      "usage": "في توصية إدارية.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-049",
+      "en": "I'd like us to agree on the criteria before we shortlist anyone.",
+      "ar": "عايز نتفق على المعايير قبل ما نختار أي حد للقايمة القصيرة.",
+      "ipa": "/aɪd laɪk ʌs tə əˈɡri ɑn ðə kraɪˈtɪriə bɪˈfɔr wi ˈʃɔrtlɪst ˈɛniwʌn/",
+      "pron": "criteria جمع والتشديد على te؛ shortlist على short.",
+      "grammar": "agree on: اتفاق على موضوع محدد.",
+      "usage": "في عملية اختيار.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-work-050",
+      "en": "That's precisely the kind of detail that trips people up later.",
+      "ar": "دي بالظبط نوع التفصيلة اللي بتوقع الناس بعدين.",
+      "ipa": "/ðæts prɪˈsaɪsli ðə kaɪnd əv ˈditeɪl ðæt trɪps ˈpipəl ʌp ˈleɪtər/",
+      "pron": "precisely على cise؛ trips people up تتداخل.",
+      "grammar": "the kind of X that: تركيب وصفي.",
+      "usage": "تحذير من تفصيلة صغيرة.",
+      "level": "C1"
+    }
+  ]
+}

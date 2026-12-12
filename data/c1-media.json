@@ -1,0 +1,507 @@
+{
+  "id": "c1-media",
+  "title": "أخبار وتحليل C1",
+  "titleEn": "News and analysis (C1)",
+  "sentences": [
+    {
+      "id": "c1-media-001",
+      "en": "The report paints a bleaker picture than the government has been willing to admit.",
+      "ar": "التقرير بيرسم صورة أقتم من اللي الحكومة كانت مستعدة تعترف بيه.",
+      "ipa": "/ðə rɪˈpɔrt peɪnts ə ˈblikər ˈpɪktʃər ðæn ðə ˈɡʌvərnmənt hæz bɪn ˈwɪlɪŋ tə ədˈmɪt/",
+      "pron": "bleaker فيها /blik/؛ government تتنطق /ˈɡʌvərnmənt/.",
+      "grammar": "comparative بعد than: مقارنة بين صورتين.",
+      "usage": "في تحليل تقرير.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-002",
+      "en": "Unemployment has edged up for the third month running.",
+      "ar": "البطالة زادت شوية للشهر التالت على التوالي.",
+      "ipa": "/ˌʌnɪmˈplɔɪmənt hæz ɛdʒd ʌp fər ðə θɝd mʌnθ ˈrʌnɪŋ/",
+      "pron": "edged فيها /dʒd/؛ third فيها /ɝ/.",
+      "grammar": "for the third month running: تعبير عن التكرار المتواصل.",
+      "usage": "في خبر اقتصادي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-003",
+      "en": "The findings were dismissed by officials as anecdotal.",
+      "ar": "النتايج رفضها المسؤولون واعتبروها مجرد كلام فردي.",
+      "ipa": "/ðə ˈfaɪndɪŋz wɝ dɪsˈmɪst baɪ əˈfɪʃəlz æz ˌænɪkˈdoʊtəl/",
+      "pron": "dismissed فيها /st/؛ anecdotal التشديد على dot.",
+      "grammar": "dismiss something as: يستبعد بحجة.",
+      "usage": "في خبر رسمي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-004",
+      "en": "Rising rents have pushed thousands of families to the brink.",
+      "ar": "غلاء الإيجارات دفع آلاف الأسر لحافة الانهيار.",
+      "ipa": "/ˈraɪzɪŋ rɛnts hæv pʊʃt ˈθaʊzəndz əv ˈfæməliz tə ðə brɪŋk/",
+      "pron": "rents فيها /ɛ/؛ brink فيها /ŋk/.",
+      "grammar": "push someone to the brink: تعبير عن حد الخطر.",
+      "usage": "في تغطية أزمة سكن.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-005",
+      "en": "The bill is expected to clear parliament despite fierce opposition.",
+      "ar": "متوقع إن القانون يعدي البرلمان رغم المعارضة الشديدة.",
+      "ipa": "/ðə bɪl ɪz ɪkˈspɛktɪd tə klɪr ˈpɑrləmənt dɪˈspaɪt fɪrs ˌɑpəˈzɪʃən/",
+      "pron": "parliament فيها /ɑr/؛ fierce فيها /ɪr/.",
+      "grammar": "be expected to: مبني للمجهول بمعنى التوقع.",
+      "usage": "في خبر سياسي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-006",
+      "en": "Analysts caution that the figures may flatter the true picture.",
+      "ar": "المحللين بيحذروا إن الأرقام ممكن تجمّل الصورة الحقيقية.",
+      "ipa": "/ˈænəlɪsts ˈkɔʃən ðæt ðə ˈfɪɡjərz meɪ ˈflætər ðə tru ˈpɪktʃər/",
+      "pron": "caution فيها /ɔ/؛ flatter فيها /t/ خفيفة.",
+      "grammar": "may + مصدر: احتمال؛ caution that: تحذير.",
+      "usage": "في تحليل اقتصادي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-007",
+      "en": "A wave of strikes has brought the sector to a standstill.",
+      "ar": "موجة إضرابات وقفت القطاع تماماً.",
+      "ipa": "/ə weɪv əv straɪks hæz brɔt ðə ˈsɛktər tə ə ˈstændstɪl/",
+      "pron": "strikes فيها /aɪ/؛ standstill على stand.",
+      "grammar": "bring something to a standstill: تعبير ثابت.",
+      "usage": "في خبر عن إضراب.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-008",
+      "en": "The scandal has since snowballed into a full inquiry.",
+      "ar": "الفضيحة من ساعتها كبرت وبقت تحقيق شامل.",
+      "ipa": "/ðə ˈskændəl hæz sɪns ˈsnoʊbɔld ˈɪntu ə fʊl ɪnˈkwaɪri/",
+      "pron": "snowballed التشديد على snow؛ inquiry التشديد على qui.",
+      "grammar": "has since + تصريف ثالث: تطور بعد حدث.",
+      "usage": "في متابعة خبر.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-009",
+      "en": "Both sides have accused the other of bad faith.",
+      "ar": "كل طرف اتهم التاني بسوء النية.",
+      "ipa": "/boʊθ saɪdz hæv əˈkjuzd ði ˈʌðər əv bæd feɪθ/",
+      "pron": "accused فيها /z/ مش /s/؛ faith فيها /θ/.",
+      "grammar": "accuse someone of: اتهام بحرف جر ثابت.",
+      "usage": "في تغطية نزاع.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-010",
+      "en": "The scheme was rolled out with little consultation.",
+      "ar": "البرنامج اتنفذ من غير استشارة تذكر.",
+      "ipa": "/ðə skim wəz roʊld aʊt wɪð ˈlɪtəl ˌkɑnsəlˈteɪʃən/",
+      "pron": "scheme فيها /sk/؛ consultation التشديد على ta.",
+      "grammar": "roll out: فعل مركب بمعنى يطلق للتنفيذ.",
+      "usage": "في نقد سياسة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-011",
+      "en": "Critics argue the measures amount to little more than window dressing.",
+      "ar": "المنتقدين شايفين إن الإجراءات مش أكتر من مظهر.",
+      "ipa": "/ˈkrɪtɪks ˈɑrɡju ðə ˈmɛʒərz əˈmaʊnt tə ˈlɪtəl mɔr ðæn ˈwɪndoʊ ˈdrɛsɪŋ/",
+      "pron": "measures فيها /ʒ/؛ amount فيها /aʊ/.",
+      "grammar": "amount to: يساوي في المعنى.",
+      "usage": "في تعليق سياسي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-012",
+      "en": "Public trust in the institution has eroded steadily over the decade.",
+      "ar": "ثقة الناس في المؤسسة اتهرت بثبات على مدى عشر سنين.",
+      "ipa": "/ˈpʌblɪk trʌst ɪn ði ˌɪnstəˈtuʃən hæz ɪˈroʊdɪd ˈstɛdəli ˈoʊvər ðə ˈdɛkeɪd/",
+      "pron": "eroded التشديد على ro؛ steadily على stead.",
+      "grammar": "over the decade: فترة زمنية ممتدة.",
+      "usage": "في تحليل اجتماعي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-013",
+      "en": "The ruling sets a precedent that could ripple through the industry.",
+      "ar": "الحكم بيعمل سابقة ممكن تأثر على الصناعة كلها.",
+      "ipa": "/ðə ˈrulɪŋ sɛts ə ˈprɛsədənt ðæt kʊd ˈrɪpəl θru ði ˈɪndəstri/",
+      "pron": "ruling فيها /u/؛ ripple فيها /rɪp/.",
+      "grammar": "ripple through: ينتشر بأثر متتابع.",
+      "usage": "في خبر قانوني.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-014",
+      "en": "Efforts to contain the outbreak appear to have paid off.",
+      "ar": "المحاولات اللي اتعملت لاحتواء الوباء يبدو إنها نجحت.",
+      "ipa": "/ˈɛfərts tə kənˈteɪn ði ˈaʊtbreɪk əˈpɪr tə hæv peɪd ɔf/",
+      "pron": "contain التشديد على tain؛ outbreak على out.",
+      "grammar": "appear to have + تصريف ثالث: استنتاج عن الماضي.",
+      "usage": "في تقرير صحي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-015",
+      "en": "The shortfall has been blamed on a combination of mismanagement and bad luck.",
+      "ar": "النقص اتحمّل مسؤوليته لخليط من سوء الإدارة والحظ الوحش.",
+      "ipa": "/ðə ˈʃɔrtfɔl hæz bɪn bleɪmd ɑn ə ˌkɑmbəˈneɪʃən əv ˌmɪsˈmænɪdʒmənt ænd bæd lʌk/",
+      "pron": "blamed فيها /eɪmd/؛ combination التشديد على na.",
+      "grammar": "be blamed on: نسبة اللوم لسبب.",
+      "usage": "في خبر عن أزمة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-016",
+      "en": "It remains to be seen whether the truce will hold.",
+      "ar": "لسه مش معروف إذا كانت الهدنة هتصمد.",
+      "ipa": "/ɪt rɪˈmeɪnz tə bi sin ˈwɛðər ðə trus wɪl hoʊld/",
+      "pron": "truce فيها /u/؛ whether فيها /ð/.",
+      "grammar": "It remains to be seen whether: تعبير عن عدم الحسم.",
+      "usage": "في تعليق على اتفاق.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-017",
+      "en": "The figures were revised sharply downwards after the audit.",
+      "ar": "الأرقام اتعدلت لتحت بشكل حاد بعد المراجعة.",
+      "ipa": "/ðə ˈfɪɡjərz wɝ rɪˈvaɪzd ˈʃɑrpli ˈdaʊnwərdz ˈæftər ði ˈɔdɪt/",
+      "pron": "revised فيها /z/؛ sharply على sharp.",
+      "grammar": "were revised: ماضي مبني للمجهول.",
+      "usage": "في خبر اقتصادي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-018",
+      "en": "Aid agencies warn that the crisis is deepening by the day.",
+      "ar": "منظمات الإغاثة بتحذر إن الأزمة بتتفاقم يوم بعد يوم.",
+      "ipa": "/eɪd ˈeɪdʒənsiz wɔrn ðæt ðə ˈkraɪsɪs ɪz ˈdipənɪŋ baɪ ðə deɪ/",
+      "pron": "agencies فيها /dʒ/؛ deepening على deep.",
+      "grammar": "by the day: تعبير عن تفاقم مستمر.",
+      "usage": "في تغطية كارثة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-019",
+      "en": "The minister has come under mounting pressure to resign.",
+      "ar": "الوزير بقى تحت ضغط متزايد إنه يستقيل.",
+      "ipa": "/ðə ˈmɪnɪstər hæz kʌm ˈʌndər ˈmaʊntɪŋ ˈprɛʃər tə rɪˈzaɪn/",
+      "pron": "mounting فيها /aʊ/؛ resign فيها z.",
+      "grammar": "come under pressure to: تعبير عن الضغط.",
+      "usage": "في خبر سياسي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-020",
+      "en": "The deal is said to be worth several billion dollars.",
+      "ar": "بيقال إن الصفقة بتساوي كذا مليار دولار.",
+      "ipa": "/ðə dil ɪz sɛd tə bi wɝθ ˈsɛvərəl ˈbɪljən ˈdɑlərz/",
+      "pron": "said فيها /sɛd/؛ billion فيها /lj/.",
+      "grammar": "is said to be: مبني للمجهول للت attribution.",
+      "usage": "في خبر اقتصادي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-021",
+      "en": "Nothing in the leaked documents suggests deliberate wrongdoing.",
+      "ar": "مفيش حاجة في المستندات المسربة بتدل على تعمد الخطأ.",
+      "ipa": "/ˈnʌθɪŋ ɪn ðə likt ˈdɑkjəmənts səˈdʒɛsts dɪˈlɪbərət ˈrɔŋduɪŋ/",
+      "pron": "leaked فيها /likt/؛ deliberate التشديد على lib.",
+      "grammar": "Nothing in X suggests Y: نفي شامل.",
+      "usage": "في متابعة فضيحة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-022",
+      "en": "The gap between rich and poor has widened rather than narrowed.",
+      "ar": "الفجوة بين الغني والفقير اتوسعت مش اتضيّقت.",
+      "ipa": "/ðə ɡæp bɪˈtwin rɪtʃ ænd pʊr hæz ˈwaɪdənd ˈræðər ðæn ˈnæroʊd/",
+      "pron": "widened فيها /aɪ/؛ narrowed فيها /æroʊ/.",
+      "grammar": "rather than: بديل عن المقارنة المباشرة.",
+      "usage": "في تحليل اجتماعي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-023",
+      "en": "Hopes of a swift recovery have all but faded.",
+      "ar": "آمال التعافي السريع اختفت تقريباً.",
+      "ipa": "/hoʊps əv ə swɪft rɪˈkʌvəri hæv ɔl bʌt ˈfeɪdɪd/",
+      "pron": "swift فيها /ɪ/؛ all but = تقريباً.",
+      "grammar": "all but + فعل = كاد / تقريباً.",
+      "usage": "في تعليق اقتصادي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-024",
+      "en": "The proposal has drawn criticism from across the political spectrum.",
+      "ar": "الاقتراح اتعرض لنقد من كل الاتجاهات السياسية.",
+      "ipa": "/ðə prəˈpoʊzəl hæz drɔn ˈkrɪtəsɪzəm frʌm əˈkrɔs ðə pəˈlɪtɪkəl ˈspɛktrəm/",
+      "pron": "drawn فيها /ɔ/؛ spectrum على spec.",
+      "grammar": "from across: حرفي جر متتاليين.",
+      "usage": "في خبر سياسي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-025",
+      "en": "Officials have yet to comment on the allegations.",
+      "ar": "المسؤولين لسه ما علقوش على الاتهامات.",
+      "ipa": "/əˈfɪʃəlz hæv jɛt tə ˈkɑmɛnt ɑn ði ˌæləˈɡeɪʃənz/",
+      "pron": "yet to تتداخل؛ allegations على ga.",
+      "grammar": "have yet to: لسه ما عملش، بصيغة رسمية.",
+      "usage": "في خبر متابعة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-026",
+      "en": "The industry is bracing itself for a wave of layoffs.",
+      "ar": "القطاع بيستعد لموجة تسريحات.",
+      "ipa": "/ði ˈɪndəstri ɪz ˈbreɪsɪŋ ɪtˈsɛlf fər ə weɪv əv ˈleɪɔfs/",
+      "pron": "bracing فيها /eɪ/؛ layoffs على lay.",
+      "grammar": "brace oneself for: يستعد لشيء صعب.",
+      "usage": "في خبر اقتصادي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-027",
+      "en": "This is the latest in a string of setbacks for the project.",
+      "ar": "دي آخر حلقة في سلسلة انتكاسات للمشروع.",
+      "ipa": "/ðɪs ɪz ðə ˈleɪtɪst ɪn ə strɪŋ əv ˈsɛtbæks fər ðə ˈprɑdʒɛkt/",
+      "pron": "latest فيها /eɪ/؛ setbacks على set.",
+      "grammar": "a string of: سلسلة من.",
+      "usage": "في متابعة مشروع.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-028",
+      "en": "The treaty obliges signatories to report annually.",
+      "ar": "المعاهدة بتلزم الموقعين بتقديم تقرير سنوي.",
+      "ipa": "/ðə ˈtriti əˈblaɪdʒɪz ˈsɪɡnətɔriz tə rɪˈpɔrt ˈænjuəli/",
+      "pron": "obliges فيها /dʒ/؛ treaty فيها /tri/.",
+      "grammar": "oblige someone to: إلزام رسمي.",
+      "usage": "في خبر دبلوماسي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-029",
+      "en": "Behind the headline figure lies a far more complicated story.",
+      "ar": "ورا الرقم الرئيسي في حكاية أعقد بكتير.",
+      "ipa": "/bɪˈhaɪnd ðə ˈhɛdlaɪn ˈfɪɡjər laɪz ə fɑr mɔr ˈkɑmpləkeɪtɪd ˈstɔri/",
+      "pron": "headline فيها /hɛd/؛ lies فيها /aɪ/.",
+      "grammar": "قلب المكان: Behind X lies Y.",
+      "usage": "في تحليل بيانات.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-030",
+      "en": "The plan hinges on funding that has yet to be secured.",
+      "ar": "الخطة متوقفة على تمويل لسه ما اتضمنش.",
+      "ipa": "/ðə plæn ˈhɪndʒɪz ɑn ˈfʌndɪŋ ðæt hæz jɛt tə bi sɪˈkjʊrd/",
+      "pron": "hinges فيها /dʒ/؛ secured فيها /kjʊr/.",
+      "grammar": "hinge on: يتوقف على.",
+      "usage": "في تقييم خطة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-031",
+      "en": "Attention has shifted from the cause of the fire to who is accountable.",
+      "ar": "الاهتمام اتنقل من سبب الحريقة لمين المسؤول.",
+      "ipa": "/əˈtɛnʃən hæz ˈʃɪftɪd frʌm ðə kɔz əv ðə faɪər tə hu ɪz əˈkaʊntəbəl/",
+      "pron": "shifted فيها /ɪ/؛ accountable على coun.",
+      "grammar": "who is accountable: جملة اسمية بعد حرف جر.",
+      "usage": "في متابعة حادثة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-032",
+      "en": "The ban has been met with resistance from small businesses.",
+      "ar": "الحظر قابله مقاومة من أصحاب المشاريع الصغيرة.",
+      "ipa": "/ðə bæn hæz bɪn mɛt wɪð rɪˈzɪstəns frʌm smɔl ˈbɪznəsɪz/",
+      "pron": "ban فيها /æ/؛ resistance على sis.",
+      "grammar": "be met with: قوبل بـ.",
+      "usage": "في خبر تنظيمي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-033",
+      "en": "Forecasts have been revised so often that they have lost all value.",
+      "ar": "التوقعات اتعدلت مرات كتير لدرجة إنها فقدت قيمتها.",
+      "ipa": "/ˈfɔrkæsts hæv bɪn rɪˈvaɪzd soʊ ˈɔfən ðæt ðeɪ hæv lɔst ɔl ˈvælju/",
+      "pron": "forecasts فيها /ɔr/؛ value فيها /væl/.",
+      "grammar": "so + صفة + that: نتيجة مباشرة.",
+      "usage": "في نقد توقعات.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-034",
+      "en": "The two leaders agreed to resume talks at an unspecified date.",
+      "ar": "الزعيمين اتفقوا يستأنفوا المحادثات في تاريخ مش محدد.",
+      "ipa": "/ðə tu ˈlidərz əˈɡrid tə rɪˈzum tɔks ət ən ˌʌnspəˈsɪfaɪd deɪt/",
+      "pron": "resume هنا /rɪˈzum/؛ unspecified على spe.",
+      "grammar": "agree to + مصدر: موافقة على فعل.",
+      "usage": "في خبر سياسي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-035",
+      "en": "The evidence, though circumstantial, was enough to convince the jury.",
+      "ar": "الأدلة، مع إنها كانت قرائن، كفت إنها تقنع هيئة المحلفين.",
+      "ipa": "/ði ˈɛvədəns ðoʊ ˌsɝkəmˈstænʃəl wəz ɪˈnʌf tə kənˈvɪns ðə ˈdʒʊri/",
+      "pron": "circumstantial على stan؛ jury فيها /dʒʊr/.",
+      "grammar": "though + صفة بين فاصلتين: تنازل مختصر.",
+      "usage": "في تغطية محاكمة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-036",
+      "en": "The scheme has come in for criticism over its cost.",
+      "ar": "البرنامج اتعرض لنقد على تكلفته.",
+      "ipa": "/ðə skim hæz kʌm ɪn fər ˈkrɪtəsɪzəm ˈoʊvər ɪts kɔst/",
+      "pron": "come in for: فعل مركب بمعنى يتعرض لـ.",
+      "grammar": "come in for criticism: تعبير ثابت.",
+      "usage": "في خبر حكومي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-037",
+      "en": "Growth has slowed to a crawl, prompting fears of a downturn.",
+      "ar": "النمو بطأ لدرجة الزحف، وده أثار خوف من ركود.",
+      "ipa": "/ɡroʊθ hæz sloʊd tə ə krɔl ˈprɑmptɪŋ fɪrz əv ə ˈdaʊntɝn/",
+      "pron": "crawl فيها /ɔ/؛ downturn على down.",
+      "grammar": "prompting: اسم فاعل يوضح النتيجة.",
+      "usage": "في تحليل اقتصادي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-038",
+      "en": "The decision was reversed within hours after a public outcry.",
+      "ar": "القرار اترجع في خلال ساعات بعد غضب شعبي.",
+      "ipa": "/ðə dɪˈsɪʒən wəz rɪˈvɝst wɪˈðɪn aʊərz ˈæftər ə ˈpʌblɪk ˈaʊtkraɪ/",
+      "pron": "reversed فيها /ɝst/؛ outcry على out.",
+      "grammar": "within hours: مدة قصيرة دقيقة.",
+      "usage": "في متابعة قرار.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-039",
+      "en": "Observers say the outcome hinges on a handful of undecided voters.",
+      "ar": "المراقبين بيقولوا النتيجة متوقفة على شوية ناخبين لسه ما قرروش.",
+      "ipa": "/əbˈzɝvərz seɪ ði ˈaʊtkʌm ˈhɪndʒɪz ɑn ə ˈhændfʊl əv ˌʌndɪˈsaɪdɪd ˈvoʊtərz/",
+      "pron": "observers فيها /z/؛ undecided على ci.",
+      "grammar": "a handful of: عدد صغير.",
+      "usage": "في تحليل انتخابات.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-040",
+      "en": "The leak exposed how thinly the department had been staffed.",
+      "ar": "التسريب كشف إن الإدارة كانت شغالة بعدد قليل جداً.",
+      "ipa": "/ðə lik ɪkˈspoʊzd haʊ ˈθɪnli ðə dɪˈpɑrtmənt hæd bɪn stæft/",
+      "pron": "leak فيها /lik/؛ staffed فيها /æft/.",
+      "grammar": "how + ظرف: جملة اسمية مفعول.",
+      "usage": "في متابعة فضيحة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-041",
+      "en": "Claims of progress have been treated with skepticism.",
+      "ar": "الادعاءات بالتقدم اتعاملت معاها بحذر ورفض.",
+      "ipa": "/kleɪmz əv ˈprɑɡrɛs hæv bɪn ˈtritɪd wɪð ˈskɛptəsɪzəm/",
+      "pron": "progress هنا /ˈprɑɡrɛs/؛ skepticism على skep.",
+      "grammar": "be treated with: يعامل بطريقة معينة.",
+      "usage": "في تعليق صحفي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-042",
+      "en": "The inquiry is expected to report its findings next spring.",
+      "ar": "متوقع إن التحقيق يعلن نتايجه الربيع الجاي.",
+      "ipa": "/ði ɪnˈkwaɪri ɪz ɪkˈspɛktɪd tə rɪˈpɔrt ɪts ˈfaɪndɪŋz nɛkst sprɪŋ/",
+      "pron": "inquiry على qui؛ spring فيها /spr/.",
+      "grammar": "be expected to report: توقع رسمي.",
+      "usage": "في خبر قضائي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-043",
+      "en": "Trade between the two countries has all but dried up.",
+      "ar": "التجارة بين البلدين اختفت تقريباً.",
+      "ipa": "/treɪd bɪˈtwin ðə tu ˈkʌntriz hæz ɔl bʌt draɪd ʌp/",
+      "pron": "dried up تتداخل؛ countries فيها /tr/.",
+      "grammar": "dry up: فعل مركب بمعنى ينضب.",
+      "usage": "في خبر اقتصادي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-044",
+      "en": "The company has come under scrutiny over its environmental record.",
+      "ar": "الشركة بقت تحت مراجعة على سجلها البيئي.",
+      "ipa": "/ðə ˈkʌmpəni hæz kʌm ˈʌndər ˈskrutəni ˈoʊvər ɪts ɪnˌvaɪrənˈmɛntəl ˈrɛkərd/",
+      "pron": "scrutiny التشديد على scru؛ record هنا /ˈrɛkərd/.",
+      "grammar": "come under scrutiny: تعبير ثابت.",
+      "usage": "في تغطية تحقيق.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-045",
+      "en": "Some of the most vulnerable households have yet to receive any support.",
+      "ar": "بعض الأسر الأكتر احتياجاً لسه ما استلمتش أي دعم.",
+      "ipa": "/sʌm əv ðə moʊst ˈvʌlnərəbəl ˈhaʊshoʊldz hæv jɛt tə rɪˈsiv ˈɛni səˈpɔrt/",
+      "pron": "vulnerable فيها /vʌln/؛ households على house.",
+      "grammar": "have yet to receive: لسه ما استلمش.",
+      "usage": "في تقرير إنساني.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-046",
+      "en": "The announcement was greeted with skepticism by the unions.",
+      "ar": "الإعلان قابله الاتحادات بحذر ورفض.",
+      "ipa": "/ði əˈnaʊnsmənt wəz ˈɡritɪd wɪð ˈskɛptəsɪzəm baɪ ðə ˈjunjənz/",
+      "pron": "greeted فيها /ɡri/؛ unions فيها /junj/.",
+      "grammar": "be greeted with: استقبال برد فعل.",
+      "usage": "في خبر عمالي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-047",
+      "en": "Far from resolving the dispute, the ruling has deepened it.",
+      "ar": "بدل ما يحل النزاع، الحكم زوّده.",
+      "ipa": "/fɑr frʌm rɪˈzɑlvɪŋ ðə dɪˈspjut ðə ˈrulɪŋ hæz ˈdipənd ɪt/",
+      "pron": "dispute هنا /dɪˈspjut/؛ deepened على deep.",
+      "grammar": "Far from + ing: نفي لما هو متوقع.",
+      "usage": "في تحليل حكم.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-048",
+      "en": "Underlying the headline number is a steady decline in manufacturing.",
+      "ar": "ورا الرقم المعلن في تراجع ثابت في التصنيع.",
+      "ipa": "/ˌʌndərˈlaɪɪŋ ðə ˈhɛdlaɪn ˈnʌmbər ɪz ə ˈstɛdi dɪˈklaɪn ɪn ˌmænjuˈfæktʃərɪŋ/",
+      "pron": "underlying على ly؛ manufacturing على fac.",
+      "grammar": "قلب المكان: Underlying X is Y.",
+      "usage": "في تحليل بيانات.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-049",
+      "en": "The authorities have pledged to step up inspections.",
+      "ar": "السلطات وعدت إنها تزود التفتيش.",
+      "ipa": "/ði əˈθɔrətiz hæv plɛdʒd tə stɛp ʌp ɪnˈspɛkʃənz/",
+      "pron": "pledged فيها /dʒd/؛ inspections على spec.",
+      "grammar": "step up: فعل مركب بمعنى يزود.",
+      "usage": "في خبر تنظيمي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-media-050",
+      "en": "Whether the policy will survive the next election is anyone's guess.",
+      "ar": "هل السياسة هتعيش للانتخابات الجاية، دي حاجة محدش يعرفها.",
+      "ipa": "/ˈwɛðər ðə ˈpɑləsi wɪl sərˈvaɪv ðə nɛkst ɪˈlɛkʃən ɪz ˈɛniwʌnz ɡɛs/",
+      "pron": "whether فيها /ð/؛ survive على vive.",
+      "grammar": "Whether ... is anyone's guess: عدم يقين.",
+      "usage": "في تعليق سياسي.",
+      "level": "C1"
+    }
+  ]
+}

@@ -12,6 +12,7 @@ const ICONS = {
   time: '🕒', family: '👨‍👩‍👧', numbers: '🔢', weather: '🌤️', study: '📚',
   airport: '🛫', transport: '🚌', housing: '🏠', email: '📧',
   social: '🎉', sports: '⚽', technology: '💻', cooking: '🍳', beauty: '💅',
+  'c1-opinion': '🗣️', 'c1-work': '📊', 'c1-media': '📰',
 };
 
 const files = readdirSync(dataDir).filter(f => f.endsWith('.json') && f !== 'index.json').sort();
@@ -35,7 +36,8 @@ for (const file of files) {
   });
 }
 const ORDER = ['greetings','smalltalk','polite','travel','hotel','restaurant','shopping','money','doctor','phone','work','directions','emergency','feelings','complaints','time','family','numbers','weather','study',
-  'airport','transport','housing','email','social','sports','technology','cooking','beauty'];
+  'airport','transport','housing','email','social','sports','technology','cooking','beauty',
+  'c1-opinion','c1-work','c1-media'];
 const rank = id => { const i = ORDER.indexOf(id); return i === -1 ? 999 : i; };
 topics.sort((a, b) => rank(a.id) - rank(b.id) || a.id.localeCompare(b.id));
 const total = topics.reduce((n, t) => n + t.count, 0);

@@ -123,7 +123,7 @@ function render() {
       ${fieldHtml(it, i)}
       ${mode === 'sentence' ? `<label><span>المستوى</span>
         <select data-field="level" data-i="${i}">
-          ${['A1', 'A2', 'B1', 'B2'].map(l => `<option${it.s.level === l ? ' selected' : ''}>${l}</option>`).join('')}
+          ${['A1', 'A2', 'B1', 'B2', 'C1'].map(l => `<option${it.s.level === l ? ' selected' : ''}>${l}</option>`).join('')}
         </select>
       </label>` : ''}
     </div>`).join('');

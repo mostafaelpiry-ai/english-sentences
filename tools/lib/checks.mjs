@@ -1,5 +1,5 @@
 // قواعد التحقق المشتركة بين validate.mjs و check-draft.mjs
-export const LEVELS = ['A1', 'A2', 'B1', 'B2'];
+export const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 export const FIELDS = ['id', 'en', 'ar', 'ipa', 'pron', 'grammar', 'usage'];
 // حدود الطول اللي بتتكتب في برومبت التوليد كمان
 export const LIMITS = { en: 120, pron: 200, grammar: 190, usage: 190 };
@@ -38,7 +38,7 @@ export function checkSentence(s, opts = {}) {
     if (typeof s.fast !== 'string' || !s.fast.trim()) errors.push(`${where}: "fast" must be a non-empty string when present`);
     else if (s.en && s.fast.trim().length >= s.en.trim().length) warnings.push(`${where}: fast form is not shorter than the sentence`);
   }
-  if (s.level === undefined) warnings.push(`${where}: no level (A1|A2|B1|B2)`);
+  if (s.level === undefined) warnings.push(`${where}: no level (A1|A2|B1|B2|C1)`);
   else if (typeof s.level !== 'string' || !LEVELS.includes(s.level)) {
     errors.push(`${where}: level must be one of ${LEVELS.join('|')}, got ${JSON.stringify(s.level)}`);
   }

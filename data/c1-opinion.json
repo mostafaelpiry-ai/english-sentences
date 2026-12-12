@@ -1,0 +1,507 @@
+{
+  "id": "c1-opinion",
+  "title": "رأي ومناقشة C1",
+  "titleEn": "Opinion and argument (C1)",
+  "sentences": [
+    {
+      "id": "c1-opinion-001",
+      "en": "I'd argue that the benefits, however modest, outweigh the risks involved.",
+      "ar": "أنا شايف إن الفوايد، حتى لو بسيطة، أكبر من المخاطر.",
+      "ipa": "/aɪd ˈɑrɡju ðæt ðə ˈbɛnəfɪts haʊˈɛvər ˈmɑdəst aʊtˈweɪ ðə rɪsks ɪnˈvɑlvd/",
+      "pron": "argue فيها /ɡju/ مش /ɡu/؛ outweigh التشديد على way.",
+      "grammar": "however + صفة وسط الجملة = مهما كان، بين فاصلتين.",
+      "usage": "في نقاش محترم لما تعرض رأيك بهدوء.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-002",
+      "en": "Not only does the policy fail to cut costs, it also pushes the burden onto the poorest.",
+      "ar": "السياسة مش بس مش بتقلل التكاليف، كمان بتحمّل العبء على أفقر الناس.",
+      "ipa": "/nɑt ˈoʊnli dʌz ðə ˈpɑləsi feɪl tə kʌt kɔsts ɪt ˈɔlsoʊ ˈpʊʃɪz ðə ˈbɝdən ˈɑntu ðə ˈpurəst/",
+      "pron": "burden فيها /ɝ/ زي bird؛ onto التشديد على on.",
+      "grammar": "Not only + فعل مساعد + فاعل، وبعدها also.",
+      "usage": "في كتابة رأي أو مناظرة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-003",
+      "en": "Rarely have I come across an argument that holds water so well.",
+      "ar": "نادراً ما قابلت حجة متماسكة بالشكل ده.",
+      "ipa": "/ˈrɛrli hæv aɪ kʌm əˈkrɔs ən ˈɑrɡjəmənt ðæt hoʊldz ˈwɔtər soʊ wɛl/",
+      "pron": "rarely التشديد على rar؛ holds water تعبير بمعنى متماسك.",
+      "grammar": "Rarely + have + فاعل: قلب بعد ظرف منفي.",
+      "usage": "إعجاب بفكرة حد.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-004",
+      "en": "It is precisely because the data is incomplete that I'd rather wait.",
+      "ar": "بالظبط عشان البيانات ناقصة، أنا أفضل أستنى.",
+      "ipa": "/ɪt ɪz prɪˈsaɪsli bɪˈkɔz ðə ˈdeɪtə ɪz ɪnkəmˈplit ðæt aɪd ˈræðər weɪt/",
+      "pron": "precisely التشديد على cise؛ rather فيها /ð/.",
+      "grammar": "It is because ... that ...: تركيز على السبب.",
+      "usage": "لما تبرر قرار الانتظار.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-005",
+      "en": "Admittedly, the plan is ambitious; that said, nothing about it is impossible.",
+      "ar": "مسلّم إن الخطة طموحة؛ بس مع كده مفيش فيها حاجة مستحيلة.",
+      "ipa": "/ədˈmɪtɪdli ðə plæn ɪz æmˈbɪʃəs ðæt sɛd ˈnʌθɪŋ əˈbaʊt ɪt ɪz ɪmˈpɑsəbəl/",
+      "pron": "admittedly التشديد على mit؛ ambitious على bi.",
+      "grammar": "Admittedly ... ; that said ...: تنازل ثم تحوّل.",
+      "usage": "تعترض على جزء وتساند الباقي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-006",
+      "en": "Were the council to reject the proposal, the whole project would collapse.",
+      "ar": "لو المجلس رفض الاقتراح، المشروع كله هينهار.",
+      "ipa": "/wɝ ðə ˈkaʊnsəl tə rɪˈdʒɛkt ðə prəˈpoʊzəl ðə hoʊl ˈprɑdʒɛkt wʊd kəˈlæps/",
+      "pron": "were فيها /wɝ/؛ proposal التشديد على po.",
+      "grammar": "Were + فاعل + to + مصدر = شرط تخيلي رسمي.",
+      "usage": "تحذير في نقاش رسمي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-007",
+      "en": "The extent to which poverty drives crime is still fiercely debated.",
+      "ar": "لحد إيه الفقر بيسبب الجريمة، ده لسه عليه خلاف كبير.",
+      "ipa": "/ði ɪkˈstɛnt tə wɪtʃ ˈpɑvərti draɪvz kraɪm ɪz stɪl ˈfɪrsli bɪˈbeɪtɪd/",
+      "pron": "extent التشديد على tent؛ fiercely فيها /ɝ/.",
+      "grammar": "the extent to which: اسم موصول بعد اسم مجرد.",
+      "usage": "في كلام أكاديمي أو تحليلي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-008",
+      "en": "I beg to differ; the figures tell a rather different story.",
+      "ar": "أنا مش متفق خالص؛ الأرقام بتحكي حكاية تانية.",
+      "ipa": "/aɪ bɛɡ tə ˈdɪfər ðə ˈfɪɡjərz tɛl ə ˈræðər ˈdɪfrənt ˈstɔri/",
+      "pron": "differ التشديد على di؛ figures فيها /ɡj/.",
+      "grammar": "beg to differ: تعبير مهذب للاعتراض.",
+      "usage": "اعتراض مهذب في اجتماع.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-009",
+      "en": "Having weighed both options, I'm inclined to think the cheaper one is the wiser bet.",
+      "ar": "بعد ما وزنت الاختيارين، ميّال لإني أقول إن الأرخص هو الاختيار الأذكى.",
+      "ipa": "/ˈhævɪŋ weɪd boʊθ ˈɑpʃənz aɪm ɪnˈklaɪnd tə θɪŋk ðə ˈtʃipər wʌn ɪz ðə ˈwaɪzər bɛt/",
+      "pron": "weighed فيها /eɪ/ والـ gh صامتة؛ inclined على clined.",
+      "grammar": "Having + التصريف الثالث = حدث قبل الحدث الأساسي.",
+      "usage": "لما تشرح إزاي وصلت لقرار.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-010",
+      "en": "Insofar as the budget allows, we should expand the programme next year.",
+      "ar": "في حدود اللي الميزانية تسمح بيه، المفروض نوسّع البرنامج السنة الجاية.",
+      "ipa": "/ɪnsəˈfɑr æz ðə ˈbʌdʒɪt əˈlaʊz wi ʃʊd ɪkˈspænd ðə ˈproʊɡræm nɛkst jɪr/",
+      "pron": "insofar التشديد على far؛ programme التشديد على pro.",
+      "grammar": "insofar as = بقدر ما / في حدود ما.",
+      "usage": "في كلام مهني أو سياسي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-011",
+      "en": "It would be fair to say that the response has been lukewarm at best.",
+      "ar": "من الإنصاف نقول إن الرد كان فاتر على أحسن تقدير.",
+      "ipa": "/ɪt wʊd bi fɛr tə seɪ ðæt ðə rɪˈspɑns hæz bɪn ˈlukwɔrm ət bɛst/",
+      "pron": "lukewarm التشديد على lu؛ at best تتداخل الصوتين.",
+      "grammar": "It would be fair to say that: تلطيف للحكم.",
+      "usage": "تقييم دبلوماسي لنتيجة ضعيفة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-012",
+      "en": "Lest we forget, the same mistake was made barely a decade ago.",
+      "ar": "ما ننساش إن نفس الغلطة اتعملت من عشر سنين بالظبط.",
+      "ipa": "/lɛst wi fərˈɡɛt ðə seɪm mɪˈsteɪk wəz meɪd ˈbɛrli ə ˈdɛkeɪd əˈɡoʊ/",
+      "pron": "lest تتنطق كلمة واحدة /lɛst/؛ decade التشديد على dec.",
+      "grammar": "lest + فاعل + فعل = عشان ما يحصلش.",
+      "usage": "تحذير بلهجة أدبية.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-013",
+      "en": "While I accept the principle, I take issue with the way it's being applied.",
+      "ar": "أنا موافق على المبدأ، بس عندي اعتراض على طريقة تطبيقه.",
+      "ipa": "/waɪl aɪ əkˈsɛpt ðə ˈprɪnsəpəl aɪ teɪk ˈɪʃu wɪð ðə weɪ ɪts ˈbiɪŋ əˈplaɪd/",
+      "pron": "principle من غير /t/ في الآخر؛ take issue تتداخل.",
+      "grammar": "While = مع إن، بتوصل تنازل.",
+      "usage": "اعتراض على التنفيذ مش على الفكرة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-014",
+      "en": "To put it bluntly, the committee has done little more than buy time.",
+      "ar": "بصراحة كده، اللجنة ما عملتش أكتر من إنها كسبت وقت.",
+      "ipa": "/tə pʊt ɪt ˈblʌntli ðə kəˈmɪti hæz dʌn ˈlɪtəl mɔr ðæn baɪ taɪm/",
+      "pron": "bluntly التشديد على blunt؛ committee التشديد على mit.",
+      "grammar": "To put it bluntly: تمهيد للصراحة.",
+      "usage": "لما تحب تدخل في الموضوع بصراحة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-015",
+      "en": "The proposal has its merits, albeit fewer than its supporters claim.",
+      "ar": "الاقتراح ليه مزايا، مع إنها أقل من اللي أنصاره بيقولوه.",
+      "ipa": "/ðə prəˈpoʊzəl hæz ɪts ˈmɛrɪts ɔlˈbiɪt ˈfjuər ðæn ɪts səˈpɔrtərz kleɪm/",
+      "pron": "albeit تتنطق كلمة واحدة /ɔlˈbiɪt/.",
+      "grammar": "albeit = مع إن، بتدخل قبل صفة أو عبارة قصيرة.",
+      "usage": "تقييم متوازن.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-016",
+      "en": "There is little doubt that the delay was avoidable.",
+      "ar": "مفيش شك إن التأخير كان ممكن نتجنبه.",
+      "ipa": "/ðɛr ɪz ˈlɪtəl daʊt ðæt ðə dɪˈleɪ wəz əˈvɔɪdəbəl/",
+      "pron": "doubt فيها b صامتة؛ avoidable التشديد على void.",
+      "grammar": "There is little doubt that: نفي قوي مخفف.",
+      "usage": "في تحليل أخطاء إدارية.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-017",
+      "en": "Under no circumstances should staff share client details on personal phones.",
+      "ar": "تحت أي ظرف ممنوع الموظفين يشاركوا بيانات العملاء على موبايلاتهم الشخصية.",
+      "ipa": "/ˈʌndər noʊ ˈsɝkəmstænsɪz ʃʊd stæf ʃɛr ˈklaɪənt ˈditeɪlz ɑn ˈpɝsənəl foʊnz/",
+      "pron": "circumstances التشديد على cum؛ staff فيها /æ/.",
+      "grammar": "Under no circumstances + should + فاعل: قلب إلزامي.",
+      "usage": "تعليمات عمل صارمة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-018",
+      "en": "What worries me most is not the cost but the precedent it sets.",
+      "ar": "أكتر حاجة قلقاني مش التكلفة، لكن السابقة اللي بيعملها.",
+      "ipa": "/wʌt ˈwɝiz mi moʊst ɪz nɑt ðə kɔst bʌt ðə ˈprɛsədənt ɪt sɛts/",
+      "pron": "worries فيها /ɝ/؛ precedent التشديد على pre.",
+      "grammar": "What ... is ...: جملة اسمية للتركيز.",
+      "usage": "لما تنبه من نتيجة بعيدة المدى.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-019",
+      "en": "Broadly speaking, the evidence points in one direction.",
+      "ar": "بشكل عام، الأدلة كلها في اتجاه واحد.",
+      "ipa": "/ˈbrɔdli ˈspikɪŋ ði ˈɛvədəns pɔɪnts ɪn wʌn dəˈrɛkʃən/",
+      "pron": "broadly فيها /ɔ/؛ evidence التشديد على ev.",
+      "grammar": "Broadly speaking: ظرف يلخص الرأي.",
+      "usage": "بداية تلخيص.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-020",
+      "en": "It stands to reason that a tired team makes poorer decisions.",
+      "ar": "منطقي إن فريق مرهق بياخد قرارات أضعف.",
+      "ipa": "/ɪt stændz tə ˈrizən ðæt ə ˈtaɪərd tim meɪks ˈpʊrər dɪˈsɪʒənz/",
+      "pron": "reason فيها z مش s؛ poorer التشديد على poor.",
+      "grammar": "It stands to reason that: استنتاج منطقي.",
+      "usage": "في نقاش إداري.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-021",
+      "en": "I'm not entirely convinced, though I see where you're coming from.",
+      "ar": "مش مقتنع تماماً، بس فاهم منين جاي رأيك.",
+      "ipa": "/aɪm nɑt ɪnˈtaɪərli kənˈvɪnst ðoʊ aɪ si wɛr jʊr ˈkʌmɪŋ frʌm/",
+      "pron": "convinced فيها /st/ في الآخر؛ though بتخفف.",
+      "grammar": "though في آخر الجملة = بس / مع كده.",
+      "usage": "رفض مهذب للفكرة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-022",
+      "en": "Let's play devil's advocate for a moment and assume the plan fails.",
+      "ar": "خلينا ناخد الرأي المعاكس شوية ونفترض إن الخطة فشلت.",
+      "ipa": "/lɛts pleɪ ˈdɛvəlz ˈædvəkət fər ə ˈmoʊmənt ænd əˈsum ðə plæn feɪlz/",
+      "pron": "advocate هنا اسم /ˈædvəkət/ مش /ˈædvəkeɪt/.",
+      "grammar": "Let's + مصدر: اقتراح؛ for a moment ظرف مؤقت.",
+      "usage": "في مناقشة جماعية.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-023",
+      "en": "The argument falls apart the moment you check the original figures.",
+      "ar": "الحجة بتتهد لحظة ما تراجع الأرقام الأصلية.",
+      "ipa": "/ði ˈɑrɡjəmənt fɔlz əˈpɑrt ðə ˈmoʊmənt ju tʃɛk ði əˈrɪdʒənəl ˈfɪɡjərz/",
+      "pron": "falls apart تتداخل /fɔlzəˈpɑrt/.",
+      "grammar": "the moment = بمجرد ما.",
+      "usage": "تفنيد حجة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-024",
+      "en": "Should you need more time, just say so before Friday.",
+      "ar": "لو احتجت وقت أكتر، قول قبل الجمعة.",
+      "ipa": "/ʃʊd ju nid mɔr taɪm dʒʌst seɪ soʊ bɪˈfɔr ˈfraɪdeɪ/",
+      "pron": "should في الأول تتنطق هادية /ʃʊd/.",
+      "grammar": "Should + فاعل: شرط رسمي بدل if.",
+      "usage": "إيميل عمل مهذب.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-025",
+      "en": "There's a fine line between confidence and arrogance.",
+      "ar": "في خط رفيع بين الثقة والغرور.",
+      "ipa": "/ðɛrz ə faɪn laɪn bɪˈtwin ˈkɑnfədəns ænd ˈɛrəɡəns/",
+      "pron": "arrogance التشديد على ar؛ fine فيها /aɪ/.",
+      "grammar": "There's a fine line between X and Y: تعبير.",
+      "usage": "نصيحة أو تعليق على سلوك.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-026",
+      "en": "For what it's worth, I think you handled it as well as anyone could.",
+      "ar": "لو ده يسوى حاجة عندك، أنا شايف إنك تصرفت أحسن ما ممكن.",
+      "ipa": "/fər wʌt ɪts wɝθ aɪ θɪŋk ju ˈhændəld ɪt æz wɛl æz ˈɛniwʌn kʊd/",
+      "pron": "worth فيها /ɝ/ و th؛ handled فيها /dəld/.",
+      "grammar": "as well as anyone could: مقارنة بمسند محذوف.",
+      "usage": "تطمين حد بعد موقف صعب.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-027",
+      "en": "On balance, the advantages outweigh the drawbacks.",
+      "ar": "بالمحصلة، المزايا أكتر من العيوب.",
+      "ipa": "/ɑn ˈbæləns ði ædˈvæntɪdʒɪz aʊtˈweɪ ðə ˈdrɔbæks/",
+      "pron": "advantages التشديد على van؛ drawbacks فيها /ɔ/.",
+      "grammar": "On balance: رابط يلخص الموازنة.",
+      "usage": "ختام تقييم.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-028",
+      "en": "The problem, as I see it, lies in how the targets were set.",
+      "ar": "المشكلة، زي ما شايفها، في طريقة تحديد الأهداف.",
+      "ipa": "/ðə ˈprɑbləm æz aɪ si ɪt laɪz ɪn haʊ ðə ˈtɑrɡɪts wɝ sɛt/",
+      "pron": "lies فيها /aɪ/؛ targets التشديد على tar.",
+      "grammar": "as I see it: جملة اعتراضية بين فاصلتين.",
+      "usage": "تقديم رأي شخصي في نقاش.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-029",
+      "en": "It's not so much the money as the principle that bothers people.",
+      "ar": "اللي مضايق الناس مش الفلوس قد المبدأ.",
+      "ipa": "/ɪts nɑt soʊ mʌtʃ ðə ˈmʌni æz ðə ˈprɪnsəpəl ðæt ˈbɑðərz ˈpipəl/",
+      "pron": "bothers فيها /ð/؛ principle من غير /t/.",
+      "grammar": "not so much X as Y: تصحيح المقارنة.",
+      "usage": "لما توضح سبب الاعتراض الحقيقي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-030",
+      "en": "Few would deny that the timing could hardly have been worse.",
+      "ar": "قليل اللي هينكروا إن التوقيت مكانش ممكن يكون أسوأ.",
+      "ipa": "/fju wʊd dɪˈnaɪ ðæt ðə ˈtaɪmɪŋ kʊd ˈhɑrdli hæv bɪn wɝs/",
+      "pron": "hardly فيها /ɑr/؛ worse فيها /ɝ/.",
+      "grammar": "could hardly have been: نفي مخفف بمعنى الإثبات.",
+      "usage": "تعليق على توقيت سيء.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-031",
+      "en": "Provided that everyone agrees, we can move ahead next week.",
+      "ar": "بشرط إن الكل يوافق، نقدر نتحرك الأسبوع الجاي.",
+      "ipa": "/prəˈvaɪdɪd ðæt ˈɛvriwʌn əˈɡriz wi kæn muv əˈhɛd nɛkst wik/",
+      "pron": "provided that تتنطق سريعة؛ ahead على head.",
+      "grammar": "Provided that = بشرط إن.",
+      "usage": "اتفاق مشروط.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-032",
+      "en": "I'd rather we didn't commit to anything until the report lands.",
+      "ar": "أفضل إننا منلتزمش بحاجة لحد ما التقرير يوصل.",
+      "ipa": "/aɪd ˈræðər wi ˈdɪdənt kəˈmɪt tə ˈɛniθɪŋ ənˈtɪl ðə rɪˈpɔrt lændz/",
+      "pron": "rather فيها /ð/؛ commit التشديد على mit.",
+      "grammar": "I'd rather + ماضي بسيط = تفضيل عن الحاضر.",
+      "usage": "في اجتماع قبل قرار.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-033",
+      "en": "This is where the two sides part company.",
+      "ar": "هنا بالظبط الطرفين بيفترقوا في الرأي.",
+      "ipa": "/ðɪs ɪz wɛr ðə tu saɪdz pɑrt ˈkʌmpəni/",
+      "pron": "part company تتداخل /pɑrtˈkʌmpəni/.",
+      "grammar": "This is where ...: ربط النقطة بالخلاف.",
+      "usage": "لما تحدد نقطة الخلاف.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-034",
+      "en": "By and large, people respond better to being asked than being told.",
+      "ar": "في المجمل، الناس بتستجيب أحسن لما تسألهم مش لما تأمرهم.",
+      "ipa": "/baɪ ænd lɑrdʒ ˈpipəl rɪˈspɑnd ˈbɛtər tə ˈbiɪŋ æskt ðæn ˈbiɪŋ toʊld/",
+      "pron": "large فيها /ɑr/ و /dʒ/؛ asked تتنطق /æskt/.",
+      "grammar": "being asked: اسم مبني للمجهول بعد حرف جر.",
+      "usage": "في كلام عن الإدارة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-035",
+      "en": "Notwithstanding the criticism, the team delivered on time.",
+      "ar": "رغم الانتقادات، الفريق سلّم في الميعاد.",
+      "ipa": "/ˈnɑtwɪθstændɪŋ ðə ˈkrɪtəsɪzəm ðə tim dɪˈlɪvərd ɑn taɪm/",
+      "pron": "notwithstanding التشديد على stand؛ delivered على liv.",
+      "grammar": "Notwithstanding = رغم، بتدخل قبل الاسم.",
+      "usage": "في تقرير رسمي.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-036",
+      "en": "I suspect the real reason has little to do with cost.",
+      "ar": "أظن السبب الحقيقي مالوش علاقة كبيرة بالتكلفة.",
+      "ipa": "/aɪ səˈspɛkt ðə ril ˈrizən hæz ˈlɪtəl tə du wɪð kɔst/",
+      "pron": "suspect هنا فعل /səˈspɛkt/ مش /ˈsʌspɛkt/.",
+      "grammar": "have little to do with: تعبير عن عدم العلاقة.",
+      "usage": "تحليل أسباب.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-037",
+      "en": "There's no denying that the results have been disappointing.",
+      "ar": "مفيش إنكار إن النتايج كانت مخيبة.",
+      "ipa": "/ðɛrz noʊ dɪˈnaɪɪŋ ðæt ðə rɪˈzʌlts hæv bɪn dɪsəˈpɔɪntɪŋ/",
+      "pron": "denying فيها /aɪ/؛ disappointing التشديد على poin.",
+      "grammar": "There's no denying that: تأكيد قوي.",
+      "usage": "إقرار بحقيقة مش مريحة.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-038",
+      "en": "Much as I admire her work, I can't defend that decision.",
+      "ar": "قد ما أنا معجب بشغلها، مش قادر أدافع عن القرار ده.",
+      "ipa": "/mʌtʃ æz aɪ ədˈmaɪər hɝ wɝk aɪ kænt dɪˈfɛnd ðæt dɪˈsɪʒən/",
+      "pron": "admire فيها /aɪər/؛ can't فيها /æ/.",
+      "grammar": "Much as + فاعل + فعل = مع إن / قد ما.",
+      "usage": "تنازل قبل نقد.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-039",
+      "en": "The longer we delay, the harder it becomes to reverse course.",
+      "ar": "كل ما نتأخر، صعب علينا نرجع في القرار.",
+      "ipa": "/ðə ˈlɔŋər wi dɪˈleɪ ðə ˈhɑrdər ɪt bɪˈkʌmz tə rɪˈvɝs kɔrs/",
+      "pron": "longer فيها /ŋɡ/؛ harder على har.",
+      "grammar": "The + مقارنة ... the + مقارنة: علاقة طردية.",
+      "usage": "تحذير من التسويف.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-040",
+      "en": "It's worth pointing out that no one was consulted beforehand.",
+      "ar": "يستاهل نذكر إن محدش اتشاور قبل كده.",
+      "ipa": "/ɪts wɝθ ˈpɔɪntɪŋ aʊt ðæt noʊ wʌn wəz kənˈsʌltɪd bɪˈfɔrhænd/",
+      "pron": "consulted فيها /ɪd/ في الآخر؛ beforehand تتداخل.",
+      "grammar": "It's worth + مصدر بـ ing: تقييم الفعل.",
+      "usage": "تنبيه على نقطة اتنسيت.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-041",
+      "en": "He talks a good game, but the numbers rarely back him up.",
+      "ar": "كلامه حلو، بس الأرقام نادراً ما بتسنده.",
+      "ipa": "/hi tɔks ə ɡʊd ɡeɪm bʌt ðə ˈnʌmbərz ˈrɛrli bæk hɪm ʌp/",
+      "pron": "talks فيها /ɔ/؛ numbers فيها /ʌ/.",
+      "grammar": "back someone up: فعل مركب منفصل.",
+      "usage": "نقد لشخص كلامه أكتر من أفعاله.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-042",
+      "en": "The decision, however unpopular, was the right one.",
+      "ar": "القرار، مهما كان غير محبوب، كان الصح.",
+      "ipa": "/ðə dɪˈsɪʒən haʊˈɛvər ʌnˈpɑpjələr wəz ðə raɪt wʌn/",
+      "pron": "unpopular التشديد على po؛ however تتداخل.",
+      "grammar": "however + صفة بين فاصلتين = مهما كان.",
+      "usage": "دفاع عن قرار صعب.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-043",
+      "en": "I'd go so far as to say the whole approach needs rethinking.",
+      "ar": "أنا ممكن أروح لحد إني أقول إن المقاربة كلها محتاجة إعادة نظر.",
+      "ipa": "/aɪd ɡoʊ soʊ fɑr æz tə seɪ ðə hoʊl əˈproʊtʃ nidz riˈθɪŋkɪŋ/",
+      "pron": "approach فيها /tʃ/؛ rethinking فيها /θ/.",
+      "grammar": "go so far as to: تعبير عن أقصى موقف.",
+      "usage": "لما تكون حاسم في نقدك.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-044",
+      "en": "At the end of the day, it's a judgement call.",
+      "ar": "في الآخر، دي مسألة تقدير شخصي.",
+      "ipa": "/ət ði ɛnd əv ðə deɪ ɪts ə ˈdʒʌdʒmənt kɔl/",
+      "pron": "judgement فيها /dʒ/؛ call فيها /ɔ/.",
+      "grammar": "At the end of the day: رابط مجازي للخلاصة.",
+      "usage": "ختام نقاش طويل.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-045",
+      "en": "Neither side has budged an inch since the talks began.",
+      "ar": "ولا طرف تحرك شبر من أول المفاوضات.",
+      "ipa": "/ˈniðər saɪd hæz bʌdʒd ən ɪntʃ sɪns ðə tɔks bɪˈɡæn/",
+      "pron": "neither هنا /ˈniðər/؛ budged فيها /dʒd/.",
+      "grammar": "Neither side: نفي للطرفين.",
+      "usage": "وصف جمود في تفاوض.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-046",
+      "en": "It would be premature to draw conclusions from one survey.",
+      "ar": "بدري إننا نستنتج من استبيان واحد.",
+      "ipa": "/ɪt wʊd bi ˌpriməˈtʊr tə drɔ kənˈkluʒənz frʌm wʌn ˈsɝveɪ/",
+      "pron": "premature التشديد على tur؛ survey هنا /ˈsɝveɪ/.",
+      "grammar": "It would be + صفة + to: تقييم الفعل.",
+      "usage": "تحذير من استنتاج سريع.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-047",
+      "en": "The evidence, such as it is, hardly supports that claim.",
+      "ar": "الأدلة، على قلتها، بالعافية بتسند الادعاء ده.",
+      "ipa": "/ði ˈɛvədəns sʌtʃ æz ɪt ɪz ˈhɑrdli səˈpɔrts ðæt kleɪm/",
+      "pron": "such as it is تتنطق سريعة؛ supports على ports.",
+      "grammar": "such as it is: تعبير تقليل من القيمة.",
+      "usage": "تشكيك في دليل ضعيف.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-048",
+      "en": "We may well be underestimating how much this will cost.",
+      "ar": "ممكن جداً إحنا بنقلل من تكلفة الموضوع ده.",
+      "ipa": "/wi meɪ wɛl bi ˌʌndərˈɛstəmeɪtɪŋ haʊ mʌtʃ ðɪs wɪl kɔst/",
+      "pron": "underestimating التشديد على es؛ may well تتداخل.",
+      "grammar": "may well = ممكن جداً.",
+      "usage": "تحذير من تقدير متحفظ.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-049",
+      "en": "That's a fair point, and it rather changes the picture.",
+      "ar": "دي نقطة عادلة، وهي فعلاً بتغير الصورة.",
+      "ipa": "/ðæts ə fɛr pɔɪnt ænd ɪt ˈræðər ˈtʃeɪndʒɪz ðə ˈpɪktʃər/",
+      "pron": "rather فيها /ð/؛ picture فيها /tʃ/.",
+      "grammar": "rather هنا بمعنى فعلاً / لحد كبير.",
+      "usage": "قبول حجة الخصم.",
+      "level": "C1"
+    },
+    {
+      "id": "c1-opinion-050",
+      "en": "All things considered, I'd back the second proposal.",
+      "ar": "بعد ما نحسب كل حاجة، أنا هسند الاقتراح التاني.",
+      "ipa": "/ɔl θɪŋz kənˈsɪdərd aɪd bæk ðə ˈsɛkənd prəˈpoʊzəl/",
+      "pron": "considered فيها /d/؛ proposal التشديد على po.",
+      "grammar": "All things considered: عبارة مستقلة.",
+      "usage": "ختام برأي نهائي.",
+      "level": "C1"
+    }
+  ]
+}

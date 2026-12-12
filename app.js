@@ -77,7 +77,7 @@ function loadStorage() {
       if (typeof s.rate === 'number') state.settings.rate = Math.min(1.3, Math.max(0.5, s.rate));
       if (typeof s.newPerDay === 'number') state.settings.newPerDay = Math.min(50, Math.max(1, Math.round(s.newPerDay)));
       if (typeof s.reverse === 'boolean') state.settings.reverse = s.reverse;
-      if (typeof s.level === 'string' && ['all', 'A1', 'A2', 'B1', 'B2'].includes(s.level)) state.settings.level = s.level;
+      if (typeof s.level === 'string' && ['all', 'A1', 'A2', 'B1', 'B2', 'C1'].includes(s.level)) state.settings.level = s.level;
     }
     const iv = JSON.parse(localStorage.getItem(LS.interview) || '{}');
     if (iv && typeof iv === 'object') {
@@ -1940,7 +1940,7 @@ function addMineSentence(obj) {
     pron: String(obj.pron || '').trim(),
     grammar: String(obj.grammar || '').trim(),
     usage: String(obj.usage || '').trim(),
-    level: ['A1', 'A2', 'B1', 'B2'].includes(obj.level) ? obj.level : '',
+    level: ['A1', 'A2', 'B1', 'B2', 'C1'].includes(obj.level) ? obj.level : '',
     addedAt: new Date().toISOString().slice(0, 10),
   };
   state.mine.push(s);
@@ -2004,7 +2004,7 @@ function renderMineForm() {
         <label class="field"><span>كلمات صعبة</span><input id="mPron" placeholder="repeat التشديد على الجزء التاني" value="${esc(p.pron || '')}"></label>
         <label class="field"><span>القاعدة</span><input id="mGrammar" placeholder="could أأدب من can في الطلب" value="${esc(p.grammar || '')}"></label>
         <label class="field"><span>امتى تقولها</span><input id="mUsage" placeholder="لما مش سامع حد في مقابلة أو مكالمة" value="${esc(p.usage || '')}"></label>
-        <label class="field"><span>المستوى</span><select id="mLevel">${lvlOpt('', 'مش محدد')}${lvlOpt('A1', 'A1 · مبتدئ')}${lvlOpt('A2', 'A2 · تحت المتوسط')}${lvlOpt('B1', 'B1 · متوسط')}${lvlOpt('B2', 'B2 · فوق المتوسط')}</select></label>
+        <label class="field"><span>المستوى</span><select id="mLevel">${lvlOpt('', 'مش محدد')}${lvlOpt('A1', 'A1 · مبتدئ')}${lvlOpt('A2', 'A2 · تحت المتوسط')}${lvlOpt('B1', 'B1 · متوسط')}${lvlOpt('B2', 'B2 · فوق المتوسط')}${lvlOpt('C1', 'C1 · متقدم')}</select></label>
       </details>
       <p class="form-err" id="mErr" hidden></p>
       <div class="sheet-actions">
@@ -2724,7 +2724,7 @@ function renderMistakes() {
   };
 }
 /* ---------- الاختبار المبدئي ---------- */
-const PL_LEVELS = ['A1', 'A2', 'B1', 'B2'];
+const PL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const PL_LEN = 20;
 function plSave() { localStorage.setItem(LS.place, JSON.stringify(state.place)); }
 function plLoad() {
@@ -4025,7 +4025,7 @@ function applyImport(d, mode) {
   if (mineIn.length) {
     const clean = (x, id) => ({
       id, source: 'mine', en: x.en, ar: x.ar, ipa: cleanIpa(x.ipa), pron: x.pron || '',
-      grammar: x.grammar || '', usage: x.usage || '', level: ['A1', 'A2', 'B1', 'B2'].includes(x.level) ? x.level : '',
+      grammar: x.grammar || '', usage: x.usage || '', level: ['A1', 'A2', 'B1', 'B2', 'C1'].includes(x.level) ? x.level : '',
       addedAt: x.addedAt || new Date().toISOString().slice(0, 10),
     });
     if (mode === 'replace') {

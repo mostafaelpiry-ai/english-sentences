@@ -7,7 +7,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const LEVELS = ['A1', 'A2', 'B1', 'B2'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 // نفس الحدود اللي في validate.mjs
 const LIMITS = { en: 120, pron: 200, grammar: 190, usage: 190 };
 const FIELDS = ['en', 'ar', 'ipa', 'pron', 'grammar', 'usage', 'level'];

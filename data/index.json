@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 6000,
+  "total": 6150,
   "topics": [
     {
       "id": "greetings",
@@ -350,6 +350,39 @@
         "A2": 39,
         "A1": 40,
         "B2": 80
+      }
+    },
+    {
+      "id": "c1-opinion",
+      "title": "رأي ومناقشة C1",
+      "titleEn": "Opinion and argument (C1)",
+      "icon": "🗣️",
+      "file": "data/c1-opinion.json",
+      "count": 50,
+      "levels": {
+        "C1": 50
+      }
+    },
+    {
+      "id": "c1-work",
+      "title": "شغل وإدارة C1",
+      "titleEn": "Work and management (C1)",
+      "icon": "📊",
+      "file": "data/c1-work.json",
+      "count": 50,
+      "levels": {
+        "C1": 50
+      }
+    },
+    {
+      "id": "c1-media",
+      "title": "أخبار وتحليل C1",
+      "titleEn": "News and analysis (C1)",
+      "icon": "📰",
+      "file": "data/c1-media.json",
+      "count": 50,
+      "levels": {
+        "C1": 50
       }
     },
     {
