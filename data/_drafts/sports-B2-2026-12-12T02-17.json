@@ -1,0 +1,407 @@
+{
+ "topic": "sports",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I've been hitting the gym three mornings a week.",
+   "ar": "بروح الجيم تلات صبحات في الأسبوع.",
+   "ipa": "/aɪv bɪn ˈhɪtɪŋ ðə dʒɪm θri ˈmɔrnɪŋz ə wik/",
+   "pron": "hitting فيها /hɪt/.",
+   "grammar": "present perfect continuous.",
+   "usage": "روتين جيم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "He pulled a muscle in his hamstring during the warm-up.",
+   "ar": "شد عضلة في فخذه أثناء التسخين.",
+   "ipa": "/hi pʊld ə ˈmʌsəl ɪn hɪz ˈhæmstrɪŋ ˈdʊrɪŋ ðə wɔrm ʌp/",
+   "pron": "hamstring التشديد على ham.",
+   "grammar": "past simple.",
+   "usage": "إصابة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "We were two goals down at half-time and still won.",
+   "ar": "كنا متأخرين بهدفين في نص الوقت وكسبنا برضه.",
+   "ipa": "/wi wər tu goʊlz daʊn ət ˈhæfˌtaɪm ənd stɪl wʌn/",
+   "pron": "goals فيها /goʊlz/.",
+   "grammar": "two goals down.",
+   "usage": "حكاية ماتش.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I'd rather play five-a-side than go to the gym.",
+   "ar": "أفضل ألعب خماسي عن أروح الجيم.",
+   "ipa": "/aɪd ˈræðər pleɪ faɪv ə saɪd ðæn goʊ tə ðə dʒɪm/",
+   "pron": "gym فيها /dʒɪm/.",
+   "grammar": "rather ... than.",
+   "usage": "كورة مع أصحاب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "The referee blew the whistle before the ball crossed the line.",
+   "ar": "الحكم صفر قبل ما الكورة تعدي الخط.",
+   "ipa": "/ðə ˌrɛfəˈri blu ðə ˈwɪsəl bɪˈfɔr ðə bɔl krɔst ðə laɪn/",
+   "pron": "referee التشديد على ree.",
+   "grammar": "before + جملة.",
+   "usage": "ماتش.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I'm still sore from yesterday's session.",
+   "ar": "لسه جسمي بيوجعني من تمرين إمبارح.",
+   "ipa": "/aɪm stɪl sɔr frəm ˈyɛstərdeɪz ˈsɛʃən/",
+   "pron": "sore فيها /sɔr/.",
+   "grammar": "be sore from.",
+   "usage": "بعد تمرين.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "She holds the club record for the hundred metres.",
+   "ar": "هي صاحبة رقم النادي في المية متر.",
+   "ipa": "/ʃi hoʊldz ðə klʌb ˈrɛkərd fər ðə ˈhʌndrəd ˈmitərz/",
+   "pron": "record التشديد على re.",
+   "grammar": "hold a record.",
+   "usage": "مدح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "We need a draw to go through to the next round.",
+   "ar": "محتاجين تعادل عشان نطلع للدور اللي بعده.",
+   "ipa": "/wi nid ə drɔ tə goʊ θru tə ðə nɛkst raʊnd/",
+   "pron": "draw فيها /drɔ/.",
+   "grammar": "need + اسم + to.",
+   "usage": "ماتش.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I overdid it at the gym and couldn't walk properly for two days.",
+   "ar": "زودتها في الجيم ومقدرتش أمشي صح يومين.",
+   "ipa": "/aɪ ˌoʊvərˈdɪd ɪt ət ðə dʒɪm ənd ˈkʊdənt wɔk ˈprɑpərli fər tu deɪz/",
+   "pron": "overdid التشديد على did.",
+   "grammar": "couldn't + مصدر.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "He was sent off for a second yellow card.",
+   "ar": "اتطرد بسبب إنذار تاني.",
+   "ipa": "/hi wəz sɛnt ɔf fər ə ˈsɛkənd ˈyɛloʊ kɑrd/",
+   "pron": "yellow فيها /yɛl/.",
+   "grammar": "be sent off.",
+   "usage": "ماتش.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "They postponed the game because the pitch was flooded.",
+   "ar": "أجلوا الماتش لأن الملعب كان غرقان.",
+   "ipa": "/ðeɪ poʊstˈpoʊnd ðə geɪm bɪˈkɔz ðə pɪtʃ wəz ˈflʌdɪd/",
+   "pron": "flooded فيها /flʌd/.",
+   "grammar": "because + جملة.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I'd sooner swim than run in this heat.",
+   "ar": "أفضل أعوم عن أجري في الحر ده.",
+   "ipa": "/aɪd ˈsunər swɪm ðæn rʌn ɪn ðɪs hit/",
+   "pron": "swim فيها /swɪm/.",
+   "grammar": "would sooner ... than.",
+   "usage": "في الصيف.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Make sure you stretch before you start lifting.",
+   "ar": "اتأكد إنك تعمل تمارين استطالة قبل ما تشيل حديد.",
+   "ipa": "/meɪk ʃʊr ju strɛtʃ bɪˈfɔr ju stɑrt ˈlɪftɪŋ/",
+   "pron": "stretch فيها /strɛtʃ/.",
+   "grammar": "Make sure + جملة.",
+   "usage": "نصيحة جيم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Our team has been inconsistent all season.",
+   "ar": "فريقنا مستواه متذبذب طول الموسم.",
+   "ipa": "/aʊər tim hæz bɪn ˌɪnkənˈsɪstənt ɔl ˈsizən/",
+   "pron": "inconsistent التشديد على sis.",
+   "grammar": "present perfect.",
+   "usage": "تحليل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I lost count of how many laps I'd done.",
+   "ar": "نسيت عديت كام لفة.",
+   "ipa": "/aɪ lɔst kaʊnt əv haʊ mɛni læps aɪd dʌn/",
+   "pron": "laps فيها /læps/.",
+   "grammar": "lose count of.",
+   "usage": "في الجيم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "It's worth booking the court a week in advance.",
+   "ar": "يستاهل تحجز الملعب قبلها بأسبوع.",
+   "ipa": "/ɪts wɜrθ ˈbʊkɪŋ ðə kɔrt ə wik ɪn ədˈvæns/",
+   "pron": "court فيها /kɔrt/.",
+   "grammar": "It's worth + فعل + ing.",
+   "usage": "تنس.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "He's been out with a knee injury since March.",
+   "ar": "هو برّه الملعب بسبب إصابة في الركبة من مارس.",
+   "ipa": "/hiz bɪn aʊt wɪð ə ni ˈɪndʒəri sɪns mɑrtʃ/",
+   "pron": "knee فيها k صامتة.",
+   "grammar": "be out with an injury.",
+   "usage": "إصابة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "We ended up watching the second half at a café.",
+   "ar": "في الآخر اتفرجنا على الشوط التاني في قهوة.",
+   "ipa": "/wi ˈɛndɪd ʌp ˈwɑtʃɪŋ ðə ˈsɛkənd hæf ət ə kæˈfeɪ/",
+   "pron": "café التشديد على fei.",
+   "grammar": "end up + فعل + ing.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "The coach told us to keep the ball on the ground.",
+   "ar": "المدرب قالنا نلعب الكورة على الأرض.",
+   "ipa": "/ðə koʊtʃ toʊld ʌs tə kip ðə bɔl ɑn ðə graʊnd/",
+   "pron": "coach فيها /koʊtʃ/.",
+   "grammar": "tell someone to.",
+   "usage": "تعليمات.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I can't keep up with the pace of that class.",
+   "ar": "مش قادر أجاري سرعة الكلاس ده.",
+   "ipa": "/aɪ kænt kip ʌp wɪð ðə peɪs əv ðæt klæs/",
+   "pron": "pace فيها /peɪs/.",
+   "grammar": "keep up with.",
+   "usage": "في الجيم.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Let's warm up properly, or someone will get hurt.",
+   "ar": "خلينا نسخن صح، وإلا حد هيتأذى.",
+   "ipa": "/lɛts wɔrm ʌp ˈprɑpərli ɔr ˈsʌmwʌn wɪl gɛt hɜrt/",
+   "pron": "hurt فيها /hɜrt/.",
+   "grammar": "or + نتيجة.",
+   "usage": "قبل اللعب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "They equalised in the last minute of stoppage time.",
+   "ar": "عدلوا في آخر دقيقة من الوقت بدل الضايع.",
+   "ipa": "/ðeɪ ˈikwəˌlaɪzd ɪn ðə læst ˈmɪnɪt əv ˈstɑpɪdʒ taɪm/",
+   "pron": "equalised التشديد على i.",
+   "grammar": "past simple.",
+   "usage": "ماتش.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I'd have won if I hadn't slowed down at the end.",
+   "ar": "كنت كسبت لو مهديتش في الآخر.",
+   "ipa": "/aɪd hæv wʌn ɪf aɪ ˈhædənt sloʊd daʊn ət ði ɛnd/",
+   "pron": "slowed فيها /sloʊd/.",
+   "grammar": "Third conditional.",
+   "usage": "بعد سباق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "The pitch was waterlogged, so the game was postponed.",
+   "ar": "الملعب كان مليان ماية، فالماتش اتأجل.",
+   "ipa": "/ðə pɪtʃ wəz ˈwɔtərˌlɔgd soʊ ðə geɪm wəz poʊstˈpoʊnd/",
+   "pron": "postponed التشديد على poned.",
+   "grammar": "so + نتيجة.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "My back's been playing up since I started deadlifting.",
+   "ar": "ضهري بيشتكي من ساعة ما بدأت أرفع من الأرض.",
+   "ipa": "/maɪ bæks bɪn ˈpleɪɪŋ ʌp sɪns aɪ ˈstɑrtɪd ˈdɛdˌlɪftɪŋ/",
+   "pron": "deadlifting التشديد على dead.",
+   "grammar": "present perfect continuous.",
+   "usage": "إصابة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "We're through to the final for the first time in years.",
+   "ar": "وصلنا للنهائي لأول مرة من سنين.",
+   "ipa": "/wɪr θru tə ðə ˈfaɪnəl fər ðə fɜrst taɪm ɪn yɪrz/",
+   "pron": "final التشديد على fi.",
+   "grammar": "through to + اسم.",
+   "usage": "فرحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "It's not about winning; it's about showing up every week.",
+   "ar": "الموضوع مش الفوز، الموضوع إنك تلتزم كل أسبوع.",
+   "ipa": "/ɪts nɑt əˈbaʊt ˈwɪnɪŋ ɪts əˈbaʊt ˈʃoʊɪŋ ʌp ˈɛvri wik/",
+   "pron": "showing فيها /ʃoʊ/.",
+   "grammar": "not about ... it's about.",
+   "usage": "تشجيع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "He talked me into joining the five-a-side league.",
+   "ar": "أقنعني أدخل دوري الخماسي.",
+   "ipa": "/hi tɔkt mi ˈɪntu ˈdʒɔɪnɪŋ ðə faɪv ə saɪd lig/",
+   "pron": "league فيها /lig/.",
+   "grammar": "talk someone into.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I'd rather do a short workout than skip it completely.",
+   "ar": "أفضل أعمل تمرين قصير عن إني أسيبه خالص.",
+   "ipa": "/aɪd ˈræðər du ə ʃɔrt ˈwɜrkaʊt ðæn skɪp ɪt kəmˈplitli/",
+   "pron": "skip فيها /skɪp/.",
+   "grammar": "rather ... than.",
+   "usage": "التزام.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The team was criticised for defending too deep.",
+   "ar": "الفريق اتانتقد إنه بيدافع متأخر جداً.",
+   "ipa": "/ðə tim wəz ˈkrɪtəˌsaɪzd fər dɪˈfɛndɪŋ tu dip/",
+   "pron": "criticised التشديد على cri.",
+   "grammar": "be criticised for + ing.",
+   "usage": "تحليل.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I've put on a bit of weight since I stopped swimming.",
+   "ar": "زودت شوية من ساعة ما بطّلت أعوم.",
+   "ipa": "/aɪv pʊt ɑn ə bɪt əv weɪt sɪns aɪ stɑpt ˈswɪmɪŋ/",
+   "pron": "weight فيها gh صامتة.",
+   "grammar": "put on weight.",
+   "usage": "كلام شخصي.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Do you mind if I join your game?",
+   "ar": "تزعل لو ألعب معاكم؟",
+   "ipa": "/du ju maɪnd ɪf aɪ dʒɔɪn jər geɪm/",
+   "pron": "join فيها /dʒɔɪn/.",
+   "grammar": "Do you mind if.",
+   "usage": "في الملعب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "The goalkeeper kept them in the game.",
+   "ar": "حارس المرمى هو اللي خلاهم في الماتش.",
+   "ipa": "/ðə ˈgoʊlˌkipər kɛpt ðɛm ɪn ðə geɪm/",
+   "pron": "goalkeeper التشديد على goal.",
+   "grammar": "keep someone in.",
+   "usage": "ماتش.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "I need to build up my stamina before the marathon.",
+   "ar": "لازم أبني تحملي قبل الماراثون.",
+   "ipa": "/aɪ nid tə bɪld ʌp maɪ ˈstæmənə bɪˈfɔr ðə ˈmærəˌθɑn/",
+   "pron": "stamina التشديد على sta.",
+   "grammar": "build up + اسم.",
+   "usage": "تحضير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "They were awarded a penalty in the ninetieth minute.",
+   "ar": "اتحتسبلهم ضربة جزاء في الدقيقة التسعين.",
+   "ipa": "/ðeɪ wər əˈwɔrdɪd ə ˈpɛnəlti ɪn ðə ˈnaɪntiɪθ ˈmɪnɪt/",
+   "pron": "penalty التشديد على pen.",
+   "grammar": "be awarded + اسم.",
+   "usage": "ماتش.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "We got thrashed five nil on Saturday.",
+   "ar": "اتغلبنا خمسة صفر السبت.",
+   "ipa": "/wi gɑt θræʃt faɪv ˈnɪloʊ ɑn ˈsætərdeɪ/",
+   "pron": "thrashed فيها /θræʃt/.",
+   "grammar": "get + past participle.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I've finally got into the habit of running before work.",
+   "ar": "أخيراً اتعودت أجري قبل الشغل.",
+   "ipa": "/aɪv ˈfaɪnəli gɑt ˈɪntu ðə ˈhæbɪt əv ˈrʌnɪŋ bɪˈfɔr wɜrk/",
+   "pron": "habit فيها /hæb/.",
+   "grammar": "get into the habit of.",
+   "usage": "روتين.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "It's a friendly game, so don't take it too seriously.",
+   "ar": "دي ماتش ودية، فمتاخدهاش بجدية زيادة.",
+   "ipa": "/ɪts ə ˈfrɛndli geɪm soʊ doʊnt teɪk ɪt tu ˈsɪriəsli/",
+   "pron": "seriously التشديد على se.",
+   "grammar": "so + أمر.",
+   "usage": "قبل اللعب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "He's been coaching the under-twelves for years.",
+   "ar": "هو بيدرب تحت الاتناشر من سنين.",
+   "ipa": "/hiz bɪn ˈkoʊtʃɪŋ ði ˈʌndər twɛlvz fər yɪrz/",
+   "pron": "coaching فيها /koʊtʃ/.",
+   "grammar": "present perfect continuous.",
+   "usage": "مدح.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Whatever the result, we'll be back next week.",
+   "ar": "مهما كانت النتيجة، هنرجع الأسبوع الجاي.",
+   "ipa": "/wʌtˈɛvər ðə rɪˈzʌlt wɪl bi bæk nɛkst wik/",
+   "pron": "result التشديد على zult.",
+   "grammar": "Whatever + اسم.",
+   "usage": "روح رياضية.",
+   "level": "B2"
+  }
+ ]
+}

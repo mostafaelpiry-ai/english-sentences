@@ -1592,6 +1592,406 @@
       "grammar": "what I wanted.",
       "usage": "بعد الخدمة.",
       "level": "B2"
+    },
+    {
+      "id": "beauty-160",
+      "en": "Could you trim just the split ends, please?",
+      "ar": "ممكن تقص الأطراف المتقصفة بس لو سمحت؟",
+      "ipa": "/kʊd ju trɪm dʒʌst ðə splɪt ɛndz pliz/",
+      "pron": "trim فيها /trɪm/.",
+      "grammar": "just + اسم.",
+      "usage": "في الكوافير.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-161",
+      "en": "I'd like a shade lighter than my natural colour.",
+      "ar": "عايزة درجة أفتح من لون شعري الطبيعي.",
+      "ipa": "/aɪd laɪk ə ʃeɪd ˈlaɪtər ðæn maɪ ˈnætʃərəl ˈkʌlər/",
+      "pron": "shade فيها /ʃeɪd/.",
+      "grammar": "comparative + than.",
+      "usage": "صبغة.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-162",
+      "en": "My skin has been breaking out since I changed products.",
+      "ar": "بشرتي بتبوّظ من ساعة ما غيرت المنتجات.",
+      "ipa": "/maɪ skɪn hæz bɪn ˈbreɪkɪŋ aʊt sɪns aɪ tʃeɪndʒd ˈprɑdəkts/",
+      "pron": "breaking فيها /breɪk/.",
+      "grammar": "present perfect continuous.",
+      "usage": "مشكلة بشرة.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-163",
+      "en": "Do you have this foundation in a warmer tone?",
+      "ar": "عندك الفاونديشن ده بدرجة أدفى؟",
+      "ipa": "/du ju hæv ðɪs faʊnˈdeɪʃən ɪn ə ˈwɔrmər toʊn/",
+      "pron": "foundation التشديد على da.",
+      "grammar": "in a + صفة + tone.",
+      "usage": "مكياج.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-164",
+      "en": "I'd rather keep my length and just shape it.",
+      "ar": "أفضل أحافظ على الطول وأظبط الشكل بس.",
+      "ipa": "/aɪd ˈræðər kip maɪ lɛŋθ ənd dʒʌst ʃeɪp ɪt/",
+      "pron": "length فيها /lɛŋθ/.",
+      "grammar": "keep + اسم + صفة.",
+      "usage": "قص شعر.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-165",
+      "en": "A little concealer would cover that up nicely.",
+      "ar": "شوية كونسيلر هيغطي ده كويس.",
+      "ipa": "/ə ˈlɪtəl kənˈsilər wʊd ˈkʌvər ðæt ʌp ˈnaɪsli/",
+      "pron": "concealer التشديد على ceal.",
+      "grammar": "would + مصدر.",
+      "usage": "نصيحة مكياج.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-166",
+      "en": "Make sure you take your makeup off before bed.",
+      "ar": "اتأكدي إنك تشيلي المكياج قبل النوم.",
+      "ipa": "/meɪk ʃʊr ju teɪk jər ˈmeɪkʌp ɔf bɪˈfɔr bɛd/",
+      "pron": "makeup التشديد على make.",
+      "grammar": "Make sure + جملة.",
+      "usage": "روتين عناية.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-167",
+      "en": "The salon was fully booked, so I went a day later.",
+      "ar": "الصالون كان محجوز بالكامل، فروحت يوم بعدها.",
+      "ipa": "/ðə səˈlɑn wəz ˈfʊli bʊkt soʊ aɪ wɛnt ə deɪ ˈleɪtər/",
+      "pron": "salon التشديد على lon.",
+      "grammar": "so + نتيجة.",
+      "usage": "حكاية.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-168",
+      "en": "I've stuck with the same night cream for years.",
+      "ar": "مكملة على نفس كريم الليل من سنين.",
+      "ipa": "/aɪv stʌk wɪð ðə seɪm naɪt krim fər yɪrz/",
+      "pron": "stuck فيها /stʌk/.",
+      "grammar": "stick with = يستمر على.",
+      "usage": "عناية.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-169",
+      "en": "Would you mind checking the price before you start?",
+      "ar": "تزعلي لو تتأكدي من السعر قبل ما تبدأي؟",
+      "ipa": "/wʊd ju maɪnd ˈtʃɛkɪŋ ðə praɪs bɪˈfɔr ju stɑrt/",
+      "pron": "price فيها /praɪs/.",
+      "grammar": "Would you mind + فعل + ing.",
+      "usage": "قبل الخدمة.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-170",
+      "en": "It stings a bit, but it's nothing to worry about.",
+      "ar": "بيحرق شوية، بس مفيش حاجة تقلق.",
+      "ipa": "/ɪt stɪŋz ə bɪt bʌt ɪts ˈnʌθɪŋ tə ˈwɜri əˈbaʊt/",
+      "pron": "stings فيها /stɪŋ/.",
+      "grammar": "nothing to + مصدر.",
+      "usage": "طمأنة.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-171",
+      "en": "I'd go for a slightly warmer shade if I were you.",
+      "ar": "لو مكانك هختار درجة أدفى شوية.",
+      "ipa": "/aɪd goʊ fər ə ˈslaɪtli ˈwɔrmər ʃeɪd ɪf aɪ wər ju/",
+      "pron": "slightly فيها /slaɪt/.",
+      "grammar": "If I were you.",
+      "usage": "نصيحة.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-172",
+      "en": "My hair has been falling out more than usual.",
+      "ar": "شعري بيقع أكتر من العادي.",
+      "ipa": "/maɪ hɛr hæz bɪn ˈfɔlɪŋ aʊt mɔr ðæn ˈyuʒuəl/",
+      "pron": "usual فيها /yuʒ/.",
+      "grammar": "more than usual.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-173",
+      "en": "She does a brilliant blow-dry, but it's pricey.",
+      "ar": "هي شاطرة في السشوار، بس غالي.",
+      "ipa": "/ʃi dʌz ə ˈbrɪlyənt bloʊ draɪ bʌt ɪts ˈpraɪsi/",
+      "pron": "brilliant فيها /brɪl/.",
+      "grammar": "but + تعارض.",
+      "usage": "رأي.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-174",
+      "en": "Let's patch-test the dye first, just in case.",
+      "ar": "خلينا نعمل اختبار للصبغة الأول، احتياطي.",
+      "ipa": "/lɛts pætʃ tɛst ðə daɪ fɜrst dʒʌst ɪn keɪs/",
+      "pron": "dye فيها /daɪ/.",
+      "grammar": "just in case.",
+      "usage": "قبل الصبغة.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-175",
+      "en": "I asked for a trim and ended up with a bob.",
+      "ar": "طلبت قص الأطراف وطلعت بقصة بوب.",
+      "ipa": "/aɪ æskt fər ə trɪm ənd ˈɛndɪd ʌp wɪð ə bɑb/",
+      "pron": "bob فيها /bɑb/.",
+      "grammar": "end up with.",
+      "usage": "حكاية.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-176",
+      "en": "The treatment left my skin feeling tight.",
+      "ar": "الجلسة سابت بشرتي مشدودة.",
+      "ipa": "/ðə ˈtritmənt lɛft maɪ skɪn ˈfilɪŋ taɪt/",
+      "pron": "treatment التشديد على treat.",
+      "grammar": "leave + مفعول + صفة.",
+      "usage": "بعد جلسة.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-177",
+      "en": "Is there anything gentle for sensitive skin?",
+      "ar": "في حاجة لطيفة للبشرة الحساسة؟",
+      "ipa": "/ɪz ðɛr ˈɛniθɪŋ ˈdʒɛntəl fər ˈsɛnsətɪv skɪn/",
+      "pron": "gentle فيها /dʒɛn/.",
+      "grammar": "anything + صفة.",
+      "usage": "سؤال.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-178",
+      "en": "I'd sooner skip the gel than damage my nails.",
+      "ar": "أفضل أستغنى عن الجل عن إني أبوّظ أظافري.",
+      "ipa": "/aɪd ˈsunər skɪp ðə dʒɛl ðæn ˈdæmɪdʒ maɪ neɪlz/",
+      "pron": "nails فيها /neɪlz/.",
+      "grammar": "would sooner ... than.",
+      "usage": "أظافر.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-179",
+      "en": "She talked me into trying a bolder lip colour.",
+      "ar": "أقنعتني أجرب لون شفايف أجرأ.",
+      "ipa": "/ʃi tɔkt mi ˈɪntu ˈtraɪɪŋ ə ˈboʊldər lɪp ˈkʌlər/",
+      "pron": "bolder فيها /boʊld/.",
+      "grammar": "talk someone into.",
+      "usage": "حكاية.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-180",
+      "en": "It's worth booking an appointment a week ahead.",
+      "ar": "يستاهل تحجزي ميعاد قبلها بأسبوع.",
+      "ipa": "/ɪts wɜrθ ˈbʊkɪŋ ən əˈpɔɪntmənt ə wik əˈhɛd/",
+      "pron": "appointment التشديد على poin.",
+      "grammar": "It's worth + فعل + ing.",
+      "usage": "حجز.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-181",
+      "en": "How long does the colour usually last?",
+      "ar": "اللون بيعيش قد إيه عادة؟",
+      "ipa": "/haʊ lɔŋ dʌz ðə ˈkʌlər ˈyuʒuəli læst/",
+      "pron": "last فيها /læst/.",
+      "grammar": "How long + does.",
+      "usage": "سؤال.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-182",
+      "en": "I've got an event on Friday, so nothing too drastic.",
+      "ar": "عندي مناسبة الجمعة، فمفيش حاجة دراماتيكية أوي.",
+      "ipa": "/aɪv gɑt ən ɪˈvɛnt ɑn ˈfraɪdeɪ soʊ ˈnʌθɪŋ tu drəˈstɪk/",
+      "pron": "drastic التشديد على dras.",
+      "grammar": "so + نتيجة.",
+      "usage": "قبل القص.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-183",
+      "en": "The gel polish chipped after two days.",
+      "ar": "الجل اتقشر بعد يومين.",
+      "ipa": "/ðə dʒɛl ˈpɑlɪʃ tʃɪpt ˈæftər tu deɪz/",
+      "pron": "chipped فيها /tʃɪpt/.",
+      "grammar": "past simple.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-184",
+      "en": "Whatever you do, don't scrub at it too hard.",
+      "ar": "مهما عملتي، متفركيهاش بقوة زيادة.",
+      "ipa": "/wʌtˈɛvər ju du doʊnt skrʌb ət ɪt tu hɑrd/",
+      "pron": "scrub فيها /skrʌb/.",
+      "grammar": "Whatever + جملة.",
+      "usage": "نصيحة.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-185",
+      "en": "I was quoted a price, then charged double.",
+      "ar": "قالولي سعر، وفي الآخر حاسبوني الضعف.",
+      "ipa": "/aɪ wəz kwoʊtɪd ə praɪs ðɛn tʃɑrdʒd ˈdʌbəl/",
+      "pron": "charged فيها /tʃɑrdʒd/.",
+      "grammar": "passive + then.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-186",
+      "en": "The hairdresser took off more than I asked for.",
+      "ar": "الكوافير قص أكتر من اللي طلبته.",
+      "ipa": "/ðə ˈhɛrˌdrɛsər tʊk ɔf mɔr ðæn aɪ æskt fɔr/",
+      "pron": "hairdresser التشديد على hair.",
+      "grammar": "more than + جملة.",
+      "usage": "شكوى.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-187",
+      "en": "Could you show me how to use it at home?",
+      "ar": "ممكن توريني أستخدمه في البيت إزاي؟",
+      "ipa": "/kʊd ju ʃoʊ mi haʊ tə yuz ɪt ət hoʊm/",
+      "pron": "use فيها /yuz/ فعل.",
+      "grammar": "how to + مصدر.",
+      "usage": "سؤال.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-188",
+      "en": "A good night's sleep does more than any cream.",
+      "ar": "نومة كويسة بتعمل أكتر من أي كريم.",
+      "ipa": "/ə gʊd naɪts slip dʌz mɔr ðæn ˈɛni krim/",
+      "pron": "cream فيها /krim/.",
+      "grammar": "does more than.",
+      "usage": "نصيحة.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-189",
+      "en": "I'd have booked earlier if I'd known they were so busy.",
+      "ar": "كنت حجزت بدري لو عرفت إنهم مشغولين كده.",
+      "ipa": "/aɪd hæv bʊkt ˈɜrliər ɪf aɪd noʊn ðeɪ wər soʊ ˈbɪzi/",
+      "pron": "earlier فيها /ɜr/.",
+      "grammar": "Third conditional.",
+      "usage": "حكاية.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-190",
+      "en": "They mixed two colours to get the shade I wanted.",
+      "ar": "خلطوا لونين عشان يجيبوا الدرجة اللي عايزها.",
+      "ipa": "/ðeɪ mɪkst tu ˈkʌlərz tə gɛt ðə ʃeɪd aɪ ˈwɑntɪd/",
+      "pron": "mixed فيها /mɪkst/.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-191",
+      "en": "My scalp gets itchy if I wash it every day.",
+      "ar": "فروة رأسي بتحك لو غسلتها كل يوم.",
+      "ipa": "/maɪ skælp gɛts ˈɪtʃi ɪf aɪ wɑʃ ɪt ˈɛvri deɪ/",
+      "pron": "scalp فيها l صامتة.",
+      "grammar": "First conditional.",
+      "usage": "عناية.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-192",
+      "en": "It's a bit out of my budget, to be honest.",
+      "ar": "بصراحة، ده فوق ميزانيتي شوية.",
+      "ipa": "/ɪts ə bɪt aʊt əv maɪ ˈbʌdʒɪt tə bi ˈɑnəst/",
+      "pron": "budget فيها /bʌdʒ/.",
+      "grammar": "to be honest.",
+      "usage": "سعر.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-193",
+      "en": "Let me know if it starts to feel uncomfortable.",
+      "ar": "قوليلي لو حسيتي بضيق.",
+      "ipa": "/lɛt mi noʊ ɪf ɪt stɑrts tə fil ʌnˈkʌmftərbəl/",
+      "pron": "uncomfortable التشديد على comf.",
+      "grammar": "Let me know if.",
+      "usage": "في الصالون.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-194",
+      "en": "I'd rather have a simple style than spend hours on it.",
+      "ar": "أفضل ستايل بسيط عن أقعد عليه ساعات.",
+      "ipa": "/aɪd ˈræðər hæv ə ˈsɪmpəl staɪl ðæn spɛnd ˈaʊərz ɑn ɪt/",
+      "pron": "style فيها /staɪl/.",
+      "grammar": "rather ... than.",
+      "usage": "ستايل.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-195",
+      "en": "The shop assistant gave me a sample to try.",
+      "ar": "البياعة أدتني عينة أجربها.",
+      "ipa": "/ðə ʃɑp əˈsɪstənt geɪv mi ə ˈsæmpəl tə traɪ/",
+      "pron": "sample فيها /sæm/.",
+      "grammar": "give someone + اسم.",
+      "usage": "في المحل.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-196",
+      "en": "She's very good at matching foundation to skin tone.",
+      "ar": "هي شاطرة جداً في تظبيط درجة الفاونديشن على لون البشرة.",
+      "ipa": "/ʃiz ˈvɛri gʊd ət ˈmætʃɪŋ faʊnˈdeɪʃən tə skɪn toʊn/",
+      "pron": "matching فيها /mætʃ/.",
+      "grammar": "good at + فعل + ing.",
+      "usage": "مدح.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-197",
+      "en": "I've booked a facial for Saturday afternoon.",
+      "ar": "حجزت فيشل السبت بعد الضهر.",
+      "ipa": "/aɪv bʊkt ə ˈfeɪʃəl fər ˈsætərdeɪ ˌæftərˈnun/",
+      "pron": "facial التشديد على fa.",
+      "grammar": "book + اسم.",
+      "usage": "حجز.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-198",
+      "en": "The mirror in the salon made my face look pale.",
+      "ar": "المراية في الصالون كانت مخلية وشي باهت.",
+      "ipa": "/ðə ˈmɪrər ɪn ðə səˈlɑn meɪd maɪ feɪs lʊk peɪl/",
+      "pron": "pale فيها /peɪl/.",
+      "grammar": "make + مفعول + مصدر.",
+      "usage": "ملاحظة.",
+      "level": "B2"
+    },
+    {
+      "id": "beauty-199",
+      "en": "Don't overdo the highlighter; a little goes a long way.",
+      "ar": "متبالغيش في الهايلايتر، شوية بيعملوا كتير.",
+      "ipa": "/doʊnt ˌoʊvərˈdu ðə ˈhaɪˌlaɪtər ə ˈlɪtəl goʊz ə lɔŋ weɪ/",
+      "pron": "highlighter التشديد على high.",
+      "grammar": "a little goes a long way.",
+      "usage": "نصيحة مكياج.",
+      "level": "B2"
     }
   ]
 }

@@ -1,0 +1,407 @@
+{
+ "topic": "directions",
+ "level": "B2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Would you mind pointing me in the right direction?",
+   "ar": "تزعل لو تدلني على الطريق الصح؟",
+   "ipa": "/wʊd ju maɪnd ˈpɔɪntɪŋ mi ɪn ðə raɪt dəˈrɛkʃən/",
+   "pron": "direction التشديد على rec.",
+   "grammar": "Would you mind + فعل + ing.",
+   "usage": "تسأل حد في الشارع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "It's the second turning on the left, just past the pharmacy.",
+   "ar": "تاني ملف شمال، بعد الصيدلية بالظبط.",
+   "ipa": "/ɪts ðə ˈsɛkənd ˈtɜrnɪŋ ɑn ðə lɛft dʒʌst pæst ðə ˈfɑrməsi/",
+   "pron": "turning فيها /tɜrn/.",
+   "grammar": "the + ordinal + turning.",
+   "usage": "بتوصف الطريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "You can't miss it; it's opposite the big mosque.",
+   "ar": "مش هتغلط، قصاد الجامع الكبير.",
+   "ipa": "/ju kænt mɪs ɪt ɪts ˈɑpəzɪt ðə bɪg mɑsk/",
+   "pron": "opposite التشديد على op.",
+   "grammar": "opposite + مكان.",
+   "usage": "بتطمن حد.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I'd take the ring road if I were you; the centre is gridlocked.",
+   "ar": "لو مكانك هآخد الطريق الدائري، الوسط واقف خالص.",
+   "ipa": "/aɪd teɪk ðə rɪŋ roʊd ɪf aɪ wər ju ðə ˈsɛntər ɪz ˈgrɪdlɑkt/",
+   "pron": "gridlocked التشديد على grid.",
+   "grammar": "If I were you.",
+   "usage": "نصيحة سواقة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Go straight on until you hit the traffic lights, then bear right.",
+   "ar": "امشي على طول لحد الإشارة، وبعدين خد يمين.",
+   "ipa": "/goʊ streɪt ɑn ənˈtɪl ju hɪt ðə ˈtræfɪk laɪts ðɛn bɛr raɪt/",
+   "pron": "bear فيها /bɛr/.",
+   "grammar": "until + جملة.",
+   "usage": "وصف طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "Is this the quickest way to the airport from here?",
+   "ar": "ده أسرع طريق للمطار من هنا؟",
+   "ipa": "/ɪz ðɪs ðə ˈkwɪkəst weɪ tə ði ˈɛrpɔrt frəm hɪr/",
+   "pron": "quickest فيها /kwɪk/.",
+   "grammar": "the + superlative.",
+   "usage": "سؤال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I got hopelessly lost and ended up back where I started.",
+   "ar": "تهت خالص ورجعت لنفس المكان اللي بدأت منه.",
+   "ipa": "/aɪ gɑt ˈhoʊpləsli lɔst ənd ˈɛndɪd ʌp bæk wɛr aɪ ˈstɑrtɪd/",
+   "pron": "hopelessly فيها /hoʊp/.",
+   "grammar": "end up + مكان.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "There's a shortcut through the market if you're on foot.",
+   "ar": "في طريق أقصر من وسط السوق لو ماشي على رجلك.",
+   "ipa": "/ðɛrz ə ˈʃɔrtkʌt θru ðə ˈmɑrkɪt ɪf jər ɑn fʊt/",
+   "pron": "shortcut التشديد على short.",
+   "grammar": "on foot = ماشي.",
+   "usage": "وصف طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Follow the signs for the ring road and you'll be fine.",
+   "ar": "امشي ورا اللوحات بتاعة الدائري وهتوصل تمام.",
+   "ipa": "/ˈfɑloʊ ðə saɪnz fər ðə rɪŋ roʊd ənd jul bi faɪn/",
+   "pron": "signs فيها /saɪnz/.",
+   "grammar": "and + نتيجة.",
+   "usage": "وصف طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "The street splits in two just after the bridge.",
+   "ar": "الشارع بيتفرع اتنين بعد الكوبري على طول.",
+   "ipa": "/ðə strit splɪts ɪn tu dʒʌst ˈæftər ðə brɪdʒ/",
+   "pron": "splits فيها /splɪt/.",
+   "grammar": "split in two.",
+   "usage": "وصف طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I'd rather ask someone than keep driving round in circles.",
+   "ar": "أفضل أسأل حد عن إني أفضل ألف في نفس المكان.",
+   "ipa": "/aɪd ˈræðər æsk ˈsʌmwʌn ðæn kip ˈdraɪvɪŋ raʊnd ɪn ˈsɜrkəlz/",
+   "pron": "circles فيها /sɜr/.",
+   "grammar": "keep + فعل + ing.",
+   "usage": "في العربية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Take the second exit at the roundabout, not the first.",
+   "ar": "خد المخرج التاني في الدوار، مش الأول.",
+   "ipa": "/teɪk ðə ˈsɛkənd ˈɛgzɪt ət ðə ˈraʊndəˌbaʊt nɑt ðə fɜrst/",
+   "pron": "roundabout التشديد على round.",
+   "grammar": "at the roundabout.",
+   "usage": "وصف طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Could you point out our position on this map?",
+   "ar": "ممكن تحدد مكاننا على الخريطة دي؟",
+   "ipa": "/kʊd ju pɔɪnt aʊt aʊər pəˈzɪʃən ɑn ðɪs mæp/",
+   "pron": "position التشديد على zi.",
+   "grammar": "point out + مفعول.",
+   "usage": "سؤال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "It's about a ten-minute walk from the metro station.",
+   "ar": "على بعد حوالي عشر دقايق مشي من المترو.",
+   "ipa": "/ɪts əˈbaʊt ə tɛn ˈmɪnɪt wɔk frəm ðə ˈmɛtroʊ ˈsteɪʃən/",
+   "pron": "metro التشديد على me.",
+   "grammar": "a ten-minute walk.",
+   "usage": "وصف مسافة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "The turning is easy to miss because the sign is hidden by a tree.",
+   "ar": "الملف صعب تشوفه لأن اللوحة متخبية ورا شجرة.",
+   "ipa": "/ðə ˈtɜrnɪŋ ɪz ˈizi tə mɪs bɪˈkɔz ðə saɪn ɪz ˈhɪdən baɪ ə tri/",
+   "pron": "hidden فيها /hɪd/.",
+   "grammar": "easy to + مصدر.",
+   "usage": "تحذير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I'd have got there sooner if the app hadn't sent me the wrong way.",
+   "ar": "كنت وصلت أسرع لو التطبيق مودانيش في الطريق الغلط.",
+   "ipa": "/aɪd hæv gɑt ðɛr ˈsunər ɪf ði æp ˈhædənt sɛnt mi ðə rɔŋ weɪ/",
+   "pron": "sooner فيها /sun/.",
+   "grammar": "Third conditional.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Keep going past the school and you'll see it on your right.",
+   "ar": "كمّل بعد المدرسة وهتشوفه على يمينك.",
+   "ipa": "/kip ˈgoʊɪŋ pæst ðə skul ənd jul si ɪt ɑn jər raɪt/",
+   "pron": "past فيها /pæst/.",
+   "grammar": "keep + فعل + ing.",
+   "usage": "وصف طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Is there a pedestrian crossing anywhere near here?",
+   "ar": "في عدية مشاة قريبة من هنا؟",
+   "ipa": "/ɪz ðɛr ə pəˈdɛstriən ˈkrɔsɪŋ ˈɛniwɛr nɪr hɪr/",
+   "pron": "pedestrian التشديد على des.",
+   "grammar": "anywhere near here.",
+   "usage": "سؤال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "The road is closed for repairs, so you'll have to go round.",
+   "ar": "الطريق مقفول للتصليحات، فلازم تلف من حتة تانية.",
+   "ipa": "/ðə roʊd ɪz kloʊzd fər rɪˈpɛrz soʊ jul hæv tə goʊ raʊnd/",
+   "pron": "repairs فيها /rɪˈpɛr/.",
+   "grammar": "have to + مصدر.",
+   "usage": "في الطريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I'm not from around here, so I'm not the best person to ask.",
+   "ar": "أنا مش من هنا، فمش أحسن واحد تسأله.",
+   "ipa": "/aɪm nɑt frəm əˈraʊnd hɪr soʊ aɪm nɑt ðə bɛst ˈpɜrsən tə æsk/",
+   "pron": "around فيها /əˈraʊnd/.",
+   "grammar": "be from around here.",
+   "usage": "رد مؤدب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Bear left where the road forks and follow it downhill.",
+   "ar": "خد شمال عند مفترق الطريق وامشي نازل.",
+   "ipa": "/bɛr lɛft wɛr ðə roʊd fɔrks ənd ˈfɑloʊ ɪt ˈdaʊnˈhɪl/",
+   "pron": "forks فيها /fɔrks/.",
+   "grammar": "where + جملة.",
+   "usage": "وصف طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "You'd be better off taking a taxi at this hour.",
+   "ar": "أحسنلك تآخد تاكسي في الوقت ده.",
+   "ipa": "/jud bi ˈbɛtər ɔf ˈteɪkɪŋ ə ˈtæksi ət ðɪs ˈaʊər/",
+   "pron": "hour فيها h صامتة.",
+   "grammar": "be better off + فعل + ing.",
+   "usage": "نصيحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Which side of the street is the entrance on?",
+   "ar": "المدخل في أي ناحية من الشارع؟",
+   "ipa": "/wɪtʃ saɪd əv ðə strit ɪz ði ˈɛntrəns ɑn/",
+   "pron": "entrance التشديد على en.",
+   "grammar": "Which side + is.",
+   "usage": "سؤال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "The bus stop is tucked behind the corner shop.",
+   "ar": "موقف الأتوبيس مستخبي ورا الدكانة اللي على الناصية.",
+   "ipa": "/ðə bʌs stɑp ɪz tʌkt bɪˈhaɪnd ðə ˈkɔrnər ʃɑp/",
+   "pron": "tucked فيها /tʌkt/.",
+   "grammar": "behind + مكان.",
+   "usage": "وصف مكان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "It's a dead end, so don't go down there.",
+   "ar": "ده طريق مسدود، فمتاخدهوش.",
+   "ipa": "/ɪts ə dɛd ɛnd soʊ doʊnt goʊ daʊn ðɛr/",
+   "pron": "dead فيها /dɛd/.",
+   "grammar": "so + أمر.",
+   "usage": "تحذير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "I'd stop and ask at the petrol station if I were you.",
+   "ar": "لو مكانك هقف أسأل في محطة البنزين.",
+   "ipa": "/aɪd stɑp ənd æsk ət ðə ˈpɛtrəl ˈsteɪʃən ɪf aɪ wər ju/",
+   "pron": "petrol فيها /pɛt/.",
+   "grammar": "If I were you.",
+   "usage": "نصيحة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Turn right at the lights and the bank is the third building.",
+   "ar": "خد يمين عند الإشارة والبنك تالت عمارة.",
+   "ipa": "/tɜrn raɪt ət ðə laɪts ənd ðə bæŋk ɪz ðə θɜrd ˈbɪldɪŋ/",
+   "pron": "building فيها /bɪld/.",
+   "grammar": "the + ordinal + اسم.",
+   "usage": "وصف طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Roughly how long does it take to get there on foot?",
+   "ar": "تقريباً بياخد قد إيه نوصل هناك مشي؟",
+   "ipa": "/ˈrʌfli haʊ lɔŋ dʌz ɪt teɪk tə gɛt ðɛr ɑn fʊt/",
+   "pron": "roughly فيها /rʌf/.",
+   "grammar": "How long does it take.",
+   "usage": "سؤال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "The taxi driver took a long way round, which annoyed me.",
+   "ar": "سواق التاكسي لف بيا لفة طويلة، وده عصّبني.",
+   "ipa": "/ðə ˈtæksi ˈdraɪvər tʊk ə lɔŋ weɪ raʊnd wɪtʃ əˈnɔɪd mi/",
+   "pron": "annoyed فيها /əˈnɔɪd/.",
+   "grammar": "non-defining which.",
+   "usage": "شكوى.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Once you pass the flyover, keep to the right lane.",
+   "ar": "أول ما تعدي الكوبري، خليك في الحارة اليمين.",
+   "ipa": "/wʌns ju pæs ðə ˈflaɪˌoʊvər kip tə ðə raɪt leɪn/",
+   "pron": "lane فيها /leɪn/.",
+   "grammar": "Once + جملة.",
+   "usage": "وصف طريق.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "There's no need to rush; it's only round the corner.",
+   "ar": "مش محتاج تستعجل، هو على الناصية.",
+   "ipa": "/ðɛrz noʊ nid tə rʌʃ ɪts ˈoʊnli raʊnd ðə ˈkɔrnər/",
+   "pron": "rush فيها /rʌʃ/.",
+   "grammar": "There's no need to.",
+   "usage": "طمأنة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I asked three people and got three different answers.",
+   "ar": "سألت تلاتة وكل واحد قالي حاجة مختلفة.",
+   "ipa": "/aɪ æskt θri ˈpipəl ənd gɑt θri ˈdɪfərənt ˈænsərz/",
+   "pron": "answers فيها /æn/.",
+   "grammar": "past simple + and.",
+   "usage": "حكاية.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "The entrance is round the back, not on the main road.",
+   "ar": "المدخل من ورا، مش على الشارع الرئيسي.",
+   "ipa": "/ði ˈɛntrəns ɪz raʊnd ðə bæk nɑt ɑn ðə meɪn roʊd/",
+   "pron": "main فيها /meɪn/.",
+   "grammar": "round the back.",
+   "usage": "وصف مكان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Would it be quicker to walk than wait for a bus?",
+   "ar": "أسرع أمشي ولا أستنى الأتوبيس؟",
+   "ipa": "/wʊd ɪt bi ˈkwɪkər tə wɔk ðæn weɪt fər ə bʌs/",
+   "pron": "quicker فيها /kwɪk/.",
+   "grammar": "Would it be + comparative.",
+   "usage": "سؤال.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I'd rather take the stairs than wait for that lift.",
+   "ar": "أفضل أطلع السلم عن أستنى الأسانسير ده.",
+   "ipa": "/aɪd ˈræðər teɪk ðə stɛrz ðæn weɪt fər ðæt lɪft/",
+   "pron": "stairs فيها /stɛrz/.",
+   "grammar": "rather ... than.",
+   "usage": "في عمارة.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Somebody told me it's a one-way street now.",
+   "ar": "حد قالي إنه بقى شارع اتجاه واحد.",
+   "ipa": "/ˈsʌmbɑdi toʊld mi ɪts ə wʌn weɪ strit naʊ/",
+   "pron": "one-way التشديد على one.",
+   "grammar": "reported speech.",
+   "usage": "في الشارع.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "If you go past the roundabout you've gone too far.",
+   "ar": "لو عديت الدوار يبقى عديت المسافة.",
+   "ipa": "/ɪf ju goʊ pæst ðə ˈraʊndəˌbaʊt juv gɑn tu fɑr/",
+   "pron": "gone فيها /gɔn/.",
+   "grammar": "First conditional.",
+   "usage": "تحذير.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "Let me drop you a pin so you can find it easily.",
+   "ar": "خليني أبعتلك اللوكيشن عشان تلاقيها بسهولة.",
+   "ipa": "/lɛt mi drɑp ju ə pɪn soʊ ju kæn faɪnd ɪt ˈizəli/",
+   "pron": "pin فيها /pɪn/.",
+   "grammar": "so + جملة.",
+   "usage": "على الواتساب.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "It's the building with the blue awning, next to the bakery.",
+   "ar": "ده العمارة اللي فيها الشمسية الزرقا، جانب الفرن.",
+   "ipa": "/ɪts ðə ˈbɪldɪŋ wɪð ðə blu ˈɔnɪŋ nɛkst tə ðə ˈbeɪkəri/",
+   "pron": "awning التشديد على awn.",
+   "grammar": "next to + مكان.",
+   "usage": "وصف مكان.",
+   "level": "B2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I took a wrong turn and had to double back.",
+   "ar": "خدت ملف غلط واضطريت أرجع تاني.",
+   "ipa": "/aɪ tʊk ə rɔŋ tɜrn ənd hæd tə ˈdʌbəl bæk/",
+   "pron": "double فيها /dʌb/.",
+   "grammar": "have to + مصدر.",
+   "usage": "حكاية.",
+   "level": "B2"
+  }
+ ]
+}

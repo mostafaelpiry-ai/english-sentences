@@ -10840,6 +10840,206 @@
   "text": "Thanks, you've been really helpful."
  },
  {
+  "id": "directions-146",
+  "topic": "directions",
+  "text": "Would you mind pointing me in the right direction?"
+ },
+ {
+  "id": "directions-147",
+  "topic": "directions",
+  "text": "It's the second turning on the left, just past the pharmacy."
+ },
+ {
+  "id": "directions-148",
+  "topic": "directions",
+  "text": "You can't miss it; it's opposite the big mosque."
+ },
+ {
+  "id": "directions-149",
+  "topic": "directions",
+  "text": "I'd take the ring road if I were you; the centre is gridlocked."
+ },
+ {
+  "id": "directions-150",
+  "topic": "directions",
+  "text": "Go straight on until you hit the traffic lights, then bear right."
+ },
+ {
+  "id": "directions-151",
+  "topic": "directions",
+  "text": "Is this the quickest way to the airport from here?"
+ },
+ {
+  "id": "directions-152",
+  "topic": "directions",
+  "text": "I got hopelessly lost and ended up back where I started."
+ },
+ {
+  "id": "directions-153",
+  "topic": "directions",
+  "text": "There's a shortcut through the market if you're on foot."
+ },
+ {
+  "id": "directions-154",
+  "topic": "directions",
+  "text": "Follow the signs for the ring road and you'll be fine."
+ },
+ {
+  "id": "directions-155",
+  "topic": "directions",
+  "text": "The street splits in two just after the bridge."
+ },
+ {
+  "id": "directions-156",
+  "topic": "directions",
+  "text": "I'd rather ask someone than keep driving round in circles."
+ },
+ {
+  "id": "directions-157",
+  "topic": "directions",
+  "text": "Take the second exit at the roundabout, not the first."
+ },
+ {
+  "id": "directions-158",
+  "topic": "directions",
+  "text": "Could you point out our position on this map?"
+ },
+ {
+  "id": "directions-159",
+  "topic": "directions",
+  "text": "It's about a ten-minute walk from the metro station."
+ },
+ {
+  "id": "directions-160",
+  "topic": "directions",
+  "text": "The turning is easy to miss because the sign is hidden by a tree."
+ },
+ {
+  "id": "directions-161",
+  "topic": "directions",
+  "text": "I'd have got there sooner if the app hadn't sent me the wrong way."
+ },
+ {
+  "id": "directions-162",
+  "topic": "directions",
+  "text": "Keep going past the school and you'll see it on your right."
+ },
+ {
+  "id": "directions-163",
+  "topic": "directions",
+  "text": "Is there a pedestrian crossing anywhere near here?"
+ },
+ {
+  "id": "directions-164",
+  "topic": "directions",
+  "text": "The road is closed for repairs, so you'll have to go round."
+ },
+ {
+  "id": "directions-165",
+  "topic": "directions",
+  "text": "I'm not from around here, so I'm not the best person to ask."
+ },
+ {
+  "id": "directions-166",
+  "topic": "directions",
+  "text": "Bear left where the road forks and follow it downhill."
+ },
+ {
+  "id": "directions-167",
+  "topic": "directions",
+  "text": "You'd be better off taking a taxi at this hour."
+ },
+ {
+  "id": "directions-168",
+  "topic": "directions",
+  "text": "Which side of the street is the entrance on?"
+ },
+ {
+  "id": "directions-169",
+  "topic": "directions",
+  "text": "The bus stop is tucked behind the corner shop."
+ },
+ {
+  "id": "directions-170",
+  "topic": "directions",
+  "text": "It's a dead end, so don't go down there."
+ },
+ {
+  "id": "directions-171",
+  "topic": "directions",
+  "text": "I'd stop and ask at the petrol station if I were you."
+ },
+ {
+  "id": "directions-172",
+  "topic": "directions",
+  "text": "Turn right at the lights and the bank is the third building."
+ },
+ {
+  "id": "directions-173",
+  "topic": "directions",
+  "text": "Roughly how long does it take to get there on foot?"
+ },
+ {
+  "id": "directions-174",
+  "topic": "directions",
+  "text": "The taxi driver took a long way round, which annoyed me."
+ },
+ {
+  "id": "directions-175",
+  "topic": "directions",
+  "text": "Once you pass the flyover, keep to the right lane."
+ },
+ {
+  "id": "directions-176",
+  "topic": "directions",
+  "text": "There's no need to rush; it's only round the corner."
+ },
+ {
+  "id": "directions-177",
+  "topic": "directions",
+  "text": "I asked three people and got three different answers."
+ },
+ {
+  "id": "directions-178",
+  "topic": "directions",
+  "text": "The entrance is round the back, not on the main road."
+ },
+ {
+  "id": "directions-179",
+  "topic": "directions",
+  "text": "Would it be quicker to walk than wait for a bus?"
+ },
+ {
+  "id": "directions-180",
+  "topic": "directions",
+  "text": "I'd rather take the stairs than wait for that lift."
+ },
+ {
+  "id": "directions-181",
+  "topic": "directions",
+  "text": "Somebody told me it's a one-way street now."
+ },
+ {
+  "id": "directions-182",
+  "topic": "directions",
+  "text": "If you go past the roundabout you've gone too far."
+ },
+ {
+  "id": "directions-183",
+  "topic": "directions",
+  "text": "Let me drop you a pin so you can find it easily."
+ },
+ {
+  "id": "directions-184",
+  "topic": "directions",
+  "text": "It's the building with the blue awning, next to the bakery."
+ },
+ {
+  "id": "directions-185",
+  "topic": "directions",
+  "text": "I took a wrong turn and had to double back."
+ },
+ {
   "id": "emergency-001",
   "topic": "emergency",
   "text": "Help!"
@@ -19785,6 +19985,206 @@
   "text": "Thanks for cheering me on, it helped a lot."
  },
  {
+  "id": "sports-161",
+  "topic": "sports",
+  "text": "I've been hitting the gym three mornings a week."
+ },
+ {
+  "id": "sports-162",
+  "topic": "sports",
+  "text": "He pulled a muscle in his hamstring during the warm-up."
+ },
+ {
+  "id": "sports-163",
+  "topic": "sports",
+  "text": "We were two goals down at half-time and still won."
+ },
+ {
+  "id": "sports-164",
+  "topic": "sports",
+  "text": "I'd rather play five-a-side than go to the gym."
+ },
+ {
+  "id": "sports-165",
+  "topic": "sports",
+  "text": "The referee blew the whistle before the ball crossed the line."
+ },
+ {
+  "id": "sports-166",
+  "topic": "sports",
+  "text": "I'm still sore from yesterday's session."
+ },
+ {
+  "id": "sports-167",
+  "topic": "sports",
+  "text": "She holds the club record for the hundred metres."
+ },
+ {
+  "id": "sports-168",
+  "topic": "sports",
+  "text": "We need a draw to go through to the next round."
+ },
+ {
+  "id": "sports-169",
+  "topic": "sports",
+  "text": "I overdid it at the gym and couldn't walk properly for two days."
+ },
+ {
+  "id": "sports-170",
+  "topic": "sports",
+  "text": "He was sent off for a second yellow card."
+ },
+ {
+  "id": "sports-171",
+  "topic": "sports",
+  "text": "They postponed the game because the pitch was flooded."
+ },
+ {
+  "id": "sports-172",
+  "topic": "sports",
+  "text": "I'd sooner swim than run in this heat."
+ },
+ {
+  "id": "sports-173",
+  "topic": "sports",
+  "text": "Make sure you stretch before you start lifting."
+ },
+ {
+  "id": "sports-174",
+  "topic": "sports",
+  "text": "Our team has been inconsistent all season."
+ },
+ {
+  "id": "sports-175",
+  "topic": "sports",
+  "text": "I lost count of how many laps I'd done."
+ },
+ {
+  "id": "sports-176",
+  "topic": "sports",
+  "text": "It's worth booking the court a week in advance."
+ },
+ {
+  "id": "sports-177",
+  "topic": "sports",
+  "text": "He's been out with a knee injury since March."
+ },
+ {
+  "id": "sports-178",
+  "topic": "sports",
+  "text": "We ended up watching the second half at a café."
+ },
+ {
+  "id": "sports-179",
+  "topic": "sports",
+  "text": "The coach told us to keep the ball on the ground."
+ },
+ {
+  "id": "sports-180",
+  "topic": "sports",
+  "text": "I can't keep up with the pace of that class."
+ },
+ {
+  "id": "sports-181",
+  "topic": "sports",
+  "text": "Let's warm up properly, or someone will get hurt."
+ },
+ {
+  "id": "sports-182",
+  "topic": "sports",
+  "text": "They equalised in the last minute of stoppage time."
+ },
+ {
+  "id": "sports-183",
+  "topic": "sports",
+  "text": "I'd have won if I hadn't slowed down at the end."
+ },
+ {
+  "id": "sports-184",
+  "topic": "sports",
+  "text": "The pitch was waterlogged, so the game was postponed."
+ },
+ {
+  "id": "sports-185",
+  "topic": "sports",
+  "text": "My back's been playing up since I started deadlifting."
+ },
+ {
+  "id": "sports-186",
+  "topic": "sports",
+  "text": "We're through to the final for the first time in years."
+ },
+ {
+  "id": "sports-187",
+  "topic": "sports",
+  "text": "It's not about winning; it's about showing up every week."
+ },
+ {
+  "id": "sports-188",
+  "topic": "sports",
+  "text": "He talked me into joining the five-a-side league."
+ },
+ {
+  "id": "sports-189",
+  "topic": "sports",
+  "text": "I'd rather do a short workout than skip it completely."
+ },
+ {
+  "id": "sports-190",
+  "topic": "sports",
+  "text": "The team was criticised for defending too deep."
+ },
+ {
+  "id": "sports-191",
+  "topic": "sports",
+  "text": "I've put on a bit of weight since I stopped swimming."
+ },
+ {
+  "id": "sports-192",
+  "topic": "sports",
+  "text": "Do you mind if I join your game?"
+ },
+ {
+  "id": "sports-193",
+  "topic": "sports",
+  "text": "The goalkeeper kept them in the game."
+ },
+ {
+  "id": "sports-194",
+  "topic": "sports",
+  "text": "I need to build up my stamina before the marathon."
+ },
+ {
+  "id": "sports-195",
+  "topic": "sports",
+  "text": "They were awarded a penalty in the ninetieth minute."
+ },
+ {
+  "id": "sports-196",
+  "topic": "sports",
+  "text": "We got thrashed five nil on Saturday."
+ },
+ {
+  "id": "sports-197",
+  "topic": "sports",
+  "text": "I've finally got into the habit of running before work."
+ },
+ {
+  "id": "sports-198",
+  "topic": "sports",
+  "text": "It's a friendly game, so don't take it too seriously."
+ },
+ {
+  "id": "sports-199",
+  "topic": "sports",
+  "text": "He's been coaching the under-twelves for years."
+ },
+ {
+  "id": "sports-200",
+  "topic": "sports",
+  "text": "Whatever the result, we'll be back next week."
+ },
+ {
   "id": "technology-001",
   "topic": "technology",
   "text": "My phone battery dies very fast."
@@ -22578,6 +22978,206 @@
   "id": "beauty-159",
   "topic": "beauty",
   "text": "Thanks, that's exactly what I wanted."
+ },
+ {
+  "id": "beauty-160",
+  "topic": "beauty",
+  "text": "Could you trim just the split ends, please?"
+ },
+ {
+  "id": "beauty-161",
+  "topic": "beauty",
+  "text": "I'd like a shade lighter than my natural colour."
+ },
+ {
+  "id": "beauty-162",
+  "topic": "beauty",
+  "text": "My skin has been breaking out since I changed products."
+ },
+ {
+  "id": "beauty-163",
+  "topic": "beauty",
+  "text": "Do you have this foundation in a warmer tone?"
+ },
+ {
+  "id": "beauty-164",
+  "topic": "beauty",
+  "text": "I'd rather keep my length and just shape it."
+ },
+ {
+  "id": "beauty-165",
+  "topic": "beauty",
+  "text": "A little concealer would cover that up nicely."
+ },
+ {
+  "id": "beauty-166",
+  "topic": "beauty",
+  "text": "Make sure you take your makeup off before bed."
+ },
+ {
+  "id": "beauty-167",
+  "topic": "beauty",
+  "text": "The salon was fully booked, so I went a day later."
+ },
+ {
+  "id": "beauty-168",
+  "topic": "beauty",
+  "text": "I've stuck with the same night cream for years."
+ },
+ {
+  "id": "beauty-169",
+  "topic": "beauty",
+  "text": "Would you mind checking the price before you start?"
+ },
+ {
+  "id": "beauty-170",
+  "topic": "beauty",
+  "text": "It stings a bit, but it's nothing to worry about."
+ },
+ {
+  "id": "beauty-171",
+  "topic": "beauty",
+  "text": "I'd go for a slightly warmer shade if I were you."
+ },
+ {
+  "id": "beauty-172",
+  "topic": "beauty",
+  "text": "My hair has been falling out more than usual."
+ },
+ {
+  "id": "beauty-173",
+  "topic": "beauty",
+  "text": "She does a brilliant blow-dry, but it's pricey."
+ },
+ {
+  "id": "beauty-174",
+  "topic": "beauty",
+  "text": "Let's patch-test the dye first, just in case."
+ },
+ {
+  "id": "beauty-175",
+  "topic": "beauty",
+  "text": "I asked for a trim and ended up with a bob."
+ },
+ {
+  "id": "beauty-176",
+  "topic": "beauty",
+  "text": "The treatment left my skin feeling tight."
+ },
+ {
+  "id": "beauty-177",
+  "topic": "beauty",
+  "text": "Is there anything gentle for sensitive skin?"
+ },
+ {
+  "id": "beauty-178",
+  "topic": "beauty",
+  "text": "I'd sooner skip the gel than damage my nails."
+ },
+ {
+  "id": "beauty-179",
+  "topic": "beauty",
+  "text": "She talked me into trying a bolder lip colour."
+ },
+ {
+  "id": "beauty-180",
+  "topic": "beauty",
+  "text": "It's worth booking an appointment a week ahead."
+ },
+ {
+  "id": "beauty-181",
+  "topic": "beauty",
+  "text": "How long does the colour usually last?"
+ },
+ {
+  "id": "beauty-182",
+  "topic": "beauty",
+  "text": "I've got an event on Friday, so nothing too drastic."
+ },
+ {
+  "id": "beauty-183",
+  "topic": "beauty",
+  "text": "The gel polish chipped after two days."
+ },
+ {
+  "id": "beauty-184",
+  "topic": "beauty",
+  "text": "Whatever you do, don't scrub at it too hard."
+ },
+ {
+  "id": "beauty-185",
+  "topic": "beauty",
+  "text": "I was quoted a price, then charged double."
+ },
+ {
+  "id": "beauty-186",
+  "topic": "beauty",
+  "text": "The hairdresser took off more than I asked for."
+ },
+ {
+  "id": "beauty-187",
+  "topic": "beauty",
+  "text": "Could you show me how to use it at home?"
+ },
+ {
+  "id": "beauty-188",
+  "topic": "beauty",
+  "text": "A good night's sleep does more than any cream."
+ },
+ {
+  "id": "beauty-189",
+  "topic": "beauty",
+  "text": "I'd have booked earlier if I'd known they were so busy."
+ },
+ {
+  "id": "beauty-190",
+  "topic": "beauty",
+  "text": "They mixed two colours to get the shade I wanted."
+ },
+ {
+  "id": "beauty-191",
+  "topic": "beauty",
+  "text": "My scalp gets itchy if I wash it every day."
+ },
+ {
+  "id": "beauty-192",
+  "topic": "beauty",
+  "text": "It's a bit out of my budget, to be honest."
+ },
+ {
+  "id": "beauty-193",
+  "topic": "beauty",
+  "text": "Let me know if it starts to feel uncomfortable."
+ },
+ {
+  "id": "beauty-194",
+  "topic": "beauty",
+  "text": "I'd rather have a simple style than spend hours on it."
+ },
+ {
+  "id": "beauty-195",
+  "topic": "beauty",
+  "text": "The shop assistant gave me a sample to try."
+ },
+ {
+  "id": "beauty-196",
+  "topic": "beauty",
+  "text": "She's very good at matching foundation to skin tone."
+ },
+ {
+  "id": "beauty-197",
+  "topic": "beauty",
+  "text": "I've booked a facial for Saturday afternoon."
+ },
+ {
+  "id": "beauty-198",
+  "topic": "beauty",
+  "text": "The mirror in the salon made my face look pale."
+ },
+ {
+  "id": "beauty-199",
+  "topic": "beauty",
+  "text": "Don't overdo the highlighter; a little goes a long way."
  },
  {
   "id": "banking-001",

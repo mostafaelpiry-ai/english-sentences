@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 4880,
+  "total": 5000,
   "topics": [
     {
       "id": "greetings",
@@ -162,12 +162,12 @@
       "titleEn": "Directions and transport",
       "icon": "🧭",
       "file": "data/directions.json",
-      "count": 145,
+      "count": 185,
       "levels": {
         "A2": 46,
         "A1": 40,
         "B1": 46,
-        "B2": 13
+        "B2": 53
       }
     },
     {
@@ -302,12 +302,12 @@
       "titleEn": "Sports",
       "icon": "⚽",
       "file": "data/sports.json",
-      "count": 160,
+      "count": 200,
       "levels": {
         "A2": 40,
         "B1": 40,
         "A1": 40,
-        "B2": 40
+        "B2": 80
       }
     },
     {
@@ -344,12 +344,12 @@
       "titleEn": "Beauty and care",
       "icon": "💅",
       "file": "data/beauty.json",
-      "count": 159,
+      "count": 199,
       "levels": {
         "B1": 40,
         "A2": 39,
         "A1": 40,
-        "B2": 40
+        "B2": 80
       }
     },
     {
