@@ -1852,6 +1852,406 @@
       "grammar": "have to + مصدر.",
       "usage": "حكاية.",
       "level": "B2"
+    },
+    {
+      "id": "directions-186",
+      "en": "Turn left at the end of this street.",
+      "ar": "خد شمال في آخر الشارع ده.",
+      "ipa": "/tɜrn lɛft ət ði ɛnd əv ðɪs strit/",
+      "pron": "end فيها /ɛnd/.",
+      "grammar": "at the end of.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-187",
+      "en": "Count three doors and it's the one with the red sign.",
+      "ar": "عد تلات أبواب وهتلاقيه اللي فيه لوحة حمرا.",
+      "ipa": "/kaʊnt θri dɔrz ənd ɪts ðə wʌn wɪð ðə rɛd saɪn/",
+      "pron": "doors فيها /dɔrz/.",
+      "grammar": "count + عدد.",
+      "usage": "وصف مكان.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-188",
+      "en": "Go past the mosque and then take the first right.",
+      "ar": "عدّي الجامع وبعدين خد أول يمين.",
+      "ipa": "/goʊ pæst ðə mɑsk ənd ðɛn teɪk ðə fɜrst raɪt/",
+      "pron": "past فيها /pæst/.",
+      "grammar": "and then + أمر.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-189",
+      "en": "Is there a chemist's near here?",
+      "ar": "في أجزخانة قريبة من هنا؟",
+      "ipa": "/ɪz ðɛr ə ˈkɛmɪsts nɪr hɪr/",
+      "pron": "chemist's التشديد على chem.",
+      "grammar": "Is there a.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-190",
+      "en": "I'm looking for the post office.",
+      "ar": "بدور على مكتب البريد.",
+      "ipa": "/aɪm ˈlʊkɪŋ fər ðə poʊst ˈɔfəs/",
+      "pron": "office التشديد على of.",
+      "grammar": "look for + اسم.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-191",
+      "en": "It's about five minutes from here.",
+      "ar": "على بعد حوالي خمس دقايق من هنا.",
+      "ipa": "/ɪts əˈbaʊt faɪv ˈmɪnɪts frəm hɪr/",
+      "pron": "minutes فيها /mɪn/.",
+      "grammar": "It's about + مسافة.",
+      "usage": "وصف مسافة.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-192",
+      "en": "Follow this road until you see the bridge.",
+      "ar": "امشي في الشارع ده لحد ما تشوف الكوبري.",
+      "ipa": "/ˈfɑloʊ ðɪs roʊd ənˈtɪl ju si ðə brɪdʒ/",
+      "pron": "until فيها /ənˈtɪl/.",
+      "grammar": "until + جملة.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-193",
+      "en": "Could you show me where it is on the map?",
+      "ar": "ممكن توريني مكانه على الخريطة؟",
+      "ipa": "/kʊd ju ʃoʊ mi wɛr ɪt ɪz ɑn ðə mæp/",
+      "pron": "map فيها /mæp/.",
+      "grammar": "where + جملة.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-194",
+      "en": "The entrance is round the corner.",
+      "ar": "المدخل على الناصية.",
+      "ipa": "/ði ˈɛntrəns ɪz raʊnd ðə ˈkɔrnər/",
+      "pron": "entrance التشديد على en.",
+      "grammar": "round the corner.",
+      "usage": "وصف مكان.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-195",
+      "en": "You'll see a big sign above the door.",
+      "ar": "هتشوف لوحة كبيرة فوق الباب.",
+      "ipa": "/jul si ə bɪg saɪn əˈbʌv ðə dɔr/",
+      "pron": "above فيها /əˈbʌv/.",
+      "grammar": "above + مكان.",
+      "usage": "وصف مكان.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-196",
+      "en": "How do I get down to the beach?",
+      "ar": "أنزل البحر إزاي؟",
+      "ipa": "/haʊ du aɪ gɛt daʊn tə ðə bitʃ/",
+      "pron": "down فيها /daʊn/.",
+      "grammar": "How do I get.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-197",
+      "en": "I think we took the wrong turning.",
+      "ar": "أظن خدنا الملف الغلط.",
+      "ipa": "/aɪ θɪŋk wi tʊk ðə rɔŋ ˈtɜrnɪŋ/",
+      "pron": "turning فيها /tɜrn/.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-198",
+      "en": "It's just after the traffic lights.",
+      "ar": "هو بعد الإشارة على طول.",
+      "ipa": "/ɪts dʒʌst ˈæftər ðə ˈtræfɪk laɪts/",
+      "pron": "lights فيها /laɪts/.",
+      "grammar": "just after + اسم.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-199",
+      "en": "Does this road lead to the ring road?",
+      "ar": "الشارع ده بيوصل للدائري؟",
+      "ipa": "/dʌz ðɪs roʊd lid tə ðə rɪŋ roʊd/",
+      "pron": "lead فيها /lid/.",
+      "grammar": "lead to + اسم.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-200",
+      "en": "Keep on this pavement until the corner.",
+      "ar": "امشي على الرصيف ده لحد الناصية.",
+      "ipa": "/kip ɑn ðɪs ˈpeɪvmənt ənˈtɪl ðə ˈkɔrnər/",
+      "pron": "pavement التشديد على pave.",
+      "grammar": "keep on + اسم.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-201",
+      "en": "The shop sits right next to the bank.",
+      "ar": "المحل جانب البنك بالظبط.",
+      "ipa": "/ðə ʃɑp sɪts raɪt nɛkst tə ðə bæŋk/",
+      "pron": "sits فيها /sɪts/.",
+      "grammar": "next to + مكان.",
+      "usage": "وصف مكان.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-202",
+      "en": "Sorry, I don't know this area well.",
+      "ar": "آسف، أنا مش عارف المنطقة دي كويس.",
+      "ipa": "/ˈsɑri aɪ doʊnt noʊ ðɪs ˈɛriə wɛl/",
+      "pron": "area التشديد على ar.",
+      "grammar": "don't + مصدر.",
+      "usage": "رد مؤدب.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-203",
+      "en": "Is it far enough to take a taxi?",
+      "ar": "بعيد لدرجة نآخد تاكسي؟",
+      "ipa": "/ɪz ɪt fɑr ɪˈnʌf tə teɪk ə ˈtæksi/",
+      "pron": "enough فيها /ɪˈnʌf/.",
+      "grammar": "adjective + enough.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-204",
+      "en": "Take the second left after the petrol station.",
+      "ar": "خد تاني شمال بعد محطة البنزين.",
+      "ipa": "/teɪk ðə ˈsɛkənd lɛft ˈæftər ðə ˈpɛtrəl ˈsteɪʃən/",
+      "pron": "petrol فيها /pɛt/.",
+      "grammar": "after + اسم.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-205",
+      "en": "We're near the museum, aren't we?",
+      "ar": "إحنا قريب من المتحف، مش كده؟",
+      "ipa": "/wɪr nɪr ðə myuˈziəm ɑrnt wi/",
+      "pron": "museum التشديد على se.",
+      "grammar": "question tag.",
+      "usage": "تأكد.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-206",
+      "en": "The road bends sharply to the right.",
+      "ar": "الطريق بيلف يمين بشكل حاد.",
+      "ipa": "/ðə roʊd bɛndz ˈʃɑrpli tə ðə raɪt/",
+      "pron": "bends فيها /bɛndz/.",
+      "grammar": "bend to the right.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-207",
+      "en": "Could you point me towards the market?",
+      "ar": "ممكن تدلني على السوق؟",
+      "ipa": "/kʊd ju pɔɪnt mi təˈwɔrdz ðə ˈmɑrkɪt/",
+      "pron": "towards التشديد على wards.",
+      "grammar": "point someone towards.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-208",
+      "en": "I'll send you my location instead.",
+      "ar": "هبعتلك اللوكيشن بتاعي بدالها.",
+      "ipa": "/aɪl sɛnd ju maɪ loʊˈkeɪʃən ɪnˈstɛd/",
+      "pron": "location التشديد على ca.",
+      "grammar": "instead في الآخر.",
+      "usage": "على الموبايل.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-209",
+      "en": "There's a shortcut behind the school.",
+      "ar": "في طريق أقصر ورا المدرسة.",
+      "ipa": "/ðɛrz ə ˈʃɔrtkʌt bɪˈhaɪnd ðə skul/",
+      "pron": "shortcut التشديد على short.",
+      "grammar": "There's a.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-210",
+      "en": "You can't go straight on; it's one way.",
+      "ar": "مش هينفع تكمل على طول، ده اتجاه واحد.",
+      "ipa": "/ju kænt goʊ streɪt ɑn ɪts wʌn weɪ/",
+      "pron": "straight فيها /streɪt/.",
+      "grammar": "can't + مصدر.",
+      "usage": "تحذير.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-211",
+      "en": "Turn around; you're going the wrong way.",
+      "ar": "لف وارجع، انت ماشي في الاتجاه الغلط.",
+      "ipa": "/tɜrn əˈraʊnd jər ˈgoʊɪŋ ðə rɔŋ weɪ/",
+      "pron": "around فيها /əˈraʊnd/.",
+      "grammar": "present continuous.",
+      "usage": "تحذير.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-212",
+      "en": "It's on the left, opposite the pharmacy.",
+      "ar": "على الشمال، قصاد الصيدلية.",
+      "ipa": "/ɪts ɑn ðə lɛft ˈɑpəzɪt ðə ˈfɑrməsi/",
+      "pron": "opposite التشديد على op.",
+      "grammar": "opposite + مكان.",
+      "usage": "وصف مكان.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-213",
+      "en": "How do I get to the main square?",
+      "ar": "أوصل للميدان الرئيسي إزاي؟",
+      "ipa": "/haʊ du aɪ gɛt tə ðə meɪn skwɛr/",
+      "pron": "square فيها /skwɛr/.",
+      "grammar": "How do I get to.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-214",
+      "en": "Keep straight for about a kilometre.",
+      "ar": "امشي على طول حوالي كيلو.",
+      "ipa": "/kip streɪt fər əˈbaʊt ə kɪˈlɑmətər/",
+      "pron": "kilometre التشديد على lo.",
+      "grammar": "for + مسافة.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-215",
+      "en": "The taxi will drop you at the gate.",
+      "ar": "التاكسي هيسيبك عند البوابة.",
+      "ipa": "/ðə ˈtæksi wɪl drɑp ju ət ðə geɪt/",
+      "pron": "drop فيها /drɑp/.",
+      "grammar": "will + مصدر.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-216",
+      "en": "I'm not sure; let me check on my phone.",
+      "ar": "مش متأكد، خليني أشوف على الموبايل.",
+      "ipa": "/aɪm nɑt ʃʊr lɛt mi tʃɛk ɑn maɪ foʊn/",
+      "pron": "sure فيها /ʃʊr/.",
+      "grammar": "Let me + مصدر.",
+      "usage": "رد.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-217",
+      "en": "It's the building with the green shutters.",
+      "ar": "ده العمارة اللي فيها شيش أخضر.",
+      "ipa": "/ɪts ðə ˈbɪldɪŋ wɪð ðə grin ˈʃʌtərz/",
+      "pron": "green فيها /grin/.",
+      "grammar": "with + اسم.",
+      "usage": "وصف مكان.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-218",
+      "en": "Use the footbridge to get over the road.",
+      "ar": "استخدم كوبري المشاة تعدي الطريق.",
+      "ipa": "/yuz ðə ˈfʊtbrɪdʒ tə gɛt ˈoʊvər ðə roʊd/",
+      "pron": "footbridge التشديد على foot.",
+      "grammar": "use + اسم.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-219",
+      "en": "Which exit should I take from the metro?",
+      "ar": "أطلع من أي مخرج في المترو؟",
+      "ipa": "/wɪtʃ ˈɛgzɪt ʃʊd aɪ teɪk frəm ðə ˈmɛtroʊ/",
+      "pron": "exit التشديد على ex.",
+      "grammar": "Which + اسم + should.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-220",
+      "en": "The street is closed for repairs today.",
+      "ar": "الشارع مقفول النهاردة للتصليحات.",
+      "ipa": "/ðə strit ɪz kloʊzd fər rɪˈpɛrz təˈdeɪ/",
+      "pron": "repairs فيها /rɪˈpɛr/.",
+      "grammar": "be closed for.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-221",
+      "en": "Go up the stairs and turn right.",
+      "ar": "اطلع السلم وخد يمين.",
+      "ipa": "/goʊ ʌp ðə stɛrz ənd tɜrn raɪt/",
+      "pron": "stairs فيها /stɛrz/.",
+      "grammar": "أمر + and.",
+      "usage": "وصف طريق.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-222",
+      "en": "I got lost because the app stopped working.",
+      "ar": "تهت لأن التطبيق وقف.",
+      "ipa": "/aɪ gɑt lɔst bɪˈkɔz ði æp stɑpt ˈwɜrkɪŋ/",
+      "pron": "stopped فيها /stɑpt/.",
+      "grammar": "because + جملة.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-223",
+      "en": "Can I walk there from here?",
+      "ar": "ينفع أمشي من هنا لهناك؟",
+      "ipa": "/kæn aɪ wɔk ðɛr frəm hɪr/",
+      "pron": "walk فيها /wɔk/.",
+      "grammar": "Can I + مصدر.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-224",
+      "en": "The address is easy to find with a map.",
+      "ar": "العنوان سهل تلاقيه بالخريطة.",
+      "ipa": "/ði ˈædrɛs ɪz ˈizi tə faɪnd wɪð ə mæp/",
+      "pron": "address التشديد على ddress.",
+      "grammar": "easy to + مصدر.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "directions-225",
+      "en": "Follow me; I'm going that way too.",
+      "ar": "امشي ورايا، أنا رايح نفس الاتجاه.",
+      "ipa": "/ˈfɑloʊ mi aɪm ˈgoʊɪŋ ðæt weɪ tu/",
+      "pron": "going فيها /goʊ/.",
+      "grammar": "present continuous.",
+      "usage": "مساعدة.",
+      "level": "B1"
     }
   ]
 }

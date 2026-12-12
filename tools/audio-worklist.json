@@ -12240,6 +12240,206 @@
   "text": "I took a wrong turn and had to double back."
  },
  {
+  "id": "directions-186",
+  "topic": "directions",
+  "text": "Turn left at the end of this street."
+ },
+ {
+  "id": "directions-187",
+  "topic": "directions",
+  "text": "Count three doors and it's the one with the red sign."
+ },
+ {
+  "id": "directions-188",
+  "topic": "directions",
+  "text": "Go past the mosque and then take the first right."
+ },
+ {
+  "id": "directions-189",
+  "topic": "directions",
+  "text": "Is there a chemist's near here?"
+ },
+ {
+  "id": "directions-190",
+  "topic": "directions",
+  "text": "I'm looking for the post office."
+ },
+ {
+  "id": "directions-191",
+  "topic": "directions",
+  "text": "It's about five minutes from here."
+ },
+ {
+  "id": "directions-192",
+  "topic": "directions",
+  "text": "Follow this road until you see the bridge."
+ },
+ {
+  "id": "directions-193",
+  "topic": "directions",
+  "text": "Could you show me where it is on the map?"
+ },
+ {
+  "id": "directions-194",
+  "topic": "directions",
+  "text": "The entrance is round the corner."
+ },
+ {
+  "id": "directions-195",
+  "topic": "directions",
+  "text": "You'll see a big sign above the door."
+ },
+ {
+  "id": "directions-196",
+  "topic": "directions",
+  "text": "How do I get down to the beach?"
+ },
+ {
+  "id": "directions-197",
+  "topic": "directions",
+  "text": "I think we took the wrong turning."
+ },
+ {
+  "id": "directions-198",
+  "topic": "directions",
+  "text": "It's just after the traffic lights."
+ },
+ {
+  "id": "directions-199",
+  "topic": "directions",
+  "text": "Does this road lead to the ring road?"
+ },
+ {
+  "id": "directions-200",
+  "topic": "directions",
+  "text": "Keep on this pavement until the corner."
+ },
+ {
+  "id": "directions-201",
+  "topic": "directions",
+  "text": "The shop sits right next to the bank."
+ },
+ {
+  "id": "directions-202",
+  "topic": "directions",
+  "text": "Sorry, I don't know this area well."
+ },
+ {
+  "id": "directions-203",
+  "topic": "directions",
+  "text": "Is it far enough to take a taxi?"
+ },
+ {
+  "id": "directions-204",
+  "topic": "directions",
+  "text": "Take the second left after the petrol station."
+ },
+ {
+  "id": "directions-205",
+  "topic": "directions",
+  "text": "We're near the museum, aren't we?"
+ },
+ {
+  "id": "directions-206",
+  "topic": "directions",
+  "text": "The road bends sharply to the right."
+ },
+ {
+  "id": "directions-207",
+  "topic": "directions",
+  "text": "Could you point me towards the market?"
+ },
+ {
+  "id": "directions-208",
+  "topic": "directions",
+  "text": "I'll send you my location instead."
+ },
+ {
+  "id": "directions-209",
+  "topic": "directions",
+  "text": "There's a shortcut behind the school."
+ },
+ {
+  "id": "directions-210",
+  "topic": "directions",
+  "text": "You can't go straight on; it's one way."
+ },
+ {
+  "id": "directions-211",
+  "topic": "directions",
+  "text": "Turn around; you're going the wrong way."
+ },
+ {
+  "id": "directions-212",
+  "topic": "directions",
+  "text": "It's on the left, opposite the pharmacy."
+ },
+ {
+  "id": "directions-213",
+  "topic": "directions",
+  "text": "How do I get to the main square?"
+ },
+ {
+  "id": "directions-214",
+  "topic": "directions",
+  "text": "Keep straight for about a kilometre."
+ },
+ {
+  "id": "directions-215",
+  "topic": "directions",
+  "text": "The taxi will drop you at the gate."
+ },
+ {
+  "id": "directions-216",
+  "topic": "directions",
+  "text": "I'm not sure; let me check on my phone."
+ },
+ {
+  "id": "directions-217",
+  "topic": "directions",
+  "text": "It's the building with the green shutters."
+ },
+ {
+  "id": "directions-218",
+  "topic": "directions",
+  "text": "Use the footbridge to get over the road."
+ },
+ {
+  "id": "directions-219",
+  "topic": "directions",
+  "text": "Which exit should I take from the metro?"
+ },
+ {
+  "id": "directions-220",
+  "topic": "directions",
+  "text": "The street is closed for repairs today."
+ },
+ {
+  "id": "directions-221",
+  "topic": "directions",
+  "text": "Go up the stairs and turn right."
+ },
+ {
+  "id": "directions-222",
+  "topic": "directions",
+  "text": "I got lost because the app stopped working."
+ },
+ {
+  "id": "directions-223",
+  "topic": "directions",
+  "text": "Can I walk there from here?"
+ },
+ {
+  "id": "directions-224",
+  "topic": "directions",
+  "text": "The address is easy to find with a map."
+ },
+ {
+  "id": "directions-225",
+  "topic": "directions",
+  "text": "Follow me; I'm going that way too."
+ },
+ {
   "id": "emergency-001",
   "topic": "emergency",
   "text": "Help!"
@@ -18053,6 +18253,206 @@
   "id": "transport-187",
   "topic": "transport",
   "text": "Is the ticket office open on Sundays?"
+ },
+ {
+  "id": "transport-188",
+  "topic": "transport",
+  "text": "Which platform does the train to Alexandria leave from?"
+ },
+ {
+  "id": "transport-189",
+  "topic": "transport",
+  "text": "I'd like a return ticket to Luxor, please."
+ },
+ {
+  "id": "transport-190",
+  "topic": "transport",
+  "text": "Are these seats reserved?"
+ },
+ {
+  "id": "transport-191",
+  "topic": "transport",
+  "text": "There wasn't a single free seat on the bus."
+ },
+ {
+  "id": "transport-192",
+  "topic": "transport",
+  "text": "Could you tell me when we get to my stop?"
+ },
+ {
+  "id": "transport-193",
+  "topic": "transport",
+  "text": "How often do the trains run on Fridays?"
+ },
+ {
+  "id": "transport-194",
+  "topic": "transport",
+  "text": "The taxi meter wasn't working."
+ },
+ {
+  "id": "transport-195",
+  "topic": "transport",
+  "text": "We had to wait forty minutes for the next one."
+ },
+ {
+  "id": "transport-196",
+  "topic": "transport",
+  "text": "Does any bus go straight to the airport?"
+ },
+ {
+  "id": "transport-197",
+  "topic": "transport",
+  "text": "I missed my stop and had to walk back."
+ },
+ {
+  "id": "transport-198",
+  "topic": "transport",
+  "text": "Do you know if this bus goes to the university?"
+ },
+ {
+  "id": "transport-199",
+  "topic": "transport",
+  "text": "The traffic was terrible, so we were late."
+ },
+ {
+  "id": "transport-200",
+  "topic": "transport",
+  "text": "Could I have a receipt for the fare?"
+ },
+ {
+  "id": "transport-201",
+  "topic": "transport",
+  "text": "I'd rather walk than wait in this jam."
+ },
+ {
+  "id": "transport-202",
+  "topic": "transport",
+  "text": "Does this ticket include the return journey?"
+ },
+ {
+  "id": "transport-203",
+  "topic": "transport",
+  "text": "The driver stopped in the middle of the road."
+ },
+ {
+  "id": "transport-204",
+  "topic": "transport",
+  "text": "Is there a place to park near the station?"
+ },
+ {
+  "id": "transport-205",
+  "topic": "transport",
+  "text": "The flight was delayed by two hours."
+ },
+ {
+  "id": "transport-206",
+  "topic": "transport",
+  "text": "I'd like to book a seat by the window."
+ },
+ {
+  "id": "transport-207",
+  "topic": "transport",
+  "text": "How much is it to the city centre?"
+ },
+ {
+  "id": "transport-208",
+  "topic": "transport",
+  "text": "We got off at the wrong station."
+ },
+ {
+  "id": "transport-209",
+  "topic": "transport",
+  "text": "Could you drive a bit more slowly, please?"
+ },
+ {
+  "id": "transport-210",
+  "topic": "transport",
+  "text": "The metro stops running around eleven."
+ },
+ {
+  "id": "transport-211",
+  "topic": "transport",
+  "text": "Is the ticket machine working?"
+ },
+ {
+  "id": "transport-212",
+  "topic": "transport",
+  "text": "This is my stop; I'll hop off."
+ },
+ {
+  "id": "transport-213",
+  "topic": "transport",
+  "text": "We need to change trains at the next stop."
+ },
+ {
+  "id": "transport-214",
+  "topic": "transport",
+  "text": "How long is the journey by train?"
+ },
+ {
+  "id": "transport-215",
+  "topic": "transport",
+  "text": "There were no seats, so we sat on our bags."
+ },
+ {
+  "id": "transport-216",
+  "topic": "transport",
+  "text": "Could you stop at the corner, please?"
+ },
+ {
+  "id": "transport-217",
+  "topic": "transport",
+  "text": "The bus fare has gone up again."
+ },
+ {
+  "id": "transport-218",
+  "topic": "transport",
+  "text": "I'll wait for the next one; this is too full."
+ },
+ {
+  "id": "transport-219",
+  "topic": "transport",
+  "text": "Is this the right platform for the airport train?"
+ },
+ {
+  "id": "transport-220",
+  "topic": "transport",
+  "text": "My ticket doesn't open the gate."
+ },
+ {
+  "id": "transport-221",
+  "topic": "transport",
+  "text": "We walked from the station to the hotel."
+ },
+ {
+  "id": "transport-222",
+  "topic": "transport",
+  "text": "Do I need to validate the ticket?"
+ },
+ {
+  "id": "transport-223",
+  "topic": "transport",
+  "text": "The taxi driver didn't know the address."
+ },
+ {
+  "id": "transport-224",
+  "topic": "transport",
+  "text": "How many stops is it from here?"
+ },
+ {
+  "id": "transport-225",
+  "topic": "transport",
+  "text": "There's a shuttle every twenty minutes."
+ },
+ {
+  "id": "transport-226",
+  "topic": "transport",
+  "text": "I left my umbrella on the bus."
+ },
+ {
+  "id": "transport-227",
+  "topic": "transport",
+  "text": "The station is a ten-minute walk from here."
  },
  {
   "id": "housing-001",
@@ -26798,5 +27198,205 @@
   "id": "market-184",
   "topic": "market",
   "text": "Thanks, that's exactly the amount I needed."
+ },
+ {
+  "id": "market-185",
+  "topic": "market",
+  "text": "What's the price on these tomatoes?"
+ },
+ {
+  "id": "market-186",
+  "topic": "market",
+  "text": "I'd like a kilo of oranges, please."
+ },
+ {
+  "id": "market-187",
+  "topic": "market",
+  "text": "Are these fresh?"
+ },
+ {
+  "id": "market-188",
+  "topic": "market",
+  "text": "Could you knock a bit off for me?"
+ },
+ {
+  "id": "market-189",
+  "topic": "market",
+  "text": "That's too expensive for me."
+ },
+ {
+  "id": "market-190",
+  "topic": "market",
+  "text": "I'll take half a kilo."
+ },
+ {
+  "id": "market-191",
+  "topic": "market",
+  "text": "Do you have any mint?"
+ },
+ {
+  "id": "market-192",
+  "topic": "market",
+  "text": "The price has gone up since last week."
+ },
+ {
+  "id": "market-193",
+  "topic": "market",
+  "text": "Which melon is the sweetest?"
+ },
+ {
+  "id": "market-194",
+  "topic": "market",
+  "text": "Could you weigh that for me?"
+ },
+ {
+  "id": "market-195",
+  "topic": "market",
+  "text": "I'd rather buy from the small shop."
+ },
+ {
+  "id": "market-196",
+  "topic": "market",
+  "text": "Do you sell eggs by the tray?"
+ },
+ {
+  "id": "market-197",
+  "topic": "market",
+  "text": "These look a bit soft."
+ },
+ {
+  "id": "market-198",
+  "topic": "market",
+  "text": "What do you want for the crate?"
+ },
+ {
+  "id": "market-199",
+  "topic": "market",
+  "text": "I'll come back later with cash."
+ },
+ {
+  "id": "market-200",
+  "topic": "market",
+  "text": "Is this price per kilo?"
+ },
+ {
+  "id": "market-201",
+  "topic": "market",
+  "text": "The market gets busy after sunset."
+ },
+ {
+  "id": "market-202",
+  "topic": "market",
+  "text": "Could you pick a ripe one for me?"
+ },
+ {
+  "id": "market-203",
+  "topic": "market",
+  "text": "I only need two lemons."
+ },
+ {
+  "id": "market-204",
+  "topic": "market",
+  "text": "Can you break a hundred-pound note?"
+ },
+ {
+  "id": "market-205",
+  "topic": "market",
+  "text": "These are cheaper at the other stall."
+ },
+ {
+  "id": "market-206",
+  "topic": "market",
+  "text": "Could I have a carrier bag?"
+ },
+ {
+  "id": "market-207",
+  "topic": "market",
+  "text": "Are the vegetables from here?"
+ },
+ {
+  "id": "market-208",
+  "topic": "market",
+  "text": "I'll take three of those."
+ },
+ {
+  "id": "market-209",
+  "topic": "market",
+  "text": "Did the fish come in this morning?"
+ },
+ {
+  "id": "market-210",
+  "topic": "market",
+  "text": "I had a smaller budget in mind."
+ },
+ {
+  "id": "market-211",
+  "topic": "market",
+  "text": "Could you put it in two bags?"
+ },
+ {
+  "id": "market-212",
+  "topic": "market",
+  "text": "I've been coming to this stall for years."
+ },
+ {
+  "id": "market-213",
+  "topic": "market",
+  "text": "Do you deliver to the neighbourhood?"
+ },
+ {
+  "id": "market-214",
+  "topic": "market",
+  "text": "The scales showed a bit more than a kilo."
+ },
+ {
+  "id": "market-215",
+  "topic": "market",
+  "text": "Which one would you recommend?"
+ },
+ {
+  "id": "market-216",
+  "topic": "market",
+  "text": "I'll pay by card if that's okay."
+ },
+ {
+  "id": "market-217",
+  "topic": "market",
+  "text": "Everything here is sold by weight."
+ },
+ {
+  "id": "market-218",
+  "topic": "market",
+  "text": "That's the last of the strawberries."
+ },
+ {
+  "id": "market-219",
+  "topic": "market",
+  "text": "Could you put the change in the bag?"
+ },
+ {
+  "id": "market-220",
+  "topic": "market",
+  "text": "I'd like a bunch of parsley."
+ },
+ {
+  "id": "market-221",
+  "topic": "market",
+  "text": "Do you have anything for less?"
+ },
+ {
+  "id": "market-222",
+  "topic": "market",
+  "text": "The peaches are at their best right now."
+ },
+ {
+  "id": "market-223",
+  "topic": "market",
+  "text": "I'll bring my own bag next time."
+ },
+ {
+  "id": "market-224",
+  "topic": "market",
+  "text": "Thanks, keep the change."
  }
 ]

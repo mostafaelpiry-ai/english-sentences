@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 5360,
+  "total": 5480,
   "topics": [
     {
       "id": "greetings",
@@ -162,11 +162,11 @@
       "titleEn": "Directions and transport",
       "icon": "🧭",
       "file": "data/directions.json",
-      "count": 185,
+      "count": 225,
       "levels": {
         "A2": 46,
         "A1": 40,
-        "B1": 46,
+        "B1": 86,
         "B2": 53
       }
     },
@@ -246,11 +246,11 @@
       "titleEn": "Transport",
       "icon": "🚌",
       "file": "data/transport.json",
-      "count": 187,
+      "count": 227,
       "levels": {
         "A1": 40,
         "A2": 64,
-        "B1": 43,
+        "B1": 83,
         "B2": 40
       }
     },
@@ -372,10 +372,10 @@
       "titleEn": "At the market",
       "icon": "💬",
       "file": "data/market.json",
-      "count": 184,
+      "count": 224,
       "levels": {
         "A2": 64,
-        "B1": 40,
+        "B1": 80,
         "A1": 40,
         "B2": 40
       }

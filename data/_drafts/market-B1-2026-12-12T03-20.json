@@ -1,0 +1,407 @@
+{
+ "topic": "market",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "What's the price on these tomatoes?",
+   "ar": "الطماطم دي بكام؟",
+   "ipa": "/wʌts ðə praɪs ɑn ðiz təˈmeɪtoʊz/",
+   "pron": "price فيها /praɪs/.",
+   "grammar": "What's the price on.",
+   "usage": "سؤال سعر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "I'd like a kilo of oranges, please.",
+   "ar": "عايز كيلو برتقان لو سمحت.",
+   "ipa": "/aɪd laɪk ə ˈkiloʊ əv ˈɔrɪndʒɪz pliz/",
+   "pron": "oranges فيها /ɔr/.",
+   "grammar": "a kilo of.",
+   "usage": "شراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Are these fresh?",
+   "ar": "ده طازة؟",
+   "ipa": "/ɑr ðiz frɛʃ/",
+   "pron": "fresh فيها /frɛʃ/.",
+   "grammar": "Are these + صفة.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Could you knock a bit off for me?",
+   "ar": "ممكن تنزل شوية في السعر؟",
+   "ipa": "/kʊd ju nɑk ə bɪt ɔf fər mi/",
+   "pron": "knock فيها k صامتة.",
+   "grammar": "knock off = ينزل من السعر.",
+   "usage": "تفاوض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "That's too expensive for me.",
+   "ar": "ده غالي عليّا أوي.",
+   "ipa": "/ðæts tu ɪkˈspɛnsɪv fər mi/",
+   "pron": "expensive التشديد على pen.",
+   "grammar": "too + صفة.",
+   "usage": "تفاوض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I'll take half a kilo.",
+   "ar": "هاخد نص كيلو.",
+   "ipa": "/aɪl teɪk hæf ə ˈkiloʊ/",
+   "pron": "half فيها l صامتة.",
+   "grammar": "half a + اسم.",
+   "usage": "شراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Do you have any mint?",
+   "ar": "عندك نعناع؟",
+   "ipa": "/du ju hæv ˈɛni mɪnt/",
+   "pron": "mint فيها /mɪnt/.",
+   "grammar": "Do you have any.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "The price has gone up since last week.",
+   "ar": "السعر غلي من الأسبوع اللي فات.",
+   "ipa": "/ðə praɪs hæz gɔn ʌp sɪns læst wik/",
+   "pron": "since فيها /sɪns/.",
+   "grammar": "present perfect + since.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "Which melon is the sweetest?",
+   "ar": "أنهي شمّام أحلى؟",
+   "ipa": "/wɪtʃ ˈmɛlən ɪz ðə ˈswitəst/",
+   "pron": "sweetest فيها /swit/.",
+   "grammar": "the + superlative.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Could you weigh that for me?",
+   "ar": "ممكن توزنهولي؟",
+   "ipa": "/kʊd ju weɪ ðæt fər mi/",
+   "pron": "weigh فيها e صامتة.",
+   "grammar": "weigh + مفعول.",
+   "usage": "في السوق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I'd rather buy from the small shop.",
+   "ar": "أفضل أشتري من الدكانة الصغيرة.",
+   "ipa": "/aɪd ˈræðər baɪ frəm ðə smɔl ʃɑp/",
+   "pron": "rather فيها /ræð/.",
+   "grammar": "rather + مصدر.",
+   "usage": "اختيار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Do you sell eggs by the tray?",
+   "ar": "بتبيعوا البيض بالطبق؟",
+   "ipa": "/du ju sɛl ɛgz baɪ ðə treɪ/",
+   "pron": "tray فيها /treɪ/.",
+   "grammar": "by the + وحدة.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "These look a bit soft.",
+   "ar": "دول شكلهن طري شوية.",
+   "ipa": "/ðiz lʊk ə bɪt sɔft/",
+   "pron": "soft فيها /sɔft/.",
+   "grammar": "look + صفة.",
+   "usage": "ملاحظة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "What do you want for the crate?",
+   "ar": "الصندوق كله بكام؟",
+   "ipa": "/wʌt du ju wɑnt fər ðə kreɪt/",
+   "pron": "crate فيها /kreɪt/.",
+   "grammar": "What do you want for.",
+   "usage": "سؤال سعر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I'll come back later with cash.",
+   "ar": "هرجع بعدين بالكاش.",
+   "ipa": "/aɪl kʌm bæk ˈleɪtər wɪð kæʃ/",
+   "pron": "cash فيها /kæʃ/.",
+   "grammar": "will + مصدر.",
+   "usage": "في السوق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Is this price per kilo?",
+   "ar": "السعر ده للكيلو؟",
+   "ipa": "/ɪz ðɪs praɪs pər ˈkiloʊ/",
+   "pron": "per فيها /pɜr/.",
+   "grammar": "per + وحدة.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "The market gets busy after sunset.",
+   "ar": "السوق بيزحم بعد المغرب.",
+   "ipa": "/ðə ˈmɑrkɪt gɛts ˈbɪzi ˈæftər ˈsʌnsɛt/",
+   "pron": "sunset التشديد على sun.",
+   "grammar": "present simple.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Could you pick a ripe one for me?",
+   "ar": "ممكن تختارلي واحدة مستوية؟",
+   "ipa": "/kʊd ju pɪk ə raɪp wʌn fər mi/",
+   "pron": "ripe فيها /raɪp/.",
+   "grammar": "pick + مفعول.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I only need two lemons.",
+   "ar": "محتاج لمونتين بس.",
+   "ipa": "/aɪ ˈoʊnli nid tu ˈlɛmənz/",
+   "pron": "lemons فيها /lɛm/.",
+   "grammar": "only + عدد.",
+   "usage": "شراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "Can you break a hundred-pound note?",
+   "ar": "ممكن تفكلي ورقة مية جنيه؟",
+   "ipa": "/kæn ju breɪk ə ˈhʌndrəd paʊnd noʊt/",
+   "pron": "break فيها /breɪk/.",
+   "grammar": "break + مبلغ.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "These are cheaper at the other stall.",
+   "ar": "دول أرخص عند الدكانة التانية.",
+   "ipa": "/ðiz ɑr ˈtʃipər ət ði ˈʌðər stɔl/",
+   "pron": "stall فيها /stɔl/.",
+   "grammar": "comparative + at.",
+   "usage": "تفاوض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Could I have a carrier bag?",
+   "ar": "ممكن شنطة ورق؟",
+   "ipa": "/kʊd aɪ hæv ə ˈkæriər bæg/",
+   "pron": "carrier فيها /kæri/.",
+   "grammar": "Could I have.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Are the vegetables from here?",
+   "ar": "الخضار ده من هنا؟",
+   "ipa": "/ɑr ðə ˈvɛdʒtəbəlz frəm hɪr/",
+   "pron": "vegetables التشديد على veg.",
+   "grammar": "Are + جمع + from.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I'll take three of those.",
+   "ar": "هاخد تلاتة من دول.",
+   "ipa": "/aɪl teɪk θri əv ðoʊz/",
+   "pron": "those فيها /ðoʊz/.",
+   "grammar": "of those.",
+   "usage": "شراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Did the fish come in this morning?",
+   "ar": "السمك جه الصبح النهاردة؟",
+   "ipa": "/dɪd ðə fɪʃ kʌm ɪn ðɪs ˈmɔrnɪŋ/",
+   "pron": "come فيها /kʌm/.",
+   "grammar": "Did + فاعل + فعل.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "I had a smaller budget in mind.",
+   "ar": "كنت حاطط ميزانية أقل في دماغي.",
+   "ipa": "/aɪ hæd ə ˈsmɔlər ˈbʌdʒɪt ɪn maɪnd/",
+   "pron": "budget فيها /bʌdʒ/.",
+   "grammar": "have + اسم + in mind.",
+   "usage": "تفاوض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Could you put it in two bags?",
+   "ar": "ممكن تحطها في شنطتين؟",
+   "ipa": "/kʊd ju pʊt ɪt ɪn tu bægz/",
+   "pron": "put فيها /pʊt/.",
+   "grammar": "put + في مكان.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I've been coming to this stall for years.",
+   "ar": "بجيب من الدكانة دي من سنين.",
+   "ipa": "/aɪv bɪn ˈkʌmɪŋ tə ðɪs stɔl fər yɪrz/",
+   "pron": "coming فيها /kʌm/.",
+   "grammar": "present perfect continuous.",
+   "usage": "كلام ودي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Do you deliver to the neighbourhood?",
+   "ar": "بتوصلوا للحتة دي؟",
+   "ipa": "/du ju dɪˈlɪvər tə ðə ˈneɪbərhʊd/",
+   "pron": "neighbourhood التشديد على neigh.",
+   "grammar": "Do you + مصدر.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The scales showed a bit more than a kilo.",
+   "ar": "الميزان طلع أكتر من كيلو شوية.",
+   "ipa": "/ðə skeɪlz ʃoʊd ə bɪt mɔr ðæn ə ˈkiloʊ/",
+   "pron": "scales فيها /skeɪlz/.",
+   "grammar": "more than + اسم.",
+   "usage": "ملاحظة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Which one would you recommend?",
+   "ar": "أنهي واحد ترشحلي؟",
+   "ipa": "/wɪtʃ wʌn wʊd ju ˌrɛkəˈmɛnd/",
+   "pron": "recommend التشديد على mend.",
+   "grammar": "Which one + would.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I'll pay by card if that's okay.",
+   "ar": "هحاسب بالكارت لو ينفع.",
+   "ipa": "/aɪl peɪ baɪ kɑrd ɪf ðæts ˌoʊˈkeɪ/",
+   "pron": "okay فيها /oʊˈkeɪ/.",
+   "grammar": "if that's okay.",
+   "usage": "دفع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Everything here is sold by weight.",
+   "ar": "كل حاجة هنا بتتباع بالوزن.",
+   "ipa": "/ˈɛvriθɪŋ hɪr ɪz soʊld baɪ weɪt/",
+   "pron": "weight فيها gh صامتة.",
+   "grammar": "be sold by.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "That's the last of the strawberries.",
+   "ar": "دي آخر الفراولة اللي عندنا.",
+   "ipa": "/ðæts ðə læst əv ðə ˈstrɔˌbɛriz/",
+   "pron": "strawberries التشديد على straw.",
+   "grammar": "the last of.",
+   "usage": "في السوق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "Could you put the change in the bag?",
+   "ar": "ممكن تحط الفكة في الشنطة؟",
+   "ipa": "/kʊd ju pʊt ðə tʃeɪndʒ ɪn ðə bæg/",
+   "pron": "change فيها /tʃeɪndʒ/.",
+   "grammar": "put + في مكان.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I'd like a bunch of parsley.",
+   "ar": "عايز حزمة بقدونس.",
+   "ipa": "/aɪd laɪk ə bʌntʃ əv ˈpɑrsli/",
+   "pron": "parsley التشديد على pars.",
+   "grammar": "a bunch of.",
+   "usage": "شراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Do you have anything for less?",
+   "ar": "عندك حاجة أرخص؟",
+   "ipa": "/du ju hæv ˈɛniθɪŋ fər lɛs/",
+   "pron": "less فيها /lɛs/.",
+   "grammar": "anything for + سعر.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "The peaches are at their best right now.",
+   "ar": "الخوخ في أحلى حالاته دلوقتي.",
+   "ipa": "/ðə ˈpitʃɪz ɑr ət ðɛr bɛst raɪt naʊ/",
+   "pron": "peaches فيها /pitʃ/.",
+   "grammar": "at one's best.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "I'll bring my own bag next time.",
+   "ar": "هجيب شنطتي معايا المرة الجاية.",
+   "ipa": "/aɪl brɪŋ maɪ oʊn bæg nɛkst taɪm/",
+   "pron": "own فيها /oʊn/.",
+   "grammar": "next time.",
+   "usage": "نية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thanks, keep the change.",
+   "ar": "شكراً، خلي الباقي.",
+   "ipa": "/θæŋks kip ðə tʃeɪndʒ/",
+   "pron": "keep فيها /kip/.",
+   "grammar": "keep the change.",
+   "usage": "دفع.",
+   "level": "B1"
+  }
+ ]
+}
