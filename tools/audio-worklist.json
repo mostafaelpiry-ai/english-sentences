@@ -3635,6 +3635,206 @@
   "text": "It was the kind of trip you remember for years."
  },
  {
+  "id": "travel-182",
+  "topic": "travel",
+  "text": "We're thinking of going to Turkey in April."
+ },
+ {
+  "id": "travel-183",
+  "topic": "travel",
+  "text": "I've already booked the flights but not the hotel."
+ },
+ {
+  "id": "travel-184",
+  "topic": "travel",
+  "text": "How many days are you planning to stay?"
+ },
+ {
+  "id": "travel-185",
+  "topic": "travel",
+  "text": "I'd rather travel overnight than lose a day."
+ },
+ {
+  "id": "travel-186",
+  "topic": "travel",
+  "text": "The tour guide spoke very quickly."
+ },
+ {
+  "id": "travel-187",
+  "topic": "travel",
+  "text": "Does the room rate cover breakfast?"
+ },
+ {
+  "id": "travel-188",
+  "topic": "travel",
+  "text": "We got lost on the way to the old town."
+ },
+ {
+  "id": "travel-189",
+  "topic": "travel",
+  "text": "I'd like to change my return flight to Sunday."
+ },
+ {
+  "id": "travel-190",
+  "topic": "travel",
+  "text": "The weather was better than we expected."
+ },
+ {
+  "id": "travel-191",
+  "topic": "travel",
+  "text": "How much does a taxi to the centre cost?"
+ },
+ {
+  "id": "travel-192",
+  "topic": "travel",
+  "text": "We spent the whole afternoon at the beach."
+ },
+ {
+  "id": "travel-193",
+  "topic": "travel",
+  "text": "I forgot to bring a charger for my camera."
+ },
+ {
+  "id": "travel-194",
+  "topic": "travel",
+  "text": "Could you recommend a good local restaurant?"
+ },
+ {
+  "id": "travel-195",
+  "topic": "travel",
+  "text": "The trip took six hours by bus."
+ },
+ {
+  "id": "travel-196",
+  "topic": "travel",
+  "text": "I'd recommend booking the museum tickets online."
+ },
+ {
+  "id": "travel-197",
+  "topic": "travel",
+  "text": "Is it safe to walk around at night?"
+ },
+ {
+  "id": "travel-198",
+  "topic": "travel",
+  "text": "We had to change planes in Dubai."
+ },
+ {
+  "id": "travel-199",
+  "topic": "travel",
+  "text": "The hotel was close to everything we wanted to see."
+ },
+ {
+  "id": "travel-200",
+  "topic": "travel",
+  "text": "I'd like a map of the city, please."
+ },
+ {
+  "id": "travel-201",
+  "topic": "travel",
+  "text": "How far is the airport from here?"
+ },
+ {
+  "id": "travel-202",
+  "topic": "travel",
+  "text": "We booked a guided tour for the morning."
+ },
+ {
+  "id": "travel-203",
+  "topic": "travel",
+  "text": "The food was nice, but the service was slow."
+ },
+ {
+  "id": "travel-204",
+  "topic": "travel",
+  "text": "I've never seen anything like it before."
+ },
+ {
+  "id": "travel-205",
+  "topic": "travel",
+  "text": "Do we need to book the ferry in advance?"
+ },
+ {
+  "id": "travel-206",
+  "topic": "travel",
+  "text": "The view from the top was worth the climb."
+ },
+ {
+  "id": "travel-207",
+  "topic": "travel",
+  "text": "My suitcase is heavier than I thought."
+ },
+ {
+  "id": "travel-208",
+  "topic": "travel",
+  "text": "We're staying with friends for the first two nights."
+ },
+ {
+  "id": "travel-209",
+  "topic": "travel",
+  "text": "Could you take a photo of us, please?"
+ },
+ {
+  "id": "travel-210",
+  "topic": "travel",
+  "text": "I'd rather stay somewhere quiet than in the centre."
+ },
+ {
+  "id": "travel-211",
+  "topic": "travel",
+  "text": "The tickets were sold out when we got there."
+ },
+ {
+  "id": "travel-212",
+  "topic": "travel",
+  "text": "How long does the visa take to come through?"
+ },
+ {
+  "id": "travel-213",
+  "topic": "travel",
+  "text": "We ended up staying an extra night."
+ },
+ {
+  "id": "travel-214",
+  "topic": "travel",
+  "text": "I've packed too much, as usual."
+ },
+ {
+  "id": "travel-215",
+  "topic": "travel",
+  "text": "The train leaves from platform four."
+ },
+ {
+  "id": "travel-216",
+  "topic": "travel",
+  "text": "Do you know a good place to change money?"
+ },
+ {
+  "id": "travel-217",
+  "topic": "travel",
+  "text": "It was much hotter than the forecast said."
+ },
+ {
+  "id": "travel-218",
+  "topic": "travel",
+  "text": "Could we add two nights to our booking?"
+ },
+ {
+  "id": "travel-219",
+  "topic": "travel",
+  "text": "We missed the last bus back to the hotel."
+ },
+ {
+  "id": "travel-220",
+  "topic": "travel",
+  "text": "Can I leave my bags here until this afternoon?"
+ },
+ {
+  "id": "travel-221",
+  "topic": "travel",
+  "text": "The whole trip cost less than we budgeted."
+ },
+ {
   "id": "hotel-001",
   "topic": "hotel",
   "text": "I have a reservation under the name Ahmed."
@@ -4590,6 +4790,206 @@
   "text": "Thanks for a comfortable stay, we'll be back."
  },
  {
+  "id": "hotel-192",
+  "topic": "hotel",
+  "text": "I'd like to check in, please."
+ },
+ {
+  "id": "hotel-193",
+  "topic": "hotel",
+  "text": "Is breakfast served in the room?"
+ },
+ {
+  "id": "hotel-194",
+  "topic": "hotel",
+  "text": "Could I have a room with a sea view?"
+ },
+ {
+  "id": "hotel-195",
+  "topic": "hotel",
+  "text": "When do we have to be out of the room?"
+ },
+ {
+  "id": "hotel-196",
+  "topic": "hotel",
+  "text": "The air conditioning isn't working."
+ },
+ {
+  "id": "hotel-197",
+  "topic": "hotel",
+  "text": "Can maintenance come and look at it?"
+ },
+ {
+  "id": "hotel-198",
+  "topic": "hotel",
+  "text": "We asked for a non-smoking room."
+ },
+ {
+  "id": "hotel-199",
+  "topic": "hotel",
+  "text": "Is there a lift to the fifth floor?"
+ },
+ {
+  "id": "hotel-200",
+  "topic": "hotel",
+  "text": "I'd like to leave my luggage until four."
+ },
+ {
+  "id": "hotel-201",
+  "topic": "hotel",
+  "text": "The room next door is very noisy."
+ },
+ {
+  "id": "hotel-202",
+  "topic": "hotel",
+  "text": "Could we have extra towels?"
+ },
+ {
+  "id": "hotel-203",
+  "topic": "hotel",
+  "text": "How much is a late check-out?"
+ },
+ {
+  "id": "hotel-204",
+  "topic": "hotel",
+  "text": "The key card doesn't open the door."
+ },
+ {
+  "id": "hotel-205",
+  "topic": "hotel",
+  "text": "What time does the pool close?"
+ },
+ {
+  "id": "hotel-206",
+  "topic": "hotel",
+  "text": "We'd like to stay one more night."
+ },
+ {
+  "id": "hotel-207",
+  "topic": "hotel",
+  "text": "There's no hot water in the bathroom."
+ },
+ {
+  "id": "hotel-208",
+  "topic": "hotel",
+  "text": "Could you call us a taxi for seven?"
+ },
+ {
+  "id": "hotel-209",
+  "topic": "hotel",
+  "text": "Is the price per night or per person?"
+ },
+ {
+  "id": "hotel-210",
+  "topic": "hotel",
+  "text": "We left a bag in the lobby this morning."
+ },
+ {
+  "id": "hotel-211",
+  "topic": "hotel",
+  "text": "The lift was out of order yesterday."
+ },
+ {
+  "id": "hotel-212",
+  "topic": "hotel",
+  "text": "Could I have the wifi password, please?"
+ },
+ {
+  "id": "hotel-213",
+  "topic": "hotel",
+  "text": "Does the room have a kettle?"
+ },
+ {
+  "id": "hotel-214",
+  "topic": "hotel",
+  "text": "We were woken up by the cleaning staff."
+ },
+ {
+  "id": "hotel-215",
+  "topic": "hotel",
+  "text": "I'd like to pay by card when I leave."
+ },
+ {
+  "id": "hotel-216",
+  "topic": "hotel",
+  "text": "Where can I keep my passport?"
+ },
+ {
+  "id": "hotel-217",
+  "topic": "hotel",
+  "text": "The bed is too hard for me."
+ },
+ {
+  "id": "hotel-218",
+  "topic": "hotel",
+  "text": "Could you book us a table nearby?"
+ },
+ {
+  "id": "hotel-219",
+  "topic": "hotel",
+  "text": "The view from our window is of a wall."
+ },
+ {
+  "id": "hotel-220",
+  "topic": "hotel",
+  "text": "Breakfast finishes at half past ten."
+ },
+ {
+  "id": "hotel-221",
+  "topic": "hotel",
+  "text": "We'd like a quiet room away from the road."
+ },
+ {
+  "id": "hotel-222",
+  "topic": "hotel",
+  "text": "Could you store our bags after we check out?"
+ },
+ {
+  "id": "hotel-223",
+  "topic": "hotel",
+  "text": "The shower has very low pressure."
+ },
+ {
+  "id": "hotel-224",
+  "topic": "hotel",
+  "text": "Do you have a laundry service?"
+ },
+ {
+  "id": "hotel-225",
+  "topic": "hotel",
+  "text": "I've lost my room key."
+ },
+ {
+  "id": "hotel-226",
+  "topic": "hotel",
+  "text": "The receptionist was very helpful."
+ },
+ {
+  "id": "hotel-227",
+  "topic": "hotel",
+  "text": "Can we have a late breakfast tomorrow?"
+ },
+ {
+  "id": "hotel-228",
+  "topic": "hotel",
+  "text": "There was a mistake with the bill."
+ },
+ {
+  "id": "hotel-229",
+  "topic": "hotel",
+  "text": "We're checking out early tomorrow morning."
+ },
+ {
+  "id": "hotel-230",
+  "topic": "hotel",
+  "text": "Is the airport shuttle free?"
+ },
+ {
+  "id": "hotel-231",
+  "topic": "hotel",
+  "text": "I'd like to speak to the manager."
+ },
+ {
   "id": "restaurant-001",
   "topic": "restaurant",
   "text": "A table for two, please."
@@ -5443,6 +5843,206 @@
   "id": "restaurant-171",
   "topic": "restaurant",
   "text": "Thanks, everything was perfect tonight."
+ },
+ {
+  "id": "restaurant-172",
+  "topic": "restaurant",
+  "text": "Could we have a table for three, please?"
+ },
+ {
+  "id": "restaurant-173",
+  "topic": "restaurant",
+  "text": "Is there anything you'd suggest?"
+ },
+ {
+  "id": "restaurant-174",
+  "topic": "restaurant",
+  "text": "I'm vegetarian; does this dish have meat?"
+ },
+ {
+  "id": "restaurant-175",
+  "topic": "restaurant",
+  "text": "We'd like the bill, please."
+ },
+ {
+  "id": "restaurant-176",
+  "topic": "restaurant",
+  "text": "Is the soup spicy?"
+ },
+ {
+  "id": "restaurant-177",
+  "topic": "restaurant",
+  "text": "Could I have that without onions?"
+ },
+ {
+  "id": "restaurant-178",
+  "topic": "restaurant",
+  "text": "The chicken was a bit dry."
+ },
+ {
+  "id": "restaurant-179",
+  "topic": "restaurant",
+  "text": "Do you have a table outside?"
+ },
+ {
+  "id": "restaurant-180",
+  "topic": "restaurant",
+  "text": "We'll have two coffees and one tea."
+ },
+ {
+  "id": "restaurant-181",
+  "topic": "restaurant",
+  "text": "Does the price include service?"
+ },
+ {
+  "id": "restaurant-182",
+  "topic": "restaurant",
+  "text": "Could you bring some more bread?"
+ },
+ {
+  "id": "restaurant-183",
+  "topic": "restaurant",
+  "text": "I asked for it well done, not rare."
+ },
+ {
+  "id": "restaurant-184",
+  "topic": "restaurant",
+  "text": "I'm afraid this isn't our table's order."
+ },
+ {
+  "id": "restaurant-185",
+  "topic": "restaurant",
+  "text": "Do you have a children's menu?"
+ },
+ {
+  "id": "restaurant-186",
+  "topic": "restaurant",
+  "text": "We need to eat quickly, I'm afraid."
+ },
+ {
+  "id": "restaurant-187",
+  "topic": "restaurant",
+  "text": "Could we pay separately?"
+ },
+ {
+  "id": "restaurant-188",
+  "topic": "restaurant",
+  "text": "The waiter brought the wrong drink."
+ },
+ {
+  "id": "restaurant-189",
+  "topic": "restaurant",
+  "text": "We really enjoyed the food tonight."
+ },
+ {
+  "id": "restaurant-190",
+  "topic": "restaurant",
+  "text": "Is there a set menu at lunchtime?"
+ },
+ {
+  "id": "restaurant-191",
+  "topic": "restaurant",
+  "text": "I'll have the same as him."
+ },
+ {
+  "id": "restaurant-192",
+  "topic": "restaurant",
+  "text": "Could you turn the music down a little?"
+ },
+ {
+  "id": "restaurant-193",
+  "topic": "restaurant",
+  "text": "We booked a table for eight o'clock."
+ },
+ {
+  "id": "restaurant-194",
+  "topic": "restaurant",
+  "text": "My steak is undercooked."
+ },
+ {
+  "id": "restaurant-195",
+  "topic": "restaurant",
+  "text": "I can't eat cheese or milk."
+ },
+ {
+  "id": "restaurant-196",
+  "topic": "restaurant",
+  "text": "Could we sit near the window?"
+ },
+ {
+  "id": "restaurant-197",
+  "topic": "restaurant",
+  "text": "I'd like the fish, but without the sauce."
+ },
+ {
+  "id": "restaurant-198",
+  "topic": "restaurant",
+  "text": "The food took almost an hour to arrive."
+ },
+ {
+  "id": "restaurant-199",
+  "topic": "restaurant",
+  "text": "Can I see the wine list?"
+ },
+ {
+  "id": "restaurant-200",
+  "topic": "restaurant",
+  "text": "We'd like to order dessert later."
+ },
+ {
+  "id": "restaurant-201",
+  "topic": "restaurant",
+  "text": "How spicy is the curry?"
+ },
+ {
+  "id": "restaurant-202",
+  "topic": "restaurant",
+  "text": "Could I take the rest home?"
+ },
+ {
+  "id": "restaurant-203",
+  "topic": "restaurant",
+  "text": "There's a hair in my plate."
+ },
+ {
+  "id": "restaurant-204",
+  "topic": "restaurant",
+  "text": "The bill doesn't add up."
+ },
+ {
+  "id": "restaurant-205",
+  "topic": "restaurant",
+  "text": "We asked for water half an hour ago."
+ },
+ {
+  "id": "restaurant-206",
+  "topic": "restaurant",
+  "text": "Is card payment accepted?"
+ },
+ {
+  "id": "restaurant-207",
+  "topic": "restaurant",
+  "text": "The coffee is cold; could you change it?"
+ },
+ {
+  "id": "restaurant-208",
+  "topic": "restaurant",
+  "text": "I'd recommend the grilled chicken."
+ },
+ {
+  "id": "restaurant-209",
+  "topic": "restaurant",
+  "text": "We'd like a high chair for the baby."
+ },
+ {
+  "id": "restaurant-210",
+  "topic": "restaurant",
+  "text": "Is it possible to get a refund on the deposit?"
+ },
+ {
+  "id": "restaurant-211",
+  "topic": "restaurant",
+  "text": "The music was so loud we couldn't talk."
  },
  {
   "id": "shopping-001",

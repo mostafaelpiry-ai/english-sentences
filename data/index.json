@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 5240,
+  "total": 5360,
   "topics": [
     {
       "id": "greetings",
@@ -50,11 +50,11 @@
       "titleEn": "Travel and airport",
       "icon": "✈️",
       "file": "data/travel.json",
-      "count": 181,
+      "count": 221,
       "levels": {
         "A2": 46,
         "A1": 57,
-        "B1": 38,
+        "B1": 78,
         "B2": 40
       }
     },
@@ -64,11 +64,11 @@
       "titleEn": "Hotel",
       "icon": "🏨",
       "file": "data/hotel.json",
-      "count": 191,
+      "count": 231,
       "levels": {
         "A2": 45,
         "A1": 56,
-        "B1": 50,
+        "B1": 90,
         "B2": 40
       }
     },
@@ -78,11 +78,11 @@
       "titleEn": "Restaurant and cafe",
       "icon": "🍽️",
       "file": "data/restaurant.json",
-      "count": 171,
+      "count": 211,
       "levels": {
         "A1": 40,
         "A2": 51,
-        "B1": 40,
+        "B1": 80,
         "B2": 40
       }
     },

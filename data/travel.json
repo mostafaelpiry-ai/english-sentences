@@ -1812,6 +1812,406 @@
       "grammar": "relative clause من غير that.",
       "usage": "حكاية سفر.",
       "level": "B2"
+    },
+    {
+      "id": "travel-182",
+      "en": "We're thinking of going to Turkey in April.",
+      "ar": "بنفكر نسافر تركيا في أبريل.",
+      "ipa": "/wɪr ˈθɪŋkɪŋ əv ˈgoʊɪŋ tə ˈtɜrki ɪn ˈeɪprəl/",
+      "pron": "Turkey التشديد على Tur.",
+      "grammar": "think of + فعل + ing.",
+      "usage": "تخطيط سفر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-183",
+      "en": "I've already booked the flights but not the hotel.",
+      "ar": "حجزت الطيارة خلاص بس مش الفندق.",
+      "ipa": "/aɪv ɔlˈrɛdi bʊkt ðə flaɪts bʌt nɑt ðə hoʊˈtɛl/",
+      "pron": "booked فيها /bʊkt/.",
+      "grammar": "present perfect.",
+      "usage": "تخطيط سفر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-184",
+      "en": "How many days are you planning to stay?",
+      "ar": "ناوي تقعد كام يوم؟",
+      "ipa": "/haʊ mɛni deɪz ɑr ju ˈplænɪŋ tə steɪ/",
+      "pron": "planning فيها /plæn/.",
+      "grammar": "How many + planning to.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-185",
+      "en": "I'd rather travel overnight than lose a day.",
+      "ar": "أفضل أسافر بالليل عن أضيع يوم.",
+      "ipa": "/aɪd ˈræðər ˈtrævəl ˈoʊvərnaɪt ðæn luz ə deɪ/",
+      "pron": "overnight التشديد على night.",
+      "grammar": "rather ... than.",
+      "usage": "اختيار.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-186",
+      "en": "The tour guide spoke very quickly.",
+      "ar": "المرشد السياحي كان بيتكلم بسرعة جداً.",
+      "ipa": "/ðə tʊr gaɪd spoʊk ˈvɛri ˈkwɪkli/",
+      "pron": "guide فيها /gaɪd/.",
+      "grammar": "past simple.",
+      "usage": "حكاية رحلة.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-187",
+      "en": "Does the room rate cover breakfast?",
+      "ar": "سعر الأوضة شامل الفطار؟",
+      "ipa": "/dʌz ðə rum reɪt ˈkʌvər ˈbrɛkfəst/",
+      "pron": "cover فيها /kʌv/.",
+      "grammar": "Does + فاعل + فعل.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-188",
+      "en": "We got lost on the way to the old town.",
+      "ar": "تهنا في الطريق للمدينة القديمة.",
+      "ipa": "/wi gɑt lɔst ɑn ðə weɪ tə ði oʊld taʊn/",
+      "pron": "lost فيها /lɔst/.",
+      "grammar": "on the way to.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-189",
+      "en": "I'd like to change my return flight to Sunday.",
+      "ar": "عايز أغير رحلة الرجوع للحد.",
+      "ipa": "/aɪd laɪk tə tʃeɪndʒ maɪ rɪˈtɜrn flaɪt tə ˈsʌndeɪ/",
+      "pron": "return التشديد على turn.",
+      "grammar": "change + اسم + to.",
+      "usage": "تعديل حجز.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-190",
+      "en": "The weather was better than we expected.",
+      "ar": "الجو كان أحسن من اللي توقعنا.",
+      "ipa": "/ðə ˈwɛðər wəz ˈbɛtər ðæn wi ɪkˈspɛktɪd/",
+      "pron": "weather فيها /wɛð/.",
+      "grammar": "comparative + than.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-191",
+      "en": "How much does a taxi to the centre cost?",
+      "ar": "التاكسي للوسط بكام؟",
+      "ipa": "/haʊ mʌtʃ dʌz ə ˈtæksi tə ðə ˈsɛntər kɔst/",
+      "pron": "cost فيها /kɔst/.",
+      "grammar": "How much does ... cost.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-192",
+      "en": "We spent the whole afternoon at the beach.",
+      "ar": "قعدنا بعد الضهر كله على البحر.",
+      "ipa": "/wi spɛnt ðə hoʊl ˌæftərˈnun ət ðə bitʃ/",
+      "pron": "spent فيها /spɛnt/.",
+      "grammar": "spend + وقت.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-193",
+      "en": "I forgot to bring a charger for my camera.",
+      "ar": "نسيت أجيب شاحن للكاميرا.",
+      "ipa": "/aɪ fərˈgɑt tə brɪŋ ə ˈtʃɑrdʒər fər maɪ ˈkæmərə/",
+      "pron": "forgot فيها /fərˈgɑt/.",
+      "grammar": "forget to + مصدر.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-194",
+      "en": "Could you recommend a good local restaurant?",
+      "ar": "ممكن ترشح مطعم بلدي كويس؟",
+      "ipa": "/kʊd ju ˌrɛkəˈmɛnd ə gʊd ˈloʊkəl ˈrɛstərɑnt/",
+      "pron": "local فيها /loʊk/.",
+      "grammar": "recommend + اسم.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-195",
+      "en": "The trip took six hours by bus.",
+      "ar": "الرحلة خدت ست ساعات بالأتوبيس.",
+      "ipa": "/ðə trɪp tʊk sɪks ˈaʊərz baɪ bʌs/",
+      "pron": "hours فيها h صامتة.",
+      "grammar": "take + مدة.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-196",
+      "en": "I'd recommend booking the museum tickets online.",
+      "ar": "أنصحك تحجز تذاكر المتحف أونلاين.",
+      "ipa": "/aɪd ˌrɛkəˈmɛnd ˈbʊkɪŋ ðə myuˈziəm ˈtɪkɪts ɑnˈlaɪn/",
+      "pron": "museum التشديد على se.",
+      "grammar": "recommend + فعل + ing.",
+      "usage": "نصيحة.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-197",
+      "en": "Is it safe to walk around at night?",
+      "ar": "مأمون تتمشى بالليل؟",
+      "ipa": "/ɪz ɪt seɪf tə wɔk əˈraʊnd ət naɪt/",
+      "pron": "safe فيها /seɪf/.",
+      "grammar": "Is it + صفة + to.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-198",
+      "en": "We had to change planes in Dubai.",
+      "ar": "اضطرينا نغير طيارة في دبي.",
+      "ipa": "/wi hæd tə tʃeɪndʒ pleɪnz ɪn duˈbaɪ/",
+      "pron": "planes فيها /pleɪnz/.",
+      "grammar": "have to + مصدر.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-199",
+      "en": "The hotel was close to everything we wanted to see.",
+      "ar": "الفندق كان قريب من كل حاجة كنا عايزين نشوفها.",
+      "ipa": "/ðə hoʊˈtɛl wəz kloʊs tə ˈɛvriθɪŋ wi ˈwɑntɪd tə si/",
+      "pron": "close فيها s صوت /s/.",
+      "grammar": "close to + اسم.",
+      "usage": "تقييم.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-200",
+      "en": "I'd like a map of the city, please.",
+      "ar": "عايز خريطة للمدينة لو سمحت.",
+      "ipa": "/aɪd laɪk ə mæp əv ðə ˈsɪti pliz/",
+      "pron": "map فيها /mæp/.",
+      "grammar": "a map of + اسم.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-201",
+      "en": "How far is the airport from here?",
+      "ar": "المطار بعيد عن هنا قد إيه؟",
+      "ipa": "/haʊ fɑr ɪz ði ˈɛrpɔrt frəm hɪr/",
+      "pron": "airport التشديد على air.",
+      "grammar": "How far is.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-202",
+      "en": "We booked a guided tour for the morning.",
+      "ar": "حجزنا جولة بمرشد الصبح.",
+      "ipa": "/wi bʊkt ə ˈgaɪdɪd tʊr fər ðə ˈmɔrnɪŋ/",
+      "pron": "guided فيها /gaɪd/.",
+      "grammar": "book + اسم.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-203",
+      "en": "The food was nice, but the service was slow.",
+      "ar": "الأكل كان حلو، بس الخدمة كانت بطيئة.",
+      "ipa": "/ðə fud wəz naɪs bʌt ðə ˈsɜrvəs wəz sloʊ/",
+      "pron": "nice فيها /naɪs/.",
+      "grammar": "but + تعارض.",
+      "usage": "تقييم.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-204",
+      "en": "I've never seen anything like it before.",
+      "ar": "عمري ما شفت حاجة زي كده.",
+      "ipa": "/aɪv ˈnɛvər sin ˈɛniθɪŋ laɪk ɪt bɪˈfɔr/",
+      "pron": "seen فيها /sin/.",
+      "grammar": "never + present perfect.",
+      "usage": "انطباع.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-205",
+      "en": "Do we need to book the ferry in advance?",
+      "ar": "لازم نحجز المعدية قبلها؟",
+      "ipa": "/du wi nid tə bʊk ðə ˈfɛri ɪn ədˈvæns/",
+      "pron": "ferry فيها /fɛr/.",
+      "grammar": "need to + مصدر.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-206",
+      "en": "The view from the top was worth the climb.",
+      "ar": "المنظر من فوق كان يستاهل الطلعة.",
+      "ipa": "/ðə vyu frəm ðə tɑp wəz wɜrθ ðə klaɪm/",
+      "pron": "climb فيها b صامتة.",
+      "grammar": "worth + اسم.",
+      "usage": "انطباع.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-207",
+      "en": "My suitcase is heavier than I thought.",
+      "ar": "شنطتي أتقل من اللي فكرت.",
+      "ipa": "/maɪ ˈsutkeɪs ɪz ˈhɛviər ðæn aɪ θɔt/",
+      "pron": "heavier فيها /hɛv/.",
+      "grammar": "comparative + than.",
+      "usage": "في المطار.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-208",
+      "en": "We're staying with friends for the first two nights.",
+      "ar": "هنقعد عند أصحابنا أول ليلتين.",
+      "ipa": "/wɪr ˈsteɪɪŋ wɪð frɛndz fər ðə fɜrst tu naɪts/",
+      "pron": "nights فيها /naɪts/.",
+      "grammar": "present continuous للمستقبل.",
+      "usage": "تخطيط.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-209",
+      "en": "Could you take a photo of us, please?",
+      "ar": "ممكن تصورنا لو سمحت؟",
+      "ipa": "/kʊd ju teɪk ə ˈfoʊtoʊ əv ʌs pliz/",
+      "pron": "photo فيها /foʊ/.",
+      "grammar": "take a photo of.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-210",
+      "en": "I'd rather stay somewhere quiet than in the centre.",
+      "ar": "أفضل أقعد في مكان هادي عن الوسط.",
+      "ipa": "/aɪd ˈræðər steɪ ˈsʌmwɛr ˈkwaɪət ðæn ɪn ðə ˈsɛntər/",
+      "pron": "quiet فيها /kwaɪ/.",
+      "grammar": "rather ... than.",
+      "usage": "اختيار.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-211",
+      "en": "The tickets were sold out when we got there.",
+      "ar": "التذاكر كانت خلصت لما وصلنا.",
+      "ipa": "/ðə ˈtɪkɪts wər soʊld aʊt wɛn wi gɑt ðɛr/",
+      "pron": "sold فيها /soʊld/.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-212",
+      "en": "How long does the visa take to come through?",
+      "ar": "الفيزا بتاخد قد إيه لحد ما تطلع؟",
+      "ipa": "/haʊ lɔŋ dʌz ðə ˈvizə teɪk tə kʌm θru/",
+      "pron": "visa فيها /viz/.",
+      "grammar": "How long does ... take.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-213",
+      "en": "We ended up staying an extra night.",
+      "ar": "في الآخر قعدنا ليلة زيادة.",
+      "ipa": "/wi ˈɛndɪd ʌp ˈsteɪɪŋ ən ˈɛkstrə naɪt/",
+      "pron": "extra فيها /ɛks/.",
+      "grammar": "end up + فعل + ing.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-214",
+      "en": "I've packed too much, as usual.",
+      "ar": "شحنت حاجات كتير زيادة، زي كل مرة.",
+      "ipa": "/aɪv pækt tu mʌtʃ əz ˈyuʒuəl/",
+      "pron": "packed فيها /pækt/.",
+      "grammar": "present perfect.",
+      "usage": "قبل السفر.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-215",
+      "en": "The train leaves from platform four.",
+      "ar": "القطر بيقوم من رصيف أربعة.",
+      "ipa": "/ðə treɪn livz frəm ˈplætfɔrm fɔr/",
+      "pron": "platform التشديد على plat.",
+      "grammar": "present simple.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-216",
+      "en": "Do you know a good place to change money?",
+      "ar": "تعرف مكان كويس نغير فيه فلوس؟",
+      "ipa": "/du ju noʊ ə gʊd pleɪs tə tʃeɪndʒ ˈmʌni/",
+      "pron": "change فيها /tʃeɪndʒ/.",
+      "grammar": "a place to + مصدر.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-217",
+      "en": "It was much hotter than the forecast said.",
+      "ar": "كان أحر بكتير من اللي التوقعات قالت.",
+      "ipa": "/ɪt wəz mʌtʃ ˈhɑtər ðæn ðə ˈfɔrkæst sɛd/",
+      "pron": "forecast التشديد على fore.",
+      "grammar": "much + comparative.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-218",
+      "en": "Could we add two nights to our booking?",
+      "ar": "ينفع نزود ليلتين على الحجز؟",
+      "ipa": "/kʊd wi æd tu naɪts tə aʊər ˈbʊkɪŋ/",
+      "pron": "add فيها /æd/.",
+      "grammar": "add A to B.",
+      "usage": "في الفندق.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-219",
+      "en": "We missed the last bus back to the hotel.",
+      "ar": "فاتنا آخر أتوبيس للفندق.",
+      "ipa": "/wi mɪst ðə læst bʌs bæk tə ðə hoʊˈtɛl/",
+      "pron": "missed فيها /mɪst/.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-220",
+      "en": "Can I leave my bags here until this afternoon?",
+      "ar": "ينفع أسيب شنطي هنا لبعد الضهر؟",
+      "ipa": "/kæn aɪ liv maɪ bægz hɪr ənˈtɪl ðɪs ˌæftərˈnun/",
+      "pron": "bags فيها /bægz/.",
+      "grammar": "leave + اسم + مكان.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "travel-221",
+      "en": "The whole trip cost less than we budgeted.",
+      "ar": "السفرة كلها كلفت أقل من اللي حطيناها في الميزانية.",
+      "ipa": "/ðə hoʊl trɪp kɔst lɛs ðæn wi ˈbʌdʒɪtɪd/",
+      "pron": "budgeted فيها /bʌdʒ/.",
+      "grammar": "less than.",
+      "usage": "حكاية.",
+      "level": "B1"
     }
   ]
 }
