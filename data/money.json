@@ -2192,6 +2192,406 @@
       "grammar": "Whatever + جملة.",
       "usage": "تحذير.",
       "level": "B2"
+    },
+    {
+      "id": "money-220",
+      "en": "I've started keeping a note of everything I spend.",
+      "ar": "بدأت أكتب كل حاجة بصرفها.",
+      "ipa": "/aɪv ˈstɑrtɪd ˈkipɪŋ ə noʊt əv ˈɛvriθɪŋ aɪ spɛnd/",
+      "pron": "note فيها /noʊt/.",
+      "grammar": "keep a note of.",
+      "usage": "ميزانية.",
+      "level": "B1"
+    },
+    {
+      "id": "money-221",
+      "en": "We agreed to split the rent down the middle.",
+      "ar": "اتفقنا نقسم الإيجار بالنص.",
+      "ipa": "/wi əˈgrid tə splɪt ðə rɛnt daʊn ðə ˈmɪdəl/",
+      "pron": "split فيها /splɪt/.",
+      "grammar": "split + بالنص.",
+      "usage": "اتفاق.",
+      "level": "B1"
+    },
+    {
+      "id": "money-222",
+      "en": "My card expires at the end of next month.",
+      "ar": "الكارت بتاعي بيخلص آخر الشهر الجاي.",
+      "ipa": "/maɪ kɑrd ɪkˈspaɪərz ət ði ɛnd əv nɛkst mʌnθ/",
+      "pron": "expires التشديد على pires.",
+      "grammar": "present simple.",
+      "usage": "بنك.",
+      "level": "B1"
+    },
+    {
+      "id": "money-223",
+      "en": "I've been saving a little every payday.",
+      "ar": "بحوش شوية كل ما أقبض.",
+      "ipa": "/aɪv bɪn ˈseɪvɪŋ ə ˈlɪtəl ˈɛvri ˈpeɪdeɪ/",
+      "pron": "payday التشديد على pay.",
+      "grammar": "present perfect continuous.",
+      "usage": "توفير.",
+      "level": "B1"
+    },
+    {
+      "id": "money-224",
+      "en": "That holiday cost us far more than we planned.",
+      "ar": "السفرة دي كلفتنا أكتر بكتير من اللي خططنا.",
+      "ipa": "/ðæt ˈhɑləˌdeɪ kɔst ʌs fɑr mɔr ðæn wi plænd/",
+      "pron": "holiday التشديد على hol.",
+      "grammar": "cost + مفعولين.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "money-225",
+      "en": "Could you send me the invoice again?",
+      "ar": "ممكن تبعتلي الفاتورة تاني؟",
+      "ipa": "/kʊd ju sɛnd mi ði ˈɪnvɔɪs əˈgɛn/",
+      "pron": "invoice التشديد على in.",
+      "grammar": "send + مفعولين.",
+      "usage": "شغل حر.",
+      "level": "B1"
+    },
+    {
+      "id": "money-226",
+      "en": "I'd rather pay monthly than all at once.",
+      "ar": "أفضل أدفع شهري عن مرة واحدة.",
+      "ipa": "/aɪd ˈræðər peɪ ˈmʌnθli ðæn ɔl ət wʌns/",
+      "pron": "monthly فيها /mʌnθ/.",
+      "grammar": "rather ... than.",
+      "usage": "اختيار.",
+      "level": "B1"
+    },
+    {
+      "id": "money-227",
+      "en": "The price they quoted didn't include VAT.",
+      "ar": "السعر اللي قالوه مكانش شامل الضريبة.",
+      "ipa": "/ðə praɪs ðeɪ kwoʊtɪd ˈdɪdənt ɪnˈklud ˈvæt/",
+      "pron": "VAT فيها /væt/.",
+      "grammar": "didn't + مصدر.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "money-228",
+      "en": "I keep a small amount aside for emergencies.",
+      "ar": "بحط مبلغ صغير على جنب للطوارئ.",
+      "ipa": "/aɪ kip ə smɔl əˈmaʊnt əˈsaɪd fər ɪˈmɜrdʒənsiz/",
+      "pron": "amount التشديد على mount.",
+      "grammar": "keep + اسم + aside.",
+      "usage": "توفير.",
+      "level": "B1"
+    },
+    {
+      "id": "money-229",
+      "en": "My brother still hasn't paid me back.",
+      "ar": "أخويا لسه مرجعليش الفلوس.",
+      "ipa": "/maɪ ˈbrʌðər stɪl ˈhæzənt peɪd mi bæk/",
+      "pron": "brother فيها /brʌð/.",
+      "grammar": "present perfect منفي.",
+      "usage": "فلوس بينا.",
+      "level": "B1"
+    },
+    {
+      "id": "money-230",
+      "en": "We paid a deposit when we booked the hall.",
+      "ar": "دفعنا عربون لما حجزنا القاعة.",
+      "ipa": "/wi peɪd ə dɪˈpɑzɪt wɛn wi bʊkt ðə hɔl/",
+      "pron": "deposit التشديد على pos.",
+      "grammar": "when + جملة.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "money-231",
+      "en": "I dropped two subscriptions last month.",
+      "ar": "لغيت اشتراكين الشهر اللي فات.",
+      "ipa": "/aɪ drɑpt tu səbˈskrɪpʃənz læst mʌnθ/",
+      "pron": "dropped فيها /drɑpt/.",
+      "grammar": "past simple.",
+      "usage": "توفير.",
+      "level": "B1"
+    },
+    {
+      "id": "money-232",
+      "en": "The bill came to about six hundred.",
+      "ar": "الحساب طلع حوالي ستمية.",
+      "ipa": "/ðə bɪl keɪm tə əˈbaʊt sɪks ˈhʌndrəd/",
+      "pron": "bill فيها /bɪl/.",
+      "grammar": "come to + مبلغ.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "money-233",
+      "en": "I'd like to know exactly what I'm paying for.",
+      "ar": "عايز أعرف بالظبط بدفع في إيه.",
+      "ipa": "/aɪd laɪk tə noʊ ɪgˈzæktli wʌt aɪm ˈpeɪɪŋ fɔr/",
+      "pron": "exactly التشديد على act.",
+      "grammar": "what + جملة.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "money-234",
+      "en": "She lent me the money without any fuss.",
+      "ar": "هي سلفتني الفلوس من غير أي كلام.",
+      "ipa": "/ʃi lɛnt mi ðə ˈmʌni wɪˈðaʊt ˈɛni fʌs/",
+      "pron": "lent فيها /lɛnt/.",
+      "grammar": "lend + مفعولين.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "money-235",
+      "en": "We're trying to cut down on takeaways.",
+      "ar": "بنحاول نقلل الأكل من برّه.",
+      "ipa": "/wɪr ˈtraɪɪŋ tə kʌt daʊn ɑn ˈteɪkˌweɪz/",
+      "pron": "takeaways التشديد على take.",
+      "grammar": "cut down on.",
+      "usage": "ميزانية.",
+      "level": "B1"
+    },
+    {
+      "id": "money-236",
+      "en": "The rent takes half of my salary.",
+      "ar": "الإيجار بياخد نص مرتبي.",
+      "ipa": "/ðə rɛnt teɪks hæf əv maɪ ˈsæləri/",
+      "pron": "salary التشديد على sa.",
+      "grammar": "take + نسبة.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "money-237",
+      "en": "I've still got a few days before payday.",
+      "ar": "لسه فاضل كام يوم على القبض.",
+      "ipa": "/aɪv stɪl gɑt ə fju deɪz bɪˈfɔr ˈpeɪdeɪ/",
+      "pron": "payday التشديد على pay.",
+      "grammar": "before + اسم.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "money-238",
+      "en": "Can we settle this at the end of the month?",
+      "ar": "ينفع نسدد ده آخر الشهر؟",
+      "ipa": "/kæn wi ˈsɛtəl ðɪs ət ði ɛnd əv ðə mʌnθ/",
+      "pron": "settle فيها /sɛt/.",
+      "grammar": "Can we + مصدر.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "money-239",
+      "en": "I was charged twice for the same repair.",
+      "ar": "اتحسب عليا مرتين على نفس التصليح.",
+      "ipa": "/aɪ wəz tʃɑrdʒd twaɪs fər ðə seɪm rɪˈpɛr/",
+      "pron": "repair فيها /rɪˈpɛr/.",
+      "grammar": "passive في الماضي.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "money-240",
+      "en": "They offered a discount if we paid in cash.",
+      "ar": "عرضوا خصم لو دفعنا كاش.",
+      "ipa": "/ðeɪ ˈɔfərd ə ˈdɪskaʊnt ɪf wi peɪd ɪn kæʃ/",
+      "pron": "discount التشديد على dis.",
+      "grammar": "if + جملة.",
+      "usage": "تفاوض.",
+      "level": "B1"
+    },
+    {
+      "id": "money-241",
+      "en": "I don't want to borrow from family again.",
+      "ar": "مش عايز أستلف من الأهل تاني.",
+      "ipa": "/aɪ doʊnt wɑnt tə ˈbɑroʊ frəm ˈfæməli əˈgɛn/",
+      "pron": "borrow التشديد على bo.",
+      "grammar": "want to + مصدر.",
+      "usage": "رأي.",
+      "level": "B1"
+    },
+    {
+      "id": "money-242",
+      "en": "Half my pay goes on bills.",
+      "ar": "نص مرتبي بيروح على الفواتير.",
+      "ipa": "/hæf maɪ peɪ goʊz ɑn bɪlz/",
+      "pron": "pay فيها /peɪ/.",
+      "grammar": "go on = يتصرف في.",
+      "usage": "ميزانية.",
+      "level": "B1"
+    },
+    {
+      "id": "money-243",
+      "en": "We need to agree who pays for what.",
+      "ar": "لازم نتفق مين بيدفع إيه.",
+      "ipa": "/wi nid tə əˈgri hu peɪz fər wʌt/",
+      "pron": "pays فيها /peɪz/.",
+      "grammar": "who + فعل.",
+      "usage": "اتفاق.",
+      "level": "B1"
+    },
+    {
+      "id": "money-244",
+      "en": "I've got a receipt somewhere in my bag.",
+      "ar": "في إيصال في شنطتي في حتة.",
+      "ipa": "/aɪv gɑt ə rɪˈsit ˈsʌmwɛr ɪn maɪ bæg/",
+      "pron": "receipt فيها p صامتة.",
+      "grammar": "have got + اسم.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "money-245",
+      "en": "The exchange office gave me a poor rate.",
+      "ar": "مكان الصرف أداني سعر وحش.",
+      "ipa": "/ði ɪksˈtʃeɪndʒ ˈɔfəs geɪv mi ə pʊr reɪt/",
+      "pron": "exchange التشديد على change.",
+      "grammar": "past simple.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "money-246",
+      "en": "I'd rather buy it outright than pay instalments.",
+      "ar": "أفضل أشتريه كاش عن أقساط.",
+      "ipa": "/aɪd ˈræðər baɪ ɪt ˈaʊtraɪt ðæn peɪ ɪnˈstɔlmənts/",
+      "pron": "outright فيها /aʊt/.",
+      "grammar": "rather ... than.",
+      "usage": "اختيار.",
+      "level": "B1"
+    },
+    {
+      "id": "money-247",
+      "en": "My savings are almost gone after the move.",
+      "ar": "توفيري خلص تقريباً بعد النقلة.",
+      "ipa": "/maɪ ˈseɪvɪŋz ɑr ˈɔlmoʊst gɔn ˈæftər ðə muv/",
+      "pron": "savings فيها /seɪv/.",
+      "grammar": "be gone.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "money-248",
+      "en": "Can you break this fifty into smaller notes?",
+      "ar": "ممكن تفك الخمسين دي لفكة أصغر؟",
+      "ipa": "/kæn ju breɪk ðɪs ˈfɪfti ˈɪntu ˈsmɔlər noʊts/",
+      "pron": "notes فيها /noʊts/.",
+      "grammar": "break + مبلغ.",
+      "usage": "في المحل.",
+      "level": "B1"
+    },
+    {
+      "id": "money-249",
+      "en": "The bank takes three days to clear a cheque.",
+      "ar": "البنك بياخد تلات أيام لحد ما الشيك يتقاص.",
+      "ipa": "/ðə bæŋk teɪks θri deɪz tə klɪr ə tʃɛk/",
+      "pron": "cheque فيها /tʃɛk/.",
+      "grammar": "take + مدة.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "money-250",
+      "en": "I've been overcharged on my phone bill.",
+      "ar": "اتحسب عليّا زيادة في فاتورة الموبايل.",
+      "ipa": "/aɪv bɪn ˌoʊvərˈtʃɑrdʒd ɑn maɪ foʊn bɪl/",
+      "pron": "overcharged التشديد على charged.",
+      "grammar": "present perfect passive.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "money-251",
+      "en": "Let's put the extra money towards the car.",
+      "ar": "خلينا نحط الفلوس الزيادة في العربية.",
+      "ipa": "/lɛts pʊt ði ˈɛkstrə ˈmʌni təˈwɔrdz ðə kɑr/",
+      "pron": "towards التشديد على wards.",
+      "grammar": "put + towards.",
+      "usage": "خطة.",
+      "level": "B1"
+    },
+    {
+      "id": "money-252",
+      "en": "He never pays me back on time.",
+      "ar": "هو عمره ما بيرجعلي الفلوس في معادها.",
+      "ipa": "/hi ˈnɛvər peɪz mi bæk ɑn taɪm/",
+      "pron": "never فيها /nɛv/.",
+      "grammar": "never + present simple.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "money-253",
+      "en": "We budgeted two thousand for the whole trip.",
+      "ar": "حطينا ألفين في الميزانية للسفرة كلها.",
+      "ipa": "/wi ˈbʌdʒɪtɪd tu ˈθaʊzənd fər ðə hoʊl trɪp/",
+      "pron": "budgeted فيها /bʌdʒ/.",
+      "grammar": "past simple.",
+      "usage": "خطة.",
+      "level": "B1"
+    },
+    {
+      "id": "money-254",
+      "en": "The fee is waived if you stay for a year.",
+      "ar": "العمولة بتتلغى لو قعدت سنة.",
+      "ipa": "/ðə fi ɪz weɪvd ɪf ju steɪ fər ə yɪr/",
+      "pron": "waived فيها /weɪv/.",
+      "grammar": "passive + if.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "money-255",
+      "en": "I'd like a written quote before I agree.",
+      "ar": "عايز عرض سعر مكتوب قبل ما أوافق.",
+      "ipa": "/aɪd laɪk ə ˈrɪtən kwoʊt bɪˈfɔr aɪ əˈgri/",
+      "pron": "quote فيها /kwoʊt/.",
+      "grammar": "before + جملة.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "money-256",
+      "en": "That works out cheaper per month.",
+      "ar": "ده بيطلع أرخص في الشهر.",
+      "ipa": "/ðæt wɜrks aʊt ˈtʃipər pər mʌnθ/",
+      "pron": "works فيها /wɜrks/.",
+      "grammar": "work out = يطلع.",
+      "usage": "مقارنة.",
+      "level": "B1"
+    },
+    {
+      "id": "money-257",
+      "en": "I forgot to budget for the insurance.",
+      "ar": "نسيت أحط التأمين في الميزانية.",
+      "ipa": "/aɪ fərˈgɑt tə ˈbʌdʒɪt fər ði ɪnˈʃʊrəns/",
+      "pron": "insurance التشديد على sur.",
+      "grammar": "forget to + مصدر.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "money-258",
+      "en": "I check my balance before I buy anything big.",
+      "ar": "بشوف رصيدي قبل ما أشتري أي حاجة كبيرة.",
+      "ipa": "/aɪ tʃɛk maɪ ˈbæləns bɪˈfɔr aɪ baɪ ˈɛniθɪŋ bɪg/",
+      "pron": "balance التشديد على ba.",
+      "grammar": "before + جملة.",
+      "usage": "عادة.",
+      "level": "B1"
+    },
+    {
+      "id": "money-259",
+      "en": "Let's keep the receipts in case we need them.",
+      "ar": "خلينا نحفظ الفواتير لو احتجناها.",
+      "ipa": "/lɛts kip ðə rɪˈsits ɪn keɪs wi nid ðɛm/",
+      "pron": "case فيها /keɪs/.",
+      "grammar": "in case + جملة.",
+      "usage": "احتياط.",
+      "level": "B1"
     }
   ]
 }

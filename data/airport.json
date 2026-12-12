@@ -1862,6 +1862,406 @@
       "grammar": "late مع المدة.",
       "usage": "حكاية.",
       "level": "B2"
+    },
+    {
+      "id": "airport-187",
+      "en": "My flight leaves from terminal two.",
+      "ar": "طيارتي بتقوم من ترمينال اتنين.",
+      "ipa": "/maɪ flaɪt livz frəm ˈtɜrmɪnəl tu/",
+      "pron": "terminal التشديد على ter.",
+      "grammar": "present simple.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-188",
+      "en": "I've checked in online but I still need to drop my bag.",
+      "ar": "عملت تشيك إن أونلاين بس لسه مسلم الشنطة.",
+      "ipa": "/aɪv tʃɛkt ɪn ɑnˈlaɪn bʌt aɪ stɪl nid tə drɑp maɪ bæg/",
+      "pron": "drop فيها /drɑp/.",
+      "grammar": "present perfect.",
+      "usage": "في المطار.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-189",
+      "en": "The gate closes twenty minutes before departure.",
+      "ar": "البوابة بتقفل عشرين دقيقة قبل الطيران.",
+      "ipa": "/ðə geɪt ˈkloʊzɪz ˈtwɛnti ˈmɪnɪts bɪˈfɔr dɪˈpɑrtʃər/",
+      "pron": "departure التشديد على par.",
+      "grammar": "present simple.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-190",
+      "en": "Could you weigh this bag for me?",
+      "ar": "ممكن توزن الشنطة دي؟",
+      "ipa": "/kʊd ju weɪ ðɪs bæg fər mi/",
+      "pron": "weigh فيها e صامتة.",
+      "grammar": "weigh + مفعول.",
+      "usage": "في المطار.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-191",
+      "en": "I'm travelling with a connecting flight to Rome.",
+      "ar": "أنا مسافر على رحلة مواصلة لروما.",
+      "ipa": "/aɪm ˈtrævəlɪŋ wɪð ə kəˈnɛktɪŋ flaɪt tə roʊm/",
+      "pron": "connecting التشديد على nect.",
+      "grammar": "with + اسم.",
+      "usage": "في المطار.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-192",
+      "en": "The flight has been delayed by an hour.",
+      "ar": "الطيارة اتأخرت ساعة.",
+      "ipa": "/ðə flaɪt hæz bɪn dɪˈleɪd baɪ ən ˈaʊər/",
+      "pron": "delayed آخرها /d/.",
+      "grammar": "present perfect passive.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-193",
+      "en": "Which carousel is for the flight from Dubai?",
+      "ar": "الطيارة اللي من دبي على أي سير؟",
+      "ipa": "/wɪtʃ ˌkærəˈsɛl ɪz fər ðə flaɪt frəm duˈbaɪ/",
+      "pron": "carousel التشديد على sel.",
+      "grammar": "Which + اسم + is.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-194",
+      "en": "Is the airport bus still running?",
+      "ar": "أتوبيس المطار لسه شغال؟",
+      "ipa": "/ɪz ði ˈɛrpɔrt bʌs stɪl ˈrʌnɪŋ/",
+      "pron": "running فيها /rʌn/.",
+      "grammar": "Is + اسم + صفة.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-195",
+      "en": "I've lost my boarding pass.",
+      "ar": "ضاعت مني كارت الصعود.",
+      "ipa": "/aɪv lɔst maɪ ˈbɔrdɪŋ pæs/",
+      "pron": "boarding التشديد على board.",
+      "grammar": "present perfect.",
+      "usage": "مشكلة.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-196",
+      "en": "Could I have an aisle seat, please?",
+      "ar": "ممكن كرسي على الممر لو سمحت؟",
+      "ipa": "/kʊd aɪ hæv ən aɪl sit pliz/",
+      "pron": "aisle فيها s صامتة.",
+      "grammar": "Could I have.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-197",
+      "en": "The security queue is moving slowly today.",
+      "ar": "طابور الأمن بطيء النهاردة.",
+      "ipa": "/ðə sɪˈkyʊrəti kyu ɪz ˈmuvɪŋ ˈsloʊli təˈdeɪ/",
+      "pron": "queue فيها /kyu/.",
+      "grammar": "present continuous.",
+      "usage": "ملاحظة.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-198",
+      "en": "My bag was searched at security.",
+      "ar": "فتشوا شنطتي عند الأمن.",
+      "ipa": "/maɪ bæg wəz sɜrtʃt ət sɪˈkyʊrəti/",
+      "pron": "searched فيها /sɜrtʃt/.",
+      "grammar": "passive في الماضي.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-199",
+      "en": "Do I need to fill in a landing card?",
+      "ar": "لازم أملا كارت الوصول؟",
+      "ipa": "/du aɪ nid tə fɪl ɪn ə ˈlændɪŋ kɑrd/",
+      "pron": "landing التشديد على land.",
+      "grammar": "fill in + اسم.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-200",
+      "en": "The flight was full, so they offered me a later one.",
+      "ar": "الطيارة كانت مليانة، فعرضوا عليّا واحدة بعدها.",
+      "ipa": "/ðə flaɪt wəz fʊl soʊ ðeɪ ˈɔfərd mi ə ˈleɪtər wʌn/",
+      "pron": "full فيها /fʊl/.",
+      "grammar": "so + نتيجة.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-201",
+      "en": "I've got three hours before boarding.",
+      "ar": "معايا تلات ساعات قبل الركوب.",
+      "ipa": "/aɪv gɑt θri ˈaʊərz bɪˈfɔr ˈbɔrdɪŋ/",
+      "pron": "hours فيها h صامتة.",
+      "grammar": "have got + مدة.",
+      "usage": "في المطار.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-202",
+      "en": "Is there a place to charge my phone?",
+      "ar": "في مكان أشحن فيه الموبايل؟",
+      "ipa": "/ɪz ðɛr ə pleɪs tə tʃɑrdʒ maɪ foʊn/",
+      "pron": "charge فيها /tʃɑrdʒ/.",
+      "grammar": "a place to + مصدر.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-203",
+      "en": "They announced the flight in Arabic and English.",
+      "ar": "أعلنوا عن الرحلة بالعربي والإنجليزي.",
+      "ipa": "/ðeɪ əˈnaʊnst ðə flaɪt ɪn ˈærəbɪk ənd ˈɪŋglɪʃ/",
+      "pron": "announced التشديد على noun.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-204",
+      "en": "My suitcase is five kilos over the limit.",
+      "ar": "شنطتي زيادة خمسة كيلو عن المسموح.",
+      "ipa": "/maɪ ˈsutkeɪs ɪz faɪv ˈkiloʊz ˈoʊvər ðə ˈlɪmɪt/",
+      "pron": "kilos فيها /ki/.",
+      "grammar": "over + اسم.",
+      "usage": "في المطار.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-205",
+      "en": "How much do they charge for extra weight?",
+      "ar": "بياخدوا كام على الوزن الزيادة؟",
+      "ipa": "/haʊ mʌtʃ du ðeɪ tʃɑrdʒ fər ˈɛkstrə weɪt/",
+      "pron": "weight فيها gh صامتة.",
+      "grammar": "How much do they charge.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-206",
+      "en": "I'd like to change my seat to the window.",
+      "ar": "عايز أغير كرسيي للي جنب الشباك.",
+      "ipa": "/aɪd laɪk tə tʃeɪndʒ maɪ sit tə ðə ˈwɪndoʊ/",
+      "pron": "window فيها /wɪn/.",
+      "grammar": "change + to.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-207",
+      "en": "The pilot said we'd land in twenty minutes.",
+      "ar": "الكابتن قال هننزل بعد عشرين دقيقة.",
+      "ipa": "/ðə ˈpaɪlət sɛd wid lænd ɪn ˈtwɛnti ˈmɪnɪts/",
+      "pron": "pilot التشديد على pi.",
+      "grammar": "reported speech.",
+      "usage": "في الطيارة.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-208",
+      "en": "We had to wait on the plane for an hour.",
+      "ar": "استنينا في الطيارة ساعة.",
+      "ipa": "/wi hæd tə weɪt ɑn ðə pleɪn fər ən ˈaʊər/",
+      "pron": "plane فيها /pleɪn/.",
+      "grammar": "have to + مصدر.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-209",
+      "en": "Are the luggage carts free here?",
+      "ar": "عربيات الشنط هنا ببلاش؟",
+      "ipa": "/ɑr ðə ˈlʌgɪdʒ kɑrts fri hɪr/",
+      "pron": "carts فيها /kɑrts/.",
+      "grammar": "Are + جمع + صفة.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-210",
+      "en": "I've printed my ticket in case the app fails.",
+      "ar": "طبعت التذكرة احتياطي لو التطبيق باظ.",
+      "ipa": "/aɪv ˈprɪntɪd maɪ ˈtɪkɪt ɪn keɪs ði æp feɪlz/",
+      "pron": "printed فيها /prɪn/.",
+      "grammar": "in case + جملة.",
+      "usage": "استعداد.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-211",
+      "en": "Is the duty-free shop open at this hour?",
+      "ar": "محل الديوتي فري فاتح في الوقت ده؟",
+      "ipa": "/ɪz ðə ˈduti fri ʃɑp ˈoʊpən ət ðɪs ˈaʊər/",
+      "pron": "duty فيها /duti/.",
+      "grammar": "Is + اسم + صفة.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-212",
+      "en": "My connecting flight was cancelled.",
+      "ar": "رحلة المواصلة اتلغت.",
+      "ipa": "/maɪ kəˈnɛktɪŋ flaɪt wəz ˈkænsəld/",
+      "pron": "cancelled التشديد على can.",
+      "grammar": "passive في الماضي.",
+      "usage": "مشكلة.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-213",
+      "en": "They put us on the next flight at no extra cost.",
+      "ar": "حطونا على الرحلة اللي بعدها من غير فلوس زيادة.",
+      "ipa": "/ðeɪ pʊt ʌs ɑn ðə nɛkst flaɪt ət noʊ ˈɛkstrə kɔst/",
+      "pron": "cost فيها /kɔst/.",
+      "grammar": "at no extra cost.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-214",
+      "en": "How long is the stopover in Istanbul?",
+      "ar": "الترانزيت في إسطنبول قد إيه؟",
+      "ipa": "/haʊ lɔŋ ɪz ðə ˈstɑpˌoʊvər ɪn ˌɪstænˈbʊl/",
+      "pron": "stopover التشديد على stop.",
+      "grammar": "How long is.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-215",
+      "en": "I need to declare something at customs.",
+      "ar": "عندي حاجة أصرح عنها في الجمارك.",
+      "ipa": "/aɪ nid tə dɪˈklɛr ˈsʌmθɪŋ ət ˈkʌstəmz/",
+      "pron": "declare التشديد على clare.",
+      "grammar": "need to + مصدر.",
+      "usage": "في المطار.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-216",
+      "en": "The passport queue took forever.",
+      "ar": "طابور الجوازات خد وقت طويل جداً.",
+      "ipa": "/ðə ˈpæspɔrt kyu tʊk fərˈɛvər/",
+      "pron": "passport التشديد على pass.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-217",
+      "en": "Could you tell me which gate is for Cairo?",
+      "ar": "ممكن تقولي بوابة القاهرة فين؟",
+      "ipa": "/kʊd ju tɛl mi wɪtʃ geɪt ɪz fər ˈkaɪroʊ/",
+      "pron": "Cairo فيها /kaɪ/.",
+      "grammar": "which + جملة.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-218",
+      "en": "Nothing has come out on the conveyor yet.",
+      "ar": "مفيش حاجة طلعت على السير لحد دلوقتي.",
+      "ipa": "/ˈnʌθɪŋ hæz kʌm aʊt ɑn ðə kənˈveɪər jɛt/",
+      "pron": "conveyor التشديد على vey.",
+      "grammar": "present perfect + yet.",
+      "usage": "مشكلة.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-219",
+      "en": "My luggage hasn't come out yet.",
+      "ar": "شنطي لسه مطلعتش.",
+      "ipa": "/maɪ ˈlʌgɪdʒ ˈhæzənt kʌm aʊt jɛt/",
+      "pron": "luggage فيها /lʌg/.",
+      "grammar": "present perfect + yet.",
+      "usage": "مشكلة.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-220",
+      "en": "They gave me a voucher for the delay.",
+      "ar": "أدوني قسيمة بسبب التأخير.",
+      "ipa": "/ðeɪ geɪv mi ə ˈvaʊtʃər fər ðə dɪˈleɪ/",
+      "pron": "voucher فيها /vaʊ/.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-221",
+      "en": "Is there a pharmacy past security?",
+      "ar": "في صيدلية بعد الأمن؟",
+      "ipa": "/ɪz ðɛr ə ˈfɑrməsi pæst sɪˈkyʊrəti/",
+      "pron": "pharmacy التشديد على phar.",
+      "grammar": "Is there a.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-222",
+      "en": "We boarded half an hour late.",
+      "ar": "ركبنا متأخرين نص ساعة.",
+      "ipa": "/wi ˈbɔrdɪd hæf ən ˈaʊər leɪt/",
+      "pron": "boarded التشديد على board.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-223",
+      "en": "I'd rather take the train than fly for such a short trip.",
+      "ar": "أفضل آخد القطر عن أطير لسفرة قصيرة كده.",
+      "ipa": "/aɪd ˈræðər teɪk ðə treɪn ðæn flaɪ fər sʌtʃ ə ʃɔrt trɪp/",
+      "pron": "such فيها /sʌtʃ/.",
+      "grammar": "rather ... than.",
+      "usage": "اختيار.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-224",
+      "en": "Do I have to take my laptop out of the bag?",
+      "ar": "لازم أطلع اللابتوب من الشنطة؟",
+      "ipa": "/du aɪ hæv tə teɪk maɪ ˈlæptɑp aʊt əv ðə bæg/",
+      "pron": "laptop التشديد على lap.",
+      "grammar": "have to + مصدر.",
+      "usage": "عند الأمن.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-225",
+      "en": "The airport was fogged in, so everything was late.",
+      "ar": "المطار كان مغطى بشبورة، فكل حاجة اتأخرت.",
+      "ipa": "/ði ˈɛrpɔrt wəz fɑgd ɪn soʊ ˈɛvriθɪŋ wəz leɪt/",
+      "pron": "fogged فيها /fɑgd/.",
+      "grammar": "so + نتيجة.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "airport-226",
+      "en": "Could you confirm my seat number?",
+      "ar": "ممكن تأكدلي رقم الكرسي؟",
+      "ipa": "/kʊd ju kənˈfɜrm maɪ sit ˈnʌmbər/",
+      "pron": "confirm التشديد على firm.",
+      "grammar": "confirm + اسم.",
+      "usage": "طلب.",
+      "level": "B1"
     }
   ]
 }

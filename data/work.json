@@ -2172,6 +2172,406 @@
       "grammar": "Once + جملة.",
       "usage": "بعد أزمة.",
       "level": "B2"
+    },
+    {
+      "id": "work-218",
+      "en": "I've been asked to take on the new client.",
+      "ar": "اتطلب مني آخد العميل الجديد.",
+      "ipa": "/aɪv bɪn æskt tə teɪk ɑn ðə nu ˈklaɪənt/",
+      "pron": "client فيها /klaɪ/.",
+      "grammar": "present perfect passive.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-219",
+      "en": "The meeting overran by twenty minutes.",
+      "ar": "الاجتماع زاد عشرين دقيقة.",
+      "ipa": "/ðə ˈmitɪŋ ˌoʊvərˈræn baɪ ˈtwɛnti ˈmɪnɪts/",
+      "pron": "overran التشديد على ran.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "work-220",
+      "en": "Could we push the deadline to next Wednesday?",
+      "ar": "ينفع نأخر الموعد للأربع الجاي؟",
+      "ipa": "/kʊd wi pʊʃ ðə ˈdɛdlaɪn tə nɛkst ˈwɛnzdeɪ/",
+      "pron": "deadline التشديد على dead.",
+      "grammar": "Could we + مصدر.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "work-221",
+      "en": "I've got three reports to finish by Friday.",
+      "ar": "عندي تلات تقارير أخلصهم قبل الجمعة.",
+      "ipa": "/aɪv gɑt θri rɪˈpɔrts tə ˈfɪnɪʃ baɪ ˈfraɪdeɪ/",
+      "pron": "reports فيها /rɪˈpɔrt/.",
+      "grammar": "have got + اسم + to.",
+      "usage": "ضغط شغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-222",
+      "en": "My manager is off sick this week.",
+      "ar": "مديري أجازة مرضية الأسبوع ده.",
+      "ipa": "/maɪ ˈmænɪdʒər ɪz ɔf sɪk ðɪs wik/",
+      "pron": "sick فيها /sɪk/.",
+      "grammar": "be off sick.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-223",
+      "en": "We need someone to cover the night shift.",
+      "ar": "محتاجين حد يغطي الشفت الليلي.",
+      "ipa": "/wi nid ˈsʌmwʌn tə ˈkʌvər ðə naɪt ʃɪft/",
+      "pron": "cover فيها /kʌv/.",
+      "grammar": "need someone to.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-224",
+      "en": "I've been given more responsibility since April.",
+      "ar": "اتاديالي مسؤولية أكتر من أبريل.",
+      "ipa": "/aɪv bɪn ˈgɪvən mɔr rɪˌspɑnsəˈbɪləti sɪns ˈeɪprəl/",
+      "pron": "responsibility التشديد على bil.",
+      "grammar": "present perfect passive.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-225",
+      "en": "The handover notes are in the shared folder.",
+      "ar": "ملاحظات التسليم في الفولدر المشترك.",
+      "ipa": "/ðə ˈhændˌoʊvər noʊts ɑr ɪn ðə ʃɛrd ˈfoʊldər/",
+      "pron": "folder فيها /foʊl/.",
+      "grammar": "present simple.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-226",
+      "en": "Could you copy me in on that email?",
+      "ar": "ممكن تحطني في نسخة الإيميل ده؟",
+      "ipa": "/kʊd ju ˈkɑpi mi ɪn ɑn ðæt ˈimeɪl/",
+      "pron": "copy فيها /kɑp/.",
+      "grammar": "copy someone in.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "work-227",
+      "en": "I'm covering for Sara while she's away.",
+      "ar": "أنا بغطي سارة وهي مسافرة.",
+      "ipa": "/aɪm ˈkʌvərɪŋ fər ˈsɑrə waɪl ʃiz əˈweɪ/",
+      "pron": "covering فيها /kʌv/.",
+      "grammar": "while + جملة.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-228",
+      "en": "We agreed to review the plan in a month.",
+      "ar": "اتفقنا نراجع الخطة بعد شهر.",
+      "ipa": "/wi əˈgrid tə rɪˈvyu ðə plæn ɪn ə mʌnθ/",
+      "pron": "review التشديد على view.",
+      "grammar": "agree to + مصدر.",
+      "usage": "اتفاق.",
+      "level": "B1"
+    },
+    {
+      "id": "work-229",
+      "en": "I've asked for a day off next week.",
+      "ar": "طلبت يوم أجازة الأسبوع الجاي.",
+      "ipa": "/aɪv æskt fər ə deɪ ɔf nɛkst wik/",
+      "pron": "off فيها /ɔf/.",
+      "grammar": "present perfect.",
+      "usage": "إجازة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-230",
+      "en": "The client wants everything in writing.",
+      "ar": "العميل عايز كل حاجة مكتوبة.",
+      "ipa": "/ðə ˈklaɪənt wɑnts ˈɛvriθɪŋ ɪn ˈraɪtɪŋ/",
+      "pron": "writing فيها /raɪt/.",
+      "grammar": "want + اسم + صفة.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-231",
+      "en": "My appraisal is booked for Thursday morning.",
+      "ar": "تقييم أدائي محجوز الخميس الصبح.",
+      "ipa": "/maɪ əˈpreɪzəl ɪz bʊkt fər ˈθɜrzdeɪ ˈmɔrnɪŋ/",
+      "pron": "appraisal التشديد على prai.",
+      "grammar": "passive في الحاضر.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-232",
+      "en": "We're short-staffed until the new person starts.",
+      "ar": "إحنا ناقصين ناس لحد ما الجديد يبدأ.",
+      "ipa": "/wɪr ʃɔrt stæft ənˈtɪl ðə nu ˈpɜrsən stɑrts/",
+      "pron": "staffed فيها /stæft/.",
+      "grammar": "until + جملة.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-233",
+      "en": "Could you walk me through the process again?",
+      "ar": "ممكن تمشيني في الخطوات تاني؟",
+      "ipa": "/kʊd ju wɔk mi θru ðə ˈprɑsɛs əˈgɛn/",
+      "pron": "process التشديد على pro.",
+      "grammar": "walk someone through.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "work-234",
+      "en": "I've been in this role for three years.",
+      "ar": "أنا في الدور ده من تلات سنين.",
+      "ipa": "/aɪv bɪn ɪn ðɪs roʊl fər θri yɪrz/",
+      "pron": "role فيها /roʊl/.",
+      "grammar": "present perfect.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-235",
+      "en": "The figures don't match the spreadsheet.",
+      "ar": "الأرقام مش مطابقة للشيت.",
+      "ipa": "/ðə ˈfɪgyərz doʊnt mætʃ ðə ˈspriːdʃit/",
+      "pron": "spreadsheet التشديد على spread.",
+      "grammar": "don't + مصدر.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "work-236",
+      "en": "I'd rather work from home on Mondays.",
+      "ar": "أفضل أشتغل من البيت الاتنين.",
+      "ipa": "/aɪd ˈræðər wɜrk frəm hoʊm ɑn ˈmʌndeɪz/",
+      "pron": "home فيها /hoʊm/.",
+      "grammar": "rather + مصدر.",
+      "usage": "تفضيل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-237",
+      "en": "She's been promoted to team leader.",
+      "ar": "هي اترقت لليدر الفريق.",
+      "ipa": "/ʃiz bɪn prəˈmoʊtɪd tə tim ˈlidər/",
+      "pron": "promoted التشديد على mo.",
+      "grammar": "present perfect passive.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-238",
+      "en": "Let's set up a quick call tomorrow.",
+      "ar": "خلينا نظبط مكالمة سريعة بكرة.",
+      "ipa": "/lɛts sɛt ʌp ə kwɪk kɔl təˈmɑroʊ/",
+      "pron": "quick فيها /kwɪk/.",
+      "grammar": "Let's + مصدر.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-239",
+      "en": "I missed the training because of a client call.",
+      "ar": "فاتني التدريب بسبب مكالمة عميل.",
+      "ipa": "/aɪ mɪst ðə ˈtreɪnɪŋ bɪˈkɔz əv ə ˈklaɪənt kɔl/",
+      "pron": "training فيها /treɪn/.",
+      "grammar": "because of + اسم.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "work-240",
+      "en": "We're waiting for approval from finance.",
+      "ar": "مستنيين موافقة الحسابات.",
+      "ipa": "/wɪr ˈweɪtɪŋ fər əˈpruvəl frəm ˈfaɪnæns/",
+      "pron": "approval التشديد على pro.",
+      "grammar": "present continuous.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-241",
+      "en": "My contract runs until the end of December.",
+      "ar": "عقدي لحد آخر ديسمبر.",
+      "ipa": "/maɪ ˈkɑntrækt rʌnz ənˈtɪl ði ɛnd əv dɪˈsɛmbər/",
+      "pron": "contract التشديد على con.",
+      "grammar": "present simple.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-242",
+      "en": "I've handed my notice in.",
+      "ar": "قدمت استقالتي.",
+      "ipa": "/aɪv ˈhændɪd maɪ ˈnoʊtɪs ɪn/",
+      "pron": "notice فيها /noʊ/.",
+      "grammar": "hand in notice.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-243",
+      "en": "Could you take minutes for this meeting?",
+      "ar": "ممكن تكتب محضر الاجتماع ده؟",
+      "ipa": "/kʊd ju teɪk ˈmɪnɪts fər ðɪs ˈmitɪŋ/",
+      "pron": "minutes فيها /mɪn/.",
+      "grammar": "take minutes.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "work-244",
+      "en": "The team is split over the new rota.",
+      "ar": "الفريق منقسم على الجدول الجديد.",
+      "ipa": "/ðə tim ɪz splɪt ˈoʊvər ðə nu ˈroʊtə/",
+      "pron": "rota فيها /roʊ/.",
+      "grammar": "be split over.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-245",
+      "en": "I'll finish the slides tonight and send them over.",
+      "ar": "هخلص السلايدز بالليل وأبعتها.",
+      "ipa": "/aɪl ˈfɪnɪʃ ðə slaɪdz təˈnaɪt ənd sɛnd ðɛm ˈoʊvər/",
+      "pron": "slides فيها /slaɪdz/.",
+      "grammar": "will + مصدر.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-246",
+      "en": "He's been off on annual leave since Monday.",
+      "ar": "هو في أجازة سنوية من الاتنين.",
+      "ipa": "/hiz bɪn ɔf ɑn ˈænyuəl liv sɪns ˈmʌndeɪ/",
+      "pron": "annual التشديد على an.",
+      "grammar": "present perfect.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-247",
+      "en": "We need to tighten up the reporting.",
+      "ar": "لازم نظبط التقارير أكتر.",
+      "ipa": "/wi nid tə ˈtaɪtən ʌp ðə rɪˈpɔrtɪŋ/",
+      "pron": "tighten فيها /taɪt/.",
+      "grammar": "need to + مصدر.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-248",
+      "en": "My desk is next to the kitchen.",
+      "ar": "مكتبي جانب المطبخ.",
+      "ipa": "/maɪ dɛsk ɪz nɛkst tə ðə ˈkɪtʃən/",
+      "pron": "desk فيها /dɛsk/.",
+      "grammar": "next to + مكان.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-249",
+      "en": "They've moved the weekly meeting to Tuesday.",
+      "ar": "نقلوا الاجتماع الأسبوعي للتلات.",
+      "ipa": "/ðeɪv muvd ðə ˈwikli ˈmitɪŋ tə ˈtuzdeɪ/",
+      "pron": "weekly فيها /wik/.",
+      "grammar": "present perfect.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "work-250",
+      "en": "I've got too much on my plate this month.",
+      "ar": "عندي شغل أكتر من طاقتي الشهر ده.",
+      "ipa": "/aɪv gɑt tu mʌtʃ ɑn maɪ pleɪt ðɪs mʌnθ/",
+      "pron": "plate فيها /pleɪt/.",
+      "grammar": "too much on one's plate.",
+      "usage": "ضغط شغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-251",
+      "en": "Could you show me how the system works?",
+      "ar": "ممكن توريني النظام بيشتغل إزاي؟",
+      "ipa": "/kʊd ju ʃoʊ mi haʊ ðə ˈsɪstəm wɜrks/",
+      "pron": "system التشديد على sys.",
+      "grammar": "how + جملة.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "work-252",
+      "en": "The invoice needs signing off by my manager.",
+      "ar": "الفاتورة محتاجة توقيع مديري.",
+      "ipa": "/ði ˈɪnvɔɪs nidz ˈsaɪnɪŋ ɔf baɪ maɪ ˈmænɪdʒər/",
+      "pron": "signing فيها /saɪn/.",
+      "grammar": "need + فعل + ing.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-253",
+      "en": "I'm working on the presentation all afternoon.",
+      "ar": "بشتغل على العرض بعد الضهر كله.",
+      "ipa": "/aɪm ˈwɜrkɪŋ ɑn ðə ˌprɛzənˈteɪʃən ɔl ˌæftərˈnun/",
+      "pron": "presentation التشديد على ta.",
+      "grammar": "present continuous.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-254",
+      "en": "Let's leave that point for the next meeting.",
+      "ar": "خلينا نسيب النقطة دي للاجتماع الجاي.",
+      "ipa": "/lɛts liv ðæt pɔɪnt fər ðə nɛkst ˈmitɪŋ/",
+      "pron": "point فيها /pɔɪnt/.",
+      "grammar": "leave + اسم + for.",
+      "usage": "في اجتماع.",
+      "level": "B1"
+    },
+    {
+      "id": "work-255",
+      "en": "Everyone was asked to submit feedback by Monday.",
+      "ar": "اتطلب من الكل يبعت رأيه قبل الاتنين.",
+      "ipa": "/ˈɛvriwʌn wəz æskt tə səbˈmɪt ˈfidbæk baɪ ˈmʌndeɪ/",
+      "pron": "submit التشديد على mit.",
+      "grammar": "be asked to.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "work-256",
+      "en": "I'm shadowing the senior engineer this week.",
+      "ar": "أنا متابع مع المهندس الكبير الأسبوع ده.",
+      "ipa": "/aɪm ˈʃædoʊɪŋ ðə ˈsinyər ˌɛndʒəˈnɪr ðɪs wik/",
+      "pron": "shadowing التشديد على sha.",
+      "grammar": "present continuous.",
+      "usage": "تدريب.",
+      "level": "B1"
+    },
+    {
+      "id": "work-257",
+      "en": "We lost two hours because of the system outage.",
+      "ar": "خسرنا ساعتين بسبب وقفة النظام.",
+      "ipa": "/wi lɔst tu ˈaʊərz bɪˈkɔz əv ðə ˈsɪstəm ˈaʊtɪdʒ/",
+      "pron": "outage التشديد على out.",
+      "grammar": "because of + اسم.",
+      "usage": "حكاية.",
+      "level": "B1"
     }
   ]
 }

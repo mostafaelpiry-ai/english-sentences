@@ -8385,6 +8385,206 @@
   "text": "Whatever happens, don't sign anything you haven't read."
  },
  {
+  "id": "money-220",
+  "topic": "money",
+  "text": "I've started keeping a note of everything I spend."
+ },
+ {
+  "id": "money-221",
+  "topic": "money",
+  "text": "We agreed to split the rent down the middle."
+ },
+ {
+  "id": "money-222",
+  "topic": "money",
+  "text": "My card expires at the end of next month."
+ },
+ {
+  "id": "money-223",
+  "topic": "money",
+  "text": "I've been saving a little every payday."
+ },
+ {
+  "id": "money-224",
+  "topic": "money",
+  "text": "That holiday cost us far more than we planned."
+ },
+ {
+  "id": "money-225",
+  "topic": "money",
+  "text": "Could you send me the invoice again?"
+ },
+ {
+  "id": "money-226",
+  "topic": "money",
+  "text": "I'd rather pay monthly than all at once."
+ },
+ {
+  "id": "money-227",
+  "topic": "money",
+  "text": "The price they quoted didn't include VAT."
+ },
+ {
+  "id": "money-228",
+  "topic": "money",
+  "text": "I keep a small amount aside for emergencies."
+ },
+ {
+  "id": "money-229",
+  "topic": "money",
+  "text": "My brother still hasn't paid me back."
+ },
+ {
+  "id": "money-230",
+  "topic": "money",
+  "text": "We paid a deposit when we booked the hall."
+ },
+ {
+  "id": "money-231",
+  "topic": "money",
+  "text": "I dropped two subscriptions last month."
+ },
+ {
+  "id": "money-232",
+  "topic": "money",
+  "text": "The bill came to about six hundred."
+ },
+ {
+  "id": "money-233",
+  "topic": "money",
+  "text": "I'd like to know exactly what I'm paying for."
+ },
+ {
+  "id": "money-234",
+  "topic": "money",
+  "text": "She lent me the money without any fuss."
+ },
+ {
+  "id": "money-235",
+  "topic": "money",
+  "text": "We're trying to cut down on takeaways."
+ },
+ {
+  "id": "money-236",
+  "topic": "money",
+  "text": "The rent takes half of my salary."
+ },
+ {
+  "id": "money-237",
+  "topic": "money",
+  "text": "I've still got a few days before payday."
+ },
+ {
+  "id": "money-238",
+  "topic": "money",
+  "text": "Can we settle this at the end of the month?"
+ },
+ {
+  "id": "money-239",
+  "topic": "money",
+  "text": "I was charged twice for the same repair."
+ },
+ {
+  "id": "money-240",
+  "topic": "money",
+  "text": "They offered a discount if we paid in cash."
+ },
+ {
+  "id": "money-241",
+  "topic": "money",
+  "text": "I don't want to borrow from family again."
+ },
+ {
+  "id": "money-242",
+  "topic": "money",
+  "text": "Half my pay goes on bills."
+ },
+ {
+  "id": "money-243",
+  "topic": "money",
+  "text": "We need to agree who pays for what."
+ },
+ {
+  "id": "money-244",
+  "topic": "money",
+  "text": "I've got a receipt somewhere in my bag."
+ },
+ {
+  "id": "money-245",
+  "topic": "money",
+  "text": "The exchange office gave me a poor rate."
+ },
+ {
+  "id": "money-246",
+  "topic": "money",
+  "text": "I'd rather buy it outright than pay instalments."
+ },
+ {
+  "id": "money-247",
+  "topic": "money",
+  "text": "My savings are almost gone after the move."
+ },
+ {
+  "id": "money-248",
+  "topic": "money",
+  "text": "Can you break this fifty into smaller notes?"
+ },
+ {
+  "id": "money-249",
+  "topic": "money",
+  "text": "The bank takes three days to clear a cheque."
+ },
+ {
+  "id": "money-250",
+  "topic": "money",
+  "text": "I've been overcharged on my phone bill."
+ },
+ {
+  "id": "money-251",
+  "topic": "money",
+  "text": "Let's put the extra money towards the car."
+ },
+ {
+  "id": "money-252",
+  "topic": "money",
+  "text": "He never pays me back on time."
+ },
+ {
+  "id": "money-253",
+  "topic": "money",
+  "text": "We budgeted two thousand for the whole trip."
+ },
+ {
+  "id": "money-254",
+  "topic": "money",
+  "text": "The fee is waived if you stay for a year."
+ },
+ {
+  "id": "money-255",
+  "topic": "money",
+  "text": "I'd like a written quote before I agree."
+ },
+ {
+  "id": "money-256",
+  "topic": "money",
+  "text": "That works out cheaper per month."
+ },
+ {
+  "id": "money-257",
+  "topic": "money",
+  "text": "I forgot to budget for the insurance."
+ },
+ {
+  "id": "money-258",
+  "topic": "money",
+  "text": "I check my balance before I buy anything big."
+ },
+ {
+  "id": "money-259",
+  "topic": "money",
+  "text": "Let's keep the receipts in case we need them."
+ },
+ {
   "id": "doctor-001",
   "topic": "doctor",
   "text": "I need to see a doctor."
@@ -10430,6 +10630,206 @@
   "text": "Can you put me on speaker?"
  },
  {
+  "id": "phone-205",
+  "topic": "phone",
+  "text": "I've been trying to reach the clinic all morning."
+ },
+ {
+  "id": "phone-206",
+  "topic": "phone",
+  "text": "I need to speak to someone in accounts."
+ },
+ {
+  "id": "phone-207",
+  "topic": "phone",
+  "text": "I'm calling about the delivery on Friday."
+ },
+ {
+  "id": "phone-208",
+  "topic": "phone",
+  "text": "The line went dead in the middle of the call."
+ },
+ {
+  "id": "phone-209",
+  "topic": "phone",
+  "text": "Sorry, I've got another call coming in."
+ },
+ {
+  "id": "phone-210",
+  "topic": "phone",
+  "text": "Your voice is breaking up; say that again."
+ },
+ {
+  "id": "phone-211",
+  "topic": "phone",
+  "text": "I'll text you the address so you have it."
+ },
+ {
+  "id": "phone-212",
+  "topic": "phone",
+  "text": "My phone keeps dropping the signal indoors."
+ },
+ {
+  "id": "phone-213",
+  "topic": "phone",
+  "text": "Is the line better on your side?"
+ },
+ {
+  "id": "phone-214",
+  "topic": "phone",
+  "text": "She left a voicemail asking me to ring back."
+ },
+ {
+  "id": "phone-215",
+  "topic": "phone",
+  "text": "I've got no credit left on this phone."
+ },
+ {
+  "id": "phone-216",
+  "topic": "phone",
+  "text": "Please hold while I check that for you."
+ },
+ {
+  "id": "phone-217",
+  "topic": "phone",
+  "text": "The number on your website doesn't work."
+ },
+ {
+  "id": "phone-218",
+  "topic": "phone",
+  "text": "I'll ring you as soon as I land."
+ },
+ {
+  "id": "phone-219",
+  "topic": "phone",
+  "text": "We got disconnected twice in ten minutes."
+ },
+ {
+  "id": "phone-220",
+  "topic": "phone",
+  "text": "Could you leave a message with my assistant?"
+ },
+ {
+  "id": "phone-221",
+  "topic": "phone",
+  "text": "He rang off before I could explain."
+ },
+ {
+  "id": "phone-222",
+  "topic": "phone",
+  "text": "Is this a convenient time to talk?"
+ },
+ {
+  "id": "phone-223",
+  "topic": "phone",
+  "text": "I'm on the other line; can I call you back?"
+ },
+ {
+  "id": "phone-224",
+  "topic": "phone",
+  "text": "The automated menu is impossible to get through."
+ },
+ {
+  "id": "phone-225",
+  "topic": "phone",
+  "text": "I've saved your number under my work contacts."
+ },
+ {
+  "id": "phone-226",
+  "topic": "phone",
+  "text": "My battery is about to die; I'll call later."
+ },
+ {
+  "id": "phone-227",
+  "topic": "phone",
+  "text": "Could you spell that surname again?"
+ },
+ {
+  "id": "phone-228",
+  "topic": "phone",
+  "text": "The receptionist transferred me three times."
+ },
+ {
+  "id": "phone-229",
+  "topic": "phone",
+  "text": "I couldn't make out what he was saying."
+ },
+ {
+  "id": "phone-230",
+  "topic": "phone",
+  "text": "Ring me when you get to the station."
+ },
+ {
+  "id": "phone-231",
+  "topic": "phone",
+  "text": "Is there a number I can reach you on?"
+ },
+ {
+  "id": "phone-232",
+  "topic": "phone",
+  "text": "She answered on the first ring."
+ },
+ {
+  "id": "phone-233",
+  "topic": "phone",
+  "text": "I'll put you on speaker so we can all hear."
+ },
+ {
+  "id": "phone-234",
+  "topic": "phone",
+  "text": "The call lasted nearly two hours."
+ },
+ {
+  "id": "phone-235",
+  "topic": "phone",
+  "text": "Sorry, I dialled your number by mistake."
+ },
+ {
+  "id": "phone-236",
+  "topic": "phone",
+  "text": "Could you confirm that in a message afterwards?"
+ },
+ {
+  "id": "phone-237",
+  "topic": "phone",
+  "text": "My landline has been dead for a week."
+ },
+ {
+  "id": "phone-238",
+  "topic": "phone",
+  "text": "He hung up on me mid-sentence."
+ },
+ {
+  "id": "phone-239",
+  "topic": "phone",
+  "text": "I've been on hold since half past two."
+ },
+ {
+  "id": "phone-240",
+  "topic": "phone",
+  "text": "Do you have a direct line for the manager?"
+ },
+ {
+  "id": "phone-241",
+  "topic": "phone",
+  "text": "The voicemail box was full, so I couldn't leave one."
+ },
+ {
+  "id": "phone-242",
+  "topic": "phone",
+  "text": "I'll send a follow-up message with the details."
+ },
+ {
+  "id": "phone-243",
+  "topic": "phone",
+  "text": "Call me on my mobile if the office line is busy."
+ },
+ {
+  "id": "phone-244",
+  "topic": "phone",
+  "text": "Thanks for calling back so promptly."
+ },
+ {
   "id": "work-001",
   "topic": "work",
   "text": "I have an interview tomorrow."
@@ -11513,6 +11913,206 @@
   "id": "work-217",
   "topic": "work",
   "text": "Once the dust settles, we should sit down and review what went wrong."
+ },
+ {
+  "id": "work-218",
+  "topic": "work",
+  "text": "I've been asked to take on the new client."
+ },
+ {
+  "id": "work-219",
+  "topic": "work",
+  "text": "The meeting overran by twenty minutes."
+ },
+ {
+  "id": "work-220",
+  "topic": "work",
+  "text": "Could we push the deadline to next Wednesday?"
+ },
+ {
+  "id": "work-221",
+  "topic": "work",
+  "text": "I've got three reports to finish by Friday."
+ },
+ {
+  "id": "work-222",
+  "topic": "work",
+  "text": "My manager is off sick this week."
+ },
+ {
+  "id": "work-223",
+  "topic": "work",
+  "text": "We need someone to cover the night shift."
+ },
+ {
+  "id": "work-224",
+  "topic": "work",
+  "text": "I've been given more responsibility since April."
+ },
+ {
+  "id": "work-225",
+  "topic": "work",
+  "text": "The handover notes are in the shared folder."
+ },
+ {
+  "id": "work-226",
+  "topic": "work",
+  "text": "Could you copy me in on that email?"
+ },
+ {
+  "id": "work-227",
+  "topic": "work",
+  "text": "I'm covering for Sara while she's away."
+ },
+ {
+  "id": "work-228",
+  "topic": "work",
+  "text": "We agreed to review the plan in a month."
+ },
+ {
+  "id": "work-229",
+  "topic": "work",
+  "text": "I've asked for a day off next week."
+ },
+ {
+  "id": "work-230",
+  "topic": "work",
+  "text": "The client wants everything in writing."
+ },
+ {
+  "id": "work-231",
+  "topic": "work",
+  "text": "My appraisal is booked for Thursday morning."
+ },
+ {
+  "id": "work-232",
+  "topic": "work",
+  "text": "We're short-staffed until the new person starts."
+ },
+ {
+  "id": "work-233",
+  "topic": "work",
+  "text": "Could you walk me through the process again?"
+ },
+ {
+  "id": "work-234",
+  "topic": "work",
+  "text": "I've been in this role for three years."
+ },
+ {
+  "id": "work-235",
+  "topic": "work",
+  "text": "The figures don't match the spreadsheet."
+ },
+ {
+  "id": "work-236",
+  "topic": "work",
+  "text": "I'd rather work from home on Mondays."
+ },
+ {
+  "id": "work-237",
+  "topic": "work",
+  "text": "She's been promoted to team leader."
+ },
+ {
+  "id": "work-238",
+  "topic": "work",
+  "text": "Let's set up a quick call tomorrow."
+ },
+ {
+  "id": "work-239",
+  "topic": "work",
+  "text": "I missed the training because of a client call."
+ },
+ {
+  "id": "work-240",
+  "topic": "work",
+  "text": "We're waiting for approval from finance."
+ },
+ {
+  "id": "work-241",
+  "topic": "work",
+  "text": "My contract runs until the end of December."
+ },
+ {
+  "id": "work-242",
+  "topic": "work",
+  "text": "I've handed my notice in."
+ },
+ {
+  "id": "work-243",
+  "topic": "work",
+  "text": "Could you take minutes for this meeting?"
+ },
+ {
+  "id": "work-244",
+  "topic": "work",
+  "text": "The team is split over the new rota."
+ },
+ {
+  "id": "work-245",
+  "topic": "work",
+  "text": "I'll finish the slides tonight and send them over."
+ },
+ {
+  "id": "work-246",
+  "topic": "work",
+  "text": "He's been off on annual leave since Monday."
+ },
+ {
+  "id": "work-247",
+  "topic": "work",
+  "text": "We need to tighten up the reporting."
+ },
+ {
+  "id": "work-248",
+  "topic": "work",
+  "text": "My desk is next to the kitchen."
+ },
+ {
+  "id": "work-249",
+  "topic": "work",
+  "text": "They've moved the weekly meeting to Tuesday."
+ },
+ {
+  "id": "work-250",
+  "topic": "work",
+  "text": "I've got too much on my plate this month."
+ },
+ {
+  "id": "work-251",
+  "topic": "work",
+  "text": "Could you show me how the system works?"
+ },
+ {
+  "id": "work-252",
+  "topic": "work",
+  "text": "The invoice needs signing off by my manager."
+ },
+ {
+  "id": "work-253",
+  "topic": "work",
+  "text": "I'm working on the presentation all afternoon."
+ },
+ {
+  "id": "work-254",
+  "topic": "work",
+  "text": "Let's leave that point for the next meeting."
+ },
+ {
+  "id": "work-255",
+  "topic": "work",
+  "text": "Everyone was asked to submit feedback by Monday."
+ },
+ {
+  "id": "work-256",
+  "topic": "work",
+  "text": "I'm shadowing the senior engineer this week."
+ },
+ {
+  "id": "work-257",
+  "topic": "work",
+  "text": "We lost two hours because of the system outage."
  },
  {
   "id": "directions-001",
@@ -18118,6 +18718,206 @@
   "id": "airport-186",
   "topic": "airport",
   "text": "We finally boarded two hours late."
+ },
+ {
+  "id": "airport-187",
+  "topic": "airport",
+  "text": "My flight leaves from terminal two."
+ },
+ {
+  "id": "airport-188",
+  "topic": "airport",
+  "text": "I've checked in online but I still need to drop my bag."
+ },
+ {
+  "id": "airport-189",
+  "topic": "airport",
+  "text": "The gate closes twenty minutes before departure."
+ },
+ {
+  "id": "airport-190",
+  "topic": "airport",
+  "text": "Could you weigh this bag for me?"
+ },
+ {
+  "id": "airport-191",
+  "topic": "airport",
+  "text": "I'm travelling with a connecting flight to Rome."
+ },
+ {
+  "id": "airport-192",
+  "topic": "airport",
+  "text": "The flight has been delayed by an hour."
+ },
+ {
+  "id": "airport-193",
+  "topic": "airport",
+  "text": "Which carousel is for the flight from Dubai?"
+ },
+ {
+  "id": "airport-194",
+  "topic": "airport",
+  "text": "Is the airport bus still running?"
+ },
+ {
+  "id": "airport-195",
+  "topic": "airport",
+  "text": "I've lost my boarding pass."
+ },
+ {
+  "id": "airport-196",
+  "topic": "airport",
+  "text": "Could I have an aisle seat, please?"
+ },
+ {
+  "id": "airport-197",
+  "topic": "airport",
+  "text": "The security queue is moving slowly today."
+ },
+ {
+  "id": "airport-198",
+  "topic": "airport",
+  "text": "My bag was searched at security."
+ },
+ {
+  "id": "airport-199",
+  "topic": "airport",
+  "text": "Do I need to fill in a landing card?"
+ },
+ {
+  "id": "airport-200",
+  "topic": "airport",
+  "text": "The flight was full, so they offered me a later one."
+ },
+ {
+  "id": "airport-201",
+  "topic": "airport",
+  "text": "I've got three hours before boarding."
+ },
+ {
+  "id": "airport-202",
+  "topic": "airport",
+  "text": "Is there a place to charge my phone?"
+ },
+ {
+  "id": "airport-203",
+  "topic": "airport",
+  "text": "They announced the flight in Arabic and English."
+ },
+ {
+  "id": "airport-204",
+  "topic": "airport",
+  "text": "My suitcase is five kilos over the limit."
+ },
+ {
+  "id": "airport-205",
+  "topic": "airport",
+  "text": "How much do they charge for extra weight?"
+ },
+ {
+  "id": "airport-206",
+  "topic": "airport",
+  "text": "I'd like to change my seat to the window."
+ },
+ {
+  "id": "airport-207",
+  "topic": "airport",
+  "text": "The pilot said we'd land in twenty minutes."
+ },
+ {
+  "id": "airport-208",
+  "topic": "airport",
+  "text": "We had to wait on the plane for an hour."
+ },
+ {
+  "id": "airport-209",
+  "topic": "airport",
+  "text": "Are the luggage carts free here?"
+ },
+ {
+  "id": "airport-210",
+  "topic": "airport",
+  "text": "I've printed my ticket in case the app fails."
+ },
+ {
+  "id": "airport-211",
+  "topic": "airport",
+  "text": "Is the duty-free shop open at this hour?"
+ },
+ {
+  "id": "airport-212",
+  "topic": "airport",
+  "text": "My connecting flight was cancelled."
+ },
+ {
+  "id": "airport-213",
+  "topic": "airport",
+  "text": "They put us on the next flight at no extra cost."
+ },
+ {
+  "id": "airport-214",
+  "topic": "airport",
+  "text": "How long is the stopover in Istanbul?"
+ },
+ {
+  "id": "airport-215",
+  "topic": "airport",
+  "text": "I need to declare something at customs."
+ },
+ {
+  "id": "airport-216",
+  "topic": "airport",
+  "text": "The passport queue took forever."
+ },
+ {
+  "id": "airport-217",
+  "topic": "airport",
+  "text": "Could you tell me which gate is for Cairo?"
+ },
+ {
+  "id": "airport-218",
+  "topic": "airport",
+  "text": "Nothing has come out on the conveyor yet."
+ },
+ {
+  "id": "airport-219",
+  "topic": "airport",
+  "text": "My luggage hasn't come out yet."
+ },
+ {
+  "id": "airport-220",
+  "topic": "airport",
+  "text": "They gave me a voucher for the delay."
+ },
+ {
+  "id": "airport-221",
+  "topic": "airport",
+  "text": "Is there a pharmacy past security?"
+ },
+ {
+  "id": "airport-222",
+  "topic": "airport",
+  "text": "We boarded half an hour late."
+ },
+ {
+  "id": "airport-223",
+  "topic": "airport",
+  "text": "I'd rather take the train than fly for such a short trip."
+ },
+ {
+  "id": "airport-224",
+  "topic": "airport",
+  "text": "Do I have to take my laptop out of the bag?"
+ },
+ {
+  "id": "airport-225",
+  "topic": "airport",
+  "text": "The airport was fogged in, so everything was late."
+ },
+ {
+  "id": "airport-226",
+  "topic": "airport",
+  "text": "Could you confirm my seat number?"
  },
  {
   "id": "transport-001",

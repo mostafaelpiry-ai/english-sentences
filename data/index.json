@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 5840,
+  "total": 6000,
   "topics": [
     {
       "id": "greetings",
@@ -106,11 +106,11 @@
       "titleEn": "Money and banking",
       "icon": "🏦",
       "file": "data/money.json",
-      "count": 219,
+      "count": 259,
       "levels": {
         "A1": 40,
         "A2": 40,
-        "B1": 59,
+        "B1": 99,
         "B2": 80
       }
     },
@@ -134,11 +134,11 @@
       "titleEn": "Phone calls",
       "icon": "📞",
       "file": "data/phone.json",
-      "count": 204,
+      "count": 244,
       "levels": {
         "A2": 74,
         "A1": 40,
-        "B1": 50,
+        "B1": 90,
         "B2": 40
       }
     },
@@ -148,11 +148,11 @@
       "titleEn": "Work and interviews",
       "icon": "💼",
       "file": "data/work.json",
-      "count": 217,
+      "count": 257,
       "levels": {
         "A1": 40,
         "A2": 25,
-        "B1": 72,
+        "B1": 112,
         "B2": 80
       }
     },
@@ -232,11 +232,11 @@
       "titleEn": "At the airport",
       "icon": "🛫",
       "file": "data/airport.json",
-      "count": 186,
+      "count": 226,
       "levels": {
         "A2": 41,
         "A1": 40,
-        "B1": 65,
+        "B1": 105,
         "B2": 40
       }
     },

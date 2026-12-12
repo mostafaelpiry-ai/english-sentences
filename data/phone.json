@@ -2042,6 +2042,406 @@
       "grammar": "put on speaker.",
       "usage": "مكالمة.",
       "level": "A2"
+    },
+    {
+      "id": "phone-205",
+      "en": "I've been trying to reach the clinic all morning.",
+      "ar": "بحاول أوصل للعيادة الصبح كله.",
+      "ipa": "/aɪv bɪn ˈtraɪɪŋ tə ritʃ ðə ˈklɪnɪk ɔl ˈmɔrnɪŋ/",
+      "pron": "reach فيها /ritʃ/.",
+      "grammar": "present perfect continuous.",
+      "usage": "مكالمة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-206",
+      "en": "I need to speak to someone in accounts.",
+      "ar": "محتاج أتكلم مع حد في الحسابات.",
+      "ipa": "/aɪ nid tə spik tə ˈsʌmwʌn ɪn əˈkaʊnts/",
+      "pron": "accounts فيها /əˈkaʊnts/.",
+      "grammar": "need to + مصدر.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-207",
+      "en": "I'm calling about the delivery on Friday.",
+      "ar": "بتصل بخصوص التوصيل يوم الجمعة.",
+      "ipa": "/aɪm ˈkɔlɪŋ əˈbaʊt ðə dɪˈlɪvəri ɑn ˈfraɪdeɪ/",
+      "pron": "delivery التشديد على liv.",
+      "grammar": "call about.",
+      "usage": "مكالمة عمل.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-208",
+      "en": "The line went dead in the middle of the call.",
+      "ar": "الخط قطع في نص المكالمة.",
+      "ipa": "/ðə laɪn wɛnt dɛd ɪn ðə ˈmɪdəl əv ðə kɔl/",
+      "pron": "dead فيها /dɛd/.",
+      "grammar": "past simple.",
+      "usage": "مشكلة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-209",
+      "en": "Sorry, I've got another call coming in.",
+      "ar": "آسف، في مكالمة تانية جاتلي.",
+      "ipa": "/ˈsɑri aɪv gɑt əˈnʌðər kɔl ˈkʌmɪŋ ɪn/",
+      "pron": "coming فيها /kʌm/.",
+      "grammar": "have got + اسم.",
+      "usage": "في المكالمة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-210",
+      "en": "Your voice is breaking up; say that again.",
+      "ar": "صوتك بيقطع، قول تاني.",
+      "ipa": "/jər vɔɪs ɪz ˈbreɪkɪŋ ʌp seɪ ðæt əˈgɛn/",
+      "pron": "voice فيها /vɔɪs/.",
+      "grammar": "present continuous.",
+      "usage": "على التليفون.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-211",
+      "en": "I'll text you the address so you have it.",
+      "ar": "هبعتلك العنوان في رسالة عشان يبقى معاك.",
+      "ipa": "/aɪl tɛkst ju ði ˈædrɛs soʊ ju hæv ɪt/",
+      "pron": "text فيها /tɛkst/.",
+      "grammar": "so + جملة.",
+      "usage": "واتساب.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-212",
+      "en": "My phone keeps dropping the signal indoors.",
+      "ar": "الموبايل بيقطع الشبكة جوه على طول.",
+      "ipa": "/maɪ foʊn kips ˈdrɑpɪŋ ðə ˈsɪgnəl ɪnˈdɔrz/",
+      "pron": "dropping فيها /drɑp/.",
+      "grammar": "keep + فعل + ing.",
+      "usage": "مشكلة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-213",
+      "en": "Is the line better on your side?",
+      "ar": "الخط أحسن عندك؟",
+      "ipa": "/ɪz ðə laɪn ˈbɛtər ɑn jər saɪd/",
+      "pron": "better فيها /bɛt/.",
+      "grammar": "Is + اسم + صفة.",
+      "usage": "على التليفون.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-214",
+      "en": "She left a voicemail asking me to ring back.",
+      "ar": "سيبتلي رسالة صوتية تطلب مني أرجع أتصل.",
+      "ipa": "/ʃi lɛft ə ˈvɔɪsmeɪl ˈæskɪŋ mi tə rɪŋ bæk/",
+      "pron": "voicemail التشديد على voice.",
+      "grammar": "ask someone to.",
+      "usage": "بعد مكالمة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-215",
+      "en": "I've got no credit left on this phone.",
+      "ar": "مفيش رصيد فاضل على الموبايل ده.",
+      "ipa": "/aɪv gɑt noʊ ˈkrɛdɪt lɛft ɑn ðɪs foʊn/",
+      "pron": "credit التشديد على cre.",
+      "grammar": "have got no + اسم.",
+      "usage": "مشكلة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-216",
+      "en": "Please hold while I check that for you.",
+      "ar": "استنى لحظة وأنا أتأكدلك.",
+      "ipa": "/pliz hoʊld waɪl aɪ tʃɛk ðæt fər ju/",
+      "pron": "while فيها /waɪl/.",
+      "grammar": "while + جملة.",
+      "usage": "خدمة عملاء.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-217",
+      "en": "The number on your website doesn't work.",
+      "ar": "الرقم اللي على موقعكم مش شغال.",
+      "ipa": "/ðə ˈnʌmbər ɑn jər ˈwɛbsaɪt ˈdʌzənt wɜrk/",
+      "pron": "website التشديد على web.",
+      "grammar": "doesn't + مصدر.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-218",
+      "en": "I'll ring you as soon as I land.",
+      "ar": "هتصل بيك أول ما أنزل.",
+      "ipa": "/aɪl rɪŋ ju əz sun əz aɪ lænd/",
+      "pron": "land فيها /lænd/.",
+      "grammar": "as soon as + جملة.",
+      "usage": "وعد.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-219",
+      "en": "We got disconnected twice in ten minutes.",
+      "ar": "الخط قطع بينا مرتين في عشر دقايق.",
+      "ipa": "/wi gɑt ˌdɪskəˈnɛktɪd twaɪs ɪn tɛn ˈmɪnɪts/",
+      "pron": "disconnected التشديد على nect.",
+      "grammar": "get + past participle.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-220",
+      "en": "Could you leave a message with my assistant?",
+      "ar": "ممكن تسيب رسالة مع المساعد بتاعي؟",
+      "ipa": "/kʊd ju liv ə ˈmɛsɪdʒ wɪð maɪ əˈsɪstənt/",
+      "pron": "assistant التشديد على sis.",
+      "grammar": "leave + مع.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-221",
+      "en": "He rang off before I could explain.",
+      "ar": "قفل قبل ما أقدر أشرح.",
+      "ipa": "/hi ræŋ ɔf bɪˈfɔr aɪ kʊd ɪkˈspleɪn/",
+      "pron": "rang فيها /ræŋ/.",
+      "grammar": "before + جملة.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-222",
+      "en": "Is this a convenient time to talk?",
+      "ar": "الوقت مناسب نتكلم؟",
+      "ipa": "/ɪz ðɪs ə kənˈvinyənt taɪm tə tɔk/",
+      "pron": "convenient التشديد على ven.",
+      "grammar": "Is this a + اسم.",
+      "usage": "سؤال مؤدب.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-223",
+      "en": "I'm on the other line; can I call you back?",
+      "ar": "أنا على خط تاني، ممكن أرجع أتصل؟",
+      "ipa": "/aɪm ɑn ði ˈʌðər laɪn kæn aɪ kɔl ju bæk/",
+      "pron": "line فيها /laɪn/.",
+      "grammar": "can I + مصدر.",
+      "usage": "في المكالمة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-224",
+      "en": "The automated menu is impossible to get through.",
+      "ar": "الرد الآلي مستحيل تعديه.",
+      "ipa": "/ði ˈɔtəˌmeɪtɪd ˈmɛnyu ɪz ɪmˈpɑsəbəl tə gɛt θru/",
+      "pron": "automated التشديد على au.",
+      "grammar": "impossible to.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-225",
+      "en": "I've saved your number under my work contacts.",
+      "ar": "حفظت رقمك في جهات اتصال الشغل.",
+      "ipa": "/aɪv seɪvd jər ˈnʌmbər ˈʌndər maɪ wɜrk ˈkɑntækts/",
+      "pron": "contacts التشديد على con.",
+      "grammar": "present perfect.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-226",
+      "en": "My battery is about to die; I'll call later.",
+      "ar": "البطارية هتفصل، هتصل بعدين.",
+      "ipa": "/maɪ ˈbætəri ɪz əˈbaʊt tə daɪ aɪl kɔl ˈleɪtər/",
+      "pron": "battery التشديد على bat.",
+      "grammar": "be about to.",
+      "usage": "في المكالمة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-227",
+      "en": "Could you spell that surname again?",
+      "ar": "ممكن تتهجى اللقب تاني؟",
+      "ipa": "/kʊd ju spɛl ðæt ˈsɜrneɪm əˈgɛn/",
+      "pron": "surname التشديد على sur.",
+      "grammar": "spell + اسم.",
+      "usage": "على التليفون.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-228",
+      "en": "The receptionist transferred me three times.",
+      "ar": "موظف الاستقبال حولني تلات مرات.",
+      "ipa": "/ðə rɪˈsɛpʃənɪst trænsˈfɜrd mi θri taɪmz/",
+      "pron": "transferred التشديد على ferred.",
+      "grammar": "past simple.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-229",
+      "en": "I couldn't make out what he was saying.",
+      "ar": "مقدرتش أفهم هو بيقول إيه.",
+      "ipa": "/aɪ ˈkʊdənt meɪk aʊt wʌt hi wəz ˈseɪɪŋ/",
+      "pron": "make out = يفهم.",
+      "grammar": "make out + جملة.",
+      "usage": "على التليفون.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-230",
+      "en": "Ring me when you get to the station.",
+      "ar": "كلمني لما توصل المحطة.",
+      "ipa": "/rɪŋ mi wɛn ju gɛt tə ðə ˈsteɪʃən/",
+      "pron": "station فيها /steɪ/.",
+      "grammar": "when + جملة.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-231",
+      "en": "Is there a number I can reach you on?",
+      "ar": "في رقم أقدر أوصلك عليه؟",
+      "ipa": "/ɪz ðɛr ə ˈnʌmbər aɪ kæn ritʃ ju ɑn/",
+      "pron": "reach فيها /ritʃ/.",
+      "grammar": "a number I can reach.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-232",
+      "en": "She answered on the first ring.",
+      "ar": "هي ردت من أول رنة.",
+      "ipa": "/ʃi ˈænsərd ɑn ðə fɜrst rɪŋ/",
+      "pron": "answered فيها /æn/.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-233",
+      "en": "I'll put you on speaker so we can all hear.",
+      "ar": "هخليك على السبيكر عشان كلنا نسمع.",
+      "ipa": "/aɪl pʊt ju ɑn ˈspikər soʊ wi kæn ɔl hɪr/",
+      "pron": "speaker فيها /spik/.",
+      "grammar": "so + جملة.",
+      "usage": "في اجتماع.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-234",
+      "en": "The call lasted nearly two hours.",
+      "ar": "المكالمة خدت حوالي ساعتين.",
+      "ipa": "/ðə kɔl ˈlæstɪd ˈnɪrli tu ˈaʊərz/",
+      "pron": "lasted فيها /læst/.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-235",
+      "en": "Sorry, I dialled your number by mistake.",
+      "ar": "آسف، طلبت رقمك بالغلط.",
+      "ipa": "/ˈsɑri aɪ ˈdaɪəld jər ˈnʌmbər baɪ mɪˈsteɪk/",
+      "pron": "dialled فيها /daɪəld/.",
+      "grammar": "by mistake.",
+      "usage": "اعتذار.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-236",
+      "en": "Could you confirm that in a message afterwards?",
+      "ar": "ممكن تأكد ده في رسالة بعدين؟",
+      "ipa": "/kʊd ju kənˈfɜrm ðæt ɪn ə ˈmɛsɪdʒ ˈæftərwərdz/",
+      "pron": "afterwards التشديد على af.",
+      "grammar": "confirm + اسم.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-237",
+      "en": "My landline has been dead for a week.",
+      "ar": "التليفون الأرضي باظ من أسبوع.",
+      "ipa": "/maɪ ˈlændlaɪn hæz bɪn dɛd fər ə wik/",
+      "pron": "landline التشديد على land.",
+      "grammar": "present perfect.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-238",
+      "en": "He hung up on me mid-sentence.",
+      "ar": "قفل السكة في نص كلامي.",
+      "ipa": "/hi hʌŋ ʌp ɑn mi mɪd ˈsɛntəns/",
+      "pron": "hung فيها /hʌŋ/.",
+      "grammar": "hang up on.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-239",
+      "en": "I've been on hold since half past two.",
+      "ar": "مستني على الخط من الساعة اتنين ونص.",
+      "ipa": "/aɪv bɪn ɑn hoʊld sɪns hæf pæst tu/",
+      "pron": "hold فيها /hoʊld/.",
+      "grammar": "present perfect continuous.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-240",
+      "en": "Do you have a direct line for the manager?",
+      "ar": "عندك رقم مباشر للمدير؟",
+      "ipa": "/du ju hæv ə dəˈrɛkt laɪn fər ðə ˈmænɪdʒər/",
+      "pron": "direct التشديد على rect.",
+      "grammar": "Do you have.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-241",
+      "en": "The voicemail box was full, so I couldn't leave one.",
+      "ar": "صندوق الرسائل كان مليان فمقدرتش أسيب رسالة.",
+      "ipa": "/ðə ˈvɔɪsmeɪl bɑks wəz fʊl soʊ aɪ ˈkʊdənt liv wʌn/",
+      "pron": "full فيها /fʊl/.",
+      "grammar": "so + نتيجة.",
+      "usage": "مشكلة.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-242",
+      "en": "I'll send a follow-up message with the details.",
+      "ar": "هبعت رسالة متابعة بالتفاصيل.",
+      "ipa": "/aɪl sɛnd ə ˈfɑloʊ ʌp ˈmɛsɪdʒ wɪð ðə ˈditeɪlz/",
+      "pron": "follow فيها /fɑl/.",
+      "grammar": "will + مصدر.",
+      "usage": "في الشغل.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-243",
+      "en": "Call me on my mobile if the office line is busy.",
+      "ar": "كلمني على الموبايل لو خط المكتب مشغول.",
+      "ipa": "/kɔl mi ɑn maɪ ˈmoʊbəl ɪf ði ˈɔfəs laɪn ɪz ˈbɪzi/",
+      "pron": "mobile التشديد على mo.",
+      "grammar": "if + جملة.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "phone-244",
+      "en": "Thanks for calling back so promptly.",
+      "ar": "شكراً إنك رجعت اتصلت بسرعة كده.",
+      "ipa": "/θæŋks fər ˈkɔlɪŋ bæk soʊ ˈprɑmptli/",
+      "pron": "promptly فيها /prɑmpt/.",
+      "grammar": "thank for + فعل + ing.",
+      "usage": "شكر.",
+      "level": "B1"
     }
   ]
 }
