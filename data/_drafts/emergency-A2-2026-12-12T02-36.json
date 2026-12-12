@@ -1,0 +1,407 @@
+{
+ "topic": "emergency",
+ "level": "A2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "Call an ambulance, please!",
+   "ar": "اتصل بالإسعاف لو سمحت!",
+   "ipa": "/kɔl ən ˈæmbyələns pliz/",
+   "pron": "ambulance التشديد على am.",
+   "grammar": "Call + اسم.",
+   "usage": "حالة طارئة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Two cars crashed near the bridge.",
+   "ar": "عربيتين خبطوا في بعض جانب الكوبري.",
+   "ipa": "/tu kɑrz kræʃt nɪr ðə brɪdʒ/",
+   "pron": "crashed فيها /kræʃt/.",
+   "grammar": "past simple.",
+   "usage": "بلاغ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "My son is hurt and can't walk.",
+   "ar": "ابني متأذي ومش قادر يمشي.",
+   "ipa": "/maɪ sʌn ɪz hɜrt ənd kænt wɔk/",
+   "pron": "hurt فيها /hɜrt/.",
+   "grammar": "can't + مصدر.",
+   "usage": "حالة طارئة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Please come quickly, it's urgent.",
+   "ar": "تعالوا بسرعة لو سمحتوا، الموضوع مستعجل.",
+   "ipa": "/pliz kʌm ˈkwɪkli ɪts ˈɜrdʒənt/",
+   "pron": "urgent التشديد على ur.",
+   "grammar": "it's + صفة.",
+   "usage": "حالة طارئة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Fire! Get out of the building!",
+   "ar": "حريقة! اطلع من العمارة!",
+   "ipa": "/faɪər gɛt aʊt əv ðə ˈbɪldɪŋ/",
+   "pron": "fire فيها /faɪər/.",
+   "grammar": "Get out of + مكان.",
+   "usage": "تحذير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "How do I get to the emergency room?",
+   "ar": "أوصل للطوارئ إزاي؟",
+   "ipa": "/haʊ du aɪ gɛt tə ði ɪˈmɜrdʒənsi rum/",
+   "pron": "emergency التشديد على mer.",
+   "grammar": "How do I get to.",
+   "usage": "سؤال.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "Please send the police to this address.",
+   "ar": "لو سمحت ابعتوا البوليس على العنوان ده.",
+   "ipa": "/pliz sɛnd ðə pəˈlis tə ðɪs ˈædrɛs/",
+   "pron": "address التشديد على ddress.",
+   "grammar": "send + شخص + to.",
+   "usage": "بلاغ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "He's bleeding from his hand.",
+   "ar": "إيده بتنزف.",
+   "ipa": "/hiz ˈblidɪŋ frəm hɪz hænd/",
+   "pron": "bleeding فيها /blid/.",
+   "grammar": "present continuous.",
+   "usage": "إسعافات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I've lost my wallet and my phone.",
+   "ar": "ضاعت مني المحفظة والموبايل.",
+   "ipa": "/aɪv lɔst maɪ ˈwɑlɪt ənd maɪ foʊn/",
+   "pron": "wallet فيها /wɑl/.",
+   "grammar": "present perfect.",
+   "usage": "بلاغ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Someone has taken my bag.",
+   "ar": "حد خد شنطتي.",
+   "ipa": "/ˈsʌmwʌn hæz ˈteɪkən maɪ bæg/",
+   "pron": "taken فيها /teɪk/.",
+   "grammar": "present perfect.",
+   "usage": "بلاغ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "Don't move him; wait for the ambulance.",
+   "ar": "متحركهوش، استنوا الإسعاف.",
+   "ipa": "/doʊnt muv hɪm weɪt fər ði ˈæmbyələns/",
+   "pron": "move فيها /muv/.",
+   "grammar": "Don't + فعل.",
+   "usage": "إسعافات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Does anyone here know first aid?",
+   "ar": "في حد هنا فاهم إسعافات أولية؟",
+   "ipa": "/dʌz ˈɛniwʌn hɪr noʊ fɜrst eɪd/",
+   "pron": "first aid فيها /fɜrst eɪd/.",
+   "grammar": "Does anyone know.",
+   "usage": "في مكان عام.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "The fire alarm is ringing.",
+   "ar": "إنذار الحريق بيضرب.",
+   "ipa": "/ðə faɪər əˈlɑrm ɪz ˈrɪŋɪŋ/",
+   "pron": "alarm التشديد على larm.",
+   "grammar": "present continuous.",
+   "usage": "تحذير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "My car broke down on the highway.",
+   "ar": "عربيتي باظت على الطريق السريع.",
+   "ipa": "/maɪ kɑr broʊk daʊn ɑn ðə ˈhaɪweɪ/",
+   "pron": "broke فيها /broʊk/.",
+   "grammar": "break down = تبوظ.",
+   "usage": "طلب مساعدة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "We're stuck in the lift and the door won't open.",
+   "ar": "إحنا محبوسين في الأسانسير والباب مش بيفتح.",
+   "ipa": "/wɪr stʌk ɪn ðə lɪft ənd ðə dɔr woʊnt ˈoʊpən/",
+   "pron": "stuck فيها /stʌk/.",
+   "grammar": "won't + مصدر.",
+   "usage": "حالة طارئة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I fell down the stairs and hurt my leg.",
+   "ar": "وقعت من على السلم ووجعت رجلي.",
+   "ipa": "/aɪ fɛl daʊn ðə stɛrz ənd hɜrt maɪ lɛg/",
+   "pron": "fell فيها /fɛl/.",
+   "grammar": "past simple.",
+   "usage": "حكاية إصابة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Please hurry, he can't breathe.",
+   "ar": "استعجلوا لو سمحت، مش قادر يتنفس.",
+   "ipa": "/pliz ˈhɜri hi kænt brið/",
+   "pron": "breathe فيها /brið/.",
+   "grammar": "can't + مصدر.",
+   "usage": "حالة طارئة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "The police are on their way.",
+   "ar": "البوليس في السكة.",
+   "ipa": "/ðə pəˈlis ɑr ɑn ðɛr weɪ/",
+   "pron": "police التشديد على lice.",
+   "grammar": "on the way.",
+   "usage": "طمأنة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Mind the glass on the floor.",
+   "ar": "خد بالك من الزجاج اللي على الأرض.",
+   "ipa": "/maɪnd ðə glæs ɑn ðə flɔr/",
+   "pron": "mind فيها /maɪnd/.",
+   "grammar": "Mind + اسم.",
+   "usage": "تحذير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I need to report a fire in the kitchen.",
+   "ar": "عايز أبلغ عن حريقة في المطبخ.",
+   "ipa": "/aɪ nid tə rɪˈpɔrt ə faɪər ɪn ðə ˈkɪtʃən/",
+   "pron": "report التشديد على port.",
+   "grammar": "need to + مصدر.",
+   "usage": "بلاغ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "Do you know the number for the fire brigade?",
+   "ar": "تعرف رقم المطافي؟",
+   "ipa": "/du ju noʊ ðə ˈnʌmbər fər ðə faɪər brɪˈgeɪd/",
+   "pron": "brigade التشديد على gade.",
+   "grammar": "number for + اسم.",
+   "usage": "سؤال.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "He fell off his bike and cut his head.",
+   "ar": "وقع من على العجلة وقطع دماغه.",
+   "ipa": "/hi fɛl ɔf hɪz baɪk ənd kʌt hɪz hɛd/",
+   "pron": "cut فيها /kʌt/.",
+   "grammar": "past simple + and.",
+   "usage": "حكاية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Everyone has to go out through the back door.",
+   "ar": "كل واحد لازم يطلع من الباب اللي ورا.",
+   "ipa": "/ˈɛvriwʌn hæz tə goʊ aʊt θru ðə bæk dɔr/",
+   "pron": "through فيها /θru/.",
+   "grammar": "have to + مصدر.",
+   "usage": "تحذير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "My neighbour's flat is full of smoke.",
+   "ar": "شقة جاري مليانة دخان.",
+   "ipa": "/maɪ ˈneɪbərz flæt ɪz fʊl əv smoʊk/",
+   "pron": "smoke فيها /smoʊk/.",
+   "grammar": "full of + اسم.",
+   "usage": "بلاغ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I've called the police already.",
+   "ar": "أنا اتصلت بالبوليس خلاص.",
+   "ipa": "/aɪv kɔld ðə pəˈlis ɔlˈrɛdi/",
+   "pron": "already التشديد على rea.",
+   "grammar": "present perfect.",
+   "usage": "طمأنة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Is the child breathing?",
+   "ar": "الطفل بيتنفس؟",
+   "ipa": "/ɪz ðə tʃaɪld ˈbriðɪŋ/",
+   "pron": "child فيها /tʃaɪld/.",
+   "grammar": "present continuous.",
+   "usage": "إسعافات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Put pressure on the cut with a clean cloth.",
+   "ar": "اضغط على الجرح بقماشة نضيفة.",
+   "ipa": "/pʊt ˈprɛʃər ɑn ðə kʌt wɪð ə klin klɔθ/",
+   "pron": "pressure التشديد على pres.",
+   "grammar": "Put + اسم + on.",
+   "usage": "إسعافات.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "The road is blocked after the storm.",
+   "ar": "الطريق مقفول بعد العاصفة.",
+   "ipa": "/ðə roʊd ɪz blɑkt ˈæftər ðə stɔrm/",
+   "pron": "blocked فيها /blɑkt/.",
+   "grammar": "be + past participle.",
+   "usage": "في الطريق.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Don't touch the wires; it's dangerous.",
+   "ar": "متمسكش الأسلاك، ده خطر.",
+   "ipa": "/doʊnt tʌtʃ ðə waɪərz ɪts ˈdeɪndʒərəs/",
+   "pron": "dangerous التشديد على dan.",
+   "grammar": "Don't + فعل.",
+   "usage": "تحذير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Someone is knocking on my door at night.",
+   "ar": "في حد بيخبط على بابي بالليل.",
+   "ipa": "/ˈsʌmwʌn ɪz ˈnɑkɪŋ ɑn maɪ dɔr ət naɪt/",
+   "pron": "knocking فيها /nɑk/.",
+   "grammar": "present continuous.",
+   "usage": "بلاغ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I can't find my daughter.",
+   "ar": "مش لاقي بنتي.",
+   "ipa": "/aɪ kænt faɪnd maɪ ˈdɔtər/",
+   "pron": "daughter فيها gh صامتة.",
+   "grammar": "can't + مصدر.",
+   "usage": "في مكان عام.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "She has a high fever and a bad cough.",
+   "ar": "عندها حرارة عالية وكحة جامدة.",
+   "ipa": "/ʃi hæz ə haɪ ˈfivər ənd ə bæd kɔf/",
+   "pron": "fever التشديد على fe.",
+   "grammar": "have + مرض.",
+   "usage": "طبيب.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Please stay on the line.",
+   "ar": "خليك معايا على الخط لو سمحت.",
+   "ipa": "/pliz steɪ ɑn ðə laɪn/",
+   "pron": "line فيها /laɪn/.",
+   "grammar": "stay on the line.",
+   "usage": "تليفون.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "The accident happened ten minutes ago.",
+   "ar": "الحادثة حصلت قبل عشر دقايق.",
+   "ipa": "/ði ˈæksədənt ˈhæpənd tɛn ˈmɪnɪts əˈgoʊ/",
+   "pron": "ago فيها /goʊ/.",
+   "grammar": "past simple + ago.",
+   "usage": "بلاغ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I'm outside the pharmacy on the corner.",
+   "ar": "أنا برّه الصيدلية اللي على الناصية.",
+   "ipa": "/aɪm aʊtˈsaɪd ðə ˈfɑrməsi ɑn ðə ˈkɔrnər/",
+   "pron": "outside التشديد على side.",
+   "grammar": "outside + مكان.",
+   "usage": "بلاغ.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "Keep the children away from the window.",
+   "ar": "بعّد الولاد عن الشباك.",
+   "ipa": "/kip ðə ˈtʃɪldrən əˈweɪ frəm ðə ˈwɪndoʊ/",
+   "pron": "children فيها /tʃɪl/.",
+   "grammar": "keep + مفعول + صفة.",
+   "usage": "تحذير.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "My friend fainted and fell on the floor.",
+   "ar": "صاحبي غمي عليه ووقع على الأرض.",
+   "ipa": "/maɪ frɛnd ˈfeɪntɪd ənd fɛl ɑn ðə flɔr/",
+   "pron": "fainted فيها /feɪnt/.",
+   "grammar": "past simple.",
+   "usage": "حكاية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "We need a torch; the power is out.",
+   "ar": "محتاجين كشاف، الكهربا قطعت.",
+   "ipa": "/wi nid ə tɔrtʃ ðə ˈpaʊər ɪz aʊt/",
+   "pron": "torch فيها /tɔrtʃ/.",
+   "grammar": "the power is out.",
+   "usage": "في البيت.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Thank you for coming so quickly.",
+   "ar": "شكراً إنكم جيتوا بسرعة كده.",
+   "ipa": "/θæŋk ju fər ˈkʌmɪŋ soʊ ˈkwɪkli/",
+   "pron": "quickly فيها /kwɪk/.",
+   "grammar": "thank for + فعل + ing.",
+   "usage": "شكر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Lock the door and call me back.",
+   "ar": "اقفل الباب واتصل بيا تاني.",
+   "ipa": "/lɑk ðə dɔr ənd kɔl mi bæk/",
+   "pron": "lock فيها /lɑk/.",
+   "grammar": "أمر + and.",
+   "usage": "تعليمات أمان.",
+   "level": "A2"
+  }
+ ]
+}

@@ -11785,6 +11785,206 @@
   "text": "I'll let you know as soon as we hear anything."
  },
  {
+  "id": "emergency-150",
+  "topic": "emergency",
+  "text": "Call an ambulance, please!"
+ },
+ {
+  "id": "emergency-151",
+  "topic": "emergency",
+  "text": "Two cars crashed near the bridge."
+ },
+ {
+  "id": "emergency-152",
+  "topic": "emergency",
+  "text": "My son is hurt and can't walk."
+ },
+ {
+  "id": "emergency-153",
+  "topic": "emergency",
+  "text": "Please come quickly, it's urgent."
+ },
+ {
+  "id": "emergency-154",
+  "topic": "emergency",
+  "text": "Fire! Get out of the building!"
+ },
+ {
+  "id": "emergency-155",
+  "topic": "emergency",
+  "text": "How do I get to the emergency room?"
+ },
+ {
+  "id": "emergency-156",
+  "topic": "emergency",
+  "text": "Please send the police to this address."
+ },
+ {
+  "id": "emergency-157",
+  "topic": "emergency",
+  "text": "He's bleeding from his hand."
+ },
+ {
+  "id": "emergency-158",
+  "topic": "emergency",
+  "text": "I've lost my wallet and my phone."
+ },
+ {
+  "id": "emergency-159",
+  "topic": "emergency",
+  "text": "Someone has taken my bag."
+ },
+ {
+  "id": "emergency-160",
+  "topic": "emergency",
+  "text": "Don't move him; wait for the ambulance."
+ },
+ {
+  "id": "emergency-161",
+  "topic": "emergency",
+  "text": "Does anyone here know first aid?"
+ },
+ {
+  "id": "emergency-162",
+  "topic": "emergency",
+  "text": "The fire alarm is ringing."
+ },
+ {
+  "id": "emergency-163",
+  "topic": "emergency",
+  "text": "My car broke down on the highway."
+ },
+ {
+  "id": "emergency-164",
+  "topic": "emergency",
+  "text": "We're stuck in the lift and the door won't open."
+ },
+ {
+  "id": "emergency-165",
+  "topic": "emergency",
+  "text": "I fell down the stairs and hurt my leg."
+ },
+ {
+  "id": "emergency-166",
+  "topic": "emergency",
+  "text": "Please hurry, he can't breathe."
+ },
+ {
+  "id": "emergency-167",
+  "topic": "emergency",
+  "text": "The police are on their way."
+ },
+ {
+  "id": "emergency-168",
+  "topic": "emergency",
+  "text": "Mind the glass on the floor."
+ },
+ {
+  "id": "emergency-169",
+  "topic": "emergency",
+  "text": "I need to report a fire in the kitchen."
+ },
+ {
+  "id": "emergency-170",
+  "topic": "emergency",
+  "text": "Do you know the number for the fire brigade?"
+ },
+ {
+  "id": "emergency-171",
+  "topic": "emergency",
+  "text": "He fell off his bike and cut his head."
+ },
+ {
+  "id": "emergency-172",
+  "topic": "emergency",
+  "text": "Everyone has to go out through the back door."
+ },
+ {
+  "id": "emergency-173",
+  "topic": "emergency",
+  "text": "My neighbour's flat is full of smoke."
+ },
+ {
+  "id": "emergency-174",
+  "topic": "emergency",
+  "text": "I've called the police already."
+ },
+ {
+  "id": "emergency-175",
+  "topic": "emergency",
+  "text": "Is the child breathing?"
+ },
+ {
+  "id": "emergency-176",
+  "topic": "emergency",
+  "text": "Put pressure on the cut with a clean cloth."
+ },
+ {
+  "id": "emergency-177",
+  "topic": "emergency",
+  "text": "The road is blocked after the storm."
+ },
+ {
+  "id": "emergency-178",
+  "topic": "emergency",
+  "text": "Don't touch the wires; it's dangerous."
+ },
+ {
+  "id": "emergency-179",
+  "topic": "emergency",
+  "text": "Someone is knocking on my door at night."
+ },
+ {
+  "id": "emergency-180",
+  "topic": "emergency",
+  "text": "I can't find my daughter."
+ },
+ {
+  "id": "emergency-181",
+  "topic": "emergency",
+  "text": "She has a high fever and a bad cough."
+ },
+ {
+  "id": "emergency-182",
+  "topic": "emergency",
+  "text": "Please stay on the line."
+ },
+ {
+  "id": "emergency-183",
+  "topic": "emergency",
+  "text": "The accident happened ten minutes ago."
+ },
+ {
+  "id": "emergency-184",
+  "topic": "emergency",
+  "text": "I'm outside the pharmacy on the corner."
+ },
+ {
+  "id": "emergency-185",
+  "topic": "emergency",
+  "text": "Keep the children away from the window."
+ },
+ {
+  "id": "emergency-186",
+  "topic": "emergency",
+  "text": "My friend fainted and fell on the floor."
+ },
+ {
+  "id": "emergency-187",
+  "topic": "emergency",
+  "text": "We need a torch; the power is out."
+ },
+ {
+  "id": "emergency-188",
+  "topic": "emergency",
+  "text": "Thank you for coming so quickly."
+ },
+ {
+  "id": "emergency-189",
+  "topic": "emergency",
+  "text": "Lock the door and call me back."
+ },
+ {
   "id": "feelings-001",
   "topic": "feelings",
   "text": "I am happy today."
@@ -12593,6 +12793,206 @@
   "id": "feelings-162",
   "topic": "feelings",
   "text": "Let's give it a few days before we decide."
+ },
+ {
+  "id": "feelings-163",
+  "topic": "feelings",
+  "text": "I feel happy today."
+ },
+ {
+  "id": "feelings-164",
+  "topic": "feelings",
+  "text": "She looks tired this morning."
+ },
+ {
+  "id": "feelings-165",
+  "topic": "feelings",
+  "text": "I'm a bit sad about the news."
+ },
+ {
+  "id": "feelings-166",
+  "topic": "feelings",
+  "text": "Are you angry with me?"
+ },
+ {
+  "id": "feelings-167",
+  "topic": "feelings",
+  "text": "Don't worry, it's not a problem."
+ },
+ {
+  "id": "feelings-168",
+  "topic": "feelings",
+  "text": "I'm nervous about the exam."
+ },
+ {
+  "id": "feelings-169",
+  "topic": "feelings",
+  "text": "We're so excited about the trip."
+ },
+ {
+  "id": "feelings-170",
+  "topic": "feelings",
+  "text": "I'm bored. Let's do something."
+ },
+ {
+  "id": "feelings-171",
+  "topic": "feelings",
+  "text": "He was scared of the dog."
+ },
+ {
+  "id": "feelings-172",
+  "topic": "feelings",
+  "text": "A hot shower always lifts my mood."
+ },
+ {
+  "id": "feelings-173",
+  "topic": "feelings",
+  "text": "She's upset because she missed the bus."
+ },
+ {
+  "id": "feelings-174",
+  "topic": "feelings",
+  "text": "I couldn't believe my eyes when he walked in."
+ },
+ {
+  "id": "feelings-175",
+  "topic": "feelings",
+  "text": "Are you OK? You look worried."
+ },
+ {
+  "id": "feelings-176",
+  "topic": "feelings",
+  "text": "I'm proud of my sister."
+ },
+ {
+  "id": "feelings-177",
+  "topic": "feelings",
+  "text": "He gets stressed before every flight."
+ },
+ {
+  "id": "feelings-178",
+  "topic": "feelings",
+  "text": "Sometimes I feel like nobody understands me."
+ },
+ {
+  "id": "feelings-179",
+  "topic": "feelings",
+  "text": "That's great news! I'm really glad."
+ },
+ {
+  "id": "feelings-180",
+  "topic": "feelings",
+  "text": "I was embarrassed when I forgot his name."
+ },
+ {
+  "id": "feelings-181",
+  "topic": "feelings",
+  "text": "Don't be afraid to ask for help."
+ },
+ {
+  "id": "feelings-182",
+  "topic": "feelings",
+  "text": "The result wasn't what I hoped for."
+ },
+ {
+  "id": "feelings-183",
+  "topic": "feelings",
+  "text": "She laughed at my joke."
+ },
+ {
+  "id": "feelings-184",
+  "topic": "feelings",
+  "text": "Music helps me relax after work."
+ },
+ {
+  "id": "feelings-185",
+  "topic": "feelings",
+  "text": "He shouted because he was very angry."
+ },
+ {
+  "id": "feelings-186",
+  "topic": "feelings",
+  "text": "I miss my family a lot."
+ },
+ {
+  "id": "feelings-187",
+  "topic": "feelings",
+  "text": "Are you happy with your new job?"
+ },
+ {
+  "id": "feelings-188",
+  "topic": "feelings",
+  "text": "Thanks a lot for everything you did."
+ },
+ {
+  "id": "feelings-189",
+  "topic": "feelings",
+  "text": "It made me laugh a lot."
+ },
+ {
+  "id": "feelings-190",
+  "topic": "feelings",
+  "text": "I feel a bit sick today."
+ },
+ {
+  "id": "feelings-191",
+  "topic": "feelings",
+  "text": "She was confused by the question."
+ },
+ {
+  "id": "feelings-192",
+  "topic": "feelings",
+  "text": "I can't stop smiling today."
+ },
+ {
+  "id": "feelings-193",
+  "topic": "feelings",
+  "text": "He was relieved when the test came back normal."
+ },
+ {
+  "id": "feelings-194",
+  "topic": "feelings",
+  "text": "I woke up on the wrong side of the bed today."
+ },
+ {
+  "id": "feelings-195",
+  "topic": "feelings",
+  "text": "Let's take a break; you look exhausted."
+ },
+ {
+  "id": "feelings-196",
+  "topic": "feelings",
+  "text": "My mother hasn't been feeling well lately."
+ },
+ {
+  "id": "feelings-197",
+  "topic": "feelings",
+  "text": "It doesn't bother me at all."
+ },
+ {
+  "id": "feelings-198",
+  "topic": "feelings",
+  "text": "I was a little jealous, to be honest."
+ },
+ {
+  "id": "feelings-199",
+  "topic": "feelings",
+  "text": "She felt left out at the party."
+ },
+ {
+  "id": "feelings-200",
+  "topic": "feelings",
+  "text": "Try to stay positive."
+ },
+ {
+  "id": "feelings-201",
+  "topic": "feelings",
+  "text": "I'm glad you told me."
+ },
+ {
+  "id": "feelings-202",
+  "topic": "feelings",
+  "text": "He seemed nervous during the meeting."
  },
  {
   "id": "complaints-001",

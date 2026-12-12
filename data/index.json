@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 5000,
+  "total": 5080,
   "topics": [
     {
       "id": "greetings",
@@ -176,10 +176,10 @@
       "titleEn": "Emergencies",
       "icon": "🚨",
       "file": "data/emergency.json",
-      "count": 149,
+      "count": 189,
       "levels": {
         "A1": 25,
-        "A2": 22,
+        "A2": 62,
         "B1": 62,
         "B2": 40
       }
@@ -190,10 +190,10 @@
       "titleEn": "Feelings and opinions",
       "icon": "💬",
       "file": "data/feelings.json",
-      "count": 162,
+      "count": 202,
       "levels": {
         "A1": 40,
-        "A2": 18,
+        "A2": 58,
         "B1": 56,
         "B2": 48
       }

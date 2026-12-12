@@ -1,0 +1,407 @@
+{
+ "topic": "feelings",
+ "level": "A2",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I feel happy today.",
+   "ar": "حاسس إني مبسوط النهاردة.",
+   "ipa": "/aɪ fil ˈhæpi təˈdeɪ/",
+   "pron": "happy التشديد على hap.",
+   "grammar": "I feel + صفة.",
+   "usage": "كلام عن المشاعر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-2",
+   "en": "She looks tired this morning.",
+   "ar": "شكلها تعبانة الصبح.",
+   "ipa": "/ʃi lʊks ˈtaɪərd ðɪs ˈmɔrnɪŋ/",
+   "pron": "tired فيها /taɪər/.",
+   "grammar": "look + صفة.",
+   "usage": "وصف حد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I'm a bit sad about the news.",
+   "ar": "أنا زعلان شوية من الخبر.",
+   "ipa": "/aɪm ə bɪt sæd əˈbaʊt ðə nuz/",
+   "pron": "news فيها /nuz/.",
+   "grammar": "sad about + اسم.",
+   "usage": "كلام عن المشاعر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Are you angry with me?",
+   "ar": "انت زعلان مني؟",
+   "ipa": "/ɑr ju ˈæŋgri wɪð mi/",
+   "pron": "angry فيها /æŋ/.",
+   "grammar": "angry with + شخص.",
+   "usage": "سؤال.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-5",
+   "en": "Don't worry, it's not a problem.",
+   "ar": "متقلقش، دي مش مشكلة.",
+   "ipa": "/doʊnt ˈwɜri ɪts nɑt ə ˈprɑbləm/",
+   "pron": "worry فيها /wɜr/.",
+   "grammar": "Don't + فعل.",
+   "usage": "طمأنة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I'm nervous about the exam.",
+   "ar": "أنا متوتر من الامتحان.",
+   "ipa": "/aɪm ˈnɜrvəs əˈbaʊt ði ɪgˈzæm/",
+   "pron": "nervous التشديد على ner.",
+   "grammar": "nervous about + اسم.",
+   "usage": "قبل امتحان.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-7",
+   "en": "We're so excited about the trip.",
+   "ar": "إحنا متحمسين جداً للسفرة.",
+   "ipa": "/wɪr soʊ ɪkˈsaɪtɪd əˈbaʊt ðə trɪp/",
+   "pron": "excited التشديد على ci.",
+   "grammar": "excited about.",
+   "usage": "كلام عن المشاعر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I'm bored. Let's do something.",
+   "ar": "زهقت. خلينا نعمل حاجة.",
+   "ipa": "/aɪm bɔrd lɛts du ˈsʌmθɪŋ/",
+   "pron": "bored فيها /bɔrd/.",
+   "grammar": "Let's + مصدر.",
+   "usage": "في البيت.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-9",
+   "en": "He was scared of the dog.",
+   "ar": "كان خايف من الكلب.",
+   "ipa": "/hi wəz skɛrd əv ðə dɔg/",
+   "pron": "scared فيها /skɛr/.",
+   "grammar": "scared of + اسم.",
+   "usage": "حكاية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-10",
+   "en": "A hot shower always lifts my mood.",
+   "ar": "الدش السخن دايماً بيحسن مزاجي.",
+   "ipa": "/ə hɑt ˈʃaʊər ˈɔlweɪz lɪfts maɪ mud/",
+   "pron": "shower فيها /ʃaʊ/.",
+   "grammar": "always + present simple.",
+   "usage": "روتين يومي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-11",
+   "en": "She's upset because she missed the bus.",
+   "ar": "هي متضايقة عشان فاتها الأتوبيس.",
+   "ipa": "/ʃiz ʌpˈsɛt bɪˈkɔz ʃi mɪst ðə bʌs/",
+   "pron": "upset التشديد على set.",
+   "grammar": "because + جملة.",
+   "usage": "حكاية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I couldn't believe my eyes when he walked in.",
+   "ar": "مصدقتش عيني لما دخل.",
+   "ipa": "/aɪ ˈkʊdənt bɪˈliv maɪ aɪz wɛn hi wɔkt ɪn/",
+   "pron": "couldn't فيها /kʊd/.",
+   "grammar": "when + جملة.",
+   "usage": "حكاية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Are you OK? You look worried.",
+   "ar": "انت كويس؟ شكلك قلقان.",
+   "ipa": "/ɑr ju ˌoʊˈkeɪ ju lʊk ˈwɜrid/",
+   "pron": "worried فيها /wɜr/.",
+   "grammar": "look + صفة.",
+   "usage": "سؤال.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I'm proud of my sister.",
+   "ar": "أنا فخور بأختي.",
+   "ipa": "/aɪm praʊd əv maɪ ˈsɪstər/",
+   "pron": "proud فيها /praʊd/.",
+   "grammar": "proud of + شخص.",
+   "usage": "كلام عن العيلة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-15",
+   "en": "He gets stressed before every flight.",
+   "ar": "بيتضايق قبل كل طيارة.",
+   "ipa": "/hi gɛts strɛst bɪˈfɔr ˈɛvri flaɪt/",
+   "pron": "stressed فيها /strɛs/.",
+   "grammar": "get + صفة.",
+   "usage": "كلام عن حد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Sometimes I feel like nobody understands me.",
+   "ar": "أوقات بحس إن محدش فاهمني.",
+   "ipa": "/ˈsʌmtaɪmz aɪ fil laɪk ˈnoʊbɑdi ˌʌndərˈstændz mi/",
+   "pron": "nobody فيها /noʊ/.",
+   "grammar": "feel like + جملة.",
+   "usage": "كلام شخصي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-17",
+   "en": "That's great news! I'm really glad.",
+   "ar": "ده خبر حلو! أنا مبسوط جداً.",
+   "ipa": "/ðæts greɪt nuz aɪm ˈrili glæd/",
+   "pron": "glad فيها /glæd/.",
+   "grammar": "I'm glad.",
+   "usage": "رد فرح.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I was embarrassed when I forgot his name.",
+   "ar": "اتكسفت لما نسيت اسمه.",
+   "ipa": "/aɪ wəz ɪmˈbærəst wɛn aɪ fərˈgɑt hɪz neɪm/",
+   "pron": "embarrassed التشديد على ba.",
+   "grammar": "when + جملة.",
+   "usage": "حكاية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Don't be afraid to ask for help.",
+   "ar": "متخافش تطلب مساعدة.",
+   "ipa": "/doʊnt bi əˈfreɪd tə æsk fər hɛlp/",
+   "pron": "afraid فيها /freɪd/.",
+   "grammar": "afraid to + مصدر.",
+   "usage": "نصيحة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-20",
+   "en": "The result wasn't what I hoped for.",
+   "ar": "النتيجة مكانتش اللي كنت بأمل فيه.",
+   "ipa": "/ðə rɪˈzʌlt ˈwɑzənt wʌt aɪ hoʊpt fɔr/",
+   "pron": "hoped فيها /hoʊpt/.",
+   "grammar": "wasn't what + جملة.",
+   "usage": "بعد نتيجة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-21",
+   "en": "She laughed at my joke.",
+   "ar": "هي ضحكت على النكتة بتاعتي.",
+   "ipa": "/ʃi læft ət maɪ dʒoʊk/",
+   "pron": "joke فيها /dʒoʊk/.",
+   "grammar": "laugh at.",
+   "usage": "حكاية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Music helps me relax after work.",
+   "ar": "المزيكا بتساعدني أرتاح بعد الشغل.",
+   "ipa": "/ˈmyuzɪk hɛlps mi rɪˈlæks ˈæftər wɜrk/",
+   "pron": "relax التشديد على lax.",
+   "grammar": "help someone + مصدر.",
+   "usage": "روتين.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-23",
+   "en": "He shouted because he was very angry.",
+   "ar": "هو صوّت لأنه كان متعصب جداً.",
+   "ipa": "/hi ˈʃaʊtɪd bɪˈkɔz hi wəz ˈvɛri ˈæŋgri/",
+   "pron": "shouted فيها /ʃaʊt/.",
+   "grammar": "because + جملة.",
+   "usage": "حكاية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I miss my family a lot.",
+   "ar": "وحشتني عيلتي جداً.",
+   "ipa": "/aɪ mɪs maɪ ˈfæməli ə lɑt/",
+   "pron": "family التشديد على fa.",
+   "grammar": "miss + شخص.",
+   "usage": "كلام شخصي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-25",
+   "en": "Are you happy with your new job?",
+   "ar": "انت مبسوط في شغلك الجديد؟",
+   "ipa": "/ɑr ju ˈhæpi wɪð jər nu dʒɑb/",
+   "pron": "job فيها /dʒɑb/.",
+   "grammar": "happy with + اسم.",
+   "usage": "سؤال.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Thanks a lot for everything you did.",
+   "ar": "شكراً جزيلاً على كل اللي عملته.",
+   "ipa": "/θæŋks ə lɑt fər ˈɛvriθɪŋ ju dɪd/",
+   "pron": "thanks فيها /θæŋks/.",
+   "grammar": "Thanks for + اسم.",
+   "usage": "شكر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-27",
+   "en": "It made me laugh a lot.",
+   "ar": "ده ضحكني جداً.",
+   "ipa": "/ɪt meɪd mi læf ə lɑt/",
+   "pron": "made فيها /meɪd/.",
+   "grammar": "make + مفعول + مصدر.",
+   "usage": "حكاية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I feel a bit sick today.",
+   "ar": "حاسس إني تعبان شوية النهاردة.",
+   "ipa": "/aɪ fil ə bɪt sɪk təˈdeɪ/",
+   "pron": "sick فيها /sɪk/.",
+   "grammar": "a bit + صفة.",
+   "usage": "كلام عن الصحة.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-29",
+   "en": "She was confused by the question.",
+   "ar": "هي اتبلخبطت من السؤال.",
+   "ipa": "/ʃi wəz kənˈfyuzd baɪ ðə ˈkwɛstʃən/",
+   "pron": "confused التشديد على fused.",
+   "grammar": "confused by + اسم.",
+   "usage": "في الكلاس.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-30",
+   "en": "I can't stop smiling today.",
+   "ar": "مش قادر أبطل ابتسام النهاردة.",
+   "ipa": "/aɪ kænt stɑp ˈsmaɪlɪŋ təˈdeɪ/",
+   "pron": "smiling فيها /smaɪl/.",
+   "grammar": "can't stop + فعل + ing.",
+   "usage": "كلام عن المشاعر.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-31",
+   "en": "He was relieved when the test came back normal.",
+   "ar": "اتطمن لما التحليل طلع طبيعي.",
+   "ipa": "/hi wəz rɪˈlivd wɛn ðə tɛst keɪm bæk ˈnɔrməl/",
+   "pron": "relieved التشديد على lieved.",
+   "grammar": "when + جملة.",
+   "usage": "بعد تحليل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I woke up on the wrong side of the bed today.",
+   "ar": "صحيت النهاردة ومزاجي وحش.",
+   "ipa": "/aɪ woʊk ʌp ɑn ðə rɔŋ saɪd əv ðə bɛd təˈdeɪ/",
+   "pron": "woke فيها /woʊk/.",
+   "grammar": "wake up + ظرف.",
+   "usage": "مزاج.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-33",
+   "en": "Let's take a break; you look exhausted.",
+   "ar": "خلينا نستريح، شكلك هلكان.",
+   "ipa": "/lɛts teɪk ə breɪk ju lʊk ɪgˈzɔstɪd/",
+   "pron": "exhausted التشديد على zaus.",
+   "grammar": "Let's + مصدر.",
+   "usage": "في الشغل.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-34",
+   "en": "My mother hasn't been feeling well lately.",
+   "ar": "أمي مش حاسة إنها كويسة من فترة.",
+   "ipa": "/maɪ ˈmʌðər ˈhæzənt bɪn ˈfilɪŋ wɛl ˈleɪtli/",
+   "pron": "lately فيها /leɪt/.",
+   "grammar": "present perfect + lately.",
+   "usage": "كلام شخصي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-35",
+   "en": "It doesn't bother me at all.",
+   "ar": "ده مش مضايقني خالص.",
+   "ipa": "/ɪt ˈdʌzənt ˈbɑðər mi ət ɔl/",
+   "pron": "bother فيها /bɑð/.",
+   "grammar": "doesn't + فعل.",
+   "usage": "رد هادي.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I was a little jealous, to be honest.",
+   "ar": "كنت غيران شوية، بصراحة.",
+   "ipa": "/aɪ wəz ə ˈlɪtəl ˈdʒɛləs tə bi ˈɑnəst/",
+   "pron": "jealous فيها /dʒɛl/.",
+   "grammar": "a little + صفة.",
+   "usage": "اعتراف.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-37",
+   "en": "She felt left out at the party.",
+   "ar": "هي حسّت إنها مش مندمجة في الحفلة.",
+   "ipa": "/ʃi fɛlt lɛft aʊt ət ðə ˈpɑrti/",
+   "pron": "party فيها /pɑr/.",
+   "grammar": "feel left out.",
+   "usage": "حكاية.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-38",
+   "en": "Try to stay positive.",
+   "ar": "حاول تفضل متفائل.",
+   "ipa": "/traɪ tə steɪ ˈpɑzətɪv/",
+   "pron": "positive التشديد على pos.",
+   "grammar": "try to + مصدر.",
+   "usage": "تشجيع.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-39",
+   "en": "I'm glad you told me.",
+   "ar": "أنا مبسوط إنك قلتلي.",
+   "ipa": "/aɪm glæd ju toʊld mi/",
+   "pron": "told فيها /toʊld/.",
+   "grammar": "glad + جملة.",
+   "usage": "رد.",
+   "level": "A2"
+  },
+  {
+   "id": "tmp-40",
+   "en": "He seemed nervous during the meeting.",
+   "ar": "هو بان متوتر في الاجتماع.",
+   "ipa": "/hi simd ˈnɜrvəs ˈdʊrɪŋ ðə ˈmitɪŋ/",
+   "pron": "seemed فيها /simd/.",
+   "grammar": "seem + صفة.",
+   "usage": "ملاحظة.",
+   "level": "A2"
+  }
+ ]
+}
