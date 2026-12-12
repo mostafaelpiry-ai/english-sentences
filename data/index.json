@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 5480,
+  "total": 5600,
   "topics": [
     {
       "id": "greetings",
@@ -36,11 +36,11 @@
       "titleEn": "Polite requests and thanks",
       "icon": "🙏",
       "file": "data/polite.json",
-      "count": 190,
+      "count": 230,
       "levels": {
         "A1": 66,
         "A2": 44,
-        "B1": 40,
+        "B1": 80,
         "B2": 40
       }
     },
@@ -302,10 +302,10 @@
       "titleEn": "Sports",
       "icon": "⚽",
       "file": "data/sports.json",
-      "count": 200,
+      "count": 240,
       "levels": {
         "A2": 40,
-        "B1": 40,
+        "B1": 80,
         "A1": 40,
         "B2": 80
       }
@@ -344,9 +344,9 @@
       "titleEn": "Beauty and care",
       "icon": "💅",
       "file": "data/beauty.json",
-      "count": 199,
+      "count": 239,
       "levels": {
-        "B1": 40,
+        "B1": 80,
         "A2": 39,
         "A1": 40,
         "B2": 80

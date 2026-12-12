@@ -1,0 +1,407 @@
+{
+ "topic": "beauty",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I've booked a haircut for Thursday at six.",
+   "ar": "حجزت قص شعر الخميس الساعة ستة.",
+   "ipa": "/aɪv bʊkt ə ˈhɛrkʌt fər ˈθɜrzdeɪ ət sɪks/",
+   "pron": "haircut التشديد على hair.",
+   "grammar": "present perfect.",
+   "usage": "حجز.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "My skin gets dry in winter, so I use a heavier cream.",
+   "ar": "بشرتي بتنشف في الشتا، فبستخدم كريم أتقل.",
+   "ipa": "/maɪ skɪn gɛts draɪ ɪn ˈwɪntər soʊ aɪ yuz ə ˈhɛviər krim/",
+   "pron": "heavier فيها /hɛv/.",
+   "grammar": "so + نتيجة.",
+   "usage": "عناية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "She asked for layers but got a blunt cut.",
+   "ar": "طلبت طبقات وطلعت بقصة مستقيمة.",
+   "ipa": "/ʃi æskt fər ˈleɪərz bʌt gɑt ə blʌnt kʌt/",
+   "pron": "layers فيها /leɪ/.",
+   "grammar": "but + تعارض.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I only wear makeup on special occasions.",
+   "ar": "بحط مكياج في المناسبات بس.",
+   "ipa": "/aɪ ˈoʊnli wɛr ˈmeɪkʌp ɑn ˈspɛʃəl əˈkeɪʒənz/",
+   "pron": "occasions التشديد على ca.",
+   "grammar": "only + present simple.",
+   "usage": "عادات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "The salon charges extra for long hair.",
+   "ar": "الصالون بياخد زيادة على الشعر الطويل.",
+   "ipa": "/ðə səˈlɑn ˈtʃɑrdʒɪz ˈɛkstrə fər lɔŋ hɛr/",
+   "pron": "charges فيها /tʃɑrdʒ/.",
+   "grammar": "charge for + اسم.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I've been trying to grow my hair out for a year.",
+   "ar": "بحاول أطول شعري من سنة.",
+   "ipa": "/aɪv bɪn ˈtraɪɪŋ tə groʊ maɪ hɛr aʊt fər ə yɪr/",
+   "pron": "grow فيها /groʊ/.",
+   "grammar": "try to + مصدر.",
+   "usage": "كلام شخصي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "This shampoo makes my scalp itch.",
+   "ar": "الشامبو ده بيخلي فروة رأسي تحك.",
+   "ipa": "/ðɪs ʃæmˈpu meɪks maɪ skælp ɪtʃ/",
+   "pron": "shampoo التشديد على poo.",
+   "grammar": "make + مفعول + مصدر.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "He does a great fade but takes ages.",
+   "ar": "هو شاطر في القصة المتدرجة بس بياخد وقت طويل.",
+   "ipa": "/hi dʌz ə greɪt feɪd bʌt teɪks ˈeɪdʒɪz/",
+   "pron": "fade فيها /feɪd/.",
+   "grammar": "but + تعارض.",
+   "usage": "رأي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I'd like my eyebrows tidied, nothing drastic.",
+   "ar": "عايزة أظبط حواجبي، مفيش حاجة كبيرة.",
+   "ipa": "/aɪd laɪk maɪ ˈaɪbraʊz ˈtaɪdid ˈnʌθɪŋ ˈdræstɪk/",
+   "pron": "eyebrows التشديد على eye.",
+   "grammar": "nothing + صفة.",
+   "usage": "في الصالون.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "My nails keep breaking because of the washing-up.",
+   "ar": "أظافري بتتكسر من غسيل المواعين.",
+   "ipa": "/maɪ neɪlz kip ˈbreɪkɪŋ bɪˈkɔz əv ðə ˈwɑʃɪŋ ʌp/",
+   "pron": "nails فيها /neɪlz/.",
+   "grammar": "keep + فعل + ing.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "She matched my foundation in daylight, which helped.",
+   "ar": "ظبطت درجة الفاونديشن في النور الطبيعي، وده ساعد.",
+   "ipa": "/ʃi mætʃt maɪ faʊnˈdeɪʃən ɪn ˈdeɪlaɪt wɪtʃ hɛlpt/",
+   "pron": "daylight التشديد على day.",
+   "grammar": "which + نتيجة.",
+   "usage": "تجربة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "I've stopped using that brand since it changed formula.",
+   "ar": "بطّلت أستخدم البراند ده من ساعة ما غير تركيبه.",
+   "ipa": "/aɪv stɑpt ˈyuzɪŋ ðæt brænd sɪns ɪt tʃeɪndʒd ˈfɔrmyələ/",
+   "pron": "brand فيها /brænd/.",
+   "grammar": "present perfect + since.",
+   "usage": "رأي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Do you have this lipstick in a deeper red?",
+   "ar": "عندك الروج ده بأحمر أغمق؟",
+   "ipa": "/du ju hæv ðɪs ˈlɪpstɪk ɪn ə ˈdipər rɛd/",
+   "pron": "deeper فيها /dip/.",
+   "grammar": "in a + صفة + لون.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "The treatment took an hour and a half.",
+   "ar": "الجلسة خدت ساعة ونص.",
+   "ipa": "/ðə ˈtritmənt tʊk ən ˈaʊər ənd ə hæf/",
+   "pron": "treatment التشديد على treat.",
+   "grammar": "take + مدة.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I'm allergic to most perfumes.",
+   "ar": "عندي حساسية من أغلب العطور.",
+   "ipa": "/aɪm əˈlɜrdʒɪk tə moʊst ˈpɜrfyumz/",
+   "pron": "perfumes التشديد على per.",
+   "grammar": "allergic to + اسم.",
+   "usage": "معلومة صحية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "A hairdryer on the cool setting works better for me.",
+   "ar": "السشوار على الوضع البارد أحسن لشعري.",
+   "ipa": "/ə ˈhɛrˌdraɪər ɑn ðə kul ˈsɛtɪŋ wɜrks ˈbɛtər fər mi/",
+   "pron": "hairdryer التشديد على hair.",
+   "grammar": "on the + setting.",
+   "usage": "نصيحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "They recommended a serum for the ends.",
+   "ar": "رشحولي سيروم للأطراف.",
+   "ipa": "/ðeɪ ˌrɛkəˈmɛndɪd ə ˈsɪrəm fər ði ɛndz/",
+   "pron": "serum التشديد على se.",
+   "grammar": "recommend + اسم.",
+   "usage": "في الصالون.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I cut my own fringe once, and regretted it.",
+   "ar": "قصيت غرتي بنفسي مرة، وندمت.",
+   "ipa": "/aɪ kʌt maɪ oʊn frɪndʒ wʌns ənd rɪˈgrɛtɪd ɪt/",
+   "pron": "fringe فيها /frɪndʒ/.",
+   "grammar": "past simple.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "The colour faded after two washes.",
+   "ar": "اللون خف بعد غسلتين.",
+   "ipa": "/ðə ˈkʌlər ˈfeɪdɪd ˈæftər tu ˈwɑʃɪz/",
+   "pron": "faded فيها /feɪd/.",
+   "grammar": "after + اسم.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I'd rather pay more for something that lasts.",
+   "ar": "أفضل أدفع أكتر لحاجة بتعيش.",
+   "ipa": "/aɪd ˈræðər peɪ mɔr fər ˈsʌmθɪŋ ðæt læsts/",
+   "pron": "lasts فيها /læsts/.",
+   "grammar": "rather + مصدر.",
+   "usage": "رأي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "She does my mother's hair every month.",
+   "ar": "هي بتمشط شعر أمي كل شهر.",
+   "ipa": "/ʃi dʌz maɪ ˈmʌðərz hɛr ˈɛvri mʌnθ/",
+   "pron": "mother's فيها /mʌð/.",
+   "grammar": "present simple.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "My skin looks better since I started drinking more water.",
+   "ar": "بشرتي بقت أحسن من ساعة ما بدأت أشرب ماية أكتر.",
+   "ipa": "/maɪ skɪn lʊks ˈbɛtər sɪns aɪ ˈstɑrtɪd ˈdrɪŋkɪŋ mɔr ˈwɔtər/",
+   "pron": "drinking فيها /drɪŋ/.",
+   "grammar": "present perfect + since.",
+   "usage": "تجربة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "Just tidy the ends; keep the length.",
+   "ar": "ظبطي الأطراف بس وخلي الطول.",
+   "ipa": "/dʒʌst ˈtaɪdi ði ɛndz kip ðə lɛŋθ/",
+   "pron": "tidy فيها /taɪ/.",
+   "grammar": "أمر + keep.",
+   "usage": "في الكوافير.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "The wax was too hot and left my skin red.",
+   "ar": "الشمع كان سخن أوي وساب بشرتي حمرا.",
+   "ipa": "/ðə wæks wəz tu hɑt ənd lɛft maɪ skɪn rɛd/",
+   "pron": "wax فيها /wæks/.",
+   "grammar": "past simple.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I've been using sun cream every morning.",
+   "ar": "بستخدم كريم شمس كل صباح.",
+   "ipa": "/aɪv bɪn ˈyuzɪŋ sʌn krim ˈɛvri ˈmɔrnɪŋ/",
+   "pron": "cream فيها /krim/.",
+   "grammar": "present perfect continuous.",
+   "usage": "روتين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "The salon was spotless and the staff were kind.",
+   "ar": "الصالون كان نضيف جداً والموظفين كانوا لطفاء.",
+   "ipa": "/ðə səˈlɑn wəz ˈspɑtləs ənd ðə stæf wər kaɪnd/",
+   "pron": "spotless التشديد على spot.",
+   "grammar": "was + صفة.",
+   "usage": "تقييم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "I want something easy to style in the morning.",
+   "ar": "عايزة حاجة سهلة تتظبط الصبح.",
+   "ipa": "/aɪ wɑnt ˈsʌmθɪŋ ˈizi tə staɪl ɪn ðə ˈmɔrnɪŋ/",
+   "pron": "style فيها /staɪl/.",
+   "grammar": "easy to + مصدر.",
+   "usage": "في الصالون.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Do you do threading as well as waxing?",
+   "ar": "بتعملوا خيط زي الشمع كمان؟",
+   "ipa": "/du ju du ˈθrɛdɪŋ əz wɛl əz ˈwæksɪŋ/",
+   "pron": "threading فيها /θrɛd/.",
+   "grammar": "as well as.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I've never had a facial before.",
+   "ar": "عمري ما عملت فيشل قبل كده.",
+   "ipa": "/aɪv ˈnɛvər hæd ə ˈfeɪʃəl bɪˈfɔr/",
+   "pron": "facial التشديد على fa.",
+   "grammar": "never + present perfect.",
+   "usage": "تجربة أولى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "My sister borrowed my straighteners and lost them.",
+   "ar": "أختي خدت المكواة بتاعتي وضيعتها.",
+   "ipa": "/maɪ ˈsɪstər ˈbɑroʊd maɪ ˈstreɪtənərz ənd lɔst ðɛm/",
+   "pron": "straighteners التشديد على strai.",
+   "grammar": "past simple.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "This concealer is the wrong shade for me.",
+   "ar": "الكونسيلر ده درجته غلط عليّا.",
+   "ipa": "/ðɪs kənˈsilər ɪz ðə rɔŋ ʃeɪd fər mi/",
+   "pron": "shade فيها /ʃeɪd/.",
+   "grammar": "the wrong + اسم.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I prefer a natural look to heavy makeup.",
+   "ar": "بفضل اللوك الطبيعي عن المكياج التقيل.",
+   "ipa": "/aɪ prɪˈfɜr ə ˈnætʃərəl lʊk tə ˈhɛvi ˈmeɪkʌp/",
+   "pron": "prefer فيها /fɜr/.",
+   "grammar": "prefer A to B.",
+   "usage": "رأي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "The perm left my hair feeling like straw.",
+   "ar": "البرمانت ساب شعري زي القش.",
+   "ipa": "/ðə pɜrm lɛft maɪ hɛr ˈfilɪŋ laɪk strɔ/",
+   "pron": "perm فيها /pɜrm/.",
+   "grammar": "leave + مفعول + صفة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "She suggested a trim every eight weeks.",
+   "ar": "نصحتني أقص كل تمانية أسابيع.",
+   "ipa": "/ʃi səˈdʒɛstɪd ə trɪm ˈɛvri eɪt wiks/",
+   "pron": "suggested التشديد على gest.",
+   "grammar": "suggest + اسم.",
+   "usage": "نصيحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I keep my skincare routine simple: cleanser and cream.",
+   "ar": "بروتيني بسيط: غسول وكريم.",
+   "ipa": "/aɪ kip maɪ ˈskɪnkɛr ruˈtin ˈsɪmpəl ˈklɛnzər ənd krim/",
+   "pron": "routine التشديد على tine.",
+   "grammar": "keep + مفعول + صفة.",
+   "usage": "روتين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "The mirror in the salon was unflattering, honestly.",
+   "ar": "المراية في الصالون مكانتش بتريح، بصراحة.",
+   "ipa": "/ðə ˈmɪrər ɪn ðə səˈlɑn wəz ʌnˈflætərɪŋ ˈɑnəstli/",
+   "pron": "unflattering التشديد على flat.",
+   "grammar": "was + صفة.",
+   "usage": "رأي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Could you recommend something for dark circles?",
+   "ar": "ممكن ترشحيلي حاجة للهالات؟",
+   "ipa": "/kʊd ju ˌrɛkəˈmɛnd ˈsʌmθɪŋ fər dɑrk ˈsɜrkəlz/",
+   "pron": "circles فيها /sɜr/.",
+   "grammar": "recommend + اسم.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I've started tying my hair back at night.",
+   "ar": "بدأت أربط شعري بالليل.",
+   "ipa": "/aɪv ˈstɑrtɪd ˈtaɪɪŋ maɪ hɛr bæk ət naɪt/",
+   "pron": "tying فيها /taɪ/.",
+   "grammar": "start + فعل + ing.",
+   "usage": "روتين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "The gel nails lasted nearly three weeks.",
+   "ar": "أظافر الجل قعدت تقريباً تلات أسابيع.",
+   "ipa": "/ðə dʒɛl neɪlz ˈlæstɪd ˈnɪrli θri wiks/",
+   "pron": "lasted فيها /læst/.",
+   "grammar": "past simple.",
+   "usage": "تجربة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I'd like to try a different colour next time.",
+   "ar": "عايزة أجرب لون تاني المرة الجاية.",
+   "ipa": "/aɪd laɪk tə traɪ ə ˈdɪfərənt ˈkʌlər nɛkst taɪm/",
+   "pron": "different فيها /dɪf/.",
+   "grammar": "try + اسم.",
+   "usage": "نية.",
+   "level": "B1"
+  }
+ ]
+}

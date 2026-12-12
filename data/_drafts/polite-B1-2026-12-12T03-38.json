@@ -1,0 +1,407 @@
+{
+ "topic": "polite",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I'm afraid I won't be able to make it on Thursday.",
+   "ar": "للأسف مش هعرف أجي الخميس.",
+   "ipa": "/aɪm əˈfreɪd aɪ woʊnt bi ˈeɪbəl tə meɪk ɪt ɑn ˈθɜrzdeɪ/",
+   "pron": "able فيها /eɪ/.",
+   "grammar": "won't be able to.",
+   "usage": "اعتذار عن موعد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Would it be alright if I joined you later?",
+   "ar": "ينفع ألحقكم بعدين؟",
+   "ipa": "/wʊd ɪt bi ɔlˈraɪt ɪf aɪ dʒɔɪnd ju ˈleɪtər/",
+   "pron": "alright فيها /ɔl/.",
+   "grammar": "Would it be alright if.",
+   "usage": "طلب مؤدب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Could this stay just between the two of us?",
+   "ar": "ينفع تفضل بينّا إحنا الاتنين؟",
+   "ipa": "/kʊd ðɪs steɪ dʒʌst bɪˈtwin ðə tu əv ʌs/",
+   "pron": "stay فيها /steɪ/.",
+   "grammar": "Could this + مصدر.",
+   "usage": "طلب سرية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "Sorry to bother you, but the wi-fi isn't working.",
+   "ar": "آسف أزعجك، بس الواي فاي مش شغال.",
+   "ipa": "/ˈsɑri tə ˈbɑðər ju bʌt ðə ˈwaɪfaɪ ˈɪzənt ˈwɜrkɪŋ/",
+   "pron": "bother فيها /bɑð/.",
+   "grammar": "Sorry to + مصدر.",
+   "usage": "في المكتب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I'm sorry for keeping you waiting.",
+   "ar": "آسف إني خليتك تستنى.",
+   "ipa": "/aɪm ˈsɑri fər ˈkipɪŋ ju ˈweɪtɪŋ/",
+   "pron": "keeping فيها /kip/.",
+   "grammar": "sorry for + فعل + ing.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I didn't mean to interrupt; please go on.",
+   "ar": "مكانش قصدي أقاطعك، كمّل لو سمحت.",
+   "ipa": "/aɪ ˈdɪdənt min tə ˌɪntəˈrʌpt pliz goʊ ɑn/",
+   "pron": "interrupt التشديد على rupt.",
+   "grammar": "mean to + مصدر.",
+   "usage": "في اجتماع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "That's very kind, but I couldn't possibly accept.",
+   "ar": "ده كرم كبير، بس مش ممكن أقبل.",
+   "ipa": "/ðæts ˈvɛri kaɪnd bʌt aɪ ˈkʊdənt ˈpɑsəbli əkˈsɛpt/",
+   "pron": "possibly التشديد على pos.",
+   "grammar": "couldn't possibly.",
+   "usage": "رد مؤدب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "If it's not too much trouble, could you send it again?",
+   "ar": "لو مش هيعطلك، ممكن تبعتها تاني؟",
+   "ipa": "/ɪf ɪts nɑt tu mʌtʃ ˈtrʌbəl kʊd ju sɛnd ɪt əˈgɛn/",
+   "pron": "trouble فيها /trʌb/.",
+   "grammar": "If it's not too much trouble.",
+   "usage": "طلب مؤدب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I'm not sure I follow; could you explain that again?",
+   "ar": "مش متأكد إني فهمت، ممكن تشرح تاني؟",
+   "ipa": "/aɪm nɑt ʃʊr aɪ ˈfɑloʊ kʊd ju ɪkˈspleɪn ðæt əˈgɛn/",
+   "pron": "follow فيها /fɑl/.",
+   "grammar": "I'm not sure I follow.",
+   "usage": "في نقاش.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Would you mind giving me a hand with these boxes?",
+   "ar": "تزعل لو تساعدني في الكراتين دي؟",
+   "ipa": "/wʊd ju maɪnd ˈgɪvɪŋ mi ə hænd wɪð ðiz ˈbɑksɪz/",
+   "pron": "boxes فيها /bɑks/.",
+   "grammar": "Would you mind + فعل + ing.",
+   "usage": "طلب مساعدة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "That's a bit personal, to be honest.",
+   "ar": "ده سؤال شخصي شوية، بصراحة.",
+   "ipa": "/ðæts ə bɪt ˈpɜrsənəl tə bi ˈɑnəst/",
+   "pron": "personal التشديد على per.",
+   "grammar": "a bit + صفة.",
+   "usage": "رفض مؤدب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Thank you for being so patient with us.",
+   "ar": "شكراً على صبرك معانا.",
+   "ipa": "/θæŋk ju fər ˈbiɪŋ soʊ ˈpeɪʃənt wɪð ʌs/",
+   "pron": "patient فيها /peɪ/.",
+   "grammar": "thank for + فعل + ing.",
+   "usage": "شكر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "Excuse me, is anyone using this chair?",
+   "ar": "لو سمحت، في حد مستخدم الكرسي ده؟",
+   "ipa": "/ɪkˈskyuz mi ɪz ˈɛniwʌn ˈyuzɪŋ ðɪs tʃɛr/",
+   "pron": "excuse فيها /skyuz/.",
+   "grammar": "Is anyone + فعل + ing.",
+   "usage": "في مكان عام.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I'm sorry, I didn't quite catch that.",
+   "ar": "آسف، مسمعتش كويس.",
+   "ipa": "/aɪm ˈsɑri aɪ ˈdɪdənt kwaɪt kætʃ ðæt/",
+   "pron": "quite فيها /kwaɪt/.",
+   "grammar": "didn't quite + مصدر.",
+   "usage": "في المكالمة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "May I borrow your pen for a moment?",
+   "ar": "ممكن أستلف القلم بتاعك لحظة؟",
+   "ipa": "/meɪ aɪ ˈbɑroʊ jər pɛn fər ə ˈmoʊmənt/",
+   "pron": "borrow التشديد على bo.",
+   "grammar": "May I + مصدر.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "Would it bother you if I opened the window?",
+   "ar": "هيضايقك لو فتحت الشباك؟",
+   "ipa": "/wʊd ɪt ˈbɑðər ju ɪf aɪ ˈoʊpənd ðə ˈwɪndoʊ/",
+   "pron": "bother فيها /bɑð/.",
+   "grammar": "Would it bother you if.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I'd appreciate a little notice next time.",
+   "ar": "أكون شاكر لو قلتلي قبلها المرة الجاية.",
+   "ipa": "/aɪd əˈpriʃieɪt ə ˈlɪtəl ˈnoʊtɪs nɛkst taɪm/",
+   "pron": "notice فيها /noʊ/.",
+   "grammar": "I'd appreciate + اسم.",
+   "usage": "طلب هادي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I'm afraid that's not quite what I meant.",
+   "ar": "للأسف ده مش بالظبط اللي قصدته.",
+   "ipa": "/aɪm əˈfreɪd ðæts nɑt kwaɪt wʌt aɪ mɛnt/",
+   "pron": "meant فيها /mɛnt/.",
+   "grammar": "not quite what.",
+   "usage": "توضيح.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "Would it be possible to move our meeting to Monday?",
+   "ar": "ينفع نأجل اجتماعنا للحد؟",
+   "ipa": "/wʊd ɪt bi ˈpɑsəbəl tə muv aʊər ˈmitɪŋ tə ˈmʌndeɪ/",
+   "pron": "meeting التشديد على mee.",
+   "grammar": "Would it be possible to.",
+   "usage": "في الشغل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "There's no need to make a fuss, really.",
+   "ar": "مفيش داعي تعملوا دوشة، بجد.",
+   "ipa": "/ðɛrz noʊ nid tə meɪk ə fʌs ˈrɪli/",
+   "pron": "fuss فيها /fʌs/.",
+   "grammar": "There's no need to.",
+   "usage": "تواضع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I must apologise for my colleague's tone.",
+   "ar": "لازم أعتذر عن نبرة زميلي.",
+   "ipa": "/aɪ mʌst əˈpɑləˌdʒaɪz fər maɪ ˈkɑligz toʊn/",
+   "pron": "colleague فيها /kɑlig/.",
+   "grammar": "apologise for + اسم.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "Could I ask you a personal question?",
+   "ar": "ممكن أسألك سؤال شخصي؟",
+   "ipa": "/kʊd aɪ æsk ju ə ˈpɜrsənəl ˈkwɛstʃən/",
+   "pron": "personal التشديد على per.",
+   "grammar": "Could I ask.",
+   "usage": "طلب مؤدب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I hope you'll forgive me for being late.",
+   "ar": "أتمنى تسامحني إني اتأخرت.",
+   "ipa": "/aɪ hoʊp jul fərˈgɪv mi fər ˈbiɪŋ leɪt/",
+   "pron": "forgive فيها /gɪv/.",
+   "grammar": "forgive for + فعل + ing.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Thank you for taking the time to explain.",
+   "ar": "شكراً إنك خدت وقت تشرحلي.",
+   "ipa": "/θæŋk ju fər ˈteɪkɪŋ ðə taɪm tə ɪkˈspleɪn/",
+   "pron": "explain التشديد على plain.",
+   "grammar": "thank for + فعل + ing.",
+   "usage": "شكر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I'd be happy to help if you need anything.",
+   "ar": "يسعدني أساعد لو احتجت أي حاجة.",
+   "ipa": "/aɪd bi ˈhæpi tə hɛlp ɪf ju nid ˈɛniθɪŋ/",
+   "pron": "anything فيها /ɛn/.",
+   "grammar": "if + جملة.",
+   "usage": "عرض مساعدة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Sorry, I was in the middle of something.",
+   "ar": "آسف، كنت مشغول في حاجة.",
+   "ipa": "/ˈsɑri aɪ wəz ɪn ðə ˈmɪdəl əv ˈsʌmθɪŋ/",
+   "pron": "middle فيها /mɪd/.",
+   "grammar": "in the middle of.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "Would you care for a cup of tea?",
+   "ar": "تحب كوباية شاي؟",
+   "ipa": "/wʊd ju kɛr fər ə kʌp əv ti/",
+   "pron": "care فيها /kɛr/.",
+   "grammar": "Would you care for.",
+   "usage": "عرض ضيافة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I'm afraid I have to disagree there.",
+   "ar": "للأسف لازم أختلف معاك في النقطة دي.",
+   "ipa": "/aɪm əˈfreɪd aɪ hæv tə ˌdɪsəˈgri ðɛr/",
+   "pron": "disagree التشديد على gree.",
+   "grammar": "have to + مصدر.",
+   "usage": "في نقاش.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "Good point, I hadn't considered that.",
+   "ar": "نقطة كويسة، مكانش في بالي.",
+   "ipa": "/gʊd pɔɪnt aɪ ˈhædənt kənˈsɪdərd ðæt/",
+   "pron": "considered التشديد على si.",
+   "grammar": "past perfect منفي.",
+   "usage": "في نقاش.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "Would you mind helping me with one thing?",
+   "ar": "تزعل لو تساعدني في حاجة واحدة؟",
+   "ipa": "/wʊd ju maɪnd ˈhɛlpɪŋ mi wɪð wʌn θɪŋ/",
+   "pron": "helping فيها /hɛlp/.",
+   "grammar": "Would you mind + فعل + ing.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I didn't want to interrupt your meal.",
+   "ar": "مكانش قصدي أقاطع أكلكم.",
+   "ipa": "/aɪ ˈdɪdənt wɑnt tə ˌɪntəˈrʌpt jər mil/",
+   "pron": "meal فيها /mil/.",
+   "grammar": "want to + مصدر.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Please make yourself at home.",
+   "ar": "اتفضل خد راحتك.",
+   "ipa": "/pliz meɪk jərˈsɛlf ət hoʊm/",
+   "pron": "yourself التشديد على self.",
+   "grammar": "make yourself at home.",
+   "usage": "ضيافة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "I'd like to thank everyone for coming at short notice.",
+   "ar": "عايز أشكر كل واحد جه على الماشي كده.",
+   "ipa": "/aɪd laɪk tə θæŋk ˈɛvriwʌn fər ˈkʌmɪŋ ət ʃɔrt ˈnoʊtɪs/",
+   "pron": "notice فيها /noʊ/.",
+   "grammar": "thank for + فعل + ing.",
+   "usage": "افتتاح اجتماع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "Sorry, that was my fault entirely.",
+   "ar": "آسف، الغلطة غلطتي أنا خالص.",
+   "ipa": "/ˈsɑri ðæt wəz maɪ fɔlt ɪnˈtaɪərli/",
+   "pron": "fault فيها l صامتة.",
+   "grammar": "was + اسم.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "Would it be rude to leave early?",
+   "ar": "يبقى قلة أدب لو مشيت بدري؟",
+   "ipa": "/wʊd ɪt bi rud tə liv ˈɜrli/",
+   "pron": "rude فيها /rud/.",
+   "grammar": "Would it be + صفة.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I'm afraid the answer is no, but thank you for asking.",
+   "ar": "للأسف الإجابة لأ، بس شكراً إنك سألت.",
+   "ipa": "/aɪm əˈfreɪd ði ˈænsər ɪz noʊ bʌt θæŋk ju fər ˈæskɪŋ/",
+   "pron": "answer فيها /æn/.",
+   "grammar": "but + شكر.",
+   "usage": "رفض مؤدب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "Let me know if I'm talking too much.",
+   "ar": "قوليلي لو بتكلم كتير.",
+   "ipa": "/lɛt mi noʊ ɪf aɪm ˈtɔkɪŋ tu mʌtʃ/",
+   "pron": "talking فيها /tɔk/.",
+   "grammar": "Let me know if.",
+   "usage": "لباقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I'd rather you didn't mention it to anyone.",
+   "ar": "أفضل إنك متقولش لحد.",
+   "ipa": "/aɪd ˈræðər ju ˈdɪdənt ˈmɛnʃən ɪt tə ˈɛniwʌn/",
+   "pron": "mention فيها /mɛn/.",
+   "grammar": "I'd rather + past simple.",
+   "usage": "طلب سرية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "Thank you for your understanding; I know it was short notice.",
+   "ar": "شكراً على تفهمك، أنا عارف إنها كانت على الماشي.",
+   "ipa": "/θæŋk ju fər jər ˌʌndərˈstændɪŋ aɪ noʊ ɪt wəz ʃɔrt ˈnoʊtɪs/",
+   "pron": "understanding التشديد على stand.",
+   "grammar": "thank for + اسم.",
+   "usage": "شكر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "It was lovely to see you again after so long.",
+   "ar": "كان جميل أشوفك تاني بعد غيبة طويلة.",
+   "ipa": "/ɪt wəz ˈlʌvli tə si ju əˈgɛn ˈæftər soʊ lɔŋ/",
+   "pron": "lovely فيها /lʌv/.",
+   "grammar": "It was + صفة + to.",
+   "usage": "تحية ودية.",
+   "level": "B1"
+  }
+ ]
+}

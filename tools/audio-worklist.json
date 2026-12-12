@@ -2730,6 +2730,206 @@
   "text": "Thank you for your patience and understanding."
  },
  {
+  "id": "polite-191",
+  "topic": "polite",
+  "text": "I'm afraid I won't be able to make it on Thursday."
+ },
+ {
+  "id": "polite-192",
+  "topic": "polite",
+  "text": "Would it be alright if I joined you later?"
+ },
+ {
+  "id": "polite-193",
+  "topic": "polite",
+  "text": "Could this stay just between the two of us?"
+ },
+ {
+  "id": "polite-194",
+  "topic": "polite",
+  "text": "Sorry to bother you, but the wi-fi isn't working."
+ },
+ {
+  "id": "polite-195",
+  "topic": "polite",
+  "text": "I'm sorry for keeping you waiting."
+ },
+ {
+  "id": "polite-196",
+  "topic": "polite",
+  "text": "I didn't mean to interrupt; please go on."
+ },
+ {
+  "id": "polite-197",
+  "topic": "polite",
+  "text": "That's very kind, but I couldn't possibly accept."
+ },
+ {
+  "id": "polite-198",
+  "topic": "polite",
+  "text": "If it's not too much trouble, could you send it again?"
+ },
+ {
+  "id": "polite-199",
+  "topic": "polite",
+  "text": "I'm not sure I follow; could you explain that again?"
+ },
+ {
+  "id": "polite-200",
+  "topic": "polite",
+  "text": "Would you mind giving me a hand with these boxes?"
+ },
+ {
+  "id": "polite-201",
+  "topic": "polite",
+  "text": "That's a bit personal, to be honest."
+ },
+ {
+  "id": "polite-202",
+  "topic": "polite",
+  "text": "Thank you for being so patient with us."
+ },
+ {
+  "id": "polite-203",
+  "topic": "polite",
+  "text": "Excuse me, is anyone using this chair?"
+ },
+ {
+  "id": "polite-204",
+  "topic": "polite",
+  "text": "I'm sorry, I didn't quite catch that."
+ },
+ {
+  "id": "polite-205",
+  "topic": "polite",
+  "text": "May I borrow your pen for a moment?"
+ },
+ {
+  "id": "polite-206",
+  "topic": "polite",
+  "text": "Would it bother you if I opened the window?"
+ },
+ {
+  "id": "polite-207",
+  "topic": "polite",
+  "text": "I'd appreciate a little notice next time."
+ },
+ {
+  "id": "polite-208",
+  "topic": "polite",
+  "text": "I'm afraid that's not quite what I meant."
+ },
+ {
+  "id": "polite-209",
+  "topic": "polite",
+  "text": "Would it be possible to move our meeting to Monday?"
+ },
+ {
+  "id": "polite-210",
+  "topic": "polite",
+  "text": "There's no need to make a fuss, really."
+ },
+ {
+  "id": "polite-211",
+  "topic": "polite",
+  "text": "I must apologise for my colleague's tone."
+ },
+ {
+  "id": "polite-212",
+  "topic": "polite",
+  "text": "Could I ask you a personal question?"
+ },
+ {
+  "id": "polite-213",
+  "topic": "polite",
+  "text": "I hope you'll forgive me for being late."
+ },
+ {
+  "id": "polite-214",
+  "topic": "polite",
+  "text": "Thank you for taking the time to explain."
+ },
+ {
+  "id": "polite-215",
+  "topic": "polite",
+  "text": "I'd be happy to help if you need anything."
+ },
+ {
+  "id": "polite-216",
+  "topic": "polite",
+  "text": "Sorry, I was in the middle of something."
+ },
+ {
+  "id": "polite-217",
+  "topic": "polite",
+  "text": "Would you care for a cup of tea?"
+ },
+ {
+  "id": "polite-218",
+  "topic": "polite",
+  "text": "I'm afraid I have to disagree there."
+ },
+ {
+  "id": "polite-219",
+  "topic": "polite",
+  "text": "Good point, I hadn't considered that."
+ },
+ {
+  "id": "polite-220",
+  "topic": "polite",
+  "text": "Would you mind helping me with one thing?"
+ },
+ {
+  "id": "polite-221",
+  "topic": "polite",
+  "text": "I didn't want to interrupt your meal."
+ },
+ {
+  "id": "polite-222",
+  "topic": "polite",
+  "text": "Please make yourself at home."
+ },
+ {
+  "id": "polite-223",
+  "topic": "polite",
+  "text": "I'd like to thank everyone for coming at short notice."
+ },
+ {
+  "id": "polite-224",
+  "topic": "polite",
+  "text": "Sorry, that was my fault entirely."
+ },
+ {
+  "id": "polite-225",
+  "topic": "polite",
+  "text": "Would it be rude to leave early?"
+ },
+ {
+  "id": "polite-226",
+  "topic": "polite",
+  "text": "I'm afraid the answer is no, but thank you for asking."
+ },
+ {
+  "id": "polite-227",
+  "topic": "polite",
+  "text": "Let me know if I'm talking too much."
+ },
+ {
+  "id": "polite-228",
+  "topic": "polite",
+  "text": "I'd rather you didn't mention it to anyone."
+ },
+ {
+  "id": "polite-229",
+  "topic": "polite",
+  "text": "Thank you for your understanding; I know it was short notice."
+ },
+ {
+  "id": "polite-230",
+  "topic": "polite",
+  "text": "It was lovely to see you again after so long."
+ },
+ {
   "id": "travel-001",
   "topic": "travel",
   "text": "Where is the check-in counter for EgyptAir?"
@@ -22385,6 +22585,206 @@
   "text": "Whatever the result, we'll be back next week."
  },
  {
+  "id": "sports-201",
+  "topic": "sports",
+  "text": "I've signed up for a ten-kilometre run in May."
+ },
+ {
+  "id": "sports-202",
+  "topic": "sports",
+  "text": "Our goalkeeper saved two penalties on Sunday."
+ },
+ {
+  "id": "sports-203",
+  "topic": "sports",
+  "text": "I can only manage twenty press-ups in a row."
+ },
+ {
+  "id": "sports-204",
+  "topic": "sports",
+  "text": "The gym is packed right after work."
+ },
+ {
+  "id": "sports-205",
+  "topic": "sports",
+  "text": "She beat me at table tennis three games to one."
+ },
+ {
+  "id": "sports-206",
+  "topic": "sports",
+  "text": "I'm still learning how to swim properly."
+ },
+ {
+  "id": "sports-207",
+  "topic": "sports",
+  "text": "He sprained his wrist playing basketball."
+ },
+ {
+  "id": "sports-208",
+  "topic": "sports",
+  "text": "We train on Tuesdays and Thursdays."
+ },
+ {
+  "id": "sports-209",
+  "topic": "sports",
+  "text": "The match finished two-all after extra time."
+ },
+ {
+  "id": "sports-210",
+  "topic": "sports",
+  "text": "I've stopped eating before training."
+ },
+ {
+  "id": "sports-211",
+  "topic": "sports",
+  "text": "My coach says I need to work on my serve."
+ },
+ {
+  "id": "sports-212",
+  "topic": "sports",
+  "text": "They've won every home game this season."
+ },
+ {
+  "id": "sports-213",
+  "topic": "sports",
+  "text": "I couldn't finish the last kilometre."
+ },
+ {
+  "id": "sports-214",
+  "topic": "sports",
+  "text": "Do you play any sports at the weekend?"
+ },
+ {
+  "id": "sports-215",
+  "topic": "sports",
+  "text": "I've been doing yoga to help my back."
+ },
+ {
+  "id": "sports-216",
+  "topic": "sports",
+  "text": "The referee added five minutes of stoppage time."
+ },
+ {
+  "id": "sports-217",
+  "topic": "sports",
+  "text": "Our team needs a new left winger."
+ },
+ {
+  "id": "sports-218",
+  "topic": "sports",
+  "text": "I always stretch for ten minutes before running."
+ },
+ {
+  "id": "sports-219",
+  "topic": "sports",
+  "text": "He was disqualified for a false start."
+ },
+ {
+  "id": "sports-220",
+  "topic": "sports",
+  "text": "The pool is closed for cleaning this week."
+ },
+ {
+  "id": "sports-221",
+  "topic": "sports",
+  "text": "I'd like to improve my stamina before summer."
+ },
+ {
+  "id": "sports-222",
+  "topic": "sports",
+  "text": "She trains with a personal coach twice a week."
+ },
+ {
+  "id": "sports-223",
+  "topic": "sports",
+  "text": "We lost because we made too many mistakes."
+ },
+ {
+  "id": "sports-224",
+  "topic": "sports",
+  "text": "I've never been good at catching."
+ },
+ {
+  "id": "sports-225",
+  "topic": "sports",
+  "text": "The cycling race goes through the desert."
+ },
+ {
+  "id": "sports-226",
+  "topic": "sports",
+  "text": "How many lengths did you swim?"
+ },
+ {
+  "id": "sports-227",
+  "topic": "sports",
+  "text": "He scored in the last minute of the game."
+ },
+ {
+  "id": "sports-228",
+  "topic": "sports",
+  "text": "I need new running shoes; mine are worn out."
+ },
+ {
+  "id": "sports-229",
+  "topic": "sports",
+  "text": "We play five-a-side on a concrete pitch."
+ },
+ {
+  "id": "sports-230",
+  "topic": "sports",
+  "text": "The team celebrated with a meal after the final."
+ },
+ {
+  "id": "sports-231",
+  "topic": "sports",
+  "text": "I get out of breath climbing the stairs."
+ },
+ {
+  "id": "sports-232",
+  "topic": "sports",
+  "text": "Do you follow the local league?"
+ },
+ {
+  "id": "sports-233",
+  "topic": "sports",
+  "text": "She holds the record for the fastest sprint."
+ },
+ {
+  "id": "sports-234",
+  "topic": "sports",
+  "text": "I've put my name down for the tournament."
+ },
+ {
+  "id": "sports-235",
+  "topic": "sports",
+  "text": "It's not about winning; it's about finishing."
+ },
+ {
+  "id": "sports-236",
+  "topic": "sports",
+  "text": "The coach made us run laps for an hour."
+ },
+ {
+  "id": "sports-237",
+  "topic": "sports",
+  "text": "I pulled a muscle in my calf last week."
+ },
+ {
+  "id": "sports-238",
+  "topic": "sports",
+  "text": "We're playing away on Saturday."
+ },
+ {
+  "id": "sports-239",
+  "topic": "sports",
+  "text": "He's been benched for three games now."
+ },
+ {
+  "id": "sports-240",
+  "topic": "sports",
+  "text": "I'd rather cycle than drive to work."
+ },
+ {
   "id": "technology-001",
   "topic": "technology",
   "text": "My phone battery dies very fast."
@@ -25378,6 +25778,206 @@
   "id": "beauty-199",
   "topic": "beauty",
   "text": "Don't overdo the highlighter; a little goes a long way."
+ },
+ {
+  "id": "beauty-200",
+  "topic": "beauty",
+  "text": "I've booked a haircut for Thursday at six."
+ },
+ {
+  "id": "beauty-201",
+  "topic": "beauty",
+  "text": "My skin gets dry in winter, so I use a heavier cream."
+ },
+ {
+  "id": "beauty-202",
+  "topic": "beauty",
+  "text": "She asked for layers but got a blunt cut."
+ },
+ {
+  "id": "beauty-203",
+  "topic": "beauty",
+  "text": "I only wear makeup on special occasions."
+ },
+ {
+  "id": "beauty-204",
+  "topic": "beauty",
+  "text": "The salon charges extra for long hair."
+ },
+ {
+  "id": "beauty-205",
+  "topic": "beauty",
+  "text": "I've been trying to grow my hair out for a year."
+ },
+ {
+  "id": "beauty-206",
+  "topic": "beauty",
+  "text": "This shampoo makes my scalp itch."
+ },
+ {
+  "id": "beauty-207",
+  "topic": "beauty",
+  "text": "He does a great fade but takes ages."
+ },
+ {
+  "id": "beauty-208",
+  "topic": "beauty",
+  "text": "I'd like my eyebrows tidied, nothing drastic."
+ },
+ {
+  "id": "beauty-209",
+  "topic": "beauty",
+  "text": "My nails keep breaking because of the washing-up."
+ },
+ {
+  "id": "beauty-210",
+  "topic": "beauty",
+  "text": "She matched my foundation in daylight, which helped."
+ },
+ {
+  "id": "beauty-211",
+  "topic": "beauty",
+  "text": "I've stopped using that brand since it changed formula."
+ },
+ {
+  "id": "beauty-212",
+  "topic": "beauty",
+  "text": "Do you have this lipstick in a deeper red?"
+ },
+ {
+  "id": "beauty-213",
+  "topic": "beauty",
+  "text": "The treatment took an hour and a half."
+ },
+ {
+  "id": "beauty-214",
+  "topic": "beauty",
+  "text": "I'm allergic to most perfumes."
+ },
+ {
+  "id": "beauty-215",
+  "topic": "beauty",
+  "text": "A hairdryer on the cool setting works better for me."
+ },
+ {
+  "id": "beauty-216",
+  "topic": "beauty",
+  "text": "They recommended a serum for the ends."
+ },
+ {
+  "id": "beauty-217",
+  "topic": "beauty",
+  "text": "I cut my own fringe once, and regretted it."
+ },
+ {
+  "id": "beauty-218",
+  "topic": "beauty",
+  "text": "The colour faded after two washes."
+ },
+ {
+  "id": "beauty-219",
+  "topic": "beauty",
+  "text": "I'd rather pay more for something that lasts."
+ },
+ {
+  "id": "beauty-220",
+  "topic": "beauty",
+  "text": "She does my mother's hair every month."
+ },
+ {
+  "id": "beauty-221",
+  "topic": "beauty",
+  "text": "My skin looks better since I started drinking more water."
+ },
+ {
+  "id": "beauty-222",
+  "topic": "beauty",
+  "text": "Just tidy the ends; keep the length."
+ },
+ {
+  "id": "beauty-223",
+  "topic": "beauty",
+  "text": "The wax was too hot and left my skin red."
+ },
+ {
+  "id": "beauty-224",
+  "topic": "beauty",
+  "text": "I've been using sun cream every morning."
+ },
+ {
+  "id": "beauty-225",
+  "topic": "beauty",
+  "text": "The salon was spotless and the staff were kind."
+ },
+ {
+  "id": "beauty-226",
+  "topic": "beauty",
+  "text": "I want something easy to style in the morning."
+ },
+ {
+  "id": "beauty-227",
+  "topic": "beauty",
+  "text": "Do you do threading as well as waxing?"
+ },
+ {
+  "id": "beauty-228",
+  "topic": "beauty",
+  "text": "I've never had a facial before."
+ },
+ {
+  "id": "beauty-229",
+  "topic": "beauty",
+  "text": "My sister borrowed my straighteners and lost them."
+ },
+ {
+  "id": "beauty-230",
+  "topic": "beauty",
+  "text": "This concealer is the wrong shade for me."
+ },
+ {
+  "id": "beauty-231",
+  "topic": "beauty",
+  "text": "I prefer a natural look to heavy makeup."
+ },
+ {
+  "id": "beauty-232",
+  "topic": "beauty",
+  "text": "The perm left my hair feeling like straw."
+ },
+ {
+  "id": "beauty-233",
+  "topic": "beauty",
+  "text": "She suggested a trim every eight weeks."
+ },
+ {
+  "id": "beauty-234",
+  "topic": "beauty",
+  "text": "I keep my skincare routine simple: cleanser and cream."
+ },
+ {
+  "id": "beauty-235",
+  "topic": "beauty",
+  "text": "The mirror in the salon was unflattering, honestly."
+ },
+ {
+  "id": "beauty-236",
+  "topic": "beauty",
+  "text": "Could you recommend something for dark circles?"
+ },
+ {
+  "id": "beauty-237",
+  "topic": "beauty",
+  "text": "I've started tying my hair back at night."
+ },
+ {
+  "id": "beauty-238",
+  "topic": "beauty",
+  "text": "The gel nails lasted nearly three weeks."
+ },
+ {
+  "id": "beauty-239",
+  "topic": "beauty",
+  "text": "I'd like to try a different colour next time."
  },
  {
   "id": "banking-001",

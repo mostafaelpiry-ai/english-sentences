@@ -1,0 +1,407 @@
+{
+ "topic": "sports",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I've signed up for a ten-kilometre run in May.",
+   "ar": "سجلت في جري عشرة كيلو في مايو.",
+   "ipa": "/aɪv saɪnd ʌp fər ə tɛn kɪˈlɑmətər rʌn ɪn meɪ/",
+   "pron": "kilometre التشديد على lo.",
+   "grammar": "sign up for + اسم.",
+   "usage": "تحضير لسباق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "Our goalkeeper saved two penalties on Sunday.",
+   "ar": "حارسنا صد ضربتي جزاء الحد.",
+   "ipa": "/aʊər ˈgoʊlˌkipər seɪvd tu ˈpɛnəltiz ɑn ˈsʌndeɪ/",
+   "pron": "saved فيها /seɪvd/.",
+   "grammar": "past simple.",
+   "usage": "حكاية ماتش.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I can only manage twenty press-ups in a row.",
+   "ar": "بعمل عشرين ضغط على بعض بالعافية.",
+   "ipa": "/aɪ kæn ˈoʊnli ˈmænɪdʒ ˈtwɛnti ˈprɛs ʌps ɪn ə roʊ/",
+   "pron": "manage فيها /mæn/.",
+   "grammar": "manage + عدد.",
+   "usage": "في الجيم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "The gym is packed right after work.",
+   "ar": "الجيم بيبقى مليان بعد الشغل على طول.",
+   "ipa": "/ðə dʒɪm ɪz pækt raɪt ˈæftər wɜrk/",
+   "pron": "packed فيها /pækt/.",
+   "grammar": "be + صفة.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "She beat me at table tennis three games to one.",
+   "ar": "غلبتني في تنس الطاولة تلات أشواط مقابل واحد.",
+   "ipa": "/ʃi bit mi ət ˈteɪbəl ˈtɛnɪs θri geɪmz tə wʌn/",
+   "pron": "beat فيها /bit/.",
+   "grammar": "beat someone at.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "I'm still learning how to swim properly.",
+   "ar": "لسه بتعلم أعوم صح.",
+   "ipa": "/aɪm stɪl ˈlɜrnɪŋ haʊ tə swɪm ˈprɑpərli/",
+   "pron": "learning فيها /lɜrn/.",
+   "grammar": "learn how to.",
+   "usage": "تعلّم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "He sprained his wrist playing basketball.",
+   "ar": "لوى رسغه وهو بيلعب باسكت.",
+   "ipa": "/hi spreɪnd hɪz rɪst ˈpleɪɪŋ ˈbæskɪtbɔl/",
+   "pron": "sprained فيها /spreɪnd/.",
+   "grammar": "past simple.",
+   "usage": "إصابة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "We train on Tuesdays and Thursdays.",
+   "ar": "بنتدرب التلات والخميس.",
+   "ipa": "/wi treɪn ɑn ˈtuzdeɪz ənd ˈθɜrzdeɪz/",
+   "pron": "Thursdays فيها /θɜrz/.",
+   "grammar": "present simple.",
+   "usage": "روتين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "The match finished two-all after extra time.",
+   "ar": "الماتش خلص اتنين مقابل اتنين بعد الوقت الإضافي.",
+   "ipa": "/ðə mætʃ ˈfɪnɪʃt tu ɔl ˈæftər ˈɛkstrə taɪm/",
+   "pron": "finished فيها /fɪn/.",
+   "grammar": "past simple.",
+   "usage": "ماتش.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "I've stopped eating before training.",
+   "ar": "بطّلت آكل قبل التمرين.",
+   "ipa": "/aɪv stɑpt ˈitɪŋ bɪˈfɔr ˈtreɪnɪŋ/",
+   "pron": "stopped فيها /stɑpt/.",
+   "grammar": "stop + فعل + ing.",
+   "usage": "عادات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "My coach says I need to work on my serve.",
+   "ar": "المدرب بيقولي لازم أشتغل على الإرسال بتاعي.",
+   "ipa": "/maɪ koʊtʃ sɛz aɪ nid tə wɜrk ɑn maɪ sɜrv/",
+   "pron": "serve فيها /sɜrv/.",
+   "grammar": "says + جملة.",
+   "usage": "تنس.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "They've won every home game this season.",
+   "ar": "كسبوا كل ماتش في ملعبهم الموسم ده.",
+   "ipa": "/ðeɪv wʌn ˈɛvri hoʊm geɪm ðɪs ˈsizən/",
+   "pron": "won فيها /wʌn/.",
+   "grammar": "present perfect.",
+   "usage": "تحليل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I couldn't finish the last kilometre.",
+   "ar": "مقدرتش أكمل آخر كيلو.",
+   "ipa": "/aɪ ˈkʊdənt ˈfɪnɪʃ ðə læst kɪˈlɑmətər/",
+   "pron": "finish فيها /fɪn/.",
+   "grammar": "couldn't + مصدر.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Do you play any sports at the weekend?",
+   "ar": "بتلعب أي رياضة في الويك إند؟",
+   "ipa": "/du ju pleɪ ˈɛni spɔrts ət ðə ˈwikɛnd/",
+   "pron": "sports فيها /spɔrts/.",
+   "grammar": "Do you play.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I've been doing yoga to help my back.",
+   "ar": "بعمل يوجا عشان ضهري.",
+   "ipa": "/aɪv bɪn ˈduɪŋ ˈyoʊgə tə hɛlp maɪ bæk/",
+   "pron": "yoga فيها /yoʊ/.",
+   "grammar": "present perfect continuous.",
+   "usage": "عادات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "The referee added five minutes of stoppage time.",
+   "ar": "الحكم زوّد خمس دقايق وقت بدل ضايع.",
+   "ipa": "/ðə ˌrɛfəˈri ˈædɪd faɪv ˈmɪnɪts əv ˈstɑpɪdʒ taɪm/",
+   "pron": "added فيها /æd/.",
+   "grammar": "past simple.",
+   "usage": "ماتش.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "Our team needs a new left winger.",
+   "ar": "فريقنا محتاج جناح شمال جديد.",
+   "ipa": "/aʊər tim nidz ə nu lɛft ˈwɪŋər/",
+   "pron": "winger فيها /wɪŋ/.",
+   "grammar": "need + اسم.",
+   "usage": "كورة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I always stretch for ten minutes before running.",
+   "ar": "بتمطى عشر دقايق قبل الجري على طول.",
+   "ipa": "/aɪ ˈɔlweɪz strɛtʃ fər tɛn ˈmɪnɪts bɪˈfɔr ˈrʌnɪŋ/",
+   "pron": "stretch فيها /strɛtʃ/.",
+   "grammar": "before + فعل + ing.",
+   "usage": "قبل التمرين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "He was disqualified for a false start.",
+   "ar": "اتستبعد عشان بداية غلط.",
+   "ipa": "/hi wəz dɪsˈkwɑləˌfaɪd fər ə fɔls stɑrt/",
+   "pron": "disqualified التشديد على qual.",
+   "grammar": "be + past participle.",
+   "usage": "سباق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "The pool is closed for cleaning this week.",
+   "ar": "البيسين مقفول للنضافة الأسبوع ده.",
+   "ipa": "/ðə pul ɪz kloʊzd fər ˈklinɪŋ ðɪs wik/",
+   "pron": "cleaning فيها /klin/.",
+   "grammar": "be closed for.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I'd like to improve my stamina before summer.",
+   "ar": "عايز أحسن تحملي قبل الصيف.",
+   "ipa": "/aɪd laɪk tə ɪmˈpruv maɪ ˈstæmənə bɪˈfɔr ˈsʌmər/",
+   "pron": "stamina التشديد على sta.",
+   "grammar": "improve + اسم.",
+   "usage": "هدف.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "She trains with a personal coach twice a week.",
+   "ar": "بتتدرب مع مدرب شخصي مرتين في الأسبوع.",
+   "ipa": "/ʃi treɪnz wɪð ə ˈpɜrsənəl koʊtʃ twaɪs ə wik/",
+   "pron": "coach فيها /koʊtʃ/.",
+   "grammar": "present simple.",
+   "usage": "روتين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "We lost because we made too many mistakes.",
+   "ar": "خسرنا لأننا عملنا أخطاء كتير.",
+   "ipa": "/wi lɔst bɪˈkɔz wi meɪd tu mɛni mɪˈsteɪks/",
+   "pron": "lost فيها /lɔst/.",
+   "grammar": "because + جملة.",
+   "usage": "تحليل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I've never been good at catching.",
+   "ar": "عمري ما كنت شاطر في المسك.",
+   "ipa": "/aɪv ˈnɛvər bɪn gʊd ət ˈkætʃɪŋ/",
+   "pron": "catching فيها /kætʃ/.",
+   "grammar": "good at + فعل + ing.",
+   "usage": "كلام شخصي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "The cycling race goes through the desert.",
+   "ar": "سباق العجل بيمشي من وسط الصحرا.",
+   "ipa": "/ðə ˈsaɪklɪŋ reɪs goʊz θru ðə ˈdɛzərt/",
+   "pron": "desert التشديد على de.",
+   "grammar": "present simple.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "How many lengths did you swim?",
+   "ar": "عومت كام طول؟",
+   "ipa": "/haʊ mɛni lɛŋθs dɪd ju swɪm/",
+   "pron": "lengths فيها /lɛŋθ/.",
+   "grammar": "How many + did.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "He scored in the last minute of the game.",
+   "ar": "جاب جون في آخر دقيقة من الماتش.",
+   "ipa": "/hi skɔrd ɪn ðə læst ˈmɪnɪt əv ðə geɪm/",
+   "pron": "scored فيها /skɔrd/.",
+   "grammar": "past simple.",
+   "usage": "ماتش.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I need new running shoes; mine are worn out.",
+   "ar": "محتاج جزمة جري جديدة، بتاعتي بليت.",
+   "ipa": "/aɪ nid nu ˈrʌnɪŋ ʃuz maɪn ɑr wɔrn aʊt/",
+   "pron": "worn فيها /wɔrn/.",
+   "grammar": "worn out.",
+   "usage": "شراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "We play five-a-side on a concrete pitch.",
+   "ar": "بنلعب خماسي على ملعب أسمنت.",
+   "ipa": "/wi pleɪ faɪv ə saɪd ɑn ə ˈkɑnkrit pɪtʃ/",
+   "pron": "concrete التشديد على con.",
+   "grammar": "play on + مكان.",
+   "usage": "كورة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "The team celebrated with a meal after the final.",
+   "ar": "الفريق احتفل بأكلة بعد النهائي.",
+   "ipa": "/ðə tim ˈsɛləˌbreɪtɪd wɪð ə mil ˈæftər ðə ˈfaɪnəl/",
+   "pron": "celebrated التشديد على cel.",
+   "grammar": "celebrate with.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I get out of breath climbing the stairs.",
+   "ar": "بتنهج وأنا بطلع السلم.",
+   "ipa": "/aɪ gɛt aʊt əv brɛθ ˈklaɪmɪŋ ðə stɛrz/",
+   "pron": "breath فيها /brɛθ/.",
+   "grammar": "get out of breath.",
+   "usage": "كلام شخصي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "Do you follow the local league?",
+   "ar": "بتتابع الدوري المحلي؟",
+   "ipa": "/du ju ˈfɑloʊ ðə ˈloʊkəl lig/",
+   "pron": "league فيها /lig/.",
+   "grammar": "Do you follow.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "She holds the record for the fastest sprint.",
+   "ar": "هي صاحبة الرقم في أسرع عدو.",
+   "ipa": "/ʃi hoʊldz ðə ˈrɛkərd fər ðə ˈfæstəst sprɪnt/",
+   "pron": "sprint فيها /sprɪnt/.",
+   "grammar": "hold the record for.",
+   "usage": "مدح.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "I've put my name down for the tournament.",
+   "ar": "كتبت اسمي في الدورة.",
+   "ipa": "/aɪv pʊt maɪ neɪm daʊn fər ðə ˈtʊrnəmənt/",
+   "pron": "tournament التشديد على tour.",
+   "grammar": "put one's name down.",
+   "usage": "تسجيل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "It's not about winning; it's about finishing.",
+   "ar": "الموضوع مش الفوز، الموضوع إنك تخلص.",
+   "ipa": "/ɪts nɑt əˈbaʊt ˈwɪnɪŋ ɪts əˈbaʊt ˈfɪnɪʃɪŋ/",
+   "pron": "finishing فيها /fɪn/.",
+   "grammar": "not about X it's about Y.",
+   "usage": "روح رياضية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "The coach made us run laps for an hour.",
+   "ar": "المدرب خلانا نجري لفات لمدة ساعة.",
+   "ipa": "/ðə koʊtʃ meɪd ʌs rʌn læps fər ən ˈaʊər/",
+   "pron": "laps فيها /læps/.",
+   "grammar": "make + مفعول + مصدر.",
+   "usage": "تمرين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I pulled a muscle in my calf last week.",
+   "ar": "شديت عضلة في سمانتي الأسبوع اللي فات.",
+   "ipa": "/aɪ pʊld ə ˈmʌsəl ɪn maɪ kæf læst wik/",
+   "pron": "calf فيها l صامتة.",
+   "grammar": "past simple.",
+   "usage": "إصابة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "We're playing away on Saturday.",
+   "ar": "بنلعب برّه السبت.",
+   "ipa": "/wɪr ˈpleɪɪŋ əˈweɪ ɑn ˈsætərdeɪ/",
+   "pron": "away فيها /əˈweɪ/.",
+   "grammar": "present continuous.",
+   "usage": "كورة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "He's been benched for three games now.",
+   "ar": "هو قاعد على الدكة تلات ماتشات دلوقتي.",
+   "ipa": "/hiz bɪn bɛntʃt fər θri geɪmz naʊ/",
+   "pron": "benched فيها /bɛntʃt/.",
+   "grammar": "present perfect.",
+   "usage": "كورة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I'd rather cycle than drive to work.",
+   "ar": "أفضل أروح الشغل بالعجلة عن العربية.",
+   "ipa": "/aɪd ˈræðər ˈsaɪkəl ðæn draɪv tə wɜrk/",
+   "pron": "cycle فيها /saɪ/.",
+   "grammar": "rather ... than.",
+   "usage": "اختيار.",
+   "level": "B1"
+  }
+ ]
+}
