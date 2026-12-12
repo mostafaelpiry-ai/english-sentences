@@ -10,8 +10,8 @@
       "engine": "kokoro",
       "model": "af_heart",
       "desc": "أنثى أمريكية، دافية وواضحة",
-      "count": 5160,
-      "bytes": 75830684
+      "count": 5240,
+      "bytes": 77026305
     },
     {
       "id": "adam",
@@ -20,8 +20,8 @@
       "engine": "kokoro",
       "model": "am_michael",
       "desc": "ذكر أمريكي، هادي وطبيعي",
-      "count": 5160,
-      "bytes": 87095326
+      "count": 5240,
+      "bytes": 88452947
     },
     {
       "id": "layla",
@@ -30,8 +30,8 @@
       "engine": "kokoro",
       "model": "af_bella",
       "desc": "أنثى، نبرة أخف",
-      "count": 5160,
-      "bytes": 75743020
+      "count": 5240,
+      "bytes": 76940757
     },
     {
       "id": "omar",
@@ -40,8 +40,8 @@
       "engine": "kokoro",
       "model": "am_fenrir",
       "desc": "ذكر، نبرة أعمق",
-      "count": 5160,
-      "bytes": 74970443
+      "count": 5240,
+      "bytes": 76177193
     },
     {
       "id": "karim",
@@ -50,8 +50,8 @@
       "engine": "piper",
       "model": "ryan-high",
       "desc": "ذكر أبطأ وأوضح، زي مدرّس",
-      "count": 5160,
-      "bytes": 66540319
+      "count": 5240,
+      "bytes": 67593434
     },
     {
       "id": "nour",
@@ -60,8 +60,8 @@
       "engine": "piper",
       "model": "lessac-high",
       "desc": "أنثى واضحة جداً",
-      "count": 5160,
-      "bytes": 76668997
+      "count": 5240,
+      "bytes": 77887201
     }
   ]
 }

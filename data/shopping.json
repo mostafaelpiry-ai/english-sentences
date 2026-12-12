@@ -1692,6 +1692,406 @@
       "grammar": "when + جملة.",
       "usage": "لما المحل زحمة.",
       "level": "B2"
+    },
+    {
+      "id": "shopping-170",
+      "en": "I saw it cheaper on another website.",
+      "ar": "شوفته أرخص على موقع تاني.",
+      "ipa": "/aɪ sɔ ɪt ˈtʃipər ɑn əˈnʌðər ˈwɛbsaɪt/",
+      "pron": "cheaper فيها /tʃip/.",
+      "grammar": "comparative + than محذوفة.",
+      "usage": "في المحل.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-171",
+      "en": "Can you check if you have a larger size in the back?",
+      "ar": "ممكن تشوف لو في مقاس أكبر في المخزن؟",
+      "ipa": "/kæn ju tʃɛk ɪf ju hæv ə ˈlɑrdʒər saɪz ɪn ðə bæk/",
+      "pron": "larger فيها /lɑrdʒ/.",
+      "grammar": "if + جملة.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-172",
+      "en": "I'd like to return this, but I've lost the receipt.",
+      "ar": "عايز أرجع ده، بس ضاعت مني الفاتورة.",
+      "ipa": "/aɪd laɪk tə rɪˈtɜrn ðɪs bʌt aɪv lɔst ðə rɪˈsit/",
+      "pron": "receipt فيها p صامتة.",
+      "grammar": "present perfect.",
+      "usage": "إرجاع.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-173",
+      "en": "The zip broke the second time I wore it.",
+      "ar": "السوستة باظت تاني مرة لبسته.",
+      "ipa": "/ðə zɪp broʊk ðə ˈsɛkənd taɪm aɪ wɔr ɪt/",
+      "pron": "zip فيها /zɪp/.",
+      "grammar": "the second time + جملة.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-174",
+      "en": "How long is the warranty on this?",
+      "ar": "الضمان على ده قد إيه؟",
+      "ipa": "/haʊ lɔŋ ɪz ðə ˈwɔrənti ɑn ðɪs/",
+      "pron": "warranty التشديد على war.",
+      "grammar": "How long is + اسم.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-175",
+      "en": "Is the price the same in the shop as online?",
+      "ar": "السعر في المحل زي الأونلاين؟",
+      "ipa": "/ɪz ðə praɪs ðə seɪm ɪn ðə ʃɑp əz ɑnˈlaɪn/",
+      "pron": "same فيها /seɪm/.",
+      "grammar": "the same as.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-176",
+      "en": "I'll take both and decide at home.",
+      "ar": "هاخد الاتنين وأقرر في البيت.",
+      "ipa": "/aɪl teɪk boʊθ ənd dɪˈsaɪd ət hoʊm/",
+      "pron": "both فيها /boʊθ/.",
+      "grammar": "will + مصدر.",
+      "usage": "شراء.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-177",
+      "en": "Do you offer free delivery to Cairo?",
+      "ar": "بتوصلوا للقاهرة مجاناً؟",
+      "ipa": "/du ju ˈɔfər fri dɪˈlɪvəri tə ˈkaɪroʊ/",
+      "pron": "delivery التشديد على liv.",
+      "grammar": "offer + اسم.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-178",
+      "en": "It looked different in the photos.",
+      "ar": "شكله كان مختلف في الصور.",
+      "ipa": "/ɪt lʊkt ˈdɪfərənt ɪn ðə ˈfoʊtoʊz/",
+      "pron": "photos فيها /foʊ/.",
+      "grammar": "look + صفة.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-179",
+      "en": "Can I pay the rest when it arrives?",
+      "ar": "ينفع أدفع الباقي لما يوصل؟",
+      "ipa": "/kæn aɪ peɪ ðə rɛst wɛn ɪt əˈraɪvz/",
+      "pron": "rest فيها /rɛst/.",
+      "grammar": "when + جملة.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-180",
+      "en": "They said it would arrive on Tuesday, but nothing came.",
+      "ar": "قالوا هيوصل التلات، ومفيش حاجة جت.",
+      "ipa": "/ðeɪ sɛd ɪt wʊd əˈraɪv ɑn ˈtuzdeɪ bʌt ˈnʌθɪŋ keɪm/",
+      "pron": "would فيها /wʊd/.",
+      "grammar": "reported speech.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-181",
+      "en": "I'd rather try it on before buying.",
+      "ar": "أفضل أقيسه قبل ما أشتريه.",
+      "ipa": "/aɪd ˈræðər traɪ ɪt ɑn bɪˈfɔr ˈbaɪɪŋ/",
+      "pron": "try on فيها /traɪ/.",
+      "grammar": "rather + مصدر.",
+      "usage": "في المحل.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-182",
+      "en": "The queue at the till was enormous.",
+      "ar": "الطابور عند الكاشير كان طويل جداً.",
+      "ipa": "/ðə kyu ət ðə tɪl wəz ɪˈnɔrməs/",
+      "pron": "queue فيها /kyu/.",
+      "grammar": "past simple.",
+      "usage": "حكاية.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-183",
+      "en": "Everything in the window is half price.",
+      "ar": "كل حاجة في الفترينة نص السعر.",
+      "ipa": "/ˈɛvriθɪŋ ɪn ðə ˈwɪndoʊ ɪz hæf praɪs/",
+      "pron": "half فيها l صامتة.",
+      "grammar": "half price.",
+      "usage": "عرض.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-184",
+      "en": "Could you hold it for me until tomorrow?",
+      "ar": "ممكن تحجزهولي لبكرة؟",
+      "ipa": "/kʊd ju hoʊld ɪt fər mi ənˈtɪl təˈmɑroʊ/",
+      "pron": "hold فيها /hoʊld/.",
+      "grammar": "until + اسم.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-185",
+      "en": "I've been waiting for a refund for three weeks.",
+      "ar": "بستنى المبلغ المرتجع من تلات أسابيع.",
+      "ipa": "/aɪv bɪn ˈweɪtɪŋ fər ə ˈrifʌnd fər θri wiks/",
+      "pron": "refund التشديد على re.",
+      "grammar": "present perfect continuous.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-186",
+      "en": "This one is better quality, but it costs twice as much.",
+      "ar": "ده جودته أحسن، بس بضعف السعر.",
+      "ipa": "/ðɪs wʌn ɪz ˈbɛtər ˈkwɑləti bʌt ɪt kɔsts twaɪs əz mʌtʃ/",
+      "pron": "quality التشديد على qual.",
+      "grammar": "twice as much.",
+      "usage": "مقارنة.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-187",
+      "en": "Do you have the same thing in black?",
+      "ar": "عندك نفس الحاجة بالأسود؟",
+      "ipa": "/du ju hæv ðə seɪm θɪŋ ɪn blæk/",
+      "pron": "black فيها /blæk/.",
+      "grammar": "the same thing in.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-188",
+      "en": "The shop assistant was very helpful.",
+      "ar": "البياع كان متعاون جداً.",
+      "ipa": "/ðə ʃɑp əˈsɪstənt wəz ˈvɛri ˈhɛlpfəl/",
+      "pron": "helpful فيها /hɛlp/.",
+      "grammar": "was + صفة.",
+      "usage": "مدح.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-189",
+      "en": "I bought it online and it arrived damaged.",
+      "ar": "اشتريته أونلاين ووصل مكسور.",
+      "ipa": "/aɪ bɔt ɪt ɑnˈlaɪn ənd ɪt əˈraɪvd ˈdæmɪdʒd/",
+      "pron": "damaged آخرها /dʒd/.",
+      "grammar": "past simple + and.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-190",
+      "en": "Do you give a discount for students?",
+      "ar": "بتعملوا خصم للطلبة؟",
+      "ipa": "/du ju gɪv ə ˈdɪskaʊnt fər ˈstudənts/",
+      "pron": "students فيها /stud/.",
+      "grammar": "give a discount for.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-191",
+      "en": "Let me sleep on it and decide tomorrow.",
+      "ar": "خليني أفكر فيها لبكرة وأقرر.",
+      "ipa": "/lɛt mi slip ɑn ɪt ənd dɪˈsaɪd təˈmɑroʊ/",
+      "pron": "sleep فيها /slip/.",
+      "grammar": "Let me + مصدر.",
+      "usage": "في المحل.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-192",
+      "en": "The sizes here run a bit small.",
+      "ar": "المقاسات هنا بتيجي صغيرة شوية.",
+      "ipa": "/ðə saɪzɪz hɪr rʌn ə bɪt smɔl/",
+      "pron": "sizes فيها /saɪz/.",
+      "grammar": "run + صفة.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-193",
+      "en": "They only accept cash under fifty pounds.",
+      "ar": "بيقبلوا كاش بس تحت خمسين جنيه.",
+      "ipa": "/ðeɪ ˈoʊnli əkˈsɛpt kæʃ ˈʌndər ˈfɪfti paʊndz/",
+      "pron": "accept التشديد على cept.",
+      "grammar": "under + مبلغ.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-194",
+      "en": "Can I swap this for the next size up?",
+      "ar": "ممكن أبدل ده بمقاس أكبر؟",
+      "ipa": "/kæn aɪ swɑp ðɪs fər ðə nɛkst saɪz ʌp/",
+      "pron": "swap فيها /swɑp/.",
+      "grammar": "swap A for B.",
+      "usage": "استبدال.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-195",
+      "en": "It's out of stock everywhere I've looked.",
+      "ar": "خلص من كل مكان دورت فيه.",
+      "ipa": "/ɪts aʊt əv stɑk ˈɛvriwɛr aɪv lʊkt/",
+      "pron": "stock فيها /stɑk/.",
+      "grammar": "out of stock.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-196",
+      "en": "Can you order it for me?",
+      "ar": "ممكن تطلبهولي؟",
+      "ipa": "/kæn ju ˈɔrdər ɪt fər mi/",
+      "pron": "order فيها /ɔr/.",
+      "grammar": "order + مفعولين.",
+      "usage": "طلب.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-197",
+      "en": "I paid by card, so the refund should go back to my card.",
+      "ar": "دفعت بالكارت، فالمبلغ المفروض يرجع على الكارت.",
+      "ipa": "/aɪ peɪd baɪ kɑrd soʊ ðə ˈrifʌnd ʃʊd goʊ bæk tə maɪ kɑrd/",
+      "pron": "paid فيها /peɪd/.",
+      "grammar": "should + مصدر.",
+      "usage": "استرجاع.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-198",
+      "en": "The label says it's machine washable.",
+      "ar": "المكتوب على اللبس إنه يتغسل في الغسالة.",
+      "ipa": "/ðə ˈleɪbəl sɛz ɪts məˈʃin ˈwɑʃəbəl/",
+      "pron": "washable التشديد على wash.",
+      "grammar": "says + جملة.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-199",
+      "en": "We've run out of the blue ones.",
+      "ar": "الأزرق خلص من عندنا.",
+      "ipa": "/wiv rʌn aʊt əv ðə blu wʌnz/",
+      "pron": "run out فيها /rʌn/.",
+      "grammar": "run out of.",
+      "usage": "في المحل.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-200",
+      "en": "It's not what I ordered.",
+      "ar": "ده مش اللي طلبته.",
+      "ipa": "/ɪts nɑt wʌt aɪ ˈɔrdərd/",
+      "pron": "ordered التشديد على or.",
+      "grammar": "not what + جملة.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-201",
+      "en": "Delivery took much longer than they promised.",
+      "ar": "التوصيل خد وقت أطول بكتير من اللي وعدوا.",
+      "ipa": "/dɪˈlɪvəri tʊk mʌtʃ ˈlɔŋər ðæn ðeɪ ˈprɑmɪst/",
+      "pron": "promised فيها /prɑm/.",
+      "grammar": "comparative + than.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-202",
+      "en": "I'd recommend waiting for the sales.",
+      "ar": "أنصحك تستنى الأوكازيونات.",
+      "ipa": "/aɪd ˌrɛkəˈmɛnd ˈweɪtɪŋ fər ðə seɪlz/",
+      "pron": "recommend التشديد على mend.",
+      "grammar": "recommend + فعل + ing.",
+      "usage": "نصيحة.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-203",
+      "en": "How much is it altogether with delivery?",
+      "ar": "كام الكل مع التوصيل؟",
+      "ipa": "/haʊ mʌtʃ ɪz ɪt ˌɔltəˈgɛðər wɪð dɪˈlɪvəri/",
+      "pron": "altogether التشديد على geth.",
+      "grammar": "How much + altogether.",
+      "usage": "سؤال سعر.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-204",
+      "en": "Do you sell spare parts for this?",
+      "ar": "بت卖掉 قطع غيار للحاجة دي؟",
+      "ipa": "/du ju sɛl spɛr pɑrts fər ðɪs/",
+      "pron": "spare فيها /spɛr/.",
+      "grammar": "sell + اسم.",
+      "usage": "سؤال.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-205",
+      "en": "The shop closes in ten minutes.",
+      "ar": "المحل بيقفل بعد عشر دقايق.",
+      "ipa": "/ðə ʃɑp ˈkloʊzɪz ɪn tɛn ˈmɪnɪts/",
+      "pron": "closes فيها /kloʊz/.",
+      "grammar": "present simple.",
+      "usage": "معلومة.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-206",
+      "en": "I couldn't find anyone to help me.",
+      "ar": "مقدرتش ألاقي حد يساعدني.",
+      "ipa": "/aɪ ˈkʊdənt faɪnd ˈɛniwʌn tə hɛlp mi/",
+      "pron": "couldn't فيها /kʊd/.",
+      "grammar": "couldn't + مصدر.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-207",
+      "en": "They charged me twice for the same order.",
+      "ar": "حاسبوني مرتين على نفس الطلب.",
+      "ipa": "/ðeɪ tʃɑrdʒd mi twaɪs fər ðə seɪm ˈɔrdər/",
+      "pron": "charged فيها /tʃɑrdʒd/.",
+      "grammar": "charge + مفعولين.",
+      "usage": "شكوى.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-208",
+      "en": "Would you price-match if I show you the other shop's offer?",
+      "ar": "بتساووا السعر لو ورتكم عرض المحل التاني؟",
+      "ipa": "/wʊd ju praɪs mætʃ ɪf aɪ ʃoʊ ju ði ˈʌðər ʃɑps ˈɔfər/",
+      "pron": "price-match فيها /praɪs/.",
+      "grammar": "if + جملة.",
+      "usage": "تفاوض.",
+      "level": "B1"
+    },
+    {
+      "id": "shopping-209",
+      "en": "I'll take it, but could you wrap it as a gift?",
+      "ar": "هاخده، بس ممكن تغلفه كهدية؟",
+      "ipa": "/aɪl teɪk ɪt bʌt kʊd ju ræp ɪt əz ə gɪft/",
+      "pron": "wrap فيها w صامتة.",
+      "grammar": "wrap as + اسم.",
+      "usage": "شراء.",
+      "level": "B1"
     }
   ]
 }

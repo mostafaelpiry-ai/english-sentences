@@ -6290,6 +6290,206 @@
   "text": "I'll come back tomorrow when it's quieter."
  },
  {
+  "id": "shopping-170",
+  "topic": "shopping",
+  "text": "I saw it cheaper on another website."
+ },
+ {
+  "id": "shopping-171",
+  "topic": "shopping",
+  "text": "Can you check if you have a larger size in the back?"
+ },
+ {
+  "id": "shopping-172",
+  "topic": "shopping",
+  "text": "I'd like to return this, but I've lost the receipt."
+ },
+ {
+  "id": "shopping-173",
+  "topic": "shopping",
+  "text": "The zip broke the second time I wore it."
+ },
+ {
+  "id": "shopping-174",
+  "topic": "shopping",
+  "text": "How long is the warranty on this?"
+ },
+ {
+  "id": "shopping-175",
+  "topic": "shopping",
+  "text": "Is the price the same in the shop as online?"
+ },
+ {
+  "id": "shopping-176",
+  "topic": "shopping",
+  "text": "I'll take both and decide at home."
+ },
+ {
+  "id": "shopping-177",
+  "topic": "shopping",
+  "text": "Do you offer free delivery to Cairo?"
+ },
+ {
+  "id": "shopping-178",
+  "topic": "shopping",
+  "text": "It looked different in the photos."
+ },
+ {
+  "id": "shopping-179",
+  "topic": "shopping",
+  "text": "Can I pay the rest when it arrives?"
+ },
+ {
+  "id": "shopping-180",
+  "topic": "shopping",
+  "text": "They said it would arrive on Tuesday, but nothing came."
+ },
+ {
+  "id": "shopping-181",
+  "topic": "shopping",
+  "text": "I'd rather try it on before buying."
+ },
+ {
+  "id": "shopping-182",
+  "topic": "shopping",
+  "text": "The queue at the till was enormous."
+ },
+ {
+  "id": "shopping-183",
+  "topic": "shopping",
+  "text": "Everything in the window is half price."
+ },
+ {
+  "id": "shopping-184",
+  "topic": "shopping",
+  "text": "Could you hold it for me until tomorrow?"
+ },
+ {
+  "id": "shopping-185",
+  "topic": "shopping",
+  "text": "I've been waiting for a refund for three weeks."
+ },
+ {
+  "id": "shopping-186",
+  "topic": "shopping",
+  "text": "This one is better quality, but it costs twice as much."
+ },
+ {
+  "id": "shopping-187",
+  "topic": "shopping",
+  "text": "Do you have the same thing in black?"
+ },
+ {
+  "id": "shopping-188",
+  "topic": "shopping",
+  "text": "The shop assistant was very helpful."
+ },
+ {
+  "id": "shopping-189",
+  "topic": "shopping",
+  "text": "I bought it online and it arrived damaged."
+ },
+ {
+  "id": "shopping-190",
+  "topic": "shopping",
+  "text": "Do you give a discount for students?"
+ },
+ {
+  "id": "shopping-191",
+  "topic": "shopping",
+  "text": "Let me sleep on it and decide tomorrow."
+ },
+ {
+  "id": "shopping-192",
+  "topic": "shopping",
+  "text": "The sizes here run a bit small."
+ },
+ {
+  "id": "shopping-193",
+  "topic": "shopping",
+  "text": "They only accept cash under fifty pounds."
+ },
+ {
+  "id": "shopping-194",
+  "topic": "shopping",
+  "text": "Can I swap this for the next size up?"
+ },
+ {
+  "id": "shopping-195",
+  "topic": "shopping",
+  "text": "It's out of stock everywhere I've looked."
+ },
+ {
+  "id": "shopping-196",
+  "topic": "shopping",
+  "text": "Can you order it for me?"
+ },
+ {
+  "id": "shopping-197",
+  "topic": "shopping",
+  "text": "I paid by card, so the refund should go back to my card."
+ },
+ {
+  "id": "shopping-198",
+  "topic": "shopping",
+  "text": "The label says it's machine washable."
+ },
+ {
+  "id": "shopping-199",
+  "topic": "shopping",
+  "text": "We've run out of the blue ones."
+ },
+ {
+  "id": "shopping-200",
+  "topic": "shopping",
+  "text": "It's not what I ordered."
+ },
+ {
+  "id": "shopping-201",
+  "topic": "shopping",
+  "text": "Delivery took much longer than they promised."
+ },
+ {
+  "id": "shopping-202",
+  "topic": "shopping",
+  "text": "I'd recommend waiting for the sales."
+ },
+ {
+  "id": "shopping-203",
+  "topic": "shopping",
+  "text": "How much is it altogether with delivery?"
+ },
+ {
+  "id": "shopping-204",
+  "topic": "shopping",
+  "text": "Do you sell spare parts for this?"
+ },
+ {
+  "id": "shopping-205",
+  "topic": "shopping",
+  "text": "The shop closes in ten minutes."
+ },
+ {
+  "id": "shopping-206",
+  "topic": "shopping",
+  "text": "I couldn't find anyone to help me."
+ },
+ {
+  "id": "shopping-207",
+  "topic": "shopping",
+  "text": "They charged me twice for the same order."
+ },
+ {
+  "id": "shopping-208",
+  "topic": "shopping",
+  "text": "Would you price-match if I show you the other shop's offer?"
+ },
+ {
+  "id": "shopping-209",
+  "topic": "shopping",
+  "text": "I'll take it, but could you wrap it as a gift?"
+ },
+ {
   "id": "money-001",
   "topic": "money",
   "text": "Where is the nearest ATM?"
@@ -14243,6 +14443,206 @@
   "id": "complaints-170",
   "topic": "complaints",
   "text": "Thanks for finally sorting it out."
+ },
+ {
+  "id": "complaints-171",
+  "topic": "complaints",
+  "text": "I'd like to make a complaint about my order."
+ },
+ {
+  "id": "complaints-172",
+  "topic": "complaints",
+  "text": "This isn't what I asked for."
+ },
+ {
+  "id": "complaints-173",
+  "topic": "complaints",
+  "text": "Nobody told me about the extra charge."
+ },
+ {
+  "id": "complaints-174",
+  "topic": "complaints",
+  "text": "I've been waiting on the line since nine."
+ },
+ {
+  "id": "complaints-175",
+  "topic": "complaints",
+  "text": "I've asked three times and nothing has happened."
+ },
+ {
+  "id": "complaints-176",
+  "topic": "complaints",
+  "text": "The service was slow and the food was cold."
+ },
+ {
+  "id": "complaints-177",
+  "topic": "complaints",
+  "text": "I want to speak to someone in charge."
+ },
+ {
+  "id": "complaints-178",
+  "topic": "complaints",
+  "text": "I'm unhappy with the way this was dealt with."
+ },
+ {
+  "id": "complaints-179",
+  "topic": "complaints",
+  "text": "You promised to call me back, but nobody did."
+ },
+ {
+  "id": "complaints-180",
+  "topic": "complaints",
+  "text": "This keeps happening again and again."
+ },
+ {
+  "id": "complaints-181",
+  "topic": "complaints",
+  "text": "I'd like a full refund, please."
+ },
+ {
+  "id": "complaints-182",
+  "topic": "complaints",
+  "text": "The room wasn't clean when we arrived."
+ },
+ {
+  "id": "complaints-183",
+  "topic": "complaints",
+  "text": "I was charged for something I didn't order."
+ },
+ {
+  "id": "complaints-184",
+  "topic": "complaints",
+  "text": "Could you explain why it took so long?"
+ },
+ {
+  "id": "complaints-185",
+  "topic": "complaints",
+  "text": "I'm not asking for much, just a proper answer."
+ },
+ {
+  "id": "complaints-186",
+  "topic": "complaints",
+  "text": "The work was done badly and I had to pay twice."
+ },
+ {
+  "id": "complaints-187",
+  "topic": "complaints",
+  "text": "I'd appreciate it if you could look into it."
+ },
+ {
+  "id": "complaints-188",
+  "topic": "complaints",
+  "text": "We were told the repair would take one day."
+ },
+ {
+  "id": "complaints-189",
+  "topic": "complaints",
+  "text": "This is not the level of service I expected."
+ },
+ {
+  "id": "complaints-190",
+  "topic": "complaints",
+  "text": "I've kept all the receipts."
+ },
+ {
+  "id": "complaints-191",
+  "topic": "complaints",
+  "text": "It's not acceptable to leave a customer waiting like that."
+ },
+ {
+  "id": "complaints-192",
+  "topic": "complaints",
+  "text": "I'd rather sort this out with you than go further."
+ },
+ {
+  "id": "complaints-193",
+  "topic": "complaints",
+  "text": "The manager wasn't there when I asked for him."
+ },
+ {
+  "id": "complaints-194",
+  "topic": "complaints",
+  "text": "Your website said it was included."
+ },
+ {
+  "id": "complaints-195",
+  "topic": "complaints",
+  "text": "I'll give you until Friday to fix it."
+ },
+ {
+  "id": "complaints-196",
+  "topic": "complaints",
+  "text": "Nobody has apologised yet."
+ },
+ {
+  "id": "complaints-197",
+  "topic": "complaints",
+  "text": "I've been a customer for years and I'm disappointed."
+ },
+ {
+  "id": "complaints-198",
+  "topic": "complaints",
+  "text": "The noise from the street kept us awake all night."
+ },
+ {
+  "id": "complaints-199",
+  "topic": "complaints",
+  "text": "I asked for a quiet room when I booked."
+ },
+ {
+  "id": "complaints-200",
+  "topic": "complaints",
+  "text": "It's the third email I've sent about this."
+ },
+ {
+  "id": "complaints-201",
+  "topic": "complaints",
+  "text": "Can you confirm in writing that it's cancelled?"
+ },
+ {
+  "id": "complaints-202",
+  "topic": "complaints",
+  "text": "I was overcharged by about two hundred pounds."
+ },
+ {
+  "id": "complaints-203",
+  "topic": "complaints",
+  "text": "I'd like this escalated, please."
+ },
+ {
+  "id": "complaints-204",
+  "topic": "complaints",
+  "text": "The staff were rude when I complained."
+ },
+ {
+  "id": "complaints-205",
+  "topic": "complaints",
+  "text": "I don't think I should have to pay for their mistake."
+ },
+ {
+  "id": "complaints-206",
+  "topic": "complaints",
+  "text": "The replacement they sent was broken as well."
+ },
+ {
+  "id": "complaints-207",
+  "topic": "complaints",
+  "text": "I'm going to leave a review if this isn't sorted."
+ },
+ {
+  "id": "complaints-208",
+  "topic": "complaints",
+  "text": "I want a written apology."
+ },
+ {
+  "id": "complaints-209",
+  "topic": "complaints",
+  "text": "It's not the money; it's the principle."
+ },
+ {
+  "id": "complaints-210",
+  "topic": "complaints",
+  "text": "Thank you for finally taking this seriously."
  },
  {
   "id": "time-001",

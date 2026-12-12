@@ -1,0 +1,407 @@
+{
+ "topic": "complaints",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I'd like to make a complaint about my order.",
+   "ar": "عايز أقدم شكوى على طلبي.",
+   "ipa": "/aɪd laɪk tə meɪk ə kəmˈpleɪnt əˈbaʊt maɪ ˈɔrdər/",
+   "pron": "complaint التشديد على plaint.",
+   "grammar": "make a complaint.",
+   "usage": "بداية شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "This isn't what I asked for.",
+   "ar": "ده مش اللي طلبته.",
+   "ipa": "/ðɪs ˈɪzənt wʌt aɪ æskt fɔr/",
+   "pron": "asked فيها /æskt/.",
+   "grammar": "not what + جملة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "Nobody told me about the extra charge.",
+   "ar": "محدش قالي على الرسوم الزيادة.",
+   "ipa": "/ˈnoʊbɑdi toʊld mi əˈbaʊt ði ˈɛkstrə tʃɑrdʒ/",
+   "pron": "extra فيها /ɛks/.",
+   "grammar": "tell someone about.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I've been waiting on the line since nine.",
+   "ar": "مستني على الخط من الساعة تسعة.",
+   "ipa": "/aɪv bɪn ˈweɪtɪŋ ɑn ðə laɪn sɪns naɪn/",
+   "pron": "since فيها /sɪns/.",
+   "grammar": "present perfect continuous + since.",
+   "usage": "تليفون.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I've asked three times and nothing has happened.",
+   "ar": "طلبت تلات مرات ومفيش حاجة حصلت.",
+   "ipa": "/aɪv æskt θri taɪmz ənd ˈnʌθɪŋ hæz ˈhæpənd/",
+   "pron": "happened آخرها /d/.",
+   "grammar": "present perfect.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "The service was slow and the food was cold.",
+   "ar": "الخدمة كانت بطيئة والأكل كان بارد.",
+   "ipa": "/ðə ˈsɜrvəs wəz sloʊ ənd ðə fud wəz koʊld/",
+   "pron": "service التشديد على ser.",
+   "grammar": "was + صفة.",
+   "usage": "في مطعم.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I want to speak to someone in charge.",
+   "ar": "عايز أتكلم مع المسؤول.",
+   "ipa": "/aɪ wɑnt tə spik tə ˈsʌmwʌn ɪn tʃɑrdʒ/",
+   "pron": "charge فيها /tʃɑrdʒ/.",
+   "grammar": "someone in charge.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I'm unhappy with the way this was dealt with.",
+   "ar": "أنا مش راضي عن طريقة معالجة الموضوع.",
+   "ipa": "/aɪm ʌnˈhæpi wɪð ðə weɪ ðɪs wəz dɛlt wɪð/",
+   "pron": "dealt فيها /dɛlt/.",
+   "grammar": "the way + passive.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "You promised to call me back, but nobody did.",
+   "ar": "وعدتوا ترجعوا تتصلوا بيا، ومحدش عمل.",
+   "ipa": "/ju ˈprɑmɪst tə kɔl mi bæk bʌt ˈnoʊbɑdi dɪd/",
+   "pron": "promised فيها /prɑm/.",
+   "grammar": "promise to + مصدر.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "This keeps happening again and again.",
+   "ar": "الموضوع بيتكرر كل شوية.",
+   "ipa": "/ðɪs kips ˈhæpənɪŋ əˈgɛn ənd əˈgɛn/",
+   "pron": "keeps فيها /kips/.",
+   "grammar": "keep + فعل + ing.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I'd like a full refund, please.",
+   "ar": "عايز المبلغ كله يرجع لو سمحت.",
+   "ipa": "/aɪd laɪk ə fʊl ˈrifʌnd pliz/",
+   "pron": "full فيها /fʊl/.",
+   "grammar": "a full refund.",
+   "usage": "استرجاع.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "The room wasn't clean when we arrived.",
+   "ar": "الأوضة مكانتش نضيفة لما وصلنا.",
+   "ipa": "/ðə rum ˈwɑzənt klin wɛn wi əˈraɪvd/",
+   "pron": "clean فيها /klin/.",
+   "grammar": "when + جملة.",
+   "usage": "في الفندق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I was charged for something I didn't order.",
+   "ar": "اتحسب عليا حاجة معرفتهاش.",
+   "ipa": "/aɪ wəz tʃɑrdʒd fər ˈsʌmθɪŋ aɪ ˈdɪdənt ˈɔrdər/",
+   "pron": "charged فيها /tʃɑrdʒd/.",
+   "grammar": "be charged for.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "Could you explain why it took so long?",
+   "ar": "ممكن تشرح لي ليه خدت كل ده؟",
+   "ipa": "/kʊd ju ɪkˈspleɪn waɪ ɪt tʊk soʊ lɔŋ/",
+   "pron": "explain التشديد على plain.",
+   "grammar": "explain why.",
+   "usage": "سؤال.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I'm not asking for much, just a proper answer.",
+   "ar": "أنا مش طالب كتير، بس رد واضح.",
+   "ipa": "/aɪm nɑt ˈæskɪŋ fər mʌtʃ dʒʌst ə ˈprɑpər ˈænsər/",
+   "pron": "proper فيها /prɑp/.",
+   "grammar": "not asking for much.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "The work was done badly and I had to pay twice.",
+   "ar": "الشغل اتعمل وحش واضطريت أدفع مرتين.",
+   "ipa": "/ðə wɜrk wəz dʌn ˈbædli ənd aɪ hæd tə peɪ twaɪs/",
+   "pron": "badly فيها /bæd/.",
+   "grammar": "have to + مصدر.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I'd appreciate it if you could look into it.",
+   "ar": "أكون شاكر لو بصيتوا في الموضوع.",
+   "ipa": "/aɪd əˈpriʃieɪt ɪt ɪf ju kʊd lʊk ˈɪntu ɪt/",
+   "pron": "appreciate التشديد على pre.",
+   "grammar": "I'd appreciate it if.",
+   "usage": "طلب مؤدب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "We were told the repair would take one day.",
+   "ar": "قالولنا التصليح هياخد يوم واحد.",
+   "ipa": "/wi wər toʊld ðə rɪˈpɛr wʊd teɪk wʌn deɪ/",
+   "pron": "repair فيها /rɪˈpɛr/.",
+   "grammar": "passive + reported.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "This is not the level of service I expected.",
+   "ar": "دي مش مستوى الخدمة اللي توقعته.",
+   "ipa": "/ðɪs ɪz nɑt ðə ˈlɛvəl əv ˈsɜrvəs aɪ ɪkˈspɛktɪd/",
+   "pron": "level فيها /lɛv/.",
+   "grammar": "the level of + اسم.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I've kept all the receipts.",
+   "ar": "محتفظ بكل الفواتير.",
+   "ipa": "/aɪv kɛpt ɔl ðə rɪˈsits/",
+   "pron": "kept فيها /kɛpt/.",
+   "grammar": "present perfect.",
+   "usage": "دليل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "It's not acceptable to leave a customer waiting like that.",
+   "ar": "مش مقبول تسيب عميل مستني كده.",
+   "ipa": "/ɪts nɑt əkˈsɛptəbəl tə liv ə ˈkʌstəmər ˈweɪtɪŋ laɪk ðæt/",
+   "pron": "acceptable التشديد على cep.",
+   "grammar": "It's not acceptable to.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I'd rather sort this out with you than go further.",
+   "ar": "أفضل نحلها معاك عن إني أكمل للإدارة.",
+   "ipa": "/aɪd ˈræðər sɔrt ðɪs aʊt wɪð ju ðæn goʊ ˈfɜrðər/",
+   "pron": "sort out فيها /sɔrt/.",
+   "grammar": "rather ... than.",
+   "usage": "تفاوض.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "The manager wasn't there when I asked for him.",
+   "ar": "المدير مكانش موجود لما طلبته.",
+   "ipa": "/ðə ˈmænɪdʒər ˈwɑzənt ðɛr wɛn aɪ æskt fər hɪm/",
+   "pron": "manager التشديد على man.",
+   "grammar": "when + جملة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "Your website said it was included.",
+   "ar": "موقعكم كان كاتب إنه داخل في السعر.",
+   "ipa": "/jər ˈwɛbsaɪt sɛd ɪt wəz ɪnˈkludɪd/",
+   "pron": "included آخرها /d/.",
+   "grammar": "reported speech.",
+   "usage": "دليل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I'll give you until Friday to fix it.",
+   "ar": "هديكم لحد الجمعة تصلحوها.",
+   "ipa": "/aɪl gɪv ju ənˈtɪl ˈfraɪdeɪ tə fɪks ɪt/",
+   "pron": "until فيها /ənˈtɪl/.",
+   "grammar": "will + مصدر.",
+   "usage": "إنذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "Nobody has apologised yet.",
+   "ar": "محدش اعتذر لحد دلوقتي.",
+   "ipa": "/ˈnoʊbɑdi hæz əˈpɑləˌdʒaɪzd jɛt/",
+   "pron": "apologised آخرها /zd/.",
+   "grammar": "present perfect + yet.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "I've been a customer for years and I'm disappointed.",
+   "ar": "أنا عميل من سنين وأنا محبط.",
+   "ipa": "/aɪv bɪn ə ˈkʌstəmər fər yɪrz ənd aɪm ˌdɪsəˈpɔɪntɪd/",
+   "pron": "customer فيها /kʌs/.",
+   "grammar": "present perfect.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "The noise from the street kept us awake all night.",
+   "ar": "الدوشة من الشارع خلتنا صاحيين الليل كله.",
+   "ipa": "/ðə nɔɪz frəm ðə strit kɛpt ʌs əˈweɪk ɔl naɪt/",
+   "pron": "noise فيها /nɔɪz/.",
+   "grammar": "keep + مفعول + صفة.",
+   "usage": "في الفندق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I asked for a quiet room when I booked.",
+   "ar": "أنا طلبت أوضة هادية وأنا بحجز.",
+   "ipa": "/aɪ æskt fər ə ˈkwaɪət rum wɛn aɪ bʊkt/",
+   "pron": "quiet فيها /kwaɪ/.",
+   "grammar": "when + جملة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "It's the third email I've sent about this.",
+   "ar": "ده تالت إيميل أبعته في الموضوع ده.",
+   "ipa": "/ɪts ðə θɜrd ˈimeɪl aɪv sɛnt əˈbaʊt ðɪs/",
+   "pron": "third فيها /θɜrd/.",
+   "grammar": "the third + اسم + present perfect.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "Can you confirm in writing that it's cancelled?",
+   "ar": "ممكن تأكدوا كتابة إنه اتلغى؟",
+   "ipa": "/kæn ju kənˈfɜrm ɪn ˈraɪtɪŋ ðæt ɪts ˈkænsəld/",
+   "pron": "cancelled التشديد على can.",
+   "grammar": "confirm in writing.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I was overcharged by about two hundred pounds.",
+   "ar": "اتحسب عليا زيادة حوالي ميتين جنيه.",
+   "ipa": "/aɪ wəz ˌoʊvərˈtʃɑrdʒd baɪ əˈbaʊt tu ˈhʌndrəd paʊndz/",
+   "pron": "overcharged التشديد على charged.",
+   "grammar": "be overcharged by.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "I'd like this escalated, please.",
+   "ar": "عايز الموضوع يتصعد للإدارة لو سمحت.",
+   "ipa": "/aɪd laɪk ðɪs ˈɛskəˌleɪtɪd pliz/",
+   "pron": "escalated التشديد على es.",
+   "grammar": "be escalated.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "The staff were rude when I complained.",
+   "ar": "الموظفين كانوا غير مؤدبين لما اشتكيت.",
+   "ipa": "/ðə stæf wər rud wɛn aɪ kəmˈpleɪnd/",
+   "pron": "rude فيها /rud/.",
+   "grammar": "when + جملة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "I don't think I should have to pay for their mistake.",
+   "ar": "مش المفروض أدفع تمن غلطتهم.",
+   "ipa": "/aɪ doʊnt θɪŋk aɪ ʃʊd hæv tə peɪ fər ðɛr mɪˈsteɪk/",
+   "pron": "mistake التشديد على stake.",
+   "grammar": "should have to.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "The replacement they sent was broken as well.",
+   "ar": "البديل اللي بعتوه كان مكسور برضه.",
+   "ipa": "/ðə rɪˈpleɪsmənt ðeɪ sɛnt wəz ˈbroʊkən əz wɛl/",
+   "pron": "replacement التشديد على place.",
+   "grammar": "as well في الآخر.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I'm going to leave a review if this isn't sorted.",
+   "ar": "هكتب تقييم لو الموضوع ماتحلش.",
+   "ipa": "/aɪm ˈgoʊɪŋ tə liv ə rɪˈvyu ɪf ðɪs ˈɪzənt ˈsɔrtɪd/",
+   "pron": "review التشديد على view.",
+   "grammar": "if + passive.",
+   "usage": "إنذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "I want a written apology.",
+   "ar": "عايز اعتذار مكتوب.",
+   "ipa": "/aɪ wɑnt ə ˈrɪtən əˈpɑlədʒi/",
+   "pron": "written فيها t.",
+   "grammar": "want + اسم.",
+   "usage": "مطلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "It's not the money; it's the principle.",
+   "ar": "الموضوع مش فلوس، الموضوع مبدأ.",
+   "ipa": "/ɪts nɑt ðə ˈmʌni ɪts ðə ˈprɪnsəpəl/",
+   "pron": "principle التشديد على prin.",
+   "grammar": "not X it's Y.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "Thank you for finally taking this seriously.",
+   "ar": "شكراً إنكم أخيراً خدتوا الموضوع بجدية.",
+   "ipa": "/θæŋk ju fər ˈfaɪnəli ˈteɪkɪŋ ðɪs ˈsɪriəsli/",
+   "pron": "seriously التشديد على se.",
+   "grammar": "thank for + فعل + ing.",
+   "usage": "شكر.",
+   "level": "B1"
+  }
+ ]
+}

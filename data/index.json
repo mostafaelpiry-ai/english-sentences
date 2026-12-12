@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 5160,
+  "total": 5240,
   "topics": [
     {
       "id": "greetings",
@@ -92,11 +92,11 @@
       "titleEn": "Shopping",
       "icon": "🛍️",
       "file": "data/shopping.json",
-      "count": 169,
+      "count": 209,
       "levels": {
         "A1": 40,
         "A2": 49,
-        "B1": 40,
+        "B1": 80,
         "B2": 40
       }
     },
@@ -204,11 +204,11 @@
       "titleEn": "Complaints and problems",
       "icon": "😤",
       "file": "data/complaints.json",
-      "count": 170,
+      "count": 210,
       "levels": {
         "A2": 27,
         "A1": 40,
-        "B1": 58,
+        "B1": 98,
         "B2": 45
       }
     },
