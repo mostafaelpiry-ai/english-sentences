@@ -1,0 +1,407 @@
+{
+ "topic": "feelings",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I was over the moon when they offered me the job.",
+   "ar": "طرت من الفرح لما عرضوا عليّا الشغل.",
+   "ipa": "/aɪ wəz ˈoʊvər ðə mun wɛn ðeɪ ˈɔfərd mi ðə dʒɑb/",
+   "pron": "moon فيها /mun/.",
+   "grammar": "when + جملة.",
+   "usage": "فرحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "She burst into tears at the wedding.",
+   "ar": "هي انهارت في العياط في الفرح.",
+   "ipa": "/ʃi bɜrst ˈɪntu tɪrz ət ðə ˈwɛdɪŋ/",
+   "pron": "tears فيها /tɪrz/.",
+   "grammar": "burst into tears.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "I'm a bit on edge before presentations.",
+   "ar": "بكون متوتر شوية قبل العروض.",
+   "ipa": "/aɪm ə bɪt ɑn ɛdʒ bɪˈfɔr ˌprɛzənˈteɪʃənz/",
+   "pron": "edge فيها /ɛdʒ/.",
+   "grammar": "on edge = متوتر.",
+   "usage": "في الشغل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "He was fuming after the meeting.",
+   "ar": "كان بيتنفس نار بعد الاجتماع.",
+   "ipa": "/hi wəz ˈfyumɪŋ ˈæftər ðə ˈmitɪŋ/",
+   "pron": "fuming فيها /fyu/.",
+   "grammar": "past continuous وصف.",
+   "usage": "غضب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I felt left out when they made plans without me.",
+   "ar": "حسيت إني برّه لما عملوا خطة من غيري.",
+   "ipa": "/aɪ fɛlt lɛft aʊt wɛn ðeɪ meɪd plænz wɪˈðaʊt mi/",
+   "pron": "without فيها /wɪˈðaʊt/.",
+   "grammar": "when + جملة.",
+   "usage": "مشاعر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "The news came as a shock to all of us.",
+   "ar": "الخبر كان صدمة لينا كلنا.",
+   "ipa": "/ðə nuz keɪm əz ə ʃɑk tə ɔl əv ʌs/",
+   "pron": "shock فيها /ʃɑk/.",
+   "grammar": "come as a shock.",
+   "usage": "رد فعل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I'm quietly confident about the exam.",
+   "ar": "أنا واثق في الامتحان من جوه.",
+   "ipa": "/aɪm ˈkwaɪətli ˈkɑnfədənt əˈbaʊt ði ɪgˈzæm/",
+   "pron": "confident التشديد على con.",
+   "grammar": "be confident about.",
+   "usage": "ثقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "She's been down since her cat died.",
+   "ar": "هي مكتئبة من ساعة ما القطة ماتت.",
+   "ipa": "/ʃiz bɪn daʊn sɪns hɜr kæt daɪd/",
+   "pron": "down فيها /daʊn/.",
+   "grammar": "present perfect + since.",
+   "usage": "مشاعر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "I got the giggles in the middle of the ceremony.",
+   "ar": "جتلي ضحكة في نص الحفلة.",
+   "ipa": "/aɪ gɑt ðə ˈgɪgəlz ɪn ðə ˈmɪdəl əv ðə ˈsɛrəˌmoʊni/",
+   "pron": "giggles فيها /gɪg/.",
+   "grammar": "get the giggles.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "He was delighted with his new bike.",
+   "ar": "كان مبسوط جداً بالعجلة الجديدة.",
+   "ipa": "/hi wəz dɪˈlaɪtɪd wɪð hɪz nu baɪk/",
+   "pron": "delighted التشديد على ligh.",
+   "grammar": "delighted with.",
+   "usage": "فرحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "I felt a pang of guilt for forgetting her birthday.",
+   "ar": "حسيت بلسعة ذنب إني نسيت عيد ميلادها.",
+   "ipa": "/aɪ fɛlt ə pæŋ əv gɪlt fər fərˈgɛtɪŋ hɜr ˈbɜrθdeɪ/",
+   "pron": "guilt فيها /gɪlt/.",
+   "grammar": "feel a pang of.",
+   "usage": "مشاعر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "We were all in stitches at his story.",
+   "ar": "كلنا متنا من الضحك على حكايته.",
+   "ipa": "/wi wər ɔl ɪn ˈstɪtʃɪz ət hɪz ˈstɔri/",
+   "pron": "stitches فيها /stɪtʃ/.",
+   "grammar": "in stitches = ضحك شديد.",
+   "usage": "ضحك.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "I can't decide between the two offers.",
+   "ar": "مش عارف أقرر بين العرضين.",
+   "ipa": "/aɪ kænt dɪˈsaɪd bɪˈtwin ðə tu ˈɔfərz/",
+   "pron": "decide التشديد على cide.",
+   "grammar": "decide between.",
+   "usage": "تردد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "She seemed withdrawn at the party.",
+   "ar": "كانت ساكتة ومنسحبة في الحفلة.",
+   "ipa": "/ʃi simd wɪðˈdrɔn ət ðə ˈpɑrti/",
+   "pron": "withdrawn فيها /drɔn/.",
+   "grammar": "seem + صفة.",
+   "usage": "ملاحظة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "I was taken aback by his reaction.",
+   "ar": "اتفاجئت من رد فعله.",
+   "ipa": "/aɪ wəz ˈteɪkən əˈbæk baɪ hɪz riˈækʃən/",
+   "pron": "aback فيها /əˈbæk/.",
+   "grammar": "be taken aback.",
+   "usage": "رد فعل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "He's still bitter about losing the argument.",
+   "ar": "لسه متضايق من إنه خسر النقاش.",
+   "ipa": "/hiz stɪl ˈbɪtər əˈbaʊt ˈluzɪŋ ði ˈɑrgyəmənt/",
+   "pron": "bitter فيها /bɪt/.",
+   "grammar": "bitter about.",
+   "usage": "مشاعر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "I felt relieved once the results came out.",
+   "ar": "ارتاحت نفسي لما النتايج طلعت.",
+   "ipa": "/aɪ fɛlt rɪˈlivd wʌns ðə rɪˈzʌlts keɪm aʊt/",
+   "pron": "relieved التشديد على lieved.",
+   "grammar": "once + جملة.",
+   "usage": "ارتياح.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I keep second-guessing myself at work.",
+   "ar": "بشك في نفسي في الشغل على طول.",
+   "ipa": "/aɪ kip ˈsɛkənd ˈgɛsɪŋ maɪˈsɛlf ət wɜrk/",
+   "pron": "guessing فيها /gɛs/.",
+   "grammar": "keep + فعل + ing.",
+   "usage": "ثقة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "She was moved by the letter.",
+   "ar": "الرسالة أثرت فيها.",
+   "ipa": "/ʃi wəz muvd baɪ ðə ˈlɛtər/",
+   "pron": "moved فيها /muvd/.",
+   "grammar": "be moved by.",
+   "usage": "تأثر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "I'm dreading Monday morning.",
+   "ar": "مرعوب من صباح الاتنين.",
+   "ipa": "/aɪm ˈdrɛdɪŋ ˈmʌndeɪ ˈmɔrnɪŋ/",
+   "pron": "dreading فيها /drɛd/.",
+   "grammar": "dread + فعل + ing.",
+   "usage": "قلق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "He was glowing after the win.",
+   "ar": "كان وشه منور بعد الفوز.",
+   "ipa": "/hi wəz ˈgloʊɪŋ ˈæftər ðə wɪn/",
+   "pron": "glowing فيها /gloʊ/.",
+   "grammar": "was + صفة.",
+   "usage": "فرحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "I felt a bit awkward meeting her parents.",
+   "ar": "حسيت بحرج شوية وأنا أقابل أهلها.",
+   "ipa": "/aɪ fɛlt ə bɪt ˈɔkwərd ˈmitɪŋ hɜr ˈpɛrənts/",
+   "pron": "awkward فيها /ɔk/.",
+   "grammar": "feel + صفة + فعل + ing.",
+   "usage": "حرج.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "We were overjoyed when the baby arrived.",
+   "ar": "كنا في قمة الفرح لما البيبي جه.",
+   "ipa": "/wi wər ˌoʊvərˈdʒɔɪd wɛn ðə ˈbeɪbi əˈraɪvd/",
+   "pron": "overjoyed التشديد على joyed.",
+   "grammar": "when + جملة.",
+   "usage": "فرحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "I got quite emotional during the film.",
+   "ar": "اتأثرت جداً أثناء الفيلم.",
+   "ipa": "/aɪ gɑt kwaɪt ɪˈmoʊʃənəl ˈdʊrɪŋ ðə fɪlm/",
+   "pron": "emotional التشديد على mo.",
+   "grammar": "get + صفة.",
+   "usage": "تأثر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "He's been grumpy all morning for no reason.",
+   "ar": "هو متعصب الصبح كله من غير سبب.",
+   "ipa": "/hiz bɪn ˈgrʌmpi ɔl ˈmɔrnɪŋ fər noʊ ˈrizən/",
+   "pron": "grumpy فيها /grʌmp/.",
+   "grammar": "present perfect.",
+   "usage": "مزاج.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "I was shattered after the long drive.",
+   "ar": "كنت مهدود بعد السواقة الطويلة.",
+   "ipa": "/aɪ wəz ˈʃætərd ˈæftər ðə lɔŋ draɪv/",
+   "pron": "shattered التشديد على shat.",
+   "grammar": "be + صفة.",
+   "usage": "تعب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "She was thrilled with the surprise.",
+   "ar": "كانت مبسوطة جداً بالمفاجأة.",
+   "ipa": "/ʃi wəz θrɪld wɪð ðə sərˈpraɪz/",
+   "pron": "thrilled فيها /θrɪld/.",
+   "grammar": "thrilled with.",
+   "usage": "فرحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "I felt numb for a few days afterwards.",
+   "ar": "حسيت إني مخدر كام يوم بعدها.",
+   "ipa": "/aɪ fɛlt nʌm fər ə fju deɪz ˈæftərwərdz/",
+   "pron": "numb فيها b صامتة.",
+   "grammar": "for + مدة.",
+   "usage": "مشاعر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "I'm anxious about the results on Thursday.",
+   "ar": "قلقان من النتايج الخميس.",
+   "ipa": "/aɪm ˈæŋkʃəs əˈbaʊt ðə rɪˈzʌlts ɑn ˈθɜrzdeɪ/",
+   "pron": "anxious فيها /æŋk/.",
+   "grammar": "anxious about.",
+   "usage": "قلق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "He was gutted when he missed the goal.",
+   "ar": "اتحرق قلبه لما ضيع الجون.",
+   "ipa": "/hi wəz ˈgʌtɪd wɛn hi mɪst ðə goʊl/",
+   "pron": "gutted فيها /gʌt/.",
+   "grammar": "when + جملة.",
+   "usage": "خيبة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I'm content with how things turned out.",
+   "ar": "أنا راضي عن اللي حصل.",
+   "ipa": "/aɪm kənˈtɛnt wɪð haʊ θɪŋz tɜrnd aʊt/",
+   "pron": "content التشديد على tent.",
+   "grammar": "content with.",
+   "usage": "رضا.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "She was furious about the cancelled flight.",
+   "ar": "كانت متعصبة جداً من إلغاء الطيارة.",
+   "ipa": "/ʃi wəz ˈfyʊriəs əˈbaʊt ðə ˈkænsəld flaɪt/",
+   "pron": "furious فيها /fyʊ/.",
+   "grammar": "furious about.",
+   "usage": "غضب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "I felt a wave of relief when he called.",
+   "ar": "حسيت براحة كبيرة لما اتصل.",
+   "ipa": "/aɪ fɛlt ə weɪv əv rɪˈlif wɛn hi kɔld/",
+   "pron": "relief فيها /lif/.",
+   "grammar": "a wave of + اسم.",
+   "usage": "ارتياح.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "I'm irritated by the noise from next door.",
+   "ar": "مضايقني الدوشة من جانبنا.",
+   "ipa": "/aɪm ˈɪrəˌteɪtɪd baɪ ðə nɔɪz frəm nɛkst dɔr/",
+   "pron": "irritated التشديد على ri.",
+   "grammar": "irritated by.",
+   "usage": "انزعاج.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "He looked shattered after the night shift.",
+   "ar": "شكله كان مهدود بعد الشفت الليلي.",
+   "ipa": "/hi lʊkt ˈʃætərd ˈæftər ðə naɪt ʃɪft/",
+   "pron": "shift فيها /ʃɪft/.",
+   "grammar": "look + صفة.",
+   "usage": "تعب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I was speechless when I saw the bill.",
+   "ar": "اتلجمت لما شفت الحساب.",
+   "ipa": "/aɪ wəz ˈspitʃləs wɛn aɪ sɔ ðə bɪl/",
+   "pron": "speechless التشديد على speech.",
+   "grammar": "when + جملة.",
+   "usage": "صدمة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I'm hopeful that things will improve.",
+   "ar": "عندي أمل إن الأمور تتحسن.",
+   "ipa": "/aɪm ˈhoʊpfəl ðæt θɪŋz wɪl ɪmˈpruv/",
+   "pron": "hopeful فيها /hoʊp/.",
+   "grammar": "hopeful that.",
+   "usage": "أمل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "She's been on cloud nine since the engagement.",
+   "ar": "هي في السما من ساعة الخطوبة.",
+   "ipa": "/ʃiz bɪn ɑn klaʊd naɪn sɪns ði ɪnˈgeɪdʒmənt/",
+   "pron": "cloud فيها /klaʊd/.",
+   "grammar": "present perfect + since.",
+   "usage": "فرحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "I felt a lump in my throat at the goodbye.",
+   "ar": "حسيت بغصة في زوري وأنا بسلم.",
+   "ipa": "/aɪ fɛlt ə lʌmp ɪn maɪ θroʊt ət ðə gʊdˈbaɪ/",
+   "pron": "throat فيها /θroʊt/.",
+   "grammar": "a lump in one's throat.",
+   "usage": "تأثر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I'm fed up with waiting for a reply.",
+   "ar": "زهقت من استنى الرد.",
+   "ipa": "/aɪm fɛd ʌp wɪð ˈweɪtɪŋ fər ə rɪˈplaɪ/",
+   "pron": "fed فيها /fɛd/.",
+   "grammar": "fed up with + فعل + ing.",
+   "usage": "ضيق.",
+   "level": "B1"
+  }
+ ]
+}

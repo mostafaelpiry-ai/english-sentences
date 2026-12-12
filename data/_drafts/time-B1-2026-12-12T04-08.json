@@ -1,0 +1,407 @@
+{
+ "topic": "time",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "I've been meaning to call you for weeks.",
+   "ar": "بقالي أسابيع عايز أتصل بيك.",
+   "ipa": "/aɪv bɪn ˈminɪŋ tə kɔl ju fər wiks/",
+   "pron": "meaning فيها /min/.",
+   "grammar": "mean to + مصدر.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "By the time we arrived, the film had started.",
+   "ar": "لما وصلنا، الفيلم كان بدأ.",
+   "ipa": "/baɪ ðə taɪm wi əˈraɪvd ðə fɪlm hæd ˈstɑrtɪd/",
+   "pron": "started فيها /stɑrt/.",
+   "grammar": "past perfect.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "It'll take me about twenty minutes to get ready.",
+   "ar": "هياخد مني حوالي عشرين دقيقة أجهز.",
+   "ipa": "/ɪtl teɪk mi əˈbaʊt ˈtwɛnti ˈmɪnɪts tə gɛt ˈrɛdi/",
+   "pron": "ready فيها /rɛd/.",
+   "grammar": "take + وقت.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "We're due to leave at half past six.",
+   "ar": "معادنا نتحرك ستة ونص.",
+   "ipa": "/wɪr du tə liv ət hæf pæst sɪks/",
+   "pron": "due فيها /du/.",
+   "grammar": "be due to + مصدر.",
+   "usage": "موعد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "I lost track of time while reading.",
+   "ar": "نسيت الوقت وأنا بقرا.",
+   "ipa": "/aɪ lɔst træk əv taɪm waɪl ˈridɪŋ/",
+   "pron": "track فيها /træk/.",
+   "grammar": "while + فعل + ing.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "The meeting has been pushed back to three.",
+   "ar": "الاجتماع اتأجل للتلاتة.",
+   "ipa": "/ðə ˈmitɪŋ hæz bɪn pʊʃt bæk tə θri/",
+   "pron": "pushed فيها /pʊʃt/.",
+   "grammar": "passive في الحاضر التام.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "I've only just finished the report.",
+   "ar": "أنا لسه مخلص التقرير دلوقتي.",
+   "ipa": "/aɪv ˈoʊnli dʒʌst ˈfɪnɪʃt ðə rɪˈpɔrt/",
+   "pron": "just فيها /dʒʌst/.",
+   "grammar": "only just + present perfect.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "She's been working here since 2019.",
+   "ar": "هي بتشتغل هنا من ٢٠١٩.",
+   "ipa": "/ʃiz bɪn ˈwɜrkɪŋ hɪr sɪns ˈtwɛnti naɪnˈtin/",
+   "pron": "since فيها /sɪns/.",
+   "grammar": "present perfect continuous.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "It's ages since we last saw each other.",
+   "ar": "بقالنا دهر من آخر مرة شفنا بعض.",
+   "ipa": "/ɪts ˈeɪdʒɪz sɪns wi læst sɔ itʃ ˈʌðər/",
+   "pron": "ages فيها /eɪdʒ/.",
+   "grammar": "It's ages since.",
+   "usage": "كلام ودي.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "Give me a second to finish this email.",
+   "ar": "اديني لحظة أخلص الإيميل ده.",
+   "ipa": "/gɪv mi ə ˈsɛkənd tə ˈfɪnɪʃ ðɪs ˈimeɪl/",
+   "pron": "finish فيها /fɪn/.",
+   "grammar": "give me + وقت.",
+   "usage": "في المكتب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "The deadline falls on a Sunday this year.",
+   "ar": "الموعد النهائي السنة دي يوم حد.",
+   "ipa": "/ðə ˈdɛdlaɪn fɔlz ɑn ə ˈsʌndeɪ ðɪs yɪr/",
+   "pron": "falls فيها /fɔlz/.",
+   "grammar": "fall on + يوم.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "We ended up waiting for over an hour.",
+   "ar": "في الآخر استنينا أكتر من ساعة.",
+   "ipa": "/wi ˈɛndɪd ʌp ˈweɪtɪŋ fər ˈoʊvər ən ˈaʊər/",
+   "pron": "over فيها /oʊ/.",
+   "grammar": "end up + فعل + ing.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "He arrived just as we were leaving.",
+   "ar": "هو وصل بالظبط وأحنا كنا خارجين.",
+   "ipa": "/hi əˈraɪvd dʒʌst əz wi wər ˈlivɪŋ/",
+   "pron": "leaving فيها /liv/.",
+   "grammar": "just as + جملة.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I'd rather do it in the morning when I'm fresh.",
+   "ar": "أفضل أعملها الصبح وأنا فايق.",
+   "ipa": "/aɪd ˈræðər du ɪt ɪn ðə ˈmɔrnɪŋ wɛn aɪm frɛʃ/",
+   "pron": "fresh فيها /frɛʃ/.",
+   "grammar": "rather + مصدر.",
+   "usage": "اختيار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "The shop stays open until midnight on Fridays.",
+   "ar": "المحل بيفضل فاتح لحد نص الليل يوم الجمعة.",
+   "ipa": "/ðə ʃɑp steɪz ˈoʊpən ənˈtɪl ˈmɪdnaɪt ɑn ˈfraɪdeɪz/",
+   "pron": "midnight التشديد على mid.",
+   "grammar": "until + وقت.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "I've put off the dentist twice already.",
+   "ar": "أجلت الدكتور مرتين خلاص.",
+   "ipa": "/aɪv pʊt ɔf ðə ˈdɛntɪst twaɪs ɔlˈrɛdi/",
+   "pron": "dentist التشديد على den.",
+   "grammar": "put off = يؤجل.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "It was gone ten by the time we sat down.",
+   "ar": "كانت عدت العشرة لما قعدنا.",
+   "ipa": "/ɪt wəz gɔn tɛn baɪ ðə taɪm wi sæt daʊn/",
+   "pron": "gone فيها /gɔn/.",
+   "grammar": "by the time + جملة.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "Time flies when you're busy.",
+   "ar": "الوقت بيجري لما تكون مشغول.",
+   "ipa": "/taɪm flaɪz wɛn jər ˈbɪzi/",
+   "pron": "flies فيها /flaɪz/.",
+   "grammar": "when + جملة.",
+   "usage": "تعليق.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "I'll let you know nearer the time.",
+   "ar": "هقولك قرب المعاد.",
+   "ipa": "/aɪl lɛt ju noʊ ˈnɪrər ðə taɪm/",
+   "pron": "nearer فيها /nɪr/.",
+   "grammar": "nearer the time.",
+   "usage": "وعد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "They've postponed the wedding until spring.",
+   "ar": "أجلوا الفرح للربيع.",
+   "ipa": "/ðeɪv poʊstˈpoʊnd ðə ˈwɛdɪŋ ənˈtɪl sprɪŋ/",
+   "pron": "postponed التشديد على poned.",
+   "grammar": "present perfect.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "I'm running late; start without me.",
+   "ar": "أنا متأخر، ابدأوا من غيري.",
+   "ipa": "/aɪm ˈrʌnɪŋ leɪt stɑrt wɪˈðaʊt mi/",
+   "pron": "running فيها /rʌn/.",
+   "grammar": "present continuous.",
+   "usage": "اعتذار.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "We've got plenty of time before the train.",
+   "ar": "معانا وقت كتير قبل القطر.",
+   "ipa": "/wiv gɑt ˈplɛnti əv taɪm bɪˈfɔr ðə treɪn/",
+   "pron": "plenty فيها /plɛn/.",
+   "grammar": "have got + اسم.",
+   "usage": "طمأنة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "She rang at the worst possible moment.",
+   "ar": "هي اتصلت في أسوأ وقت ممكن.",
+   "ipa": "/ʃi ræŋ ət ðə wɜrst ˈpɑsəbəl ˈmoʊmənt/",
+   "pron": "rang فيها /ræŋ/.",
+   "grammar": "the worst possible.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "It took him three attempts to pass the test.",
+   "ar": "خد منه تلات محاولات يعدي الاختبار.",
+   "ipa": "/ɪt tʊk hɪm θri əˈtɛmpts tə pæs ðə tɛst/",
+   "pron": "attempts التشديد على tempts.",
+   "grammar": "take + محاولات.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "I've been up since five.",
+   "ar": "أنا صاحي من الساعة خمسة.",
+   "ipa": "/aɪv bɪn ʌp sɪns faɪv/",
+   "pron": "up فيها /ʌp/.",
+   "grammar": "be up since.",
+   "usage": "تعب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "The concert ran on until nearly eleven.",
+   "ar": "الحفلة كمّلت لحد حوالي الحداشر.",
+   "ipa": "/ðə ˈkɑnsərt ræn ɑn ənˈtɪl ˈnɪrli ɪˈlɛvən/",
+   "pron": "concert التشديد على con.",
+   "grammar": "run on = يستمر.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "I usually take a break around four.",
+   "ar": "عادة باخد بريك حوالي أربعة.",
+   "ipa": "/aɪ ˈyuʒuəli teɪk ə breɪk əˈraʊnd fɔr/",
+   "pron": "break فيها /breɪk/.",
+   "grammar": "take a break.",
+   "usage": "روتين.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "Give me a ring when you're free.",
+   "ar": "كلمني لما تبقى فاضي.",
+   "ipa": "/gɪv mi ə rɪŋ wɛn jər fri/",
+   "pron": "ring فيها /rɪŋ/.",
+   "grammar": "when + جملة.",
+   "usage": "طلب.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "By next month I'll have finished the course.",
+   "ar": "الشهر الجاي هكون خلصت الكورس.",
+   "ipa": "/baɪ nɛkst mʌnθ aɪl hæv ˈfɪnɪʃt ðə kɔrs/",
+   "pron": "course فيها /kɔrs/.",
+   "grammar": "future perfect.",
+   "usage": "خطة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "We hadn't seen each other for a decade.",
+   "ar": "مكانش شفنا بعض عشر سنين.",
+   "ipa": "/wi ˈhædənt sin itʃ ˈʌðər fər ə ˈdɛkeɪd/",
+   "pron": "decade التشديد على de.",
+   "grammar": "past perfect منفي.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "It's about time you told them the truth.",
+   "ar": "بقى وقتها تقولهم الحقيقة.",
+   "ipa": "/ɪts əˈbaʊt taɪm ju toʊld ðɛm ðə truθ/",
+   "pron": "truth فيها /truθ/.",
+   "grammar": "It's about time + past.",
+   "usage": "نصيحة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "I'll get back to you by the end of the day.",
+   "ar": "هرجعلك قبل آخر اليوم.",
+   "ipa": "/aɪl gɛt bæk tə ju baɪ ði ɛnd əv ðə deɪ/",
+   "pron": "end فيها /ɛnd/.",
+   "grammar": "by + وقت.",
+   "usage": "وعد.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "The flight leaves in less than an hour.",
+   "ar": "الطيارة بتقوم في أقل من ساعة.",
+   "ipa": "/ðə flaɪt livz ɪn lɛs ðæn ən ˈaʊər/",
+   "pron": "less فيها /lɛs/.",
+   "grammar": "less than + مدة.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "I keep putting things off until the last minute.",
+   "ar": "بأجل كل حاجة لآخر لحظة.",
+   "ipa": "/aɪ kip ˈpʊtɪŋ θɪŋz ɔf ənˈtɪl ðə læst ˈmɪnɪt/",
+   "pron": "putting فيها /pʊt/.",
+   "grammar": "keep + فعل + ing.",
+   "usage": "عادة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "He's never on time for anything.",
+   "ar": "هو عمره ما بيجي في المعاد.",
+   "ipa": "/hiz ˈnɛvər ɑn taɪm fər ˈɛniθɪŋ/",
+   "pron": "never فيها /nɛv/.",
+   "grammar": "never + present simple.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "We spent the whole evening chatting.",
+   "ar": "قعدنا الليل كله بنتكلم.",
+   "ipa": "/wi spɛnt ðə hoʊl ˈivnɪŋ ˈtʃætɪŋ/",
+   "pron": "chatting فيها /tʃæt/.",
+   "grammar": "spend + وقت.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "I'd forgotten how long the journey takes.",
+   "ar": "كنت نسيت الرحلة بتاخد قد إيه.",
+   "ipa": "/aɪd fərˈgɑtən haʊ lɔŋ ðə ˈdʒɜrni teɪks/",
+   "pron": "journey التشديد على jour.",
+   "grammar": "past perfect.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "It was midnight before we got home.",
+   "ar": "كان بقى نص الليل لما وصلنا البيت.",
+   "ipa": "/ɪt wəz ˈmɪdnaɪt bɪˈfɔr wi gɑt hoʊm/",
+   "pron": "before فيها /bɪˈfɔr/.",
+   "grammar": "before + جملة.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "The project is behind schedule.",
+   "ar": "المشروع متأخر عن الجدول.",
+   "ipa": "/ðə ˈprɑdʒɛkt ɪz bɪˈhaɪnd ˈskɛdʒul/",
+   "pron": "schedule فيها /skɛdʒ/.",
+   "grammar": "behind schedule.",
+   "usage": "في الشغل.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I'll be out of the office until Thursday.",
+   "ar": "هكون برّه المكتب لحد الخميس.",
+   "ipa": "/aɪl bi aʊt əv ði ˈɔfəs ənˈtɪl ˈθɜrzdeɪ/",
+   "pron": "office التشديد على of.",
+   "grammar": "out of the office.",
+   "usage": "إيميل.",
+   "level": "B1"
+  }
+ ]
+}

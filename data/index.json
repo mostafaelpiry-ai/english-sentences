@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "total": 5720,
+  "total": 5840,
   "topics": [
     {
       "id": "greetings",
@@ -176,11 +176,11 @@
       "titleEn": "Emergencies",
       "icon": "🚨",
       "file": "data/emergency.json",
-      "count": 189,
+      "count": 229,
       "levels": {
         "A1": 25,
         "A2": 62,
-        "B1": 62,
+        "B1": 102,
         "B2": 40
       }
     },
@@ -190,11 +190,11 @@
       "titleEn": "Feelings and opinions",
       "icon": "💬",
       "file": "data/feelings.json",
-      "count": 202,
+      "count": 242,
       "levels": {
         "A1": 40,
         "A2": 58,
-        "B1": 56,
+        "B1": 96,
         "B2": 48
       }
     },
@@ -218,11 +218,11 @@
       "titleEn": "Time and appointments",
       "icon": "🕒",
       "file": "data/time.json",
-      "count": 189,
+      "count": 229,
       "levels": {
         "A1": 62,
         "A2": 35,
-        "B1": 52,
+        "B1": 92,
         "B2": 40
       }
     },

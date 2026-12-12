@@ -1,0 +1,407 @@
+{
+ "topic": "emergency",
+ "level": "B1",
+ "source": "agent",
+ "sentences": [
+  {
+   "id": "tmp-1",
+   "en": "The alarm went off at three in the morning.",
+   "ar": "الإنذار ضرب الساعة تلاتة بالليل.",
+   "ipa": "/ði əˈlɑrm wɛnt ɔf ət θri ɪn ðə ˈmɔrnɪŋ/",
+   "pron": "alarm التشديد على larm.",
+   "grammar": "go off = يضرب.",
+   "usage": "حالة طارئة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-2",
+   "en": "We had to evacuate the building in the dark.",
+   "ar": "اضطرينا نطلع من العمارة في الضلمة.",
+   "ipa": "/wi hæd tə ɪˈvækyuˌeɪt ðə ˈbɪldɪŋ ɪn ðə dɑrk/",
+   "pron": "evacuate التشديد على vac.",
+   "grammar": "have to + مصدر.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-3",
+   "en": "He collapsed at the wheel and hit a barrier.",
+   "ar": "غاب عن الوعي وهو سايق وخبط في حاجز.",
+   "ipa": "/hi kəˈlæpst ət ðə wil ənd hɪt ə ˈbæriər/",
+   "pron": "collapsed التشديد على lapsed.",
+   "grammar": "past simple.",
+   "usage": "حادثة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-4",
+   "en": "I called the emergency services straight away.",
+   "ar": "اتصلت بالطوارئ على طول.",
+   "ipa": "/aɪ kɔld ði ɪˈmɜrdʒənsi ˈsɜrvəsɪz streɪt əˈweɪ/",
+   "pron": "emergency التشديد على mer.",
+   "grammar": "call + اسم.",
+   "usage": "إجراء.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-5",
+   "en": "The fire brigade arrived within ten minutes.",
+   "ar": "المطافي وصلت في أقل من عشر دقايق.",
+   "ipa": "/ðə faɪər brɪˈgeɪd əˈraɪvd wɪˈðɪn tɛn ˈmɪnɪts/",
+   "pron": "brigade التشديد على gade.",
+   "grammar": "within + مدة.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-6",
+   "en": "She burned her hand on the kettle.",
+   "ar": "حرقت إيدها في الكاتيل.",
+   "ipa": "/ʃi bɜrnd hɜr hænd ɑn ðə ˈkɛtəl/",
+   "pron": "burned فيها /bɜrnd/.",
+   "grammar": "past simple.",
+   "usage": "إصابة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-7",
+   "en": "There was a gas leak in the basement.",
+   "ar": "كان في تسريب غاز في القبو.",
+   "ipa": "/ðɛr wəz ə gæs lik ɪn ðə ˈbeɪsmənt/",
+   "pron": "leak فيها /lik/.",
+   "grammar": "There was a.",
+   "usage": "خطر.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-8",
+   "en": "I kept pressure on the wound until help came.",
+   "ar": "فضلت ضاغط على الجرح لحد ما المساعدة وصلت.",
+   "ipa": "/aɪ kɛpt ˈprɛʃər ɑn ðə wund ənˈtɪl hɛlp keɪm/",
+   "pron": "wound فيها /wund/.",
+   "grammar": "until + جملة.",
+   "usage": "إسعافات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-9",
+   "en": "The road was flooded after the storm.",
+   "ar": "الطريق غرق بعد العاصفة.",
+   "ipa": "/ðə roʊd wəz ˈflʌdɪd ˈæftər ðə stɔrm/",
+   "pron": "flooded فيها /flʌd/.",
+   "grammar": "passive في الماضي.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-10",
+   "en": "We lost power for six hours.",
+   "ar": "الكهربا قطعت عنا ست ساعات.",
+   "ipa": "/wi lɔst ˈpaʊər fər sɪks ˈaʊərz/",
+   "pron": "power فيها /paʊ/.",
+   "grammar": "lose power.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-11",
+   "en": "He fell asleep at the wheel and crashed.",
+   "ar": "نام وهو سايق وخبط.",
+   "ipa": "/hi fɛl əˈslip ət ðə wil ənd kræʃt/",
+   "pron": "crashed فيها /kræʃt/.",
+   "grammar": "past simple.",
+   "usage": "حادثة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-12",
+   "en": "Someone had broken the window and got in.",
+   "ar": "حد كسر الشباك ودخل.",
+   "ipa": "/ˈsʌmwʌn hæd ˈbroʊkən ðə ˈwɪndoʊ ənd gɑt ɪn/",
+   "pron": "broken فيها /broʊk/.",
+   "grammar": "past perfect.",
+   "usage": "بلاغ.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-13",
+   "en": "The lift got stuck between floors.",
+   "ar": "الأسانسير وقف بين الأدوار.",
+   "ipa": "/ðə lɪft gɑt stʌk bɪˈtwin flɔrz/",
+   "pron": "stuck فيها /stʌk/.",
+   "grammar": "get + صفة.",
+   "usage": "حالة طارئة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-14",
+   "en": "I heard a bang and ran outside.",
+   "ar": "سمعت صوت خبطة وجريت برّه.",
+   "ipa": "/aɪ hɜrd ə bæŋ ənd ræn ˌaʊtˈsaɪd/",
+   "pron": "bang فيها /bæŋ/.",
+   "grammar": "past simple.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-15",
+   "en": "The ambulance took twenty minutes to arrive.",
+   "ar": "الإسعاف خدت عشرين دقيقة لحد ما وصلت.",
+   "ipa": "/ði ˈæmbyələns tʊk ˈtwɛnti ˈmɪnɪts tə əˈraɪv/",
+   "pron": "ambulance التشديد على am.",
+   "grammar": "take + مدة.",
+   "usage": "شكوى.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-16",
+   "en": "They gave him first aid on the pavement.",
+   "ar": "عملوله إسعافات أولية على الرصيف.",
+   "ipa": "/ðeɪ geɪv hɪm fɜrst eɪd ɑn ðə ˈpeɪvmənt/",
+   "pron": "aid فيها /eɪd/.",
+   "grammar": "give + مفعولين.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-17",
+   "en": "A tree came down across the road.",
+   "ar": "شجرة وقعت على الطريق.",
+   "ipa": "/ə tri keɪm daʊn əˈkrɔs ðə roʊd/",
+   "pron": "across فيها /əˈkrɔs/.",
+   "grammar": "come down.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-18",
+   "en": "I smelled smoke and checked the kitchen.",
+   "ar": "شميت ريحة دخان وروحت أشوف المطبخ.",
+   "ipa": "/aɪ smɛld smoʊk ənd tʃɛkt ðə ˈkɪtʃən/",
+   "pron": "smelled فيها /smɛld/.",
+   "grammar": "past simple.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-19",
+   "en": "We were told to stay indoors until further notice.",
+   "ar": "قالولنا نقعد جوه لحد إشعار تاني.",
+   "ipa": "/wi wər toʊld tə steɪ ɪnˈdɔrz ənˈtɪl ˈfɜrðər ˈnoʊtɪs/",
+   "pron": "indoors التشديد على in.",
+   "grammar": "be told to.",
+   "usage": "تعليمات.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-20",
+   "en": "She choked on a piece of bread.",
+   "ar": "هي شرقت بلقمة عيش.",
+   "ipa": "/ʃi tʃoʊkt ɑn ə pis əv brɛd/",
+   "pron": "choked فيها /tʃoʊkt/.",
+   "grammar": "choke on + اسم.",
+   "usage": "حالة طارئة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-21",
+   "en": "The water pipe burst in the bathroom.",
+   "ar": "ماسورة الماية فرقعت في الحمام.",
+   "ipa": "/ðə ˈwɔtər paɪp bɜrst ɪn ðə ˈbæθrum/",
+   "pron": "burst فيها /bɜrst/.",
+   "grammar": "past simple.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-22",
+   "en": "He was taken to hospital for stitches.",
+   "ar": "اتاخد المستشفى عشان ياخد غرز.",
+   "ipa": "/hi wəz ˈteɪkən tə ˈhɑspɪtəl fər ˈstɪtʃɪz/",
+   "pron": "stitches فيها /stɪtʃ/.",
+   "grammar": "passive في الماضي.",
+   "usage": "إصابة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-23",
+   "en": "I dialled the wrong number in a panic.",
+   "ar": "طلبت رقم غلط وأنا في حالة هلع.",
+   "ipa": "/aɪ ˈdaɪəld ðə rɔŋ ˈnʌmbər ɪn ə ˈpænɪk/",
+   "pron": "panic التشديد على pa.",
+   "grammar": "in a panic.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-24",
+   "en": "The car caught fire on the motorway.",
+   "ar": "العربية ولعت على الطريق السريع.",
+   "ipa": "/ðə kɑr kɔt faɪər ɑn ðə ˈmoʊtərˌweɪ/",
+   "pron": "caught فيها /kɔt/.",
+   "grammar": "catch fire.",
+   "usage": "حادثة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-25",
+   "en": "We had to leave everything and run.",
+   "ar": "اضطرينا نسيب كل حاجة ونجري.",
+   "ipa": "/wi hæd tə liv ˈɛvriθɪŋ ənd rʌn/",
+   "pron": "leave فيها /liv/.",
+   "grammar": "have to + مصدر.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-26",
+   "en": "The neighbours helped us put out the flames.",
+   "ar": "الجيران ساعدونا نطفي النار.",
+   "ipa": "/ðə ˈneɪbərz hɛlpt ʌs pʊt aʊt ðə fleɪmz/",
+   "pron": "flames فيها /fleɪmz/.",
+   "grammar": "put out = يطفي.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-27",
+   "en": "My phone died, so I couldn't call anyone.",
+   "ar": "الموبايل فصل، فمقدرتش أتصل بحد.",
+   "ipa": "/maɪ foʊn daɪd soʊ aɪ ˈkʊdənt kɔl ˈɛniwʌn/",
+   "pron": "died فيها /daɪd/.",
+   "grammar": "so + نتيجة.",
+   "usage": "مشكلة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-28",
+   "en": "There was an accident at the junction.",
+   "ar": "حصل حادثة عند التقاطع.",
+   "ipa": "/ðɛr wəz ən ˈæksədənt ət ðə ˈdʒʌŋkʃən/",
+   "pron": "junction التشديد على junc.",
+   "grammar": "There was an.",
+   "usage": "بلاغ.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-29",
+   "en": "She sprained her ankle on the stairs.",
+   "ar": "لوت كاحلها على السلم.",
+   "ipa": "/ʃi spreɪnd hɜr ˈæŋkəl ɑn ðə stɛrz/",
+   "pron": "ankle فيها l صامتة.",
+   "grammar": "past simple.",
+   "usage": "إصابة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-30",
+   "en": "They closed the bridge because of the wind.",
+   "ar": "قفلوا الكوبري بسبب الريح.",
+   "ipa": "/ðeɪ kloʊzd ðə brɪdʒ bɪˈkɔz əv ðə wɪnd/",
+   "pron": "wind فيها /wɪnd/.",
+   "grammar": "because of + اسم.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-31",
+   "en": "I found him unconscious on the floor.",
+   "ar": "لقيته مغمى عليه على الأرض.",
+   "ipa": "/aɪ faʊnd hɪm ʌnˈkɑnʃəs ɑn ðə flɔr/",
+   "pron": "unconscious التشديد على con.",
+   "grammar": "find + مفعول + صفة.",
+   "usage": "حالة طارئة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-32",
+   "en": "The police asked us to move our car.",
+   "ar": "البوليس طلب مننا ننقل العربية.",
+   "ipa": "/ðə pəˈlis æskt ʌs tə muv aʊər kɑr/",
+   "pron": "move فيها /muv/.",
+   "grammar": "ask someone to.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-33",
+   "en": "We kept the children calm until the firemen came.",
+   "ar": "هدّينا الولاد لحد ما المطافي جت.",
+   "ipa": "/wi kɛpt ðə ˈtʃɪldrən kɑm ənˈtɪl ðə ˈfaɪərmən keɪm/",
+   "pron": "calm فيها l صامتة.",
+   "grammar": "keep + مفعول + صفة.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-34",
+   "en": "He was stung by a scorpion in the desert.",
+   "ar": "عقرب لسعه في الصحرا.",
+   "ipa": "/hi wəz stʌŋ baɪ ə ˈskɔrpiən ɪn ðə ˈdɛzərt/",
+   "pron": "stung فيها /stʌŋ/.",
+   "grammar": "passive في الماضي.",
+   "usage": "حادثة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-35",
+   "en": "The power cut knocked out the traffic lights.",
+   "ar": "قطعة الكهربا طفّت إشارات المرور.",
+   "ipa": "/ðə ˈpaʊər kʌt nɑkt aʊt ðə ˈtræfɪk laɪts/",
+   "pron": "knocked فيها k صامتة.",
+   "grammar": "knock out = يعطل.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-36",
+   "en": "I heard shouting and called the police.",
+   "ar": "سمعت صوت خناق واتصلت بالبوليس.",
+   "ipa": "/aɪ hɜrd ˈʃaʊtɪŋ ənd kɔld ðə pəˈlis/",
+   "pron": "shouting فيها /ʃaʊt/.",
+   "grammar": "past simple.",
+   "usage": "بلاغ.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-37",
+   "en": "The shop was robbed at gunpoint last night.",
+   "ar": "المحل اتسرق تحت تهديد السلاح إمبارح بالليل.",
+   "ipa": "/ðə ʃɑp wəz rɑbd ət ˈgʌnpɔɪnt læst naɪt/",
+   "pron": "gunpoint التشديد على gun.",
+   "grammar": "passive في الماضي.",
+   "usage": "بلاغ.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-38",
+   "en": "We had to break the door down to get in.",
+   "ar": "اضطرينا نكسر الباب عشان ندخل.",
+   "ipa": "/wi hæd tə breɪk ðə dɔr daʊn tə gɛt ɪn/",
+   "pron": "break فيها /breɪk/.",
+   "grammar": "break down = يكسر.",
+   "usage": "حكاية.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-39",
+   "en": "The sea was too rough, so the boats stopped.",
+   "ar": "البحر كان هايج أوي، فالمراكب وقفت.",
+   "ipa": "/ðə si wəz tu rʌf soʊ ðə boʊts stɑpt/",
+   "pron": "rough فيها /rʌf/.",
+   "grammar": "so + نتيجة.",
+   "usage": "معلومة.",
+   "level": "B1"
+  },
+  {
+   "id": "tmp-40",
+   "en": "I've written the emergency numbers on the fridge.",
+   "ar": "كتبت أرقام الطوارئ على التلاجة.",
+   "ipa": "/aɪv ˈrɪtən ði ɪˈmɜrdʒənsi ˈnʌmbərz ɑn ðə frɪdʒ/",
+   "pron": "fridge فيها /frɪdʒ/.",
+   "grammar": "present perfect.",
+   "usage": "استعداد.",
+   "level": "B1"
+  }
+ ]
+}

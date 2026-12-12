@@ -13585,6 +13585,206 @@
   "text": "Lock the door and call me back."
  },
  {
+  "id": "emergency-190",
+  "topic": "emergency",
+  "text": "The alarm went off at three in the morning."
+ },
+ {
+  "id": "emergency-191",
+  "topic": "emergency",
+  "text": "We had to evacuate the building in the dark."
+ },
+ {
+  "id": "emergency-192",
+  "topic": "emergency",
+  "text": "He collapsed at the wheel and hit a barrier."
+ },
+ {
+  "id": "emergency-193",
+  "topic": "emergency",
+  "text": "I called the emergency services straight away."
+ },
+ {
+  "id": "emergency-194",
+  "topic": "emergency",
+  "text": "The fire brigade arrived within ten minutes."
+ },
+ {
+  "id": "emergency-195",
+  "topic": "emergency",
+  "text": "She burned her hand on the kettle."
+ },
+ {
+  "id": "emergency-196",
+  "topic": "emergency",
+  "text": "There was a gas leak in the basement."
+ },
+ {
+  "id": "emergency-197",
+  "topic": "emergency",
+  "text": "I kept pressure on the wound until help came."
+ },
+ {
+  "id": "emergency-198",
+  "topic": "emergency",
+  "text": "The road was flooded after the storm."
+ },
+ {
+  "id": "emergency-199",
+  "topic": "emergency",
+  "text": "We lost power for six hours."
+ },
+ {
+  "id": "emergency-200",
+  "topic": "emergency",
+  "text": "He fell asleep at the wheel and crashed."
+ },
+ {
+  "id": "emergency-201",
+  "topic": "emergency",
+  "text": "Someone had broken the window and got in."
+ },
+ {
+  "id": "emergency-202",
+  "topic": "emergency",
+  "text": "The lift got stuck between floors."
+ },
+ {
+  "id": "emergency-203",
+  "topic": "emergency",
+  "text": "I heard a bang and ran outside."
+ },
+ {
+  "id": "emergency-204",
+  "topic": "emergency",
+  "text": "The ambulance took twenty minutes to arrive."
+ },
+ {
+  "id": "emergency-205",
+  "topic": "emergency",
+  "text": "They gave him first aid on the pavement."
+ },
+ {
+  "id": "emergency-206",
+  "topic": "emergency",
+  "text": "A tree came down across the road."
+ },
+ {
+  "id": "emergency-207",
+  "topic": "emergency",
+  "text": "I smelled smoke and checked the kitchen."
+ },
+ {
+  "id": "emergency-208",
+  "topic": "emergency",
+  "text": "We were told to stay indoors until further notice."
+ },
+ {
+  "id": "emergency-209",
+  "topic": "emergency",
+  "text": "She choked on a piece of bread."
+ },
+ {
+  "id": "emergency-210",
+  "topic": "emergency",
+  "text": "The water pipe burst in the bathroom."
+ },
+ {
+  "id": "emergency-211",
+  "topic": "emergency",
+  "text": "He was taken to hospital for stitches."
+ },
+ {
+  "id": "emergency-212",
+  "topic": "emergency",
+  "text": "I dialled the wrong number in a panic."
+ },
+ {
+  "id": "emergency-213",
+  "topic": "emergency",
+  "text": "The car caught fire on the motorway."
+ },
+ {
+  "id": "emergency-214",
+  "topic": "emergency",
+  "text": "We had to leave everything and run."
+ },
+ {
+  "id": "emergency-215",
+  "topic": "emergency",
+  "text": "The neighbours helped us put out the flames."
+ },
+ {
+  "id": "emergency-216",
+  "topic": "emergency",
+  "text": "My phone died, so I couldn't call anyone."
+ },
+ {
+  "id": "emergency-217",
+  "topic": "emergency",
+  "text": "There was an accident at the junction."
+ },
+ {
+  "id": "emergency-218",
+  "topic": "emergency",
+  "text": "She sprained her ankle on the stairs."
+ },
+ {
+  "id": "emergency-219",
+  "topic": "emergency",
+  "text": "They closed the bridge because of the wind."
+ },
+ {
+  "id": "emergency-220",
+  "topic": "emergency",
+  "text": "I found him unconscious on the floor."
+ },
+ {
+  "id": "emergency-221",
+  "topic": "emergency",
+  "text": "The police asked us to move our car."
+ },
+ {
+  "id": "emergency-222",
+  "topic": "emergency",
+  "text": "We kept the children calm until the firemen came."
+ },
+ {
+  "id": "emergency-223",
+  "topic": "emergency",
+  "text": "He was stung by a scorpion in the desert."
+ },
+ {
+  "id": "emergency-224",
+  "topic": "emergency",
+  "text": "The power cut knocked out the traffic lights."
+ },
+ {
+  "id": "emergency-225",
+  "topic": "emergency",
+  "text": "I heard shouting and called the police."
+ },
+ {
+  "id": "emergency-226",
+  "topic": "emergency",
+  "text": "The shop was robbed at gunpoint last night."
+ },
+ {
+  "id": "emergency-227",
+  "topic": "emergency",
+  "text": "We had to break the door down to get in."
+ },
+ {
+  "id": "emergency-228",
+  "topic": "emergency",
+  "text": "The sea was too rough, so the boats stopped."
+ },
+ {
+  "id": "emergency-229",
+  "topic": "emergency",
+  "text": "I've written the emergency numbers on the fridge."
+ },
+ {
   "id": "feelings-001",
   "topic": "feelings",
   "text": "I am happy today."
@@ -14593,6 +14793,206 @@
   "id": "feelings-202",
   "topic": "feelings",
   "text": "He seemed nervous during the meeting."
+ },
+ {
+  "id": "feelings-203",
+  "topic": "feelings",
+  "text": "I was over the moon when they offered me the job."
+ },
+ {
+  "id": "feelings-204",
+  "topic": "feelings",
+  "text": "She burst into tears at the wedding."
+ },
+ {
+  "id": "feelings-205",
+  "topic": "feelings",
+  "text": "I'm a bit on edge before presentations."
+ },
+ {
+  "id": "feelings-206",
+  "topic": "feelings",
+  "text": "He was fuming after the meeting."
+ },
+ {
+  "id": "feelings-207",
+  "topic": "feelings",
+  "text": "I felt left out when they made plans without me."
+ },
+ {
+  "id": "feelings-208",
+  "topic": "feelings",
+  "text": "The news came as a shock to all of us."
+ },
+ {
+  "id": "feelings-209",
+  "topic": "feelings",
+  "text": "I'm quietly confident about the exam."
+ },
+ {
+  "id": "feelings-210",
+  "topic": "feelings",
+  "text": "She's been down since her cat died."
+ },
+ {
+  "id": "feelings-211",
+  "topic": "feelings",
+  "text": "I got the giggles in the middle of the ceremony."
+ },
+ {
+  "id": "feelings-212",
+  "topic": "feelings",
+  "text": "He was delighted with his new bike."
+ },
+ {
+  "id": "feelings-213",
+  "topic": "feelings",
+  "text": "I felt a pang of guilt for forgetting her birthday."
+ },
+ {
+  "id": "feelings-214",
+  "topic": "feelings",
+  "text": "We were all in stitches at his story."
+ },
+ {
+  "id": "feelings-215",
+  "topic": "feelings",
+  "text": "I can't decide between the two offers."
+ },
+ {
+  "id": "feelings-216",
+  "topic": "feelings",
+  "text": "She seemed withdrawn at the party."
+ },
+ {
+  "id": "feelings-217",
+  "topic": "feelings",
+  "text": "I was taken aback by his reaction."
+ },
+ {
+  "id": "feelings-218",
+  "topic": "feelings",
+  "text": "He's still bitter about losing the argument."
+ },
+ {
+  "id": "feelings-219",
+  "topic": "feelings",
+  "text": "I felt relieved once the results came out."
+ },
+ {
+  "id": "feelings-220",
+  "topic": "feelings",
+  "text": "I keep second-guessing myself at work."
+ },
+ {
+  "id": "feelings-221",
+  "topic": "feelings",
+  "text": "She was moved by the letter."
+ },
+ {
+  "id": "feelings-222",
+  "topic": "feelings",
+  "text": "I'm dreading Monday morning."
+ },
+ {
+  "id": "feelings-223",
+  "topic": "feelings",
+  "text": "He was glowing after the win."
+ },
+ {
+  "id": "feelings-224",
+  "topic": "feelings",
+  "text": "I felt a bit awkward meeting her parents."
+ },
+ {
+  "id": "feelings-225",
+  "topic": "feelings",
+  "text": "We were overjoyed when the baby arrived."
+ },
+ {
+  "id": "feelings-226",
+  "topic": "feelings",
+  "text": "I got quite emotional during the film."
+ },
+ {
+  "id": "feelings-227",
+  "topic": "feelings",
+  "text": "He's been grumpy all morning for no reason."
+ },
+ {
+  "id": "feelings-228",
+  "topic": "feelings",
+  "text": "I was shattered after the long drive."
+ },
+ {
+  "id": "feelings-229",
+  "topic": "feelings",
+  "text": "She was thrilled with the surprise."
+ },
+ {
+  "id": "feelings-230",
+  "topic": "feelings",
+  "text": "I felt numb for a few days afterwards."
+ },
+ {
+  "id": "feelings-231",
+  "topic": "feelings",
+  "text": "I'm anxious about the results on Thursday."
+ },
+ {
+  "id": "feelings-232",
+  "topic": "feelings",
+  "text": "He was gutted when he missed the goal."
+ },
+ {
+  "id": "feelings-233",
+  "topic": "feelings",
+  "text": "I'm content with how things turned out."
+ },
+ {
+  "id": "feelings-234",
+  "topic": "feelings",
+  "text": "She was furious about the cancelled flight."
+ },
+ {
+  "id": "feelings-235",
+  "topic": "feelings",
+  "text": "I felt a wave of relief when he called."
+ },
+ {
+  "id": "feelings-236",
+  "topic": "feelings",
+  "text": "I'm irritated by the noise from next door."
+ },
+ {
+  "id": "feelings-237",
+  "topic": "feelings",
+  "text": "He looked shattered after the night shift."
+ },
+ {
+  "id": "feelings-238",
+  "topic": "feelings",
+  "text": "I was speechless when I saw the bill."
+ },
+ {
+  "id": "feelings-239",
+  "topic": "feelings",
+  "text": "I'm hopeful that things will improve."
+ },
+ {
+  "id": "feelings-240",
+  "topic": "feelings",
+  "text": "She's been on cloud nine since the engagement."
+ },
+ {
+  "id": "feelings-241",
+  "topic": "feelings",
+  "text": "I felt a lump in my throat at the goodbye."
+ },
+ {
+  "id": "feelings-242",
+  "topic": "feelings",
+  "text": "I'm fed up with waiting for a reply."
  },
  {
   "id": "complaints-001",
@@ -16588,6 +16988,206 @@
   "id": "time-189",
   "topic": "time",
   "text": "Thanks for waiting, I know it took a while."
+ },
+ {
+  "id": "time-190",
+  "topic": "time",
+  "text": "I've been meaning to call you for weeks."
+ },
+ {
+  "id": "time-191",
+  "topic": "time",
+  "text": "By the time we arrived, the film had started."
+ },
+ {
+  "id": "time-192",
+  "topic": "time",
+  "text": "It'll take me about twenty minutes to get ready."
+ },
+ {
+  "id": "time-193",
+  "topic": "time",
+  "text": "We're due to leave at half past six."
+ },
+ {
+  "id": "time-194",
+  "topic": "time",
+  "text": "I lost track of time while reading."
+ },
+ {
+  "id": "time-195",
+  "topic": "time",
+  "text": "The meeting has been pushed back to three."
+ },
+ {
+  "id": "time-196",
+  "topic": "time",
+  "text": "I've only just finished the report."
+ },
+ {
+  "id": "time-197",
+  "topic": "time",
+  "text": "She's been working here since 2019."
+ },
+ {
+  "id": "time-198",
+  "topic": "time",
+  "text": "It's ages since we last saw each other."
+ },
+ {
+  "id": "time-199",
+  "topic": "time",
+  "text": "Give me a second to finish this email."
+ },
+ {
+  "id": "time-200",
+  "topic": "time",
+  "text": "The deadline falls on a Sunday this year."
+ },
+ {
+  "id": "time-201",
+  "topic": "time",
+  "text": "We ended up waiting for over an hour."
+ },
+ {
+  "id": "time-202",
+  "topic": "time",
+  "text": "He arrived just as we were leaving."
+ },
+ {
+  "id": "time-203",
+  "topic": "time",
+  "text": "I'd rather do it in the morning when I'm fresh."
+ },
+ {
+  "id": "time-204",
+  "topic": "time",
+  "text": "The shop stays open until midnight on Fridays."
+ },
+ {
+  "id": "time-205",
+  "topic": "time",
+  "text": "I've put off the dentist twice already."
+ },
+ {
+  "id": "time-206",
+  "topic": "time",
+  "text": "It was gone ten by the time we sat down."
+ },
+ {
+  "id": "time-207",
+  "topic": "time",
+  "text": "Time flies when you're busy."
+ },
+ {
+  "id": "time-208",
+  "topic": "time",
+  "text": "I'll let you know nearer the time."
+ },
+ {
+  "id": "time-209",
+  "topic": "time",
+  "text": "They've postponed the wedding until spring."
+ },
+ {
+  "id": "time-210",
+  "topic": "time",
+  "text": "I'm running late; start without me."
+ },
+ {
+  "id": "time-211",
+  "topic": "time",
+  "text": "We've got plenty of time before the train."
+ },
+ {
+  "id": "time-212",
+  "topic": "time",
+  "text": "She rang at the worst possible moment."
+ },
+ {
+  "id": "time-213",
+  "topic": "time",
+  "text": "It took him three attempts to pass the test."
+ },
+ {
+  "id": "time-214",
+  "topic": "time",
+  "text": "I've been up since five."
+ },
+ {
+  "id": "time-215",
+  "topic": "time",
+  "text": "The concert ran on until nearly eleven."
+ },
+ {
+  "id": "time-216",
+  "topic": "time",
+  "text": "I usually take a break around four."
+ },
+ {
+  "id": "time-217",
+  "topic": "time",
+  "text": "Give me a ring when you're free."
+ },
+ {
+  "id": "time-218",
+  "topic": "time",
+  "text": "By next month I'll have finished the course."
+ },
+ {
+  "id": "time-219",
+  "topic": "time",
+  "text": "We hadn't seen each other for a decade."
+ },
+ {
+  "id": "time-220",
+  "topic": "time",
+  "text": "It's about time you told them the truth."
+ },
+ {
+  "id": "time-221",
+  "topic": "time",
+  "text": "I'll get back to you by the end of the day."
+ },
+ {
+  "id": "time-222",
+  "topic": "time",
+  "text": "The flight leaves in less than an hour."
+ },
+ {
+  "id": "time-223",
+  "topic": "time",
+  "text": "I keep putting things off until the last minute."
+ },
+ {
+  "id": "time-224",
+  "topic": "time",
+  "text": "He's never on time for anything."
+ },
+ {
+  "id": "time-225",
+  "topic": "time",
+  "text": "We spent the whole evening chatting."
+ },
+ {
+  "id": "time-226",
+  "topic": "time",
+  "text": "I'd forgotten how long the journey takes."
+ },
+ {
+  "id": "time-227",
+  "topic": "time",
+  "text": "It was midnight before we got home."
+ },
+ {
+  "id": "time-228",
+  "topic": "time",
+  "text": "The project is behind schedule."
+ },
+ {
+  "id": "time-229",
+  "topic": "time",
+  "text": "I'll be out of the office until Thursday."
  },
  {
   "id": "airport-001",
